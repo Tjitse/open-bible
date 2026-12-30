@@ -31,7 +31,7 @@
       "is_poetry": false,
       "analytical": "And David had passed-over a little from the summit [top], and behold, Ziba [the] servant [attendant] of Mephibosheth [came] to meet him, with a pair of donkeys saddled, and upon them two-hundred [loaves of] bread, and a hundred clusters-of-raisins, and a hundred [cakes of] summer-fruit, and a skin [jar] of wine.",
       "literary": "David had gone only a short way past the crest when Ziba, Mephibosheth’s attendant, came to meet him with a pair of saddled donkeys laden with two hundred loaves of bread, a hundred clusters of raisins, a hundred cakes of summer fruit, and a skin of wine.",
-      "dynamic": "David had just crossed a short distance past the summit of the Mount of Olives when Ziba, Mephibosheth’s steward, met him with two saddled donkeys loaded with two hundred loaves of bread, a hundred clusters of raisins, a hundred cakes of summer fruit, and a skin of wine.",
+      "dynamic": "Just past the summit, Ziba, Mephibosheth’s steward, met David with two saddled donkeys carrying two hundred loaves of bread, a hundred raisin clusters, a hundred summer-fruit cakes, and a wineskin.",
       "exegetical_note": "WLC paragraph start (first of 5 in ch. 16: vv. 1, 10, 11, 14, 20). Chapter overview and verified DSS bounds: 23 prose verses, 389 WLC tokens, strictly 7× H3068 (vv. 8 [2×], 10, 11, 12 [2×], 18), 1× H430 (v. 23), 6 Masoretic Ketiv/Qere verses with 7 pairs (vv. 2, 8, 10 [2×], 12, 18, and v. 23 qere welo ketiv), 2 pausal second-person masculine singular pronouns erroneously tagged feminine in automated parsing (vv. 2, 21), and 23/23 Swete LXX (Codex Vaticanus [B], kaige βγ section) aligned. STRICT QUMRAN BOUNDS: 4QSamᵃ (4Q51, DJD XVII) is extant in ch. 16 only at vv. 1–2, 6–8, 10–13, 17–18, and 20–22 (no other Qumran Samuel scroll is extant anywhere in ch. 16, and no unverified verse-specific wording is claimed). LEXICAL & LXX NOTES: מֵהָרֹאשׁ (‘from the summit [of the Mount of Olives],’ cf. 15:30, 32) strictly overrides OSHB automated gloss ‘Rôsh’ (note Swete LXX [B] ἀπὸ τῆς Ῥοώς mistook the articular common noun as a place name); מְפִי־בֹשֶׁת (‘Mephibosheth,’ H4648) overrides automated ‘Baal is; advocate’; וַעֲלֵיהֶם overrides ‘forasmuch as.’ Noun קַיִץ (H7019, ‘summer fruit,’ especially pressed figs; Swete LXX φοίνικες ‘dates’) and נֵבֶל יָיִן (H5035, ‘skin/jar of wine,’ transliterated νέβελ οἴνου in Swete [B]) recall Abigail’s strategic provisions to David in 1 Sam 25:18."
     },
     {
@@ -40,7 +40,7 @@
       "is_poetry": false,
       "analytical": "And the king said to Ziba, “What [are] these to you [ms.]?” And Ziba said, “The donkeys [are] for [the] household of the king to ride, and the bread and the summer-fruit [are] for the young-men to eat, and the wine [is] for the weary-one to drink in the wilderness.”",
       "literary": "And the king said to Ziba, “What do you mean by these?” Ziba answered, “The donkeys are for the king’s household to ride, the bread and summer fruit are for the young men to eat, and the wine is for the weary to drink in the wilderness.”",
-      "dynamic": "The king asked Ziba, “Why have you brought all this?” Ziba replied, “The donkeys are for the king’s household to ride, the bread and summer fruit are for the attendants to eat, and the wine is for anyone who grows faint in the wilderness.”",
+      "dynamic": "The king asked Ziba, “What are these for?” Ziba answered, “The donkeys are for the king’s household to ride. The bread and fruit are for the men to eat, and the wine is for the weary in the wilderness.”",
       "exegetical_note": "MASORETIC KETIV/QERE (pair 1 of 7 in ch. 16): Ketiv ולהלחם (apparently dittography of lamed, ‘and to the bread’) vs Qere וְהַלֶּחֶם (‘and the bread,’ H3899; matching Swete LXX [B] καὶ οἱ ἄρτοι). Primary tiers strictly follow Qere. CRITICAL GRAMMATICAL CORRECTION: Token לָּךְ (‘to you’) is erroneously parsed as feminine singular in automated morphology because of its pausal vocalization (-āḵ); David is addressing Ziba, so it is strictly masculine singular (2ms)! Also overrides OSHB gloss traps ‘between’ on לְבֵית (H1004, ‘for the household of’) and ‘mouth’ on בַּמִּדְבָּר (H4057, ‘in the wilderness’). Collective singular הַיָּעֵף (‘the weary one,’ H3287; Swete plural τοῖς ἐκλελυμένοις) anticipates the exhaustion of v. 14. 4QSamᵃ (4Q51) is extant for vv. 1–2."
     },
     {
@@ -49,7 +49,7 @@
       "is_poetry": false,
       "analytical": "And the king said, “And where [is the] son of your lord?” And Ziba said to the king, “Behold, [he is] remaining [sitting] in Jerusalem, for he said, ‘Today [the] house of Israel will restore to me the kingdom of my father.’”",
       "literary": "“Where, then, is your master’s son?” the king asked. Ziba answered the king, “He stays behind in Jerusalem, for he said, ‘This very day the house of Israel will restore my father’s kingdom to me.’”",
-      "dynamic": "Then the king asked, “Where is your master’s grandson?” Ziba answered the king, “He stayed behind in Jerusalem, for he said, ‘Today the house of Israel will give me back my grandfather’s kingdom.’”",
+      "dynamic": "“Where is your master’s grandson?” the king asked. Ziba answered, “He stayed in Jerusalem. He said, ‘Today the house of Israel will give me back my grandfather’s kingdom.’”",
       "exegetical_note": "Hebrew בֶּן־אֲדֹנֶיךָ (‘son of your master’) and אָבִי (‘my father’) employ standard Semitic kinship breadth for grandfather/grandson (Saul and Jonathan’s son Mephibosheth, cf. 9:6–7), preserved literally in OAV/OLV and clarified idiomatically in ODV. Ziba’s slanderous quotation exploits David’s acute paranoia in flight (contrast Mephibosheth’s later counter-testimony in 19:25–31, which leaves the reader wrestling with the ambiguity of both claims). Strictly overrides automated OSHB gloss trap ‘between’ on בֵּית (H1004, ‘house of’)."
     },
     {
@@ -58,7 +58,7 @@
       "is_poetry": false,
       "analytical": "Then the king said to Ziba, “Behold, to you [belongs] all that [belongs] to Mephibosheth.” And Ziba said, “I bow-down; may I find favor in your eyes, my lord the king.”",
       "literary": "The king said to Ziba, “Everything that belonged to Mephibosheth is yours.” Ziba replied, “I bow in homage; may I find favor in your sight, my lord the king.”",
-      "dynamic": "So the king declared to Ziba, “Everything that belonged to Mephibosheth is now yours.” Ziba replied, “I bow humbly before you; may I find favor in your eyes, my lord the king.”",
+      "dynamic": "The king told Ziba, “Everything that belonged to Mephibosheth is yours.” Ziba replied, “I bow humbly. May I find favor with my lord the king.”",
       "exegetical_note": "David rashly reverses his own covenant grant of 9:7–10 without hearing the accused, handing Mephibosheth’s entire estate to Ziba on the spot (a hurried verdict David later partially amends in 19:30). Performative Hishtaphel qatal הִשְׁתַּחֲוֵיתִי (שָׁחָה H7812, ‘I bow down / I do obeisance’; Swete LXX [B] Προσκυνήσας) and cohortative/imperfect אֶמְצָא־חֵן (‘may I find favor,’ locked חֵן H2580) reflect obsequious court etiquette. Overrides automated OSHB gloss traps on מְפִי־בֹשֶׁת (‘Baal is; advocate’) and בְּעֵינֶיךָ (‘spring,’ H5869)."
     },
     {
@@ -67,7 +67,7 @@
       "is_poetry": false,
       "analytical": "And King David came as-far-as Bahurim, and behold, from there a man [was] coming-out from [the] clan of [the] house of Saul, and his name [was] Shimei son of Gera; [he was] coming-out, continually-coming-out and cursing.",
       "literary": "As King David drew near Bahurim, a man of the clan of Saul’s house stepped out—Shimei son of Gera by name—and he kept hurling curses relentlessly as he came.",
-      "dynamic": "As King David approached Bahurim, a man from the clan of Saul’s family came out to meet him. His name was Shimei son of Gera, and he came out shouting curses the whole way.",
+      "dynamic": "As King David approached Bahurim, a man from Saul’s clan stepped out. His name was Shimei son of Gera, and he shouted curses as he came.",
       "exegetical_note": "Bahurim (בַּחוּרִים H980, overriding OSHB etymological gloss ‘young men’s village’; Swete LXX [B] Βουρείμ) lay in Benjaminite territory just northeast of Jerusalem on the descent toward the Jordan (cf. 3:16; 17:18). The emphatic Hebrew construction יֹצֵא יָצוֹא וּמְקַלֵּל (Qal participle + Qal infinitive absolute of יָצָא H3318 + Piel participle of קָלַל H7043, ‘coming out continually and cursing’) vividly conveys Shimei’s relentless verbal barrage. Strictly overrides OSHB gloss traps on בֵּית (‘between’), שָׁאוּל (‘asked’), and שִׁמְעִי (‘Shimeah (from the margin)’)."
     },
     {
@@ -76,7 +76,7 @@
       "is_poetry": false,
       "analytical": "And he pelted with stones at David and at all [the] servants of King David, though all the people and all the mighty-men [were] on his right and on his left.",
       "literary": "He pelted David and all the king’s servants with stones, though all the troops and all the mighty warriors flanked him on his right and on his left.",
-      "dynamic": "He hurled stones at David and all King David’s officials, even though the entire army and all the elite warriors marched on David’s right and left.",
+      "dynamic": "He hurled stones at David and all his officials, though the army and mighty warriors flanked David on both sides.",
       "exegetical_note": "Piel wayyiqtol וַיְסַקֵּל בָּאֲבָנִים (סָקַל H5619, ‘pelted with stones’) emphasizes Shimei’s reckless audacity: David is flanked tightly on both sides by his loyal troops (הָעָם, overriding OSHB gloss ‘kinsman’) and elite bodyguard (הַגִּבֹּרִים, locked גִּבּוֹר H1368 ‘mighty warriors’). Swete LXX (B) clarifies the possessive suffix at the end with τοῦ βασιλέως (‘on the left of the king’). 4QSamᵃ (4Q51) is extant in vv. 6–8."
     },
     {
@@ -85,8 +85,8 @@
       "is_poetry": false,
       "analytical": "And thus Shimei said in his cursing: “Go-out, go-out, man of bloods [bloodshed] and man of worthlessness [scoundrel]!",
       "literary": "And these were the curses Shimei shouted: “Out! Out with you, man of bloodshed, worthless scoundrel!",
-      "dynamic": "As Shimei hurled his curses, he screamed, “Get out! Out of here, you man of bloodguilt, you worthless scoundrel!",
-      "exegetical_note": "Shimei’s invective spans vv. 7–8 (opening double quote continues cleanly into v. 8). Doubled Qal imperative צֵא צֵא (‘Get out! Get out!’) drives David from the land like an exile or criminal. Plural construct אִישׁ הַדָּמִים (‘man of bloods [bloodguilt/bloodshed],’ H1818) pairs with locked historical glossary lemma בְּלִיַּעַל (H1100, אִישׁ הַבְּלִיָּעַל: OAV ‘man of worthlessness [scoundrel],’ OLV/ODV ‘worthless man’; Swete LXX [B] ἀνὴρ ὁ παράνομος ‘lawless man’). Overrides OSHB gloss on שִׁמְעִי. 4QSamᵃ (4Q51) is extant in vv. 6–8."
+      "dynamic": "Shimei shouted, “Get out! Get out, you man of bloodshed, you worthless scoundrel!",
+      "exegetical_note": "Shimei’s invective spans vv. 7–8 (opening double quote continues cleanly into v. 8). Doubled Qal imperative צֵא צֵא (‘Get out! Get out!’) drives David from the land like an exile or criminal. Plural construct אִישׁ הַדָּמִים (‘man of bloods [bloodguilt/bloodshed],’ H1818) pairs with locked historical glossary lemma בְּלִיַּעַל (H1100, אִישׁ הַבְּלִיָּעַל: OAV ‘man of worthlessness [scoundrel],’ OLV/ODV ‘worthless scoundrel’; Swete LXX [B] ἀνὴρ ὁ παράνομος ‘lawless man’). Overrides OSHB gloss on שִׁמְעִי. 4QSamᵃ (4Q51) is extant in vv. 6–8."
     },
     {
       "verse": 8,
@@ -94,7 +94,7 @@
       "is_poetry": false,
       "analytical": "YHWH has brought-back upon you all [the] bloods [bloodshed] of [the] house of Saul, in whose place you have reigned; and YHWH has given the kingship into [the] hand of Absalom your son. And behold you [are] in your evil [calamity], because a man of bloods [bloodshed] [are] you!”",
       "literary": "Yahweh has turned back upon you all the bloodshed of Saul’s house, in whose place you have reigned, and Yahweh has surrendered the kingship into the hand of your son Absalom. Here you stand trapped in your own ruin, because you are a man of blood!”",
-      "dynamic": "Yahweh has paid you back for all the bloodshed against the house of Saul, whose throne you took! Yahweh has handed the kingship over to your son Absalom. Look at you now, trapped in your own disaster, because you are a man of bloodshed!”",
+      "dynamic": "Yahweh has repaid you for all the bloodshed of Saul’s house, whose throne you took! Yahweh has handed the kingship to your son Absalom. Look at you now, caught in your own ruin, because you are a man of blood!”",
       "exegetical_note": "MASORETIC KETIV/QERE (pair 2 of 7 in ch. 16): Ketiv תחתו (singular preposition suffix) vs Qere תַּחְתָּיו (‘in his place / instead of him,’ H8478, plural-form suffix regular with תַּחַת; Swete LXX [B] ἀντ᾽ αὐτοῦ). Primary tiers follow Qere. DIVINE NAME LOCK: 2× H3068 (יְהוָה → YHWH in OAV, Yahweh in OLV/ODV). Shimei’s accusation that David bore bloodguilt for Saul’s house (presumably blaming him for Abner, Ish-bosheth, or the Gibeonite executions of 21:1–9 if chronologically earlier) is ironically misplaced regarding Saul’s family—yet hits painfully close to David’s true bloodguilt over Uriah (12:9–11)! Overrides OSHB glosses on עָלֶיךָ (‘forasmuch as’), בֵית (‘between’), שָׁאוּל (‘asked’), and אַבְשָׁלוֹם (‘my father is peace’). 4QSamᵃ (4Q51) is extant in vv. 6–8."
     },
     {
@@ -103,7 +103,7 @@
       "is_poetry": false,
       "analytical": "Then Abishai son of Zeruiah said to the king, “Why should this dead dog curse my lord the king? Let me cross-over, please, and let me take-off his head!”",
       "literary": "Abishai son of Zeruiah spoke to the king: “Why should this dead dog curse my lord the king? Give me leave to cross over and strike off his head.”",
-      "dynamic": "Then Abishai son of Zeruiah spoke up to the king, “Why should this dead dog be allowed to curse my lord the king? Let me go over there and take off his head!”",
+      "dynamic": "Abishai son of Zeruiah spoke up: “Why let this dead dog curse my lord the king? Let me cross over and cut off his head!”",
       "exegetical_note": "Abishai’s fierce epithet הַכֶּלֶב הַמֵּת הַזֶּה (‘this dead dog,’ cf. 1 Sam 24:15; 2 Sam 9:8) and double cohortative אֶעְבְּרָה־נָּא וְאָסִירָה אֶת־רֹאשׁוֹ (‘Let me cross over, please, and remove his head,’ H5674 + H5493) typify the ruthless loyalty of the sons of Zeruiah (cf. 1 Sam 26:8; 2 Sam 3:39; 19:22). Under Exod 22:27 [Eng 22:28], cursing a ruler of Israel was explicitly forbidden. Strictly overrides OSHB gloss traps on אֲבִישַׁי (‘my father is Jesse’) and רֹאשׁוֹ (‘Rôsh’)."
     },
     {
@@ -112,7 +112,7 @@
       "is_poetry": false,
       "analytical": "And the king said, “What [is there] to me and to you [pl.], sons of Zeruiah? So let him curse, because YHWH has said to him, ‘Curse David!’ And who will say, ‘Why have you done thus?’”",
       "literary": "But the king answered, “What bond is there between me and you, sons of Zeruiah? So let him curse, for Yahweh has said to him, ‘Curse David.’ Who then may question, ‘Why have you done this?’”",
-      "dynamic": "But the king replied, “What do we have in common, you sons of Zeruiah? Let him curse, because Yahweh has told him, ‘Curse David.’ Who has the right to ask, ‘Why have you done this?’”",
+      "dynamic": "The king replied, “What do we have in common, sons of Zeruiah? Let him curse. Yahweh told him, ‘Curse David.’ Who can ask, ‘Why have you done this?’”",
       "exegetical_note": "WLC paragraph start (second of 5 in ch. 16: vv. 1, 10, 11, 14, 20). DOUBLE MASORETIC KETIV/QERE (pairs 3–4 of 7 in ch. 16): (1) Ketiv כי (‘if / that’) vs Qere כֹּה (‘so / thus,’ H3541); (2) Ketiv וכי (‘and if / and because’) vs Qere כִּי (‘because / for,’ H3588). Reading Ketiv yields a conditional sentence (‘If he curses, and if Yahweh has said to him, “Curse David,” then who will say…?’); primary tiers strictly follow Masoretic Qere (‘So let him curse, because Yahweh has said to him…’), which aligns with Swete LXX (B) καὶ ἄφετε αὐτὸν καὶ οὕτως καταράσθω, ὅτι Κύριος εἶπεν αὐτῷ (note LXX adds ‘and leave him alone,’ harmonizing with v. 11). DIVINE NAME LOCK: 1× H3068 (YHWH / Yahweh). Idiom מַה־לִּי וְלָכֶם (‘What is there between me and you?’) sharply distances David from the violent instincts of Joab and Abishai. Overrides OSHB gloss ‘forasmuch as’ on כֵּן (H3651). 4QSamᵃ (4Q51) is extant in vv. 10–13."
     },
     {
@@ -121,7 +121,7 @@
       "is_poetry": false,
       "analytical": "And David said to Abishai and to all his servants, “Behold, my son who came-out from my own-inward-parts [loins] [is] seeking my life [soul]; and how-much-more now this Benjaminite! Leave [pl.] him alone and let him curse, for YHWH has said [so] to him.",
       "literary": "Then David said to Abishai and to all his servants, “Even my own son, sprung from my own body, seeks my life; how much more now this Benjaminite! Leave him be and let him curse, for Yahweh has told him to.",
-      "dynamic": "David then said to Abishai and all his officials, “Look, my own son, born of my own body, is trying to take my life—how much more this Benjaminite! Leave him alone and let him curse, for Yahweh has told him to.",
+      "dynamic": "David told Abishai and all his officials, “Look, my own son seeks my life. How much more this Benjaminite! Leave him alone and let him curse, for Yahweh told him to.",
       "exegetical_note": "WLC paragraph start (third of 5 in ch. 16: vv. 1, 10, 11, 14, 20). David’s speech spans vv. 11–12. DIVINE NAME LOCK: 1× H3068 (YHWH / Yahweh). Idiom יָצָא מִמֵּעַי (‘came out from my inward parts/body,’ מֵעִים H4578; cf. Gen 15:4) underscores the visceral agony of Absalom’s treason; locked נֶפֶשׁ (H5315) denotes ‘life.’ Note particle וְאַף כִּי (‘and how much more,’ H637, genuine emphatic particle here, unlike the construct noun אַף [‘anger’] erroneously tagged as an affirmation particle in 6:7; 12:5; 24:1). Overrides OSHB gloss on אֲבִישַׁי. 4QSamᵃ (4Q51) is extant in vv. 10–13."
     },
     {
@@ -130,7 +130,7 @@
       "is_poetry": false,
       "analytical": "Perhaps YHWH will look upon my eye [affliction], and YHWH will return to me good instead of his curse this day.”",
       "literary": "Perhaps Yahweh will regard my affliction, and Yahweh will restore good to me in return for the curses he utters this day.”",
-      "dynamic": "Perhaps Yahweh will see my distress, and Yahweh will repay me with good in place of the curses spoken against me today.”",
+      "dynamic": "Maybe Yahweh will see my distress, and Yahweh will repay me with good for the curses spoken today.”",
       "exegetical_note": "MASORETIC KETIV/QERE (pair 5 of 7 in ch. 16): Celebrated crux! Ketiv בעוני (vocalizable as בַּעֲוֹנִי ‘at my iniquity/guilt,’ H5771, or defective for בְּעָנְיִי ‘at my affliction,’ H6040) vs Qere בְּעֵינִי (‘at my eye,’ H5869—idiomatically ‘my tearful eye / my affliction,’ overriding OSHB gloss trap ‘spring; partridge-spring’). Swete LXX (B) reads ἐν τῇ ταπεινώσει μου (‘in my humiliation/affliction’), supporting the sense of consonantal בעניי (‘my affliction’). Primary tiers follow Qere’s traditional idiomatic sense (with OAV transparently surfacing literal ‘my eye [affliction]’). DIVINE NAME LOCK: Strictly 2× H3068 in MT (יִרְאֶה יְהוָה … וְהֵשִׁיב יְהוָה → 2× YHWH in OAV, 2× Yahweh in OLV/ODV; note Swete LXX [B] omits the second Κύριος). 4QSamᵃ (4Q51) is extant in vv. 10–13."
     },
     {
@@ -139,7 +139,7 @@
       "is_poetry": false,
       "analytical": "So David and his men went on the road, while Shimei [was] walking along [the] side [ridge] of the hill opposite him, walking along and cursing, and pelting with stones opposite him and throwing [dusting] with dust.",
       "literary": "So David and his men pressed on down the road, while Shimei kept pace along the hillside ridge opposite him, cursing as he walked, hurling stones across at him, and scattering dust.",
-      "dynamic": "So David and his men continued along the road, while Shimei walked along the hillside parallel to him, shouting curses as he went, hurling stones at him, and throwing dust.",
+      "dynamic": "So David and his men went down the road. Shimei kept pace along the hillside opposite him, cursing, throwing stones, and kicking up dust.",
       "exegetical_note": "Vivid cinematic staging: David marches down the valley road while Shimei keeps pace along the flanking ridge (בְּצֵלַע הָהָר, literally ‘on the rib/side of the mountain,’ H6763) directly opposite him (לְעֻמָּתוֹ 2×, H5980). Note the rare denominative Piel weqatal וְעִפַּר בֶּעָפָר (hapax verb עָפַר H6080 + locked noun עָפָר H6083 ‘dust,’ literally ‘dusted with dust’; Swete LXX [B] τῷ χοὶ πάσσων ‘sprinkling with dust’). Overrides OSHB gloss on שִׁמְעִי. 4QSamᵃ (4Q51) is extant in vv. 10–13."
     },
     {
@@ -148,7 +148,7 @@
       "is_poetry": false,
       "analytical": "And the king and all the people who [were] with him arrived weary, and he refreshed-himself [caught-his-breath] there.",
       "literary": "And the king and all the people who were with him arrived weary, and there he refreshed himself.",
-      "dynamic": "When the king and all the people with him finally reached their destination exhausted, he rested and recovered his strength there.",
+      "dynamic": "The king and everyone with him arrived exhausted, and he refreshed himself there.",
       "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 16: vv. 1, 10, 11, 14, 20). Rare Niphal wayyiqtol וַיִּנָּפֵשׁ (נָפַשׁ H5314, cognate with locked נֶפֶשׁ H5315, ‘he caught his breath / refreshed himself’—used elsewhere in the Hebrew Bible only in Exod 23:12 and 31:17 for Sabbath refreshment!). Note MT’s singular verb וַיִּנָּפֵשׁ (contrast Swete LXX [B] plural ἀνέψυξαν ‘they refreshed themselves’) and unspecified location שָׁם (‘there’—pointing toward the Jordan valley crossing ahead in 17:16, 22; some older commentators conjectured an omitted toponym such as ‘at the Jordan’ or ‘at Ayephim,’ though עֲיֵפִים is plainly the masculine plural adjective ‘weary,’ H5889, matching Swete ἐκλελυμένοι). Overrides OSHB gloss ‘kinsman’ on הָעָם."
     },
     {
@@ -157,7 +157,7 @@
       "is_poetry": false,
       "analytical": "Now Absalom and all the people, [the] men of Israel, had entered Jerusalem, and Ahithophel [was] with him.",
       "literary": "Meanwhile, Absalom came into Jerusalem with all the people—the men of Israel—and Ahithophel was at his side.",
-      "dynamic": "Meanwhile, Absalom and all the Israelite forces entered Jerusalem, with Ahithophel at his side.",
+      "dynamic": "Meanwhile Absalom entered Jerusalem with all the men of Israel, and Ahithophel was with him.",
       "exegetical_note": "Narrative camera cuts back across the Mount of Olives to Jerusalem, where Absalom makes his unopposed triumphal entry flanked by David’s former master strategist Ahithophel. Note Swete LXX (B) omits וְכָל־הָעָם (‘and all the people’), reading simply καὶ πᾶς ἀνὴρ Ἰσραήλ (‘and every man of Israel’). Strictly overrides automated OSHB gloss traps on אַבְשָׁלוֹם (‘my father is peace’), הָעָם (‘kinsman’), and אֲחִיתֹפֶל (‘my brother is folly’)."
     },
     {
@@ -166,7 +166,7 @@
       "is_poetry": false,
       "analytical": "And it came-to-pass, when Hushai the Arkite, [the] friend of David, came to Absalom, that Hushai said to Absalom, “May the king live! May the king live!”",
       "literary": "When Hushai the Arkite, David’s friend, came to Absalom, Hushai said to Absalom, “Long live the king! Long live the king!”",
-      "dynamic": "When Hushai the Arkite, David’s trusted friend, came before Absalom, he greeted him, “Long live the king! Long live the king!”",
+      "dynamic": "When Hushai the Arkite, David’s friend, came to Absalom, he called out, “Long live the king! Long live the king!”",
       "exegetical_note": "Title רֵעֶה דָוִד (‘the friend of David,’ H7463; Swete LXX ἑταῖρος Δαυείδ) denotes an official royal confidant and privy counselor (cf. 15:37; 1 Kgs 4:5). Hushai’s enthusiastic doubled acclamation יְחִי הַמֶּלֶךְ יְחִי הַמֶּלֶךְ (jussive of חָיָה H2421; note Swete LXX [B] compresses to a single Ζήτω ὁ βασιλεύς) begins his masterclass in verbal ambiguity: he never once speaks Absalom’s name, mentally blessing King David while sounding completely loyal to Absalom! Overrides OSHB gloss on אַבְשָׁלוֹם (2×)."
     },
     {
@@ -175,7 +175,7 @@
       "is_poetry": false,
       "analytical": "And Absalom said to Hushai, “Is this your steadfast-love [loyalty] with your friend? Why did you not go with your friend?”",
       "literary": "Absalom questioned Hushai: “Is this the devotion you owe your friend? Why did you not depart with your friend?”",
-      "dynamic": "Absalom challenged Hushai, “Is this the loyalty you show to your friend? Why did you not leave with your friend?”",
+      "dynamic": "Absalom asked Hushai, “Is this the loyalty you show your friend? Why didn’t you go with him?”",
       "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE: Token חַסְדְּךָ is locked historical glossary lemma חֶסֶד I (H2617, ‘steadfast love / covenant loyalty / devotion,’ matching Swete LXX [B] τὸ ἔλεός σου)—strictly overriding the erroneous automated OSHB gloss ‘shame; reproach’ drawn from rare homograph חֶסֶד II (H2617b, e.g., Lev 20:17; Prov 14:34)! Absalom’s biting double reference to רֵעֶךָ (‘your friend’) probes whether Hushai is a genuine defector or David’s undercover agent. Overrides OSHB gloss on אַבְשָׁלוֹם. 4QSamᵃ (4Q51) is extant in vv. 17–18."
     },
     {
@@ -184,7 +184,7 @@
       "is_poetry": false,
       "analytical": "And Hushai said to Absalom, “No! Rather, whom YHWH has chosen, and this people, and all [the] men of Israel—his I will be, and with him I will remain.",
       "literary": "Hushai answered Absalom, “No! Whomever Yahweh, this people, and all the men of Israel have chosen—to him I shall belong, and with him I shall abide.",
-      "dynamic": "Hushai answered Absalom, “Not at all! The one whom Yahweh, this people, and all the men of Israel have chosen—to him I will belong, and with him I will stay.",
+      "dynamic": "Hushai answered, “No! Whoever Yahweh, this people, and all Israel have chosen, I belong to him, and I will stay with him.",
       "exegetical_note": "MASORETIC KETIV/QERE (pair 6 of 7 in ch. 16): Ketiv לא (‘not,’ H3808) vs Qere לוֹ (‘to him / his,’ preposition לְ + 3ms suffix; confirmed by Swete LXX [B] αὐτῷ ἔσομαι). Primary tiers strictly follow Qere, yet the consonantal Ketiv לא creates a wickedly ironic double reading (‘No—not [his] will I be!’) alongside Hushai’s surface flattery: because Yahweh had actually chosen David (not Absalom!), Hushai’s pledge ‘whom Yahweh has chosen… his I will be’ remains literally true in Hushai’s own heart! DIVINE NAME LOCK: 1× H3068 (YHWH / Yahweh). Hushai’s speech continues into v. 19. Overrides OSHB glosses on אַבְשָׁלוֹם and הָעָם (‘kinsman’). 4QSamᵃ (4Q51) is extant in vv. 17–18."
     },
     {
@@ -193,7 +193,7 @@
       "is_poetry": false,
       "analytical": "And secondly, whom should I serve? Should [it] not [be] before his son? Just-as I served before your father, so I will be before you.”",
       "literary": "And furthermore, whom should I serve? Should it not be his son? Just as I have served in your father’s presence, so I will be in your presence.”",
-      "dynamic": "Besides, whom else should I serve? Should it not be his son? Just as I served your father, so I will serve you.”",
+      "dynamic": "Besides, whom else should I serve? Shouldn’t it be his son? Just as I served your father, I’ll serve you.”",
       "exegetical_note": "Hushai seals his cover with another masterpiece of double-edged phrasing: כַּאֲשֶׁר עָבַדְתִּי לִפְנֵי אָבִיךָ כֵּן אֶהְיֶה לְפָנֶיךָ (‘Just as I served before your father, so I will be before you’)—notice he shifts from the explicit verb עָבַד (‘serve,’ locked H5647) in the first clause to the bare verb הָיָה (‘be’) in the second, leaving unspoken how he intends to serve David’s interests right in Absalom’s presence! Strictly overrides OSHB gloss ‘forasmuch as’ on כֵּן (H3651)."
     },
     {
@@ -202,7 +202,7 @@
       "is_poetry": false,
       "analytical": "Then Absalom said to Ahithophel, “Give [pl.] for yourselves counsel: what shall we do?”",
       "literary": "Then Absalom said to Ahithophel, “Give your counsel. What shall we do?”",
-      "dynamic": "Then Absalom turned to Ahithophel and asked, “Give us your counsel. What should we do next?”",
+      "dynamic": "Then Absalom told Ahithophel, “Give your advice. What should we do?”",
       "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 16: vv. 1, 10, 11, 14, 20). Plural imperative הָבוּ לָכֶם (יָהַב H3051, ‘give among yourselves’; Swete LXX [B] Φέρετε ἑαυτοῖς) shows Absalom addressing Ahithophel as chief spokesman of the rebel council (cf. the similar plural in 11:15). Overrides OSHB glosses on אַבְשָׁלוֹם and אֲחִיתֹפֶל. 4QSamᵃ (4Q51) is extant in vv. 20–22."
     },
     {
@@ -211,7 +211,7 @@
       "is_poetry": false,
       "analytical": "And Ahithophel said to Absalom, “Go-in to [the] concubines of your father whom he left to keep [guard] the house; and all Israel will hear that you have made-yourself-a-stench [odious] with your father, and [the] hands of all who [are] with you [ms.] will be strengthened.”",
       "literary": "Ahithophel advised Absalom, “Lie with your father’s concubines, whom he left behind to guard the palace; then all Israel will hear that you have made yourself a stench to your father, and the hands of all who stand with you will grow strong.”",
-      "dynamic": "Ahithophel advised Absalom, “Sleep with your father’s concubines, whom he left behind to look after the palace. Then all Israel will hear that you have made yourself thoroughly odious to your father, and the resolve of everyone supporting you will be strengthened.”",
+      "dynamic": "Ahithophel told Absalom, “Sleep with your father’s concubines, the ones he left to guard the palace. Then all Israel will hear you’ve made yourself a stench to your father, and your supporters will grow bolder.”",
       "exegetical_note": "CRITICAL GRAMMATICAL CORRECTION: Final token אִתָּךְ (‘with you’) is erroneously parsed as feminine singular in automated morphology because of its pausal vocalization (-āḵ); Ahithophel is addressing Absalom, so it is strictly masculine singular (2ms)! POLITICS & LEXICON: In ancient Near Eastern royal ideology, publicly claiming a predecessor’s harem asserted irreversible sovereignty (cf. 3:7; 12:8; 1 Kgs 2:22). Niphal qatal נִבְאַשְׁתָּ (בָּאַשׁ H887, literally ‘you have made yourself stink / become a stench,’ cf. 10:6; 1 Sam 13:4; Swete LXX [B] flattens to κατῄσχυνας ‘you have shamed’) guarantees no reconciliation between father and son, stiffening the nerve (‘strengthening the hands’) of wavering rebels. Overrides OSHB glosses on אֲחִיתֹפֶל, אַבְשָׁלֹם, and הַבָּיִת (‘between’ → the house/palace, H1004; kept with locked שָׁמַר H8104). 4QSamᵃ (4Q51) is extant in vv. 20–22."
     },
     {
@@ -220,7 +220,7 @@
       "is_poetry": false,
       "analytical": "So they pitched [stretched-out] the tent for Absalom upon the roof, and Absalom went-in to [the] concubines of his father before [the] eyes of all Israel.",
       "literary": "So they raised a tent for Absalom upon the roof, and Absalom lay with his father’s concubines before the eyes of all Israel.",
-      "dynamic": "So they set up a tent for Absalom on the palace roof, and Absalom slept with his father’s concubines in full view of all Israel.",
+      "dynamic": "So they pitched a tent for Absalom on the roof, and he slept with his father’s concubines in full view of all Israel.",
       "exegetical_note": "DEVASTATING PROPHETIC FULFILLMENT: Directly fulfills Nathan’s judgment oracle in 2 Sam 12:11–12 (‘I will take your wives before your eyes and give them to your neighbor, and he will lie with your wives in the sight of this sun… before all Israel’). Poignant spatial irony: Absalom’s brazen act occurs upon the very same palace roof (עַל־הַגָּג) from which David had first gazed upon Bathsheba (11:2), and is directed by Bathsheba’s own grandfather Ahithophel (11:3; 23:34)! Note articular הָאֹהֶל (‘the tent,’ perhaps a ceremonial bridal pavilion; Swete LXX [B] τὴν σκηνήν). Overrides OSHB glosses on אַבְשָׁלוֹם (2×), עַל (‘forasmuch as’), and לְעֵינֵי (‘spring,’ H5869). 4QSamᵃ (4Q51) is extant in vv. 20–22."
     },
     {
@@ -229,7 +229,7 @@
       "is_poetry": false,
       "analytical": "Now [the] counsel of Ahithophel which he counseled in those days [was] as when a man inquires of [the] word of God; so [was] all [the] counsel of Ahithophel, both to David and to Absalom.",
       "literary": "In those days, whatever counsel Ahithophel offered carried the weight of inquiring into the very word of God; so both David and Absalom held all of Ahithophel’s counsel.",
-      "dynamic": "In those days, the advice Ahithophel gave was regarded as if someone were consulting the very word of God. That is how highly both David and Absalom valued every word of Ahithophel’s counsel.",
+      "dynamic": "In those days, Ahithophel’s advice carried the weight of God’s own word. That was how both David and Absalom viewed every word of Ahithophel’s counsel.",
       "exegetical_note": "MASORETIC QERE WELO KETIV (‘read but not written,’ pair 7 of 7 in ch. 16—one of only 2 such instances in all of 2 Samuel, alongside 8:3 פְּרָת!): The consonantal Ketiv contains no word between יִשְׁאַל and בִּדְבַר, while the Masoretic Qere supplies the indefinite subject אִישׁ (‘a man / one,’ H376) to smooth the impersonal verb יִשְׁאַל (‘inquires’; note Swete LXX [B] ὃν τρόπον ἐπερωτήσῃ ἐν λόγῳ τοῦ θεοῦ translates the unexpanded consonantal text without ἀνήρ). Primary tiers follow Qere. KAIGE RECENSION MARKER: Swete LXX (B) translates doubled גַּם … גַּם with its signature doubled kaige rendering καί γε τῷ Δαυεὶδ καί γε τῷ Ἀβεσσαλώμ (and renders בַּיָּמִים הָהֵם ‘in those days’ as ἐν ταῖς ἡμέραις ταῖς πρώταις ‘in the former days’). SOLE OCCURRENCE OF H430 (הָאֱלֹהִים, ‘God,’ overriding OSHB gloss ‘rulers; judges’) in ch. 16; also overrides ‘forasmuch as’ on כֵּן and etymological glosses on אֲחִיתֹפֶל (2×) and אַבְשָׁלֹם. This narrator’s aside heightens dramatic suspense right before Ahithophel’s lethal plan in 17:1–4—making Yahweh’s frustration of it through Hushai (17:14) all the more astonishing."
     }
   ]

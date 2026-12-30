@@ -55,7 +55,7 @@
       "is_poetry": true,
       "analytical": "A Maskil [contemplative-poem] of Asaph.\nGive-ear, O my people, [to] my instruction;\nincline your ear to [the] sayings of my mouth.",
       "literary": "A Maskil of Asaph.\nPay heed, my people, to my instruction;\nbend your ear to the sayings of my mouth.",
-      "dynamic": "A Maskil of Asaph.\nListen closely, my people, to my teaching;\nturn your ears to the words I speak.",
+      "dynamic": "A Maskil of Asaph.\nListen, my people, to my teaching.\nTurn your ears to my words.",
       "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 78:1–72 = EV 78:1–72 1:1, with English versions placing the heading above v. 1; Swete 77:1–72 aligns 1:1 with MT). Second-longest psalm in the Psalter (after Ps 119) and centerpiece of the Elohistic Asaph collection (Ps 73–83: here 8× אֱלֹהִים, 7× אֵל, and 3× עֶלְיוֹן vs. only 2× יְהוָה H3068 in vv. 4, 21 and 1× אֲדֹנָי H136 in v. 65). Superscription מַשְׂכִּיל לְאָסָף (‘A Maskil of Asaph,’ H4905, technical term from שָׂכַל for a skillful/didactic poem; Swete 77:1 Συνέσεως τῷ Ἀσάφ. Προσέχετε λαός μου τὸν νόμον μου, κλίνατε τὸ οὖς ὑμῶν εἰς τά ῥήματα τοῦ στόματός μου.). Echoes the covenant-instruction summons of Deut 32:1 and Prov 4:1–2: Hiphil paragogic imperative הַאֲזִינָה (אָזַן, H238) pairs with הַטּוּ אָזְנְכֶם (נָטָה + אֹזֶן, H5186 + H241) and תּוֹרָתִי (‘my instruction/teaching,’ H8451) // אִמְרֵי־פִי (‘sayings of my mouth,’ H561 + H6310)."
     },
     {
@@ -64,7 +64,7 @@
       "is_poetry": true,
       "analytical": "I will open in a parable my mouth;\nI will pour-forth riddles from of-old—",
       "literary": "In a parable I will open my mouth;\nI will pour forth riddles from days long past—",
-      "dynamic": "I will voice a parable rich with insight,\nand unfold deep riddles from long ago—",
+      "dynamic": "I will open my mouth in a parable\nand pour out riddles from long ago,",
       "exegetical_note": "MT 78:2 = EV 78:2; Swete 77:2 (ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου, φθέγξομαι προβλήματα ἀπ᾽ ἀρχῆς,). Famous NT citation in Matt 13:35 (SR Greek: Ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου, ἐρεύξομαι κεκρυμμένα ἀπὸ καταβολῆς κόσμου), where Matthew adapts colon 1 with plural παραβολαῖς (matching Swete 77:2) and freely interprets colon 2’s אַבִּיעָה חִידוֹת מִנִּי־קֶדֶם (‘I will pour forth riddles from of old’) as ‘things hidden from the foundation of the world.’ Cohortative Qal אֶפְתְּחָה (פָּתַח, H6605) and Hiphil אַבִּיעָה (נָבַע, ‘bubble up, pour forth speech,’ H5042) introduce a מָשָׁל (‘proverb, didactic parable,’ H4912) and חִידוֹת (‘riddles, enigmatic lessons,’ H2420; cf. Ps 49:5) drawn from Israel’s ancient past (מִנִּי־קֶדֶם, H4480 + H6924 ‘antiquity, days of old,’ not geographical ‘eastward’)."
     },
     {
@@ -72,8 +72,8 @@
       "pericope_id": "PSA-78-P1",
       "is_poetry": true,
       "analytical": "things which we have heard and have known them,\nand our fathers have recounted to us.",
-      "literary": "things that we have heard and come to know,\nthat our ancestors have recounted to us.",
-      "dynamic": "truths we have heard and know well,\nstories our ancestors passed down to us.",
+      "literary": "things that we have heard and come to know,\nthat our fathers have recounted to us.",
+      "dynamic": "things we heard and know,\nwhat our fathers told us.",
       "exegetical_note": "MT 78:3 = EV 78:3; Swete 77:3 (ὅσα ἠκούσαμεν καὶ ἔγνωμεν αὐτά, καὶ οἱ πατέρες ἡμῶν διηγήσαντο ἡμῖν·). Relative אֲשֶׁר (H834) links back to v. 2’s riddles from of old, resumed by 3mp object suffix on wayyiqtol וַנֵּדָעֵם (יָדַע, H3045). Piel סִפְּרוּ (סָפַר, ‘recount, narrate,’ H5608) inaugurates the psalm’s Leitwort of intergenerational covenant storytelling (vv. 3, 4, 6; cf. Exod 10:2; Deut 6:7, 20–25; Ps 44:2)."
     },
     {
@@ -82,7 +82,7 @@
       "is_poetry": true,
       "analytical": "We will not hide [them] from their sons,\nto a generation coming-after recounting [the] praises of YHWH,\nand his might and his wondrous-deeds which he has done.",
       "literary": "We will not withhold them from their children,\nbut recount to the generation yet to come Yahweh’s praises—\nhis strength and the marvels he has worked.",
-      "dynamic": "We will never keep these truths from their children;\nwe will tell the rising generation of Yahweh’s renown,\nhis mighty strength, and the astonishing acts he has done.",
+      "dynamic": "We will not hide them from their children.\nWe will tell the coming generation Yahweh’s praises,\nhis strength and the wonders he has done.",
       "exegetical_note": "MT 78:4 = EV 78:4; Swete 77:4 (οὐκ ἐκρύβη ἀπὸ τῶν τέκνων αὐτῶν εἰς γενεὰν ἑτέραν, ἀπαγγέλλοντες τὰς αἰνέσεις Κυρίου καὶ τὰς δυναστίας αὐτοῦ, καὶ τὰ θαυμάσια αὐτοῦ ἃ ἐποίησεν.). First of only two occurrences of the Tetragrammaton יְהוָה (H3068) in Ps 78 (alongside v. 21; with Masoretic paseq after נְכַחֵד in WLC). Piel נְכַחֵד (כָּחַד, ‘hide, conceal,’ H3582; Swete passive οὐκ ἐκρύβη ‘they were not hidden’ reads Niphal נִכְחַד) pledges faithful transmission to a דּוֹר אַחֲרוֹן (‘coming/later generation,’ H1755 + H314) via Piel participle מְסַפְּרִים (סָפַר, H5608). Pairs תְּהִלּוֹת יְהוָה (‘praiseworthy deeds of Yahweh,’ H8416), עֱזוּזוֹ (‘his might,’ H5807), and Niphal participle נִפְלְאוֹתָיו (‘his wondrous acts,’ פָּלָא H6381)."
     },
     {
@@ -90,8 +90,8 @@
       "pericope_id": "PSA-78-P1",
       "is_poetry": true,
       "analytical": "And he established a testimony in Jacob,\nand instruction [law] he set in Israel,\nwhich he commanded our fathers\nto make-known to their sons,",
-      "literary": "He set a testimony firmly in Jacob\nand put a law in place for Israel,\ncharging our ancestors\nto make them known to their children,",
-      "dynamic": "He put his covenant testimony in place for Jacob\nand gave his law to Israel,\ndirecting our ancestors\nto pass it on to their children,",
+      "literary": "He set a testimony firmly in Jacob\nand put a law in place for Israel,\ncharging our fathers\nto make them known to their children,",
+      "dynamic": "He set a testimony in Jacob\nand gave a law to Israel,\ncharging our fathers\nto teach them to their children,",
       "exegetical_note": "MT 78:5 = EV 78:5; Swete 77:5 (καὶ ἀνέστησεν μαρτύριον ἐν Ἰακώβ, καὶ νόμον ἔθετο ἐν Ἰσραήλ, ὃν ἐνετείλατο τοῖς πατράσιν ἡμῶν γνωρίσαι αὐτὸν τοῖς υἱοῖς αὐτῶν,). Hiphil wayyiqtol וַיָּקֶם (קוּם, ‘raise up, establish,’ H6965—note erroneous automated gloss; with Masoretic paseq after עֵדוּת in WLC) pairs עֵדוּת (‘testimony, covenant stipulation,’ H5715) in Jacob with תּוֹרָה (‘instruction, law,’ H8451) in Israel. Hiphil infinitive construct לְהוֹדִיעָם (יָדַע, ‘make them known,’ H3045, suffix referring collectively to the testimony and law; Swete singular αὐτόν) echoes Deut 4:9 and 6:7."
     },
     {
@@ -100,7 +100,7 @@
       "is_poetry": true,
       "analytical": "in-order-that a generation coming-after might know—\nsons [who] shall be born—\n[that] they might arise and recount [them] to their sons,",
       "literary": "so that the generation to follow might know them—\nchildren still waiting to be born—\nand rise up to recount them to their own children,",
-      "dynamic": "so that the next generation would know them—\neven children not yet born—\nand they in turn would grow up and tell their own children.",
+      "dynamic": "so the next generation would know,\nchildren yet unborn,\nand rise to tell their own children.",
       "exegetical_note": "MT 78:6 = EV 78:6; Swete 77:6 (ὅπως ἂν γνῷ γενεὰ ἑτέρα, υἱοὶ οἱ τεχθησόμενοι, καὶ ἀναστήσονται καὶ ἀπαγγελοῦσιν αὐτὰ τοῖς υἱοῖς αὐτῶν·). Purpose clause לְמַעַן (H4616) with plural verb יֵדְעוּ agreeing ad sensum with collective singular דּוֹר אַחֲרוֹן (‘coming generation,’ H1755 + H314; with Masoretic paseq after יֵדְעוּ in WLC). Niphal yiqtol יִוָּלֵדוּ (יָלַד, ‘be born,’ H3205) functions as an asyndetic relative modifying בָּנִים (‘children yet to be born,’ cf. Ps 22:32), launching an unbroken four-generation chain of remembrance."
     },
     {
@@ -109,7 +109,7 @@
       "is_poetry": true,
       "analytical": "and [that] they might set in God their confidence,\nand not forget [the] deeds of God,\nand his commandments they might keep,",
       "literary": "so that they would set their confidence in God,\nand never forget the deeds of God,\nbut faithfully keep his commandments,",
-      "dynamic": "Then they would place their trust in God,\nnever forgetting the great deeds of God,\nand carefully obeying his commands.",
+      "dynamic": "Then they would trust in God,\nnever forget his deeds,\nand keep his commands.",
       "exegetical_note": "MT 78:7 = EV 78:7; Swete 77:7 (ἵνα θῶνται ἐπὶ τὸν θεὸν τὴν ἐλπίδα αὐτῶν, καὶ μὴ ἐπιλάθωνται τῶν ἔργων τοῦ θεοῦ, καὶ τὰς ἐντολὰς αὐτοῦ ἐκζητήσουσιν·). Threefold covenant goal of historical memory: (1) placing כִּסְלָם (‘their confidence/hope,’ כֶּסֶל H3689, BDB sense 3 ‘confidence’ as in Job 8:14; 31:24; Prov 3:26, not homographic ‘folly’ or ‘loins’) in אֱלֹהִים (H430); (2) not forgetting מַעַלְלֵי־אֵל (‘the mighty deeds of God,’ H4611 + H410); and (3) guarding מִצְוֺתָיו (‘his commandments,’ H4687; Qal נָצַר ‘watch over, keep,’ H5341)."
     },
     {
@@ -117,8 +117,8 @@
       "pericope_id": "PSA-78-P1",
       "is_poetry": true,
       "analytical": "and not become like their fathers,\na generation stubborn and rebellious,\na generation [that] did not make-firm its heart,\nand was not faithful with God [in] its spirit.",
-      "literary": "and not grow like their ancestors,\nan obstinate and rebellious generation,\na generation with a wavering heart,\nwhose spirit kept no faith with God.",
-      "dynamic": "They would not become like their ancestors—\na stubborn, defiant generation,\na people whose hearts were never steadfast\nand whose spirits were unfaithful to God.",
+      "literary": "and not grow like their fathers,\nan obstinate and rebellious generation,\na generation with a wavering heart,\nwhose spirit kept no faith with God.",
+      "dynamic": "They would not be like their fathers,\na stubborn, rebellious generation,\nwhose heart was unsteady,\nwhose spirit was unfaithful to God.",
       "exegetical_note": "MT 78:8 = EV 78:8; Swete 77:8 (ἵνα μὴ γένωνται ὡς οἱ πατέρες αὐτῶν γενεὰ σκολιὰ καὶ παραπικραίνουσα, γενεὰ ἥτις οὐ κατηύθυνεν ἐν τῇ καρδίᾳ αὐτῆς, καὶ οὐκ ἐπιστώθη μετὰ τοῦ θεοῦ τὸ πνεῦμα αὐτῆς.). Paired participles סוֹרֵר וּמֹרֶה (‘stubborn and rebellious,’ H5637 + H4784; with Masoretic paseq after יִהְיוּ in WLC) directly echo the legal formula for the incorrigible son in Deut 21:18, 20. Hiphil הֵכִין (כּוּן, ‘establish, make steadfast,’ H3559) with לִבּוֹ (‘its heart’) and Niphal נֶאֶמְנָה (אָמַן, ‘be faithful/steadfast,’ H539) with רוּחוֹ (‘its spirit’) diagnose Israel’s core flaw as inward covenant disloyalty (anticipating v. 37)."
     },
     {
@@ -127,7 +127,7 @@
       "is_poetry": true,
       "analytical": "[The] sons of Ephraim, armed-with [and] shooting [the] bow,\nturned-back in [the] day of battle.",
       "literary": "The Ephraimites, equipped and drawing the bow,\nfell back on the day of battle.",
-      "dynamic": "The warriors of Ephraim, though armed with bows,\nturned back when the battle came.",
+      "dynamic": "Ephraim’s archers, armed for war,\nturned back on the day of battle.",
       "exegetical_note": "MT 78:9 = EV 78:9; Swete 77:9 (υἱοὶ Ἐφράιμ ἐντείνοντες καὶ βάλλοντες τόξον ἐστράφησαν ἐν ἡμέρᾳ πολέμου·). Lexical crux with two construct participles in apposition before קָשֶׁת (‘bow,’ H7198): נוֹשְׁקֵי is BDB נָשַׁק II (‘handle, be equipped with [weapons],’ H5401, cf. 1 Chr 12:2; 2 Chr 17:17, not נָשַׁק I ‘kiss’), and רוֹמֵי is BDB רָמָה I (‘cast, shoot [arrows],’ H7411, cf. Jer 4:29, correcting automated gloss ‘beguile’ from homograph רָמָה II). Ephraim represents the leading northern tribe—foreshadowing both the Shiloh catastrophe (vv. 59–64) and Ephraim’s ultimate rejection in favor of Judah/Zion (vv. 67–68)."
     },
     {
@@ -136,7 +136,7 @@
       "is_poetry": true,
       "analytical": "They did not keep [the] covenant of God,\nand in his instruction [law] they refused to walk.",
       "literary": "They failed to guard the covenant of God,\nand refused to abide by his instruction.",
-      "dynamic": "They abandoned God’s covenant\nand flatly refused to follow his law.",
+      "dynamic": "They broke God’s covenant\nand refused to live by his law.",
       "exegetical_note": "MT 78:10 = EV 78:10; Swete 77:10 (οὐκ ἐφυλάξαντο τὴν διαθήκην τοῦ θεοῦ, καὶ ἐν τῷ νόμῳ αὐτοῦ οὐκ ἤθελον πορεύεσθαι.). Connects v. 9’s military defeat directly to covenant infidelity: Qal שָׁמְרוּ (‘keep, observe,’ H8104) with בְּרִית אֱלֹהִים (‘covenant of God,’ H1285 + H430), paired with Piel מֵאֲנוּ (מָאֵן, ‘refuse,’ H3985) לָלֶכֶת (‘to walk,’ H3212) in תּוֹרָתוֹ (‘his instruction/law,’ H8451)."
     },
     {
@@ -145,7 +145,7 @@
       "is_poetry": true,
       "analytical": "And they forgot his deeds,\nand his wondrous-works which he had shown them.",
       "literary": "They forgot the exploits he had done\nand the marvels he had brought before them.",
-      "dynamic": "They forgot all the great deeds he had done\nand the miracles he had shown them.",
+      "dynamic": "They forgot what he had done,\nthe wonders he had shown them.",
       "exegetical_note": "MT 78:11 = EV 78:11; Swete 77:11 (καὶ ἐπελάθοντο τῶν εὐεργεσιῶν αὐτοῦ καὶ τῶν θαυμασίων αὐτοῦ ὧν ἔδειξεν αὐτοῖς,). Direct reversal of v. 7’s charge not to forget: wayyiqtol וַיִּשְׁכְּחוּ (שָׁכַח, H7911) takes עֲלִילוֹתָיו (‘his deeds/exploits,’ H5949, positive sense here, cf. Ps 9:12; 77:13; Swete εὐεργεσιῶν ‘benefactions’) and נִפְלְאוֹתָיו (‘his wondrous works,’ H6381) which he caused them to see (Hiphil הֶרְאָם, רָאָה H7200)."
     },
     {
@@ -153,8 +153,8 @@
       "pericope_id": "PSA-78-P2",
       "is_poetry": true,
       "analytical": "In-sight-of their fathers he did a wonder,\nin [the] land of Egypt, [the] plain [field] of Zoan.",
-      "literary": "Before their ancestors’ eyes he worked a marvel\nin the land of Egypt, across the plains of Zoan.",
-      "dynamic": "Right before their ancestors’ eyes he performed miracles\nin the land of Egypt, on the plains of Zoan.",
+      "literary": "Before their fathers’ eyes he worked a marvel\nin the land of Egypt, across the plains of Zoan.",
+      "dynamic": "Before their fathers he worked wonders\nin Egypt, on the plains of Zoan.",
       "exegetical_note": "MT 78:12 = EV 78:12; Swete 77:12 (ἐναντίον τῶν πατέρων αὐτῶν ἃ ἐποίησεν θαυμάσια, ἐν γῇ Αἰγύπτῳ ἐν πεδίῳ Τάνεως.). Collective singular פֶלֶא (‘wonder, marvel,’ H6382) performed נֶגֶד אֲבוֹתָם (‘in the sight of their fathers,’ H5048 + H1). שְׂדֵה־צֹעַן (‘field/plains of Zoan,’ H7704 + H6814, Greek Tanis, modern San el-Hagar in the eastern Nile Delta; recurring in v. 43) locates the Exodus plagues in the Ramesside Delta capital region (cf. Num 13:22; Isa 19:11, 13)."
     },
     {
@@ -163,7 +163,7 @@
       "is_poetry": true,
       "analytical": "He cleft [the] sea and caused-them-to-pass-through,\nand he made-stand waters like a heap [mound].",
       "literary": "He cleft the sea and brought them across,\nsetting the waters upright like a mound.",
-      "dynamic": "He split the sea and brought them safely through,\nholding the waters upright like a towering wall.",
+      "dynamic": "He split the sea and led them through,\npiling the waters like a wall.",
       "exegetical_note": "MT 78:13 = EV 78:13; Swete 77:13 (διέρρηξεν θάλασσαν καὶ διήγαγεν αὐτούς, ἔστησεν ὕδατα ὡσεὶ ἀσκόν·). Directly echoes the Song of the Sea (Exod 15:8 נִצְּבוּ כְמוֹ־נֵד נֹזְלִים) and Exod 14:16, 21 (בָּקַע ‘cleave, split,’ H1234). Hiphil וַיַּצֶּב (נָצַב, ‘make stand upright,’ H5324) holds the waters כְּמוֹ־נֵד (‘like a heap/mound/dike,’ H5067; note Swete ὡσεὶ ἀσκόν ‘like a wineskin’ misreads נֵד as נֹאד ‘skin-bottle,’ just as in Ps 33:7!)."
     },
     {
@@ -172,7 +172,7 @@
       "is_poetry": true,
       "analytical": "And he guided them by the cloud by-day,\nand all the night by [the] light of fire.",
       "literary": "By day he guided them by the cloud,\nand through the whole night by the radiance of fire.",
-      "dynamic": "He led them with a cloud by day\nand all through the night with a glowing fire.",
+      "dynamic": "By day he led them with a cloud,\nand all night by the light of fire.",
       "exegetical_note": "MT 78:14 = EV 78:14; Swete 77:14 (καὶ ὡδήγησεν αὐτοὺς ἐν νεφέλῃ ἡμέρας, καὶ ὅλην τὴν νύκτα ἐν φωτισμῷ πυρός·). Recalls the wilderness pillars of Exod 13:21–22 (cf. Ps 105:39): Hiphil וַיַּנְחֵם (נָחָה, ‘guide, lead,’ H5148, echoed at the psalm’s conclusion in vv. 53, 72) pairs articular בֶּעָנָן יוֹמָם (‘in/by the cloud by day,’ H6051 + H3119) with כָּל־הַלַּיְלָה בְּאוֹר אֵשׁ (‘all the night by light of fire,’ H216 + H784)."
     },
     {
@@ -181,7 +181,7 @@
       "is_poetry": true,
       "analytical": "He split rocks in the wilderness,\nand gave-[them]-to-drink abundantly as [from the] deeps.",
       "literary": "He split open rocks in the desert wilds\nand poured out drink for them, abundant as the deep.",
-      "dynamic": "He split open rocks in the desert\nand gave them abundant water, as from the ocean depths.",
+      "dynamic": "He split rocks in the desert\nand gave drink rich as the deep.",
       "exegetical_note": "MT 78:15 = EV 78:15; Swete 77:15 (διέρρηξεν πέτραν ἐν ἐρήμῳ, καὶ ἐπότισεν αὐτοὺς ὡς ἐν ἀβύσσῳ πολλῇ·). Intensive Piel יְבַקַּע (בָּקַע, H1234, echoing Qal בָּקַע of the sea in v. 13) takes plural צֻרִים (‘rocks,’ H6697—encompassing both Horeb in Exod 17:6 and Kadesh in Num 20:8–11; Swete singular πέτραν). In כִּתְהֹמוֹת רַבָּה (H8415 + H7227), feminine singular רַבָּה functions either adverbially (‘abundantly,’ cf. Ps 62:3; 120:6) or as modifier of collective תְּהֹמוֹת (‘the great deep,’ recalling cosmic תְּהוֹם רַבָּה in Gen 7:11; Amos 7:4)."
     },
     {
@@ -190,7 +190,7 @@
       "is_poetry": true,
       "analytical": "And he brought-forth streams from a crag,\nand made-descend like the rivers waters.",
       "literary": "He drew flowing streams out of the cliff\nand sent waters plunging down like rivers.",
-      "dynamic": "He made streams gush out of solid rock\nand sent water pouring down like rivers.",
+      "dynamic": "He drew streams from the cliff\nand sent water pouring like rivers.",
       "exegetical_note": "MT 78:16 = EV 78:16; Swete 77:16 (καὶ ἐξήγαγεν ὕδωρ ἐκ πέτρας, καὶ κατήγαγεν ὡς ποταμοὺς ὕδατα.). Parallel to v. 15, shifting from צֻרִים (H6697) to סֶלַע (‘crag, cliff,’ H5553, matching Num 20:8, 10–11). Substantival Qal participle נוֹזְלִים (נָזַל, ‘flowing streams,’ H5140; echoed in v. 44) parallels כַּנְּהָרוֹת מָיִם (‘waters like rivers,’ H5104 + H4325) under Hiphil wayyiqtols וַיּוֹצִא (יָצָא, H3318) and וַיּוֹרֶד (יָרַד, H3381)."
     },
     {
@@ -199,7 +199,7 @@
       "is_poetry": true,
       "analytical": "Yet they added still to sin against him,\nto rebel-against [the] Most-High in the parched-land.",
       "literary": "Yet they kept on adding sin upon sin against him,\ndefying the Most High in the arid waste.",
-      "dynamic": "Yet they kept on sinning against him,\nrebelling against the Most High in the barren desert.",
+      "dynamic": "Yet they kept sinning against him,\ndefying the Most High in the desert.",
       "exegetical_note": "MT 78:17 = EV 78:17; Swete 77:17 (καὶ προσέθεντο ἔτι τοῦ ἁμαρτάνειν αὐτῷ· παρεπίκραναν τὸν ὕψιστον ἐν ἀνύδρῳ,). Idiomatic Hiphil וַיּוֹסִיפוּ עוֹד (יָסַף, ‘do again, continue further,’ H3254) with Qal infinitive לַחֲטֹא־לוֹ (‘to sin against him,’ H2398) and syncopated Hiphil infinitive לַמְרוֹת (מָרָה, ‘to rebel against / defy,’ H4784; note WLC accent note n=c vs. BHS). עֶלְיוֹן (‘Most High,’ H5945; recurring in vv. 35, 56) stands in stark contrast to Israel’s defiance בַּצִּיָּה (‘in the parched wilderness,’ H6723)."
     },
     {
@@ -208,7 +208,7 @@
       "is_poetry": true,
       "analytical": "And they tested God in their heart,\nby asking food for their appetite [soul].",
       "literary": "They put God to the proof in their hearts,\nasking for food to suit their appetite.",
-      "dynamic": "They willfully tested God in their hearts\nby demanding food to satisfy their cravings.",
+      "dynamic": "They tested God in their hearts,\ndemanding food for their craving.",
       "exegetical_note": "MT 78:18 = EV 78:18; Swete 77:18 (καὶ ἐξεπείρασαν τὸν θεὸν ἐν ταῖς καρδίαις αὐτῶν, τοῦ αἰτῆσαι βρώματα ταῖς ψυχαῖς αὐτῶν.). Piel וַיְנַסּוּ (נָסָה, ‘test, put to the proof,’ H5254; cf. Exod 17:2, 7 Massah; Deut 6:16; repeated in vv. 41, 56). Here נֶפֶשׁ (H5315, לְנַפְשָׁם) carries its concrete physical sense of ‘throat/appetite/craving’ (cf. Prov 23:2; Eccl 6:7; Num 11:4–6), expressing selfish indulgence rather than mere survival need."
     },
     {
@@ -217,7 +217,7 @@
       "is_poetry": true,
       "analytical": "And they spoke against God; they said,\n“Can God arrange a table in the wilderness?",
       "literary": "They spoke against God and declared,\n“Is God able to set a table in the wilderness?",
-      "dynamic": "They spoke bitterly against God and asked,\n“Can God really set a table out here in the wilderness?",
+      "dynamic": "They spoke against God:\n“Can God set a table in the wilderness?",
       "exegetical_note": "MT 78:19 = EV 78:19; Swete 77:19 (καὶ κατελάλησαν τοῦ θεοῦ καὶ εἶπαν Μὴ δυνήσεται ὁ θεὸς ἑτοιμάσαι τράπεζαν ἐν ἐρήμῳ;). Piel דִּבֶּר בְּ (‘speak against,’ H1696, matching Num 21:5, 7) introduces the people’s skeptical taunt spanning vv. 19–20. Interrogative הֲיוּכַל (יָכֹל, ‘is he able?’ H3201) mocks God’s ability לַעֲרֹךְ שֻׁלְחָן (‘to arrange/spread a table,’ H6186 + H7979; cf. Ps 23:5) in the barren desert (בַּמִּדְבָּר, H4057—not automated gloss ‘mouth’)."
     },
     {
@@ -226,7 +226,7 @@
       "is_poetry": true,
       "analytical": "Behold, he struck a rock, and waters gushed-out,\nand torrents overflowed;\ncan he also give bread,\nor [can] he prepare flesh [meat] for his people?”",
       "literary": "Granted, he struck a rock until waters burst forth\nand torrents surged over;\nyet can he also furnish bread,\nor supply meat for his people?”",
-      "dynamic": "Yes, he struck a rock and water gushed out\nin overflowing streams;\nbut can he give bread as well,\nor prepare meat for his people?”",
+      "dynamic": "He struck a rock and water gushed out\nin surging streams.\nCan he give bread too,\nor supply meat for his people?”",
       "exegetical_note": "MT 78:20 = EV 78:20; Swete 77:20 (ἐπεὶ ἐπάταξεν πέτραν, καὶ ἐρρύησαν ὕδατα, καὶ χείμαρροι κατεκλύσθησαν· μὴ καὶ ἄρτον δυνήσεται δοῦναι; ἢ ἑτοιμάσαι τράπεζαν τῷ λαῷ αὐτοῦ;). Concessive הֵן (‘behold / granted that,’ H2005; with Masoretic paseq after צוּר in WLC) admits the rock-water miracle (הִכָּה־צוּר, Exod 17:6; וַיָּזוּבוּ ‘gushed,’ זוּב H2100; וּנְחָלִים יִשְׁטֹפוּ ‘torrents overflowed,’ H5158 + H7857) only to challenge God’s capacity to furnish לֶחֶם (‘bread,’ H3899) and שְׁאֵר (‘meat, flesh,’ H7607; note Swete τράπεζαν ‘table’ harmonizes to v. 19 instead of translating שְׁאֵר)."
     },
     {
@@ -235,7 +235,7 @@
       "is_poetry": true,
       "analytical": "Therefore YHWH heard and grew-furious;\nand a fire was kindled against Jacob,\nand also anger went-up against Israel,",
       "literary": "Therefore Yahweh heard and erupted in fury;\na blaze broke out against Jacob,\nand anger likewise rose against Israel,",
-      "dynamic": "When Yahweh heard this, he burned with fury;\na fire blazed up against Jacob,\nand anger flared up against Israel,",
+      "dynamic": "Yahweh heard and burned with fury.\nFire blazed against Jacob.\nAnger flared against Israel,",
       "exegetical_note": "MT 78:21 = EV 78:21; Swete 77:21 (διὰ τοῦτο ἤκουσεν Κύριος καὶ ἀνεβάλετο, καὶ πῦρ ἀνήφθη ἐν Ἰακώβ, καὶ ὀργὴ ἀνέβη ἐπὶ τὸν Ἰσραήλ·). Second and final occurrence of יְהוָה (H3068) in Ps 78 (with Masoretic paseq after לָכֵן in WLC). Hithpael וַיִּתְעַבָּר (עָבַר, H5674) means ‘be furious, overflow with wrath’ (cognate with עֶבְרָה ‘fury,’ v. 49; recurs in vv. 59, 62; contrast Swete ἀνεβάλετο ‘put off/deferred’). Niphal נִשְּׂקָה (נָשַׂק, ‘be kindled,’ H5400) recalls the consuming fire at Taberah (Num 11:1–3). CRITICAL MORPHOLOGY NOTE: OSHB mis-tags token 9 אַף as particle HTa, but it is unquestionably masculine noun H639 (‘anger, wrath,’ subject of Qal עָלָה ‘mounted up,’ matching Swete ὀργὴ ἀνέβη and parallel v. 31 וְאַף אֱלֹהִים עָלָה)."
     },
     {
@@ -244,7 +244,7 @@
       "is_poetry": true,
       "analytical": "because they did not believe in God,\nand did not trust in his salvation.",
       "literary": "for they placed no faith in God\nand put no trust in his deliverance.",
-      "dynamic": "because they refused to believe in God\nand would not rely on his saving power.",
+      "dynamic": "because they did not trust God\nor rely on his rescue.",
       "exegetical_note": "MT 78:22 = EV 78:22; Swete 77:22 (ὅτι οὐκ ἐπίστευσαν ἐν τῷ θεῷ, οὐδὲ ἤλπισαν ἐπὶ τὸ σωτήριον αὐτοῦ.). Causal כִּי (H3588) pinpoints unbelief as the root of their desert complaint (cf. Num 14:11; Deut 1:32): Hiphil הֶאֱמִינוּ (אָמַן, ‘believe, put faith in,’ H539; cf. Gen 15:6; Exod 14:31) parallels Qal בָטְחוּ (בָּטַח, ‘trust, rely securely,’ H982) in יְשׁוּעָתוֹ (‘his salvation/deliverance,’ H3444)."
     },
     {
@@ -253,7 +253,7 @@
       "is_poetry": true,
       "analytical": "Yet he commanded [the] skies from above,\nand [the] doors of [the] heavens he opened;",
       "literary": "Yet he gave orders to the clouds on high\nand swung wide the doors of heaven;",
-      "dynamic": "Even so, he commanded the skies above\nand flung open the doors of heaven;",
+      "dynamic": "Yet he commanded the clouds above\nand opened heaven’s doors.",
       "exegetical_note": "MT 78:23 = EV 78:23; Swete 77:23 (καὶ ἐνετείλατο νεφέλαις ὑπεράνωθεν, καὶ θύρας οὐρανοῦ ἠνέῳξεν·). Dramatic contrast introduced by adversative waw: despite Israel’s unbelief, God issues a sovereign command (Piel וַיְצַו, H6680) to שְׁחָקִים (‘high clouds, skies,’ H7834) מִמָּעַל (‘from above,’ H4605) and opens דַלְתֵי שָׁמַיִם (‘the double-doors of heaven,’ dual construct דֶּלֶת H1817 + H8064; cf. Gen 7:11; 2 Kgs 7:2; Mal 3:10)."
     },
     {
@@ -262,7 +262,7 @@
       "is_poetry": true,
       "analytical": "and he rained upon them manna to eat,\nand grain of [the] heavens he gave to them.",
       "literary": "showering manna upon them to eat,\nand giving them the grain of the skies.",
-      "dynamic": "he rained down manna for their meals\nand gave them grain straight from heaven.",
+      "dynamic": "He rained manna for them to eat\nand gave them grain from heaven.",
       "exegetical_note": "MT 78:24 = EV 78:24; Swete 77:24 (καὶ ἔβρεξεν αὐτοῖς μάννα φαγεῖν, καὶ ἄρτον οὐρανοῦ ἔδωκεν αὐτοῖς·). Directly echoed in John 6:31 (SR Greek: Ἄρτον ἐκ τοῦ οὐρανοῦ ἔδωκεν αὐτοῖς φαγεῖν), blending Exod 16:4, 15 with Swete 77:24’s rendering of MT דְּגַן־שָׁמַיִם (‘grain of heaven,’ H1715 + H8064) as ἄρτον οὐρανοῦ (‘bread of heaven’). Hiphil וַיַּמְטֵר (מָטַר, ‘rain down,’ H4305, echoing Exod 16:4) showers מָן (‘manna,’ H4478; cf. Exod 16:15, 31) upon the camp (poetic preposition-suffix לָמוֹ ‘to them’)."
     },
     {
@@ -271,7 +271,7 @@
       "is_poetry": true,
       "analytical": "Bread of [the] mighty-ones a man ate;\nprovision he sent to them to satiety.",
       "literary": "Mortals feasted on the bread of mighty ones;\nhe sent them provisions to the full.",
-      "dynamic": "People ate the bread of the mighty;\nhe gave them more than enough food to satisfy them.",
+      "dynamic": "Mortals ate the bread of the mighty.\nHe sent them food to the full.",
       "exegetical_note": "MT 78:25 = EV 78:25; Swete 77:25 (ἄρτον ἀγγέλων ἔφαγεν ἄνθρωπος, ἐπισιτισμὸν ἀπέστειλεν αὐτοῖς εἰς πλησμονήν.). Celebrated lexical phrase לֶחֶם אַבִּירִים (‘bread of the mighty ones,’ H3899 + H47 BDB אַבִּיר ‘mighty, valiant’—denoting either heavenly beings/angels or nobles/princes; Swete 77:25 explicitly interprets ἄρτον ἀγγέλων ‘bread of angels,’ echoed in Wis 16:20!). Primary tiers preserve the concrete Hebrew ‘bread of the mighty’ while recording Swete ‘angels.’ Collective אִישׁ (‘each one / mortals,’ H376) contrasts frail humanity with heavenly fare, supplied as צֵידָה (‘provisions, food for a journey,’ H6720) לָשֹׂבַע (‘to fullness/abundance,’ H7648)."
     },
     {
@@ -280,7 +280,7 @@
       "is_poetry": true,
       "analytical": "He caused-to-break-loose [the] east-wind in the heavens,\nand he drove-on by his strength [the] south-wind.",
       "literary": "He loosed the east wind in the heavens,\nand by his might he drove on the south wind.",
-      "dynamic": "He let loose the east wind across the skies\nand drove the south wind by his mighty power.",
+      "dynamic": "He loosed the east wind across the skies\nand drove the south wind by his might.",
       "exegetical_note": "MT 78:26 = EV 78:26; Swete 77:26 (καὶ ἐπῆρεν νότον ἐξ οὐρανοῦ, καὶ ἐπήγαγεν ἐν τῇ δυναστίᾳ αὐτοῦ λίβα,). Hiphil יַסַּע (נָסַע, ‘pull up tent pegs, set in motion, send forth,’ H5265; cf. Num 11:31) and Piel וַיְנַהֵג (נָהַג, ‘drive, lead,’ H5090—both verbs reappear as pastoral shepherding verbs in v. 52!) marshal קָדִים (‘east wind,’ H6921) and תֵימָן (‘south wind,’ H8486; Swete shifts them to νότον ‘south wind’ and λίβα ‘southwest wind’)."
     },
     {
@@ -289,7 +289,7 @@
       "is_poetry": true,
       "analytical": "And he rained upon them like the dust flesh [meat],\nand like [the] sand of [the] seas winged fowl;",
       "literary": "He showered meat upon them thick as dust,\nwinged fowl as countless as the sand by the sea;",
-      "dynamic": "He rained down meat on them as thick as dust,\nwinged birds as numerous as the sand on the seashore;",
+      "dynamic": "He rained meat thick as dust,\nwinged birds like sand on the shore.",
       "exegetical_note": "MT 78:27 = EV 78:27; Swete 77:27 (καὶ ἔβρεξεν ἐπ᾽ αὐτοὺς ὡσεὶ χοῦν σάρκας, καὶ ὡσεὶ ἄμμον θαλασσῶν πετεινὰ πτερωτά·). Repeats v. 24’s Hiphil וַיַּמְטֵר (‘he rained down,’ H4305) to answer v. 20’s taunt for שְׁאֵר (‘meat, flesh,’ H7607), here clarified as עוֹף כָּנָף (‘winged birds,’ H5775 + H3671—i.e., the quail of Exod 16:13 and Num 11:31–32), hyperbolically likened to עָפָר (‘dust,’ H6083) and חוֹל יַמִּים (‘sand of the seas,’ H2344 + H3220)."
     },
     {
@@ -298,7 +298,7 @@
       "is_poetry": true,
       "analytical": "and he caused-[them]-to-fall in [the] midst of his camp,\nround-about his dwellings.",
       "literary": "bringing them down in the heart of his camp,\nencircling his dwellings.",
-      "dynamic": "he made them fall right inside his camp,\nall around his tents.",
+      "dynamic": "He dropped them inside his camp,\nall around his tents.",
       "exegetical_note": "MT 78:28 = EV 78:28; Swete 77:28 (καὶ ἐπέπεσον εἰς μέσον τῆς παρεμβολῆς αὐτῶν, κύκλῳ τῶν σκηνωμάτων αὐτῶν.). Hiphil וַיַּפֵּל (נָפַל, ‘cause to fall,’ H5307; Swete intransitive ἐπέπεσον ‘they fell’). Crucially, MT employs 3ms suffixes on מַחֲנֵהוּ (‘his camp,’ H4264) and לְמִשְׁכְּנֹתָיו (‘his dwellings,’ H4908)—either singular collective referring to Israel (‘his [Israel’s] camp/tents’) or designating Israel’s camp as God’s own camp where he dwells (contrast Swete plural αὐτῶν ‘their camp... their tents’)."
     },
     {
@@ -307,7 +307,7 @@
       "is_poetry": true,
       "analytical": "And they ate and were sated exceedingly,\nand their craving he brought to them.",
       "literary": "So they ate until sated beyond measure,\nfor he delivered what they longed for.",
-      "dynamic": "They ate until they were completely stuffed,\nfor he gave them everything they craved.",
+      "dynamic": "They ate until full.\nHe gave them what they craved.",
       "exegetical_note": "MT 78:29 = EV 78:29; Swete 77:29 (καὶ ἐφάγοσαν καὶ ἐνεπλήσθησαν σφόδρα, καὶ τὴν ἐπιθυμίαν αὐτῶν ἤνεγκεν αὐτοῖς.). Pairs Qal וַיֹּאכְלוּ (‘ate,’ H398) and וַיִּשְׂבְּעוּ מְאֹד (‘were thoroughly sated,’ H7646 + H3966) with תַאֲוָתָם (‘their craving/desire,’ H8378—directly echoing Kibroth-hattaavah, ‘Graves of Craving,’ in Num 11:34!). Hiphil yiqtol יָבִא (בּוֹא, ‘he brought,’ H935) functions as a poetic preterite."
     },
     {
@@ -316,7 +316,7 @@
       "is_poetry": true,
       "analytical": "They had not turned-away from their craving,\n[while] still their food [was] in their mouth,",
       "literary": "Before they turned away from their craving,\nwhile the food remained still in their mouths,",
-      "dynamic": "Even before their desire had faded,\nwhile the meal was still inside their mouths,",
+      "dynamic": "Before their craving faded,\nwhile food was still in their mouths,",
       "exegetical_note": "MT 78:30 = EV 78:30; Swete 77:30 (οὐκ ἐστερήθησαν ἀπὸ τῆς ἐπιθυμίας αὐτῶν· ἔτι τῆς βρώσεως αὐτῶν οὔσης ἐν τῷ στόματι αὐτῶν,). Syntactically forms a circumstantial protasis leading straight into v. 31’s apodosis (directly echoing Num 11:33 הַבָּשָׂר עוֹדֶנּוּ בֵּין שִׁנֵּיהֶם). Qal זָרוּ (זוּר I, ‘become estranged from, turn away from,’ H2114; cf. Num 11:20 לְזָרָא ‘loathsome’; Swete οὐκ ἐστερήθησαν ‘were not deprived of’) portrays their insatiable appetite cut short mid-bite."
     },
     {
@@ -325,7 +325,7 @@
       "is_poetry": true,
       "analytical": "when [the] anger of God went-up against them,\nand he slew among their stoutest-men,\nand [the] young-men of Israel he brought-down.",
       "literary": "the anger of God mounted against them;\nhe cut down their sturdiest men\nand brought low the select young men of Israel.",
-      "dynamic": "the anger of God flared up against them;\nhe struck dead their strongest men\nand felled the finest youths of Israel.",
+      "dynamic": "God’s anger rose against them.\nHe slew their strongest men\nand felled Israel’s finest youths.",
       "exegetical_note": "MT 78:31 = EV 78:31; Swete 77:31 (καὶ ὀργὴ τοῦ θεοῦ ἀνέβη ἐπ᾽ αὐτοὺς καὶ ἀπέκτεινεν ἐν τοῖς πλείοσιν αὐτῶν, καὶ τοὺς ἐκλεκτοὺς τοῦ Ἰσραὴλ συνεπόδισεν.). Resumes v. 21’s exact idiom אַף אֱלֹהִים עָלָה (‘the anger of God rose up,’ H639 + H430 + H5927; with Masoretic paseq after אֱלֹהִים in WLC), recording the great plague at Kibroth-hattaavah (Num 11:33). מִשְׁמַנֵּיהֶם (plural of מִשְׁמָן, ‘fatness, vigor,’ H4924; cf. Isa 10:16) denotes the healthiest, stoutest men (Swete ἐν τοῖς πλείοσιν ‘among the majority’), paired with בַחוּרֵי יִשְׂרָאֵל (‘choice young men of Israel,’ H970) brought low by Hiphil הִכְרִיעַ (כָּרַע, ‘make bow down/collapse,’ H3766)."
     },
     {
@@ -334,7 +334,7 @@
       "is_poetry": true,
       "analytical": "In all this they sinned still,\nand they did not believe in his wondrous-deeds.",
       "literary": "For all this, they went on sinning,\nand put no belief in his marvels.",
-      "dynamic": "In spite of all this, they kept on sinning;\nthey still refused to believe in his miracles.",
+      "dynamic": "Still they kept on sinning.\nThey would not believe his wonders.",
       "exegetical_note": "MT 78:32 = EV 78:32; Swete 77:32 (ἐν πᾶσιν τούτοις ἥμαρτον ἔτι, καὶ οὐκ ἐπίστευσαν τοῖς θαυμασίοις αὐτοῦ·). Concessive בְּכָל־זֹאת (‘in spite of all this,’ H3605 + H2063; cf. Isa 5:25; 9:11) echoes the Kadesh-barnea rebellion after witnessing God’s signs (Num 14:11, 22). Repeats the twin thematic verbs חָטָא (‘sin,’ H2398, v. 17) and Hiphil לֹא־הֶאֱמִינוּ (‘did not believe,’ H539, v. 22) in נִפְלְאוֹתָיו (‘his wonders,’ H6381, vv. 4, 11)."
     },
     {
@@ -343,7 +343,7 @@
       "is_poetry": true,
       "analytical": "So he ended in vapor their days,\nand their years in sudden-terror.",
       "literary": "So he brought their days to an end in a fading breath,\nand their years in sudden dread.",
-      "dynamic": "So he ended their days like a passing breath,\nand cut short their years in sudden terror.",
+      "dynamic": "So he ended their days in a breath,\ntheir years in sudden dread.",
       "exegetical_note": "MT 78:33 = EV 78:33; Swete 77:33 (καὶ ἐξέλιπον ἐν ματαιότητι αἱ ἡμέραι αὐτῶν, καὶ τὰ ἔτη αὐτῶν μετὰ σπουδῆς.). Summarizes the forty-year wilderness sentence (Num 14:28–35). Piel וַיְכַל (כָּלָה, ‘bring to an end, consume,’ H3615; Swete intransitive ἐξέλιπον ‘failed’) pairs הֶבֶל (‘vapor, fleeting breath, futility,’ H1892) with בֶּהָלָה (‘dismay, sudden terror,’ H928; Swete μετὰ σπουδῆς ‘in haste,’ cf. Lev 26:16; Isa 65:23)—linking the two nouns by crisp consonantal alliteration (bahebel // babbĕhālâ)."
     },
     {
@@ -352,7 +352,7 @@
       "is_poetry": true,
       "analytical": "Whenever he slew them, then they sought him,\nand they turned-back and sought-earnestly [for] God.",
       "literary": "Whenever he struck them down, they sought him;\nturning back, they looked eagerly for God.",
-      "dynamic": "Whenever he took their lives, they would search for him;\nthey would turn around and eagerly look for God.",
+      "dynamic": "Whenever he slew them, they sought him.\nThey turned back and looked for God.",
       "exegetical_note": "MT 78:34 = EV 78:34; Swete 77:34 (ὅταν ἀπέκτεννεν αὐτοὺς ἐζήτουν αὐτόν, καὶ ἐπέστρεφον καὶ ὤρθριζον πρὸς τὸν θεόν·). Iterative conditional אִם (‘whenever,’ H518) with Qal הֲרָגָם (הָרַג, H2026) followed by three iterative weqatal verbs: וּדְרָשׁוּהוּ (דָּרַשׁ, ‘inquire of, seek,’ H1875), וְשָׁבוּ (שׁוּב, ‘turn back, return,’ H7725), and Piel וְשִׁחֲרוּ (שָׁחַר, ‘seek early/diligently,’ H7836; Swete ὤρθριζον ‘rose early [to seek]’)."
     },
     {
@@ -361,7 +361,7 @@
       "is_poetry": true,
       "analytical": "And they remembered that God [was] their Rock,\nand God Most-High [was] their Redeemer.",
       "literary": "They called to mind that God was their Rock,\nand God Most High, their Redeemer.",
-      "dynamic": "They reminded themselves that God was their Rock,\nthat God Most High was the one who redeemed them.",
+      "dynamic": "They remembered God was their Rock,\nGod Most High their Redeemer.",
       "exegetical_note": "MT 78:35 = EV 78:35; Swete 77:35 (καὶ ἐμνήσθησαν ὅτι ὁ θεὸς βοηθὸς αὐτῶν ἐστιν, καὶ ὁ θεὸς ὁ ὕψιστος λυτρωτὴς αὐτῶν ἐστιν.). Pairs two premier covenant metaphors: צוּרָם (‘their Rock,’ H6697; echoing Deut 32:4, 15, 18, 30–31—preserved literally as ‘Rock’ across all three tiers, whereas Swete avoids the rock metaphor with βοηθός ‘helper’) and Qal participle גֹּאֲלָם (גָּאַל, ‘their kinsman-redeemer,’ H1350; Swete λυτρωτής) with אֵל עֶלְיוֹן (‘God Most High,’ H410 + H5945, echoing Gen 14:18–22)."
     },
     {
@@ -370,7 +370,7 @@
       "is_poetry": true,
       "analytical": "Yet they flattered him with their mouth,\nand with their tongue they lied to him.",
       "literary": "Yet with their mouths they beguiled him,\nand with their tongues they dealt him lies.",
-      "dynamic": "Yet their words were nothing but flattery,\nand they lied to him with their tongues.",
+      "dynamic": "Yet they flattered him with their mouths\nand lied to him with their tongues.",
       "exegetical_note": "MT 78:36 = EV 78:36; Swete 77:36 (καὶ ἠγάπησαν αὐτὸν ἐν τῷ στόματι αὐτῶν, καὶ τῇ γλώσσῃ αὐτῶν ἐψεύσαντο αὐτῷ·). Piel וַיְפַתּוּהוּ (פָּתָה, ‘entice, deceive, flatter,’ H6601; Swete ἠγάπησαν ‘loved’ softens the irony or reflects a different reading) exposes the hollowness of v. 34–35’s crisis piety, paired with Piel יְכַזְּבוּ (כָּזַב, ‘lie, speak falsely,’ H3576)."
     },
     {
@@ -379,7 +379,7 @@
       "is_poetry": true,
       "analytical": "And their heart was not steadfast with him,\nand they were not faithful in his covenant.",
       "literary": "Their heart remained unsteady before him;\nthey proved untrue to his covenant.",
-      "dynamic": "Their hearts were not loyal to him,\nand they failed to keep faith with his covenant.",
+      "dynamic": "Their hearts stayed unsteady before him,\nunfaithful to his covenant.",
       "exegetical_note": "MT 78:37 = EV 78:37; Swete 77:37 (ἡ δὲ καρδία αὐτῶν οὐκ εὐθεῖα μετ᾽ αὐτοῦ, οὐδὲ ἐπιστώθησαν ἐν τῇ διαθήκῃ αὐτοῦ.). Directly mirrors v. 8’s diagnostic verdict: Niphal participle נָכוֹן (כּוּן, ‘firm, steadfast,’ H3559) with לִבָּם (‘their heart,’ H3820) and Niphal נֶאֶמְנוּ (אָמַן, ‘prove faithful,’ H539) בִּבְרִיתוֹ (‘in his covenant,’ H1285)."
     },
     {
@@ -388,7 +388,7 @@
       "is_poetry": true,
       "analytical": "Yet he, [being] compassionate,\nwould atone-for iniquity and not destroy;\nand he multiplied to turn-back his anger,\nand would not rouse all his wrath.",
       "literary": "Yet he, ever compassionate,\nwould atone for their guilt and not destroy;\nrepeatedly he turned back his anger,\nand would not awaken all his fury.",
-      "dynamic": "Yet he was deeply compassionate;\nhe pardoned their sin and kept them from ruin.\nOver and over he curbed his anger\nand kept his full wrath from breaking loose.",
+      "dynamic": "Yet he was compassionate.\nHe pardoned guilt and did not destroy.\nOften he curbed his anger\nand held back his full wrath.",
       "exegetical_note": "MT 78:38 = EV 78:38; Swete 77:38 (αὐτὸς δέ ἐστιν οἰκτίρμων καὶ ἱλάσεται ταῖς ἁμαρτίαις αὐτῶν, καὶ οὐ διαφθερεῖ· καὶ πληθυνεῖ τοῦ ἀποστρέψαι τὸν θυμὸν αὐτοῦ, καὶ οὐχὶ ἐκκαύσει πᾶσαν τὴν ὀργὴν αὐτοῦ.). Traditional Masoretic counting (b. Qiddushin 30a; printed Masorah) marks v. 38 as the midpoint verse of the Book of Psalms (though in WLC’s 2,527-verse numbering, v. 36 is verse 1,264 and v. 38 is 1,266, while Ps 78’s 72 verses divide between vv. 36 and 37; Ps.xml carries a paseq after רַחוּם). Emphatic pronoun וְהוּא (‘Yet he’) + divine attribute רַחוּם (‘compassionate,’ H7349, echoing Exod 34:6) governs iterative yiqtols יְכַפֵּר (כָּפַר, ‘cover over, atone for, forgive,’ H3722, echoing Ps 79:9) and לֹא־יַשְׁחִית (שָׁחַת, ‘destroy,’ H7843), plus idiomatic Hiphil הִרְבָּה לְהָשִׁיב (‘repeatedly turned back,’ H7235 + H7725) אַפּוֹ (‘his anger’) and לֹא־יָעִיר (‘would not stir up,’ עוּר H5782) כָּל־חֲמָתוֹ (‘all his fury,’ H2534)."
     },
     {
@@ -397,7 +397,7 @@
       "is_poetry": true,
       "analytical": "And he remembered that flesh [were] they,\na wind going-away and not returning.",
       "literary": "He called to mind that they were only flesh,\na wandering wind that does not turn back.",
-      "dynamic": "He remembered that they were only mortal flesh,\na passing breeze that blows away and never returns.",
+      "dynamic": "He remembered they were only flesh,\na passing wind that never returns.",
       "exegetical_note": "MT 78:39 = EV 78:39; Swete 77:39 (καὶ ἐμνήσθη ὅτι σάρξ εἰσιν, πνεῦμα πορευόμενον καὶ οὐκ ἐπιστρέφον.). In poignant contrast to Israel’s fleeting remembrance (v. 35) and forgetfulness (vv. 11, 42), God remembers (וַיִּזְכֹּר, H2142) human frailty: בָשָׂר (‘flesh,’ H1320; cf. Gen 6:3; Ps 103:14) and רוּחַ הוֹלֵךְ וְלֹא יָשׁוּב (‘a wind/breath that passes and does not return,’ H7307 + H1980 + H7725—here masculine grammatical agreement with רוּחַ, cf. Job 7:7)."
     },
     {
@@ -406,7 +406,7 @@
       "is_poetry": true,
       "analytical": "How often they rebelled-against him in the wilderness,\n[and] grieved him in [the] wasteland!",
       "literary": "How many times they defied him in the wilderness,\nand wounded him in the wasteland!",
-      "dynamic": "How often they rebelled against him in the wilderness\nand caused him grief in the barren wasteland!",
+      "dynamic": "How often they defied him in the desert\nand grieved him in the wasteland!",
       "exegetical_note": "MT 78:40 = EV 78:40; Swete 77:40 (ποσάκις παρεπίκραναν αὐτὸν ἐν τῇ ἐρήμῳ, παρώργισαν αὐτὸν ἐν γῇ ἀνύδρῳ;). Exclamatory כַּמָּה (‘how often!’ H4100) governs iterative Hiphil yiqtols יַמְרוּהוּ (מָרָה, ‘rebel against, defy,’ H4784) and יַעֲצִיבוּהוּ—crucially BDB עָצַב I (‘hurt, pain, grieve,’ H6087; cf. Isa 63:10 ‘grieved his holy Spirit,’ correcting automated OSHB gloss ‘shape; fashion’ from homograph עָצַב II!). יְשִׁימוֹן (‘wasteland, arid desert,’ H3452; cf. Deut 32:10) parallels מִדְבָּר (‘wilderness,’ H4057)."
     },
     {
@@ -415,7 +415,7 @@
       "is_poetry": true,
       "analytical": "And they turned-back and tested God,\nand [the] Holy-One of Israel they pained [provoked].",
       "literary": "Time and again they put God to the proof,\nand pained the Holy One of Israel.",
-      "dynamic": "Time after time they put God to the test\nand grieved the Holy One of Israel.",
+      "dynamic": "Again and again they tested God\nand pained the Holy One of Israel.",
       "exegetical_note": "MT 78:41 = EV 78:41; Swete 77:41 (καὶ ἐπέστρεψαν καὶ ἐπείρασαν τὸν θεόν, καὶ τὸν ἅγιον τοῦ Ἰσραὴλ παρώξυναν.). Auxiliary וַיָּשׁוּבוּ (שׁוּב, H7725) expresses repetition (‘again and again they tested,’ נָסָה H5254). Lexical crux in colon 2: Hiphil הִתְווּ (with WLC note n=1 affirming Codex L) is analyzed by BDB as תָּוָה II (‘pain, wound figuratively,’ H8428, unique here, paralleling יַעֲצִיבוּהוּ in v. 40; Swete παρώξυναν ‘provoked/exasperated’), whereas an older tradition links it to תָּוָה I (‘set a mark/limit,’ i.e., ‘limited the Holy One of Israel’). Title קְדוֹשׁ יִשְׂרָאֵל (‘Holy One of Israel,’ H6918 + H3478) echoes Isaiah and Ps 71:22; 89:19."
     },
     {
@@ -424,7 +424,7 @@
       "is_poetry": true,
       "analytical": "They did not remember his hand,\n[the] day when he ransomed them from [the] adversary,",
       "literary": "They failed to recall his hand,\nthe day he ransomed them from the adversary,",
-      "dynamic": "They did not remember his mighty power\nor the day he rescued them from the oppressor,",
+      "dynamic": "They forgot his power,\nthe day he redeemed them from the foe,",
       "exegetical_note": "MT 78:42 = EV 78:42; Swete 77:42 (οὐκ ἐμνήσθησαν τῆς χειρὸς αὐτοῦ, ἡμέρας ἧς ἐλυτρώσατο αὐτοὺς ἐκ χειρὸς θλίβοντος·). Launches the second great Exodus flashback (vv. 42–55, unpacking v. 12’s Zoan summary): יָדוֹ (‘his hand’ = redeeming power, H3027, cf. Exod 13:3, 9) and Qal פָּדָם (פָּדָה, ‘ransom, redeem,’ H6299; cf. Deut 7:8; 9:26) מִנִּי־צָר (‘from the adversary/foe,’ H6862 צַר III, not automated gloss ‘pebble; flint’ from homograph צַר IV)."
     },
     {
@@ -433,7 +433,7 @@
       "is_poetry": true,
       "analytical": "when he set in Egypt his signs,\nand his portents in [the] plain [field] of Zoan.",
       "literary": "when he performed his signs in Egypt,\nand his marvels in the plains of Zoan.",
-      "dynamic": "when he displayed his signs in Egypt\nand his awesome wonders on the plains of Zoan.",
+      "dynamic": "when he worked his signs in Egypt,\nhis wonders on Zoan’s plains.",
       "exegetical_note": "MT 78:43 = EV 78:43; Swete 77:43 (ὡς ἔθετο ἐν Αἰγύπτῳ τὰ σημεῖα αὐτοῦ, καὶ τὰ τέρατα αὐτοῦ ἐν πεδίῳ Τάνεως·). Standard Deuteronomic/Exodus pair אֹתוֹתָיו וּמוֹפְתָיו (‘his signs and his portents/wonders,’ H226 + H4159; cf. Exod 7:3; Deut 4:34; Ps 105:27) set בִּשְׂדֵה־צֹעַן (‘in the plains of Zoan,’ H7704 + H6814, forming an inclusio with v. 12)."
     },
     {
@@ -442,7 +442,7 @@
       "is_poetry": true,
       "analytical": "And he turned to blood their Nile-canals,\nand their streams they could not drink.",
       "literary": "He turned their Nile canals to blood,\nso they could not drink from their streams.",
-      "dynamic": "He turned their rivers and canals into blood,\nso they could not drink from their streams.",
+      "dynamic": "He turned their canals to blood,\nso they could not drink from their streams.",
       "exegetical_note": "MT 78:44 = EV 78:44; Swete 77:44 (καὶ μετέστρεψεν εἰς αἷμα τοὺς ποταμοὺς αὐτῶν, καὶ τὰ ὀμβρήματα αὐτῶν ὅπως μὴ πίωσιν·). First plague (Exod 7:14–25): plural יְאֹרֵיהֶם (‘their Nile-streams/canals,’ H2975, Egyptian loanword) parallels נֹזְלֵיהֶם (‘their flowing streams,’ H5140, contrasting v. 16’s life-giving desert streams). Poetic negation בַּל (H1077) + paragogic nun yiqtol יִשְׁתָּיוּן (שָׁתָה, H8354) underscores total deprivation."
     },
     {
@@ -451,7 +451,7 @@
       "is_poetry": true,
       "analytical": "He sent among them a swarm-[of-flies], and it devoured them,\nand frogs, and they ruined them.",
       "literary": "He sent swarms of flies among them to devour them,\nand frogs to bring them to ruin.",
-      "dynamic": "He sent swarms of biting flies to devour them,\nand frogs to devastate them.",
+      "dynamic": "He sent flies to devour them\nand frogs to ruin them.",
       "exegetical_note": "MT 78:45 = EV 78:45; Swete 77:45 (ἐξαπέστειλεν εἰς αὐτοὺς κυνόμυιαν καὶ κατέφαγεν αὐτούς, καὶ βάτραχον καὶ διέφθειρεν αὐτούς·). Like Ps 105:28–36, Ps 78’s poetic plague catalog selects and reorders seven plagues without strict Exodus chronology: here the fourth plague עָרֹב (‘swarm of biting flies,’ H6157, Exod 8:17–27; Swete κυνόμυιαν ‘dog-fly’) precedes the second plague, collective feminine singular צְפַרְדֵּעַ (‘frogs,’ H6854, Exod 8:2–10, governing 3fs Hiphil וַתַּשְׁחִיתֵם ‘and destroyed/ruined them,’ H7843)."
     },
     {
@@ -460,7 +460,7 @@
       "is_poetry": true,
       "analytical": "And he gave to the devouring-locust their produce,\nand their toil to the locust.",
       "literary": "He surrendered their produce to the stripping locust,\nand their toil to the locust swarm.",
-      "dynamic": "He handed their harvest over to grasshoppers,\nand the fruit of their hard labor to swarms of locusts.",
+      "dynamic": "He gave their crops to grasshoppers,\ntheir toil to locust swarms.",
       "exegetical_note": "MT 78:46 = EV 78:46; Swete 77:46 (καὶ ἔδωκεν τῇ ἐρυσίβῃ τὸν καρπὸν αὐτῶν, καὶ τοὺς πόνους αὐτῶν τῇ ἀκρίδι·). Eighth plague (Exod 10:1–20), pairing two locust terms in synonymous chiasm: חָסִיל (‘devourer/hopper/caterpillar,’ H2625; Swete ἐρυσίβῃ ‘mildew/blight,’ cf. Joel 1:4) with יְבוּלָם (‘their produce/harvest,’ H2981), and אַרְבֶּה (‘swarming locust,’ H697; Swete ἀκρίδι) with יְגִיעָם (‘their toil / fruit of labor,’ H3018)."
     },
     {
@@ -469,7 +469,7 @@
       "is_poetry": true,
       "analytical": "He slew with the hail their vine,\nand their sycamore-trees with frost [sleet].",
       "literary": "He struck down their vines with hail,\nand their sycamores with biting frost.",
-      "dynamic": "He battered their grapevines with hail\nand ruined their sycamore trees with killing frost.",
+      "dynamic": "He struck their vines with hail\nand their sycamores with frost.",
       "exegetical_note": "MT 78:47 = EV 78:47; Swete 77:47 (ἀπέκτεινεν ἐν χαλάζῃ τὴν ἄμπελον αὐτῶν, καὶ τὰς συκαμίνους αὐτῶν ἐν τῇ πάχνῃ·). Seventh plague (Exod 9:18–34). Biblical hapax legomenon בַּחֲנָמַל (חֲנָמָל, H2602; BDB notes ‘only Ps 78:47 as instrument of destroying sycamores’): Swete 77:47 renders ἐν τῇ πάχνῃ (‘with frost/hoarfrost,’ matched by Vulgate pruina), fitting the cold storm parallel to בָּרָד (‘hail,’ H1259) and Egyptian sycamore-figs (שִׁקְמוֹתָם, H8256, sensitive to hail/sleet/freeze; reject automated OSHB gloss ‘aphis,’ a speculative insect conjecture)."
     },
     {
@@ -478,7 +478,7 @@
       "is_poetry": true,
       "analytical": "And he delivered-up to the hail their cattle,\nand their flocks to the fiery-bolts.",
       "literary": "He surrendered their cattle to the hail,\nand their herds to fiery lightning bolts.",
-      "dynamic": "He handed their cattle over to the hail\nand struck their livestock with bolts of lightning.",
+      "dynamic": "He gave their cattle to hail\nand their herds to lightning bolts.",
       "exegetical_note": "MT 78:48 = EV 78:48; Swete 77:48 (καὶ παρέδωκεν ἐν χαλάζῃ τὰ κτήνη αὐτῶν, καὶ τὴν ὕπαρξιν αὐτῶν τῷ πυρί·). Continues the seventh plague (Exod 9:19, 23–25, fire flashing amid the hail): Hiphil וַיַּסְגֵּר (סָגַר, ‘shut up, hand over,’ H5462) delivers בְּעִירָם (‘their beasts/cattle,’ H1165) to בָּרָד (‘hail,’ H1259) and מִקְנֵיהֶם (‘their livestock/flocks,’ H4735) to לָרְשָׁפִים (‘flames, fiery lightning bolts,’ רֶשֶׁף I H7565; Swete τῷ πυρί ‘to the fire’—demythologizing the Canaanite plague/fire deity Resheph as Yahweh’s elemental weapon, cf. Deut 32:24; Hab 3:5)."
     },
     {
@@ -487,7 +487,7 @@
       "is_poetry": true,
       "analytical": "He sent-forth against them [the] burning of his anger—\nfury and indignation and distress—\na deputation of messengers of disasters [evils].",
       "literary": "He dispatched against them the blaze of his anger—\nfury, indignation, and affliction—\na band of ruin-bearing messengers.",
-      "dynamic": "He unleashed his fierce anger against them—\nwrath, indignation, and calamity—\na company of messengers bringing disaster.",
+      "dynamic": "He loosed his blazing anger on them:\nwrath, fury, and distress,\na band of deadly messengers.",
       "exegetical_note": "MT 78:49 = EV 78:49; Swete 77:49 (ἐξαπέστειλεν εἰς αὐτοὺς ὀργὴν θυμοῦ αὐτοῦ, θυμὸν καὶ ὀργὴν καὶ θλίψιν, ἀποστολὴν δι᾽ ἀγγέλων πονηρῶν·). Dramatic climactic tricolon introducing the final lethal blows (with Masoretic paseq after בָּם in WLC): fourfold wrath pileup חֲרוֹן אַפּוֹ (‘burning anger,’ H2740 + H639), עֶבְרָה (‘fury,’ H5678), זַעַם (‘indignation,’ H2195), and צָרָה (‘distress,’ H6869), culminating in construct chain מִשְׁלַחַת מַלְאֲכֵי רָעִים (‘a deputation/band of messengers of calamities/evils,’ H4917 + H4397 מַלְאָךְ ‘messenger/angel’ + H7451 רָעִים ‘calamities, disasters’). Note that רָעִים denotes the destructive evil/disaster they execute (like ‘the destroyer’ הַמַּשְׁחִית in Exod 12:23), not moral wickedness in God’s envoys (though Swete renders δι᾽ ἀγγέλων πονηρῶν ‘through evil angels’)."
     },
     {
@@ -496,7 +496,7 @@
       "is_poetry": true,
       "analytical": "He leveled a path for his anger;\nhe did not spare from death their soul [life],\nand their life [or: beasts] to the pestilence he delivered-up.",
       "literary": "He leveled a road for his anger;\nhe did not shield their souls from death,\nbut consigned their lives to pestilence.",
-      "dynamic": "He cleared an open path for his anger;\nhe did not spare them from death,\nbut handed their lives over to the deadly plague.",
+      "dynamic": "He cleared a path for his anger.\nHe did not spare them from death\nbut gave their lives to the plague.",
       "exegetical_note": "MT 78:50 = EV 78:50; Swete 77:50 (ὡδοποίησεν τρίβον τῇ ὀργῇ αὐτοῦ, οὐκ ἐφείσατο ἀπὸ θανάτου τῶν ψυχῶν αὐτῶν, καὶ τὰ κτήνη αὐτῶν εἰς θάνατον συνέκλεισεν·). Piel יְפַלֵּס (פָּלַס, ‘weigh, make level,’ H6424) pictures God’s wrath marching unimpeded along a cleared road (נָתִיב, H5410). Lexically, וְחַיָּתָם (חַיָּה I, H2416) is most naturally poetic ‘their life’ (synonymous with נַפְשָׁם ‘their soul/life’ in colon 2, as in Ps 74:19; 143:3; Job 33:18, 20), parallel to מָוֶת (‘death’) // דֶּבֶר (‘pestilence, plague,’ H1698); however, Swete 77:50 renders τὰ κτήνη αὐτῶν (‘their livestock’), linking דֶּבֶר to the fifth plague on Egyptian cattle (Exod 9:3; note automated OSHB gloss ‘kinsfolk’ is erroneous)."
     },
     {
@@ -505,7 +505,7 @@
       "is_poetry": true,
       "analytical": "And he struck every firstborn in Egypt,\n[the] firstfruits of manly-vigor in [the] tents of Ham.",
       "literary": "He struck dead every firstborn across Egypt,\nthe firstfruits of manly vigor in the tents of Ham.",
-      "dynamic": "He killed all the firstborn in Egypt,\nthe firstfruits of manhood in the tents of Ham.",
+      "dynamic": "He struck every firstborn in Egypt,\nthe firstfruits of manhood in Ham’s tents.",
       "exegetical_note": "MT 78:51 = EV 78:51; Swete 77:51 (καὶ ἐπάταξεν πᾶν πρωτότοκον ἐν Αἰγύπτῳ, ἀπαρχὴν τῶν πόνων αὐτῶν ἐν τοῖς σκηνώμασι Χάμ.). Tenth and decisive plague (Exod 12:29; echoed verbatim in Ps 105:36). Construct phrase רֵאשִׁית אוֹנִים (‘firstfruits of manly vigor/procreative strength,’ H7225 + plural of אוֹן I H202, cf. Gen 49:3; Deut 21:17; Swete τῶν πόνων αὐτῶν ‘of their toils’ vocalizes as אָוֶן ‘trouble/toil’). בְּאָהֳלֵי־חָם (‘in the tents of Ham,’ H168 + H2526) poetically names Egypt after its Table-of-Nations ancestor (Gen 10:6; cf. Ps 105:23, 27; 106:22)."
     },
     {
@@ -514,7 +514,7 @@
       "is_poetry": true,
       "analytical": "Then he led-forth like the flock his people,\nand he guided them like the herd in the wilderness.",
       "literary": "Then he drew forth his people as sheep,\nand drove them like a herd across the wilderness.",
-      "dynamic": "Then he led his own people out like sheep,\nguiding them through the desert like a flock.",
+      "dynamic": "Then he led his people out like sheep,\nguiding them through the desert like a flock.",
       "exegetical_note": "MT 78:52 = EV 78:52; Swete 77:52 (καὶ ἀπῆρεν ὡς πρόβατα τὸν λαὸν αὐτοῦ καὶ ἤγαγεν αὐτοὺς ὡς ποίμνιον ἐν ἐρήμῳ·). Tender pastoral shift contrasting Egypt’s devastation: reuses the exact two verbs of v. 26 (Hiphil וַיַּסַּע נָסַע H5265 ‘lead out on journey’ and Piel וַיְנַהֲגֵם נָהַג H5090 ‘drive/guide’), now portraying Yahweh as the Shepherd of Israel (צֹאן ‘sheep/flock,’ H6629 // עֵדֶר ‘herd/flock,’ H5739; anticipating David’s shepherding in vv. 70–72 and the flock imagery of Ps 77:21; 79:13; 80:2)."
     },
     {
@@ -523,7 +523,7 @@
       "is_poetry": true,
       "analytical": "And he led them in security, and they did not dread,\nbut their enemies the sea covered.",
       "literary": "He guided them securely, untroubled by dread,\nwhile the sea covered over their foes.",
-      "dynamic": "He led them safely onward so they had no fear,\nwhile the sea swallowed up their enemies.",
+      "dynamic": "He led them safely, free from fear,\nwhile the sea closed over their foes.",
       "exegetical_note": "MT 78:53 = EV 78:53; Swete 77:53 (καὶ ὡδήγησεν αὐτοὺς ἐν ἐλπίδι καὶ οὐκ ἐδειλίασαν, καὶ τοὺς ἐχθροὺς αὐτῶν ἐκάλυψεν θάλασσα.). Hiphil וַיַּנְחֵם (נָחָה, H5148, linking vv. 14, 53, 72) לָבֶטַח (‘in security/safety,’ H983; Swete ἐν ἐλπίδι ‘in hope’) contrasts Israel’s calm (לֹא פָחָדוּ, H6342) with Pharaoh’s army engulfed by the sea (כִּסָּה הַיָּם, Piel כָּסָה H3680, echoing Exod 14:28; 15:5, 10)."
     },
     {
@@ -532,7 +532,7 @@
       "is_poetry": true,
       "analytical": "And he brought them to [the] territory of his holiness,\nthis mountain [which] his right-hand acquired.",
       "literary": "He brought them into the border of his holiness,\nto this mountain his own right hand acquired.",
-      "dynamic": "He brought them to the border of his holy land,\nto the mountain country his own right hand had won.",
+      "dynamic": "He brought them to his holy border,\nthe mountain his right hand won.",
       "exegetical_note": "MT 78:54 = EV 78:54; Swete 77:54 (καὶ εἰσήγαγεν αὐτοὺς εἰς ὄρος ἁγιάσματος αὐτοῦ, ὄρος τοῦτο ὃ ἐκτήσατο ἡ δεξιὰ αὐτοῦ·). Echoes the climactic vision of the Song of the Sea (Exod 15:13, 16–17): גְּבוּל קָדְשׁוֹ (‘territory/border of his holiness,’ H1366 + H6944; Swete ὄρος ἁγιάσματος ‘mountain of his sanctuary’) parallels הַר־זֶה (‘this mountain’—either Canaan’s hill country broadly or Zion specifically, anticipating v. 68; demonstrative זֶה functions poetically as relative ‘which’ or deictically ‘this mountain’), won by God’s victorious right hand (קָנְתָה יְמִינוֹ, קָנָה H7069 ‘acquire, win,’ echoing Exod 15:16 עַם־זוּ קָנִיתָ)."
     },
     {
@@ -541,7 +541,7 @@
       "is_poetry": true,
       "analytical": "And he drove-out from before them nations,\nand apportioned them by a measuring-line of inheritance,\nand caused-to-dwell in their tents [the] tribes of Israel.",
       "literary": "He expelled the nations from before them,\nmeasured out their allotted heritage by line,\nand lodged the tribes of Israel within their tents.",
-      "dynamic": "He drove out the nations before them,\nmeasured out the land as their inheritance,\nand settled the tribes of Israel in their conquered homes.",
+      "dynamic": "He drove out nations before them,\nmeasured their land by line,\nand settled Israel’s tribes in their tents.",
       "exegetical_note": "MT 78:55 = EV 78:55; Swete 77:55 (καὶ ἐξέβαλεν ἀπὸ προσώπου αὐτῶν ἔθνη, καὶ ἐκληροδότησεν αὐτοὺς ἐν σχοινίῳ κληροδοσίας, καὶ κατεσκήνωσεν ἐν τοῖς σκηνώμασιν αὐτῶν ταῖς φυλαῖς τοῦ Ἰσραήλ.). Compressed conquest tricolon (with Masoretic paseq after מִפְּנֵיהֶם in WLC): Piel וַיְגָרֶשׁ (גָּרַשׁ, ‘drive out,’ H1644, cf. Exod 23:28–31), Hiphil וַיַּפִּילֵם (נָפַל, ‘cause to fall [by lot], apportion,’ H5307; cf. Josh 13:6; 23:4) בְּחֶבֶל נַחֲלָה (‘by measuring-line of inheritance,’ BDB חֶבֶל I H2256 ‘measuring cord, allotted territory,’ correcting automated OSHB gloss ‘pain; pang’!), and Hiphil וַיַּשְׁכֵּן (שָׁכַן, ‘cause to dwell,’ H7931) settling שִׁבְטֵי יִשְׂרָאֵל (‘the tribes of Israel,’ H7626) in the displaced nations’ dwellings."
     },
     {
@@ -550,7 +550,7 @@
       "is_poetry": true,
       "analytical": "Yet they tested and rebelled-against God Most-High,\nand his testimonies they did not keep.",
       "literary": "Still they put God Most High to the proof and defied him,\nrefusing to guard his testimonies.",
-      "dynamic": "Even then, they tested and rebelled against God Most High,\nand they refused to obey his decrees.",
+      "dynamic": "Still they tested and defied God Most High,\nrefusing to keep his decrees.",
       "exegetical_note": "MT 78:56 = EV 78:56; Swete 77:56 (καὶ ἐπείρασαν καὶ παρεπίκραναν τὸν θεὸν τὸν ὕψιστον, καὶ τὰ μαρτύρια αὐτοῦ οὐκ ἐφυλάξαντο·). Transitions from the Conquest to the Judges era by repeating the wilderness indictment verbatim: Piel וַיְנַסּוּ (‘tested,’ H5254, vv. 18, 41) + Hiphil וַיַּמְרוּ (‘rebelled against,’ H4784, vv. 17, 40) against אֱלֹהִים עֶלְיוֹן (‘God Most High,’ H430 + H5945), breaking עֵדוֹתָיו (‘his testimonies/decrees,’ H5713, echoing v. 5)."
     },
     {
@@ -558,8 +558,8 @@
       "pericope_id": "PSA-78-P6",
       "is_poetry": true,
       "analytical": "And they turned-away and acted-treacherously like their fathers;\nthey twisted-aside like a bow of deceit [slackness].",
-      "literary": "They slipped backward and broke faith like their ancestors;\nthey veered aside like a faithless bow.",
-      "dynamic": "They turned back and proved as disloyal as their ancestors,\nas unreliable as a warped bow.",
+      "literary": "They slipped backward and broke faith like their fathers;\nthey veered aside like a faithless bow.",
+      "dynamic": "They turned back and broke faith like their fathers,\nveering like a warped bow.",
       "exegetical_note": "MT 78:57 = EV 78:57; Swete 77:57 (καὶ ἐπέστρεψαν καὶ ἠσυνθέτησαν καθὼς καὶ οἱ πατέρες αὐτῶν καὶ μετεστράφησαν εἰς τόξον στρεβλόν·). Niphal וַיִּסֹּגוּ (סוּג, ‘turn back, apostatize,’ H5472) + Qal וַיִּבְגְּדוּ (בָּגַד, ‘deal treacherously,’ H898) link the land generation directly to their wilderness ancestors (v. 8). Striking weapon metaphor נֶהְפְּכוּ כְּקֶשֶׁת רְמִיָּה (‘they twisted aside like a treacherous/slack bow,’ H2015 + H7198 + H7423; exact parallel in Hos 7:16; BDB links רְמִיָּה to both ‘deceit/treachery’ I and ‘slackness’ II; Swete εἰς τόξον στρεβλόν ‘into a crooked/warped bow’)—ironically recalling Ephraim’s bowmen turning back in v. 9!"
     },
     {
@@ -568,7 +568,7 @@
       "is_poetry": true,
       "analytical": "And they provoked-him-to-anger with their high-places,\nand with their carved-images they moved-him-to-jealousy.",
       "literary": "They incensed him with their hilltop shrines,\nand inflamed his jealousy with their carved images.",
-      "dynamic": "They angered him with their pagan shrines\nand aroused his jealousy with their carved idols.",
+      "dynamic": "They angered him with hilltop shrines\nand stirred his jealousy with carved idols.",
       "exegetical_note": "MT 78:58 = EV 78:58; Swete 77:58 (καὶ παρώργισαν αὐτὸν ἐπὶ τοῖς βουνοῖς αὐτῶν, καὶ ἐν τοῖς γλυπτοῖς αὐτῶν παρεζήλωσαν αὐτόν.). Concise four-token Deuteronomic indictment directly echoing the Song of Moses (Deut 32:16, 21): Hiphil וַיַּכְעִיסוּהוּ (כָּעַס, ‘provoke to anger,’ H3707) with בָמוֹתָם (‘their high places/hilltop shrines,’ H1116) chiastically parallels Hiphil יַקְנִיאוּהוּ (קָנָא, ‘move to jealousy,’ H7065) with פְסִילֵיהֶם (‘their carved idols,’ H6456)."
     },
     {
@@ -577,7 +577,7 @@
       "is_poetry": true,
       "analytical": "God heard and grew-furious,\nand he rejected Israel exceedingly.",
       "literary": "God heard and erupted in fury;\nhe spurned Israel completely.",
-      "dynamic": "When God heard of this, he burned with anger,\nand he completely rejected Israel.",
+      "dynamic": "God heard and burned with fury.\nHe rejected Israel outright.",
       "exegetical_note": "MT 78:59 = EV 78:59; Swete 77:59 (ἤκουσεν ὁ θεός, καὶ ὑπερεῖδεν καὶ ἐξουδένωσεν τὸν Ἰσραὴλ σφόδρα·). Echoes v. 21’s exact reaction formula (שָׁמַע... וַיִּתְעַבָּר ‘heard and grew furious,’ H5674 Hithpael; Swete ὑπερεῖδεν ‘disregarded/overlooked’), here with אֱלֹהִים (H430) and forceful Qal וַיִּמְאַס מְאֹד (BDB מָאַס I ‘reject, spurn utterly,’ H3988—not automated OSHB gloss ‘flow; run’ from homograph מָאַס II; echoed in v. 67)."
     },
     {
@@ -586,7 +586,7 @@
       "is_poetry": true,
       "analytical": "And he forsook [the] tabernacle of Shiloh,\n[the] tent [which] he pitched [caused-to-dwell] among humankind.",
       "literary": "He forsook the tabernacle of Shiloh,\nthe tent he had pitched among humankind.",
-      "dynamic": "He abandoned his tabernacle at Shiloh,\nthe sacred tent where he had lived among humanity.",
+      "dynamic": "He abandoned Shiloh’s tabernacle,\nthe tent he pitched among humanity.",
       "exegetical_note": "MT 78:60 = EV 78:60; Swete 77:60 (καὶ ἀπώσατο τὴν σκηνὴν Σηλώμ, σκήνωμα αὐτοῦ οὗ κατεσκήνωσεν ἐν ἀνθρώποις·). Recalls the Philistine catastrophe at Aphek and the abandonment of the Ephraimite sanctuary at Shiloh (1 Sam 4; cf. Jer 7:12–14; 26:6, 9). Qal וַיִּטֹּשׁ (נָטַשׁ, ‘leave, abandon,’ H5203) takes מִשְׁכַּן שִׁלוֹ (‘tabernacle/dwelling of Shiloh,’ H4908 + H7887) in apposition to אֹהֶל שִׁכֵּן בָּאָדָם (‘the tent he pitched/caused to dwell among humanity,’ Piel שָׁכַן H7931 + H120; Swete κατεσκήνωσεν ‘he dwelt’ vocalizes as Qal שָׁכַן)."
     },
     {
@@ -595,7 +595,7 @@
       "is_poetry": true,
       "analytical": "And he gave to the captivity his strength,\nand his splendor into [the] hand of an adversary.",
       "literary": "He surrendered his strength to captivity,\nhis splendor to the grasp of the foe.",
-      "dynamic": "He let his symbol of power be carried into captivity,\nsurrendering his glory into enemy hands.",
+      "dynamic": "He gave his strength to captivity,\nhis splendor into enemy hands.",
       "exegetical_note": "MT 78:61 = EV 78:61; Swete 77:61 (καὶ παρέδωκεν εἰς αἰχμαλωσίαν τὴν ἰσχὺν αὐτῶν, καὶ τὴν καλλονὴν αὐτοῦ εἰς χεῖρας ἐχθροῦ·). Poetic metonymy for the Ark of the Covenant captured by the Philistines in 1 Sam 4:11, 21–22 (‘The glory has departed from Israel!’): עֻזּוֹ (‘his strength/power,’ H5797, cf. Ps 132:8 ‘the ark of your might’; Swete ἰσχὺν αὐτῶν ‘their strength’) parallels תִפְאַרְתּוֹ (‘his splendor/glory,’ H8597) handed over לַשְּׁבִי (‘to captivity,’ H7628) and בְיַד־צָר (‘into the hand of the foe,’ H3027 + H6862)."
     },
     {
@@ -604,7 +604,7 @@
       "is_poetry": true,
       "analytical": "And he delivered-up to the sword his people,\nand with his inheritance he grew-furious.",
       "literary": "He delivered his people to the sword,\nand overflowed with fury against his inheritance.",
-      "dynamic": "He handed his people over to the sword,\nventing his fierce anger against his own inheritance.",
+      "dynamic": "He gave his people to the sword\nand raged against his own heritage.",
       "exegetical_note": "MT 78:62 = EV 78:62; Swete 77:62 (καὶ συνέκλεισεν εἰς ῥομφαίαν τὸν λαὸν αὐτοῦ, καὶ τὴν κληρονομίαν αὐτοῦ ὑπερεῖδεν.). Parallels the terrifying irony of Egypt’s judgment: the very verb Hiphil וַיַּסְגֵּר (‘he delivered up,’ H5462) used against Egypt’s cattle and lives (vv. 48, 50) now hands God’s own עַמּוֹ (‘his people’) over לַחֶרֶב (‘to the sword,’ H2719, 1 Sam 4:10), while Hithpael הִתְעַבָּר (‘grew furious,’ H5674; vv. 21, 59; Swete ὑπερεῖδεν ‘disregarded’) falls on נַחֲלָתוֹ (‘his inheritance,’ H5159)."
     },
     {
@@ -613,7 +613,7 @@
       "is_poetry": true,
       "analytical": "His young-men fire devoured,\nand his maidens were not praised [in wedding-song].",
       "literary": "Flames consumed his prime young men,\nand no bridal song celebrated his maidens.",
-      "dynamic": "Fire consumed their young men,\nand their young women had no wedding songs sung for them.",
+      "dynamic": "Fire consumed their young men.\nTheir maidens heard no wedding songs.",
       "exegetical_note": "MT 78:63 = EV 78:63; Swete 77:63 (τοὺς νεανίσκους αὐτῶν κατέφαγεν πῦρ, καὶ αἱ παρθένοι αὐτῶν οὐκ ἐπένθησαν·). Poignant social tragedy of war (3ms suffixes refer collectively to Israel/his people from v. 62; Swete plural αὐτῶν): אֵשׁ (‘fire’ of warfare/judgment, H784) consumes בַּחוּרָיו (‘his young men,’ H970), so בְתוּלֹתָיו (‘his unmarried young women,’ H1330) לֹא הוּלָּלוּ (Pual of BDB הָלַל II ‘be praised,’ H1984—specifically celebrating brides with wedding songs, never homograph הָלַל I ‘shine’ as in automated OSHB gloss; contrast Swete οὐκ ἐπένθησαν ‘did not mourn,’ deriving from יָלַל ‘wail’)."
     },
     {
@@ -622,7 +622,7 @@
       "is_poetry": true,
       "analytical": "His priests by the sword fell,\nand his widows could not weep.",
       "literary": "His priests went down beneath the sword,\nand his widows could raise no weeping.",
-      "dynamic": "Their priests fell by the sword,\nand their widows could not even weep for them.",
+      "dynamic": "Their priests fell by the sword.\nTheir widows could not weep.",
       "exegetical_note": "MT 78:64 = EV 78:64; Swete 77:64 (οἱ ἱερεῖς αὐτῶν ἐν ῥομφαίᾳ ἔπεσαν, καὶ αἱ χῆραι αὐτῶν οὐ κλαυσθήσονται.). Directly recalls the deaths of Eli’s priest-sons Hophni and Phinehas and the tragic death of Phinehas’s widow in childbirth (1 Sam 4:11, 19–22; cf. Job 27:15): כֹּהֲנָיו (‘his priests,’ H3548) fall בַּחֶרֶב (‘by the sword’), and אַלְמְנֹתָיו (‘his widows,’ H490) cannot perform funeral lamentation (לֹא תִבְכֶּינָה, בָּכָה H1058; Swete passive οὐ κλαυσθήσονται ‘will not be wept for’)."
     },
     {
@@ -631,7 +631,7 @@
       "is_poetry": true,
       "analytical": "Then awoke like a sleeper [the] Lord,\nlike a mighty-warrior shouting [or: overcome] from wine.",
       "literary": "Then the Lord stirred awake like a sleeper,\nlike a mighty champion roaring from wine.",
-      "dynamic": "Then the Lord roused himself as if waking from sleep,\nlike a mighty warrior shouting after drinking wine.",
+      "dynamic": "Then the Lord woke as from sleep,\nlike a warrior shouting after wine.",
       "exegetical_note": "MT 78:65 = EV 78:65; Swete 77:65 (καὶ ἐξηγέρθη ὡς ὁ ὑπνῶν Κύριος, ὡς δυνατὸς κεκραιπαληκὼς ἐξ οἴνου·). Dramatic anthropomorphic turning point using sovereign title אֲדֹנָי (‘Lord,’ H136, sole occurrence in Ps 78; with Masoretic paseq after כְּיָשֵׁן in WLC; cf. Ps 44:24). Hapax Hithpolel participle מִתְרוֹנֵן מִיָּיִן presents two major philological analyses: (1) from רָנַן (H7442, ‘give a ringing cry,’ i.e., a warrior shouting his battle cry, exhilarated by wine, cf. Zech 9:15; 10:7); or (2) BDB’s separate root רוּן (‘overcome [by wine],’ Arabic rāna, aligning with Swete κεκραιπαληκὼς ἐξ οἴνου ‘shaking off the stupor of wine’). Primary tiers render the vigorous Hebrew battle-cry sense while noting BDB רוּן and Swete."
     },
     {
@@ -640,7 +640,7 @@
       "is_poetry": true,
       "analytical": "And he struck his adversaries backward;\na reproach of eternity he gave to them.",
       "literary": "He drove his adversaries backward;\nhe laid upon them perpetual disgrace.",
-      "dynamic": "He drove his enemies back in defeat\nand consigned them to lasting disgrace.",
+      "dynamic": "He drove his foes back in defeat\nand laid on them lasting shame.",
       "exegetical_note": "MT 78:66 = EV 78:66; Swete 77:66 (καὶ ἐπάταξεν τοὺς ἐχθροὺς αὐτῶν εἰς τὰ ὀπίσω, ὄνειδος αἰώνιον ἔδωκεν αὐτοῖς.). Alludes to the Philistines’ humiliation under the Ark plagues (1 Sam 5:6–12) and subsequent routs under Samuel and David (1 Sam 7:10–13; 2 Sam 5:17–25). Adverbial אָחוֹר (‘backward / in the rear,’ H268) carries a sharp double nuance: both driving the enemy backward in retreat and a wry echo of the Philistines’ afflictions in 1 Sam 5:6, 9, leaving them in חֶרְפַּת עוֹלָם (‘everlasting reproach/shame,’ H2781 + H5769)."
     },
     {
@@ -649,7 +649,7 @@
       "is_poetry": true,
       "analytical": "And he rejected [the] tent of Joseph,\nand [the] tribe of Ephraim he did not choose.",
       "literary": "He spurned the tent of Joseph,\npassing over the tribe of Ephraim;",
-      "dynamic": "He rejected the line of Joseph\nand refused to choose the tribe of Ephraim;",
+      "dynamic": "He rejected Joseph’s tent\nand passed over Ephraim’s tribe.",
       "exegetical_note": "MT 78:67 = EV 78:67; Swete 77:67 (καὶ ἀπώσατο τὸ σκήνωμα Ἰωσήφ, καὶ τὴν φυλὴν Ἐφράιμ οὐκ ἐξελέξατο·). Resolves the structural arc opened in v. 9’s indictment of Ephraim: Qal וַיִּמְאַס (BDB מָאַס I ‘reject,’ H3988, echoing v. 59) + בְּאֹהֶל יוֹסֵף (‘the tent/house of Joseph,’ H168 + H3130—encompassing the northern Shiloh sanctuary and northern tribal primacy) parallels לֹא בָחָר (‘did not choose,’ H977) שֵׁבֶט אֶפְרַיִם (‘the tribe of Ephraim,’ H7626 + H669)."
     },
     {
@@ -658,7 +658,7 @@
       "is_poetry": true,
       "analytical": "But he chose [the] tribe of Judah,\nMount Zion which he loved.",
       "literary": "instead he singled out the tribe of Judah,\nMount Zion, which he held dear.",
-      "dynamic": "instead, he chose the tribe of Judah,\nand Mount Zion, which he deeply loves.",
+      "dynamic": "Instead he chose Judah’s tribe,\nMount Zion, which he loves.",
       "exegetical_note": "MT 78:68 = EV 78:68; Swete 77:68 (καὶ ἐξελέξατο τὴν φυλὴν Ἰούδα, τὸ ὄρος τὸ Σειὼν ἠγάπησεν.). Divine election shifts decisively southward: Qal וַיִּבְחַר (בָּחַר, H977, reversing v. 67’s לֹא בָחָר and recurring in v. 70) elects שֵׁבֶט יְהוּדָה (‘the tribe of Judah,’ H7626 + H3063) and הַר צִיּוֹן (‘Mount Zion,’ H2022 + H6726; cf. Ps 48:2–3; 87:2; 132:13), with stative qatal אֲשֶׁר אָהֵב (‘which he loves / set his love upon,’ H157)."
     },
     {
@@ -667,7 +667,7 @@
       "is_poetry": true,
       "analytical": "And he built like [the] heights his sanctuary,\nlike [the] earth [which] he founded forever.",
       "literary": "He raised his sanctuary like the loftiest heights,\nlike the earth he established for all time.",
-      "dynamic": "He built his sanctuary high as the heavens,\nas enduring as the earth he established forever.",
+      "dynamic": "He built his sanctuary like the heights,\nlike the earth he fixed forever.",
       "exegetical_note": "MT 78:69 = EV 78:69; Swete 77:69 (καὶ ᾠκοδόμησεν ὡς μονοκερώτων τὸ ἁγίασμα αὐτοῦ, ἐν τῇ γῇ ἐθεμελίωσεν αὐτὴν εἰς τὸν αἰῶνα.). Cosmic temple theology: Solomon’s Jerusalem מִקְדָּשׁוֹ (‘his sanctuary,’ H4720; cf. Exod 15:17) is likened to the cosmos itself—כְּמוֹ־רָמִים (‘like the heights / high heavens,’ Qal plural participle of רוּם H7311; note Swete ὡς μονοκερώτων ‘like [that] of wild oxen/unicorns’ misreads רָמִים as defective רְאֵמִים!) and כְּאֶרֶץ יְסָדָהּ לְעוֹלָם (‘like the earth he founded forever,’ יָסַד H3245 with 3fs suffix agreeing with feminine אֶרֶץ)."
     },
     {
@@ -676,7 +676,7 @@
       "is_poetry": true,
       "analytical": "And he chose David his servant,\nand took him from [the] folds of [the] flock.",
       "literary": "He singled out David his servant,\ndrawing him forth from the sheepfolds.",
-      "dynamic": "He chose his servant David,\ncalling him away from the sheep pens.",
+      "dynamic": "He chose David his servant,\ntaking him from the sheep pens.",
       "exegetical_note": "MT 78:70 = EV 78:70; Swete 77:70 (καὶ ἐξελέξατο Δαυεὶδ τὸν δοῦλον αὐτοῦ, καὶ ἀνέλαβεν αὐτὸν ἐκ τῶν ποιμνίων τῶν προβάτων·). Second climactic election (וַיִּבְחַר, H977, matching v. 68): David is called עַבְדּוֹ (‘his servant,’ H5650; cf. 2 Sam 7:5, 8; Ps 89:4, 21) and taken (וַיִּקָּחֵהוּ, לָקַח H3947) מִמִּכְלְאֹת צֹאן (‘from the sheepfolds/enclosures,’ H4356 + H6629, echoing 1 Sam 16:11 and Nathan’s oracle in 2 Sam 7:8)."
     },
     {
@@ -685,7 +685,7 @@
       "is_poetry": true,
       "analytical": "From behind [the] nursing-ewes he brought him,\nto shepherd Jacob his people,\nand Israel his inheritance.",
       "literary": "Away from the ewes with their young he brought him,\nto tend Jacob, his own people,\nand Israel, his heritage.",
-      "dynamic": "He brought him from tending the nursing ewes\nto be the shepherd of his people Jacob,\nof Israel, his own inheritance.",
+      "dynamic": "From nursing ewes he brought him\nto shepherd Jacob his people,\nIsrael his heritage.",
       "exegetical_note": "MT 78:71 = EV 78:71; Swete 77:71 (ἐξόπισθεν τῶν λοχευομένων ἔλαβεν αὐτόν, ποιμαίνειν Ἰακὼβ τὸν δοῦλον αὐτοῦ καὶ Ἰσραὴλ τὴν κληρονομίαν αὐτοῦ.). Concrete pastoral detail מֵאַחַר עָלוֹת (‘from following nursing ewes / ewes with young,’ Qal feminine plural participle of עוּל I ‘give suck,’ H5763; cf. Gen 33:13; Isa 40:11) qualifies David לִרְעוֹת (‘to shepherd,’ רָעָה H7462—correcting automated OSHB gloss ‘binding-house of the shepherds’) over Jacob עַמּוֹ (‘his people,’ Swete τὸν δοῦλον αὐτοῦ ‘his servant’) and Israel נַחֲלָתוֹ (‘his inheritance,’ H5159, restoring the broken titles of v. 62)."
     },
     {
@@ -694,7 +694,7 @@
       "is_poetry": true,
       "analytical": "And he shepherded them according-to [the] integrity of his heart,\nand with [the] skillful-insights of his palms [hands] he guided them.",
       "literary": "With wholehearted integrity he shepherded them,\nand with discerning palms he led them onward.",
-      "dynamic": "David shepherded them with an honest, devoted heart,\nand guided them with steady, practiced skill.",
+      "dynamic": "With an upright heart he shepherded them,\nand with skillful hands he led them.",
       "exegetical_note": "MT 78:72 = EV 78:72; Swete 77:72 (καὶ ἐποίμανεν αὐτοὺς ἐν τῇ ἀκακίᾳ τῆς καρδίας αὐτοῦ, καὶ ἐν τῇ συνέσει τῶν χειρῶν αὐτοῦ ὡδήγησεν αὐτούς.). Closes the entire 72-verse history by uniting moral character and practical wisdom in Israel’s ideal shepherd-king: כְּתֹם לְבָבוֹ (‘according to the integrity/wholeness of his heart,’ H8537 + H3824—a striking antithesis to the ancestors’ unsteadfast heart in vv. 8, 37!) paired with plural abstract בִתְבוּנוֹת כַּפָּיו (‘with the skill/discernment of his hands,’ H8394 + H3709) under Hiphil יַנְחֵם (נָחָה, ‘guide,’ H5148—casting David’s rule as the earthly counterpart to Yahweh’s own wilderness guidance in vv. 14 and 53)."
     }
   ]

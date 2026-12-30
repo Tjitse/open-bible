@@ -18,7 +18,7 @@
 
 - **Analytical (OAV):** Simon Peter, slave and apostle of Jesus Christ, to those having-obtained-by-lot [a] faith equally-precious with us in [the] righteousness of our God and Savior, Jesus Christ:
 - **Literary (OLV):** Simon Peter, a servant and apostle of Jesus Christ, to those who have received an equally precious faith with ours through the righteousness of our God and Savior, Jesus Christ:
-- **Dynamic (ODV):** From Simon Peter, a servant and apostle of Jesus Christ, to everyone who shares the very same priceless faith we were given through the righteousness of our God and Savior, Jesus Christ:
+- **Dynamic (ODV):** From Simon Peter, a servant and apostle of Jesus Christ, to those who share a faith as precious as ours through the righteousness of our God and Savior, Jesus Christ.
 - *Exegetical Note:* SR-GNT reads the Hellenized form Σίμων (‘Simon,’ supported by 𝔓⁷², B) rather than the Byzantine Majority Text’s Semitic Συμεὼν (‘Simeon,’ supported by ℵ, A, K, L, P, Ψ, echoing Acts 15:14). Participle λαχοῦσιν (from λαγχάνω, ‘obtain by lot/divine allotment’) underscores that faith is sovereignly granted rather than earned, and ἰσότιμον (‘of equal value/honor’) places Gentile and later believers on full parity with the apostles. Crucially, τοῦ Θεοῦ ἡμῶν καὶ Σωτῆρος Ἰησοῦ Χριστοῦ exemplifies Granville Sharp’s construction—a single article governing two personal singular substantives joined by καί—identifying Jesus Christ unambiguously as both ‘our God and Savior’ (matching the identical syntax of v. 11, ‘our Lord and Savior Jesus Christ,’ and Jude 4). Locked vocabulary: δοῦλος (‘slave’ OAV / ‘servant’ OLV–ODV), ἀπόστολος (‘apostle’), πίστις (‘faith’), δικαιοσύνη (‘righteousness’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Συμεὼν Πέτρος, δοῦλος καὶ ἀπόστολος Ἰησοῦ χριστοῦ, τοῖς ἰσότιμον ἡμῖν λαχοῦσιν πίστιν ἐν δικαιοσύνῃ τοῦ θεοῦ ἡμῶν καὶ σωτῆρος Ἰησοῦ χριστοῦ·`
 
@@ -27,7 +27,7 @@
 
 - **Analytical (OAV):** May grace to you and peace be multiplied in [the] full-knowledge of God and of Jesus our Lord.
 - **Literary (OLV):** May grace and peace multiply to you in the full knowledge of God and of Jesus our Lord.
-- **Dynamic (ODV):** May grace and peace overflow to you more and more as you grow in true knowledge of God and of Jesus our Lord.
+- **Dynamic (ODV):** May grace and peace multiply to you in true knowledge of God and of Jesus our Lord.
 - *Exegetical Note:* Aorist passive optative πληθυνθείη (‘may be multiplied’) mirrors 1 Pet 1:2 and Jude 2, framing the epistle as a covenantal benediction. Locked lemma ἐπίγνωσις (‘full-knowledge’ OAV / ‘full knowledge’ OLV / ‘true knowledge’ ODV; 4× exclusively in 2 Peter: 1:2, 3, 8; 2:20) denotes deep relational recognition of God and Jesus Christ—the letter’s programmatic antidote to the counterfeit knowledge of the false teachers.
 
 ## Divine Power, the Ladder of Virtue, and an Assured Calling (1:3–11)
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** Since his divine power has bestowed to us all [things] pertaining to life and godliness, through the full-knowledge of the [one] having-called us by [his] own glory and excellence,
 - **Literary (OLV):** His divine power has granted us everything that leads to life and godliness, through the full knowledge of him who called us by his own glory and excellence,
-- **Dynamic (ODV):** By his divine power, God has already given us everything we need for life and godliness, as we come to know the one who called us by his own radiant glory and goodness.
+- **Dynamic (ODV):** By his divine power, he has given us everything for life and godliness. That comes through true knowledge of the one who called us by his own glory and goodness.
 - *Exegetical Note:* Opening genitive absolute with perfect middle participle δεδωρημένης (‘has lavishly bestowed,’ with abiding present sufficiency) grounds Christian ethics in divine endowment. SR-GNT reads instrumental dative ἰδίᾳ δόξῃ καὶ ἀρετῇ (‘by his own glory and excellence,’ attested by ℵ, A, C, P), whereas the Byzantine Majority Text reads διὰ δόξης καὶ ἀρετῆς (‘through glory and excellence,’ 𝔓⁷², B, K, L). Locked lemma ἀρετή here denotes God’s own manifest divine excellence/excellencies (as in 1 Pet 2:9), contrasting with human ‘moral excellence’ in v. 5; locked εὐσέβεια (‘godliness’) and ζωή (‘life’) set the twin aims of Christian renewal.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὡς πάντα ἡμῖν τῆς θείας δυνάμεως αὐτοῦ τὰ πρὸς ζωὴν καὶ εὐσέβειαν δεδωρημένης, διὰ τῆς ἐπιγνώσεως τοῦ καλέσαντος ἡμᾶς διὰ δόξης καὶ ἀρετῆς·`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** through which he has bestowed to us the precious and very-great promises, so that through these you might become sharers of [the] divine nature, having-escaped [from] the corruption in the world in desire.
 - **Literary (OLV):** through which he has bestowed upon us the precious and surpassingly great promises, so that through them you might share in the divine nature, having escaped the corruption that exists in the world through evil desire.
-- **Dynamic (ODV):** Through his glory and excellence, he has given us his priceless and magnificent promises. By holding to them, you can share in God’s own divine nature and leave behind the moral decay that rules this world through corrupt cravings.
+- **Dynamic (ODV):** Through these he has given us his precious and very great promises, so you might share in the divine nature and escape the world’s corruption caused by evil desire.
 - *Exegetical Note:* Relative δι’ ὧν (‘through which’) looks back to God’s ‘glory and excellence’ (v. 3), while superlative μέγιστα (‘greatest/very great’) paired with perfect middle δεδώρηται (‘has bestowed’) highlights the permanence of his promises. The celebrated phrase θείας κοινωνοὶ φύσεως (‘sharers/partakers of divine nature’) uses elevated Hellenistic idiom for covenantal transformation—sharing God’s moral immortality and incorruption rather than ontological absorption—paired directly with aorist participle ἀποφυγόντες (‘having fled/escaped’) the world’s φθορά (‘decay/corruption’) fueled by ἐπιθυμία (locked: ‘desire’ OAV / ‘evil desire’ OLV / ‘corrupt cravings’ ODV). SR-GNT reads τὰ τίμια καὶ μέγιστα ἡμῖν and ἐν τῷ κόσμῳ; Byzantine reverses ἡμῖν before καὶ μέγιστα and omits the article τῷ.
 - *Byzantine Majority ($\mathfrak{M}$):* `δι’ ὧν τὰ τίμια ἡμῖν καὶ μέγιστα ἐπαγγέλματα δεδώρηται, ἵνα διὰ τούτων γένησθε θείας κοινωνοὶ φύσεως, ἀποφυγόντες τῆς ἐν κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς.`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** And for this very [reason] also, having-brought-alongside all diligence, furnish in your faith excellence, and in the excellence, knowledge,
 - **Literary (OLV):** And for this very reason, making every earnest effort, supply your faith with moral excellence, and moral excellence with knowledge,
-- **Dynamic (ODV):** Because of all this, pour your whole heart into adding moral excellence to your faith, and to moral excellence add sound knowledge,
+- **Dynamic (ODV):** For this very reason, make every effort to add moral excellence to your faith, and to moral excellence add knowledge,
 - *Exegetical Note:* Adverbial accusative αὐτὸ τοῦτο (‘for this very reason’) pivots from divine grace (vv. 3–4) to human exertion. Aorist imperative ἐπιχορηγήσατε (‘lavishly supply/furnish,’ originally denoting a wealthy patron funding a civic chorus, echoed in passive voice in v. 11) launches a classical sorites (‘virtue ladder’) of eight qualities anchored in πίστις (‘faith’) and crowned by ἀγάπη (‘love,’ v. 7). Here locked ἀρετή shifts from God’s excellence (v. 3) to human ‘moral excellence,’ and simplex γνῶσις (‘knowledge’) denotes practical moral discernment distinct from relational ἐπίγνωσις (vv. 2, 3, 8).
 
 ### 2 Peter 1:6
@@ -63,7 +63,7 @@
 
 - **Analytical (OAV):** and in the knowledge, self-control; and in the self-control, endurance; and in the endurance, godliness,
 - **Literary (OLV):** and knowledge with self-control, and self-control with steadfast endurance, and steadfast endurance with godliness,
-- **Dynamic (ODV):** and to knowledge add self-control, and to self-control add perseverance, and to perseverance add devotion to God,
+- **Dynamic (ODV):** and to knowledge add self-control, to self-control add perseverance, and to perseverance add godliness,
 - *Exegetical Note:* The middle links of the chain counter the libertinism of ch. 2: ἐγκράτεια (‘self-control,’ mastery over bodily impulses), locked ὑπομονή (‘endurance’ OAV / ‘steadfast endurance’ OLV / ‘perseverance’ ODV—resilient fortitude under pressure, distinct from μακροθυμία ‘patience’ in 3:9, 15), and locked εὐσέβεια (‘godliness’ / ‘devotion to God’).
 
 ### 2 Peter 1:7
@@ -71,7 +71,7 @@
 
 - **Analytical (OAV):** and in the godliness, brotherly-affection; and in the brotherly-affection, love.
 - **Literary (OLV):** and godliness with family affection, and family affection with love.
-- **Dynamic (ODV):** and to devotion to God add warm family affection, and to family affection add unselfish love.
+- **Dynamic (ODV):** and to godliness add family affection, and to family affection add love.
 - *Exegetical Note:* The ladder culminates in two relational virtues: φιλαδελφία (‘brotherly/family affection’ among believers, cf. 1 Pet 1:22) and locked ἀγάπη (‘love’), which transcends inward circle loyalty to embrace all people in self-giving care.
 
 ### 2 Peter 1:8
@@ -79,7 +79,7 @@
 
 - **Analytical (OAV):** For these [things] being-present in you and abounding render [you] neither idle nor unfruitful toward the full-knowledge of our Lord, Jesus Christ.
 - **Literary (OLV):** For when these qualities reside in you and continue to multiply, they render you neither barren nor unfruitful in the full knowledge of our Lord Jesus Christ.
-- **Dynamic (ODV):** When these traits truly live in you and keep growing, they keep your life active and fruitful in your deep personal knowledge of our Lord Jesus Christ.
+- **Dynamic (ODV):** When these traits live in you and keep growing, they’ll keep you active and fruitful in deep personal knowledge of our Lord Jesus Christ.
 - *Exegetical Note:* Paired present participles ὑπάρχοντα (‘existing/belonging’) and πλεονάζοντα (‘abounding/multiplying’) stress continuous growth rather than static possession. The litotes οὐκ ἀργοὺς οὐδὲ ἀκάρπους (‘neither idle/barren nor unfruitful’) leads directly into locked ἐπίγνωσις (‘full-knowledge’), proving that genuine knowledge of Christ is inseparable from moral fruit.
 
 ### 2 Peter 1:9
@@ -87,7 +87,7 @@
 
 - **Analytical (OAV):** For [he] to whom these [things] are not present is blind, squinting-nearsighted, having-taken forgetfulness of the cleansing of his former sins.
 - **Literary (OLV):** For anyone who lacks these traits is blind, squinting in nearsightedness, and has grown forgetful of the cleansing from their former sins.
-- **Dynamic (ODV):** Anyone who lacks these qualities is so nearsighted as to be blind, having completely forgotten how they were washed clean from their old sins.
+- **Dynamic (ODV):** Anyone lacking these traits is nearsighted and blind, forgetting they were cleansed from their old sins.
 - *Exegetical Note:* Participle μυωπάζων (a New Testament hapax legomenon, literally ‘closing the eyes / squinting from myopia’) intensifies τυφλός (‘blind’): such a person sees only immediate earthly appetites and loses sight of eternal realities. Idiomatic λήθην λαβών (‘having taken forgetfulness’) points back to initial conversion and baptismal washing (καθαρισμοῦ τῶν πάλαι αὐτοῦ ἁμαρτιῶν, locked ἁμαρτία ‘sin’). SR-GNT and Byzantine differ only in orthographic iota capitalization (ὯΙ vs. ᾯ).
 - *Byzantine Majority ($\mathfrak{M}$):* `ᾯ γὰρ μὴ πάρεστιν ταῦτα, τυφλός ἐστιν, μυωπάζων, λήθην λαβὼν τοῦ καθαρισμοῦ τῶν πάλαι αὐτοῦ ἁμαρτιῶν.`
 
@@ -95,8 +95,8 @@
 > **Greek:** Διὸ μᾶλλον, ἀδελφοί, σπουδάσατε, βεβαίαν ὑμῶν τὴν κλῆσιν καὶ ἐκλογὴν ποιεῖσθαι, ταῦτα γὰρ ποιοῦντες οὐ μὴ πταίσητέ ποτε.
 
 - **Analytical (OAV):** Therefore rather, brothers, be diligent to make firm your calling and election; for doing these [things] you shall by-no-means ever stumble.
-- **Literary (OLV):** Therefore, brothers and sisters, strive all the more earnestly to make your calling and election secure; for as you practice these things, you will never stumble.
-- **Dynamic (ODV):** So then, brothers and sisters, work all the harder to prove that God’s calling and choice of you are genuine. If you keep living this way, you will never lose your footing.
+- **Literary (OLV):** Therefore, brothers, strive all the more earnestly to make your calling and election secure; for as you practice these things, you will never stumble.
+- **Dynamic (ODV):** So, brothers and sisters, work even harder to make your calling and election secure. If you practice these things, you’ll never stumble.
 - *Exegetical Note:* Locked vocative plural ἀδελφοί is rendered ‘brothers’ in OAV and inclusively ‘brothers and sisters’ in OLV/ODV in keeping with standard Koine inclusive plural usage. Present middle infinitive βεβαίαν ... ποιεῖσθαι (‘make firm/ratify,’ a legal metaphor for validating a contract) shows that fruitful obedience confirms God’s sovereign κλῆσις (‘calling’) and ἐκλογή (‘election/choice’). Emphatic double negation with aorist subjunctive οὐ μὴ πταίσητέ ποτε (‘you shall never ever stumble’) anticipates Jude 24 (ἀπταίστους, ‘from stumbling’).
 
 ### 2 Peter 1:11
@@ -104,7 +104,7 @@
 
 - **Analytical (OAV):** For thus richly will be furnished to you the entrance into the eternal kingdom of our Lord and Savior, Jesus Christ.
 - **Literary (OLV):** For in this way a lavish entrance into the eternal kingdom of our Lord and Savior, Jesus Christ, will be supplied to you.
-- **Dynamic (ODV):** And in this way, a grand, generous welcome will be thrown open for you into the eternal kingdom of our Lord and Savior, Jesus Christ.
+- **Dynamic (ODV):** That way you’ll receive a rich welcome into the eternal kingdom of our Lord and Savior, Jesus Christ.
 - *Exegetical Note:* Future passive ἐπιχορηγηθήσεται deliberately echoes the imperative ἐπιχορηγήσατε in v. 5: as believers lavishly supply virtue in faith, God lavishly supplies a royal entry (εἴσοδος) into the ‘eternal’ (locked αἰώνιος) kingdom of Christ. Once again Granville Sharp’s syntax links Κύριος and Σωτήρ under a single article (τοῦ Κυρίου ἡμῶν καὶ Σωτῆρος Ἰησοῦ Χριστοῦ), paralleling v. 1.
 
 ## Peter’s Reminder Before His Departure (1:12–15)
@@ -114,7 +114,7 @@
 
 - **Analytical (OAV):** Therefore I will be-about always to remind you concerning these [things], even-though knowing and having-been-established in the present truth.
 - **Literary (OLV):** For this reason, I will make it my aim always to remind you of these things, even though you already know them and stand firmly established in the truth present among you.
-- **Dynamic (ODV):** That is why I will always make it my aim to keep reminding you of these truths, even though you already know them and stand solidly grounded in the truth you have received.
+- **Dynamic (ODV):** So I’ll always keep reminding you of these truths, even though you know them and stand firm in the truth you have.
 - *Exegetical Note:* SR-GNT reads μελλήσω (‘I will be ready / I intend,’ attested by 𝔓⁷², ℵ, A, B, C, P), an unusual future of μέλλω meaning ‘I shall always be about to’; the Byzantine Majority Text smooths this into the litotes οὐκ ἀμελήσω (‘I will not neglect,’ K, L, Ψ). Perfect participles εἰδότας (‘knowing’) and ἐστηριγμένους (‘having been firmly established’) honor the readers’ maturity while underscoring the need for steady remembrance of locked ἀλήθεια (‘truth’).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Διὸ οὐκ ἀμελήσω ἀεὶ ὑμᾶς ὑπομιμνῄσκειν περὶ τούτων, καίπερ εἰδότας, καὶ ἐστηριγμένους ἐν τῇ παρούσῃ ἀληθείᾳ.`
 
@@ -123,7 +123,7 @@
 
 - **Analytical (OAV):** And I consider [it] right, as-long-as I am in this tent-dwelling, to stir you up in [a] reminder,
 - **Literary (OLV):** And I consider it right, as long as I live in this earthly tent, to rouse you by a reminder,
-- **Dynamic (ODV):** I believe it is only right, as long as I am still living in this temporary tent of a body, to keep jogging your memory and waking you up,
+- **Dynamic (ODV):** As long as I live in this tent of a body, I think it’s right to wake you up with reminders.
 - *Exegetical Note:* Metaphor σκήνωμα (‘tent, temporary dwelling,’ cf. 2 Cor 5:1–4) presents mortal earthly existence as a fragile pilgrim shelter soon to be folded up. Verb διεγείρειν (‘arouse completely, stir awake,’ repeated in 3:1) frames apostolic writing as pastoral vigilance. SR-GNT and Byzantine differ only in apostrophe and punctuation.
 - *Byzantine Majority ($\mathfrak{M}$):* `Δίκαιον δὲ ἡγοῦμαι, ἐφ’ ὅσον εἰμὶ ἐν τούτῳ τῷ σκηνώματι, διεγείρειν ὑμᾶς ἐν ὑπομνήσει·`
 
@@ -132,7 +132,7 @@
 
 - **Analytical (OAV):** knowing that swift is the laying-aside of my tent-dwelling, just-as also our Lord, Jesus Christ, made-clear to me.
 - **Literary (OLV):** knowing that the putting off of my tent is soon to come, just as our Lord Jesus Christ also disclosed to me.
-- **Dynamic (ODV):** because I know I will soon have to fold up this earthly tent, just as our Lord Jesus Christ clearly revealed to me.
+- **Dynamic (ODV):** I know I’ll soon fold up this tent, just as our Lord Jesus Christ showed me.
 - *Exegetical Note:* Noun ἀπόθεσις (‘putting off, laying aside,’ like stripping off a garment or striking a tent) paired with adjective ταχινή (‘imminent/swift,’ reused ominously of the false teachers’ ruin in 2:1) evokes Jesus’ prophecy of Peter’s martyrdom in John 21:18–19 (ἐδήλωσεν, ‘disclosed/made clear’).
 
 ### 2 Peter 1:15
@@ -140,7 +140,7 @@
 
 - **Analytical (OAV):** And I will also be diligent at-every-time for you to have [the means], after my departure, to make remembrance of these [things].
 - **Literary (OLV):** And I will strive diligently so that after my departure you may always have the means to keep these things in remembrance.
-- **Dynamic (ODV):** So I will do everything I can to make sure that long after I am gone, you will always have a way to recall these truths clearly.
+- **Dynamic (ODV):** I’ll also make sure that after I’m gone, you’ll always be able to recall these things.
 - *Exegetical Note:* Noun ἔξοδος (‘departure, exodus’) is a deliberate double echo—both of Israel’s liberating Exodus and of the Transfiguration scene in Luke 9:31, where Moses and Elijah spoke with Jesus about his impending ἔξοδος in Jerusalem, seamlessly bridging Peter’s testament to the Transfiguration eyewitness account in vv. 16–18.
 
 ## Eyewitnesses of Majesty and the Confirmed Prophetic Word (1:16–21)
@@ -150,7 +150,7 @@
 
 - **Analytical (OAV):** For not having-followed-after cleverly-devised myths did we make-known to you the power and coming of our Lord Jesus Christ, but having-become eyewitnesses of that [one’s] majesty.
 - **Literary (OLV):** For we were not chasing artfully fabricated myths when we announced to you the power and coming of our Lord Jesus Christ; rather, we had become direct eyewitnesses of his majesty.
-- **Dynamic (ODV):** We were not repeating cleverly invented legends when we told you about the power and glorious coming of our Lord Jesus Christ—no, we saw his royal majesty with our very own eyes.
+- **Dynamic (ODV):** We weren’t following cleverly invented myths when we told you about the power and coming of our Lord Jesus Christ. We saw his majesty with our own eyes.
 - *Exegetical Note:* Perfect passive participle σεσοφισμένοις (‘artfully fabricated, sophistically devised’) counters opponents who dismissed Christ’s promised return as myth. Noun ἐπόπται (NT hapax, used in Hellenistic religion for initiated eyewitnesses granted a direct vision of divine splendor) underscores authentic apostolic testimony to Christ’s δύναμις (‘power’) and locked παρουσία (‘coming’—royal arrival, foreshadowed on the mount of Transfiguration and consummated in 3:4, 12).
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὐ γὰρ σεσοφισμένοις μύθοις ἐξακολουθήσαντες ἐγνωρίσαμεν ὑμῖν τὴν τοῦ κυρίου ἡμῶν Ἰησοῦ χριστοῦ δύναμιν καὶ παρουσίαν, ἀλλ’ ἐπόπται γενηθέντες τῆς ἐκείνου μεγαλειότητος.`
 
@@ -159,7 +159,7 @@
 
 - **Analytical (OAV):** For having-received from God [the] Father honor and glory, such [a] voice having-been-borne to him by the Majestic Glory, ‘This is my Son, the beloved, in whom I myself was well-pleased’—
 - **Literary (OLV):** For he received honor and glory from God the Father when a voice such as this was borne to him from the Majestic Glory: ‘This is my Son, the beloved, in whom I myself delight.’
-- **Dynamic (ODV):** He received honor and glory from God the Father when a voice spoke to him from the Magnificent Glory itself: ‘This is my dearly loved Son, who brings me great delight.’
+- **Dynamic (ODV):** He received honor and glory from God the Father when a voice spoke from the Majestic Glory: ‘This is my beloved Son, in whom I am well pleased.’
 - *Exegetical Note:* The Greek sentence is an eloquent anacoluthon: participial Λαβὼν γάρ (‘For having received’) carries no finite main verb of its own before v. 18 shifts to ‘and this voice we ourselves heard.’ OAV mirrors the suspended participial syntax, while OLV and ODV supply the natural finite clause. Reverent circumlocution ἡ Μεγαλοπρεπὴς Δόξα (‘the Majestic Glory’) recalls the Shekinah cloud of the Transfiguration (Matt 17:5; Mark 9:7; Luke 9:35), and aorist εὐδόκησα reflects prophetic/stative delight (‘I am well pleased’). Passive participle ἐνεχθείσης (‘borne/brought’) prepares the same root φέρω used for Spirit-borne prophecy in v. 21.
 
 ### 2 Peter 1:18
@@ -167,7 +167,7 @@
 
 - **Analytical (OAV):** and this voice we ourselves heard out of heaven, having-been-borne, being with him on the holy mountain.
 - **Literary (OLV):** And we heard that very voice carried down from heaven ourselves, when we were with him on the holy mountain.
-- **Dynamic (ODV):** We ourselves heard that very voice coming down from heaven while we stood there with him on the holy mountain.
+- **Dynamic (ODV):** We ourselves heard that voice come from heaven while we were with him on the holy mountain.
 - *Exegetical Note:* Emphatic nominative ἡμεῖς (‘we ourselves’) reinforces direct apostolic hearing alongside eyewitness sight (v. 16). Calling the unnamed Transfiguration peak ‘the holy mountain’ (locked ἅγιος) casts it in the lineage of Sinai and Zion as the place of God’s self-revelation. SR-GNT orders ἐν τῷ ἁγίῳ ὄρει (𝔓⁷², ℵ, B, C, P); the Byzantine Majority Text places the adjective postpositively (ἐν τῷ ὄρει τῷ ἁγίῳ, A, K, L).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ ταύτην τὴν φωνὴν ἡμεῖς ἠκούσαμεν ἐξ οὐρανοῦ ἐνεχθεῖσαν, σὺν αὐτῷ ὄντες ἐν τῷ ὄρει τῷ ἁγίῳ.`
 
@@ -176,7 +176,7 @@
 
 - **Analytical (OAV):** And we have more-firm the prophetic word, to which you do well paying-attention, as to [a] lamp shining in [a] murky place, until day dawns-through and [the] morning-star rises in your hearts.
 - **Literary (OLV):** And so we hold the prophetic word even more firmly confirmed; you do well to heed it closely, like a lamp glowing in a murky place, until day breaks and the morning star rises in your hearts.
-- **Dynamic (ODV):** Because of that, we have an even stronger confirmation of the prophets’ message. You would do well to keep your eyes fixed on it, like a lamp glowing in a gloomy room, until the new day breaks and the morning star rises bright in your hearts.
+- **Dynamic (ODV):** So we hold the prophets’ message even more firmly. Pay close attention to it, like a lamp shining in a dark place, until day dawns and the morning star rises in your hearts.
 - *Exegetical Note:* Predicative comparative βεβαιότερον (‘confirmed all the more / made more sure’) means the Transfiguration ratified Old Testament messianic prophecy rather than superseding it. Rare adjective αὐχμηρός (‘squalid, dark, murky’) depicts the present age awaiting eschatological light, while NT hapax φωσφόρος (‘light-bringer / morning star,’ Venus heralding sunrise, cf. Num 24:17; Rev 22:16) evokes Christ’s dawning advent illuminating believers’ hearts.
 
 ### 2 Peter 1:20
@@ -184,7 +184,7 @@
 
 - **Analytical (OAV):** Knowing this first, that no prophecy of Scripture comes-to-be of one’s-own interpretation.
 - **Literary (OLV):** First of all, understand this: no prophecy of Scripture arises from a person’s own interpretation.
-- **Dynamic (ODV):** First and foremost, keep this firmly in mind: no prophecy in Scripture ever came from a prophet’s own private interpretation or personal spin.
+- **Dynamic (ODV):** Know this first: no prophecy of Scripture comes from a person’s own interpretation.
 - *Exegetical Note:* Greek πᾶσα ... οὐ is a Semitic universal negation (‘no prophecy ... at all’). Crucially, ἰδίας ἐπιλύσεως οὐ γίνεται (‘does not come about from private unloosing/interpretation,’ with NT hapax ἐπίλυσις, ‘untying/explanation’) is explained immediately by γάρ in v. 21: Scripture’s prophecies did not originate in any prophet’s private human decoding of visions—and by corollary cannot be twisted by self-styled interpreters (cf. 3:16).
 
 ### 2 Peter 1:21
@@ -192,7 +192,7 @@
 
 - **Analytical (OAV):** For not by [the] will of man was prophecy ever borne, but being-carried-along by [the] Holy Spirit, holy men spoke from God.
 - **Literary (OLV):** For no prophecy was ever brought forth by human will; rather, holy men spoke from God as they were carried along by the Holy Spirit.
-- **Dynamic (ODV):** Prophecy never sprang from mere human desire; instead, holy people spoke God’s own message as the Holy Spirit carried them along.
+- **Dynamic (ODV):** No prophecy ever came by human will. Instead, holy people spoke from God as the Holy Spirit carried them along.
 - *Exegetical Note:* The verb φέρω links divine revelation across vv. 17–21: just as the Father’s voice was ‘borne’ from heaven (vv. 17–18), prophecy was never ‘borne’ (ἠνέχθη) by human volition, but spokesmen were ‘carried along’ (φερόμενοι, a nautical image of a ship propelled by wind, cf. Acts 27:15, 17) by the Holy Spirit (locked πνεῦμα / ἅγιος). SR-GNT reads ἐλάλησαν ἀπὸ Θεοῦ ἅγιοι ἄνθρωποι (‘holy men spoke from God,’ attested by ℵ, A, C, P, Ψ), combining the prepositional origin ἀπὸ Θεοῦ (with 𝔓⁷², B, which omit ἅγιοι) and the adjective ἅγιοι (whereas the Byzantine Majority Text reads ἅγιοι θεοῦ ἄνθρωποι, ‘holy men of God’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὐ γὰρ θελήματι ἀνθρώπου ἠνέχθη ποτὲ προφητεία, ἀλλ’ ὑπὸ πνεύματος ἁγίου φερόμενοι ἐλάλησαν ἅγιοι θεοῦ ἄνθρωποι.`
 
@@ -205,7 +205,7 @@
 
 - **Analytical (OAV):** Now false-prophets also came-to-be among the people, just-as also among you there will be false-teachers, who will secretly-bring-in heresies of destruction, even denying the Master who bought them, bringing upon themselves swift destruction.
 - **Literary (OLV):** Yet false prophets also appeared among the people, just as false teachers will emerge among you. These will stealthily introduce destructive heresies, even disowning the Master who bought them and bringing swift destruction upon themselves.
-- **Dynamic (ODV):** False prophets also appeared among Israel in the past, and in the very same way false teachers will arise among you. They will quietly smuggle in ruinous teachings—even disowning the Sovereign Master who purchased them—and bring sudden destruction down on their own heads.
+- **Dynamic (ODV):** False prophets also arose among the people, just as false teachers will appear among you. They’ll secretly bring in destructive heresies, even denying the Master who bought them, bringing swift destruction on themselves.
 - *Exegetical Note:* Opening aorist ἐγένοντο (‘arose/came to be’) contrasts Israel’s past ψευδοπροφῆται (‘false prophets’) with the church’s coming ψευδοδιδάσκαλοι (locked ‘false teachers,’ a New Testament hapax legomenon). Verb παρεισάξουσιν (‘smuggle in alongside’) parallels Jude 4’s παρεισέδυσαν (‘slipped in stealthily’), and τὸν ἀγοράσαντα αὐτοὺς Δεσπότην ἀρνούμενοι (‘denying the Master who bought them’) echoes Jude 4’s denial of Christ as Δεσπότης (‘Master’), invoking redemption imagery from the slave market (ἀγοράζω) and Deuteronomy 32:6. Adjective ταχινήν (‘swift’) recalls Peter’s imminent death in 1:14, framing the false teachers’ ruin as equally certain.
 
 ### 2 Peter 2:2
@@ -213,7 +213,7 @@
 
 - **Analytical (OAV):** And many will follow-after their licentious-ways, because of whom the way of the truth will be blasphemed.
 - **Literary (OLV):** And many will follow their licentious ways, and on their account the way of truth will be maligned.
-- **Dynamic (ODV):** Many people will copy their shameless immorality, and because of them outsiders will slander the way of truth.
+- **Dynamic (ODV):** Many will follow their shameless ways, and because of them people will slander the way of truth.
 - *Exegetical Note:* Plural ἀσελγείαις denotes unrestrained, flagrant sensual excesses (cf. Jude 4). Because believers’ conduct represents the gospel publicly, the false teachers’ license brings ‘the way of truth’ (ἡ ὁδὸς τῆς ἀληθείας, locked ἀλήθεια ‘truth’) into open disrepute (locked βλασφημέω: ‘blasphemed’ OAV / ‘maligned’ OLV / ‘slandered’ ODV, echoing Isa 52:5 LXX).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ πολλοὶ ἐξακολουθήσουσιν αὐτῶν ταῖς ἀσελγείαις, δι’ οὓς ἡ ὁδὸς τῆς ἀληθείας βλασφημηθήσεται.`
 
@@ -222,7 +222,7 @@
 
 - **Analytical (OAV):** And in greed with fabricated words they will trade-in you; for whom the judgment from-of-old is not idle, and their destruction is not drowsing.
 - **Literary (OLV):** And in their greed they will exploit you with fabricated words. Their condemnation, pronounced long ago, does not stand idle, and their destruction does not slumber.
-- **Dynamic (ODV):** Driven by greed, they will treat you like merchandise, selling you made-up stories. Yet the verdict passed against them long ago has never grown sluggish, and their coming ruin is wide awake.
+- **Dynamic (ODV):** In greed they’ll exploit you with made-up stories. Yet the judgment pronounced on them long ago isn’t idle, and their destruction isn’t sleeping.
 - *Exegetical Note:* Commercial verb ἐμπορεύομαι (‘traffic in, turn into merchandise’) exposes mercenary teachers who market πλαστοῖς λόγοις (‘molded/fabricated arguments’). In vivid personification, their κρίμα (‘verdict/condemnation’) ‘does not stand idle’ (οὐκ ἀργεῖ) and their ἀπώλεια (‘destruction’) ‘does not nod off’ (οὐ νυστάζει). SR-GNT reads present tense νυστάζει (𝔓⁷², ℵ, A, B, C, P); the Byzantine Majority Text reads future νυστάξει (‘will not slumber,’ K, L).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ ἐν πλεονεξίᾳ πλαστοῖς λόγοις ὑμᾶς ἐμπορεύσονται· οἷς τὸ κρίμα ἔκπαλαι οὐκ ἀργεῖ, καὶ ἡ ἀπώλεια αὐτῶν οὐ νυστάξει.`
 
@@ -233,7 +233,7 @@
 
 - **Analytical (OAV):** For if God did not spare angels having-sinned, but having-cast-[them]-into-Tartarus in pits of gloom handed-[them]-over being-kept for judgment,
 - **Literary (OLV):** For if God did not spare angels when they sinned, but cast them into Tartarus and committed them to pits of gloom to be kept for judgment;
-- **Dynamic (ODV):** Consider what God has done before: he did not spare even angels when they sinned, but hurled them down into Tartarus, confining them in dark subterranean pits to be held until judgment;
+- **Dynamic (ODV):** God didn’t spare even angels when they sinned. He cast them into Tartarus in pits of gloom, holding them for judgment.
 - *Exegetical Note:* Begins a monumental conditional sentence (protasis vv. 4–8, apodosis v. 9) citing three ancient precedents paralleling Jude 5–7. Verb ταρταρόω (‘cast into Tartarus,’ the subterranean abyss of Greek antiquity and Hellenistic Judaism, 1 Enoch 20:2) is a New Testament hapax legomenon. SR-GNT reads σειροῖς (‘pits/underground caverns,’ variant spelling of σιρός, attested by ℵ, A, B, C) rather than the Byzantine Majority Text’s σειραῖς (‘chains/cords,’ supported by 𝔓⁷², K, L, P, assimilating to Jude 6’s δεσμοῖς). Noun ζόφος (‘gloom’) and locked verb τηρέω (‘kept’ / ‘held’) mirror Jude 6 directly.
 - *Byzantine Majority ($\mathfrak{M}$):* `Εἰ γὰρ ὁ θεὸς ἀγγέλων ἁμαρτησάντων οὐκ ἐφείσατο, ἀλλὰ σειραῖς ζόφου ταρταρώσας παρέδωκεν εἰς κρίσιν τηρουμένους·`
 
@@ -242,7 +242,7 @@
 
 - **Analytical (OAV):** and did not spare [the] ancient world, but guarded Noah [as] eighth, [a] herald of righteousness, having-brought [a] flood upon [a] world of ungodly [people],
 - **Literary (OLV):** and if he did not spare the ancient world, yet guarded Noah—a herald of righteousness—as one of eight when he unleashed a flood upon an ungodly world;
-- **Dynamic (ODV):** and he did not spare the ancient world either, though he protected Noah—a preacher of righteousness—along with seven others when he unleashed the flood upon that ungodly world;
+- **Dynamic (ODV):** He didn’t spare the ancient world either, though he guarded Noah, a herald of righteousness, with seven others when he brought a flood on that ungodly world.
 - *Exegetical Note:* Classic Greek idiom ὄγδοον Νῶε (‘Noah as eighth’) means Noah together with seven others (his wife, three sons, and their wives, cf. 1 Pet 3:20). Calling Noah δικαιοσύνης κήρυκα (‘herald of righteousness,’ locked δικαιοσύνη) reflects Jewish Second Temple tradition (cf. Josephus, Ant. 1.74; 1 Clem. 7:6) while contrasting his faithfulness with the ‘world of the ungodly’ (κόσμῳ ἀσεβῶν, locked ἀσεβής).
 
 ### 2 Peter 2:6
@@ -250,7 +250,7 @@
 
 - **Analytical (OAV):** and having-reduced-to-ashes [the] cities of Sodom and Gomorrah he condemned [them], having-set [them as an] example of [those] about to act-ungodly,
 - **Literary (OLV):** and if he condemned the cities of Sodom and Gomorrah by turning them to ashes, setting them up as an example for those who will act ungodly;
-- **Dynamic (ODV):** and he condemned the cities of Sodom and Gomorrah by burning them to ashes, making them a warning for everyone who would go on to live an ungodly life;
+- **Dynamic (ODV):** He burned Sodom and Gomorrah to ashes and condemned them, setting an example for future ungodly people.
 - *Exegetical Note:* NT hapax τεφρόω (‘reduce to ashes’) vividly recalls Genesis 19:24–28 and parallels Jude 7’s warning example (ὑπόδειγμα here; δεῖγμα in Jude 7). Perfect participle τεθεικώς (‘having set as an enduring precedent’) emphasizes the ongoing moral warning for all who ‘act ungodly’ (ἀσεβεῖν, locked cognate of ἀσεβής). SR-GNT omits καταστροφῇ (‘to overthrow/ruin,’ omitted by 𝔓⁷², B, C*); the Byzantine Majority Text includes it (ℵ, A, C2, K, L).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ πόλεις Σοδόμων καὶ Γομόρρας τεφρώσας καταστροφῇ κατέκρινεν, ὑπόδειγμα μελλόντων ἀσεβεῖν τεθεικώς·`
 
@@ -259,7 +259,7 @@
 
 - **Analytical (OAV):** and rescued righteous Lot, being-worn-down by the conduct of the lawless in licentiousness
 - **Literary (OLV):** and if he rescued righteous Lot, who was sorely distressed by the licentious conduct of lawless people
-- **Dynamic (ODV):** and yet he rescued righteous Lot, who was deeply worn down by the shameless, unrestrained way of life of those lawless people
+- **Dynamic (ODV):** Yet he rescued righteous Lot, who was worn down by the shameless conduct of lawless people.
 - *Exegetical Note:* Present passive participle καταπονούμενον (‘worn out, oppressed’) captures Lot’s sustained inner anguish amid Sodom’s ἀσέλγεια (‘licentiousness’) and locked ἀναστροφή (‘conduct’ OAV/OLV / ‘way of life’ ODV). Adjective ἄθεσμος (‘lawless, defying established order’) recurs at 3:17, directly linking Sodom’s citizens with the letter’s false teachers.
 
 ### 2 Peter 2:8
@@ -267,7 +267,7 @@
 
 - **Analytical (OAV):** (for by sight and hearing that righteous [man], dwelling among them day after day, was tormenting [his] righteous soul with [their] lawless works)—
 - **Literary (OLV):** (for as that righteous man lived among them day after day, he suffered constant torment in his righteous soul over the lawless deeds he saw and heard)—
-- **Dynamic (ODV):** (because day after day, living right in the middle of them, that righteous man felt his soul torn apart by the lawless deeds he kept seeing and hearing)—
+- **Dynamic (ODV):** Day after day, living among them, that righteous man felt his soul tormented by the lawless deeds he saw and heard.
 - *Exegetical Note:* Parenthetical explanation highlights the three-fold repetition of δίκαιος across vv. 7–8 (righteous Lot / that righteous man / righteous soul) and uses imperfect ἐβασάνιζεν (‘kept tormenting / was continuously tormented’) to portray unrelenting daily grief over Sodom’s ‘lawless works’ (ἀνόμοις ἔργοις, locked ἔργον).
 
 ### 2 Peter 2:9
@@ -275,7 +275,7 @@
 
 - **Analytical (OAV):** [then the] Lord knows [how] to rescue godly [people] out of trial, and to keep unrighteous [people] being-punished for [the] day of judgment,
 - **Literary (OLV):** then the Lord knows how to deliver the godly out of trial, while keeping the unrighteous under punishment for the day of judgment,
-- **Dynamic (ODV):** then the Lord surely knows how to rescue godly people from trials, while keeping the unrighteous under punishment until judgment day,
+- **Dynamic (ODV):** So the Lord knows how to rescue godly people from trials, while keeping the unrighteous under punishment for judgment day.
 - *Exegetical Note:* The apodosis resolving vv. 4–8 pairs God’s deliverance of the εὐσεβεῖς (‘godly,’ locked cognate of εὐσέβεια) from πειρασμός (locked ‘trial’) with his forensic detention (locked τηρέω ‘keep’) of the unrighteous for ‘the day of judgment’ (locked κρίσις). Present passive participle κολαζομένους (‘being punished / held under punishment’) indicates that the wicked already experience preliminary penalty before the final assize.
 
 ### 2 Peter 2:10
@@ -283,7 +283,7 @@
 
 - **Analytical (OAV):** and especially those going after flesh in desire of defilement and despising lordship. Daring, self-willed [men], they do not tremble blaspheming glorious-ones,
 - **Literary (OLV):** and especially those who walk after the flesh in defiling desire and despise authority. Bold and self-willed, they have no fear in reviling the glorious ones,
-- **Dynamic (ODV):** and above all those who chase after corrupting physical cravings and scorn sovereign authority. Reckless and self-centered, they do not even flinch as they insult angelic majesties,
+- **Dynamic (ODV):** That’s especially true for those who chase corrupting fleshly desires and scorn authority. Bold and self-willed, they don’t tremble to insult angelic majesties,
 - *Exegetical Note:* Mirrors Jude 8’s exact triad of vices: defiling σάρξ (‘flesh’ driven by locked ἐπιθυμία ‘desire’), scorning κυριότης (‘lordship/authority’), and reviling plural δόξας (locked: ‘glorious-ones’ OAV / ‘glorious ones’ OLV / ‘angelic majesties’ ODV—exalted celestial powers, whether faithful or fallen angels; cf. Jude 8–9). Locked βλασφημέω (‘blaspheming’ OAV / ‘reviling’ OLV / ‘insult’ ODV) sets up the a fortiori contrast with angels in v. 11.
 
 ### 2 Peter 2:11
@@ -291,7 +291,7 @@
 
 - **Analytical (OAV):** whereas angels, being greater in strength and power, do not bring against them before [the] Lord [a] blasphemous judgment.
 - **Literary (OLV):** even though angels, far greater in strength and power, refrain from bringing a reviling judgment against them before the Lord.
-- **Dynamic (ODV):** even though angels, who are far stronger and more powerful than they are, refuse to bring a slanderous verdict against them in the Lord’s presence.
+- **Dynamic (ODV):** even though angels, stronger and more powerful than they are, won’t bring a slanderous verdict against them before the Lord.
 - *Exegetical Note:* Generalizes the specific Michael-and-Satan tradition cited in Jude 9: even mighty angels refrain from bringing ‘a blasphemous/reviling judgment’ (βλάσφημον κρίσιν, locked κρίσις / βλασφημέω cognate) against celestial beings before the Lord (παρὰ Κυρίῳ), leaving condemnation to God alone.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅπου ἄγγελοι, ἰσχύϊ καὶ δυνάμει μείζονες ὄντες, οὐ φέρουσιν κατ’ αὐτῶν παρὰ κυρίῳ βλάσφημον κρίσιν.`
 
@@ -302,7 +302,7 @@
 
 - **Analytical (OAV):** But these, as unreasoning creatures having-been-born natural for capture and destruction, blaspheming in [things] which they are-ignorant-of, in their destruction will also be destroyed,
 - **Literary (OLV):** But these people, like unreasoning creatures born by instinct to be caught and destroyed, revile matters they do not understand; and in their very destruction they too will be destroyed,
-- **Dynamic (ODV):** These people act like mindless wild animals, born purely by instinct to be trapped and killed. They speak evil of realities they know nothing about, and they too will be destroyed in the very destruction they invite—
+- **Dynamic (ODV):** These people are like unreasoning animals, born by instinct to be caught and killed. They slander what they don’t understand, and they’ll be destroyed in their own destruction,
 - *Exegetical Note:* Parallels Jude 10 with biting three-fold wordplay on the φθορ- root (εἰς ... φθοράν ... ἐν τῇ φθορᾷ αὐτῶν καὶ φθαρήσονται, ‘for destruction ... in their destruction they too will be destroyed’). SR-GNT reads γεγεννημένα φυσικά (perfect passive participle of γεννάω, ‘born natural,’ 𝔓⁷², ℵ, A, B) and simple passive καὶ φθαρήσονται (𝔓⁷², ℵ*, A, B); the Byzantine Majority Text orders φυσικὰ γεγενημένα (from γίνομαι) and compounds καταφθαρήσονται.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὗτοι δέ, ὡς ἄλογα ζῷα φυσικὰ γεγενημένα εἰς ἅλωσιν καὶ φθοράν, ἐν οἷς ἀγνοοῦσιν βλασφημοῦντες, ἐν τῇ φθορᾷ αὐτῶν καταφθαρήσονται,`
 
@@ -311,7 +311,7 @@
 
 - **Analytical (OAV):** being-wronged [as the] wage of unrighteousness, considering [as] pleasure the carousing in daytime, stains and blemishes, reveling in their deceptions while feasting-together with you,
 - **Literary (OLV):** suffering harm as the wage for their wrongdoing. They regard carousing in broad daylight as their delight. They are stains and blemishes, indulging in their deceptions as they banquet alongside you.
-- **Dynamic (ODV):** repaid with harm as the wages of their wrongdoing. Their pleasure is wild indulgence in broad daylight. They are stains and blemishes, gloating in their deceptions while feasting at your table.
+- **Dynamic (ODV):** paid back with harm as the wages of wrongdoing. They love wild indulgence in broad daylight. They’re stains and blemishes, reveling in their deceptions while feasting with you.
 - *Exegetical Note:* Two major SR-GNT text-critical cruxes occur here. First, SR-GNT reads the striking paronomasia ἀδικούμενοι μισθὸν ἀδικίας (‘suffering wrong/harm as the wage of wrongdoing,’ attested by 𝔓⁷², ℵ*, B, P), whereas the Byzantine Majority Text smooths the idiom to κομιούμενοι (‘receiving the wage of wrongdoing,’ ℵ2, A, C, K, L). Second, SR-GNT retains ἐν ταῖς ἀπάταις αὐτῶν (‘in their deceptions,’ supported by 𝔓⁷², ℵ, A*, C, K, P, 𝔐), whereas B and Aᶜ read ἀγάπαις (‘in their love feasts’), assimilating to Jude 12. Notice also the deliberate echo of σπιλάδες (Jude 12) in σπίλοι καὶ μῶμοι (‘stains and blemishes,’ later inverted in 3:14’s ἄσπιλοι καὶ ἀμώμητοι) and the τρυφ- wordplay (τρυφήν / ἐντρυφῶντες, ‘carousing / reveling’).
 - *Byzantine Majority ($\mathfrak{M}$):* `κομιούμενοι μισθὸν ἀδικίας, ἡδονὴν ἡγούμενοι τὴν ἐν ἡμέρᾳ τρυφήν, σπίλοι καὶ μῶμοι, ἐντρυφῶντες ἐν ταῖς ἀπάταις αὐτῶν συνευωχούμενοι ὑμῖν,`
 
@@ -320,7 +320,7 @@
 
 - **Analytical (OAV):** having eyes full of [an] adulteress and never-ceasing from sin, enticing unstable souls, having [a] heart having-been-trained in greed, children of [a] curse;
 - **Literary (OLV):** Their eyes are full of an adulteress and never cease from sin; they lure unstable souls with bait; their hearts are drilled in greed—children under a curse!
-- **Dynamic (ODV):** Their eyes are constantly hunting for an adulteress and can never get enough of sin. They bait unstable people into their trap, with hearts thoroughly practiced in greed—they are truly cursed!
+- **Dynamic (ODV):** Their eyes are full of adultery and never stop sinning. They lure unstable souls, with hearts trained in greed. They’re cursed children!
 - *Exegetical Note:* Concrete Greek μεστοὺς μοιχαλίδος literally reads ‘full of an adulteress’ (preserved in OAV and vivid ODV), pairing predatory lust with NT hapax ἀκαταπαύστους (‘unstoppable, insatiable’) for locked ἁμαρτία (‘sin’). Fishing metaphor δελεάζοντες (‘luring with bait,’ repeated in v. 18) and athletic participle γεγυμνασμένην (‘exercised/drilled like a gymnast’ in greed) lead to the Semitic indictment κατάρας τέκνα (‘children of a curse’).
 
 ### 2 Peter 2:15
@@ -328,7 +328,7 @@
 
 - **Analytical (OAV):** having-left [the] straight way, they went-astray, having-followed-after the way of Balaam, [son] of Bosor, who loved [the] wage of unrighteousness,
 - **Literary (OLV):** Forsaking the straight path, they have wandered astray; they have followed the way of Balaam, son of Bosor, who loved the wage of wrongdoing,
-- **Dynamic (ODV):** They have walked off the straight road and lost their way, following the path of Balaam son of Bosor, who loved the profit he could make from doing wrong,
+- **Dynamic (ODV):** They left the straight path and wandered off, following Balaam son of Bosor, who loved the wages of wrongdoing.
 - *Exegetical Note:* Parallels Jude 11 in invoking Balaam (Num 22–24; 31:16) as the archetype of mercenary false prophecy that lures God’s people into immorality for gain—reusing v. 13’s μισθὸν ἀδικίας (‘wage of wrongdoing’) with locked ἀγαπάω (‘loved’ perversely). SR-GNT reads Βοσόρ (‘Bosor,’ attested by 𝔓⁷², A, C, K, L, 𝔐), reflecting a Galilean Aramaic phonetic shift of Hebrew ‘Beor’ (Βεώρ in ℵ*, B).
 
 ### 2 Peter 2:16
@@ -336,7 +336,7 @@
 
 - **Analytical (OAV):** yet had [a] rebuke of his-own transgression: [a] speechless beast-of-burden, having-spoken in [a] human’s voice, restrained the prophet’s madness.
 - **Literary (OLV):** yet he met a rebuke for his own transgression: a mute donkey spoke in a human voice and halted the prophet’s madness.
-- **Dynamic (ODV):** yet he was put in his place for his lawbreaking when a speechless donkey spoke in a human voice and stopped the prophet’s senseless madness.
+- **Dynamic (ODV):** Yet he was rebuked for his crime. A mute donkey spoke with a human voice and stopped the prophet’s madness.
 - *Exegetical Note:* Sharp Greek assonance links παρανομίας (‘transgression’) and παραφρονίαν (‘madness/folly,’ NT hapax). Referring to Balaam’s donkey (Num 22:28–30) simply as ὑποζύγιον ἄφωνον (‘a speechless beast under the yoke’) sharpens the irony: a mute animal proved wiser than a famous prophet blinded by greed.
 
 ## Waterless Springs and Return to Bondage (2:17–22)
@@ -346,7 +346,7 @@
 
 - **Analytical (OAV):** These are waterless springs and mists being-driven by [a] storm-gust, for whom the gloom of darkness has been kept.
 - **Literary (OLV):** These people are dry springs and mists swept along by a gale; for them the gloom of darkness has been kept.
-- **Dynamic (ODV):** These teachers are dried-up springs and storm-scattered mists—all promise, no water—and the deepest gloom of darkness is reserved for them.
+- **Dynamic (ODV):** These people are dry springs and storm-driven mists. The gloom of darkness is reserved for them.
 - *Exegetical Note:* Directly parallels Jude 12–13. SR-GNT reads καὶ ὁμίχλαι (‘and mists,’ 𝔓⁷², ℵ, A, B, C) and ends at τετήρηται (‘has been kept/reserved,’ 𝔓⁷², ℵ, B), whereas the Byzantine Majority Text assimilates to Jude 12–13 with νεφέλαι (‘clouds’) and adds εἰς αἰῶνα (‘forever’). Locked verb τηρέω (‘has been kept’ OAV / ‘has been reserved’ OLV–ODV) links vv. 4, 9, 17 and 3:7.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὗτοί εἰσιν πηγαὶ ἄνυδροι, νεφέλαι ὑπὸ λαίλαπος ἐλαυνόμεναι, οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται.`
 
@@ -355,7 +355,7 @@
 
 - **Analytical (OAV):** For uttering swollen-[words] of emptiness, they entice in desires of flesh, by licentious-ways, those barely escaping those conducting-themselves in error,
 - **Literary (OLV):** For uttering swollen boasts of emptiness, they use desires of the flesh and shameless indulgence to lure those barely escaping from people who conduct themselves in error.
-- **Dynamic (ODV):** Mouthing pompous, hollow boasts, they use fleshly cravings and shameless indulgence to lure back newcomers who have barely broken free from a life of error.
+- **Dynamic (ODV):** With loud, empty boasts, they use fleshly cravings and shameless ways to lure those barely escaping a life of error.
 - *Exegetical Note:* Adjective ὑπέρογκα (‘swollen, overblown,’ matching Jude 16) paired with ματαιότης (‘emptiness/futility’) exposes the pretentious rhetoric of the teachers. SR-GNT reads ὀλίγως ἀποφεύγοντας (‘barely/just recently escaping,’ present participle, attested by ℵ, A, B), depicting fragile new converts; the Byzantine Majority Text reads ὄντως ἀποφυγόντας (‘who had truly escaped,’ aorist participle, K, L, P). Locked terms: ἐπιθυμία (‘desire/passion’), σάρξ (‘flesh’), ἀναστρέφω (‘conduct oneself / live’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὑπέρογκα γὰρ ματαιότητος φθεγγόμενοι, δελεάζουσιν ἐν ἐπιθυμίαις σαρκός, ἀσελγείαις, τοὺς ὄντως ἀποφυγόντας τοὺς ἐν πλάνῃ ἀναστρεφομένους,`
 
@@ -364,7 +364,7 @@
 
 - **Analytical (OAV):** promising freedom to them, themselves being slaves of corruption; for by whatever someone has been overcome, to this he has been enslaved.
 - **Literary (OLV):** Promising them liberty, they themselves remain slaves of corruption; for whatever masters someone, to that they have been enslaved.
-- **Dynamic (ODV):** They promise liberty, even though they themselves are slaves of corruption—because a person is a slave to whatever holds mastery over them.
+- **Dynamic (ODV):** They promise freedom, yet they’re slaves of corruption themselves. A person is a slave to whatever masters them.
 - *Exegetical Note:* Locked δοῦλος is rendered ‘slaves’ across all three tiers here to preserve the biting irony against libertine promises of ἐλευθερία (‘freedom’). Twin perfect passive/middle verbs ἥττηται (‘has been defeated/overcome’) and δεδούλωται (‘has been brought into slavery,’ omitting Byzantine ascensive καί before δεδούλωται) formulate a crisp moral maxim recalling John 8:34 and Romans 6:16.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐλευθερίαν αὐτοῖς ἐπαγγελλόμενοι, αὐτοὶ δοῦλοι ὑπάρχοντες τῆς φθορᾶς· ᾧ γάρ τις ἥττηται, τούτῳ καὶ δεδούλωται.`
 
@@ -373,7 +373,7 @@
 
 - **Analytical (OAV):** For if, having-escaped the defilements of the world in [the] full-knowledge of the Lord and Savior, Jesus Christ, yet having-been-entangled again in these they are overcome, the last [things] have become for them worse than the first.
 - **Literary (OLV):** For if, after escaping the world’s defilements through the full knowledge of the Lord and Savior, Jesus Christ, they are ensnared in them again and are defeated, their ending has become worse than their beginning.
-- **Dynamic (ODV):** If people escape the filth of this world through coming to know the Lord and Savior Jesus Christ, only to get tangled up in it again and conquered by it, they end up far worse off than before they started.
+- **Dynamic (ODV):** If they escape the world’s filth through true knowledge of our Lord and Savior, Jesus Christ, then get tangled in it again and defeated, they’re worse off than before.
 - *Exegetical Note:* Echoes Jesus’ saying in Matt 12:45 / Luke 11:26 (‘the last state becomes worse than the first’). Locked ἐπίγνωσις (‘full-knowledge’ / ‘full knowledge’ / ‘coming to know’) recalls 1:2–4, showing that genuine knowledge of Christ delivers from worldly μιάσματα (‘defilements’), making relapse into them tragically grave.
 
 ### 2 Peter 2:21
@@ -381,7 +381,7 @@
 
 - **Analytical (OAV):** For it was better for them not to have fully-known the way of righteousness, than having-fully-known [it] to turn-back from the holy commandment having-been-handed-down to them.
 - **Literary (OLV):** For it would have been better for them never to have come to know the way of righteousness than, once having known it, to turn away from the holy command handed down to them.
-- **Dynamic (ODV):** It would have been better for them never to have learned the path of righteousness at all than to know it and then walk away from the holy command handed down to them.
+- **Dynamic (ODV):** It would’ve been better never to know the way of righteousness than to know it and turn back from the holy command passed down to them.
 - *Exegetical Note:* Imperfect κρεῖττον ἦν expresses a sober counterfactual (‘it would have been better’), pairing cognate verbs ἐπεγνωκέναι / ἐπιγνοῦσιν (from ἐπιγινώσκω, matching locked ἐπίγνωσις) with ‘the way of righteousness’ (locked δικαιοσύνη) and ‘the holy commandment handed down’ (τῆς παραδοθείσης ... ἁγίας ἐντολῆς, echoing Jude 3’s ‘faith once for all delivered’). SR-GNT reads ὑποστρέψαι (‘turn back,’ ℵ, A, B, C, P); Byzantine reads ἐπιστρέψαι.
 - *Byzantine Majority ($\mathfrak{M}$):* `Κρεῖττον γὰρ ἦν αὐτοῖς μὴ ἐπεγνωκέναι τὴν ὁδὸν τῆς δικαιοσύνης, ἢ ἐπιγνοῦσιν ἐπιστρέψαι ἐκ τῆς παραδοθείσης αὐτοῖς ἁγίας ἐντολῆς.`
 
@@ -390,7 +390,7 @@
 
 - **Analytical (OAV):** The [saying] of the true proverb has happened to them: ‘[A] dog having-returned to its own vomit,’ and, ‘[A] sow having-washed-herself, to [a] wallowing of mud.’
 - **Literary (OLV):** The truth of the proverb has proved itself in them: ‘A dog goes back to its own vomit,’ and, ‘A freshly washed sow returns to wallowing in the mud.’
-- **Dynamic (ODV):** They are living proof of those blunt, truthful proverbs: ‘A dog goes right back to its own vomit,’ and ‘A freshly washed pig goes straight back to rolling in the mud.’
+- **Dynamic (ODV):** Those true proverbs describe them: ‘A dog returns to its own vomit,’ and ‘A washed sow returns to wallowing in the mud.’
 - *Exegetical Note:* Pairs Proverbs 26:11 (translated directly from the Hebrew sense rather than the LXX) with a widely circulated Near Eastern and Greco-Roman proverb (cf. Story of Ahiqar) to portray apostasy as reverting to unrenewed appetite. SR-GNT omits transitional δέ after συμβέβηκεν (𝔓⁷², ℵ, A, B) and reads κυλισμόν (‘wallowing,’ 𝔓⁷², ℵ, B, C) rather than the Byzantine Majority Text’s κύλισμα (‘wallowing-place’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Συμβέβηκεν δὲ αὐτοῖς τὸ τῆς ἀληθοῦς παροιμίας, Κύων ἐπιστρέψας ἐπὶ τὸ ἴδιον ἐξέραμα, καὶ ὗς λουσαμένη εἰς κύλισμα βορβόρου.`
 
@@ -403,7 +403,7 @@
 
 - **Analytical (OAV):** This [is] now, beloved, [the] second letter I am writing to you, in both-of-which I am stirring-up your pure mind in reminder,
 - **Literary (OLV):** Beloved, this is now the second letter I am writing to you; in both I am rousing your pure mind with a reminder,
-- **Dynamic (ODV):** Dear friends, this is now the second letter I have written to you. In both letters my goal has been to awaken your clear, honest thinking by reminding you,
+- **Dynamic (ODV):** Dear friends, this is now the second letter I’m writing you. In both, I’m rousing your pure minds with reminders.
 - *Exegetical Note:* Echoing 1:13 (διεγείρω ... ἐν ὑπομνήσει, ‘stir up by reminder’), Peter refers back to an earlier letter (commonly identified with 1 Peter, ἐν αἷς ‘in both of which’). Adjective εἰλικρινής (‘tested in sunlight, unalloyed, pure’) appeals to the congregation’s unclouded moral discernment (διάνοια) against the false teachers’ sophistry.
 
 ### 2 Peter 3:2
@@ -411,7 +411,7 @@
 
 - **Analytical (OAV):** to remember the words having-been-spoken-beforehand by the holy prophets, and the commandment of the Lord and Savior [spoken] by your apostles.
 - **Literary (OLV):** that you should remember the words spoken beforehand by the holy prophets and the commandment of the Lord and Savior given through your apostles.
-- **Dynamic (ODV):** so that you will hold fast to the predictions spoken long ago by the holy prophets and the command of the Lord and Savior passed on to you through your apostles.
+- **Dynamic (ODV):** Remember the words spoken beforehand by the holy prophets, and the command of the Lord and Savior given through your apostles.
 - *Exegetical Note:* Closely parallels Jude 17 (μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων), placing the Hebrew prophets (τῶν ἁγίων προφητῶν) and Christ’s commissioned envoys (locked ἀπόστολος) side by side as twin pillars of authority. Double genitive τῆς τῶν ἀποστόλων ὑμῶν ἐντολῆς τοῦ Κυρίου καὶ Σωτῆρος designates Christ’s own commandment mediated through the apostles who evangelized the readers.
 
 ### 2 Peter 3:3
@@ -419,7 +419,7 @@
 
 - **Analytical (OAV):** Knowing this first, that upon [the] last of the days scoffers will come in scoffing, going according to their own desires,
 - **Literary (OLV):** Know this first of all: in the last days scoffers will appear with mocking scorn, chasing after their own evil desires,
-- **Dynamic (ODV):** Above all, realize this: in the last days, mocking cynics will arrive—full of contemptuous ridicule and driven by their own selfish passions—
+- **Dynamic (ODV):** Know this first: in the last days scoffers will come, mocking as they follow their own evil desires.
 - *Exegetical Note:* Directly parallels Jude 18. SR-GNT preserves the Semitic cognate intensification ἐπ’ ἐσχάτων τῶν ἡμερῶν ἐν ἐμπαιγμονῇ ἐμπαῖκται (‘scoffers with scoffing,’ attested by 𝔓⁷², ℵ, A, B, C, P; ἐμπαιγμονή is a New Testament hapax), whereas the Byzantine Majority Text reads singular ἐπ’ ἐσχάτου and omits ἐν ἐμπαιγμονῇ (K, L). Locked ἐπιθυμία (‘desires / evil desires / selfish passions’) reveals that eschatological skepticism serves moral indulgence.
 - *Byzantine Majority ($\mathfrak{M}$):* `τοῦτο πρῶτον γινώσκοντες, ὅτι ἐλεύσονται ἐπ’ ἐσχάτου τῶν ἡμερῶν ἐμπαῖκται, κατὰ τὰς ἰδίας ἐπιθυμίας αὐτῶν πορευόμενοι,`
 
@@ -428,7 +428,7 @@
 
 - **Analytical (OAV):** and saying, ‘Where is the promise of his coming? For from [the day] which the fathers fell-asleep, all [things] remain thus from [the] beginning of creation.’
 - **Literary (OLV):** and asking, ‘Where is the promise of his coming? For ever since the fathers fell asleep, everything remains unchanged since the beginning of creation.’
-- **Dynamic (ODV):** taunting, ‘Whatever happened to that promise of his return? Ever since the earlier generation passed away, the whole world has kept running along the exact same way it has since creation began.’
+- **Dynamic (ODV):** They’ll ask, ‘Where is the promise of his coming? Since the ancestors fell asleep, everything has stayed the same since creation began.’
 - *Exegetical Note:* Locked παρουσία (‘coming / return,’ echoing 1:16) is the explicit target of the scoffers’ uniformitarian argument. Verb ἐκοιμήθησαν (‘fell asleep,’ standard biblical euphemism for death) refers either to the first apostolic generation of believers or to Israel’s patriarchs, while present διαμένει (‘continues unchanged’) asserts an unbroken cosmic status quo that Peter immediately refutes via the Flood (vv. 5–6).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ λέγοντες, Ποῦ ἐστὶν ἡ ἐπαγγελία τῆς παρουσίας αὐτοῦ; Ἀφ’ ἧς γὰρ οἱ πατέρες ἐκοιμήθησαν, πάντα οὕτως διαμένει ἀπ’ ἀρχῆς κτίσεως.`
 
@@ -437,7 +437,7 @@
 
 - **Analytical (OAV):** For this escapes them being-willing [that it do so], that heavens were from-of-old, and earth out of water and through water having-been-held-together by the word of God,
 - **Literary (OLV):** For they willfully disregard this fact: by the word of God heavens existed from of old, and earth stood together out of water and through water,
-- **Dynamic (ODV):** Yet they conveniently choose to ignore this truth: long ago, by God’s spoken word, the heavens came into being and the earth took shape out of water and stood sustained by water,
+- **Dynamic (ODV):** They willfully ignore this fact: long ago, by God’s word, heavens existed and earth formed out of water and through water.
 - *Exegetical Note:* Idiom λανθάνει ... αὐτοὺς τοῦτο θέλοντας (‘this escapes them willingly’) diagnoses willful, motivated amnesia rather than innocent ignorance. Perfect participle συνεστῶσα (‘standing composed/held together’) alludes to Genesis 1:2, 6–9, where the Creator’s λόγος (‘word’) separated dry land from primordial waters and sustained it.
 - *Byzantine Majority ($\mathfrak{M}$):* `Λανθάνει γὰρ αὐτοὺς τοῦτο θέλοντας, ὅτι οὐρανοὶ ἦσαν ἔκπαλαι, καὶ γῆ ἐξ ὕδατος καὶ δι’ ὕδατος συνεστῶσα, τῷ τοῦ θεοῦ λόγῳ,`
 
@@ -446,7 +446,7 @@
 
 - **Analytical (OAV):** through which [things] the world of-that-time, having-been-flooded with water, perished.
 - **Literary (OLV):** through which the world of that era was overwhelmed by water and perished.
-- **Dynamic (ODV):** and by those very same waters and word, the ancient world was flooded and destroyed.
+- **Dynamic (ODV):** By those waters, the ancient world was flooded and perished.
 - *Exegetical Note:* Plural relative δι’ ὧν (‘through which [things]’) refers back jointly to God’s decreeing word and the waters of v. 5 (or the plural waters above and below the firmament in Gen 7:11). Aorist passive participle κατακλυσθείς (‘deluged/submerged,’ NT hapax) and ἀπώλετο (‘perished’) shatter the scoffers’ claim of undisturbed cosmic uniformity.
 - *Byzantine Majority ($\mathfrak{M}$):* `δι’ ὧν ὁ τότε κόσμος ὕδατι κατακλυσθεὶς ἀπώλετο·`
 
@@ -455,7 +455,7 @@
 
 - **Analytical (OAV):** But the present heavens and the earth by the same word have been stored-up, being kept for fire unto [the] day of judgment and destruction of ungodly men.
 - **Literary (OLV):** Yet by that same word the heavens and earth of the present age are held in store for fire, kept for the day of judgment and the ruin of ungodly people.
-- **Dynamic (ODV):** By that exact same word, the present heavens and earth are now stored up for fire, held in reserve until the day of judgment when ungodly people face destruction.
+- **Dynamic (ODV):** By that same word, the present heavens and earth are stored up for fire, kept for the day of judgment and the destruction of ungodly people.
 - *Exegetical Note:* SR-GNT reads τῷ αὐτῷ λόγῳ (‘by the same word,’ attested by ℵ, B, P, Ψ), binding creation, Flood, and final consummation under one divine decree; the Byzantine Majority Text reads τῷ αὐτοῦ λόγῳ (‘by his word,’ 𝔓⁷², A, C, K, L). Periphrastic perfect passive τεθησαυρισμένοι εἰσίν (‘stand treasured/stored up’) pairs with locked τηρέω (‘being kept / held in reserve,’ echoing 2:4, 9, 17 and Jude 6, 13), locked κρίσις (‘judgment’), and locked ἀσεβής (‘ungodly’).
 - *Byzantine Majority ($\mathfrak{M}$):* `οἱ δὲ νῦν οὐρανοὶ καὶ ἡ γῆ τῷ αὐτοῦ λόγῳ τεθησαυρισμένοι εἰσίν, πυρὶ τηρούμενοι εἰς ἡμέραν κρίσεως καὶ ἀπωλείας τῶν ἀσεβῶν ἀνθρώπων.`
 
@@ -466,7 +466,7 @@
 
 - **Analytical (OAV):** Now let not this one [thing] escape you, beloved, that one day with [the] Lord [is] as [a] thousand years, and [a] thousand years as one day.
 - **Literary (OLV):** Yet do not let this one thing escape your notice, beloved: with the Lord one day is like a thousand years, and a thousand years are like one day.
-- **Dynamic (ODV):** But dear friends, never lose sight of this one vital truth: to the Lord, a single day is like a thousand years, and a thousand years are like a single day.
+- **Dynamic (ODV):** Dear friends, don’t miss this one thing: with the Lord, one day is like a thousand years, and a thousand years like one day.
 - *Exegetical Note:* Verb μὴ λανθανέτω (‘let it not escape’) deliberately reverses the scoffers’ willful λανθάνει in v. 5. Adapting Psalm 90:4 (89:4 LXX) into a symmetrical chiasm, Peter affirms that the eternal Creator is not bound by human impatience or calendar arithmetic.
 
 ### 2 Peter 3:9
@@ -474,7 +474,7 @@
 
 - **Analytical (OAV):** [The] Lord is not slow concerning the promise, as some consider slowness, but is long-suffering toward you, not wishing any to perish, but all to make-room unto repentance.
 - **Literary (OLV):** The Lord is not slow in keeping the promise, as some reckon slowness; rather, he is long-suffering toward you, not wanting anyone to perish, but everyone to come into repentance.
-- **Dynamic (ODV):** The Lord is not dragging his feet about his promise, as some people judge delay. Rather, he is deeply patient with you, unwilling for anyone to perish, and longing for everyone to come to repentance.
+- **Dynamic (ODV):** The Lord isn’t slow about his promise, as some think slowness is. He’s patient with you, not wanting anyone to perish, but everyone to come to repentance.
 - *Exegetical Note:* What scoffers misread as βραδύτης (‘tardiness/slackness’) is actually μακροθυμία (‘long-suffering patience,’ reiterated in v. 15). SR-GNT reads εἰς ὑμᾶς (‘toward you,’ attested by 𝔓⁷², ℵ, B, C, P), addressing the church directly; the Byzantine Majority Text reads εἰς ἡμᾶς (‘toward us,’ K, L) and inserts the article ὁ before κύριος. Infinitive χωρῆσαι (‘make room / move into / reach’) portrays repentance as turning into a wide space of mercy.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὐ βραδύνει ὁ κύριος τῆς ἐπαγγελίας, ὥς τινες βραδυτῆτα ἡγοῦνται· ἀλλὰ μακροθυμεῖ εἰς ἡμᾶς, μὴ βουλόμενός τινας ἀπολέσθαι, ἀλλὰ πάντας εἰς μετάνοιαν χωρῆσαι.`
 
@@ -483,7 +483,7 @@
 
 - **Analytical (OAV):** But [the] day of [the] Lord will arrive like [a] thief, in which the heavens will pass-away with [a] rushing-roar, and elements burning-with-heat will be dissolved, and [the] earth and the works in it will be found.
 - **Literary (OLV):** Yet the day of the Lord will arrive like a thief; on that day the heavens will pass away with a rushing roar, the elements will dissolve in burning heat, and the earth and the works in it will be laid bare.
-- **Dynamic (ODV):** Still, the day of the Lord will arrive unexpectedly like a thief. On that day the skies will vanish with a mighty roar, the heavenly elements will break apart in intense heat, and the earth along with every deed done in it will be laid bare before God’s judgment.
+- **Dynamic (ODV):** Still, the day of the Lord will come like a thief. The heavens will vanish with a roar, the elements will dissolve in intense heat, and the earth and all deeds in it will be laid bare.
 - *Exegetical Note:* A landmark text-critical crux in two places. First, SR-GNT omits ἐν νυκτί (‘in the night,’ omitted by 𝔓⁷², ℵ, A, B, P; added in Byzantine C, K, L from 1 Thess 5:2). Second, SR-GNT ends with the earliest and hardest reading εὑρεθήσεται (‘will be found,’ attested by ℵ, B, K, P), carrying its Old Testament forensic sense of being ‘found out / exposed / laid bare’ before God’s scrutiny (directly echoing εὑρεθῆναι in v. 14!). Scribes struggled with bare εὑρεθήσεται, producing 𝔓⁷²’s εὑρεθήσεται λυόμενα (‘will be found dissolved’), C’s οὐχ εὑρεθήσεται (‘will not be found’), and the Byzantine Majority Text’s dramatic κατακαήσεται (‘will be burned up,’ A, L, 𝔐). Adverb ῥοιζηδόν (‘with a whistling/rushing roar’) is a New Testament hapax; στοιχεῖα denotes either cosmic elements or heavenly bodies; locked ἔργον (‘works/deeds’) sums up all human doings exposed at judgment.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἥξει δὲ ἡ ἡμέρα κυρίου ὡς κλέπτης ἐν νυκτί, ἐν ᾗ οἱ οὐρανοὶ ῥοιζηδὸν παρελεύσονται, στοιχεῖα δὲ καυσούμενα λυθήσονται, καὶ γῆ καὶ τὰ ἐν αὐτῇ ἔργα κατακαήσεται.`
 
@@ -494,7 +494,7 @@
 
 - **Analytical (OAV):** All these [things] thus being-dissolved, what-sort-of [persons] is it necessary for you to be in holy conducts and godlinesses,
 - **Literary (OLV):** Since all these things are to be dissolved in this way, what kind of people ought you to be—marked by holy conduct and acts of godliness,
-- **Dynamic (ODV):** Since everything around us will dissolve this way, consider what sort of people you ought to be—marked by holy living and active devotion to God,
+- **Dynamic (ODV):** Since everything will dissolve like this, what kind of people should you be? Live holy lives full of devotion to God,
 - *Exegetical Note:* Eschatology fuels ethics: present passive participle λυομένων (‘being dissolved / already slated for dissolution’) grounds the exclamatory interrogative ποταπούς (‘what manner of people!’). Plural nouns ἁγίαις ἀναστροφαῖς καὶ εὐσεβείαις (locked ἀναστροφή ‘conduct’ and εὐσέβεια ‘godliness’) emphasize concrete, repeated acts of holy living and reverent devotion. SR-GNT reads οὕτως (‘thus,’ 𝔓⁷², ℵ, A, B, C); Byzantine reads οὖν (‘therefore’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Τούτων οὖν πάντων λυομένων, ποταποὺς δεῖ ὑπάρχειν ὑμᾶς ἐν ἁγίαις ἀναστροφαῖς καὶ εὐσεβείαις,`
 
@@ -503,7 +503,7 @@
 
 - **Analytical (OAV):** expecting and hastening the coming of the day of God, on account of which heavens being-set-on-fire will be dissolved, and elements burning-with-heat melt!
 - **Literary (OLV):** eagerly awaiting and hastening the coming of the day of God—on account of which the heavens will ignite and dissolve, and the elements will melt away under intense heat!
-- **Dynamic (ODV):** eagerly looking forward to the coming of the day of God—and even hurrying it along—that day when the heavens will ignite and dissolve, and the cosmic elements will melt in fierce heat!
+- **Dynamic (ODV):** eagerly waiting for and hastening the coming of the day of God. On that day the heavens will burn and dissolve, and the elements will melt in fierce heat.
 - *Exegetical Note:* Participle σπεύδοντας (‘hastening/speeding,’ transitive with τὴν παρουσίαν) reflects Jewish and early Christian conviction (cf. Acts 3:19–20; b. Sanh. 97b) that believers’ repentance, prayer, and holy living actively press forward the locked παρουσία (‘coming’) of God’s day. Present passive τήκεται (‘melt away,’ NT hapax) carries vivid futuristic certainty.
 - *Byzantine Majority ($\mathfrak{M}$):* `προσδοκῶντας καὶ σπεύδοντας τὴν παρουσίαν τῆς τοῦ θεοῦ ἡμέρας, δι’ ἣν οὐρανοὶ πυρούμενοι λυθήσονται, καὶ στοιχεῖα καυσούμενα τήκεται;`
 
@@ -512,7 +512,7 @@
 
 - **Analytical (OAV):** Yet new heavens and [a] new earth according to his promise we are expecting, in which righteousness dwells.
 - **Literary (OLV):** Yet according to his promise we wait for new heavens and a new earth, in which righteousness makes its home.
-- **Dynamic (ODV):** Even so, we are looking forward to what he promised: brand-new heavens and a brand-new earth, where righteousness will permanently dwell.
+- **Dynamic (ODV):** Yet we look forward to his promise: new heavens and a new earth, where righteousness dwells.
 - *Exegetical Note:* Citing Isaiah 65:17 and 66:22, Peter crowns the cosmos’s fiery refining (v. 10) not with nihilistic annihilation but with renewal: καινούς (‘qualitatively new’) heavens and earth where locked δικαιοσύνη (‘righteousness’) permanently κατοικεῖ (‘inhabits / is at home’), fulfilling the hope of v. 4.
 
 ## Final Exhortation, Paul’s Letters, and Doxology (3:14–18)
@@ -522,7 +522,7 @@
 
 - **Analytical (OAV):** Therefore, beloved, expecting these [things], be diligent to be found spotless and blameless by him in peace.
 - **Literary (OLV):** Therefore, beloved, as you look ahead to these things, strive diligently to be found by him spotless and blameless, in peace.
-- **Dynamic (ODV):** So then, dear friends, while you wait for all of this, pour every effort into being found spotless, blameless, and at peace with him when he comes.
+- **Dynamic (ODV):** So, dear friends, while waiting for this, make every effort to be found spotless, blameless, and at peace with him.
 - *Exegetical Note:* Aorist passive infinitive εὑρεθῆναι (‘to be found’) directly picks up the forensic εὑρεθήσεται of v. 10, while ἄσπιλοι καὶ ἀμώμητοι (‘spotless and blameless’) invert the false teachers’ indictment as σπίλοι καὶ μῶμοι (‘stains and blemishes,’ 2:13). Locked εἰρήνη (‘peace’) echoes the opening greeting (1:2) to form an epistolary inclusio.
 
 ### 2 Peter 3:15
@@ -530,7 +530,7 @@
 
 - **Analytical (OAV):** And consider the long-suffering of our Lord [to be] salvation, just-as also our beloved brother Paul, according to the wisdom having-been-given to him, wrote to you,
 - **Literary (OLV):** And regard the long-suffering of our Lord as salvation, just as our beloved brother Paul also wrote to you in keeping with the wisdom granted him,
-- **Dynamic (ODV):** Keep in mind that our Lord’s patience means salvation—just as our dear brother Paul also wrote to you with the wisdom God gave him.
+- **Dynamic (ODV):** Count our Lord’s patience as salvation, just as our dear brother Paul also wrote to you with the wisdom God gave him.
 - *Exegetical Note:* Reiterates v. 9 by naming Christ’s μακροθυμία (‘patience’) as active opportunity for locked σωτηρία (‘salvation,’ cf. Rom 2:4). Calling Paul ‘our beloved brother’ (locked ἀδελφός, singular specific male across all tiers) endowed with God-given locked σοφία (‘wisdom’) testifies to deep apostolic solidarity despite later misreadings of Paul’s letters.
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ τὴν τοῦ κυρίου ἡμῶν μακροθυμίαν σωτηρίαν ἡγεῖσθε, καθὼς καὶ ὁ ἀγαπητὸς ἡμῶν ἀδελφὸς Παῦλος κατὰ τὴν αὐτῷ δοθεῖσαν σοφίαν ἔγραψεν ὑμῖν·`
 
@@ -539,7 +539,7 @@
 
 - **Analytical (OAV):** as also in all [his] letters, speaking in them concerning these [things], in which [letters] are some hard-to-understand [things], which the untaught and unstable twist, as also the remaining Scriptures, to their own destruction.
 - **Literary (OLV):** as he does in all his letters whenever he speaks in them about these things. In those letters are certain points difficult to grasp, which the untaught and unsteady distort to their own ruin—just as they do the remaining Scriptures.
-- **Dynamic (ODV):** He writes about these same truths across all his letters. Admittedly, some passages in them are hard to grasp, and people who lack grounding and stability twist them out of shape—just as they do with the rest of the Scriptures—to their own ruin.
+- **Dynamic (ODV):** He talks about these things in all his letters. Some points in them are hard to understand, and untaught, unstable people twist them to their own ruin, just as they do the other Scriptures.
 - *Exegetical Note:* A pivotal canonical testimony: classifying Paul’s collected letters alongside τὰς λοιπὰς Γραφάς (‘the rest of the Scriptures’) recognizes apostolic writings as authoritative Scripture within the first century. Vivid verb στρεβλοῦσιν (NT hapax, literally ‘wrench/torture on a rack’) exposes how untaught (ἀμαθεῖς) and unstable (ἀστήρικτοι, cf. 2:14) interpreters distort Paul’s message of grace into license (cf. Jude 4). SR-GNT reads anarthrous ἐν πάσαις ἐπιστολαῖς and feminine ἐν αἷς (‘in which letters,’ 𝔓⁷², ℵ, C, P); the Byzantine Majority Text adds ταῖς and reads neuter ἐν οἷς (‘among which matters,’ A, B, K, L).
 - *Byzantine Majority ($\mathfrak{M}$):* `ὡς καὶ ἐν πάσαις ταῖς ἐπιστολαῖς, λαλῶν ἐν αὐταῖς περὶ τούτων· ἐν οἷς ἔστιν δυσνόητά τινα, ἃ οἱ ἀμαθεῖς καὶ ἀστήρικτοι στρεβλοῦσιν, ὡς καὶ τὰς λοιπὰς γραφάς, πρὸς τὴν ἰδίαν αὐτῶν ἀπώλειαν.`
 
@@ -548,7 +548,7 @@
 
 - **Analytical (OAV):** You therefore, beloved, knowing-beforehand, guard-yourselves, lest having-been-carried-away-with by the error of the lawless you fall-out of your own firmness.
 - **Literary (OLV):** So then, beloved, because you know this ahead of time, keep on your guard, lest you be swept off by the deception of the lawless and fall from your own firm footing.
-- **Dynamic (ODV):** So, dear friends, since you have been warned ahead of time, stay on guard! Do not let the deception of lawless people sweep you off course and knock you from your firm footing.
+- **Dynamic (ODV):** So, dear friends, since you know this beforehand, be on guard. Don’t let lawless people’s error sweep you away from your firm footing.
 - *Exegetical Note:* Reprising ἄθεσμοι (‘lawless people,’ 2:7) and warning against being swept along (συναπαχθέντες) out of one’s ἴδιος στηριγμός (‘own steadfast footing,’ NT hapax echoing ἐστηριγμένους in 1:12), Peter closes his polemic with a clear call to watchful perseverance.
 
 ### 2 Peter 3:18
@@ -556,7 +556,7 @@
 
 - **Analytical (OAV):** But grow in grace and knowledge of our Lord and Savior, Jesus Christ. To him [be] the glory both now and unto [the] day of eternity. Amen!
 - **Literary (OLV):** Rather, keep growing in grace and in knowledge of our Lord and Savior, Jesus Christ. To him be the glory both now and to the day of eternity. Amen.
-- **Dynamic (ODV):** Instead, keep growing in the grace and knowledge of our Lord and Savior, Jesus Christ. All glory belongs to him, both now and into the endless day of eternity. Amen!
+- **Dynamic (ODV):** Instead, grow in the grace and knowledge of our Lord and Savior, Jesus Christ. To him be the glory both now and to the day of eternity. Amen.
 - *Exegetical Note:* Present imperative αὐξάνετε (‘keep growing’) seals the letter with locked χάρις (‘grace’) and γνῶσις (‘knowledge’) of Christ—echoing 1:2, 11—and concludes with a rare Christocentric doxology attributing locked δόξα (‘glory’) directly to Jesus Christ ‘unto the day of eternity’ (εἰς ἡμέραν αἰῶνος, the unending eschatological dawn promised in 1:19). SR-GNT includes final Ἀμήν (supported by 𝔓⁷², ℵ, A, C, P, 𝔐; omitted by B).
 
 ---
@@ -691,8 +691,8 @@
 - Combined 26× across all four letters (σάρξ 13×: JAS 1, 1PE 7, 2PE 2, JUD 3; πνεῦμα 13×: JAS 2, 1PE 8, 2PE 1, JUD 2). Distinct from Paul’s dominant sin-power sense, σάρξ here covers: (1) frail mortal human existence/body (1 Pet 1:24; 3:18, 21; 4:1–2, 6; Jas 5:3); and (2) corrupt bodily appetite/defilement (2 Pet 2:10, 18; Jude 7–8, 23). Similarly, πνεῦμα spans the Holy Spirit (1 Pet 1:2, 11, 12; 4:14; 2 Pet 1:21; Jude 19–20; Jas 4:5 crux), the human breath/inner disposition (Jas 2:26; 1 Pet 3:4), and disobedient ‘spirits in prison’ (1 Pet 3:19). Crucially, 1 Pet 3:18 and 4:6 pair anarthrous datives σαρκί / πνεύματι (‘in flesh / in Spirit [or: spirit]’).
 
 ### ἀδελφός (*adelphos*) — 23×
-- **Locked Renderings:** OAV: *brother [plural: brothers]* | OLV: *brother [plural vocative: brothers and sisters]* | ODV: *brother [plural vocative: brothers and sisters / fellow believers]*
-- Occurs 23× across all four letters (JAS 19, 1PE 1, 2PE 2, JUD 1; cf. ἀδελφότης ‘brotherhood/family of believers’ 2× in 1 Pet 2:17; 5:9). Exact grammatical split: (1) 16× plural vocative ἀδελφοί addressing mixed-gender congregations (15× in Jas 1:2–5:19; 1× in 2 Pet 1:10)—rendered literally ‘brothers’ in OAV, and inclusively ‘brothers and sisters’ in OLV/ODV in accordance with standard Greek masculine-plural inclusive usage (LSJ, Abbott-Smith p. 8); (2) 4× generic singular in James (1:9; 2:15 explicitly paired with ‘or sister’; 4:11 [2×]); and (3) 3× specific male individuals—Silvanus (1 Pet 5:12), Paul (2 Pet 3:15), and Jude brother of James (Jude 1)—rendered singular ‘brother’ across all tiers.
+- **Locked Renderings:** OAV: *brother [plural: brothers]* | OLV: *brother [plural: brothers]* | ODV: *brother [plural vocative: brothers and sisters / fellow believers]*
+- Occurs 23× across all four letters (JAS 19, 1PE 1, 2PE 2, JUD 1; cf. ἀδελφότης ‘brotherhood/family of believers’ 2× in 1 Pet 2:17; 5:9). Exact grammatical split: (1) 16× plural vocative ἀδελφοί addressing mixed-gender congregations (15× in Jas 1:2–5:19; 1× in 2 Pet 1:10)—rendered literally ‘brothers’ in OAV and OLV under Charter §4.2, and idiomatic ‘brothers and sisters’ in ODV in accordance with standard Greek masculine-plural inclusive usage (LSJ, Abbott-Smith p. 8); (2) 4× generic singular in James (1:9; 2:15 explicitly paired with ‘or sister’; 4:11 [2×]); and (3) 3× specific male individuals—Silvanus (1 Pet 5:12), Paul (2 Pet 3:15), and Jude brother of James (Jude 1)—rendered singular ‘brother’ across all tiers.
 
 ### δοῦλος (*doulos*) — 5×
 - **Locked Renderings:** OAV: *slave* | OLV: *servant [slave]* | ODV: *servant [slave]*

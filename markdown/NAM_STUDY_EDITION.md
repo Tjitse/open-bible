@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** [An] oracle [burden] concerning Nineveh. [The] book of [the] vision of Nahum the Elkoshite.
 - **Literary (OLV):** An oracle concerning Nineveh. The book of the vision of Nahum the Elkoshite.
-- **Dynamic (ODV):** This is an oracle concerning Nineveh—the written record of the vision given to Nahum of Elkosh.
+- **Dynamic (ODV):** An oracle about Nineveh, the vision of Nahum of Elkosh.
 - *Exegetical Note:* Opening Masoretic paragraph presenting a distinctive dual superscription—the sole prose verse in Nahum. The first title, מַשָּׂא נִינְוֵה (‘an oracle [burden] concerning Nineveh,’ H4853 + H5210; Swete Septuagint Λῆμμα Νινευή), announces a weighty judgment pronouncement against the Neo-Assyrian capital, forming an unmistakable canonical diptych with Jonah’s earlier mission to the same city. The second title, סֵפֶר חֲזוֹן נַחוּם הָאֶלְקֹשִׁי (‘the book of the vision of Nahum the Elkoshite,’ H5612 + H2377 + H5151 + H512), is the only prophetic heading calling the work a ‘book’ (סֵפֶר), pointing to crafted literary artistry. Crucially, the prophet’s name נַחוּם derives from נָחַם (‘comfort, console’), creating poignant irony: the book brings deep comfort to oppressed Judah while declaring that Nineveh will find no ‘comforters’ (מְנַחֲמִים, 3:7). The hometown Elkosh remains uncertain—variously linked to a Judean village in the Shephelah (Beit Jibrin), Elkesi in Galilee (mentioned by Jerome; compare Capernaum, ‘village of Nahum’), or modern Alqosh near ancient Nineveh.
 - *Septuagint (Swete LXX):* `ΛΗΜΜΑ Νινευή, βιβλίον ὁράσεως Ναοὺμ τοῦ Ἐλκεσαίου.`
 
@@ -30,7 +30,7 @@
 
 - **Analytical (OAV):** A jealous and avenging God [is] YHWH; / avenging [is] YHWH and master of wrath; / avenging [is] YHWH toward his adversaries, / and reserving [wrath is] he for his enemies.
 - **Literary (OLV):** A jealous and avenging God is Yahweh; / Yahweh takes vengeance and is master of wrath; / Yahweh takes vengeance on his adversaries, / and holds his wrath in reserve for his enemies.
-- **Dynamic (ODV):** Yahweh is a jealous and avenging God; / Yahweh executes vengeance and burns with fierce wrath. / Yahweh avenges himself on his adversaries / and keeps his indignation stored up for his enemies.
+- **Dynamic (ODV):** Yahweh is a jealous, avenging God. / Yahweh takes vengeance with fierce wrath. / Yahweh avenges himself on his foes / and stores up anger for his enemies.
 - *Exegetical Note:* Launches a majestic partial or broken alphabetic acrostic hymn of divine theophany (1:2–8) beginning with the first Hebrew letter ʾĀlef (אֵל, ‘God,’ H410). The verse hammers home the participle נֹקֵם יְהוָה (‘avenging is Yahweh,’ נָקַם H5358 + יְהוָה H3068) three times in rapid succession, opening with the rare intensive adjective קַנּוֹא (‘jealous / passionately zealous,’ H7072, attested elsewhere in the Hebrew Bible only at Josh 24:19; echoing Exod 20:5; 34:14). The striking idiom בַּעַל חֵמָה (‘master/lord of wrath,’ H1167 + H2534; Swete Septuagint compresses the first two clauses into Κύριος μετὰ θυμοῦ) portrays controlled sovereign judicial anger rather than capricious temper, reinforced by the participle נוֹטֵר (‘keeps [wrath in reserve],’ נָטַר H5201; cf. Lev 19:18; Jer 3:5; Ps 103:9; LXX renders ἐξαίρων, ‘sweeping away’).
 - *Septuagint (Swete LXX):* `Θεὸς ζηλωτὴς καὶ ἐκδικῶν Κύριος μετὰ θυμοῦ, ἐκδικῶν Κύριος τοὺς ὑπεναντίους αὐτοῦ, καὶ ἐξαίρων αὐτὸς τοὺς ἐχθροὺς αὐτοῦ.`
 
@@ -40,7 +40,7 @@
 - *Ketiv/Qere:* Ketiv `וגדול` / Qere `וּגְדָל`
 - **Analytical (OAV):** YHWH [is] slow to anger and great in power, / and clearing, YHWH will by-no-means clear [the guilty]. / In whirlwind and in storm [is] his way, / and cloud [is the] dust of his feet.
 - **Literary (OLV):** Yahweh is slow to anger and great in power; / yet Yahweh will certainly not acquit the guilty. / Through whirlwind and tempest runs his course, / and cloud is the dust beneath his feet.
-- **Dynamic (ODV):** Yahweh is slow to become angry yet immense in power, / and Yahweh will never let the guilty go unpunished. / He marches along the path of the whirlwind and the storm, / and storm clouds are the dust kicked up by his feet.
+- **Dynamic (ODV):** Yahweh is slow to anger and great in power. / Yahweh will never clear the guilty. / His path runs through whirlwind and storm, / and clouds are dust beneath his feet.
 - *Exegetical Note:* Deliberately cites the Sinai self-revelation of Exodus 34:6–7 (compare Jonah 4:2 and Joel 2:13): whereas Jonah bitterly quoted Yahweh’s patience and compassion, Nahum balances the identical opening אֶרֶךְ אַפַּיִם (‘slow to anger,’ H750 + H639) with the covenant-justice clause וְנַקֵּה לֹא יְנַקֶּה (‘and by no means will he clear [the guilty],’ Piel infinitive absolute + imperfect of נָקָה H5352), inserting וּגְדָל־כֹּחַ (‘and great in power,’ H1419 + H3581) in place of Exodus’s ‘abounding in steadfast love’ to announce that decades of divine patience toward bloodthirsty Assyria have reached their reckoning. Masoretic Ketiv/Qere: Ketiv וגדול (plene absolute) vs Qere וּגְדָל (shortened construct before maqqef, וּגְדָל־כֹּחַ). The second half of the verse resumes the alphabetic acrostic at the second letter, Bêt (בְּסוּפָה, ‘in whirlwind,’ H5492 + שְׂעָרָה ‘storm,’ H8183; Swete Septuagint misreads סוּפָה from סוֹף as ἐν συντελείᾳ, ‘in consummation’), depicting storm clouds as mere dust kicked up by the marching Divine Warrior (cf. Ps 18:10–13 [EV 18:9–12]).
 - *Septuagint (Swete LXX):* `Κύριος μακρόθυμος, καὶ μεγάλη ἡ ἰσχὺς αὐτοῦ, καὶ ἀθῷον οὐκ ἀθῳώσει Κύριος· ἐν συντελείᾳ καὶ ἐν συνσεισμῷ ἡ ὁδὸς αὐτοῦ, καὶ νεφέλαι κονιορτὸς ποδῶν αὐτοῦ·`
 
@@ -49,7 +49,7 @@
 
 - **Analytical (OAV):** He rebukes the sea and dries it up, / and all the rivers he parches-dry; / Bashan and Carmel languish, / and [the] blossom of Lebanon languishes.
 - **Literary (OLV):** He rebukes the sea and parches it dry; / he empties every river to wasteland. / Bashan and Carmel languish, / and the blossom of Lebanon languishes.
-- **Dynamic (ODV):** He rebukes the sea and dries it up, / and parches every river dry; / lush Bashan and Mount Carmel wither away, / and the bright blossoms of Lebanon fade.
+- **Dynamic (ODV):** He rebukes the sea and dries it up. / He drains every river dry. / Bashan and Carmel wither, / and Lebanon’s blossoms fade.
 - *Exegetical Note:* Advances the partial acrostic to the third letter, Gîmel (גּוֹעֵר, ‘rebuking,’ גָּעַר H1605), evoking both the Red Sea / Jordan miracles and the Divine Warrior’s mastery over cosmic chaos waters (cf. Ps 106:9; Isa 50:2)—a pointed omen for river-ringed Nineveh (2:7 [EV 2:6]). In the second couplet, the expected fourth letter Dālet is absent in the Masoretic Text, which instead frames the line with an arresting inclusio of the Pulal verb אֻמְלַל (‘languishes / withers,’ אָמַל H535; some scholars conjecture an original Dālet verb such as דָּלַל ‘dwindles’). The three proverbially lush northern regions—בָּשָׁן (Bashan, H1316), כַּרְמֶל (Carmel, H3760; cf. Amos 1:2), and לְבָנוֹן (Lebanon, H3844; exact triad in Isa 33:9)—shrivel at Yahweh’s approach. Swete Septuagint shifts the finite verbs of v. 4a into participles (ἀπειλῶν ... ξηραίνων ... ἐξερημῶν).
 - *Septuagint (Swete LXX):* `ἀπειλῶν θαλάσσῃ καὶ ξηραίνων αὐτήν, καὶ πάντας τοὺς ποταμοὺς ἐξερημῶν. ὀλιγώθη ἡ Βασανῖτις καὶ ὁ Κάρμηλος, καὶ τὰ ἐξανθοῦντα τοῦ Λιβάνου ἐξέλιπεν·`
 
@@ -58,7 +58,7 @@
 
 - **Analytical (OAV):** Mountains quake before him, / and the hills melt-away; / and the earth heaves-up from before his face, / the world and all dwelling in it.
 - **Literary (OLV):** Mountains shudder before him, / and the hills melt down; / the earth heaves upward from before his face— / the whole world and all its inhabitants.
-- **Dynamic (ODV):** The mountains shudder before him, / and the hills melt away; / the earth convulses in his presence— / the whole world and everyone living in it.
+- **Dynamic (ODV):** Mountains quake before him, / and hills melt away. / The earth heaves at his presence, / the world and all who live in it.
 - *Exegetical Note:* Continues the alphabetic acrostic smoothly across its fifth and sixth letters: Hê (הָרִים, ‘mountains,’ H2022) and Wāw (וַתִּשָּׂא, ‘and it heaves up,’ Qal intransitive of נָשָׂא H5375; cf. Ps 89:10 [EV 89:9]; Hos 13:1). Classic Sinai theophany imagery depicts mountains quaking (רָעַשׁ H7493; cf. Judg 5:5; Mic 1:4) and hills melting (Hithpolel of מוּג H4127; Amos 9:13), while תֵּבֵל וְכָל־יֹשְׁבֵי בָהּ (‘the inhabited world and all who dwell in it,’ H8398 + H3427; cf. Ps 24:1; 98:7) universalizes Yahweh’s judicial appearing. Note that מִמֶּנּוּ here is unambiguously 3ms (‘from/before him,’ matching מִפָּנָיו and v. 6 מִמֶּנּוּ; confirmed by Swete Septuagint ἀπ᾽ αὐτοῦ, which also renders וַתִּשָּׂא as ἀνεστάλη, ‘recoiled / shrank back’).
 - *Septuagint (Swete LXX):* `τὰ ὄρη ἐσείσθησαν ἀπ᾽ αὐτοῦ, καὶ οἱ βουνοὶ ἐσαλεύθησαν· καὶ ἀνεστάλη ἡ γῆ ἀπὸ προσώπου αὐτοῦ, ἡ σύμπασα, καὶ πάντες οἱ κατοικοῦντες ἐν αὐτῇ.`
 
@@ -67,7 +67,7 @@
 
 - **Analytical (OAV):** Before his indignation, who can stand? / And who can endure in [the] burning of his anger? / His wrath is poured-out like fire, / and the rocks are shattered-down before him.
 - **Literary (OLV):** Who can hold ground before his indignation? / Who can withstand the blaze of his anger? / His wrath pours forth like molten fire, / and solid cliffs shatter before him.
-- **Dynamic (ODV):** Who can stand in the face of his indignation? / Who can survive the blaze of his anger? / His fury pours forth like liquid fire, / and solid cliffs split apart before him.
+- **Dynamic (ODV):** Who can stand against his indignation? / Who can survive his blazing anger? / His wrath pours out like fire, / and rocks shatter before him.
 - *Exegetical Note:* Presses the partial acrostic through the seventh and eighth letters: Zayin is slightly displaced behind the preposition in לִפְנֵי זַעְמוֹ (‘before his indignation,’ זַעַם H2195), while the second couplet begins cleanly with Ḥêt in חֲמָתוֹ (‘his wrath,’ חֵמָה H2534). The double rhetorical question echoes Joel 2:11 and Malachi 3:2, combining עָמַד (‘stand,’ H5975) and קוּם (‘rise/endure,’ H6965) before חֲרוֹן אַפּוֹ (‘the burning of his anger,’ H2740 + H639). The molten imagery of wrath poured out like fire (Niphal of נָתַךְ H5413 + אֵשׁ H784) shattering cliffs (Niphal of נָתַץ H5422) recalls Elijah’s Horeb theophany (1 Kgs 19:11). Curiously, Swete Septuagint misreads נִתְּכָה כָאֵשׁ as τήκει ἀρχάς (‘melts dominions/principalities,’ confusing כָאֵשׁ with רֹאשׁ/רָאשִׁים ‘head(s)/rulers’).
 - *Septuagint (Swete LXX):* `ἀπὸ προσώπου ὀργῆς αὐτοῦ τίς ὑποστήσεται; καὶ τίς ἀντιστήσεται ἐν ὀργῇ θυμοῦ αὐτοῦ; ὁ θυμὸς αὐτοῦ τήκει ἀρχάς, καὶ αἱ πέτραι διεθρύβησαν ἀπ᾽ αὐτοῦ.`
 
@@ -76,7 +76,7 @@
 
 - **Analytical (OAV):** Good [is] YHWH, for a stronghold in [the] day of distress, / and he knows [those] seeking-refuge in him.
 - **Literary (OLV):** Good is Yahweh—a stronghold in the day of distress; / he knows those who shelter in him.
-- **Dynamic (ODV):** Yet Yahweh is good—a secure fortress in times of trouble; / and he cares intimately for those who take refuge in him.
+- **Dynamic (ODV):** Yahweh is good, a stronghold in times of trouble. / He knows and cares for those who take refuge in him.
 - *Exegetical Note:* Reaches the ninth acrostic letter, Ṭêt (טוֹב, ‘good,’ H2896), parting the storm clouds with one of the most tender confessions in the prophetic corpus! The same awesome Warrior who shatters rocks (v. 6) is a מָעוֹז (‘stronghold / place of refuge,’ H4581; contrasting with Nineveh’s futile search for a מָעוֹז in 3:11) in the day of צָרָה (‘distress,’ H6869), and covenantally ‘knows’—that is, watches over with personal care (יֹדֵעַ, יָדַע H3045; cf. Ps 1:6)—those who shelter in him (חֹסֵי בוֹ, חָסָה H2620; cf. Ps 2:12). Swete Septuagint renders לְמָעוֹז (‘as a stronghold’) as τοῖς ὑπομένουσιν αὐτόν (‘to those who wait patiently for him’), either paraphrasing freely or reflecting a Hebrew Vorlage linked to קָוָה (‘wait’).
 - *Septuagint (Swete LXX):* `χρηστὸς Κύριος τοῖς ὑπομένουσιν αὐτὸν ἐν ἡμέρᾳ θλίψεως, καὶ γινώσκων τοὺς εὐλαβουμένους αὐτόν.`
 
@@ -85,7 +85,7 @@
 
 - **Analytical (OAV):** But with an overflowing flood he will make a complete-end of her place, / and his enemies he will pursue [into] darkness.
 - **Literary (OLV):** Yet with a sweeping flood he will make an utter end of her place, / and chase his enemies straight into darkness.
-- **Dynamic (ODV):** Yet with an overwhelming flood he will wipe out Nineveh’s site completely, / and drive his enemies straight into darkness.
+- **Dynamic (ODV):** With a sweeping flood he will erase Nineveh’s site / and chase his enemies into darkness.
 - *Exegetical Note:* Closes the theophany hymn (where the alphabetic sequence fades out around Yôd/Kāf across vv. 8–10) by swinging from refuge for the faithful (v. 7) to total annihilation for Yahweh’s foes. The image of a שֶׁטֶף עֹבֵר (‘an overflowing/sweeping flood,’ H7858 + H5674; cf. Isa 8:8; Dan 11:22) foreshadows the breaching of Nineveh’s river defenses in 2:7 [EV 2:6]. Notice the striking feminine suffix on מְקוֹמָהּ (‘her place,’ H4725), anticipating feminine Nineveh before she is directly named (compare Swete Septuagint, which reads the Hebrew consonants as a participle τοὺς ἐπεγειρομένους, ‘those rising up against him,’ i.e., מִתְקוֹמְמָיו). The closing clause וְאֹיְבָיו יְרַדֶּף־חֹשֶׁךְ (‘and his enemies he will pursue into darkness,’ Piel of רָדַף H7291 + חֹשֶׁךְ H2822) allows ‘darkness’ either as adverbial goal (‘into the darkness [of Sheol]’) or as personified subject (‘darkness will pursue his enemies,’ the syntax adopted by Swete Septuagint διώξεται σκότος).
 - *Septuagint (Swete LXX):* `καὶ ἐν κατακλυσμῷ πορείας συντέλειαν ποιήσεται, τοὺς ἐπεγειρομένους καὶ τοὺς ἐχθροὺς αὐτοῦ διώξεται σκότος.`
 
@@ -96,7 +96,7 @@
 
 - **Analytical (OAV):** What do you plot against YHWH? / A complete-end he [is] making! / Distress will not rise-up a second-time.
 - **Literary (OLV):** What are you plotting against Yahweh? / He is bringing an utter end; / affliction will not rise up a second time.
-- **Dynamic (ODV):** What schemes are you devising against Yahweh? / He will put an utter end to you; / oppressive trouble will not strike a second time.
+- **Dynamic (ODV):** Why plot against Yahweh? / He will bring a final end. / Trouble will not strike a second time.
 - *Exegetical Note:* Transitions from general cosmic hymn (vv. 2–8) to direct prophetic confrontation, opening with an emphatic rhetorical challenge using the archaic paragogic nun verb תְּחַשְּׁבוּן (‘do you plot/scheme,’ Piel of חָשַׁב H2803; echoed by חֹשֵׁב in v. 11). Repeating v. 8’s keynote noun כָּלָה (‘complete end / total destruction,’ H3617), the oracle declares that Yahweh’s single decisive blow will leave no need for a second stroke—לֹא־תָקוּם פַּעֲמַיִם צָרָה (‘distress/adversity will not arise twice,’ H6965 + H6471 + H6869; cf. 1 Sam 26:8), promising simultaneously final ruin for Assyria and lasting relief for Judah. Swete Septuagint reads the final line with God as subject: οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτὸ ἐν θλίψει (‘he will not take vengeance twice at the same time in affliction’).
 - *Septuagint (Swete LXX):* `τί λογίζεσθε ἐπὶ τὸν κύριον; συντέλειαν αὐτὸς ποιήσεται, οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτὸ ἐν θλίψει·`
 
@@ -105,7 +105,7 @@
 
 - **Analytical (OAV):** For even-as tangled thorns, / and like their liquor drenched-drunk, / they will be consumed like stubble completely dry.
 - **Literary (OLV):** Though they are like tangled thorns / and sodden with their strong drink, / they will be devoured like thoroughly dry stubble.
-- **Dynamic (ODV):** Entangled like dense thornbushes / and soaked like drunkards in their wine, / they will blaze away like completely dry stubble.
+- **Dynamic (ODV):** Tangled like thorns / and drenched with strong drink, / they will burn like dry stubble.
 - *Exegetical Note:* One of the most compressed and challenging verses in the Minor Prophets, rich with sharp acoustic wordplay. The opening phrase כִּי עַד־סִירִים סְבֻכִים (‘for even-as tangled thorns,’ סִיר H5518 + Qal passive participle of סָבַךְ H5440) pairs with the alliterative pun וּכְסָבְאָם סְבוּאִים (‘and like their liquor, drenched/drunk,’ סֹבֶא H5435 + סָבָא H5433)—evoking Assyria’s defenders tangled and stupefied in drunken carousing (a motif mirrored in ancient Greek accounts of Nineveh’s fall, Diodorus Siculus 2.26.4, and echoed in 3:11) yet incinerated instantaneously like thoroughly dry stubble (אֻכְּלוּ כְּקַשׁ יָבֵשׁ מָלֵא, Qal passive of אָכַל H398 + קַשׁ H7179 + יָבֵשׁ H3002 + adverbial מָלֵא H4392 ‘fully’). Swete Septuagint reads a notably different text for the first clause—ὅτι ἕως θεμελίου αὐτοῦ χερσωθήσεται (‘for down to its foundation it shall be laid waste’)—and renders the tangled brush as σμῖλαξ περιπλεκομένη (‘entwining bindweed’).
 - *Septuagint (Swete LXX):* `ὅτι ἕως θεμελίου αὐτοῦ χερσωθήσεται, καὶ ὡς σμῖλαξ περιπλεκομένη βρωθήσεται, καὶ ὡς καλάμη ξηρασίας μεστή.`
 
@@ -114,7 +114,7 @@
 
 - **Analytical (OAV):** From you went-forth one-plotting evil against YHWH, / a counselor of worthlessness [wickedness].
 - **Literary (OLV):** From you one went forth who plotted evil against Yahweh, / a counselor of wickedness.
-- **Dynamic (ODV):** From you, Nineveh, came forth one who plotted evil against Yahweh, / a schemer of wicked ruin.
+- **Dynamic (ODV):** From you came one who plotted evil against Yahweh, / a schemer of wicked ruin.
 - *Exegetical Note:* Addresses feminine singular Nineveh directly (מִמֵּךְ, ‘from you,’ 2fs) and indicts the Assyrian imperial dynasty—historically epitomized by Sennacherib’s blasphemous campaign against Jerusalem in 701 BCE (2 Kgs 18–19; Isa 36–37)—as חֹשֵׁב עַל־יְהוָה רָעָה (‘one plotting evil against Yahweh,’ echoing v. 9’s verb חָשַׁב H2803) and יֹעֵץ בְּלִיָּעַל (‘a counselor of worthlessness/wickedness,’ יָעַץ H3289 + בְּלִיַּעַל H1100, anticipating the return of בְּלִיַּעַל in 2:1 [EV 1:15]). Swete Septuagint turns the participle into an abstract future noun, ἐκ σοῦ ἐξελεύσεται λογισμὸς κατὰ τοῦ κυρίου (‘out of you shall go forth a scheme against the Lord’).
 - *Septuagint (Swete LXX):* `ἐκ σοῦ ἐξελεύσεται λογισμὸς κατὰ τοῦ κυρίου, πονηρὰ βουλευόμενος ἐναντία.`
 
@@ -123,7 +123,7 @@
 
 - **Analytical (OAV):** Thus has YHWH said: / “Though [they are] at-full-strength [intact] and likewise many, / even so they will be sheared-off and pass-away. / Though I have afflicted you, I will afflict you no more;
 - **Literary (OLV):** Thus says Yahweh: / “Though they are at full strength and numerous, / even so they will be cut down and vanish. / Though I have afflicted you, I will afflict you no more;
-- **Dynamic (ODV):** This is what Yahweh declares: / “Even though Assyria’s forces are intact and vast in number, / they will still be cut down and swept away. / Though I have afflicted you, Judah, I will afflict you no longer;
+- **Dynamic (ODV):** Yahweh says: / “Though Assyria’s troops are strong and many, / they will be cut down and vanish. / Though I afflicted you, Judah, I will afflict you no more.
 - *Exegetical Note:* Opens the second Masoretic paragraph of chapter 1 with the solemn messenger formula כֹּה אָמַר יְהוָה (‘Thus says Yahweh’) and alternates rapidly between Assyria and Judah. The first half pronounces doom on Assyria’s seemingly invincible armies: even though they stand שְׁלֵמִים וְכֵן רַבִּים (‘intact / at full strength and likewise numerous,’ H8003 + H7227), they will be sheared down like shorn wool or mown grass (Niphal נָגֹזּוּ, גָּזַז H1494) and vanish (singular collective וְעָבָר, עָבַר H5674). The second half pivots abruptly to comfort feminine singular Judah (2fs suffix): וְעִנִּתִךְ לֹא אֲעַנֵּךְ עוֹד (‘Though I have afflicted you, I will afflict you no more,’ Piel of עָנָה II ‘afflict, humble,’ H6031). Fascinatingly, Swete Septuagint divided the unspaced Hebrew consonants of v. 12a completely differently—reading מֹשֵׁל מַיִם רַבִּים (‘ruling over many waters,’ κατάρχων ὑδάτων πολλῶν)—and read v. 12b as ‘and your report shall not be heard anymore’ (connecting עִנִּתִךְ to עָנָה ‘answer/hearing’).
 - *Septuagint (Swete LXX):* `τάδε λέγει Κύριος κατάρχων ὑδάτων πολλῶν Καὶ οὕτως διασταλήσονται, καὶ ἡ ἀκοή σου οὐκ ἐνακουσθήσεται ἔτι.`
 
@@ -132,7 +132,7 @@
 
 - **Analytical (OAV):** and now I will break his yoke-bar from upon you, / and your bonds I will tear-apart.”
 - **Literary (OLV):** now I will shatter his yoke bar from off you, / and snap your chains apart.”
-- **Dynamic (ODV):** right now I will break his heavy yoke off your neck / and snap your shackles apart.”
+- **Dynamic (ODV):** Now I will break his yoke from off you / and snap your chains apart.”
 - *Exegetical Note:* Completes Yahweh’s direct liberation promise to Judah (2fs) by echoing Isaiah’s classic anti-Assyrian deliverance idiom (Isa 9:3 [EV 9:4]; 10:27; 14:25; cf. Jer 30:8). Yahweh pledges to shatter מֹטֵהוּ (‘his [Assyria’s] yoke bar,’ מוֹט H4132; Swete Septuagint τὴν ῥάβδον αὐτοῦ, ‘his rod/staff’) from Judah’s shoulders and tear apart (Piel אֲנַתֵּק, נָתַק H5423) her מוֹסְרוֹת (‘bonds / vassal shackles,’ H4147), signaling the end of Judean tribute and subjugation to Nineveh.
 - *Septuagint (Swete LXX):* `καὶ νῦν συντρίψω τὴν ῥάβδον αὐτοῦ ἀπὸ σοῦ, καὶ τοὺς δεσμοὺς διαρήξω·`
 
@@ -141,7 +141,7 @@
 
 - **Analytical (OAV):** And YHWH has commanded concerning you: / “No more will [offspring] be sown from your name; / from [the] house of your gods I will cut-off carved-image and cast-idol; / I will prepare [make] your grave, for you are vile [of-little-weight].”
 - **Literary (OLV):** Yahweh has issued a command concerning you: / “No descendants will bear your name any longer; / from the house of your gods I will cut off carved image and molten idol; / I will prepare your grave, for you are found worthless.”
-- **Dynamic (ODV):** And Yahweh has issued this decree against you, king of Assyria: / “No descendant will ever carry on your royal name again. / From the temple of your gods I will destroy every carved image and cast idol. / I am preparing your grave, for you have proved utterly vile.”
+- **Dynamic (ODV):** Yahweh has decreed against you, king of Assyria: / “No heir will carry on your name. / From your gods’ temple I will destroy carved images and cast idols. / I will dig your grave, for you are worthless.”
 - *Exegetical Note:* Swings dramatically from feminine Judah (vv. 12b–13) to masculine singular address (עָלֶיךָ, ‘concerning you,’ 2ms) targeting the king of Assyria himself! Three devastating curses strike at the very foundations of Assyrian royal ideology: (1) dynastic extinction—לֹא־יִזָּרַע מִשִּׁמְךָ עוֹד (‘no longer will anything be sown from your name,’ Niphal of זָרַע H2232 + שֵׁם H8034); (2) temple desecration—cutting off פֶּסֶל וּמַסֵּכָה (‘carved image and cast molten idol,’ H6459 + H4541; cf. Deut 27:15) from בֵּית אֱלֹהֶיךָ (‘the house of your gods/god,’ the sole occurrence of אֱלֹהִים H430 in Nahum; recalling Sennacherib’s assassination in the temple of his god Nisroch in 2 Kgs 19:37); and (3) ignominious burial—אָשִׂים קִבְרֶךָ כִּי קַלּוֹתָ (‘I will make your grave, for you are vile/lightweight,’ קָלַל H7043 ‘be slight, despised, weighed and found wanting’). Remarkably, Swete Septuagint reads the final clause as ὅτι ταχεῖς (‘for swift...’, taking קַלּוֹתָ in its primary sense ‘swift’ rather than ‘vile’) right before Nah 1:15’s herald feet!
 - *Septuagint (Swete LXX):* `καὶ ἐντελεῖται ὑπὲρ σοῦ Κύριος, οὐ σπαρήσεται ἐκ τοῦ ὀνόματός σου ἔτι· ἐξ οἴκου θεοῦ σου ἐξολεθρεύσω τὰ γλυπτά, καὶ χωνευτὰ θήσομαι ταφήν σου. ὅτι ταχεῖς`
 
@@ -155,7 +155,7 @@
 - *Ketiv/Qere:* Ketiv `לעבור` / Qere `לַעֲבָר`
 - **Analytical (OAV):** Look, upon the mountains [are the] feet of one-bearing-good-news, / proclaiming peace! / Celebrate, Judah, your pilgrim-festivals; pay your vows! / For the worthless-one [wickedness] will never again pass through you; he is utterly cut-off!
 - **Literary (OLV):** Look—over the mountain ridges come the feet of a herald, / announcing peace! / Celebrate your pilgrim feasts, Judah, and pay your vows; / the wicked foe will never cross through you again—he is cut off completely.
-- **Dynamic (ODV):** Look! Crossing the mountains are the feet of a messenger bringing good news, / proclaiming peace! / Celebrate your sacred festivals, Judah, and fulfill your vows! / For the wicked oppressor will never invade your land again—he has been cut off completely.
+- **Dynamic (ODV):** Look! Over the mountains come the feet of a messenger / bringing peace! / Celebrate your festivals, Judah, and keep your vows. / The wicked foe will never invade again. He is cut off.
 - *Exegetical Note:* [EV 1:15] Opens Masoretic chapter 2 (every verse of Nahum 2 stands one ahead of English versification: MT 2:1 = EV 1:15, MT 2:2–14 = EV 2:1–13) with an ecstatic salvation announcement sharing remarkable verbatim diction with Isaiah 52:7: הִנֵּה עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם (‘Look, upon the mountains are the feet of a herald of good news, proclaiming peace,’ בָּשַׂר H1319 + שָׁמַע H8085 + שָׁלוֹם H7965; later echoed in Rom 10:15). Liberated Judah is summoned to celebrate her pilgrim festivals (חָגִּי ... חַגַּיִךְ, H2287 + H2282) and pay her vows (שַׁלְּמִי נְדָרָיִךְ, H7999 + H5088), because בְּלִיַּעַל (‘the worthless/wicked one,’ H1100, personifying Assyria and echoing 1:11) will never march through her land again—כֻּלֹּה נִכְרָת (‘he is utterly cut off,’ Niphal of כָּרַת H3772). Masoretic Ketiv/Qere: Ketiv לעבור (plene infinitive construct) vs Qere לַעֲבָר (shortened form before maqqef, לַעֲבָר־בָּךְ). Crucially, Swete Septuagint splits this single Masoretic verse across two verses: Nah 1:15 holds the main body (ἰδοὺ ἐπὶ τὰ ὄρη οἱ πόδες εὐαγγελιζομένου καὶ ἀπαγγέλλοντος εἰρήνην· ἑόρταζε, Ἰούδα, τὰς ἑορτάς σου, ἀπόδος τὰς εὐχάς σου, διότι οὐ μὴ προσθήσωσιν ἔτι τοῦ διελθεῖν διὰ σοῦ εἰς παλαίωσιν, notably reading בְּלִיַּעַל from בָּלָה ‘wear out’ as εἰς παλαίωσιν, ‘unto decay’), while Swete Nah 2:1 contains only the final two Hebrew words, Συντετέλεσται, ἐξῆρται· (‘It is finished, it has been swept away’).
 - *Septuagint (Swete LXX):* `Συντετέλεσται, ἐξῆρται·`
 
@@ -166,7 +166,7 @@
 
 - **Analytical (OAV):** A scatterer [shatterer] has come-up against your face! / Guard [the] rampart; watch [the] road; / strengthen [the] loins; / fortify strength exceedingly!
 - **Literary (OLV):** A scatterer has marched up against your face! / Man the ramparts; watch the road; / brace your loins; / rally your strength to the utmost!
-- **Dynamic (ODV):** A destroyer is marching straight against you, Nineveh! / Guard the ramparts! Watch the roads! / Gird up your waist / and muster every ounce of your strength!
+- **Dynamic (ODV):** A destroyer marches against you, Nineveh! / Guard the ramparts! Watch the road! / Brace your waist / and summon all your strength!
 - *Exegetical Note:* [EV 2:1] Pivots abruptly from joyful Judah (v. 1) to a blistering, sarcastic battle-alarm aimed directly at Nineveh (2fs עַל־פָּנַיִךְ, ‘against your face’). The oncoming conqueror—historically the Babylonian-Median coalition that sacked Nineveh in 612 BCE—is titled מֵפִיץ (‘scatterer,’ Hiphil participle of פּוּץ H6327; closely paronomastic with מַפֵּץ ‘shatterer / war-club’ in Jer 51:20; Swete Septuagint reads ἐμφυσῶν, ‘one panting/blowing,’ confusing פּוּץ with נָפַח). Four rapid, mocking imperatives—opening with the infinitive absolute נָצוֹר (‘guard!,’ נָצַר H5341) over the מְצֻרָה (‘fortification/rampart,’ H4694), followed by צַפֵּה (‘keep watch’), חַזֵּק (‘brace/strengthen’), and אַמֵּץ (‘fortify’)—taunt Nineveh to brace for an assault it cannot possibly withstand.
 - *Septuagint (Swete LXX):* `ἀνέβη ἐμφυσῶν εἰς πρόσωπόν σου, ἐξαιρούμενος ἐκ θλίψεως. σκόπευσον ὁδόν, κράτησον ὀσφύος, ἄνδρισαι τῇ ἰσχύι σφόδρα·`
 
@@ -175,7 +175,7 @@
 
 - **Analytical (OAV):** For YHWH is restoring [the] majesty [splendor] of Jacob, / like [the] majesty of Israel; / for emptiers [plunderers] have emptied them out, / and their vine-branches they have ruined.
 - **Literary (OLV):** For Yahweh is restoring the majesty of Jacob, / just as the majesty of Israel; / though plunderers have stripped them bare / and ruined their vine branches.
-- **Dynamic (ODV):** For Yahweh is restoring the splendor of Jacob / just like the splendor of Israel, / even though raiders stripped them empty / and devastated their vines.
+- **Dynamic (ODV):** Yahweh is restoring Jacob’s splendor / like Israel’s splendor, / though raiders stripped them bare / and ruined their vines.
 - *Exegetical Note:* [EV 2:2] Inserts a brief theological explanation behind Nineveh’s siege: Yahweh (H3068) is restoring the shattered dignity of both southern and northern covenant tribes—גְּאוֹן יַעֲקֹב כִּגְאוֹן יִשְׂרָאֵל (‘the majesty/splendor of Jacob like the majesty of Israel,’ H1347 + H3290 + H3478). Here Qal שָׁב (שׁוּב H7725) functions transitively in the sense of Hiphil הֵשִׁיב (‘restore,’ as in Ps 85:5 [EV 85:4] and the idiom שׁוּב שְׁבוּת), and גָּאוֹן carries its positive sense of covenant dignity (cf. Ps 47:5 [EV 47:4]), though Swete Septuagint takes it negatively as τὴν ὕβριν (‘the arrogance’). The second couplet introduces a dramatic wordplay that explodes in v. 11 [EV 2:10]: בְקָקוּם בֹּקְקִים (‘emptiers have emptied them out,’ בָּקַק H1238) and destroyed their זְמֹרוֹת (‘vine branches,’ H2156, evoking Israel as Yahweh’s vineyard; cf. Ps 80:9–14 [EV 80:8–13]; Isa 5:1–7).
 - *Septuagint (Swete LXX):* `διότι ἀπέστρεψεν Κύριος τὴν ὕβριν Ἰακὼβ καθὼς ὕβριν τοῦ Ἰσραήλ, διότι ἐκτινάσσοντες ἐξετίναξαν αὐτοὺς καὶ τὰ κλήματα αὐτῶν· διέφθειραν`
 
@@ -184,7 +184,7 @@
 
 - **Analytical (OAV):** [The] shield of his mighty-warriors [is] dyed-red; / [the] men of valor [are] clad-in-scarlet; / with fire of steel-fittings [are] the chariots in [the] day of his preparation, / and the cypress-spears are made-to-quiver.
 - **Literary (OLV):** The shields of his mighty warriors are dyed crimson; / the valiant soldiers are dressed in scarlet. / The chariots flash with fiery steel on the day he musters them, / and the cypress spears are brandished aloft.
-- **Dynamic (ODV):** The shields of the attacking warriors are dyed bright red, / and the elite troops are outfitted in crimson. / Their war chariots gleam with flashing steel on the day of assault, / and their cypress spears quiver as they brandish them.
+- **Dynamic (ODV):** His warriors’ shields are dyed red, / and the soldiers wear scarlet. / Chariots flash with steel on the attack, / and cypress spears shake in the air.
 - *Exegetical Note:* [EV 2:3] Plunges into cinematic, color-drenched war poetry depicting the approaching besiegers in terrifying crimson and flashing metal. Two vivid Pual participles—מְאָדָּם (‘dyed red,’ אָדַם H119, referring to leather-covered shields stained red or glinting like blood) and biblical hapax מְתֻלָּעִים (‘clad in crimson/scarlet,’ תָּלַע H8529, from תּוֹלַעַת crimson dye; Swete Septuagint misreads as ἐμπαίζοντας, ‘mocking’)—paint the vanguard. The third line contains the biblical hapax פְּלָדוֹת (‘steel / iron fittings,’ H6393, cognate with Syriac and Arabic pūlād; LXX renders αἱ ἡνίαι, ‘the reins’), portraying sun-flashing chariot blades or iron plating (בְּאֵשׁ־פְּלָדוֹת, ‘in fire of steel’). Finally, הַבְּרֹשִׁים (‘the cypresses,’ H1265, used metonymically for cypress-shafted lances) quiver as warriors shake them (Hophal הָרְעָלוּ, רָעַל H7477); Swete Septuagint reads consonants הַפָּרָשִׁים (‘the horsemen,’ οἱ ἱππεῖς θορυβηθήσονται, ‘shall be thrown into confusion’).
 - *Septuagint (Swete LXX):* `ὅπλα δυναστείας αὐτῶν ἐξ ἀνθρώπων, ἄνδρας δυνατοὺς ἐμπαίζοντας ἐν πυρί· αἱ ἡνίαι τῶν ἁρμάτων αὐτῶν ἐν ἡμέρᾳ ἑτοιμασίας αὐτοῦ, καὶ οἱ ἱππεῖς θορυβηθήσονται`
 
@@ -193,7 +193,7 @@
 
 - **Analytical (OAV):** In the streets the chariots race-madly; / they rush-to-and-fro in the broad-plazas; / their appearance [is] like the torches, / like the lightning-bolts they dart-about.
 - **Literary (OLV):** The chariots rage madly through the streets, / thundering back and forth across the plazas; / they gleam like blazing torches, / darting like bolts of lightning.
-- **Dynamic (ODV):** The chariots tear wildly through the streets / and careen across the open city squares; / they look like blazing torches / and streak back and forth like lightning bolts.
+- **Dynamic (ODV):** Chariots race madly through the streets / and tear across the plazas. / They blaze like torches / and dart like lightning.
 - *Exegetical Note:* [EV 2:4] Captures the chaotic urban rush as battle engulfs Nineveh’s wide thoroughfares (חוּצוֹת H2351 and רְחֹבוֹת H7339, famously widened by Sennacherib’s royal boulevard). Two rare, sonorous intensive verbs—Hithpolel יִתְהוֹלְלוּ (הָלַל III ‘act madly, rage,’ H1984; distinct from homograph ‘shine’) and biblical hapax Hithpalpel יִשְׁתַּקְשְׁקוּן (שָׁקַק H8264, ‘rush back and forth, jostle,’ with archaic paragogic nun)—convey roaring momentum, capped by the Polel יְרוֹצֵצוּ (‘dart like lightning,’ רוּץ H7323) and the blazing simile כַּלַּפִּידִם (‘like torches,’ H3940; Swete Septuagint λαμπάδες πυρός).
 - *Septuagint (Swete LXX):* `ἐν ταῖς ὁδοῖς, καὶ συγχυθήσονται τὰ ἅρματα καὶ συνπλακήσονται ἐν ταῖς πλατείαις ἡ ὅρασις αὐτῶν ὡς λαμπάδες πυρὸς καὶ ὡς ἀστραπαὶ διατρέχουσαι.`
 
@@ -203,7 +203,7 @@
 - *Ketiv/Qere:* Ketiv `בהלכותם` / Qere `בַּהֲלִיכָתָם`
 - **Analytical (OAV):** He summons [recalls] his nobles; / they stumble in their march; / they hasten to her wall, / and the protective-shelter [mantelet] is set-up.
 - **Literary (OLV):** He summons his commanding officers, / yet they stumble as they advance; / they rush toward her wall, / and the protective shield screen is set in place.
-- **Dynamic (ODV):** Nineveh’s king summons his finest officers, / but they stumble in panic as they advance. / They race to defend the city wall, / while the siege shelter is wheeled into place.
+- **Dynamic (ODV):** He summons his officers, / but they stumble as they run. / They rush to defend the wall, / and the siege shield is set up.
 - *Exegetical Note:* [EV 2:5] Shifts rapidly inside besieged Nineveh as the panicked Assyrian monarch calls up (יִזְכֹּר, זָכַר H2142 ‘calls to mind / summons’) his אַדִּירִים (‘nobles / elite officers,’ H117; echoed in the final dirge at 3:18), only for them to trip over themselves (Niphal יִכָּשְׁלוּ, כָּשַׁל H3782) while racing toward Nineveh’s wall (חוֹמָתָהּ). Masoretic Ketiv/Qere: Ketiv בהלכותם (plural, ‘in their marches/steps’) vs Qere בַּהֲלִיכָתָם (singular, ‘in their march/advance,’ הֲלִיכָה H1979; Swete Septuagint singular ἐν τῇ πορίᾳ αὐτῶν, adding φεύξονται ἡμέρας ‘they shall flee by day’). The closing clause וְהֻכַן הַסֹּכֵךְ (Hophal of כּוּן H3559 + nominalized participle of סָכַךְ H5526, ‘the coverer/shelter’) denotes either the attackers’ wheeled siege mantelet protecting battering rams at the wall or the defenders’ hastily erected protective parapet (LXX τὰς προφυλακὰς αὐτῶν, ‘their outposts/guards’).
 - *Septuagint (Swete LXX):* `καὶ μνησθήσονται οἱ μεγιστᾶνες αὐτῶν, καὶ φεύξονται ἡμέρας καὶ ἀσθενήσουσιν ἐν τῇ πορίᾳ αὐτῶν, καὶ σπεύσουσιν ἐπὶ τὰ τείχη αὐτῆς καὶ ἑτοιμάσουσιν τὰς προφυλακὰς αὐτῶν.`
 
@@ -212,7 +212,7 @@
 
 - **Analytical (OAV):** [The] gates of the rivers are opened, / and the palace melts-away.
 - **Literary (OLV):** The river gates are thrown open, / and the palace dissolves in terror.
-- **Dynamic (ODV):** The river sluice gates are burst wide open, / and the royal palace collapses in panic.
+- **Dynamic (ODV):** The river gates burst open, / and the palace collapses in panic.
 - *Exegetical Note:* [EV 2:6] Five stark Hebrew words mark the decisive breach of Nineveh. Situated at the confluence of the Tigris and the Khosr River, Nineveh relied on an elaborate network of moats, dams, and sluice gates (שַׁעֲרֵי הַנְּהָרוֹת, H8179 + H5104; Swete Septuagint reads πύλαι τῶν πόλεων, ‘gates of the cities’). Ancient historians (Diodorus Siculus 2.27.1–2) later recounted how flooding waters breached a stretch of Nineveh’s mudbrick wall during the final siege of 612 BCE. Inside, הַהֵיכָל (‘the royal palace,’ H1964) נָמוֹג (‘melts / dissolves,’ Niphal of מוּג H4127; LXX διέπεσεν, ‘fell to pieces’)—evoking both terror-stricken courtiers and mudbrick foundations collapsing in floodwaters.
 - *Septuagint (Swete LXX):* `πύλαι τῶν πόλεων διηνοίχθησαν, καὶ τὰ βασίλεια διέπεσεν,`
 
@@ -221,7 +221,7 @@
 
 - **Analytical (OAV):** And it-is-decreed [or: Huzzab]: she is stripped-bare, she is carried-away; / and her maidservants [are] moaning like [the] voice of doves, / drumming upon their hearts [breasts].
 - **Literary (OLV):** It is decreed: she is stripped bare and carried away; / and her maidservants moan like the sound of doves, / beating rhythmically upon their breasts.
-- **Dynamic (ODV):** Her doom is sealed: the city is stripped bare and led off into exile, / while her attendant women moan like grieving doves, / beating their breasts in anguish.
+- **Dynamic (ODV):** Her doom is fixed: she is stripped and carried away. / Her maidservants moan like doves, / beating their breasts.
 - *Exegetical Note:* [EV 2:7] Contains Nahum’s most celebrated textual crux in its opening word וְהֻצַּב (H5324). Three principal interpretations exist: (1) Hophal Qatal of נָצַב (‘it is fixed / established / decreed’), launching the passive verdict גֻּלְּתָה הֹעֲלָתָה (‘she [Nineveh] is stripped/exiled and carried up/away,’ Pual of גָּלָה H1540 + Hophal of עָלָה H5927); (2) a proper name or royal title, ‘Huzzab,’ referring to Nineveh’s queen, patron goddess Ishtar, or a poetic personification of the city itself; or (3) a noun meaning ‘palace-station / foundation / image’ (reflected in Swete Septuagint καὶ ἡ ὑπόστασις ἀπεκαλύφθη, ‘and the foundation/substance was uncovered’). Behind her, her captive maidservants (אַמְהֹתֶיהָ, H519) lament—using the rare Piel of נָהַג (‘moan, sigh,’ H5090; LXX ἤγοντο, ‘were led away’) like the mourning coo of doves (כְּקוֹל יוֹנִים, H3123—incidentally the same Hebrew root as ‘Jonah’!) while drumming (Poel of תָּפַף H8608, ‘beat like a tambourine’) upon their breasts (לִבְבֵהֶן, literally ‘their hearts’).
 - *Septuagint (Swete LXX):* `καὶ ἡ ὑπόστασις ἀπεκαλύφθη καὶ αὕτη ἀνέβαινεν καὶ αἱ δοῦλαι αὐτῆς ἤγοντο καθὼς περιστεραὶ φθεγγόμεναι ἐν καρδίαις αὐτῶν.`
 
@@ -230,7 +230,7 @@
 
 - **Analytical (OAV):** Now Nineveh [has been] like a pool of water from [the] days she [existed]; / yet they [are] fleeing! / “Stand! Stand!”—yet there-is none turning-back.
 - **Literary (OLV):** Nineveh has been like a pool of water throughout all her days, / yet now her people drain away in flight. / “Halt! Halt!” they shout, yet no one turns back.
-- **Dynamic (ODV):** Nineveh was once like a brimming pool of water through all her days, / yet now her people pour out in headlong flight. / “Stop! Hold your ground!” officers shout, yet nobody turns back.
+- **Dynamic (ODV):** Nineveh was like a pool of water all her days, / yet now her people drain away. / “Stop! Stop!” they shout, yet no one turns back.
 - *Exegetical Note:* [EV 2:8] Compares Nineveh—named here for the first time since 1:1—to a בְּרֵכַת־מַיִם (‘pool of water,’ H1295 + H4325) suddenly breached so that her teeming population drains out like rushing water. The Masoretic phrase מִימֵי הִיא (‘from the days [that] she [has existed],’ i.e., throughout all her days) is famously read slightly differently in Swete Septuagint as τὰ ὕδατα αὐτῆς (‘whose waters [are fleeing],’ reflecting Hebrew consonants מֵימֶיהָ ‘her waters’—a vivid reading that tightens the pool simile, while Masoretic vocalization highlights Nineveh’s long, undisturbed antiquity). Desperate commands—עִמְדוּ עֲמֹדוּ (‘Stand! Stand!,’ H5975)—echo in vain as not a single soldier turns back (מַפְנֶה, Hiphil participle of פָּנָה H6437).
 - *Septuagint (Swete LXX):* `καὶ Νινευή, ὡς κολυμβήθρα ὕδατος τὰ ὕδατα αὐτῆς, καὶ αὐτοὶ φεύγοντες οὐκ ἔστησαν, καὶ οὐκ ἦν ὁ ἐπιβλέπων.`
 
@@ -239,7 +239,7 @@
 
 - **Analytical (OAV):** Plunder silver! Plunder gold! / For there-is no end to the storehouse [treasure], / wealth [glory] from every precious vessel!
 - **Literary (OLV):** Plunder the silver! Plunder the gold! / There is no end to her storehouse of treasure— / abundant wealth of every precious vessel!
-- **Dynamic (ODV):** Loot the silver! Loot the gold! / Her stockpiled treasures seem endless— / heaps of wealth and every kind of priceless object!
+- **Dynamic (ODV):** Loot the silver! Loot the gold! / Her treasures have no end, / heaps of priceless wealth!
 - *Exegetical Note:* [EV 2:9] Rings with the victorious cries of invading troops stripping centuries of imperial tribute hoarded inside Nineveh’s treasuries: בֹּזּוּ כֶסֶף בֹּזּוּ זָהָב (‘Plunder silver! Plunder gold!,’ Qal imperatives of בָּזַז H962; Swete Septuagint converts the imperatives into past narratives, διήρπασαν ... διήρπαζον, ‘they plundered’). The rare noun תְּכוּנָה (H8498, ‘store / arrangement / treasure,’ also in Ezek 43:11; compare the related form H8499 in Job 23:3) stands alongside כָּבֹד (‘weight / abundance / wealth,’ H3519) of every כְּלִי חֶמְדָּה (‘precious vessel / object of desire,’ H3627 + H2532; cf. Hos 13:15).
 - *Septuagint (Swete LXX):* `διήρπασαν τὸ ἀργύριον, διήρπαζον τὸ χρυσίον, καὶ οὐκ ἦν πέρας τοῦ κόσμου αὐτῆς· βεβάρυνται ἐπὶ πάντα σκεύη τὰ ἐπιθυμητὰ αὐτῆς.`
 
@@ -248,7 +248,7 @@
 
 - **Analytical (OAV):** Emptiness, and desolation, and devastation! / And a melting heart, and knocking of knees, / and writhing-anguish in all loins, / and [the] faces of all of them have withdrawn [their] glow [gathered paleness].
 - **Literary (OLV):** Desolate, devastated, drained utterly bare! / Hearts melt, knees knock together, / anguish grips every waist, / and all their faces grow pale.
-- **Dynamic (ODV):** Plundered, pillaged, and completely gutted! / Every heart melts with terror, every knee buckles, / sharp anguish seizes every body, / and every face turns pale with dread.
+- **Dynamic (ODV):** Plundered, gutted, laid bare! / Hearts melt, knees knock, / anguish grips every waist, / and every face grows pale.
 - *Exegetical Note:* [EV 2:10] Opens with one of the most thunderous acoustic climaxes in all Hebrew poetry: בּוּקָה וּמְבוּקָה וּמְבֻלָּקָה (‘emptiness, and desolation, and devastation!’—three escalating feminine forms built from בָּקַק ‘empty’ [H950, H4003, directly answering 2:3’s בְקָקוּם בֹּקְקִים!] and Pual of בָּלַק ‘lay waste’ [H1110]; Swete Septuagint imitates the rhyming triad with ἐκτιναγμὸς καὶ ἀνατιναγμὸς καὶ ἐκβρασμός). Four rapid symptoms of physical terror follow: melting hearts (לֵב נָמֵס, מָסַס H4549), buckling knees (biblical hapax פִּיק H6375), labor-like anguish in every waist (חַלְחָלָה H2479; cf. Isa 21:3), and the exact rare idiom shared with Joel 2:6—וּפְנֵי כֻלָּם קִבְּצוּ פָארוּר (‘and the faces of all of them have withdrawn their glow / grown pale,’ H6908 + H6289; Swete Septuagint again links פָּארוּר to פָּרוּר ‘cooking pot,’ rendering ὡς πρόσκαυμα χύτρας, ‘like the scorched blackness of a pot’).
 - *Septuagint (Swete LXX):* `ἐκτιναγμὸς καὶ ἀνατιναγμὸς καὶ ἐκβρασμὸς καὶ καρδίας θραυσμός, καὶ ὑπόλυσις γονάτων καὶ ὠδῖνες ἐπὶ πᾶσαν ὀσφύν, καὶ τὸ πρόσωπον πάντων ὡς πρόσκαυμα χύτρας.`
 
@@ -259,7 +259,7 @@
 
 - **Analytical (OAV):** Where [is the] den of lions, / and [the] feeding-place [pasture] that [was] for the young-lions, / where lion, lioness walked there, / [and] lion cub, with no-one terrifying [them]?
 - **Literary (OLV):** Where now is the lions’ den, / the feeding ground of the young lions, / where the lion and lioness prowled with their cubs, / and no one dared disturb them?
-- **Dynamic (ODV):** Where is that mighty lions’ den now— / that feeding ground for the young lions, / where the lion, the lioness, and their cubs roamed freely / with no one brave enough to frighten them?
+- **Dynamic (ODV):** Where is the lions’ den now, / the young lions’ feeding ground, / where lion, lioness, and cubs prowled / with no one to frighten them?
 - *Exegetical Note:* [EV 2:11] Launches a biting satirical taunt (vv. 12–14 [EV 2:11–13]) that turns Assyria’s own favorite royal propaganda straight back on Nineveh! Assyrian kings like Ashurbanipal boasted of themselves as raging lions, decorated Nineveh’s palaces with colossal stone lions and royal lion-hunt reliefs, and even maintained royal lion parks. Nahum packs four distinct Hebrew lion terms into two verses: אֲרָיוֹת / אַרְיֵה (‘lions/lion,’ H738), כְּפִרִים (‘young lions,’ H3715), לָבִיא (‘lioness / fierce lion,’ H3833), and גּוּר אַרְיֵה (‘lion cub,’ H1482). Notice the subtle Masoretic syntax וּמִרְעֶה הוּא (‘and a pasture/feeding-ground it was,’ H4829; some compare the rare reading מְעָרָה ‘cave,’ though Swete Septuagint confirms MT with ἡ νομή ‘the pasture’). Ironically, the covenant blessing formula אֵין מַחֲרִיד (‘with no one terrifying [them],’ H2729; cf. Lev 26:6; Mic 4:4) had belonged to the predatory empire until now.
 - *Septuagint (Swete LXX):* `ποῦ ἐστιν τὸ κατοικητήριον τῶν λεόντων, καὶ ἡ νομὴ ἡ οὖσα τοῖς σκύμνοις; ποῦ ἐπορεύθη λέων τοῦ εἰσελθεῖν ἐκεῖ σκύμνον λέοντος, καὶ οὐκ ἦν ὁ ἐκφοβῶν;`
 
@@ -268,7 +268,7 @@
 
 - **Analytical (OAV):** [The] lion tore enough for his cubs / and strangled [prey] for his lionesses; / and he filled his caves [with] prey, / and his dens [with] torn-flesh.
 - **Literary (OLV):** The lion tore prey enough for his cubs / and strangled victims for his lionesses; / he filled his caves with prey / and his lairs with torn flesh.
-- **Dynamic (ODV):** The lion tore apart plenty of prey for his cubs / and strangled fresh kills for his lionesses, / stuffing his rocky caves with plunder / and packing his lairs with mangled meat.
+- **Dynamic (ODV):** The lion tore prey for his cubs / and strangled kills for his mates. / He filled his caves with prey / and his lairs with torn flesh.
 - *Exegetical Note:* [EV 2:12] Extends the royal lion metaphor into a gruesome indictment of Assyrian imperialism. Four visceral terms of predation—טֹרֵף (‘tearing,’ H2963), מְחַנֵּק (‘strangling,’ Piel of חָנַק H2614, used elsewhere in the Hebrew Bible only of Ahithophel’s hanging in 2 Sam 17:23), טֶרֶף (‘prey,’ H2964), and טְרֵפָה (‘torn flesh / mangled carcass,’ H2966)—cast Nineveh’s glittering palaces and treasuries as blood-soaked animal caves (חֹרָיו H2356 and מְעֹנֹתָיו H4585) stuffed with conquered nations.
 - *Septuagint (Swete LXX):* `λέων ἥρπασεν τὰ ἱκανὰ τοῖς σκύμνοις αὐτοῦ καὶ ἀπέπνιξεν τοῖς λέουσιν αὐτοῦ, καὶ ἔπλησεν θήρας νοσσιὰν αὐτοῦ καὶ τὸ κατοικητήριον αὐτοῦ ἁρπαγῆς.`
 
@@ -277,7 +277,7 @@
 
 - **Analytical (OAV):** “Look, I [am] against you”—declaration-of YHWH of Hosts— / “and I will burn her chariotry in smoke, / and your young-lions a sword will devour; / and I will cut-off from [the] earth your prey, / and no longer will [the] voice of your messengers be heard.”
 - **Literary (OLV):** “Look, I am against you,” declares Yahweh of Hosts. / “I will burn your chariots up in smoke, / and the sword will devour your young lions. / I will cut off your prey from the earth, / and the voice of your envoys will be heard no more.”
-- **Dynamic (ODV):** “Look, I myself stand against you,” declares Yahweh of Hosts. / “I will send your chariots up in smoke, / and the sword will devour your young lions. / I will wipe out your plunder from the earth, / and the threatening voice of your envoys will never be heard again.”
+- **Dynamic (ODV):** “Look, I am against you,” declares Yahweh of Hosts. / “I will burn your chariots in smoke. / The sword will devour your young lions. / I will wipe your prey from the earth, / and your envoys’ voices will be heard no more.”
 - *Exegetical Note:* [EV 2:13] Climaxes chapter 2 with Yahweh’s formal prophetic challenge-to-combat formula—הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת (‘Look, I am against you, declares Yahweh of Hosts,’ H2005 + H5002 + H3068 + H6635; Swete Septuagint Κύριος Παντοκράτωρ), repeated verbatim in 3:5 (compare Jer 21:13; 50:31; Ezek 5:8). Notice two distinctive textual details in the Masoretic Text: (1) רִכְבָּהּ (‘her chariotry,’ H7393) carries a 3fs suffix amid 2fs verbs (rendered naturally as ‘your’ in literary/dynamic English; Swete Septuagint reads πλῆθός σου = רֻבֵּךְ, ‘your multitude’); and (2) the closing word מַלְאָכֵכֵה (‘your messengers/envoys,’ H4397) preserves a rare dialectal/archaic lengthened 2fs suffix (-ēkê), vividly evoking arrogant Assyrian emissaries like the Rabshakeh who demanded tribute and mocked Jerusalem (2 Kgs 18:17–35; Isa 36). Swete Septuagint misreads מַלְאָכֵכֵה as מְלַאכְתֵּךְ (‘your works,’ τὰ ἔργα σου).
 - *Septuagint (Swete LXX):* `ἰδοὺ ἐγὼ ἐπὶ σέ, λέγει Κύριος Παντοκράτωρ, καὶ ἐκκαύσω ἐν καπνῷ πλῆθός σου, καὶ τοὺς λέοντάς σου καταφάγεται ῥομφαία, καὶ ἐξολεθρεύσω ἐκ τῆς γῆς τὴν θήραν σου, καὶ οὐ μὴ ἀκουσθῇ οὐκέτι τὰ ἔργα σου.`
 
@@ -290,7 +290,7 @@
 
 - **Analytical (OAV):** Woe [to the] city of bloodshed! / All of her [is] deceit, full of plunder; / prey never departs!
 - **Literary (OLV):** Woe to the city of bloodshed! / Utterly steeped in deceit, packed with plunder, / where prey never ceases!
-- **Dynamic (ODV):** Woe to you, city of bloodshed! / You are rotten through with lies and stuffed with loot, / never letting go of your prey!
+- **Dynamic (ODV):** Woe to the city of bloodshed! / Full of lies and stuffed with loot, / she never stops hunting prey!
 - *Exegetical Note:* Opens the final Masoretic paragraph of Nahum with a funeral-taunt cry, הוֹי עִיר דָּמִים (‘Woe to the city of bloodshed!,’ הוֹי H1945 + plural of intensity דָּמִים H1818; compare Ezek 22:2; 24:6, 9; Hab 2:12), indicting Nineveh for its systemic state terror—flaying captives, impaling rebels, and stacking severed heads proudly recorded in Neo-Assyrian royal annals. Three crisp indictments follow: כֻּלָּהּ כַּחַשׁ (‘all of her is deceit/lies,’ H3585, treacherous treaty-breaking), פֶּרֶק מְלֵאָה (‘full of plunder/booty,’ rare noun פֶּרֶק H6563, elsewhere only in Obad 1:14 as ‘crossroads’; Swete Septuagint ἀδικίας πλήρης, ‘full of injustice’), and לֹא יָמִישׁ טָרֶף (‘prey does not depart,’ מוּשׁ H4185 + טֶרֶף H2964, linking directly back to the lions’ den of 2:13–14 [EV 2:12–13]; LXX misreads מוּשׁ II ‘feel/grope’ as οὐ ψηλαφηθήσεται, ‘shall not be handled’).
 - *Septuagint (Swete LXX):* `Ὦ πόλις αἱμάτων, ὅλη ψευδής, ἀδικίας πλήρης, οὐ ψηλαφηθήσεται θήρα.`
 
@@ -299,7 +299,7 @@
 
 - **Analytical (OAV):** [The] crack [sound] of [the] whip, / and [the] sound of [the] rattling of [the] wheel; / and galloping horse, / and bounding chariot!
 - **Literary (OLV):** The snap of the whip, / the roar of clattering wheels, / galloping horses, / and leaping chariots!
-- **Dynamic (ODV):** Hear the crack of whips / and the thunder of rattling wheels, / charging warhorses / and lunging chariots!
+- **Dynamic (ODV):** The crack of whips, / the roar of rattling wheels, / galloping horses, / and lunging chariots!
 - *Exegetical Note:* Erupts without a single finite verb into an acoustic montage of chariot warfare storming Nineveh’s avenues (vv. 2–3). Four staccato noun-and-participle bursts—קוֹל שׁוֹט (‘sound of whip,’ H6963 + H7752), קוֹל רַעַשׁ אוֹפָן (‘sound of rattling wheel,’ H7494 + H212), סוּס דֹּהֵר (‘galloping horse,’ hapax verb דָּהַר H1725; cognate noun דַּהֲרוֹת H1726 appears twice in Judg 5:22), and מֶרְכָּבָה מְרַקֵּדָה (‘bounding/leaping chariot,’ Piel participle of רָקַד H7540; compare Joel 2:5)—mimic the pounding cadence of hooves and wheels.
 - *Septuagint (Swete LXX):* `φωνὴ μαστίγων καὶ φωνὴ σεισμοῦ τροχῶν, καὶ ἵππου διώκοντος καὶ ἅρματος ἀναβράσσοντος,`
 
@@ -309,7 +309,7 @@
 - *Ketiv/Qere:* Ketiv `יכשלו` / Qere `וְכָשְׁלוּ`
 - **Analytical (OAV):** Horseman charging [rearing-up], and flame of sword, and flash of spear! / And multitude of slain, and mass [heaviness] of corpses! / And there-is no end to the dead-bodies; / and they stumble over their dead-bodies!
 - **Literary (OLV):** Cavalry rearing, blades ablaze, and spears flashing bright! / Masses of the slain and heavy mounds of dead! / No end to the fallen bodies— / and they stumble over the corpses!
-- **Dynamic (ODV):** Cavalry charge forward amid blazing swords and gleaming spears! / Piles of the slain and mountains of corpses lie everywhere! / There is no end to the dead bodies, / and soldiers trip over the heaps of corpses!
+- **Dynamic (ODV):** Cavalry charge! Swords blaze and spears flash! / Heaps of dead and piles of bodies! / Corpses stretch without end, / and troops stumble over them!
 - *Exegetical Note:* Sustains the breathless verbless montage right up to its grim single closing verb. The opening phrase פָּרָשׁ מַעֲלֶה (‘horseman charging / causing [his steed] to rear up,’ H6571 + Hiphil participle of עָלָה H5927) flashes into לַהַב חֶרֶב וּבְרַק חֲנִית (‘flame of sword and lightning-flash of spear,’ H3851 + H2719 + H1300 + H2595; cf. Hab 3:11), then drops abruptly to street level amid carnage—רֹב חָלָל וְכֹבֶד פָּגֶר (‘multitude of slain and heavy mass of corpses,’ H2491 + H3514 + H6297) and endless גְּוִיָּה (‘dead bodies,’ H1472; Swete Septuagint misreads גְּוִיָּה as גּוֹיִם, ‘nations,’ τοῖς ἔθνεσιν αὐτῆς!). Masoretic Ketiv/Qere: Ketiv יכשלו (3mp imperfect, ‘they stumble’) vs Qere וְכָשְׁלוּ (conjunctive perfect/weqatal, ‘and they stumble,’ כָּשַׁל H3782; confirmed by Swete Septuagint καὶ ἀσθενήσουσιν, which also pulls the opening two words of v. 4, ἀπὸ πλήθους πορνείας ‘because of the multitude of prostitution,’ onto the end of v. 3).
 - *Septuagint (Swete LXX):* `καὶ ἱππέως ἀναβαίνοντος καὶ στιλβούσης ῥομφαίας καὶ ἐξαστραπτόντων ὅπλων, καὶ πλήθους τραυματιῶν καὶ βαρείας πτώσεως, καὶ οὐκ ἦν πέρας τοῖς ἔθνεσιν αὐτῆς· καὶ ἀσθενήσουσιν ἐν τοῖς σώμασιν αὐτῶν ἀπὸ πλήθους πορνείας.`
 
@@ -318,7 +318,7 @@
 
 - **Analytical (OAV):** Because-of [the] multitude of prostitutions of [the] prostitute, / graceful of charm, mistress of sorceries, / who sells nations by her prostitutions / and clans by her sorceries.
 - **Literary (OLV):** All for the endless harlotries of the seductive prostitute, / that mistress of enchantments, / who sells nations by her harlotries / and clans by her sorceries.
-- **Dynamic (ODV):** All this falls because of the endless unfaithfulness of that seductive prostitute, / that cunning mistress of sorcery, / who traffics whole nations through her seductions / and enslaves entire peoples through her dark spells.
+- **Dynamic (ODV):** All for the unfaithfulness of a seductive prostitute, / that mistress of sorcery, / who trades nations with her seductions / and clans with her spells.
 - *Exegetical Note:* Gives the moral indictment explaining the slaughter of vv. 2–3, shifting imagery from a predatory lion (2:12–13) to a seductive imperial enchantress (compare Isa 23:15–17 on Tyre; Isa 47:9, 12 on Babylon; Rev 17–18). Nineveh is branded with the intensive plural זְנוּנִים (‘prostitutions / harlotries,’ H2183, twice, paired with זוֹנָה H2181) and בַּעֲלַת כְּשָׁפִים (‘mistress of sorceries,’ H1172 + H3785, twice)—condemning Assyria’s alluring diplomatic treaties, trade seductions, and occult state religion (Nineveh was the cult center of Ishtar, goddess of love and war) by which she ‘sold’ (הַמֹּכֶרֶת, מָכַר H4376, ‘trafficked into vassalage and enslavement’) entire nations and clans (גּוֹיִם ... מִשְׁפָּחוֹת; Swete Septuagint λαούς, ‘peoples’).
 - *Septuagint (Swete LXX):* `πόρνη καλὴ καὶ ἐπιχαρής, ἡγουμένη φαρμάκων, ἡ πωλοῦσα ἔθνη ἐν τῇ πορνείᾳ αὐτῆς καὶ λαοὺς ἐν τοῖς φαρμάκοις αὐτῆς.`
 
@@ -327,7 +327,7 @@
 
 - **Analytical (OAV):** “Look, I [am] against you”—declaration-of YHWH of Hosts— / “and I will uncover your skirts over your face, / and I will show nations your nakedness / and kingdoms your disgrace.
 - **Literary (OLV):** “Look, I am against you,” declares Yahweh of Hosts. / “I will lift your skirts right over your face; / I will expose your nakedness to the nations / and your disgrace to the kingdoms.
-- **Dynamic (ODV):** “Look, I myself stand against you,” declares Yahweh of Hosts. / “I will pull your skirts up over your face / and display your nakedness before the nations / and your shame before the kingdoms.
+- **Dynamic (ODV):** “Look, I am against you,” declares Yahweh of Hosts. / “I will lift your skirts over your face. / I will expose your nakedness to the nations / and your shame to the kingdoms.
 - *Exegetical Note:* Sounds the second solemn Challenge-to-Combat formula in Nahum—הִנְנִי אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת (‘Look, I am against you, declares Yahweh of Hosts,’ H2005 + H5002 + H3068 + H6635; exact echo of 2:14 [EV 2:13]; Swete Septuagint expands to Κύριος ὁ θεὸς ὁ παντοκράτωρ). Continuing the prophetic metaphor of v. 4, the verse applies the harsh ancient Near Eastern legal humiliation of public stripping (cf. Isa 47:2–3; Jer 13:22, 26; Ezek 16:37; Hos 2:5 [EV 2:3]) to the proud empire: lifting שׁוּלַיִךְ (‘your skirts / trailing royal robes,’ H7757; LXX euphemistically τὰ ὀπίσω σου, ‘your hinder parts’) over Nineveh’s face exposes her מַעַר (‘nakedness / vulnerability,’ H4626) and קָלוֹן (‘shame/ignominy,’ H7036) before the very nations and kingdoms she once humiliated.
 - *Septuagint (Swete LXX):* `ἰδοὺ ἐγὼ ἐπὶ σέ, λέγει Κύριος ὁ θεὸς ὁ παντοκράτωρ, καὶ ἀποκαλύψω τὰ ὀπίσω σου ἐπὶ τὸ πρόσωπόν σου, καὶ δείξω ἔθνεσιν τὴν αἰσχύνην σου καὶ βασιλείαις τὴν ἀτιμίαν σου·`
 
@@ -336,7 +336,7 @@
 
 - **Analytical (OAV):** And I will cast upon you detestable-filth, / and treat you with contempt, and set you as a spectacle.
 - **Literary (OLV):** I will pelt you with filth and treat you with utter contempt, / and make you a public spectacle.
-- **Dynamic (ODV):** I will hurl foul filth upon you, humiliate you thoroughly, / and hold you up as a public spectacle.
+- **Dynamic (ODV):** I will hurl filth on you and treat you with contempt. / I will make you a public spectacle.
 - *Exegetical Note:* Completes the public shaming of imperial Nineveh in six dense Hebrew words. Yahweh hurls שִׁקֻּצִים (‘detestable filth / abominations,’ H8251—a term frequently designating idolatrous abominations as well as literal refuse; Swete Septuagint βδελυγμόν), treats her with utter disdain (Piel וְנִבַּלְתִּיךְ, נָבֵל H5034; cf. Deut 32:15; Mic 7:6), and displays her כְּרֹאִי (‘as a spectacle / gazing-stock,’ rare noun רֳאִי H7210; LXX εἰς παράδειγμα, ‘for a public example’).
 - *Septuagint (Swete LXX):* `καὶ ἐπιρίψω ἐπὶ σὲ βδελυγμὸν κατὰ τὰς ἀκαθαρσίας σου, καὶ θήσομαί σε εἰς παράδειγμα·`
 
@@ -345,7 +345,7 @@
 
 - **Analytical (OAV):** And it will be [that] everyone seeing you will shrink-back [flee] from you / and say, ‘Nineveh is devastated! Who will grieve for her?’ / From where should I seek / comforters for you?”
 - **Literary (OLV):** Then all who see you will recoil from you / and say, ‘Nineveh lies in ruins! Who will mourn for her?’ / Where could I ever find / comforters for you?”
-- **Dynamic (ODV):** Then everyone who looks at you will recoil in horror / and say, ‘Nineveh has been devastated! Who will grieve over her?’ / Where could I possibly search / to find anyone to comfort you?”
+- **Dynamic (ODV):** All who see you will recoil / and say, ‘Nineveh is ruined! Who will mourn her?’ / Where could I find / anyone to comfort you?”
 - *Exegetical Note:* Creates an unforgettable Hebrew sound-and-name play sealing the woe oracle (vv. 1–7). Every passerby recoils in revulsion (יִדּוֹד, נָדַד H5074 ‘flee/shrink back’; Swete Septuagint καταβήσεται, ‘shall go down’) and asks in rhyme מִי יָנוּד לָהּ (‘Who will shake the head / grieve for her?,’ נוּד H5110, echoing יִדּוֹד) over שָׁדְּדָה נִינְוֵה (‘Nineveh is devastated!,’ Pual of שָׁדַד H7703; note the rare omission of dagesh in the dalet). The closing rhetorical taunt—מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ (‘Where shall I seek comforters for you?,’ Piel participle of נָחַם H5162; cf. Isa 51:19)—puns directly on the prophet’s own name נַחוּם (1:1): Judah has a ‘Nahum,’ whereas ruthless Nineveh has not a single comforter left on earth!
 - *Septuagint (Swete LXX):* `καὶ ἔσται πᾶς ὁ ὁρῶν σε καταβήσεται ἀπὸ σοῦ καὶ ἐρεῖ Δειλαία Νινευή· τίς στενάξει αὐτήν; πόθεν ζητήσω παράκλησιν αὐτῇ;`
 
@@ -356,7 +356,7 @@
 
 - **Analytical (OAV):** Are you better than No-Amon, / who sat-enthroned among the Nile-canals, [with] waters all-around her, / whose rampart [was the] sea, / from [the] sea [was] her wall?
 - **Literary (OLV):** Are you any better than No-Amon, / enthroned among the Nile canals with waters all around her, / whose rampart was the sea, / and the sea her defensive wall?
-- **Dynamic (ODV):** Are you any stronger than Thebes, great No-Amon, / which sat enthroned along the Nile canals with water circling her— / the broad Nile serving as her outer rampart, / its waters forming her protective wall?
+- **Dynamic (ODV):** Are you stronger than Thebes, No-Amon, / enthroned beside the Nile’s canals, ringed by water? / The river was her rampart, / its waters her wall.
 - *Exegetical Note:* Provides the crucial historical anchor for dating Nahum! נֹא אָמוֹן (‘No-Amon,’ H4996 + H528, Egyptian Niwt-ʾImn, ‘City of Amun’) is the celebrated Upper Egyptian capital of Thebes (modern Luxor/Karnak), famously sacked and looted by the Assyrian king Ashurbanipal in 663 BCE—fixing Nahum’s prophecy firmly between 663 BCE and Nineveh’s own fall in 612 BCE! The biting irony is unmistakable: Assyria itself had proved that water-fortified capitals are not invincible when it toppled Thebes, seated along the broad Nile and its canals (בַּיְאֹרִים, Egyptian loanword יְאֹר H2975; ‘sea’ יָם H3220 here poetically denotes the vast Nile, as in Isa 19:5). In the final phrase מִיָּם חוֹמָתָהּ (‘from the sea [was] her wall’), many note that the unvocalized consonants מים could equally be read מַיִם (‘water was her wall,’ supported by Swete Septuagint καὶ ὕδωρ τὰ τείχη αὐτῆς; curiously, LXX opens the verse with a triple musical misreading of הֲתֵיטְבִי מִנֹּא as ἑτοίμασαι μερίδα, ἅρμοσαι χορδήν, ἑτοίμασαι μερίδα, Ἀμμών, ‘prepare a portion, tune the chord... Ammon’).
 - *Septuagint (Swete LXX):* `ἑτοίμασαι μερίδα, ἅρμοσαι χορδήν, ἑτοίμασαι μερίδα, Ἀμμών, ἡ κατοικοῦσα ἐν ποταμοῖς· ὕδωρ κύκλῳ αὐτῆς, ἧς ἡ ἀρχὴ θάλασσα καὶ ὕδωρ τὰ τείχη αὐτῆς.`
 
@@ -365,7 +365,7 @@
 
 - **Analytical (OAV):** Cush [was] her might, and Egypt, and there-was no end; / Put and [the] Libyans were in your help.
 - **Literary (OLV):** Cush was her boundless strength, and Egypt too; / Put and the Libyans came to your aid.
-- **Dynamic (ODV):** Cush and Egypt supplied her limitless might, / while Put and the Libyans stood ready as your allies.
+- **Dynamic (ODV):** Cush and Egypt gave her boundless strength. / Put and Libya stood as her allies.
 - *Exegetical Note:* Recalls Thebes’s formidable African coalition under Egypt’s Twenty-Fifth (Nubian/Cushite) Dynasty: כּוּשׁ (Cush / Nubia, H3568; Swete Septuagint Αἰθιοπία), מִצְרַיִם (Egypt, H4714), פּוּט (Put, H6316, coastal East Africa / Punt or Libya; LXX curiously misreads פּוּט as τῆς φυγῆς, ‘of flight’), and לוּבִים (Libyans, H3864). Notice the dramatic Masoretic shift from third-person עָצְמָה (‘her might,’ H6109) to direct second-person apostrophe בְּעֶזְרָתֵךְ (‘in your help,’ H5833, addressing fallen Thebes face-to-face; Swete Septuagint smooths this to third-person βοηθοὶ αὐτῆς, ‘her helpers’).
 - *Septuagint (Swete LXX):* `καὶ Αἰθιοπία ἰσχὺς αὐτῆς καὶ Αἴγυπτος, καὶ οὐκ ἔστιν πέρας τῆς φυγῆς, καὶ Λίβυες ἐγένοντο βοηθοὶ αὐτῆς.`
 
@@ -374,7 +374,7 @@
 
 - **Analytical (OAV):** Yet even she went to the exile into captivity; / even her little-children were dashed-in-pieces at [the] head of all streets; / and over her honored-nobles they cast lots, / and all her great-men were bound in fetters.
 - **Literary (OLV):** Yet even she went away into exile and captivity; / her little ones were dashed to pieces at the head of every street; / for her honored nobles they cast lots, / and all her great men were bound in chains.
-- **Dynamic (ODV):** Yet even mighty Thebes was marched off into exile and captivity; / her infants were smashed to pieces at every street corner; / her conquerors cast lots for her honored nobles, / and all her prominent leaders were clapped in chains.
+- **Dynamic (ODV):** Yet she went off into exile and captivity. / Her infants were dashed apart at every corner. / Lots were cast for her nobles, / and her leaders were bound in chains.
 - *Exegetical Note:* Recounts the brutal Assyrian sack of Thebes in 663 BCE—an atrocity well remembered across the Levant—using standard ancient Near Eastern war-horror motifs: mass deportation (גּוֹלָה H1473 + שְׁבִי H7628), slaughter of infants (עֹלָלִים H5768 + Pual יְרֻטְּשׁוּ, רָטַשׁ H7376; cf. 2 Kgs 8:12; Ps 137:9; Hos 14:1 [EV 13:16]), dividing captive aristocracy by lot (יַדּוּ גוֹרָל, rare verb יָדַד H3032, shared verbatim with Joel 4:3 [EV 3:3] and Obad 1:11!), and chaining high officials (Pual רֻתְּקוּ, רָתַק H7576 + זִקִּים ‘fetters/chains,’ H2131; Swete Septuagint χειροπέδαις, ‘handcuffs,’ shifting the historical past verbs into future predictions).
 - *Septuagint (Swete LXX):* `καὶ αὐτὴ εἰς μετοικεσίαν πορεύσεται αἰχμάλωτος, καὶ τὰ νήπια αὐτῆς ἐδαφιοῦσιν ἐπ᾽ ἀρχὰς πασῶν τῶν ὁδῶν αὐτῆς, καὶ ἐπὶ πάντα τὰ ἔνδοξα αὐτῆς βαλοῦσιν κλήρους, καὶ πάντες οἱ μεγιστᾶνες αὐτῆς δεθήσονται χειροπέδαις.`
 
@@ -383,7 +383,7 @@
 
 - **Analytical (OAV):** You also will become-drunk, you will be hidden [vanish]; / you also will seek a stronghold from [the] enemy.
 - **Literary (OLV):** You too will stagger drunk and vanish into hiding; / you too will hunt for refuge from the enemy.
-- **Dynamic (ODV):** You too, Nineveh, will reel in a drunken stupor and go into hiding; / you too will desperately search for shelter from your foe.
+- **Dynamic (ODV):** You too will stagger drunk and hide. / You too will hunt for refuge from your foe.
 - *Exegetical Note:* Turns Thebes’s fate sharply back upon Nineveh with a double emphatic hammer: גַּם־אַתְּ ... גַּם־אַתְּ (‘You too ... you too!’), matching v. 10’s גַּם־הִיא (‘even she’). Nineveh will stagger drunk from the cup of Yahweh’s wrath (תִּשְׁכְּרִי, שָׁכַר H7937; cf. Jer 25:15–29; Hab 2:15–16; Obad 1:16) and become נַעֲלָמָה (‘hidden / vanished from sight / dazed,’ Niphal participle of עָלַם H5956; Swete Septuagint ὑπερεωραμένη, ‘overlooked / disregarded’). Crucially, the second line rings with irony against 1:7: Yahweh is a מָעוֹז (‘stronghold,’ H4581) for those who trust him, yet Nineveh will search in vain for a מָעוֹז from her foe.
 - *Septuagint (Swete LXX):* `καὶ σὺ μεθυσθήσῃ καὶ ἔσῃ ὑπερεωραμένη, καὶ σὺ ζητήσεις σεαυτῇ στάσιν ἐξ ἐχθρῶν.`
 
@@ -392,7 +392,7 @@
 
 - **Analytical (OAV):** All your fortresses [are] fig-trees with first-ripe-figs: / if they are shaken, then they fall into [the] mouth of [the] eater.
 - **Literary (OLV):** All your fortresses are like fig trees heavy with first-ripe figs: / when shaken, they drop straight into the mouth of the eater.
-- **Dynamic (ODV):** Every one of your strongholds is like a fig tree loaded with early ripe figs: / one shake, and they fall straight into the eater’s mouth.
+- **Dynamic (ODV):** Your fortresses are fig trees loaded with first figs. / Shake them, and they drop into the eater’s mouth.
 - *Exegetical Note:* Mocks Assyria’s formidable frontier forts (מִבְצָרַיִךְ, H4013) with a vivid agricultural simile: like early-summer first-ripe figs (בִּכּוּרִים, H1061; cf. Hos 9:10; Isa 28:4; Mic 7:1; Rev 6:13), they are so overripe and eager to drop that a single tremor (Niphal יִנּוֹעוּ, נוּעַ H5128) tumbles them effortlessly into the conqueror’s mouth! Swete Septuagint curiously renders עִם־בִּכּוּרִים as σκοποὺς ἔχουσαι (‘having watchmen,’ apparently confusing בִּכּוּרִים with מִבְּקָרִים or a lookout term).
 - *Septuagint (Swete LXX):* `πάντα τὰ ὀχυρώματά σου συκαῖ σκοποὺς ἔχουσαι· ἐὰν σαλευθῶσιν, πεσοῦνται εἰς στόμα ἔσθοντος.`
 
@@ -401,7 +401,7 @@
 
 - **Analytical (OAV):** Look, your people [troops are] women in your midst! / To your enemies, opening, [the] gates of your land are thrown-wide-open; / fire has devoured your gate-bars.
 - **Literary (OLV):** Look at your troops—they are like women in your midst! / The gates of your land stand thrown wide open to your enemies; / fire has devoured your gate bars.
-- **Dynamic (ODV):** Look at your fighting men—they are utterly helpless like panic-stricken women in your midst! / The gates of your country stand flung wide open to your enemies; / fire has burned through your gate bars.
+- **Dynamic (ODV):** Look at your troops, like women among you! / Your land’s gates stand wide open to enemies. / Fire has burned your gate bars.
 - *Exegetical Note:* Turns an ancient Near Eastern treaty curse—frequently invoked by Assyrian monarchs themselves against rebellious vassals (‘may your soldiers become women!’)—directly back against Nineveh’s garrison (עַמֵּךְ, ‘your people/troops,’ H5971; compare Isa 19:16; Jer 50:37; 51:30; Swete Septuagint adds the comparative ὡς γυναῖκες, ‘like women’). The emphatic infinitive absolute + Niphal Qatal פָּתוֹחַ נִפְתְּחוּ (‘wide open have been thrown open,’ פָּתַח H6605) pictures Assyria’s border passes and city portals gaping defenseless after fire devours their wooden or metal-sheathed בְּרִיחִים (‘gate bars,’ H1280; cf. Amos 1:5).
 - *Septuagint (Swete LXX):* `ἰδοὺ ὁ λαός σου ὡς γυναῖκες ἐν σοί· τοῖς ἐχθροῖς σου ἀνοιγόμεναι ἀνοιχθήσονται πύλαι τῆς γῆς σου, καταφάγεται πῦρ τοὺς μοχλούς σου.`
 
@@ -412,7 +412,7 @@
 
 - **Analytical (OAV):** Draw for yourself waters of siege; / strengthen your fortresses; / enter into the mud and tread in the clay; / take-hold-of [the] brick-mold!
 - **Literary (OLV):** Draw water for the siege; / reinforce your fortresses! / Step down into the mud and tread the clay; / lay hold of the brick mold!
-- **Dynamic (ODV):** Haul in water for the coming siege / and patch up your fortresses! / Tramp into the wet clay, tread the mortar, / and grab hold of the brick mold!
+- **Dynamic (ODV):** Draw water for the siege. / Reinforce your forts! / Tramp into the mud, tread the clay, / and grab the brick mold!
 - *Exegetical Note:* Delivers a rapid volley of five bitingly sarcastic feminine imperatives mocking Nineveh’s frantic last-minute siege preparations (echoing 2:2 [EV 2:1]): hauling cistern water (מֵי מָצוֹר, H4325 + H4692), shoring up fortifications (מִבְצָרָיִךְ, H4013), and frantically stamping Mesopotamian mudbrick mortar (טִיט H2916 + חֹמֶר H2563) into a מַלְבֵּן (‘brick mold,’ H4404, from לְבֵנָה ‘brick’; Swete Septuagint misreads בַחֹמֶר as ἐν ἀχύροις ‘in chaff/straw’ and renders ὑπὲρ πλίνθον ‘beyond brick’). The bitter punchline immediately follows in v. 15.
 - *Septuagint (Swete LXX):* `ὕδωρ περιοχῆς ἐπίσπασαι σεαυτῇ, καὶ κατακράτησον τῶν ὀχυρωμάτων σου· ἔμβηθι εἰς πηλὸν καὶ συμπατήθητι ἐν ἀχύροις, κατακράτησον ὑπὲρ πλίνθον·`
 
@@ -421,7 +421,7 @@
 
 - **Analytical (OAV):** Right-there fire will devour you, / [the] sword will cut you off—it will devour you like the young-locust. / Make-yourself-numerous [heavy] like the young-locust; / make-yourself-numerous like the swarming-locust!
 - **Literary (OLV):** Even there the fire will devour you, / and the sword will cut you down, consuming you like the hopper locust. / Multiply like the hopper locust; / multiply like the swarming locust!
-- **Dynamic (ODV):** Right where you stand, fire will consume you / and the sword will cut you down, devouring you like young locusts. / Go ahead and multiply like young locusts, / multiply like swarming locusts!
+- **Dynamic (ODV):** Right there, fire will devour you. / The sword will cut you down like young locusts. / Multiply like young locusts! / Multiply like swarming locusts!
 - *Exegetical Note:* Punctures Nineveh’s feverish masonry work with emphatic שָׁם (‘Right there!’—mid-repair, bricks still wet!): fire and sword will devour the city like a voracious יֶלֶק (‘young hopper locust,’ H3218; compare Joel 1:4; 2:25). Pivoting smoothly on the locust image, the second couplet taunts Nineveh’s vast populace with two Hithpael imperatives of כָּבַד (‘make oneself heavy/numerous,’ H3513; notice the shift from masculine singular הִתְכַּבֵּד to feminine singular הִתְכַּבְּדִי, compressed into a single verb βαρυνθήσει in Swete Septuagint)—comparing Nineveh’s teeming crowds to both יֶלֶק and אַרְבֶּה (‘swarming locust,’ H697) to set up vv. 16–17’s image of locusts vanishing overnight!
 - *Septuagint (Swete LXX):* `ἐκεῖ καταφάγεταί σε πῦρ, ἐξολεθρεύσει σε ῥομφαία, καταφάγεταί σε ὡς ἀκρίς, καὶ βαρυνθήσει ὡς βροῦχος.`
 
@@ -430,7 +430,7 @@
 
 - **Analytical (OAV):** You have multiplied your merchants more than [the] stars of the heavens— / [the] young-locust strips [its skin / raids] and flies-away.
 - **Literary (OLV):** You multiplied your merchants beyond the stars of heaven, / yet the locust strips the land and flies away.
-- **Dynamic (ODV):** You made your merchants more numerous than the stars of the sky, / yet like locusts that raid everything and take flight, they vanish.
+- **Dynamic (ODV):** You raised more merchants than stars in the sky. / Yet like locusts, they strip the land and fly off.
 - *Exegetical Note:* Mocks Nineveh’s international commercial elite—her רֹכְלִים (‘traders / merchants,’ H7402; Swete Septuagint abstract τὰς ἐμπορίας σου, ‘your commerce’) outnumbering the stars of heaven (ironically echoing the Abrahamic promise of Gen 15:5; 22:17!). The pithy closing proverb יֶלֶק פָּשַׁט וַיָּעֹף (‘the young locust strips and flies away,’ פָּשַׁט H6584 + עוּף H5774) carries a clever double nuance: פָּשַׁט means both ‘shed its nymphal skin’ (growing wings to fly off!) and ‘make a plundering raid’ (LXX ὥρμησεν, ‘rushed forward’)—either way, once Nineveh falls, her parasitic profiteers strip what they can and disappear into thin air.
 - *Septuagint (Swete LXX):* `ἐπλήθυνας τὰς ἐμπορίας σου ὑπὲρ τὰ ἄστρα τοῦ οὐρανοῦ· βροῦχος ὥρμησεν καὶ ἐξεπετάσθη.`
 
@@ -439,7 +439,7 @@
 
 - **Analytical (OAV):** Your guards [crowned-officials are] like the swarming-locust, / and your scribes [marshals] like locusts of locusts [swarms of grasshoppers], / encamping on the stone-walls on a day of cold; / [the] sun rises, and it flees-away, and its place is not known—where [are] they?
 - **Literary (OLV):** Your guards are like swarming locusts, / and your officials like clouds of grasshoppers / that settle on the stone walls on a chilly day; / when the sun rises, they fly off, and no one knows where they have gone.
-- **Dynamic (ODV):** Your royal guards are like locusts / and your administrative marshals like swarms of grasshoppers / that cling motionless to the stone walls on a cold morning; / but the moment the sun rises, they scatter away, and nobody can tell where they went.
+- **Dynamic (ODV):** Your guards are like locusts, / your officials like swarms of grasshoppers. / They camp on stone walls on a cold morning. / When the sun rises, they vanish, no one knows where.
 - *Exegetical Note:* Employs two rare Neo-Assyrian imperial loanwords to satirize Nineveh’s fleeing bureaucracy: biblical hapax מִנְּזָרַיִךְ (H4502, linked either to Akkadian maṣṣaru ‘guards / garrison officers’ or Hebrew נֵזֶר ‘crowned princes’; Swete Septuagint ὁ σύμμικτός σου, ‘your mixed multitude’) and טַפְסְרַיִךְ (H2951, Akkadian ṭupšarru ‘tablet-writer, high military scribe / marshal,’ attested elsewhere only in Jer 51:27). Comparing them to a superlative swarm גּוֹב גֹּבָי (‘locusts of locusts,’ H1462) clinging torpidly to stone hedges (בַּגְּדֵרוֹת, H1448) in morning chill (בְּיוֹם קָרָה, H7135), Nahum observes how warm sunlight instantly sends the whole swarm fluttering off until no one knows where they are (מְקוֹמוֹ אַיָּם, interrogative אַי H335 + 3mp suffix ‘where are they?’—curiously misread by Swete Septuagint as אוֹי לָהֶם, οὐαὶ αὐτοῖς, ‘woe to them!’).
 - *Septuagint (Swete LXX):* `ἐξήλατο ὡς ἀττέλεβος ὁ σύμμικτός σου, ὡς ἀκρὶς ἐπιβεβηκυῖα ἐπὶ φραγμὸν ἐν ἡμέρᾳ πάγους· ὁ ἥλιος ἀνέτειλεν, καὶ ἀφήλατο, καὶ οὐκ ἔγνω τὸν τόπον αὐτῆς. οὐαὶ αὐτοῖς.`
 
@@ -448,7 +448,7 @@
 
 - **Analytical (OAV):** Your shepherds slumber, O king of Assyria; / your nobles lie-at-rest [dwell-still]; / your people are scattered upon the mountains, / and there-is no-one gathering [them].
 - **Literary (OLV):** Your shepherds slumber, king of Assyria; / your nobles lie unmoving. / Your people are scattered along the mountains, / and none can gather them in.
-- **Dynamic (ODV):** Your rulers sleep the sleep of death, O king of Assyria; / your proud officers lie still forever. / Your people are scattered across the mountain ridges, / and there is no one left to bring them back together.
+- **Dynamic (ODV):** Your shepherds sleep, king of Assyria. / Your nobles lie still. / Your people scatter across the mountains, / with no one to gather them.
 - *Exegetical Note:* Turns finally to a stark mock-funeral dirge addressed directly to מֶלֶךְ אַשּׁוּר (‘king of Assyria,’ H4428 + H804—the sole mention of ‘Assyria’ in Nahum!). His ‘shepherds’ (רֹעֶיךָ, H7462, standard ancient Near Eastern royal title for governors and military commanders) slumber (נָמוּ, נוּם H5123, euphemism for death, cf. Ps 76:6 [EV 76:5]) and his אַדִּירִים (‘nobles,’ H117; echoing 2:6 [EV 2:5]) lie motionless (יִשְׁכְּנוּ, שָׁכַן H7931; Swete Septuagint renders ἐκοίμισεν, ‘he put to sleep’). Left leaderless, his populace is scattered (Niphal נָפֹשׁוּ, פּוּשׁ II ‘be scattered,’ H6335; cf. 1 Kgs 22:17) across the mountains with no shepherd left to gather them (מְקַבֵּץ, H6908).
 - *Septuagint (Swete LXX):* `ἐνύσταξαν οἱ ποιμένες σου, βασιλεὺς Ἀσσύριος, ἐκοίμισεν τοὺς δυνάστας σου· ἀπῆρεν ὁ λαός σου ἐπὶ τὰ ὄρη, καὶ οὐκ ἦν ὁ ἐκδεχόμενος.`
 
@@ -457,7 +457,7 @@
 
 - **Analytical (OAV):** There-is no easing [healing] for your fracture; / grievous [incurable is] your blow [wound]. / All hearing [the] report of you clap [the] palm over you; / for upon whom has your evil not passed continually?
 - **Literary (OLV):** No remedy eases your fracture; / your wound is past healing. / All who hear word of you clap their hands over you— / for over whom has your relentless cruelty not swept?
-- **Dynamic (ODV):** There is no remedy for your crushing injury; / your wound is beyond healing. / Everyone who hears the news of your fall claps their hands in relief over you, / for who has ever escaped your relentless cruelty?
+- **Dynamic (ODV):** No remedy heals your break. / Your wound is fatal. / All who hear your news clap their hands. / Who has escaped your endless cruelty?
 - *Exegetical Note:* Brings Nahum to a resounding close with two extraordinary features. First, the fatal medical verdict uses the biblical hapax noun כֵּהָה (‘dimming, easing, alleviation,’ H3545; Swete Septuagint ἴασις, ‘healing’) over שֶׁבֶר (‘fracture / shattering,’ H7667) paired with נַחְלָה מַכָּתֶךָ (‘grievous/incurable is your wound,’ Niphal participle of חָלָה H2470 + מַכָּה H4347; cf. Jer 10:19; 14:17; 30:12; Mic 1:9). Instead of mourning, every nation hearing the news claps its hands in vindicated relief (תָּקְעוּ כַף, H8628 + H3709; cf. Lam 2:15; Ezek 25:6). Second, Nahum—alone with its companion Nineveh book Jonah (4:11)—ends the entire book with an unanswered rhetorical question: כִּי עַל־מִי לֹא־עָבְרָה רָעָתְךָ תָּמִיד (‘for upon whom has your evil not passed continually?,’ רָעָה H7451 + תָּמִיד H8548). Taken together in the Book of the Twelve, Jonah 4:11 (‘Should I not have pity on Nineveh...?’) and Nahum 3:19 (‘Upon whom has your relentless cruelty not passed?’) hold in canonical tension both the boundless patience of Yahweh’s mercy and the ultimate certainty of his justice.
 - *Septuagint (Swete LXX):* `οὐκ ἔστιν ἴασις τῇ συντριβῇ σου, ἐφλέγμανεν ἡ πληγή σου· πάντες οἱ ἀκούοντες τὴν ἀγγελίαν σου κροτήσουσιν χεῖρας ἐπὶ σέ· διότι ἐπὶ τίνα οὐκ ἐπῆλθεν ἡ κακία σου διὰ παντός;`
 

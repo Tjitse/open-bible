@@ -18,7 +18,7 @@
 
 - **Analytical (OAV):** The Elder, to [the] chosen lady and her children, whom I love in truth—and not I alone, but also all the [ones] having come-to-know the truth—
 - **Literary (OLV):** The Elder, to the chosen lady and to her children, whom I love in the truth—and not I alone, but also all who have come to know the truth—
-- **Dynamic (ODV):** From the Elder, to the chosen lady and her children, whom I love in the truth—and not I alone, but everyone who knows the truth—
+- **Dynamic (ODV):** From the Elder, to the chosen lady and her children, whom I love in the truth. Not just I, but everyone who knows the truth loves you,
 - *Exegetical Note:* Opens with the authoritative articular title Ὁ πρεσβύτερος (‘The Elder,’ identical to 3 John 1)—designating a revered, universally recognized leader of the Johannine churches (traditionally John the Apostle or John the Elder of Ephesus). Addressee ἐκλεκτῇ κυρίᾳ (‘chosen lady’) and her τέκνα (‘children’) is most widely understood as an affectionate personification of a local sister church and its members (confirmed by the plural address in vv. 6, 8, 10, 12 and the parallel ‘children of your chosen sister’ in v. 13), though some read it of an individual Christian house-church matron. Emphatic οὓς ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ uses masculine plural οὕς encompassing the whole household in ‘the truth’ (the apostolic gospel).
 
 ### 2 John 1:2
@@ -26,7 +26,7 @@
 
 - **Analytical (OAV):** on-account-of the truth, the [one] remaining in us, and with us it shall be into the age [forever]:
 - **Literary (OLV):** because of the truth that remains in us and will be with us forever:
-- **Dynamic (ODV):** because of the truth that lives within us and will stay with us forever.
+- **Dynamic (ODV):** because of the truth remaining in us that will stay with us forever.
 - *Exegetical Note:* Grounds Christian affection not in mere sentiment, but in ‘the truth’ personified as an abiding covenant companion (τὴν μένουσαν ἐν ἡμῖν, directly echoing Jesus’ promise of the Spirit of truth in John 14:16–17: ‘he remains with you and will be in you... forever,’ εἰς τὸν αἰῶνα).
 - *Byzantine Majority ($\mathfrak{M}$):* `διὰ τὴν ἀλήθειαν τὴν μένουσαν ἐν ἡμῖν, καὶ μεθ’ ἡμῶν ἔσται εἰς τὸν αἰῶνα·`
 
@@ -35,7 +35,7 @@
 
 - **Analytical (OAV):** There shall be with us grace, mercy, peace from God [the] Father and from Jesus Christ, the Son of the Father, in truth and love.
 - **Literary (OLV):** Grace, mercy, and peace will be with us from God the Father and from Jesus Christ, the Son of the Father, in truth and love.
-- **Dynamic (ODV):** Grace, mercy, and peace will surely be with us from God the Father and from Jesus Christ, the Father’s Son, as we live in truth and love.
+- **Dynamic (ODV):** Grace, mercy, and peace will be with us from God the Father and Jesus Christ, the Father’s Son, in truth and love.
 - *Exegetical Note:* Unlike Paul’s verbless benedictory wishes, the Elder opens with a bold future declarative indicative, ἔσται μεθ’ ἡμῶν (‘will be with us’—inclusive 1st person plural uniting sender and recipients in shared blessing). The threefold covenant blessing ‘grace, mercy, peace’ (cf. 1 Tim 1:2; 2 Tim 1:2) flows jointly from God the Father and ‘Jesus Christ, the Son of the Father’ (unique Johannine phrase safeguarding Christ’s divine sonship). SR-GNT reads παρὰ Ἰησοῦ Χριστοῦ (supported by A, B); the Byzantine Majority Text adds the title κυρίου (‘from the Lord Jesus Christ’).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἔσται μεθ’ ἡμῶν χάρις, ἔλεος, εἰρήνη παρὰ θεοῦ πατρός, καὶ παρὰ κυρίου Ἰησοῦ χριστοῦ τοῦ υἱοῦ τοῦ πατρός, ἐν ἀληθείᾳ καὶ ἀγάπῃ.`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** I rejoiced exceedingly because I have found [some] out-of your children walking in truth, just as we received [a] commandment from the Father.
 - **Literary (OLV):** I rejoiced greatly to find some of your children walking in the truth, just as we received a commandment from the Father.
-- **Dynamic (ODV):** It filled me with great joy to discover some of your children living their lives in the truth, just as the Father commanded us.
+- **Dynamic (ODV):** It gave me great joy to find some of your children living in the truth, just as the Father commanded us.
 - *Exegetical Note:* Partitive ἐκ τῶν τέκνων σου (‘some of your children’) does not necessarily imply that the rest have fallen away, but notes the specific members whom the Elder had recently encountered (perfect εὕρηκα ‘I have found’ with ongoing joy, cf. 3 John 3–4). Ethical ‘walking in truth’ (περιπατοῦντας ἐν ἀληθείᾳ) unites right doctrine with right conduct.
 
 ### 2 John 1:5
@@ -54,7 +54,7 @@
 
 - **Analytical (OAV):** And now I request you, lady—not as writing a new commandment to you, but [one] which we were having from [the] beginning—that we should love one another.
 - **Literary (OLV):** And now I urge you, dear lady—not as though I were writing you a new commandment, but the one we have had from the beginning—that we love one another.
-- **Dynamic (ODV):** And now, dear lady, I am asking you—not as a brand-new command I am writing to you, but the very one we have held from the beginning—let us keep loving one another.
+- **Dynamic (ODV):** Now I ask you, dear lady, not as a new command, but the one we’ve had from the beginning: let’s love one another.
 - *Exegetical Note:* Closely parallels 1 John 2:7 and 3:11 (cf. John 13:34): polite petition ἐρωτῶ σε (‘I ask/request you’) appeals to the shared apostolic foundation (imperfect εἴχαμεν ἀπ’ ἀρχῆς in SR-GNT, Koine 1st aorist ending on imperfect stem; Byzantine reads classical εἴχομεν and varies word order around καινήν).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ νῦν ἐρωτῶ σε, κυρία, οὐχ ὡς ἐντολὴν γράφων σοι καινήν, ἀλλὰ ἣν εἴχομεν ἀπ’ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους.`
 
@@ -63,7 +63,7 @@
 
 - **Analytical (OAV):** And this is love: that we walk according-to his commandments. This is the commandment, just as you heard from [the] beginning, that in it you should walk.
 - **Literary (OLV):** And this is love: that we walk according to his commandments. This is the commandment, just as you heard from the beginning: that you should walk in it.
-- **Dynamic (ODV):** And here is what love truly means: living in obedience to God’s commands. And this is the command you heard from the very beginning: walk in love.
+- **Dynamic (ODV):** Love means living according to his commands. Just as you heard from the beginning, this is his command: walk in love.
 - *Exegetical Note:* Interlocks love and obedience in a reciprocal Johannine circle (matching 1 John 5:3): love walks according to God’s commandments, and the overarching commandment is to walk ‘in it’ (ἐν αὐτῇ—feminine singular referring to love, or to the commandment of love itself). Notice the shift from singular κυρία (v. 5) to plural ἠκούσατε / περιπατῆτε (v. 6), addressing the entire congregation.
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ αὕτη ἐστὶν ἡ ἀγάπη, ἵνα περιπατῶμεν κατὰ τὰς ἐντολὰς αὐτοῦ. Αὕτη ἐστὶν ἡ ἐντολή, καθὼς ἠκούσατε ἀπ’ ἀρχῆς, ἵνα ἐν αὐτῇ περιπατῆτε.`
 
@@ -72,7 +72,7 @@
 
 - **Analytical (OAV):** Because many deceivers went-out into the world, the [ones] not confessing Jesus Christ coming in flesh; this [one] is the deceiver and the antichrist.
 - **Literary (OLV):** For many deceivers have gone out into the world, those who do not confess Jesus Christ coming in the flesh; such a person is the deceiver and the antichrist.
-- **Dynamic (ODV):** I urge this because many deceivers have gone out into the world—people who refuse to confess that Jesus Christ comes in mortal human flesh. Anyone like that is the deceiver and the antichrist!
+- **Dynamic (ODV):** Many deceivers have gone out into the world, refusing to confess that Jesus Christ comes in the flesh. Anyone like that is the deceiver and antichrist.
 - *Exegetical Note:* Explains the urgency behind vv. 5–6: secessionist teachers (πλάνοι ‘deceivers/impostors,’ SR-GNT ἐξῆλθον ‘went out [from the church]’ supported by ℵ, A, B, echoing 1 John 2:19 and 4:1; Byzantine reads εἰσῆλθον ‘entered into’). Whereas 1 John 4:2 used perfect participle ἐληλυθότα (‘having come in flesh’), here the Elder uses present participle ἐρχόμενον ἐν σαρκί (‘coming in flesh’), affirming Jesus’ ongoing incarnational identity both at his first advent and at his promised return. Singular οὗτος (‘this one is the deceiver and the antichrist’) gathers the many deceivers into the eschatological spirit of antichrist.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὅτι πολλοὶ πλάνοι εἰσῆλθον εἰς τὸν κόσμον, οἱ μὴ ὁμολογοῦντες Ἰησοῦν χριστὸν ἐρχόμενον ἐν σαρκί. Οὗτός ἐστιν ὁ πλάνος καὶ ὁ ἀντίχριστος.`
 
@@ -81,7 +81,7 @@
 
 - **Analytical (OAV):** Watch yourselves, so that you may not lose what things you worked-for, but may receive-back a full reward.
 - **Literary (OLV):** Watch yourselves carefully, so that you do not lose what you have worked for, but instead receive a full reward.
-- **Dynamic (ODV):** Be on your guard, so that you do not forfeit everything you have worked so hard for, but instead receive your full reward.
+- **Dynamic (ODV):** Watch yourselves so you don’t lose what you’ve worked for, and instead receive your full reward.
 - *Exegetical Note:* Urgent imperative Βλέπετε ἑαυτούς (‘look to yourselves / keep watch’) warns that yielding to Christological deception endangers the congregation’s spiritual harvest and eschatological reward (μισθὸν πλήρη, cf. Ruth 2:12 LXX; John 4:36). Notable person-shift variant: SR-GNT keeps all three verbs in consistent 2nd person plural (ἀπολέσητε ... εἰργάσασθε ... ἀπολάβητε, ‘you... you... you,’ supported by ℵ, A, Ψ), whereas the Byzantine Majority Text puts all three in 1st person plural (‘we... we... we,’ highlighting apostolic labor; Codex Vaticanus B mixes 2nd–1st–2nd).
 - *Byzantine Majority ($\mathfrak{M}$):* `Βλέπετε ἑαυτούς, ἵνα μὴ ἀπολέσωμεν ἃ εἰργασάμεθα, ἀλλὰ μισθὸν πλήρη ἀπολάβωμεν.`
 
@@ -90,7 +90,7 @@
 
 - **Analytical (OAV):** Everyone going-ahead and not remaining in the teaching of the Christ does not have God; the [one] remaining in the teaching, this [one] has both the Father and the Son.
 - **Literary (OLV):** Everyone who runs on ahead and does not remain in the teaching of Christ does not have God; the one who remains in the teaching has both the Father and the Son.
-- **Dynamic (ODV):** Anyone who pushes ahead into new ideas and refuses to remain rooted in the teaching of Christ does not have God; but whoever stays faithful to that teaching possesses both the Father and the Son.
+- **Dynamic (ODV):** Whoever runs ahead and doesn’t remain in Christ’s teaching doesn’t have God. Whoever remains in that teaching has both the Father and the Son.
 - *Exegetical Note:* A razor-sharp ironic wordplay in SR-GNT: ὁ προάγων (‘the one advancing / running on ahead,’ supported by ℵ, A, B — mocking elitist teachers who boasted of ‘progressive’ spiritual illumination beyond the original gospel!), whereas the Byzantine Majority Text simplifies to ὁ παραβαίνων (‘the one transgressing/stepping aside’) and repeats τοῦ χριστοῦ in the second clause. Genitive ἡ διδαχὴ τοῦ Χριστοῦ holds double richness: both the teaching delivered by Christ and the apostolic teaching about Christ. True communion with both Father and Son depends on remaining (μένω) in that truth (cf. 1 John 2:23–24).
 - *Byzantine Majority ($\mathfrak{M}$):* `Πᾶς ὁ παραβαίνων καὶ μὴ μένων ἐν τῇ διδαχῇ τοῦ χριστοῦ, θεὸν οὐκ ἔχει· ὁ μένων ἐν τῇ διδαχῇ τοῦ χριστοῦ, οὗτος καὶ τὸν πατέρα καὶ τὸν υἱὸν ἔχει.`
 
@@ -99,7 +99,7 @@
 
 - **Analytical (OAV):** If anyone comes to you and does not bring this teaching, do not receive him into [a] house and do not say ‘Rejoice’ [‘Greetings’] to him;
 - **Literary (OLV):** If anyone comes to you and does not bring this teaching, do not welcome them into your house or offer them a greeting,
-- **Dynamic (ODV):** If any traveling teacher comes to you without bringing this true teaching, do not welcome them into your home or wish them well,
+- **Dynamic (ODV):** If anyone comes to you without this teaching, don’t welcome them into your house or greet them.
 - *Exegetical Note:* Addresses a concrete 1st-century house-church scenario (cf. 3 John 5–8): traveling teachers depended on believers’ homes (εἰς οἰκίαν—the very venue where the local church assembled!) and formal commendation to gain a platform. Refusing hospitality and the customary Greek salutation χαίρειν (‘Rejoice / Greetings / May it go well with you!’) is not petty rudeness toward unbelieving neighbors, but refusal to host and endorse itinerant propagandists who deny the incarnate Son.
 
 ### 2 John 1:11
@@ -107,7 +107,7 @@
 
 - **Analytical (OAV):** for the [one] saying ‘Rejoice’ [‘Greetings’] to him shares-fellowship in his evil works.
 - **Literary (OLV):** for the one who offers them a greeting becomes a partner in their evil works.
-- **Dynamic (ODV):** because anyone who gives them an encouraging greeting shares in their wicked work.
+- **Dynamic (ODV):** Whoever greets them shares in their evil works.
 - *Exegetical Note:* Verb κοινωνέω (‘share fellowship / become an active partner in,’ cognate with κοινωνία in 1 John 1:3, 6–7) explains the grave stakes of v. 10: sponsoring an anti-Christic teacher makes the host a collaborator in spreading spiritual ruin (contrast 3 John 8, where welcoming faithful missionaries makes believers ‘co-workers for the truth’).
 - *Byzantine Majority ($\mathfrak{M}$):* `ὁ γὰρ λέγων αὐτῷ χαίρειν κοινωνεῖ τοῖς ἔργοις αὐτοῦ τοῖς πονηροῖς.`
 
@@ -118,7 +118,7 @@
 
 - **Analytical (OAV):** Having many [things] to write to you, I did not wish [to do so] through papyrus and ink, but I hope to come-to-be toward you and to speak mouth to mouth, so that your joy may be having-been-made-full.
 - **Literary (OLV):** Though I have much to write to you, I would rather not use paper and ink; instead, I hope to come to you and speak face to face, so that your joy may be brought to fullness.
-- **Dynamic (ODV):** I still have so much more to tell you, yet I would rather not put it down with paper and ink. Instead, I hope to visit you soon and talk face to face, so that your joy may be overflowing and complete.
+- **Dynamic (ODV):** I have much more to write, yet I don’t want to use paper and ink. I hope to visit and talk face to face, so your joy will be complete.
 - *Exegetical Note:* Mentions standard 1st-century writing materials: χάρτης (‘papyrus sheet’) and μέλας (‘black soot-based ink,’ cf. 3 John 13 ‘ink and reed-pen’). Hebraic idiom στόμα πρὸς στόμα (‘mouth to mouth,’ cf. Num 12:8 LXX) conveys warm personal presence. Notice two variants vs. Byzantine: SR-GNT reads γενέσθαι πρὸς ὑμᾶς (‘come to be with you’) and ἡ χαρὰ ὑμῶν (‘your joy,’ supported by A, B—echoing 1 John 1:4 and John 16:24; OAV transparently marks the SR-GNT pronoun while noting the Byzantine reading); the Byzantine Majority Text reads ἐλθεῖν (‘come’) and ἡ χαρὰ ἡμῶν (‘our joy’).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Πολλὰ ἔχων ὑμῖν γράφειν, οὐκ ἐβουλήθην διὰ χάρτου καὶ μέλανος· ἀλλὰ ἐλπίζω ἐλθεῖν πρὸς ὑμᾶς, καὶ στόμα πρὸς στόμα λαλῆσαι, ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη.`
 
@@ -127,7 +127,7 @@
 
 - **Analytical (OAV):** The children of your chosen sister greet you.
 - **Literary (OLV):** The children of your chosen sister send you their greetings.
-- **Dynamic (ODV):** The children of your chosen sister church send you their warm greetings.
+- **Dynamic (ODV):** Your chosen sister’s children send their greetings.
 - *Exegetical Note:* Forms a lovely inclusio with v. 1 (‘the chosen lady and her children’): the members of the Elder’s own home congregation (‘the children of your chosen sister’) send family greetings to the recipient sister church. SR-GNT closes cleanly with τῆς ἐκλεκτῆς (supported by ℵ, A, B); the Byzantine Majority Text appends a liturgical closing Ἀμήν.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἀσπάζεταί σε τὰ τέκνα τῆς ἀδελφῆς σου τῆς ἐκλεκτῆς. Ἀμήν.`
 

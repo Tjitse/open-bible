@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, and you shall say to them, ‘When a person [human] from among you brings-near an offering [that-which-is-brought-near] to YHWH, from the livestock—from the herd and from the flock—you [pl.] shall bring-near your offering.
 - **Literary (OLV):** “Speak to the people of Israel and say to them, ‘When anyone among you brings an offering to Yahweh, you shall bring your offering of livestock from the herd or from the flock.
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘When anyone among you presents an offering to Yahweh, you must bring your offering from the livestock—either from the herd or from the flock.
+- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘When anyone among you presents an offering to Yahweh, bring your offering from the livestock: either from the herd or from the flock.
 - *Exegetical Note:* CANONICAL LANDMARK — FIRST OCCURRENCE OF קָרְבָּן (H7133) IN SCRIPTURE: Locked umbrella cultic noun קָרְבָּן (82× OT, 78× Torah—40× LEV, 38× NUM; 0× GEN/EXO/DEU; transliterated κορβᾶν in Mark 7:11; Swete LXX plural δῶρα ‘gifts’ here and at clause end) derives directly from the flanking Hiphil verb קָרַב (יַקְרִיב ... תַּקְרִיבוּ, H7126 ‘bring near / present’), crafting an unmistakable Hebrew paronomasia (‘brings near a brought-near-thing,’ illuminated in OAV). Generic אָדָם (H120, ‘human / person’; Swete LXX Ἄνθρωπος) includes any Israelite, man or woman, bringing a voluntary gift (כִּי introduces an open casuistic condition, ‘when / if’). Notice the syntactic shift from singular protasis (יַקְרִיב ‘brings near’) to corporate plural apodosis (תַּקְרִיבוּ אֶת־קָרְבַּנְכֶם ‘you [pl.] shall bring near your offering’). The appositional chain מִן־הַבְּהֵמָה מִן־הַבָּקָר וּמִן־הַצֹּאן (בְּהֵמָה H929 ‘livestock / domesticated quadrupeds,’ בָּקָר H1241 ‘herd / cattle,’ צֹאן H6629 ‘flock / sheep and goats’) restricts animal sacrifices to domesticated herd and flock animals rather than wild game (Swete LXX inserts καί before ἀπὸ τῶν βοῶν). Second of 9× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Ἄνθρωπος ἐξ ὑμῶν ἐὰν προσαγάγῃ δῶρα τῷ κυρίῳ, ἀπὸ τῶν κτηνῶν καὶ ἀπὸ τῶν βοῶν καὶ ἀπὸ τῶν προβάτων προσοίσετε τὰ δῶρα ὑμῶν.`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** And he shall slaughter the young-bull [son of the herd] before [the face of] YHWH; and [the] sons of Aaron, the priests, shall bring-near the blood and toss [dash] the blood against [upon] the altar all around, which [is at the] entrance of [the] tent of meeting.
 - **Literary (OLV):** Then he shall slaughter the young bull before Yahweh, and Aaron’s sons the priests shall bring the blood and dash the blood against the sides of the altar all around, at the entrance of the tent of meeting.
-- **Dynamic (ODV):** Then he must slaughter the young bull before Yahweh, and Aaron’s sons, the priests, are to present the blood and splash it against all sides of the altar standing at the entrance of the tent of meeting.
+- **Dynamic (ODV):** Then he must slaughter the young bull before Yahweh. Aaron’s sons, the priests, will present the blood and splash it against all sides of the altar at the entrance of the tent of meeting.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Crucially, singular Qal weqatal וְשָׁחַט (שָׁחַט H7819, ‘slaughter’ by clean throat-cut) maintains the lay worshiper himself as subject (Swete LXX harmonizes to plural σφάξουσι ‘they shall slaughter’): the offerer slaughters בֶּן הַבָּקָר (lit. ‘son of the herd’ = young bull, cf. Exod 29:1), after which Aaronic priestly mediation begins—בְּנֵי אַהֲרֹן הַכֹּהֲנִים (‘Aaron’s sons, the priests’; Swete LXX inverts to οἱ ἱερεῖς οἱ υἱοὶ Ἀαρών) collect and present the blood (וְהִקְרִיבוּ) and forcefully dash it from a basin against all sides of the outer bronze altar (וְזָרְקוּ, זָרַק H2236 ‘toss / dash / splash,’ rigorously distinct from finger-sprinkling נָזָה H5137; Swete LXX προσχεοῦσιν). Relative clause אֲשֶׁר־פֶּתַח אֹהֶל מוֹעֵד locates the bronze altar in the courtyard directly before the Tent entrance (Exod 40:29). Fourth of 9× H3068 tokens (לִפְנֵי יְהוָה).
 - *Septuagint (Swete LXX):* `καὶ σφάξουσι τὸν μόσχον ἔναντι Κυρίου· καὶ προσοίσουσιν οἱ ἱερεῖς οἱ υἱοὶ Ἀαρὼν τὸ αἷμα, καὶ προσχεοῦσιν τὸ αἷμα ἐπὶ τὸ θυσιαστήριον κύκλῳ τὸ ἐπὶ τῶν θυρῶν τῆς σκηνῆς τοῦ μαρτυρίου·`
 
@@ -91,7 +91,7 @@
 
 - **Analytical (OAV):** And its entrails and its lower-legs he shall wash with the water; and the priest shall turn into smoke the whole [offering] upon the altar—a burnt-offering, a food-offering [gift-offering] of a soothing aroma [pleasing-scent] to YHWH.
 - **Literary (OLV):** But its entrails and its legs he shall wash with water. And the priest shall offer the whole of it up in smoke on the altar as a burnt offering, a food offering with a pleasing aroma to Yahweh.
-- **Dynamic (ODV):** The offerer must wash the internal organs and lower legs with water, and then the priest will burn the entire animal on the altar as a burnt offering, a food offering with a pleasing aroma to Yahweh.
+- **Dynamic (ODV):** The offerer must wash the internal organs and lower legs with water. Then the priest will burn the whole animal on the altar as a burnt offering, a food offering with a pleasing aroma to Yahweh.
 - *Exegetical Note:* KEY SACRIFICIAL CHARTER LOCKS — אִשֶּׁה (H801), קָטַר (H6999), AND רֵיחַ־נִיחוֹחַ (H7381 + H5207): (1) Locked Pentateuch term אִשֶּׁה (H801; 65× OT, 63× Torah, 42× LEV, 28× LEV 1–15) is rendered ‘food offering’ in OLV/ODV (‘food-offering [gift-offering]’ in OAV; Swete LXX θυσία here, κάρπωμα elsewhere). Older etymology (reflected in BDB H801 and the traditional rendering ‘an offering made by fire’) linked אִשֶּׁה to אֵשׁ (‘fire,’ H784); however, biblical usage decisively includes unburned items—such as the twelve loaves of the bread of the Presence eaten wholly by the priests (24:7–9), the priestly share of grain offerings (2:3, 10), and poured wine drink offerings (Num 15:10)—matching West Semitic/Ugaritic ʾitt (‘gift / food offering’) and paralleling לֶחֶם אִשֶּׁה (‘food of a food offering,’ 3:11, 16) and לֶחֶם אֱלֹהִים (‘food of God,’ 21:6; Num 28:2). (2) OSHB OVERRIDE: Hiphil weqatal וְהִקְטִיר (קָטַר H6999, ‘turn into fragrant sacrificial smoke’ on the altar; directional הַמִּזְבֵּחָה ‘upon the altar’) prints ‘incense’—strictly distinguished throughout Leviticus from disposal burning outside the camp (שָׂרַף H8313). (3) Locked construct phrase רֵיחַ־נִיחוֹחַ (H7381 + H5207, from נוּחַ ‘rest / tranquilize’; spelled plene נִיחוֹחַ here vs. defective נִיחֹחַ in vv. 13, 17; Swete LXX ὀσμὴ εὐωδίας, echoed in Eph 5:2; Phil 4:18) is locked as ‘soothing aroma [pleasing-scent]’ (OAV) and ‘pleasing aroma’ (OLV/ODV), avoiding archaic ‘sweet savor.’ Singular יִרְחַץ (רָחַץ H7364) has the offerer wash the soiled entrails (קֶרֶב H7130) and lower shanks (dual כָּרָע H3767) before the priest turns everything (אֶת־הַכֹּל) into smoke (Swete LXX pluralizes both πλυνοῦσιν and ἐπιθήσουσιν οἱ ἱερεῖς). Fifth of 9× H3068 tokens (לַיהוָה). Final verse of ch. 1 extant in EGLev.
 - *Septuagint (Swete LXX):* `τὰ δὲ ἐνκοίλια αὐτοῦ καὶ τοὺς πόδας πλυνοῦσιν ὕδατι· καὶ ἐπιθήσουσιν οἱ ἱερεῖς τὰ πάντα ἐπὶ τὸ θυσιαστήριον· κάρπωμά ἐστιν, θυσία, ὀσμὴ εὐωδίας τῷ κυρίῳ.`
 
@@ -102,7 +102,7 @@
 
 - **Analytical (OAV):** And if his offering [is] from the flock—from the sheep or from the goats—for a burnt-offering, a male, unblemished [complete], he shall bring it near.
 - **Literary (OLV):** If his offering for a burnt offering is from the flock, from the sheep or from the goats, he shall present an unblemished male.
-- **Dynamic (ODV):** If his burnt offering comes from the flock—either a sheep or a goat—he must present a male without defect.
+- **Dynamic (ODV):** If his burnt offering comes from the flock, whether a sheep or a goat, he must present a male without defect.
 - *Exegetical Note:* WLC opens a paragraph break launching Pericope 2 (vv. 10–13), the middle economic tier of burnt offering drawn from small livestock (הַצֹּאן H6629, ‘the flock’). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Notice the distinctively Levitical metathesized form הַכְּשָׂבִים (כֶּשֶׂב H3775, ‘sheep / lambs,’ alternating with standard כֶּבֶשׂ) paired with collective הָעִזִּים (עֵז H5795, ‘goats’—OSHB gloss prints ‘she-goat,’ yet the plural denotes the species as a whole, here explicitly specified as זָכָר תָּמִים ‘an unblemished male’). MAJOR SWETE LXX EXPANSION: Swete LXX inserts both τῷ κυρίῳ (‘to the Lord’) after τὸ δῶρον αὐτοῦ AND a complete hand-laying clause at the end (καὶ ἐπιθήσει τὴν χεῖρα ἐπὶ τὴν κεφαλὴν αὐτοῦ ‘and he shall lay his hand on its head’), harmonizing the flock rite with v. 4. ZERO Qumran DSS or En-Gedi manuscripts preserve Lev 1:10.
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ ἀπὸ τῶν προβάτων τὸ δῶρον αὐτοῦ τῷ κυρίῳ ἀπό τε τῶν ἀρνῶν καὶ τῶν ἐρίφων εἰς ὁλοκαύτωμα, ἄρσεν ἄμωμον προσάξει αὐτό, καὶ ἐπιθήσει τὴν χεῖρα ἐπὶ τὴν κεφαλὴν αὐτοῦ.`
 
@@ -149,7 +149,7 @@
 
 - **Analytical (OAV):** And the priest shall bring it near to the altar and wring-off [nip-off] its head and turn [it] into smoke upon the altar; and its blood shall be drained out against [upon] [the] wall [side] of the altar.
 - **Literary (OLV):** The priest shall bring it to the altar, wring off its head, and offer it up in smoke on the altar; and its blood shall be drained out against the side of the altar.
-- **Dynamic (ODV):** The priest is to bring it to the altar, wring off its head, and burn the head on the altar, while its blood is drained out against the side of the altar.
+- **Dynamic (ODV):** The priest will bring it to the altar, wring off its head, and burn the head there. Its blood must be drained against the side of the altar.
 - *Exegetical Note:* THREE OSHB OVERRIDES: רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh,’ וְהִקְטִיר (קָטַר H6999, ‘turn into smoke’) prints ‘incense,’ and עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Pairs two exceptionally rare sacrificial verbs unique to avian offerings: (1) Qal weqatal וּמָלַק (מָלַק H4454, occurring ONLY 2× in the entire Old Testament—here and 5:8; Swete LXX ἀποκνίσει ‘pinch/nip off’), denoting wringing or pinching off the bird’s neck with the priest’s thumbnail (completely severed here for the burnt offering, contrasting with explicit לֹא יַבְדִּיל ‘he shall not sever it’ in the bird sin offering of 5:8); and (2) Niphal weqatal וְנִמְצָה (מָצָה H4680, ‘be drained / squeezed out,’ only 1:15 and 5:9 in Leviticus; Swete LXX active στραγγιεῖ), pressing the small volume of blood directly against the קִיר (‘wall / side,’ H7023; Swete LXX reads βάσιν ‘base’) of the altar. Because a bird’s slaughter requires specialized priestly handling, the priest performs every step from v. 15 onward.
 - *Septuagint (Swete LXX):* `καὶ προσοίσει αὐτὸ ὁ ἱερεὺς πρὸς τὸ θυσιαστήριον, καὶ ἀποκνίσει τὴν κεφαλήν· καὶ ἐπιθήσει ὁ ἱερεὺς ἐπὶ τὸ θυσιαστήριον, καὶ στραγγιεῖ τὸ αἷμα πρὸς τὴν βάσιν τοῦ θυσιαστηρίου·`
 
@@ -167,7 +167,7 @@
 
 - **Analytical (OAV):** And he shall tear it open by its wings—he shall not separate [sever] [it]—and the priest shall turn it into smoke upon the altar, upon the wood that [is] upon the fire; a burnt-offering it [is], a food-offering of a soothing aroma to YHWH.’”
 - **Literary (OLV):** Then he shall tear it open by its wings without severing it completely, and the priest shall offer it up in smoke on the altar, on the wood that is on the fire. It is a burnt offering, a food offering with a pleasing aroma to Yahweh.’”
-- **Dynamic (ODV):** Then he is to tear it open by its wings without dividing it completely, and the priest will burn it on the altar, on the burning wood. It is a burnt offering, a food offering with a pleasing aroma to Yahweh.’”
+- **Dynamic (ODV):** Then he is to tear it open by its wings without splitting it in two, and the priest will burn it on the altar, on the burning wood. It is a burnt offering, a food offering with a pleasing aroma to Yahweh.’”
 - *Exegetical Note:* FOUR OSHB OVERRIDES: וְהִקְטִיר (קָטַר H6999, ‘turn into smoke’) prints ‘incense,’ both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as,’ and אִשֵּׁה (H801, locked ‘food offering’) prints ‘an offering made by fire.’ Piel weqatal וְשִׁסַּע (שָׁסַע H8156, ‘tear open / cleave’; Swete LXX ἐκκλάσει ‘break open’) splits the small bird by its wings (dual כְּנָפָיו, כָּנָף H3671) so it burns evenly, while negative Hiphil לֹא יַבְדִּיל (locked בָּדַל H914, ‘separate / sever’; Swete LXX καὶ οὐ διελεῖ) forbids pulling it into two halves so the offering remains whole on the fire. Strikingly, the poor Israelite’s single bird receives the exact same climactic divine-acceptance formula as the wealthy worshiper’s bull (v. 9) and sheep/goat (v. 13): עֹלָה הוּא אִשֵּׁה רֵיחַ נִיחֹחַ לַיהוָה (ninth and final H3068 token in ch. 1). Yahweh’s continuous speech from the tent of meeting proceeds directly into ch. 2 (closing quotation marks placed here for chapter-level typographical balance). Both 4QExod-Levᶠ (4Q17) and 4QLevᵇ (4Q24) are extant here.
 - *Septuagint (Swete LXX):* `καὶ ἐκκλάσει αὐτὸ ἐκ τῶν πτερύγων καὶ οὐ διελεῖ· καὶ ἐπιθήσει αὐτὸ ὁ ἱερεὺς ἐπὶ τὸ θυσιαστήριον ἐπὶ τὰ ξύλα τὰ ἐπὶ τοῦ πυρός· κάρπωμά ἐστιν, θυσία, ὀσμὴ εὐωδίας τῷ κυρίῳ.`
 
@@ -189,7 +189,7 @@
 
 - **Analytical (OAV):** and he shall bring it to [the] sons of Aaron, the priests; and he [the priest] shall scoop-up from there his full handful of its fine-flour and of its oil, together with all its frankincense; and the priest shall turn into smoke its memorial-portion [token-offering] upon the altar—a food-offering of a soothing aroma to YHWH.
 - **Literary (OLV):** and bring it to Aaron’s sons the priests. And the priest shall take from it a handful of its fine flour and oil, together with all of its frankincense, and offer this up in smoke on the altar as its memorial portion, a food offering with a pleasing aroma to Yahweh.
-- **Dynamic (ODV):** and bring it to Aaron’s sons, the priests. The priest will scoop out a handful of the fine flour and oil along with all the frankincense, and burn it on the altar as a memorial portion, a food offering with a pleasing aroma to Yahweh.
+- **Dynamic (ODV):** and bring it to Aaron’s sons, the priests. The priest will scoop out a handful of the flour and oil with all the frankincense. He will burn it on the altar as a memorial portion, a food offering with a pleasing aroma to Yahweh.
 - *Exegetical Note:* THREE OSHB OVERRIDES: עַל (H5921, here associative ‘together with / in addition to’; Swete LXX καί) prints ‘forasmuch as,’ וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense,’ and אִשֵּׁה (H801, locked ‘food offering’) prints ‘an offering made by fire.’ Cognate idiom וְקָמַץ מִשָּׁם מְלֹא קֻמְצוֹ pairs the rare verb קָמַץ (H7061, ‘scoop up / grasp with the hand,’ only 3× OT: Lev 2:2; 5:12; Num 5:26) with noun קֹמֶץ (H7062, ‘handful / closed fist’; Swete LXX πλήρη τὴν δράκα) and adverb מִשָּׁם (lit. ‘from there’ = ‘from it,’ Swete LXX ἀπ᾽ αὐτῆς). FIRST OCCURRENCE OF אַזְכָּרָה (H234) IN SCRIPTURE: Technical Priestly noun from זָכַר (‘remember’; 7× OT, all in Lev–Num: Lev 2:2, 9, 16; 5:12; 6:8; 24:7; Num 5:26; Swete LXX τὸ μνημόσυνον, echoed in Acts 10:4), locked as ‘memorial portion’ (‘memorial-portion [token-offering]’ in OAV)—the representative handful plus all the frankincense turned into fragrant smoke on the altar to commend the worshiper to God’s favorable remembrance. Second of 11× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `καὶ οἴσει πρὸς τοὺς υἱοὺς Ἀαρὼν τοὺς ἱερεῖς· καὶ δραξάμενος ἀπ᾽ αὐτῆς πλήρη τὴν δράκα ἀπὸ τῆς σεμιδάλεως σὺν τῷ ἐλαίῳ καὶ πάντα τὸν λίβανον αὐτῆς, καὶ ἐπιθήσει ὁ ἱερεὺς τὸ μνημόσυνον αὐτῆς ἐπὶ τὸ θυσιαστήριον· θυσία, ὀσμὴ εὐωδίας τῷ κυρίῳ.`
 
@@ -198,7 +198,7 @@
 
 - **Analytical (OAV):** And what remains from the grain-offering [shall belong] to Aaron and to his sons—[a] holiness of holinesses [most holy] from [the] food-offerings of YHWH.
 - **Literary (OLV):** The remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the food offerings of Yahweh.
-- **Dynamic (ODV):** The rest of the grain offering belongs to Aaron and his sons; it is a most holy share of the food offerings presented to Yahweh.
+- **Dynamic (ODV):** The rest of the grain offering belongs to Aaron and his sons. It is a most holy share of the food offerings presented to Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE: Plural construct מֵאִשֵּׁי (אִשֶּׁה H801, locked ‘food offerings’) prints ‘an offering made by fire.’ Crucially, this verse validates the Charter lock ‘food offering’ for אִשֶּׁה: the unburned remainder (Niphal feminine participle הַנּוֹתֶרֶת, יָתַר H3498) assigned wholly to Aaron and his sons for consumption is explicitly classified among the אִשֵּׁי יְהוָה (‘food offerings of Yahweh’). Superlative construct קֹדֶשׁ קָדָשִׁים (H6944 bis, lit. ‘holiness of holinesses’ = ‘most holy’; Swete LXX ἅγιον τῶν ἁγίων) assigns the leftover flour the highest sacrificial grade of sanctity, requiring Aaronic males to bake and eat it unleavened within the sacred courtyard (6:9–11 [Eng 6:16–18]). Third of 11× H3068 tokens (יְהוָה).
 - *Septuagint (Swete LXX):* `καὶ τὸ λοιπὸν ἀπὸ τῆς θυσίας Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ, ἅγιον τῶν ἁγίων ἀπὸ τῶν θυσιῶν Κυρίου.`
 
@@ -209,7 +209,7 @@
 
 - **Analytical (OAV):** And when you bring-near an offering of a grain-offering baked-in an oven, [it shall be of] fine-flour: unleavened cakes mixed with the oil, or [and] unleavened wafers smeared [anointed] with the oil.
 - **Literary (OLV):** When you bring a grain offering baked in the oven as an offering, it shall be of fine flour: unleavened cakes mixed with oil, or unleavened wafers brushed with oil.
-- **Dynamic (ODV):** When you bring a grain offering baked in an oven, it must be made of fine flour—either unleavened cakes mixed with olive oil or unleavened wafers brushed with olive oil.
+- **Dynamic (ODV):** When you bring a grain offering baked in an oven, use fine flour: either unleavened cakes mixed with olive oil or unleavened wafers brushed with olive oil.
 - *Exegetical Note:* WLC opens a paragraph break launching the three cooked varieties of grain offering (vv. 4–10: oven-baked, griddle-cooked, and deep-pan cooked) and shifting from 3ms casuistic style (vv. 1–3) to direct 2ms address (תַקְרִב ‘you bring near’). CRITICAL OSHB OVERRIDE: Qal passive participle בְּלוּלֹת (בָּלַל H1101a, ‘mixed / mingled [with oil]’; Swete LXX πεφυραμένους) prints erroneous homograph gloss H1101b (‘to give provender’). Pairs the OT hapax construct מַאֲפֵה (מַאֲפֶה H3989, ‘baked thing’) with תַנּוּר (H8574, cylindrical clay ‘oven / tandoor’) and harmonizes with Exod 29:2 in prescribing two unleavened (locked מַצָּה H4682) forms: thicker ring or perforated cakes (חַלּוֹת, חַלָּה H2471) kneaded with oil, or (disjunctive vav, rendered ‘or [and]’ in OAV) thin flat wafers (רְקִיקֵי, רָקִיק H7550) brushed/anointed with oil (Qal passive participle מְשֻׁחִים, מָשַׁח H4886). REMARKABLE SWETE LXX SCRIBAL SLIP: Codex Vaticanus (Swete LXX) reads πεπεμμένην ἐκ λιβάνου (‘baked from frankincense’)—a classic Greek copyist error dropping initial κ from ἐκ κλιβάνου (‘from an oven’)—and adds δῶρον Κυρίῳ (‘an offering to the Lord’). Extant in EGLev (2:1–11); ZERO Qumran DSS preserve 2:4 (4Q24 has a lacuna here).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ προσφέρῃ δῶρον θυσίαν πεπεμμένην ἐκ λιβάνου, δῶρον Κυρίῳ ἐκ σεμιδάλεως, ἄρτους ἀζύμους πεφυραμένους ἐν ἐλαίῳ καὶ λάγανα ἄζυμα διακεχρισμένα ἐν ἐλαίῳ.`
 
@@ -227,7 +227,7 @@
 
 - **Analytical (OAV):** Break it [into] pieces [morsels], and you shall pour oil upon it; a grain-offering it [is].
 - **Literary (OLV):** You shall break it in pieces and pour oil on it; it is a grain offering.
-- **Dynamic (ODV):** Break it into pieces and pour olive oil over it; it is a grain offering.
+- **Dynamic (ODV):** Break it into pieces and pour olive oil over it. It is a grain offering.
 - *Exegetical Note:* OSHB OVERRIDE: עָלֶיהָ (עַל H5921, ‘upon / on it’) prints ‘forasmuch as.’ Features the absolute OT hapax verb פָּתוֹת (Qal infinitive absolute of פָּתַת H6626, ‘break up / crumble,’ used with full imperatival force; Swete LXX future διαθρύψεις) paired with its cognate plural object פִּתִּים (פַּת H6595, ‘pieces / morsels / fragments’), preparing the griddle-baked flatbread so oil soaks thoroughly into the broken portions and the priest can easily take a memorial piece (v. 9). FIRST OF 36 PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN LEV 1–15 (2:6 and 2:15 in ch. 2): consonantal הוא is pointed הִוא by the Masoretes as the 3fs pronoun referring to feminine מִנְחָה. Swete LXX appends Κυρίῳ (‘to the Lord’) after θυσία ἐστίν.
 - *Septuagint (Swete LXX):* `καὶ διαθρύψεις αὐτὰ κλάσματα, καὶ ἐπιχεεῖς ἐπ᾽ αὐτὰ ἔλαιον· θυσία ἐστὶν Κυρίῳ.`
 
@@ -263,7 +263,7 @@
 
 - **Analytical (OAV):** And what remains from the grain-offering [shall belong] to Aaron and to his sons—[a] holiness of holinesses [most holy] from [the] food-offerings of YHWH.
 - **Literary (OLV):** And the remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the food offerings of Yahweh.
-- **Dynamic (ODV):** The rest of the grain offering belongs to Aaron and his sons; it is a most holy share of the food offerings presented to Yahweh.
+- **Dynamic (ODV):** The rest of the grain offering belongs to Aaron and his sons. It is a most holy share of the food offerings presented to Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE: מֵאִשֵּׁי (אִשֶּׁה H801, locked ‘food offerings’) prints ‘an offering made by fire.’ Verbatim nine-token Hebrew refrain repeating v. 3 word for word to confirm that the unburned portion of cooked grain offerings carries the identical ‘most holy’ (קֹדֶשׁ קָדָשִׁים) priestly status as uncooked fine flour. Interestingly, while MT is 100% identical to v. 3, Swete LXX exhibits stylistic translation variation across three terms: τὸ λοιπὸν → τὸ δὲ καταλειφθὲν (‘what is left over’), singular ἅγιον → plural ἅγια (‘most holy things’), and θυσιῶν → καρπωμάτων (‘offerings’). Sixth of 11× H3068 tokens (יְהוָה).
 - *Septuagint (Swete LXX):* `τὸ δὲ καταλειφθὲν ἀπὸ τῆς θυσίας Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ, ἅγια τῶν ἁγίων ἀπὸ τῶν καρπωμάτων Κυρίου.`
 
@@ -292,7 +292,7 @@
 
 - **Analytical (OAV):** And every offering of your grain-offering you shall season with the salt, and you shall not cause [the] salt of [the] covenant of your God to cease [be lacking] from upon your grain-offering; with [upon] every offering of yours you shall bring-near salt.
 - **Literary (OLV):** You shall season every one of your grain offerings with salt; you shall not let the salt of the covenant of your God be lacking from your grain offering. With all your offerings you shall offer salt.
-- **Dynamic (ODV):** Season every grain offering you bring with salt. Never leave out the salt of the covenant of your God from your grain offering; you must present salt with all your offerings.
+- **Dynamic (ODV):** Season every grain offering with salt. Never leave out the salt of the covenant of your God from your grain offering. Present salt with all your offerings.
 - *Exegetical Note:* THEOLOGICAL LANDMARK — SOLE OCCURRENCE OF בְּרִית (‘COVENANT,’ H1285) IN LEV 1–15 AND SOLE H430 (אֱלֹהִים) IN LEV 1–2: THREE OSHB OVERRIDES: אֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; divine ones; angels,’ and both מֵעַל and עַל (H5921, ‘from / with’) print ‘forasmuch as.’ Pairs cognate בַּמֶּלַח תִּמְלָח (מֶלַח H4417 ‘salt’ + denominative Qal מָלַח H4414 ‘salt / season’) with Hiphil תַשְׁבִּית (locked שָׁבַת H7673 ‘cause to cease / let be lacking’). Directly opposite fermenting leaven and honey (v. 11), preservative salt signifies permanence, purification, and unbreakable covenant fellowship (cf. the ‘everlasting covenant of salt’ בְּרִית מֶלַח עוֹלָם in Num 18:19 and 2 Chr 13:5), and the closing clause expands the mandate from grain offerings to every sacrifice (עַל כָּל־קָרְבָּנְךָ, cf. Ezek 43:24; Ezra 6:9; directly echoed in Mark 9:49). NOTABLE SWETE LXX SHIFTS: Swete LXX pluralizes all 2ms suffixes to 2mp (ὑμῶν), renders אֱלֹהֶיךָ as Κυρίου (‘covenant of the Lord’), and inserts Κυρίῳ τῷ θεῷ ὑμῶν (‘to the Lord your God’) into the closing clause.
 - *Septuagint (Swete LXX):* `καὶ πᾶν δῶρον θυσίας ὑμῶν ἁλὶ ἁλισθήσεται· οὐ διαπαύσετε ἅλα διαθήκης Κυρίου ἀπὸ θυσιασμάτων ὑμῶν· ἐπὶ παντὸς δώρου ὑμῶν προσοίσετε Κυρίῳ τῷ θεῷ ὑμῶν ἅλας.`
 
@@ -312,7 +312,7 @@
 
 - **Analytical (OAV):** And you shall put oil upon it, and you shall place frankincense upon it; a grain-offering it [is].
 - **Literary (OLV):** And you shall put oil on it and lay frankincense on it; it is a grain offering.
-- **Dynamic (ODV):** Put olive oil on it and place frankincense on it; it is a grain offering.
+- **Dynamic (ODV):** Put olive oil and frankincense on it. It is a grain offering.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both occurrences of עָלֶיהָ (עַל H5921, ‘upon / on it’) print ‘forasmuch as.’ Stylistically pairs near-synonymous Qal weqatal verbs וְנָתַתָּ (נָתַן H5414, ‘put / give’; Swete LXX harmonizes with v. 1 as ἐπιχεεῖς ‘pour’) and וְשַׂמְתָּ (שׂוּם H7760, ‘place / lay’; Swete LXX ἐπιθήσεις). SECOND OF TWO PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN CH. 2 (matching 2:6): consonantal הוא is pointed הִוא (3fs pronoun agreeing with feminine מִנְחָה ‘grain offering’).
 - *Septuagint (Swete LXX):* `καὶ ἐπιχεεῖς ἐπ᾽ αὐτὴν ἔλαιον, καὶ ἐπιθήσεις ἐπ᾽ αὐτὴν λίβανον· θυσία ἐστίν.`
 
@@ -321,7 +321,7 @@
 
 - **Analytical (OAV):** And the priest shall turn into smoke its memorial-portion—from its crushed-grain [groats] and from its oil, together with all its frankincense—a food-offering to YHWH.
 - **Literary (OLV):** And the priest shall offer up in smoke its memorial portion, part of its crushed grain and of its oil, with all of its frankincense; it is a food offering to Yahweh.
-- **Dynamic (ODV):** Then the priest will burn its memorial portion—some of the crushed grain and olive oil, along with all the frankincense—as a food offering to Yahweh.
+- **Dynamic (ODV):** Then the priest will burn its memorial portion, part of the crushed grain and oil with all the frankincense, as a food offering to Yahweh.
 - *Exegetical Note:* THREE OSHB OVERRIDES: וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense,’ עַל (H5921, associative ‘together with / along with’; Swete LXX καί) prints ‘forasmuch as,’ and אִשֵּׁה (H801, locked ‘food offering’) prints ‘an offering made by fire.’ Closes ch. 2 with a deliberate structural inclusio echoing v. 2—repeating locked אַזְכָּרָה (‘memorial portion,’ H234), partitive oil (וּמִשַּׁמְנָהּ), all of the frankincense (עַל כָּל־לְבֹנָתָהּ), and closing אִשֶּׁה לַיהוָה (‘a food offering to Yahweh,’ eleventh and final H3068 token in ch. 2)—while substituting מִגִּרְשָׂהּ (‘from its crushed grain,’ second and final OT occurrence of גֶּרֶשׂ H1643) for fine flour and leaving the priestly share of the remainder implicit from vv. 3 and 10. Extant in 4QLevᵇ (4Q24).
 - *Septuagint (Swete LXX):* `καὶ ἀνοίσει ὁ ἱερεὺς τὸ μνημόσυνον αὐτῆς ἀπὸ τῶν χίδρων σὺν τῷ ἐλαίῳ καὶ πάντα τὸν λίβανον αὐτῆς· κάρπωμά ἐστιν Κυρίῳ.`
 
@@ -370,7 +370,7 @@
 
 - **Analytical (OAV):** And [the] sons of Aaron shall turn it into smoke [burn it as an offering] upon the altar, upon the burnt-offering that [is] upon the wood that [is] upon the fire, [as] a food-offering of a soothing aroma [pleasing-scent] to YHWH.
 - **Literary (OLV):** Then Aaron’s sons shall offer it up in smoke on the altar, on top of the burnt offering that is on the wood on the fire, as a food offering with a pleasing aroma to Yahweh.
-- **Dynamic (ODV):** Then Aaron’s sons will burn it on the altar on top of the burnt offering that is resting on the burning wood; it is a food offering with a pleasing aroma to Yahweh.
+- **Dynamic (ODV):** Aaron’s sons will burn it on the altar atop the burnt offering on the burning wood. It is a food offering with a pleasing aroma to Yahweh.
 - *Exegetical Note:* FIVE OSHB OVERRIDES: Hiphil weqatal וְהִקְטִירוּ (קָטַר H6999, ‘turn into fragrant sacrificial smoke / burn on the altar’) prints ‘incense’ (crucially distinct from disposal burning שָׂרַף outside the camp in 4:12, 21); all three tokens of עַל (H5921, ‘upon / on top of’) print ‘forasmuch as’; and locked אִשֵּׁה (H801, ‘food offering’) prints ‘an offering made by fire.’ VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, 3:2–8). Singular pronoun אֹתוֹ (‘it’) gathers the entire bundle of fatty portions from vv. 3–4 (Swete LXX pluralizes to αὐτά) and places them upon directional הַמִּזְבֵּחָה (‘onto the altar’) directly atop הָעֹלָה (locked H5930, ‘the burnt offering’—the continual daily burnt offering already burning on the altar hearth, Exod 29:38–42; Lev 6:5 [Eng 6:12]). Closes with locked sacrificial refrain רֵיחַ נִיחֹחַ לַיהוָה (H7381 + H5207 + H3068, OAV ‘soothing aroma,’ OLV/ODV ‘pleasing aroma’; Swete LXX ὀσμὴ εὐωδίας Κυρίῳ). Note Swete LXX expands בְנֵי־אַהֲרֹן by adding οἱ ἱερεῖς (‘the priests’), pluralizes הָעֹלָה to τὰ ὁλοκαυτώματα, and adds ἐπὶ τοῦ θυσιαστηρίου at the end of the fire clause.
 - *Septuagint (Swete LXX):* `καὶ ἀνοίσουσιν αὐτὰ οἱ υἱοὶ Ἀαρὼν οἱ ἱερεῖς ἐπὶ τὸ θυσιαστήριον, ἐπὶ τὰ ὁλοκαυτώματα ἐπὶ τὰ ξύλα τὰ ἐπὶ τοῦ πυρὸς ἐπὶ τοῦ θυσιαστηρίου· κάρπωμα, ὀσμὴ εὐωδίας Κυρίῳ.`
 
@@ -408,7 +408,7 @@
 
 - **Analytical (OAV):** And he shall bring-near from [the] sacrifice of the peace-offerings a food-offering to YHWH: its fat—the entire fat-tail, close to the backbone he shall remove it—and the fat that covers the entrails, and all the fat that [is] upon the entrails,
 - **Literary (OLV):** From the sacrifice of the peace offerings he shall present as a food offering to Yahweh its fat, the entire fat tail removed close to the backbone, the fat that covers the entrails and all the fat that is on the entrails,
-- **Dynamic (ODV):** From the fellowship offering he is to present as a food offering to Yahweh its fat—the entire fat tail cut off close to the backbone—along with the fat covering the internal organs and all the fat connected to them,
+- **Dynamic (ODV):** From the fellowship offering he must present its fat as a food offering to Yahweh. This includes the whole fat tail, cut off close to the backbone, the fat covering the internal organs, and all fat attached to them,
 - *Exegetical Note:* TWO OSHB OVERRIDES: Locked אִשֶּׁה (H801, ‘food offering’) prints ‘an offering made by fire,’ and עַל (H5921, ‘upon’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, DJD XII, extant 3:8–14). Distinctive anatomical feature explaining why sheep receive a separate rubric from cattle and goats: הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה יְסִירֶנָּה. Hebrew אַלְיָה (H451, ‘fat tail’; occurring 5× OT: Exod 29:22; Lev 3:9; 7:3; 8:25; 9:19) denotes the massive adipose tail of the Levantine broad-tailed sheep (Ovis laticaudata), weighing several kilograms and prized as the richest fatty delicacy; feminine תְמִימָה (H8549) here means ‘whole / entire,’ detached right next to (לְעֻמַּת, H5980) the OT hapax הֶעָצֶה (עָצֶה H6096, ‘backbone / spine / sacrum’). NOTABLE SWETE LXX DIVERGENCES: Swete LXX translates לַיהוָה as τῷ θεῷ (‘to God’), renders הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה as τὴν ὀσφὺν ἄμωμον σὺν ταῖς ψόαις (‘the unblemished loin with the flank muscles’), and condenses the closing double visceral-fat phrase to καὶ τὸ στέαρ τῆς κοιλίας.
 - *Septuagint (Swete LXX):* `καὶ προσοίσει ἀπὸ τῆς θυσίας τοῦ σωτηρίου κάρπωμα τῷ θεῷ, τὸ στέαρ καὶ τὴν ὀσφὺν ἄμωμον· σὺν ταῖς ψόαις περιελεῖ αὐτό· καὶ τὸ στέαρ τῆς κοιλίας,`
 
@@ -513,7 +513,7 @@
 
 - **Analytical (OAV):** If the priest, the anointed-one [Messiah], sins to [the] guilt of the people, then he shall bring-near for his sin that he has sinned an unblemished [complete] young-bull, a son of [the] herd, to YHWH for a sin-offering [purification-offering].
 - **Literary (OLV):** If the anointed priest sins, bringing guilt upon the people, he shall present to Yahweh for the sin he has committed an unblemished young bull from the herd as a sin offering.
-- **Dynamic (ODV):** If the anointed priest sins, bringing guilt on the people, he must present to Yahweh a young bull from the herd without defect as a purification offering for the sin he has committed.
+- **Dynamic (ODV):** If the anointed priest sins and brings guilt on the people, he must present a young bull without defect to Yahweh. It is a purification offering for the sin he committed.
 - *Exegetical Note:* CANONICAL LANDMARK — FIRST OCCURRENCE OF מָשִׁיחַ (H4899, ‘ANOINTED ONE / MESSIAH’) IN SCRIPTURE: All four occurrences of מָשִׁיחַ in the entire Torah stand in Leviticus 4 and 6 (4:3, 5, 16; 6:15 [Eng 6:22]), forming the technical high-priestly title הַכֹּהֵן הַמָּשִׁיחַ (‘the anointed priest,’ consecrated with the sacred oil in Exod 29:7; Lev 8:12; Swete LXX ὁ ἀρχιερεὺς ὁ κεχρισμένος, shifting to ὁ ἱερεὺς ὁ χριστός in vv. 5, 16). TWO OSHB OVERRIDES: הָעָם (עַם H5971, ‘the people’) prints ‘kinsman,’ and עַל (H5921, ‘for / concerning’) prints ‘forasmuch as.’ VERIFIED DSS: Both 4QLevᶜ (4Q25, 4:1–6) and MasLevᵃ (Mas1a, 4:3–9) are extant here! Clause לְאַשְׁמַת הָעָם (אַשְׁמָה H819, ‘to the guilt of the people’; Swete LXX τοῦ λαὸν ἁμαρτεῖν ‘causing the people to sin’) underscores priestly corporate representation: because the high priest bears Israel’s names before Yahweh (Exod 28:29, 38), his inadvertent sin pollutes the inner sanctuary and endangers the whole nation, requiring the costliest sacrifice—an unblemished young bull (פַּר בֶּן־בָּקָר תָּמִים). Locked חַטָּאת (H2403) appears twice here with its dual force: moral ‘sin’ (חַטָּאתוֹ) and blood ‘sin offering / purification offering’ (לְחַטָּאת; OAV ‘sin-offering [purification-offering],’ OLV ‘sin offering,’ ODV ‘purification offering,’ matching Exod 29:14 and anticipating non-moral purification uses in chs. 12, 14–15).
 - *Septuagint (Swete LXX):* `ἐὰν μὲν ὁ ἀρχιερεὺς ὁ κεχρισμένος ἁμάρτῃ τοῦ λαὸν ἁμαρτεῖν, καὶ προσάξει περὶ τῆς ἁμαρτίας αὐτοῦ ἧς ἥμαρτεν μόσχον ἐκ βοῶν ἄμωμον τῷ κυρίῳ περὶ τῆς ἁμαρτίας αὐτοῦ.`
 
@@ -585,7 +585,7 @@
 
 - **Analytical (OAV):** But [the] hide of the young-bull and all its flesh, along with its head and along with its lower-legs, and its entrails and its dung—
 - **Literary (OLV):** But the hide of the bull and all its flesh, with its head, its legs, its entrails, and its dung—
-- **Dynamic (ODV):** But the bull’s hide and all its flesh, together with its head, its lower legs, its internal organs, and its dung—
+- **Dynamic (ODV):** But the bull’s hide and all its flesh, along with its head, lower legs, internal organs, and dung,
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both tokens of עַל (H5921, here carrying the accompaniment sense ‘along with / together with’; Swete LXX σύν) print ‘forasmuch as,’ and רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh.’ Begins a suspended compound direct object (casus pendens) resumed emphatically by אֶת־כָּל־הַפָּר (‘the whole bull’) in v. 12. Mirrors the ordination bull disposal in Exod 29:14 (adding head, lower shanks כְּרָעָיו H3767, and entrails קִרְבּוֹ H7130 alongside hide עוֹר H5785, locked flesh בָּשָׂר H1320, and intestinal contents/dung פֶּרֶשׁ H6569), because no priest may eat meat from a sin offering whose blood was brought inside the Tent (6:23 [Eng 6:30]). Zero Qumran or Masada fragments survive at 4:10–11.
 - *Septuagint (Swete LXX):* `καὶ τὸ δέρμα τοῦ μόσχου καὶ πᾶσαν αὐτοῦ τὴν σάρκα σὺν τῇ κεφαλῇ καὶ τοῖς ἀκρωτηρίοις καὶ τῇ κοιλίᾳ καὶ τῇ κόπρῳ,`
 
@@ -594,7 +594,7 @@
 
 - **Analytical (OAV):** even the whole of the young-bull he shall bring-out to outside the camp, to a clean place, to [the] pouring-out-place of the fatty-ashes, and he shall burn it up upon wood with fire; upon [the] pouring-out-place of the fatty-ashes it shall be burned up.
 - **Literary (OLV):** the whole bull he shall carry outside the camp to a clean place, where the ashes are poured out, and burn it up on wood in the fire; where the ashes are poured out it shall be burned up.
-- **Dynamic (ODV):** that is, all the rest of the bull—he must carry outside the camp to a ceremonially clean place where the altar ashes are poured out, and burn it up on a wood fire. It must be burned completely where the ashes are poured out.
+- **Dynamic (ODV):** that is, all the rest of the bull, he must carry outside the camp to a ceremonially clean place where the ashes are poured out. There he will burn it on a wood fire, right where the ashes are poured out.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII, extant 4:12–14) resumes here. Strictly distinguishes Qal/Niphal שָׂרַף (H8313, ‘burn up / incinerate’ outside the camp; Swete LXX κατακαύσουσιν ... καυθήσεται) from sacred altar burning קָטַר (v. 10). Because the carcass has absorbed the impurity of inner-sanctuary purgation yet remains consecrated, it must be taken outside locked הַמַּחֲנֶה (‘the camp,’ H4264; echoed directly in Heb 13:11–12!) to a locked מָקוֹם טָהוֹר (‘clean place,’ H2889)—specifically שֶׁפֶךְ הַדֶּשֶׁן (שֶׁפֶךְ H8211 ‘pouring-out place,’ 2× OT—both right here in 4:12—+ דֶּשֶׁן H1880 ‘fatty altar ashes,’ cf. 6:4 [Eng 6:11]). Notice Swete LXX pluralizes the verbs (ἐξοίσουσιν, κατακαύσουσιν), reflecting the practical assistance needed to haul out a whole bull carcass.
 - *Septuagint (Swete LXX):* `καὶ ἐξοίσουσιν ὅλον τὸν μόσχον ἔξω τῆς παρεμβολῆς εἰς τόπον καθαρὸν οὗ ἐκχεοῦσιν τὴν σποδιάν, καὶ κατακαύσουσιν αὐτὸν ἐπὶ ξύλων ἐν πυρί· ἐπὶ τῆς ἐκχύσεως τῆς σποδιᾶς καυθήσεται.`
 
@@ -650,7 +650,7 @@
 
 - **Analytical (OAV):** And from the blood he shall put upon [the] horns of the altar that [is] before [the face of] YHWH, which [is] in [the] tent of meeting; and all [the rest of] the blood he shall pour out at [the] base of [the] altar of the burnt-offering, which [is at the] entrance of [the] tent of meeting.
 - **Literary (OLV):** And some of the blood he shall put on the horns of the altar that is before Yahweh in the tent of meeting, and all the rest of the blood he shall pour out at the base of the altar of burnt offering that is at the entrance of the tent of meeting.
-- **Dynamic (ODV):** He must apply some of the blood to the horns of the altar that stands before Yahweh inside the tent of meeting, and pour out all the rest of the blood at the base of the altar of burnt offering at the entrance of the tent of meeting.
+- **Dynamic (ODV):** He must put some of the blood on the horns of the altar before Yahweh inside the tent of meeting. Then he will pour out the rest at the base of the altar of burnt offering at the entrance of the tent of meeting.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Parallels v. 7 cleanly, referring concisely to the golden incense altar simply as הַמִּזְבֵּחַ אֲשֶׁר לִפְנֵי יְהוָה אֲשֶׁר בְּאֹהֶל מוֹעֵד (‘the altar that is before Yahweh, which is in the tent of meeting’), whereas Swete LXX again expands toward v. 7 by inserting ὁ ἱερεύς (‘the priest’) and τῶν θυμιαμάτων τῆς συνθέσεως (‘of compounded incense’). Notice Swete LXX renders הָעֹלָה here as plural τῶν καρπώσεων rather than its usual τῶν ὁλοκαυτωμάτων.
 - *Septuagint (Swete LXX):* `καὶ ἀπὸ τοῦ αἵματος ἐπιθήσει ὁ ἱερεὺς ἐπὶ τὰ κέρατα τοῦ θυσιαστηρίου τῶν θυμιαμάτων τῆς συνθέσεως, ὅ ἐστιν ἐνώπιον Κυρίου, ὅ ἐστιν ἐν τῇ σκηνῇ τοῦ μαρτυρίου· καὶ τὸ πᾶν αἷμα ἐκχεεῖ πρὸς τὴν βάσιν τοῦ θυσιαστηρίου τῶν καρπώσεων τῶν πρὸς τῇ θύρᾳ τῆς σκηνῆς τοῦ μαρτυρίου.`
 
@@ -677,7 +677,7 @@
 
 - **Analytical (OAV):** And he shall bring-out the young-bull to outside the camp and burn it up just as he burned up the first young-bull; [the] sin-offering of the assembly it [is].
 - **Literary (OLV):** And he shall carry the bull outside the camp and burn it up as he burned up the first bull; it is the sin offering for the assembly.
-- **Dynamic (ODV):** Then he must carry the bull outside the camp and burn it completely, just as he burned the first bull. It is the purification offering for the assembly.
+- **Dynamic (ODV):** Then he must carry the bull outside the camp and burn it up, just as he did the first bull. It is the purification offering for the assembly.
 - *Exegetical Note:* Completes the corporate sin-offering rubric by repeating the outside-the-camp disposal burning (שָׂרַף H8313, ‘burn up,’ explicitly cross-referencing הַפָּר הָרִאשׁוֹן ‘the first bull’ of v. 12; Swete LXX again pluralizes ἐξοίσουσιν and κατακαύσουσιν). Closes with the titular nominal summary חַטַּאת הַקָּהָל הוּא (‘it is the sin/purification offering of the assembly,’ locked H2403 + H6951; masculine pronoun הוּא refers to the bull rather than feminine חַטַּאת).
 - *Septuagint (Swete LXX):* `καὶ ἐξοίσουσιν τὸν μόσχον ἔξω τῆς παρεμβολῆς, καὶ κατακαύσουσιν τὸν μόσχον ὃν τρόπον κατέκαυσαν τὸν μόσχον τὸν πρότερον· ἁμαρτία συναγωγῆς ἐστίν.`
 
@@ -715,7 +715,7 @@
 
 - **Analytical (OAV):** And the priest shall take from [the] blood of the sin-offering with his finger and put [it] upon [the] horns of [the] altar of the burnt-offering; and its [remaining] blood he shall pour out at [the] base of [the] altar of the burnt-offering.
 - **Literary (OLV):** Then the priest shall take some of the blood of the sin offering with his finger and put it on the horns of the altar of burnt offering and pour out the rest of its blood at the base of the altar of burnt offering.
-- **Dynamic (ODV):** Then the priest will take some of the blood of the purification offering with his finger, apply it to the horns of the altar of burnt offering, and pour out the rest of its blood at the base of the altar of burnt offering.
+- **Dynamic (ODV):** The priest will take some blood from the purification offering with his finger and put it on the horns of the altar of burnt offering. He will pour out the rest at the base of that altar.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: Both 4QLevᶜ (4Q25, 4:23–28) and 11QpaleoLevᵃ (11Q1, 4:23–26) are extant here. Marks the crucial spatial boundary of graded sanctity: because the leader’s sin does not contaminate the inner Holy Place, its blood is applied strictly to the horns of the outer bronze altar (מִזְבַּח הָעֹלָה) rather than brought inside the Tent—and consequently, its flesh is NOT burned outside the camp but eaten by the priests in a holy place (6:19, 23 [Eng 6:26, 30]; 10:17). Note Swete LXX compresses וְלָקַח ... וְנָתַן into single ἐπιθήσει and adds πᾶν (‘all’) before αἷμα αὐτοῦ.
 - *Septuagint (Swete LXX):* `καὶ ἐπιθήσει ὁ ἱερεὺς ἀπὸ τοῦ αἵματος τοῦ τῆς ἁμαρτίας τῷ δακτύλῳ ἐπὶ τὰ κέρατα τοῦ θυσιαστηρίου τῶν ὁλοκαυτωμάτων, καὶ τὸ πᾶν αἷμα αὐτοῦ ἐκχεεῖ παρὰ τὴν βάσιν τοῦ θυσιαστηρίου τῶν ὁλοκαυτωμάτων.`
 
@@ -762,7 +762,7 @@
 
 - **Analytical (OAV):** And the priest shall take from its blood with his finger and put [it] upon [the] horns of [the] altar of the burnt-offering; and all [the rest of] its blood he shall pour out at [the] base of the altar.
 - **Literary (OLV):** And the priest shall take some of its blood with his finger and put it on the horns of the altar of burnt offering and pour out all the rest of its blood at the base of the altar.
-- **Dynamic (ODV):** Then the priest will take some of its blood with his finger, apply it to the horns of the altar of burnt offering, and pour out all the rest of its blood at the base of the altar.
+- **Dynamic (ODV):** The priest will take some of its blood with his finger and put it on the horns of the altar of burnt offering. He will pour out the rest at the base of the altar.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Mirrors the leader’s outer-altar blood ritual (v. 25) with feminine singular suffixes on מִדָּמָהּ and דָּמָהּ (‘its blood,’ agreeing with the female goat and feminine חַטָּאת) and concise הַמִּזְבֵּחַ (‘the altar’) at the close rather than full מִזְבַּח הָעֹלָה.
 - *Septuagint (Swete LXX):* `καὶ λήμψεται ὁ ἱερεὺς ἀπὸ τοῦ αἵματος αὐτῆς τῷ δακτύλῳ καὶ ἐπιθήσει ἐπὶ τὰ κέρατα τοῦ θυσιαστηρίου τῶν ὁλοκαυτωμάτων, καὶ πᾶν τὸ αἷμα αὐτῆς ἐκχεεῖ παρὰ τὴν βάσιν τοῦ θυσιαστηρίου.`
 
@@ -798,7 +798,7 @@
 
 - **Analytical (OAV):** And the priest shall take from [the] blood of the sin-offering with his finger and put [it] upon [the] horns of [the] altar of the burnt-offering; and all [the rest of] its blood he shall pour out at [the] base of the altar.
 - **Literary (OLV):** Then the priest shall take some of the blood of the sin offering with his finger and put it on the horns of the altar of burnt offering and pour out all the rest of its blood at the base of the altar.
-- **Dynamic (ODV):** Then the priest will take some of the blood of the purification offering with his finger, apply it to the horns of the altar of burnt offering, and pour out all the rest of its blood at the base of the altar.
+- **Dynamic (ODV):** The priest will take some blood from the purification offering with his finger and put it on the horns of the altar of burnt offering. He will pour out the rest at the base of the altar.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Identical to v. 30 except for full construct מִדַּם הַחַטָּאת (‘from the blood of the sin offering,’ matching v. 25) rather than suffixed מִדָּמָהּ, while retaining feminine suffix דָּמָהּ (‘its blood’) in the second clause. Swete LXX harmonizes the closing noun phrase to v. 25 by adding τῆς ὁλοκαυτώσεως (‘of the burnt offering’).
 - *Septuagint (Swete LXX):* `καὶ λαβὼν ὁ ἱερεὺς ἀπὸ τοῦ αἵματος τοῦ τῆς ἁμαρτίας τῷ δακτύλῳ ἐπιθήσει ἐπὶ τὰ κέρατα τοῦ θυσιαστηρίου τῆς ὁλοκαυτώσεως, καὶ πᾶν αὐτοῦ τὸ αἷμα ἐκχεεῖ παρὰ τὴν βάσιν τοῦ θυσιαστηρίου τῆς ὁλοκαυτώσεως.`
 
@@ -807,7 +807,7 @@
 
 - **Analytical (OAV):** And all its fat he shall remove, just as [the] fat of the lamb is removed from [the] sacrifice of the peace-offerings, and the priest shall turn them into smoke upon the altar upon [the] food-offerings of YHWH; thus the priest shall make-atonement for him concerning his sin that he has sinned, and it shall be forgiven him.’”
 - **Literary (OLV):** And all its fat he shall remove, as the fat of the lamb is removed from the sacrifice of peace offerings, and the priest shall offer them up in smoke on the altar, on top of the food offerings to Yahweh. And the priest shall make atonement for him for the sin he has committed, and he shall be forgiven.’”
-- **Dynamic (ODV):** He must remove all its fat, just as the fat of a lamb is removed from a fellowship offering, and the priest will burn these portions on the altar on top of the food offerings presented to Yahweh. In this way the priest will make atonement for the sin he has committed, and he will be forgiven.’”
+- **Dynamic (ODV):** He must remove all its fat, as fat is removed from a lamb of a fellowship offering. The priest will burn it on the altar atop the food offerings to Yahweh. So the priest will make atonement for his sin, and he will be forgiven.’”
 - *Exegetical Note:* SEVENTEENTH AND FINAL H3068 TOKEN IN CH. 4 (אִשֵּׁי יְהוָה, ‘food-offerings of YHWH / food offerings to Yahweh’). FIVE CRITICAL OSHB OVERRIDES: Hiphil weqatal וְהִקְטִיר (קָטַר H6999, ‘turn into smoke / burn on the altar’) prints ‘incense,’ locked plural construct אִשֵּׁי (אִשֶּׁה H801, ‘food offerings’) prints ‘an offering made by fire,’ and all three tokens of עַל (H5921, ‘upon / for / concerning’) print ‘forasmuch as.’ Three notable textual details crown ch. 4: (1) explicit reference to חֵלֶב־הַכֶּשֶׂב מִזֶּבַח הַשְּׁלָמִים (‘the fat of the lamb from the sacrifice of peace offerings,’ using metathetic כֶּשֶׂב H3775 vs. כֶּבֶשׂ in v. 32 and encompassing the sheep’s broad fat tail of 3:9; note defective 3fs suffix חֶלְבָּה lacking mappiq in WLC); (2) placing the fat עַל אִשֵּׁי יְהוָה (‘on top of the food offerings of/to Yahweh,’ i.e., atop the regular altar fire offerings as in 3:5; Swete LXX levels to singular ἐπὶ τὸ ὁλοκαύτωμα Κυρίου ‘upon the burnt offering of the Lord’); and (3) the fourth and climactic locked absolution refrain (כָּפַר H3722 + divine-passive סָלַח H5545), closing both the nested Israelite proclamation and the divine speech frame opened at 4:2.
 - *Septuagint (Swete LXX):* `καὶ πᾶν αὐτοῦ τὸ στέαρ περιελεῖ ὃν τρόπον περιαιρεῖται στέαρ προβάτου ἐκ τῆς θυσίας τοῦ σωτηρίου, καὶ ἐπιθήσει αὐτὸ ὁ ἱερεὺς ἐπὶ τὸ θυσιαστήριον ἐπὶ τὸ ὁλοκαύτωμα Κυρίου· καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεὺς περὶ τῆς ἁμαρτίας ἧς ἥμαρτεν, καὶ ἀφεθήσεται αὐτῷ.`
 
@@ -820,7 +820,7 @@
 
 - **Analytical (OAV):** And when a person [living-being] sins, in that she hears [the] voice of a public-adjuration [oath-curse], and he [is] a witness—either he saw or he knew—if he does not declare [it], then he shall bear his iniquity.
 - **Literary (OLV):** If anyone sins by hearing a public adjuration to testify, and though he is a witness—whether he saw or knew of the matter—he does not speak up, then he shall bear his iniquity.
-- **Dynamic (ODV):** If someone is called under a public oath to testify as a witness to something he saw or knew about, and he fails to speak up, he sins and must bear the consequences of his guilt.
+- **Dynamic (ODV):** If someone hears a public call to testify as a witness to what he saw or knew, yet fails to speak up, he sins. He must bear the weight of his guilt.
 - *Exegetical Note:* WLC opens a paragraph break extending the purification-offering legislation of ch. 4 (continuing Yahweh’s direct speech from 4:1–2 without a new speech-intro formula) into four specific borderline cases (vv. 1–4) requiring confession and a graduated offering (vv. 5–13). CHAPTER-LEVEL AUDITS FOR LEVITICUS 5: (1) MT numbering contains 26 verses, where MT 5:20–26 corresponds to 6:1–7 in English, Vulgate, and Swete LXX numbering; Swete LXX aligns 1:1 across 5:1–19 and places MT 5:20–26 at LXX 6:1–7. (2) DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 12× across Leviticus 5 (vv. 6, 7, 12, 14, 15 bis, 17, 19, 20, 21, 25, 26); H430 (אֱלֹהִים) occurs 0×; Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא occurs 1× (v. 12); all 26 verses are prose. (3) VERIFIED DSS BOUNDS: 4QLevᶜ (4Q25, DJD XII) is strictly extant ONLY at 5:12–13 within Leviticus 5; ZERO other Qumran, Masada, or En-Gedi manuscripts preserve any part of Leviticus 5. TWO OSHB OVERRIDES: Both tokens of אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire.’ Construct phrase קוֹל אָלָה (קוֹל H6963 + אָלָה H423, ‘voice of a curse-oath / public adjuration’; Swete LXX φωνὴν ὁρκισμοῦ) denotes a solemn communal call invoking a curse upon anyone withholding testimony (cf. Judg 17:2; Prov 29:24). Grammatical gender shifts cleanly from feminine נֶפֶשׁ (‘person / living being,’ governing 3fs תֶחֱטָא and וְשָׁמְעָה) to generic masculine וְהוּא עֵד ... יַגִּיד וְנָשָׂא עֲוֺנוֹ (‘he is a witness ... bears his iniquity’; note plene negation לוֹא H3808). Swete LXX renders וְנָשָׂא עֲוֺנוֹ as λήμψεται τὴν ἁμαρτίαν (‘shall take/bear the sin’).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ ψυχὴ ἁμάρτῃ καὶ ἀκούσῃ φωνὴν ὁρκισμοῦ, καὶ οὗτος μάρτυς ἢ ἑώρακεν ἢ σύνοιδεν, ἐὰν μὴ ἀπαγγείλῃ, λήμψεται τὴν ἁμαρτίαν.`
 
@@ -829,7 +829,7 @@
 
 - **Analytical (OAV):** Or a person [living-being] who touches any unclean thing—either [the] carcass of an unclean wild-animal, or [the] carcass of an unclean domesticated-beast [livestock], or [the] carcass of an unclean swarming-creature—and it is hidden from him, yet he [is] unclean and incurs-guilt;
 - **Literary (OLV):** Or if anyone touches any unclean thing—whether the carcass of an unclean wild animal, or the carcass of unclean livestock, or the carcass of an unclean swarming creature—and it is hidden from him, he has become unclean and has incurred guilt.
-- **Dynamic (ODV):** Or suppose someone touches anything ceremonially unclean—whether the carcass of an unclean wild animal, unclean livestock, or an unclean swarming creature. Even if he is unaware of it at the time, he has become unclean and is guilty.
+- **Dynamic (ODV):** Or suppose someone touches anything ceremonially unclean, whether the carcass of an unclean wild animal, unclean livestock, or an unclean swarming creature. Even if unaware at the time, he has become unclean and is guilty.
 - *Exegetical Note:* SIX OSHB OVERRIDES & CRITICAL MORPHOLOGICAL MIS-TAG: (1) All four tokens of אוֹ (H176, ‘or’) print erroneous ‘desire’; (2) חַיָּה (H2416c, ‘wild animal’) prints ‘kinsfolk’; and (3) מִמֶּנּוּ (#21, H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB when context requires 3ms (‘from him,’ matching vv. 3–4 and the 3ms pronoun וְהוּא immediately following). Catalogs carcass-contact impurity across three clean/unclean zoological categories fleshed out in ch. 11: נִבְלַת (נְבֵלָה H5038, ‘carcass’) of חַיָּה (‘wild animal’), בְּהֵמָה (‘domesticated beast / livestock,’ H929), and שֶׁרֶץ (‘swarming creature,’ H8318). Niphal weqatal וְנֶעְלַם מִמֶּנּוּ (עָלַם H5956, ‘be concealed / hidden from him’) indicates forgotten or unnoticed contamination that later causes inadvertent infringement on sacred space or food, rendering the person guilty (וְאָשֵׁם, אָשַׁם H816 ‘incur guilt / realize culpability’). MAJOR SWETE LXX VARIANT: Swete LXX translates the carcass list expansively (adding θηριαλώτου ‘torn by wild beasts’ and βδελυγμάτων ‘detestable things’) while completely omitting the final five MT words (וְנֶעְלַם מִמֶּנּוּ וְהוּא טָמֵא וְאָשֵׁם).
 - *Septuagint (Swete LXX):* `ἢ ψυχὴ ἥτις ἐὰν ἅψηται παντὸς πράγματος ἀκαθάρτου, ἢ θνησιμαίου ἢ θηριαλώτου ἀκαθάρτου ἢ τῶν θνησιμαίων ἢ τῶν βδελυγμάτων τῶν ἀκαθάρτων ἢ τῶν θνησιμαίων κτηνῶν τῶν ἀκαθάρτων,`
 
@@ -838,7 +838,7 @@
 
 - **Analytical (OAV):** or if he touches [the] uncleanness of a human, with respect to any of his uncleanness by which one becomes-unclean, and it is hidden from him, and then he knows [comes to know], then he incurs-guilt;
 - **Literary (OLV):** Or if he touches human uncleanness—whatever sort of uncleanness it may be by which one becomes unclean—and it is hidden from him, when he comes to know it, he has incurred guilt.
-- **Dynamic (ODV):** Or suppose he touches human ceremonial impurity—any kind of impurity that makes a person unclean—and it escapes his notice. When he later realizes what happened, he is guilty.
+- **Dynamic (ODV):** Or suppose he touches human impurity, any kind of defilement that makes a person unclean, and misses it. When he later realizes it, he is guilty.
 - *Exegetical Note:* OSHB OVERRIDE & CRITICAL MORPHOLOGICAL MIS-TAG: אוֹ (H176, ‘or’) prints ‘desire,’ and מִמֶּנּוּ (#12, H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB when it is strictly 3ms (‘from him,’ confirmed by Swete LXX καὶ ἔλαθεν αὐτόν ‘and it escaped his notice’). Human ritual impurity (טֻמְאַת אָדָם, טֻמְאָה H2932 + אָדָם H120) encompasses bodily discharges, childbirth, infectious skin disease, and corpse contact detailed in chs. 12–15 and Num 19; normally remediated by washing and waiting until evening, it requires a sin offering here when forgotten (וְנֶעְלַם מִמֶּנּוּ) until subsequent realization (וְהוּא יָדַע; Swete LXX μετὰ τοῦτο δὲ γνῷ ‘and afterward knows’) exposes prolonged unpurified status or contact with sacred things. Note 3fs suffix in בָּהּ agreeing with feminine טֻמְאָה.
 - *Septuagint (Swete LXX):* `ἢ ἅψηται ἀπὸ ἀκαθαρσίας ἀνθρώπου, ἀπὸ πάσης ἀκαθαρσίας αὐτοῦ ἧς ἂν ἁψάμενος μιανθῇ, καὶ ἔλαθεν αὐτόν, μετὰ τοῦτο δὲ γνῷ, καὶ πλημμελήσῃ·`
 
@@ -847,7 +847,7 @@
 
 - **Analytical (OAV):** or if a person [living-being] swears to speak-rashly with [the] lips to do-harm or to do-good—in regard to anything that the human speaks-rashly with an oath—and it is hidden from him, and then he knows [comes to know], then he incurs-guilt in one of these [matters].
 - **Literary (OLV):** Or if anyone swears an oath, speaking rashly with the lips to do harm or to do good—whatever a person may rashly utter with an oath—and it is hidden from him, when he comes to know it, he has incurred guilt in any of these.
-- **Dynamic (ODV):** Or suppose someone makes a rash oath with his lips—whether promising to do something harmful or something good, whatever reckless vow a person might blurt out under oath—and forgets about it. When he later realizes what he swore, he is guilty in any of these matters.
+- **Dynamic (ODV):** Or suppose someone blurts out a rash oath to do harm or good, any reckless vow a person might swear, and forgets it. When he later realizes it, he is guilty in any of these matters.
 - *Exegetical Note:* TWO OSHB OVERRIDES & CRITICAL MORPHOLOGICAL MIS-TAG: Both tokens of אוֹ (H176, ‘or’) print ‘desire,’ and מִמֶּנּוּ (#16, H4480) is mis-tagged HR/Sp1cp (‘from us’) when it is strictly 3ms (‘from him’). Pairs Niphal תִשָּׁבַע (שָׁבַע H7650, ‘swear an oath’) and locked noun שְׁבוּעָה (H7621, ‘oath’) with rare Piel verb בָּטָא (H981, occurring only 4× OT: here 2×, Ps 106:33, Prov 12:18), meaning ‘utter rashly / blurt out thoughtlessly’ with the lips (dual שְׂפָתַיִם H8193). The polar pair לְהָרַע אוֹ לְהֵיטִיב (Hiphil רָעַע H7489 + Hiphil יָטַב H3190, ‘to do harm or to do good’) functions as a comprehensive merism covering every conceivable rash oath (cf. Num 24:13; Isa 41:23). Closing phrase לְאַחַת מֵאֵלֶּה (‘in one of these’) gathers all four cases of vv. 1–4 together. NOTABLE SWETE LXX VARIANT: Swete LXX reads ἡ ψυχὴ ἡ ἄνομος (‘the lawless soul’) instead of MT כִּי תִשָּׁבַע (‘if [a person] swears’) and adds πρὸ ὀφθαλμῶν (‘before [his] eyes’) after ‘escaped his notice.’
 - *Septuagint (Swete LXX):* `ἢ ψυχὴ ἡ ἄνομος ἡ διαστέλλουσα τοῖς χείλεσιν κακοποιῆσαι ἢ καλῶς ποιῆσαι κατὰ πάντα ὅσα ἐὰν διαστείλῃ ὁ ἄνθρωπος μεθ᾽ ὅρκου, καὶ λάθῃ αὐτὸν πρὸ ὀφθαλμῶν, καὶ οὗτος γνῷ, καὶ ἁμάρτῃ ἕν τι τούτων.`
 
@@ -867,7 +867,7 @@
 
 - **Analytical (OAV):** And he shall bring his guilt-penalty [compensation] to YHWH for his sin that he has sinned—a female from the flock, a ewe-lamb or a female-goat of [the] goats—for a sin-offering [purification-offering]; and the priest shall make-atonement for him from his sin.
 - **Literary (OLV):** and he shall bring his penalty for guilt to Yahweh for the sin he has committed: a female from the flock, a ewe lamb or a female goat, as a sin offering; and the priest shall make atonement for him for his sin.
-- **Dynamic (ODV):** Then he must bring the penalty for his sin to Yahweh—a female lamb or a female goat from the flock as a sin offering—and the priest will make atonement on his behalf for his sin.
+- **Dynamic (ODV):** Then he must bring his penalty to Yahweh: a female lamb or female goat from the flock as a purification offering. The priest will make atonement for his sin.
 - *Exegetical Note:* CRITICAL LEXICAL DISTINCTION (אֲשָׁמוֹ ... לְחַטָּאת) & THREE OSHB OVERRIDES: Although אֲשָׁמוֹ derives from locked אָשָׁם (H817), here it does NOT designate the separate ‘guilt/reparation offering’ (which is invariably a ram in vv. 15–25), because the animal prescribed is a female lamb or goat explicitly designated לְחַטָּאת (‘for a sin/purification offering,’ locked H2403)! Rather, אֲשָׁמוֹ denotes ‘his guilt-penalty / reparation-compensation’ owed to Yahweh—confirmed directly by Swete LXX περὶ ὧν ἐπλημμέλησεν (‘for the things in which he offended’). Overrides: Both עַל and עָלָיו (H5921, ‘for / on behalf of’) print ‘forasmuch as,’ and אוֹ (H176, ‘or’) prints ‘desire.’ Features the absolute OT hapax metathesized noun כִּשְׂבָּה (H3776, ‘ewe-lamb,’ paired with שְׂעִירַת עִזִּים ‘female goat,’ matching the commoner’s sin offering of 4:28, 32). MAJOR SWETE LXX EXPANSION: Swete LXX appends ἧς ἥμαρτεν, καὶ ἀφεθήσεται αὐτῷ ἡ ἁμαρτία (‘which he sinned, and the sin shall be forgiven him’) at the close of v. 6, harmonizing with vv. 10 and 13. First of 12× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `καὶ οἴσει περὶ ὧν ἐπλημμέλησεν Κυρίῳ, περὶ τῆς ἁμαρτίας ἧς ἥμαρτεν, θῆλυ ἀπὸ τῶν προβάτων, ἀμνάδα ἢ χίμαιραν ἐξ αἰγῶν περὶ ἁμαρτίας· καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεὺς περὶ τῆς ἁμαρτίας αὐτοῦ ἧς ἥμαρτεν, καὶ ἀφεθήσεται αὐτῷ ἡ ἁμαρτία.`
 
@@ -876,7 +876,7 @@
 
 - **Analytical (OAV):** And if his hand does not reach [the] sufficiency of a lamb [or kid], then he shall bring his guilt-penalty [compensation] for what he has sinned: two turtledoves or two young-pigeons [sons of a dove] to YHWH—one for a sin-offering and one for a burnt-offering.
 - **Literary (OLV):** But if he cannot afford a sheep or a goat, then he shall bring to Yahweh as his penalty for guilt, for the sin he has committed, two turtledoves or two young pigeons, one for a sin offering and one for a burnt offering.
-- **Dynamic (ODV):** If he cannot afford a sheep or a goat, he must bring to Yahweh as the penalty for his sin two turtledoves or two young pigeons—one as a sin offering and the other as a burnt offering.
+- **Dynamic (ODV):** If he cannot afford a sheep or goat, he must bring two turtledoves or two young pigeons to Yahweh as his penalty. One is a purification offering and the other a burnt offering.
 - *Exegetical Note:* OSHB OVERRIDE: אוֹ (H176, ‘or’) prints ‘desire.’ Introduces the compassionate graduated economic provision (vv. 7–13) ensuring that poverty never bars an Israelite from forgiveness (echoed in 12:8; 14:21–22; and fulfilled by Mary and Joseph in Luke 2:24). Concrete idiom לֹא תַגִּיע יָדוֹ דֵּי שֶׂה (Hiphil נָגַע H5060 + יָד H3027 + דַּי H1767 ‘sufficiency’ + שֶׂה H7716 ‘single sheep or goat’; Swete LXX μὴ ἰσχύσῃ ἡ χεὶρ αὐτοῦ τὸ ἱκανὸν εἰς τὸ πρόβατον) literally reads ‘his hand does not reach the sufficiency of a sheep/goat.’ As in v. 6, אֲשָׁמוֹ means ‘his guilt-penalty’ (Swete LXX περὶ τῆς ἁμαρτίας αὐτοῦ ‘for his sin’). Two birds are prescribed—one חַטָּאת and one עֹלָה (locked ‘burnt offering,’ H5930)—because a single small bird yields no sacrificial suet to burn on the altar alongside its blood rite, so the second bird ascends wholly on the fire. Notice grammatical gender agreement: feminine שְׁתֵּי (‘two’) with תֹרִים (‘turtledoves,’ H8449) vs. masculine שְׁנֵי with בְנֵי־יוֹנָה (‘young pigeons,’ H1121 + H3123). Second of 12× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ ἰσχύσῃ ἡ χεὶρ αὐτοῦ τὸ ἱκανὸν εἰς τὸ πρόβατον, οἴσει περὶ τῆς ἁμαρτίας αὐτοῦ ἧς ἥμαρτεν, δύο τρυγόνας ἢ δύο νοσσοὺς περιστερῶν Κυρίῳ, ἕνα περὶ ἁμαρτίας καὶ ἕνα εἰς ὁλοκαύτωμα.`
 
@@ -885,7 +885,7 @@
 
 - **Analytical (OAV):** And he shall bring them to the priest, and he shall bring-near the one that [is] for the sin-offering first; and he shall wring-off [nip-off] its head from [the] front of its neck, and he shall not separate [sever] [it].
 - **Literary (OLV):** He shall bring them to the priest, who shall offer first the one for the sin offering. He shall wring its head at the front of its neck, but shall not sever it completely.
-- **Dynamic (ODV):** He is to bring them to the priest, who will first present the bird for the sin offering. The priest must wring its neck at the base of the head without severing it completely.
+- **Dynamic (ODV):** He must bring them to the priest, who will present the purification offering first. The priest will wring its neck at the base of the head without severing it.
 - *Exegetical Note:* OSHB OVERRIDE: רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh.’ Second and final OT occurrence of the specialized avian slaughter verb מָלַק (וּמָלַק, H4454, ‘wring / pinch off’ with the thumbnail; cf. 1:15; Swete LXX ἀποκνίσει). Crucially, whereas the burnt-offering bird’s head in 1:15 was completely detached and burned on the altar, here negative Hiphil וְלֹא יַבְדִּיל (locked בָּדַל H914, ‘separate / sever’; Swete LXX καὶ οὐ διελεῖ) commands pinching the neck at מִמּוּל עָרְפּוֹ (‘opposite the back of its neck,’ i.e., the nape/front of the neck; Swete LXX ἀπὸ τοῦ σφονδύλου ‘at the vertebra’) without severing the head from the body, keeping the purification-offering bird intact (presumed eaten by the priest under 6:19). Notice the shift of grammatical subject from the offerer (וְהֵבִיא ‘he shall bring’) to the officiating priest (וְהִקְרִיב ... וּמָלַק), made explicit twice in Swete LXX (ὁ ἱερεύς).
 - *Septuagint (Swete LXX):* `καὶ οἴσει αὐτὰ πρὸς τὸν ἱερέα, καὶ προσάξει ὁ ἱερεὺς τὸ περὶ τῆς ἁμαρτίας πρότερον· καὶ ἀποκνίσει ὁ ἱερεὺς τὴν κεφαλὴν αὐτοῦ ἀπὸ τοῦ σφονδύλου καὶ οὐ διελεῖ,`
 
@@ -894,7 +894,7 @@
 
 - **Analytical (OAV):** And he shall sprinkle from [the] blood of the sin-offering upon [the] wall [side] of the altar, and the remainder of the blood shall be drained out at [to] [the] base of the altar; a sin-offering it [is].
 - **Literary (OLV):** Then he shall sprinkle some of the blood of the sin offering on the side of the altar, while the rest of the blood shall be drained out at the base of the altar; it is a sin offering.
-- **Dynamic (ODV):** He will sprinkle some of the blood of the sin offering against the side of the altar, and the rest of the blood must be drained out at the base of the altar. It is a sin offering.
+- **Dynamic (ODV):** He will sprinkle some blood from the purification offering against the side of the altar. The rest must be drained at the base of the altar. It is a purification offering.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap,’ and עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Pairs two exact blood-manipulation verbs: Hiphil נָזָה (‘sprinkle’ drops of blood against the קִיר ‘wall / side’ H7023 of the bronze altar—the avian substitute for daubing the altar horns in 4:25, 30, 34) and Niphal יִמָּצֵה (מָצָה H4680, ‘be drained / squeezed out,’ only 1:15 and here in Leviticus; Swete LXX active καταστραγγιεῖ) at יְסוֹד הַמִּזְבֵּחַ (‘the base of the altar,’ H3247). Closing classification חַטָּאת הוּא uses masculine pronoun הוּא ad sensum for the bird offering (contrast feminine הִיא / הִוא in vv. 11–12; Swete LXX ἁμαρτίας γάρ ἐστιν).
 - *Septuagint (Swete LXX):* `καὶ ῥανεῖ ἀπὸ τοῦ αἵματος τοῦ περὶ τῆς ἁμαρτίας ἐπὶ τὸν τοῖχον τοῦ θυσιαστηρίου, τὸ δὲ κατάλοιπον τοῦ αἵματος καταστραγγιεῖ ἐπὶ τὴν βάσιν τοῦ θυσιαστηρίου· ἁμαρτίας γάρ ἐστιν·`
 
@@ -912,7 +912,7 @@
 
 - **Analytical (OAV):** And if his hand does not attain [reach] to two turtledoves or to two young-pigeons, then he shall bring [as] his offering for what he has sinned a tenth of the ephah of fine-flour for a sin-offering; he shall not put oil upon it, and he shall not place frankincense upon it, for a sin-offering it [is].
 - **Literary (OLV):** But if he cannot afford two turtledoves or two young pigeons, then he shall bring as his offering for the sin he has committed a tenth of an ephah of fine flour for a sin offering. He shall put no oil on it and place no frankincense on it, for it is a sin offering.
-- **Dynamic (ODV):** However, if he cannot even afford two turtledoves or two young pigeons, he must bring a tenth of an ephah of fine flour as his offering for the sin he committed. He must not pour olive oil on it or put frankincense on it, because it is a sin offering.
+- **Dynamic (ODV):** If he cannot afford two turtledoves or two young pigeons, he must bring a tenth of an ephah of fine flour for his sin. He must not put olive oil or frankincense on it, because it is a purification offering.
 - *Exegetical Note:* WLC opens a paragraph break introducing the third and most merciful economic tier—the SOLE bloodless חַטָּאת in the entire Torah (demonstrating that sacrificial atonement rests on Yahweh’s gracious covenant ordinance rather than mechanical necessity; contrast Heb 9:22 ‘almost everything’). THREE OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and both tokens of עָלֶיהָ (H5921, ‘upon / on it’) print ‘forasmuch as.’ Hiphil תַשִּׂיג יָדוֹ (נָשַׂג H5381, ‘his hand attains/reaches’; Swete LXX εὑρίσκῃ ‘finds’) varies the parallel idiom of v. 7. A tenth of an ephah (עֲשִׂירִת הָאֵפָה, H6224 + H374, roughly 2.2 liters or 2 dry quarts) of fine wheat flour (סֹלֶת H5560) is explicitly stripped of both festive oil (שֶׁמֶן H8081) and fragrant frankincense (לְבֹנָה H3828), marking its solemn penitential character in deliberate contrast to the joyful grain offering of 2:1–2 (cf. Num 5:15). Note plene feminine pronoun הִיא (#30, one of only 5 plene הִיא in LEV 1–15, immediately followed by Qere Perpetuum הִוא in v. 12).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ μὴ εὑρίσκῃ αὐτοῦ ἡ χεὶρ ζεῦγος τρυγόνων ἢ δύο νοσσοὺς περιστερῶν, καὶ οἴσει τὸ δῶρον αὐτοῦ περὶ οὗ ἥμαρτεν τὸ δέκατον τοῦ οἰφὶ σεμιδάλεως περὶ ἁμαρτίας· οὐκ ἐπιχεεῖ ἐπ᾽ αὐτὸ ἔλαιον οὐδὲ ἐπιθήσει ἐπ᾽ αὐτὸ λίβανον, ὅτι περὶ ἁμαρτίας ἐστίν.`
 
@@ -921,7 +921,7 @@
 
 - **Analytical (OAV):** And he shall bring it to the priest, and the priest shall scoop-up from it his full handful—its memorial-portion [token-offering]—and turn [it] into smoke upon the altar upon [the] food-offerings of YHWH; a sin-offering it [is].
 - **Literary (OLV):** He shall bring it to the priest, and the priest shall take a handful of it as its memorial portion and offer it up in smoke on the altar, on top of the food offerings to Yahweh; it is a sin offering.
-- **Dynamic (ODV):** He is to bring it to the priest, who will take a handful of it as its memorial portion and burn it on the altar on top of the food offerings presented to Yahweh. It is a sin offering.
+- **Dynamic (ODV):** He must bring it to the priest, who will scoop a handful as its memorial portion. He will burn it on the altar atop the food offerings to Yahweh. It is a purification offering.
 - *Exegetical Note:* THREE OSHB OVERRIDES & CHARTER LOCKS: (1) וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense’; (2) עַל (H5921, ‘upon / on top of’) prints ‘forasmuch as’; and (3) אִשֵּׁי (locked אִשֶּׁה H801, ‘food offerings’) prints ‘an offering made by fire.’ Cognate Qal weqatal וְקָמַץ ... מְלוֹא קֻמְצוֹ (קָמַץ H7061 + קֹמֶץ H7062, ‘scoop up his full handful,’ cf. 2:2) removes locked אַזְכָּרָתָה (אַזְכָּרָה H234, ‘its memorial portion,’ written without final mappiq in MT; Swete LXX τὸ μνημόσυνον αὐτῆς) to burn on the altar (directional הַמִּזְבֵּחָה) atop the existing food offerings (Swete LXX reads ἐπὶ τὸ θυσιαστήριον τῶν ὁλοκαυτωμάτων Κυρίῳ ‘on the altar of burnt offerings to the Lord’). Features the SOLE Pentateuchal Qere Perpetuum הִוא (#17, consonantal הוא pointed הִוא, 3fs) in Leviticus 5. VERIFIED DSS WITNESS: 4QLevᶜ (4Q25, DJD XII) is strictly extant here at 5:12–13—the ONLY two verses of Leviticus 5 preserved in any Qumran manuscript. Third of 12× H3068 tokens (יְהוָה).
 - *Septuagint (Swete LXX):* `καὶ οἴσει αὐτὸ πρὸς τὸν ἱερέα. καὶ δραξάμενος ὁ ἱερεὺς ἀπ᾽ αὐτῆς πλήρη τὴν δράκα, τὸ μνημόσυνον αὐτῆς ἐπιθήσει ἐπὶ τὸ θυσιαστήριον τῶν ὁλοκαυτωμάτων Κυρίῳ· ἁμαρτία ἐστίν.`
 
@@ -950,7 +950,7 @@
 
 - **Analytical (OAV):** “When a person [living-being] commits a breach-of-faith [sacrilege] and sins inadvertently against [any of the] holy-things of YHWH, then he shall bring his guilt-offering [reparation-offering] to YHWH: an unblemished ram from the flock, by your valuation in silver shekels, by the shekel of the sanctuary, for a guilt-offering [reparation-offering].
 - **Literary (OLV):** “If anyone commits a breach of faith and sins inadvertently in any of the holy things of Yahweh, he shall bring to Yahweh as his penalty an unblemished ram from the flock, valued in silver shekels according to the sanctuary shekel, as a guilt offering.
-- **Dynamic (ODV):** “If anyone commits a breach of faith and unintentionally violates any of the sacred things belonging to Yahweh, he must bring to Yahweh as his penalty a ram without defect from the flock, valued in silver according to the sanctuary shekel, as a reparation offering.
+- **Dynamic (ODV):** “Suppose someone commits a breach of faith and unintentionally sins regarding Yahweh’s sacred things. He must bring Yahweh a ram without defect from the flock as his penalty, valued in silver by the sanctuary shekel, as a reparation offering.
 - *Exegetical Note:* OSHB OVERRIDE & CORE אָשָׁם LEGISLATION: Noun אַיִל (H352a, ‘ram’) prints erroneous homograph H352b gloss ‘leader; chief.’ Introduces the signature sin triggering an אָשָׁם: cognate accusative תִמְעֹל מַעַל (מָעַל H4603 + מַעַל H4604, ‘commit an act of unfaithfulness / breach of faith / sacrilege’), denoting encroachment upon Yahweh’s sacred property (מִקָּדְשֵׁי יְהוָה, e.g., tithes, firstfruits, devoted gifts, or priestly portions)—here committed inadvertently (בִּשְׁגָגָה H7684; Swete LXX unexpectedly translates תִמְעֹל מַעַל as λάθῃ αὐτὸν λήθῃ ‘unwittingly forgets’). Unlike the graded sin offering, the אָשָׁם (locked ‘guilt offering’ OLV / ‘reparation offering’ ODV; Swete LXX πλημμέλεια) always requires an unblemished ram (אַיִל תָּמִים) appraised בְּעֶרְכְּךָ (‘by your [Moses’s/the priest’s] valuation,’ עֵרֶךְ H6187) in plural silver shekels (כֶּסֶף־שְׁקָלִים, minimum two shekels) weighed on the official sanctuary standard (שֶׁקֶל־הַקֹּדֶשׁ, ~11.4 grams; Exod 30:13). Fifth and sixth of 12× H3068 tokens (יְהוָה bis).
 - *Septuagint (Swete LXX):* `ψυχὴ ἐὰν λάθῃ αὐτὸν λήθῃ καὶ ἁμάρτῃ ἀκουσίως ἀπὸ τῶν ἁγίων Κυρίου, καὶ οἴσει τῆς πλημμελίας αὐτοῦ τῷ κυρίῳ κριὸν ἄμωμον ἐκ τῶν προβάτων τιμῆς ἀργυρίου σίκλων, τῷ σίκλῳ τῶν ἁγίων, περὶ οὗ ἐπλημμέλησεν.`
 
@@ -1007,7 +1007,7 @@
 
 - **Analytical (OAV):** “When a person [living-being] sins and commits a breach-of-faith [sacrilege] against YHWH, and deals-falsely with his neighbor [associate] regarding a deposit, or regarding a pledge of [the] hand [security], or regarding robbery, or he has extorted his neighbor,
 - **Literary (OLV):** “If anyone sins and commits a breach of faith against Yahweh by deceiving his neighbor over a deposit or a pledge of security, or by robbery, or by extorting his neighbor,
-- **Dynamic (ODV):** “If anyone sins and commits a breach of faith against Yahweh by lying to a neighbor about something entrusted to his care, or about a security deposit, or by stealing from him or exploiting him,
+- **Dynamic (ODV):** “If anyone sins and commits a breach of faith against Yahweh by lying to a neighbor about a deposit or pledge, stealing, or exploiting him,
 - *Exegetical Note:* English/LXX 6:2. THREE OSHB OVERRIDES: All three tokens of אוֹ (H176, ‘or’) print ‘desire.’ Profound theological principle: defrauding a fellow Israelite (עָמִית H5997, ‘neighbor / fellow citizen / associate,’ occurring 11× in Leviticus and only 1× elsewhere at Zech 13:7) under a false oath (v. 22) is explicitly classified as מָעֲלָה מַעַל בַּיהוָה (‘committing sacrilege / a breach of faith against Yahweh,’ H4603 + H4604)—equating horizontal betrayal of a neighbor with encroachment upon Yahweh’s own holy things (v. 15)! Four concrete commercial crimes are enumerated: Piel וְכִחֵשׁ (כָּחַשׁ H3584, ‘deceive / lie / deny’) regarding a פִּקָּדוֹן (‘deposit / item left for safekeeping,’ H6487; Exod 22:6–12), a תְּשׂוּמֶת יָד (OT hapax H8667 + יָד H3027, lit. ‘placing of the hand’ = pledge, security, or business trust; Swete LXX 6:2 renders περὶ κοινωνίας ‘concerning a partnership’), גָּזֵל (‘robbery / violent seizure,’ H1498), or עָשַׁק (‘extort / oppress / exploit,’ H6231). SWETE LXX 6:2 VARIANT: Swete LXX expands MT’s בַּיהוָה into παριδὼν παρίδῃ τὰς ἐντολὰς Κυρίου (‘disregarding, disregards the commandments of the Lord’). Tenth of 12× H3068 tokens (בַּיהוָה).
 
 ### Leviticus 5:22
@@ -1015,7 +1015,7 @@
 
 - **Analytical (OAV):** or he has found a lost-thing and dealt-falsely regarding it, and has sworn falsely—concerning any one of all [the things] that the human may do to sin in them—
 - **Literary (OLV):** or has found something lost and lied about it, swearing falsely—in any of the deeds through which people commit sin—
-- **Dynamic (ODV):** or if he finds lost property and lies about it, swearing a false oath—in any of these wrongs that people commit—
+- **Dynamic (ODV):** or by finding lost property, lying about it, and swearing a false oath, in any wrong that people commit,
 - *Exegetical Note:* English/LXX 6:3. THREE OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and both occurrences of עַל (H5921, ‘in / concerning’) print ‘forasmuch as.’ Adds a fifth property offense—keeping found lost property (אֲבֵדָה H9, violating Exod 23:4; Deut 22:1–3) and denying it (וְכִחֶשׁ בָּהּ)—before naming the decisive element that brings all five deliberate wrongs within the sacrificial אָשָׁם orbit: וְנִשְׁבַּע עַל־שָׁקֶר (‘and swears falsely,’ Niphal שָׁבַע H7650 + שֶׁקֶר H8267 ‘falsehood’; Swete LXX 6:3 καὶ ὀμόσῃ ἀδίκως ‘and swears unjustly’). By invoking Yahweh’s holy name in a judicial self-curse to conceal theft (Exod 22:7–10), the offender profanes Yahweh’s name; voluntary repentance and restitution (vv. 23–24) convert what would otherwise remain an unatoned defiant crime (Num 15:30) into a forgivable breach of faith (Num 5:6–7). Feminine plural pronoun בָהֵנָּה (‘in them,’ H2007) summarizes the listed offenses.
 
 ### Leviticus 5:23
@@ -1068,7 +1068,7 @@
 
 - **Analytical (OAV):** “Command Aaron and his sons, saying, ‘This [is] [the] instruction [law] of the burnt-offering: it—the burnt-offering—[shall remain] upon [the] hearth upon the altar all the night until the morning, and [the] fire of the altar shall be kept-burning in it.
 - **Literary (OLV):** “Command Aaron and his sons: ‘This is the law of the burnt offering: the burnt offering shall remain on its hearth on the altar all night until the morning, and the fire of the altar shall be kept burning on it.
-- **Dynamic (ODV):** “Give this command to Aaron and his sons: ‘These are the instructions for the burnt offering: the burnt offering must stay on the hearth of the altar all night until morning, and the fire on the altar must be kept burning.
+- **Dynamic (ODV):** “Command Aaron and his sons: ‘These are the instructions for the burnt offering. It must stay on the altar hearth all night until morning, and the altar fire must be kept burning.
 - *Exegetical Note:* English/LXX 6:9. TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘on / upon’) print ‘forasmuch as.’ Introduces the FIRST occurrence of locked תּוֹרָה (H8451, ‘instruction / law’; 15× in LEV 1–15, framing every major priestly manual across chs. 6–15; Swete LXX 6:9 Οὗτος ὁ νόμος τῆς ὁλοκαυτώσεως). First of 4× Pentateuchal Qere Perpetuum הִוא (#10, consonantal הוא pointed הִוא, 3fs) in Leviticus 6, emphasizing הִוא הָעֹלָה (‘it—the burnt offering itself—[shall stay]’). Features the absolute OT hapax legomenon מוֹקְדָה (H4169, ‘hearth / burning-place’ from יָקַד ‘burn,’ pointed as feminine absolute or masculine מוֹקֵד with 3fs suffix ‘its hearth’—reflected in Swete LXX 6:9 ἐπὶ τῆς καύσεως αὐτῆς ‘on its burning-place’; Masoretic scribal tradition marks the initial letter as a miniature mem in several codices). Hophal תּוּקַד (יָקַד H3344, ‘be kept kindled/burning’) establishes the perpetual evening-to-morning altar flame for the daily evening burnt offering (Exod 29:38–42); Swete LXX 6:9 adds οὐ σβεσθήσεται (‘it shall not be quenched,’ anticipating vv. 5–6).
 - *Septuagint (Swete LXX):* `Ψυχὴ ἐὰν ἁμάρτῃ καὶ παριδὼν παρίδῃ τὰς ἐντολὰς Κυρίου, καὶ ψεύσηται τὰ πρὸς τὸν πλησίον ἐν παραθήκῃ ἢ περὶ κοινωνίας ἢ περὶ ἁρπαγῆς, ἢ ἠδίκησέν τι τὸν πλησίον,`
 
@@ -1104,7 +1104,7 @@
 
 - **Analytical (OAV):** A continual fire shall be kept-burning upon the altar; it shall not go-out.
 - **Literary (OLV):** Fire shall continually be kept burning on the altar; it shall not go out.
-- **Dynamic (ODV):** The fire must be kept burning continually on the altar; it must never go out.
+- **Dynamic (ODV):** The fire must burn continually on the altar. It must never go out.
 - *Exegetical Note:* English/LXX 6:13. OSHB OVERRIDE: עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Climactic third repetition of Hophal תּוּקַד (vv. 2, 5, 6) paired with adverbial תָּמִיד (H8548, ‘continually / perpetually’; Swete LXX 6:13 διὰ παντός) and solemn negative לֹא תִכְבֶה (כָּבָה H3518, ‘it shall not be quenched / go out,’ here written without dagesh in bet vs. תִכְבֶּה in v. 5). The unbroken flame—soon ignited supernaturally from Yahweh’s own presence in 9:24—parallels the continual lampstand (Exod 27:20) and continual incense (Exod 30:8) as a living emblem of Yahweh’s unceasing presence and unbroken covenant worship.
 - *Septuagint (Swete LXX):* `καὶ τῆς πλημμελίας αὐτοῦ οἴσει τῷ κυρίῳ κριὸν ἀπὸ τῶν προβάτων ἄμωμον τιμῆς εἰς ὃ ἐπλημμέλησεν αὐτῷ.`
 
@@ -1124,7 +1124,7 @@
 
 - **Analytical (OAV):** And he shall lift-up from it with his closed-hand [handful]—from [the] fine-flour of the grain-offering and from its oil, and all the frankincense that [is] upon the grain-offering—and he shall turn [it] into smoke [upon] the altar, a soothing aroma, its memorial-portion to YHWH.
 - **Literary (OLV):** And one shall take from it a handful of the fine flour of the grain offering and its oil, with all the frankincense that is on the grain offering, and offer it up in smoke on the altar as a pleasing aroma, its memorial portion to Yahweh.
-- **Dynamic (ODV):** The priest must take a handful of the fine flour and olive oil from the grain offering, together with all the frankincense that is on it, and burn it on the altar as its memorial portion, a pleasing aroma to Yahweh.
+- **Dynamic (ODV):** The priest must take a handful of the flour and oil with all its frankincense. He will burn it on the altar as its memorial portion, a pleasing aroma to Yahweh.
 - *Exegetical Note:* English/LXX 6:15. CRITICAL MORPHOLOGICAL MIS-TAG & TWO OSHB OVERRIDES: (1) מִמֶּנּוּ (#2, H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB when it is strictly 3ms (‘from it,’ referring ad sensum to the offering קָרְבָּן despite feminine מִנְחָה, confirmed directly by Swete LXX 6:15 ἀπ᾽ αὐτοῦ); (2) עַל (H5921, ‘on / upon’) prints ‘forasmuch as’; and (3) וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense.’ Echoes 2:2, 9 while adding the spatial accusative הַמִּזְבֵּחַ (‘[on] the altar,’ without preposition or directional ending; Swete LXX supplies ἐπὶ τὸ θυσιαστήριον κάρπωμα ‘on the altar as an offering’). Preserves locked רֵיחַ נִיחֹחַ (‘soothing aroma’ / ‘pleasing aroma,’ H7381 + H5207) and אַזְכָּרָתָהּ (‘its memorial portion,’ H234). Third of 10× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων`
 
@@ -1133,7 +1133,7 @@
 
 - **Analytical (OAV):** And the remainder from it Aaron and his sons shall eat; unleavened-bread it shall be eaten in a holy place—in [the] courtyard of [the] tent of meeting they shall eat it.
 - **Literary (OLV):** And the rest of it Aaron and his sons shall eat. It shall be eaten unleavened in a holy place; in the courtyard of the tent of meeting they shall eat it.
-- **Dynamic (ODV):** Aaron and his sons must eat the rest of it, baked without yeast, in a holy place; they must eat it in the courtyard of the tent of meeting.
+- **Dynamic (ODV):** Aaron and his sons must eat the rest unleavened in a holy place. They must eat it in the courtyard of the tent of meeting.
 - *Exegetical Note:* English/LXX 6:16. OSHB OVERRIDE: בַּחֲצַר (חָצֵר H2691a, ‘courtyard’) prints erroneous homograph H2691b gloss ‘settled abode; settlement; village.’ Feminine Niphal participle הַנּוֹתֶרֶת (יָתַר H3498, ‘the remainder’; Swete LXX 6:16 τὸ δὲ καταλειφθέν) grants the unburned grain offering to Aaron and his sons under two strict cultic conditions: it must be eaten מַצּוֹת (locked ‘unleavened / unleavened bread,’ H4682, plural adverbial accusative paired with feminine singular Niphal תֵּאָכֵל) and consumed exclusively בְּמָקוֹם קָדֹשׁ (‘in a holy place’), defined explicitly in apposition as בַּחֲצַר אֹהֶל־מוֹעֵד (locked ‘courtyard of the tent of meeting’; Swete LXX ἐν αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου).
 - *Septuagint (Swete LXX):* `Ἔντειλαι Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ λέγων Οὗτος ὁ νόμος τῆς ὁλοκαυτώσεως· αὐτὴ ἡ ὁλοκαύτωσις ἐπὶ τῆς καύσεως αὐτῆς ἐπὶ τοῦ θυσιαστηρίου ὅλην τὴν νύκτα ἕως τὸ πρωί, καὶ τὸ πῦρ τοῦ θυσιαστηρίου καυθήσεται ἐπ᾽ αὐτοῦ, οὐ σβεσθήσεται.`
 
@@ -1142,7 +1142,7 @@
 
 - **Analytical (OAV):** It shall not be baked [with] leaven; [as] their portion I have given it from my food-offerings; most holy [holiness of holies] it [is], like the sin-offering and like the guilt-offering.
 - **Literary (OLV):** It shall not be baked with leaven. I have given it as their portion of my food offerings; it is most holy, like the sin offering and like the guilt offering.
-- **Dynamic (ODV):** It must not be baked with yeast. I have given it to them as their share of my food offerings; it is most holy, just like the purification offering and the reparation offering.
+- **Dynamic (ODV):** It must not be baked with yeast. I have given it to them as their share of my food offerings. It is most holy, like the purification offering and reparation offering.
 - *Exegetical Note:* English/LXX 6:17. TWO CRITICAL OSHB OVERRIDES & CHARTER LOCK: (1) חֶלְקָם (חֵלֶק H2506a, ‘their portion / share’) prints erroneous homograph H2506b gloss ‘smoothness; seductiveness’; and (2) מֵאִשָּׁי (locked אִשֶּׁה H801 + 1cs suffix, ‘from my food offerings’) prints ‘an offering made by fire.’ Remarkably, Yahweh speaks directly in the first person (נָתַתִּי ... מֵאִשָּׁי ‘I have given ... from my food offerings’) right inside Moses’s relayed instruction to Aaron (contrast Swete LXX 6:17, which retains 1sg ἔδωκα ‘I have given’ yet shifts מֵאִשָּׁי to 3rd person ἀπὸ τῶν καρπωμάτων Κυρίου ‘from the offerings of the Lord’). Second of 4× Pentateuchal Qere Perpetuum הִוא (#10, consonantal הוא pointed הִוא, 3fs) in Leviticus 6. Superlative קֹדֶשׁ קָדָשִׁים (‘most holy,’ lit. ‘holiness of holies’) ranks the priestly grain portion alongside both חַטָּאת (‘sin/purification offering’) and אָשָׁם (‘guilt/reparation offering’; cf. 2:3, 10; 7:1, 6).
 - *Septuagint (Swete LXX):* `καὶ ἐνδύσεται ὁ ἱερεὺς χιτῶνα λινοῦν, καὶ περισκελὲς λινοῦν ἐνδύσεται περὶ τὸ σῶμα αὐτοῦ, καὶ ἀφελεῖ τὴν κατακάρπωσιν ἣν ἂν καταναλώσῃ τὸ πῦρ, τὴν ὁλοκαύτωσιν ἀπὸ τοῦ θυσιαστηρίου, καὶ παραθήσει αὐτὸ ἐχόμενον τοῦ θυσιαστηρίου.`
 
@@ -1171,7 +1171,7 @@
 
 - **Analytical (OAV):** “This [is] [the] offering of Aaron and his sons that they shall bring-near to YHWH on [the] day of anointing him: a tenth of the ephah of fine-flour [as] a continual grain-offering, half of it in the morning and half of it in the evening.
 - **Literary (OLV):** “This is the offering that Aaron and his sons shall offer to Yahweh on the day when he is anointed: a tenth of an ephah of fine flour as a regular grain offering, half of it in the morning and half in the evening.
-- **Dynamic (ODV):** “This is the offering that Aaron and his sons must present to Yahweh on the day he is anointed: a tenth of an ephah of fine flour as a regular daily grain offering, half of it in the morning and half in the evening.
+- **Dynamic (ODV):** “This is the offering Aaron and his sons must present to Yahweh when he is anointed: a tenth of an ephah of fine flour. It is a regular daily grain offering, half in the morning and half in the evening.
 - *Exegetical Note:* English/LXX 6:20. Niphal infinitive construct בְּיוֹם הִמָּשַׁח אֹתוֹ (מָשַׁח H4886, ‘be anointed’ + accusative marker אֹתוֹ, classic passive-with-accusative syntax ‘on the day of his being anointed’; Swete LXX 6:20 converts to active 2sg ἐν τῇ ἡμέρᾳ ᾗ ἂν χρίσῃς αὐτόν ‘on the day when you anoint him’) focuses with singular אֹתוֹ specifically on the anointed high priest (explicitly confirmed in v. 15) while implicating his priestly line (אַהֲרֹן וּבָנָיו) in its ongoing perpetual service. One-tenth of an ephah (~2.2 liters) of fine flour is split daily—half (מַחֲצִיתָהּ H4276) in the morning and half in the evening—as a מִנְחָה תָּמִיד (‘continual / regular grain offering,’ H8548; Swete LXX θυσίαν διὰ παντός), accompanying the daily morning and evening burnt offerings (Exod 29:38–42). Sixth of 10× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `καὶ πῦρ διὰ παντὸς καυθήσεται ἐπὶ τὸ θυσιαστήριον, οὐ σβεσθήσεται.`
 
@@ -1189,7 +1189,7 @@
 
 - **Analytical (OAV):** And the anointed priest in his place from among his sons shall prepare [make] it—a perpetual statute [ordinance] to YHWH; wholly it shall be turned into smoke.
 - **Literary (OLV):** The priest from among Aaron’s sons who is anointed to succeed him shall offer it. As a perpetual statute to Yahweh, the whole of it shall be offered up in smoke.
-- **Dynamic (ODV):** The priest from among Aaron’s sons who is anointed to succeed him must prepare it. As a permanent statute for Yahweh, it must be burned completely on the altar.
+- **Dynamic (ODV):** The priest from Aaron’s sons anointed to succeed him must prepare it. As a lasting statute for Yahweh, it must be wholly burned on the altar.
 - *Exegetical Note:* English/LXX 6:22. OSHB OVERRIDE & CANONICAL LANDMARK: Hophal תָּקְטָר (קָטַר H6999, ‘be turned into sacrificial smoke’) prints ‘incense.’ Marks the FOURTH AND FINAL occurrence of מָשִׁיחַ (H4899, ‘anointed one / Messiah’) in the entire Pentateuch—all four appearing exclusively in Leviticus for the high priest (4:3, 5, 16; 6:15), rendered verbatim in Swete LXX 6:22 as ὁ ἱερεὺς ὁ χριστός (‘the anointed priest’). Prepositional phrase תַּחְתָּיו מִבָּנָיו (‘in his place from among his sons’) establishes dynastic high-priestly succession (cf. Exod 29:29–30; Num 20:26–28). Predicate adjective כָּלִיל (H3632, ‘wholly / entirely,’ cf. Deut 33:10; 1 Sam 7:9) paired with passive תָּקְטָר specifies that unlike lay grain offerings (vv. 8–9), not a crumb is held back for food—all of it ascends in smoke on the altar. Note Swete LXX 6:22 omits לַיהוָה (‘to Yahweh’) and reads νόμος αἰώνιος, ἅπαν ἐπιτελεσθήσεται (‘an eternal law, all of it shall be completed’). Eighth of 10× H3068 tokens (לַיהוָה).
 - *Septuagint (Swete LXX):* `καὶ ἀφελεῖ ἀπ᾽ αὐτοῦ τῇ δρακὶ ἀπὸ τῆς σεμιδάλεως τῆς θυσίας σὺν τῷ ἐλαίῳ αὐτῆς καὶ σὺν τῷ λιβάνῳ αὐτῆς, τὰ ὄντα ἐπὶ τῆς θυσίας, καὶ ἀνοίσει ἐπὶ τὸ θυσιαστήριον κάρπωμα· ὀσμὴ εὐωδίας, τὸ μνημόσυνον αὐτῆς τῷ κυρίῳ.`
 
@@ -1198,7 +1198,7 @@
 
 - **Analytical (OAV):** And every grain-offering of a priest shall be a whole-offering [wholly burned]; it shall not be eaten.”
 - **Literary (OLV):** Every grain offering of a priest shall be wholly burned; it shall not be eaten.”
-- **Dynamic (ODV):** Every grain offering brought by a priest must be completely burned; none of it may be eaten.”
+- **Dynamic (ODV):** Every grain offering from a priest must be wholly burned. None of it may be eaten.”
 - *Exegetical Note:* English/LXX 6:23. Broadens the rule of v. 15 into a universal priestly principle: כָּל־מִנְחַת כֹּהֵן (‘every grain offering of a priest,’ whether the high priest’s daily offering or any priest’s voluntary grain tribute) must be כָּלִיל (‘wholly burned’; Swete LXX 6:23 ὁλόκαυτος ἔσται ‘shall be wholly burnt’) and never eaten (לֹא תֵאָכֵל)—guarding sacrificial worship against self-dealing by prohibiting a priest from benefiting materially from his own offering (parallel to the bull for the anointed priest in 4:12 and 6:23). Closes Yahweh’s speech opened at 6:12–13.
 - *Septuagint (Swete LXX):* `τὸ δὲ καταλειφθὲν ἀπ᾽ αὐτῆς ἔδεται Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ· ἄζυμα βρωθήσεται ἐν τόπῳ ἁγίῳ, ἐν αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου ἔδονται αὐτήν.`
 
@@ -1218,7 +1218,7 @@
 
 - **Analytical (OAV):** “Speak to Aaron and to his sons, saying, ‘This [is] [the] instruction [law] of the sin-offering [purification-offering]: in [the] place where the burnt-offering is slaughtered, the sin-offering shall be slaughtered before [the face of] YHWH; most holy [holiness of holies] it [is].
 - **Literary (OLV):** “Speak to Aaron and to his sons: ‘This is the law of the sin offering: the sin offering shall be slaughtered before Yahweh in the place where the burnt offering is slaughtered; it is most holy.
-- **Dynamic (ODV):** “Speak to Aaron and his sons and tell them, ‘These are the instructions for the purification offering: the purification offering must be slaughtered before Yahweh in the same place where the burnt offering is slaughtered; it is most holy.
+- **Dynamic (ODV):** “Speak to Aaron and his sons: ‘These are the instructions for the purification offering. It must be slaughtered before Yahweh where the burnt offering is slaughtered. It is most holy.
 - *Exegetical Note:* English/LXX 6:25. Introduces תּוֹרַת הַחַטָּאת (‘the law of the sin/purification offering,’ locked H2403)—encompassing both the inadvertent sin offerings of chs. 4–5 and the ritual purification offerings of chs. 12, 14, and 15 (hence rendered ‘purification offering’ in ODV and ‘sin offering’ in OLV, matching the Pentateuch glossary). Niphal תִּשָּׁחֵט (שָׁחַט H7819, ‘be slaughtered’) repeated symmetrically binds the slaughter station of the חַטָּאת to the burnt-offering site on the north side of the bronze altar (1:11; 4:24, 29, 33). Third of 4× Pentateuchal Qere Perpetuum הִוא (#20, consonantal הוא pointed הִוא, 3fs) in Leviticus 6, declaring the חַטָּאת superlatively קֹדֶשׁ קָדָשִׁים (‘most holy’). Tenth and final H3068 token in ch. 6 (לִפְנֵי יְהוָה).
 - *Septuagint (Swete LXX):* `πᾶν ἀρσενικὸν τῶν ἱερέων ἔδονται αὐτήν· νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν ἀπὸ τῶν καρπωμάτων Κυρίου· πᾶς ὃς ἐὰν ἅψηται αὐτῶν ἁγιασθήσεται.`
 
@@ -1245,7 +1245,7 @@
 
 - **Analytical (OAV):** And an earthenware vessel in which it is boiled shall be broken; but if in a bronze vessel it was boiled, then it shall be scoured and rinsed with water.
 - **Literary (OLV):** An earthenware vessel in which it is boiled shall be shattered; but if it was boiled in a bronze vessel, it shall be scoured and rinsed with water.
-- **Dynamic (ODV):** Any clay pot in which the meat is boiled must be broken; but if it was boiled in a bronze pot, the pot must be scoured and rinsed with water.
+- **Dynamic (ODV):** Any clay pot used to boil it must be broken. If boiled in a bronze pot, that pot must be scoured and rinsed with water.
 - *Exegetical Note:* English/LXX 6:28. Illustrates ancient material science applied to contagious holiness: unglazed porous pottery (כְּלִי־חֶרֶשׂ, H3627 + H2789 ‘earthenware/clay vessel’) permanently absorbs broth from the most-holy meat boiled (Pual בָּשַׁל H1310) inside it and therefore must be shattered (Niphal יִשָּׁבֵר, שָׁבַר H7665) so consecrated residue can never be profaned in ordinary cooking (cf. 11:33; 15:12). Non-porous metal (כְּלִי נְחֹשֶׁת, H5178 ‘bronze/copper vessel’), however, can be decontaminated via two precise Pual verbs: וּמֹרַק (מָרַק H4838, ‘be scoured / scrubbed,’ its SOLE occurrence in the entire Pentateuch!) and וְשֻׁטַּף (שָׁטַף H7857, ‘be rinsed’ with water—first of 3× in LEV 1–15 alongside 15:11–12, distinct from laundering כָּבַס and bathing רָחַץ).
 - *Septuagint (Swete LXX):* `ἐπὶ τηγάνου ἐν ἐλαίῳ ποιηθήσεται, πεφυραμένην οἴσει αὐτήν, ἑλικτά, θυσίαν ἐκ κλασμάτων, θυσίαν ὀσμὴν εὐωδίας Κυρίῳ.`
 
@@ -1263,7 +1263,7 @@
 
 - **Analytical (OAV):** Yet no sin-offering from whose blood [any] is brought into [the] tent of meeting to make-atonement in the Holy-Place shall be eaten; with fire it shall be burned-up.’”
 - **Literary (OLV):** But no sin offering shall be eaten from which any blood is brought into the tent of meeting to make atonement in the Holy Place; it shall be burned up with fire.’”
-- **Dynamic (ODV):** However, no purification offering whose blood is brought inside the tent of meeting to make atonement in the Holy Place may be eaten; it must be completely burned up with fire.’”
+- **Dynamic (ODV):** No purification offering whose blood enters the tent of meeting for atonement in the Holy Place may be eaten. It must be burned up in the fire.’”
 - *Exegetical Note:* English/LXX 6:30. Crucial ritual boundary line establishing the exact distinction that later triggers the crisis of Lev 10:16–18 (and underlies Heb 13:11): whenever purification blood is carried inside the tent of meeting (אֶל־אֹהֶל מוֹעֵד) to purge the Holy Place (בַּקֹּדֶשׁ—as with the high priest’s and congregation’s bulls in 4:3–21 and the Day of Atonement sacrifices in 16:27), the carcass must NEVER be eaten by the priests (לֹא תֵאָכֵל) but must be incinerated completely outside the camp—using Niphal תִּשָּׂרֵף (שָׂרַף H8313, ‘burn up / incinerate,’ strictly distinguished from altar smoke-offering קָטַר H6999). Closes Moses’s relayed instruction opened at 6:18.
 - *Septuagint (Swete LXX):* `καὶ πᾶσα θυσία ἱερέως ὁλόκαυτος ἔσται, καὶ οὐ βρωθήσεται.`
 
@@ -1312,7 +1312,7 @@
 
 - **Analytical (OAV):** And the priest shall turn them into smoke upon the altar [as] a food-offering [gift-offering] to YHWH; a guilt-offering it [is].
 - **Literary (OLV):** The priest shall offer them up in smoke on the altar as a food offering to Yahweh; it is a guilt offering.
-- **Dynamic (ODV):** The priest will burn them on the altar as a food offering to Yahweh; it is a reparation offering.
+- **Dynamic (ODV):** The priest will burn them on the altar as a food offering to Yahweh. It is a reparation offering.
 - *Exegetical Note:* FIRST OF 17× H3068 TOKENS IN CH. 7 (לַיהוָה, ‘to YHWH / Yahweh’). TWO CRITICAL OSHB OVERRIDES: Hiphil weqatal וְהִקְטִיר (קָטַר H6999, ‘turn into fragrant sacrificial smoke / offer up in smoke on the altar’) prints ‘incense,’ strictly distinct from disposal incineration שָׂרַף (vv. 17, 19); locked Charter term אִשֶּׁה (H801, ‘food offering’) prints older etymological gloss ‘an offering made by fire.’ Plural object אֹתָם (‘them’) gathers all the fatty portions of vv. 3–4 onto directional הַמִּזְבֵּחָה (‘onto the altar’), closing with categorical identification אָשָׁם הוּא (‘it is a guilt/reparation offering,’ H817). Note Swete LXX corresponds at LXX 6:35.
 - *Septuagint (Swete LXX):* `καὶ τὰ κρέα θυσίας αἰνέσεως σωτηρίου, αὐτῷ ἔσται· καὶ ἐν ᾗ ἡμέρᾳ δωρεῖται, βρωθήσεται, οὐ καταλείψουσιν ἀπ᾽ αὐτοῦ εἰς τὸ πρωί.`
 
@@ -1321,7 +1321,7 @@
 
 - **Analytical (OAV):** Every male among the priests may eat it; in a holy place it shall be eaten—a holiness of holinesses [most holy] it [is].
 - **Literary (OLV):** Every male among the priests may eat of it; it shall be eaten in a holy place. It is most holy.
-- **Dynamic (ODV):** Every male among the priests may eat it, but it must be eaten in a sacred place; it is most holy.
+- **Dynamic (ODV):** Every male among the priests may eat it in a sacred place. It is most holy.
 - *Exegetical Note:* Matches the consumption rules for grain offerings (6:9–11) and sin offerings (6:19, 22): because the אָשָׁם carries the highest sanctity grade (locked קֹדֶשׁ קָדָשִׁים, H6944 bis ‘most holy’), only male priests (כָּל־זָכָר בַּכֹּהֲנִים, זָכָר H2145 + locked כֹּהֵן H3548) may eat its meat, strictly inside the consecrated courtyard (בְּמָקוֹם קָדוֹשׁ, H4725 + H6918)—in contrast to peace-offering portions, which priests’ wives and daughters may also eat in any clean place (10:14; Num 18:11). Note Swete LXX corresponds at LXX 6:36.
 - *Septuagint (Swete LXX):* `κἂν εὐχὴν ἢ ἑκούσιον θυσιάζῃ τὸ δῶρον αὐτοῦ, ᾗ ἂν ἡμέρᾳ προσαγάγῃ τὴν θυσίαν αὐτοῦ, βρωθήσεται, καὶ τῇ αὔριον·`
 
@@ -1377,7 +1377,7 @@
 
 - **Analytical (OAV):** If for a thanksgiving he brings it near, then he shall bring-near with [upon] [the] sacrifice of the thanksgiving unleavened cakes mixed with the oil, and unleavened wafers smeared [anointed] with the oil, and cakes of fine-flour well-mixed [stirred], mixed with the oil.
 - **Literary (OLV):** If he offers it for a thanksgiving, then he shall offer with the thanksgiving sacrifice unleavened cakes mixed with oil, unleavened wafers brushed with oil, and cakes of well-mixed fine flour blended with oil.
-- **Dynamic (ODV):** If someone presents it as an expression of thankfulness, he must offer with the thanksgiving sacrifice unleavened cakes mixed with olive oil, unleavened wafers brushed with olive oil, and cakes of fine flour well kneaded and blended with olive oil.
+- **Dynamic (ODV):** If he presents it in thankfulness, he must bring unleavened cakes mixed with olive oil and unleavened wafers brushed with olive oil. He must also bring cakes of fine flour well kneaded and blended with oil.
 - *Exegetical Note:* FOUR CRITICAL OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘for’ and associative ‘with’) print ‘forasmuch as,’ and both occurrences of Qal passive participle בְּלוּלֹת (בָּלַל H1101a, ‘mixed / blended [with oil]’) print erroneous homograph gloss H1101b (‘to give provender’). Introduces the highest-status peace offering, זֶבַח הַתּוֹדָה (תּוֹדָה H8426, ‘thanksgiving / praise confession,’ celebrated in Ps 50:14, 23; 107:22; 116:17), accompanied by three unleavened bread varieties (locked מַצָּה H4682, matching Exod 29:2; Lev 2:4): unleavened oil-mixed cakes (חַלּוֹת), oil-brushed thin wafers (רְקִיקֵי ... מְשֻׁחִים), and cakes of fine flour (סֹלֶת H5560) prepared with rare Hophal passive participle מֻרְבֶּכֶת (רָבַךְ H7246, occurring ONLY 3× OT: Lev 6:14; 7:12; 1 Chr 23:29, denoting dough scalded or thoroughly stirred/kneaded with oil). SWETE LXX ALIGNMENT (LXX 7:2): Swete LXX omits מַצּוֹת on the first cakes and condenses the third item into καὶ σεμίδαλιν πεφυραμένην ἐν ἐλαίῳ (‘and fine flour mixed in oil’).
 - *Septuagint (Swete LXX):* `Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων`
 
@@ -1395,7 +1395,7 @@
 
 - **Analytical (OAV):** And he shall bring-near from it one out of each offering [as] a contribution [lifted-portion] to YHWH; to the priest who dashes [tosses] [the] blood of the peace-offerings—to him it shall belong.
 - **Literary (OLV):** And from it he shall offer one cake from each offering as a contribution to Yahweh; it shall belong to the priest who dashes the blood of the peace offerings.
-- **Dynamic (ODV):** From each kind of bread he must present one cake as a sacred offering to Yahweh; it belongs to the priest who splashes the blood of the fellowship offering.
+- **Dynamic (ODV):** From each kind he must present one loaf as a sacred offering to Yahweh. It belongs to the priest who splashes the blood of the fellowship offering.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL CORRECTION: Token 2 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas contextual syntax unambiguously requires 3ms (‘from it,’ i.e., from the assortment of four bread varieties in vv. 12–13; confirmed by Swete LXX 7:4 ἓν ἀπὸ πάντων τῶν δώρων αὐτοῦ ‘one from all his gifts’). Presents one loaf from each of the four bread types as locked תְּרוּמָה (H8641, ‘contribution / sacred offering’; Swete LXX 7:4 ἀφαίρεμα) לַיהוָה (third of 17× H3068 tokens), immediately awarded to הַכֹּהֵן הַזֹּרֵק אֶת־דַּם הַשְּׁלָמִים (‘the priest who dashes/splashes the blood of the peace offerings,’ Qal active participle זָרַק H2236).
 - *Septuagint (Swete LXX):* `καὶ στέαρ θνησιμαίων καὶ θηριάλωτον ποιηθήσεται εἰς πᾶν ἔργον, καὶ εἰς βρῶσιν οὐ βρωθήσεται·`
 
@@ -1404,7 +1404,7 @@
 
 - **Analytical (OAV):** And [the] flesh of [the] sacrifice of [the] thanksgiving of his peace-offerings on [the] day of his offering shall be eaten; he shall not leave [any] of it until morning.
 - **Literary (OLV):** And the flesh of the thanksgiving sacrifice of his peace offerings shall be eaten on the day of his offering; he shall leave none of it until morning.
-- **Dynamic (ODV):** The meat of his thanksgiving fellowship offering must be eaten on the day it is offered; he must leave none of it until morning.
+- **Dynamic (ODV):** The meat of his thanksgiving fellowship offering must be eaten the day it is offered. Leave none of it until morning.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL CORRECTION: Token 10 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas syntax requires 3ms partitive (‘any of it,’ confirmed by Swete LXX 7:5 ἀπ᾽ αὐτοῦ). Requires the thanksgiving banquet meat (בָּשָׂר H1320) to be consumed completely on the very day of presentation (בְּיוֹם קָרְבָּנוֹ), leaving nothing overnight (לֹא־יַנִּיחַ, Hiphil yiqtol of יָנַח H3240; echoing Passover Exod 12:10 and ordination Exod 29:34)—encouraging generous sharing of a large animal among family, neighbors, and the poor (cf. Deut 12:7, 18)! MAJOR SWETE LXX PLUS (LXX 7:5): Swete LXX inserts αὐτῷ ἔσται (‘shall belong to him’) after τὰ κρέα θυσίας αἰνέσεως σωτηρίου, apparently assigning the thanksgiving meat itself to the officiating priest rather than the offerer’s communal feast.
 - *Septuagint (Swete LXX):* `πᾶς ὁ ἔσθων στέαρ ἀπὸ τῶν κτηνῶν ὧν προσάξει αὐτῶν κάρπωμα Κυρίου, ἀπολεῖται ἡ ψυχὴ ἐκείνη ἀπὸ τοῦ λαοῦ αὐτῆς.`
 
@@ -1413,7 +1413,7 @@
 
 - **Analytical (OAV):** But if [a] vow or a freewill-offering [is] [the] sacrifice of his offering, on [the] day he brings-near his sacrifice it shall be eaten, and on the next-day what remains of it may also be eaten;
 - **Literary (OLV):** But if the sacrifice of his offering is a vow offering or a freewill offering, it shall be eaten on the day he offers his sacrifice, and on the next day what remains of it may also be eaten;
-- **Dynamic (ODV):** If, however, his sacrifice is a vow offering or a freewill offering, it is to be eaten on the day he presents it, and whatever is left over may still be eaten the next day.
+- **Dynamic (ODV):** If his sacrifice is a vow or freewill offering, it must be eaten the day he presents it. Anything left over may be eaten the next day.
 - *Exegetical Note:* OSHB GLOSS OVERRIDE & MORPHOLOGICAL CORRECTION: Token 3 אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire,’ and token 14 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) instead of 3ms (‘of it’). Contrasts the stricter one-day thanksgiving sacrifice (v. 15) with the two remaining subtypes of peace offering—a vow offering (נֶדֶר H5088, fulfilling a pledged promise) and a freewill offering (נְדָבָה H5071, spontaneous generosity)—whose meat may be eaten both on the offering day and on the morrow (מִמָּחֳרָת, מׇחֳרָת H4283; cf. 19:6). Notice classic Hebrew resumptive vav in וּמִמָּחֳרָת וְהַנּוֹתָר (‘and on the next day, what remains [Niphal participle יָתַר H3498] of it may also be eaten’). Swete LXX 7:6 condenses the closing clause concisely into καὶ τῇ αὔριον (‘and tomorrow’).
 - *Septuagint (Swete LXX):* `πᾶν αἷμα οὐκ ἔδεσθε ἐν πάσῃ τῇ γῇ κατοικίᾳ ὑμῶν ἀπό τε τῶν πετεινῶν καὶ ἀπὸ τῶν κτηνῶν.`
 
@@ -1431,7 +1431,7 @@
 
 - **Analytical (OAV):** And if being-eaten it is eaten—[any] from [the] flesh of [the] sacrifice of his peace-offerings on the third day—it shall not be accepted; [as for] the one bringing it near, it shall not be reckoned [credited] to him; a tainted-thing [foul-refuse] it shall be, and the living-being [person] who eats from it shall bear her iniquity [guilt].
 - **Literary (OLV):** If any of the flesh of his sacrifice of peace offerings is eaten at all on the third day, it shall not be accepted, nor shall it be credited to the one who offered it; it shall be a tainted thing, and the person who eats of it shall bear his guilt.
-- **Dynamic (ODV):** If any of the meat from his fellowship offering is eaten on the third day, the sacrifice will not be accepted and will not be credited to the one who brought it. It will be regarded as tainted meat, and whoever eats any of it will be held responsible for that guilt.
+- **Dynamic (ODV):** If any meat from his fellowship offering is eaten on the third day, it will not be accepted. It will not be credited to him. It will be tainted meat, and whoever eats it must bear that guilt.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL CORRECTION & FIRST CANONICAL OCCURRENCE OF פִּגּוּל (H6292): Token 20 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) instead of 3ms (‘from it,’ confirmed by Swete LXX 7:8 ἀπ᾽ αὐτοῦ). Emphatic Niphal infinitive absolute plus finite verb הֵאָכֹל יֵאָכֵל (‘if being-eaten it is eaten’ = ‘if it is eaten at all,’ preserved in Swete LXX 7:8 φαγὼν φάγῃ) triggers a devastating threefold cultic invalidation: (1) לֹא יֵרָצֶה (Niphal רָצָה H7521, ‘it shall not be accepted,’ reversing the acceptance formula of 1:4); (2) הַמַּקְרִיב אֹתוֹ לֹא יֵחָשֵׁב לוֹ (locked Niphal חָשַׁב H2803, ‘it shall not be reckoned/credited to the one who offered it,’ the same accounting verb as Gen 15:6 and Ps 32:2; Swete LXX 7:8 οὐ λογισθήσεται αὐτῷ); and (3) פִּגּוּל יִהְיֶה—first of only 4 OT occurrences of פִּגּוּל (H6292: Lev 7:18; 19:7; Isa 65:4; Ezek 4:14; Swete LXX μίασμα ‘defilement / taint’), designating ritually spoiled, desecrated sacrificial flesh. Anyone eating it (feminine הַנֶּפֶשׁ הָאֹכֶלֶת) must bear guilt (עֲוֺנָהּ תִּשָּׂא, עָוֺן H5771 + נָשָׂא H5375; Swete LXX τὴν ἁμαρτίαν λήμψεται).
 - *Septuagint (Swete LXX):* `Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων`
 
@@ -1440,7 +1440,7 @@
 
 - **Analytical (OAV):** And the flesh that touches any unclean [thing] shall not be eaten; with the fire it shall be burned. And [as for] the [other] flesh, every clean [person] may eat flesh.
 - **Literary (OLV):** Flesh that touches anything unclean shall not be eaten; it shall be burned with fire. As for other flesh, everyone who is clean may eat it.
-- **Dynamic (ODV):** Meat that touches anything ceremonially unclean must not be eaten; it must be burned up in the fire. As for all other meat, anyone who is ceremonially clean may eat it.
+- **Dynamic (ODV):** Meat that touches anything ceremonially unclean must not be eaten. Burn it up in the fire. As for other meat, anyone ceremonially clean may eat it.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLevᵍ (4Q26b, DJD XII) begins its sole extant coverage of Leviticus strictly here across 7:19–26! Pivots from temporal spoilage (vv. 15–18) to spatial/ritual contamination (vv. 19–21), pairing locked antonyms טָמֵא (H2931, ‘unclean’) and טָהוֹר (H2889, ‘clean’). If sacred meat contacts anything ritually impure, it must be burned up (שָׂרַף H8313); otherwise, any ritually clean Israelite may partake. Notice MT’s emphatic casus pendens וְהַבָּשָׂר כָּל־טָהוֹר יֹאכַל בָּשָׂר (‘and as for the [uncontaminated] flesh, every clean person may eat flesh’), streamlined in Swete LXX 7:9 to πᾶς καθαρὸς φάγεται κρέα (omitting the first וְהַבָּשָׂר).
 - *Septuagint (Swete LXX):* `Καὶ τοῖς υἱοῖς Ἰσραὴλ λαλήσεις λέγων Ὁ προσφέρων θυσίαν σωτηρίου Κυρίῳ οἴσει τὸ δῶρον αὐτοῦ Κυρίῳ καὶ ἀπὸ τῆς θυσίας τοῦ σωτηρίου·`
 
@@ -1458,7 +1458,7 @@
 
 - **Analytical (OAV):** And [if] a living-being [person] touches any unclean [thing]—human uncleanness, or an unclean beast, or any unclean detestable-thing [abhorrence]—and eats from [the] flesh of [the] sacrifice of the peace-offerings that [belong] to YHWH, that living-being [person] shall be cut-off from her people [kin].
 - **Literary (OLV):** And if anyone touches anything unclean, whether human uncleanness or an unclean animal or any unclean detestable thing, and then eats of the flesh of the sacrifice of peace offerings that belong to Yahweh, that person shall be cut off from his people.
-- **Dynamic (ODV):** Anyone who touches anything ceremonially unclean—whether human impurity, an unclean animal, or any unclean detestable creature—and then eats meat from the fellowship offering belonging to Yahweh must be cut off from his people.
+- **Dynamic (ODV):** Suppose anyone touches anything ceremonially unclean: human impurity, an unclean animal, or an unclean detestable creature. If he then eats meat from Yahweh’s fellowship offering, he must be cut off from his people.
 - *Exegetical Note:* CANONICAL LANDMARK — FIRST OCCURRENCE OF שֶׁקֶץ (H8263, ‘DETESTABLE THING’) IN SCRIPTURE: All nine Torah occurrences of dietary-taboo noun שֶׁקֶץ stand right here and in Leviticus 11 (7:21; 11:10–42), strictly distinct from moral-abomination noun תּוֹעֵבָה (H8441, 0× in chs. 1–15, reserved for chs. 18 and 20)—though Swete LXX 7:11 collapses both into βδέλυγμα! THREE OSHB OVERRIDES: Both occurrences of אוֹ (H176, ‘or’) print ‘desire,’ and מֵעַמֶּיהָ (עַם H5971, ‘from her people/kin’) prints ‘kinsman.’ SECOND OF 3× PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN CH. 7 (הַהִוא, token 23). VERIFIED QUMRAN DSS: 4QLevᵍ (4Q26b, extant 7:19–26). Fifth of 17× H3068 tokens (לַיהוָה). Covers secondary impurity contracted by physical contact—human uncleanness (טֻמְאַת אָדָם, H120), an unclean quadruped (בְּהֵמָה טְמֵאָה, Swete LXX τῶν τετραπόδων τῶν ἀκαθάρτων), or any unclean swarming/detestable creature (שֶׁקֶץ טָמֵא, anticipating ch. 11; note Samaritan Pentateuch and some MSS read שֶׁרֶץ ‘swarming creature’). Again shifts grammatically from feminine תִגַּע to masculine וְאָכַל and back to feminine וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא.
 - *Septuagint (Swete LXX):* `καὶ ἀνοίσει ὁ ἱερεὺς τὸ στέαρ ἐπὶ τοῦ θυσιαστηρίου, καὶ ἔσται τὸ στηθύνιον Ἀαρὼν καὶ ἔσται τοῖς υἱοῖς αὐτοῦ.`
 
@@ -1542,7 +1542,7 @@
 
 - **Analytical (OAV):** His own hands shall bring [the] food-offerings of YHWH: the fat with [upon] the breast he shall bring it—the breast, to wave [elevate] it [as] a wave-offering [elevation-offering] before [the face of] YHWH.
 - **Literary (OLV):** His own hands shall bring Yahweh’s food offerings; he shall bring the fat with the breast, so that the breast may be waved as a wave offering before Yahweh.
-- **Dynamic (ODV):** With his own hands he must carry the food offerings for Yahweh; he is to bring the fat together with the breast, so that the breast may be presented as a special offering before Yahweh.
+- **Dynamic (ODV):** With his own hands he must carry Yahweh’s food offerings. He must bring the fat and the breast, presenting the breast as a special offering before Yahweh.
 - *Exegetical Note:* DOUBLE H3068 VERSE (eleventh and twelfth of 17× H3068 tokens: אִשֵּׁי יְהוָה ... לִפְנֵי יְהוָה). THREE CRITICAL OSHB OVERRIDES: (1) Locked Charter term אִשֵּׁי (אִשֶּׁה H801, ‘food offerings’) prints ‘an offering made by fire’—significantly encompassing the unburned breast alongside the altar fat!; (2) עַל (H5921, associative ‘with / upon,’ indicating the fat carried atop the breast) prints ‘forasmuch as’; and (3) Hiphil infinitive construct לְהָנִיף (נוּף H5130, ‘to wave / elevate / present ritually’) prints ‘besprinkle.’ Emphatic dual subject יָדָיו תְּבִיאֶינָה (‘his own hands shall bring,’ 3fp Hiphil yiqtol of בּוֹא H935) underscores personal participation in presenting locked תְּנוּפָה (H8573, ‘wave offering / special offering,’ harmonized with Exod 29:24, 26–27). NOTABLE SWETE LXX VARIANT (LXX 7:20): Swete LXX replaces MT’s repeated אֵת הֶחָזֶה (‘the breast’) with καὶ τὸν λοβὸν τοῦ ἥπατος (‘and the lobe of the liver’) and renders תְּנוּפָה as δόμα (‘gift’).
 
 ### Leviticus 7:31
@@ -1574,7 +1574,7 @@
 
 - **Analytical (OAV):** For [the] breast of the wave-offering [elevation-offering] and [the] thigh of the contribution [lifted-portion] I have taken from [the] sons of Israel, from [the] sacrifices of their peace-offerings, and I have given them to Aaron the priest and to his sons as a statute [due] of perpetuity [forever] from [the] sons of Israel.’”
 - **Literary (OLV):** For I have taken the breast of the wave offering and the thigh of the contribution from the people of Israel, out of the sacrifices of their peace offerings, and have given them to Aaron the priest and to his sons, as a perpetual due from the people of Israel.’”
-- **Dynamic (ODV):** For I have taken the breast of the special offering and the thigh of the sacred offering from the fellowship sacrifices of the Israelites, and I have given them to Aaron the priest and his sons as their lasting share from the Israelites.’”
+- **Dynamic (ODV):** I have taken the breast of the special offering and the thigh of the sacred offering from the fellowship sacrifices of the Israelites. I have given them to Aaron the priest and his sons as their lasting share from the Israelites.’”
 - *Exegetical Note:* Harmonized in its core cultic terminology with Exod 29:27–28, grounding the priests’ livelihood directly in Yahweh’s own first-person sovereign gift (Qal qatal לָקַחְתִּי ‘I have taken’ + wayyiqtol וָאֶתֵּן ‘and I have given’): Israel does not pay wages to priests as hirelings; rather, Yahweh claims the paired חֲזֵה הַתְּנוּפָה (‘breast of the wave/special offering,’ locked H8573) and שׁוֹק הַתְּרוּמָה (‘thigh of the contribution/sacred offering,’ locked H8641) from Israel’s sacrifices and confers them upon Aaron and his sons לְחָק־עוֹלָם (locked חֹק H2706 + עוֹלָם H5769, ‘as a perpetual due / lasting share’; cf. 1 Cor 9:13). Closes Yahweh’s direct speech begun at vv. 28–29 (vv. 35–38 shift into third-person summary colophon). Swete LXX 7:24 renders חֲזֵה הַתְּנוּפָה as στηθύνιον τοῦ ἐπιθέματος (‘breast of the presentation’) and shifts 3mp שַׁלְמֵיהֶם (‘their peace offerings’) to 2mp ὑμῶν (‘your peace offerings’).
 
 ### Leviticus 7:35
@@ -1766,7 +1766,7 @@
 
 - **Analytical (OAV):** But the young-bull—its hide, its flesh, and its dung—he burned with fire outside the camp, just as YHWH had commanded Moses.
 - **Literary (OLV):** But the bull and its hide and its flesh and its dung he burned with fire outside the camp, just as Yahweh commanded Moses.
-- **Dynamic (ODV):** But the rest of the bull—its hide, its flesh, and its dung—he burned up outside the camp, just as Yahweh had commanded Moses.
+- **Dynamic (ODV):** But the bull’s hide, flesh, and dung he burned up outside the camp, just as Yahweh had commanded Moses.
 - *Exegetical Note:* FOURTH OF SEVEN COMPLIANCE REFRAINS (sixth of 16× H3068 tokens). Fulfills Exod 29:14 verbatim (anticipating Lev 4:11–12 and Heb 13:11–12): in sharp contrast to sacred altar smoke (וַיַּקְטֵר, v. 16), the remainder of the bull—hide (עֹרוֹ H5785), flesh (בְּשָׂרוֹ H1320), and intestinal waste/dung (פִּרְשׁוֹ H6569)—is destroyed by ordinary disposal burning (Qal qatal שָׂרַף H8313; Swete LXX κατέκαυσεν πυρί) מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264; Swete LXX ἔξω τῆς παρεμβολῆς), because priests may not eat a purification offering offered on their own behalf (6:23).
 - *Septuagint (Swete LXX):* `καὶ τὸν μόσχον καὶ τὴν βύρσαν αὐτοῦ καὶ τὰ κρέα αὐτοῦ καὶ τὴν κόπρον αὐτοῦ, κατέκαυσεν αὐτὰ πυρὶ ἔξω τῆς παρεμβολῆς, ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ.`
 
@@ -1822,7 +1822,7 @@
 
 - **Analytical (OAV):** And he slaughtered [it], and Moses took from its blood and put [it] upon [the] lobe of [the] right ear of Aaron, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot.
 - **Literary (OLV):** And he slaughtered it, and Moses took some of its blood and put it on the lobe of Aaron’s right ear and on the thumb of his right hand and on the big toe of his right foot.
-- **Dynamic (ODV):** Moses slaughtered the ram, took some of its blood, and applied it to the lobe of Aaron’s right ear, to the thumb of his right hand, and to the big toe of his right foot.
+- **Dynamic (ODV):** Moses slaughtered the ram and took some of its blood. He put it on Aaron’s right earlobe, right thumb, and right big toe.
 - *Exegetical Note:* THREE OSHB OVERRIDES: All three occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Harmonized verbatim with Exod 29:20 (and later mirrored in the re-consecration of a healed skin-disease sufferer in Lev 14:14, 25): Moses applies the ordination blood to Aaron’s right extremities—the lobe/tip (תְּנוּךְ H8571) of the right ear (consecrated to heed Yahweh’s word), the thumb (בֹּהֶן H931) of the right hand (consecrated for sacred service), and the big toe (בֹּהֶן) of the right foot (consecrated to walk in holiness). Whereas Exod 29:20 compressed Aaron and his sons into one sentence, Lev 8:23–24 narrates Aaron (v. 23) and his sons (v. 24) in two separate stately verses.
 - *Septuagint (Swete LXX):* `καὶ ἔσφαξεν αὐτόν, καὶ ἔλαβεν Μωσῆς ἀπὸ τοῦ αἵματος αὐτοῦ καὶ ἐπέθηκεν ἐπὶ τὸν λοβὸν τοῦ ὠτὸς Ἀαρὼν τοῦ δεξιοῦ καὶ ἐπὶ τὸ ἄκρον τῆς χειρὸς τῆς δεξιᾶς καὶ ἐπὶ τὸ ἄκρον τοῦ ποδὸς τοῦ δεξιοῦ.`
 
@@ -1831,7 +1831,7 @@
 
 - **Analytical (OAV):** Then he brought-near [the] sons of Aaron, and Moses put from the blood upon [the] lobe of their right ear, and upon [the] thumb of their right hand, and upon [the] great-toe of their right foot; and Moses dashed [tossed] the blood against [upon] the altar all around.
 - **Literary (OLV):** Then he brought Aaron’s sons forward, and Moses put some of the blood on the lobes of their right ears and on the thumbs of their right hands and on the big toes of their right feet. And Moses dashed the rest of the blood against the sides of the altar all around.
-- **Dynamic (ODV):** Then he brought Aaron’s sons forward and applied some of the blood to the lobes of their right ears, to the thumbs of their right hands, and to the big toes of their right feet. Afterward, Moses splashed the rest of the blood against all sides of the altar.
+- **Dynamic (ODV):** Then he brought Aaron’s sons forward. He put blood on their right earlobes, right thumbs, and right big toes. Afterward, Moses splashed the rest against all sides of the altar.
 - *Exegetical Note:* FOUR OSHB OVERRIDES: All four occurrences of עַל (H5921, ‘upon / against’) print ‘forasmuch as.’ Completes the threefold extremity consecration of Exod 29:20 for Nadab, Abihu, Eleazar, and Ithamar—notice Hebrew distributive singulars (‘their right ear/hand/foot,’ preserved literally in OAV and naturally pluralized in OLV/ODV and Swete LXX)—and concludes by dashing the remaining ordination blood against all sides of the altar (וַיִּזְרֹק ... עַל־הַמִּזְבֵּחַ סָבִיב, זָרַק H2236).
 - *Septuagint (Swete LXX):* `καὶ προσήγαγεν Μωυσῆς τοὺς υἱοὺς Ἀαρών· καὶ ἐπέθηκεν Μωυσῆς ἀπὸ τοῦ αἵματος ἐπὶ τοὺς λοβοὺς τῶν ὤτων τῶν δεξιῶν καὶ ἐπὶ τὰ ἄκρα τῶν χειρῶν αὐτῶν τῶν δεξιῶν καὶ ἐπὶ τὰ ἄκρα τῶν ποδῶν αὐτῶν τῶν δεξιῶν· καὶ προσέχεεν Μωσῆς τὸ αἷμα ἐπὶ τὸ θυσιαστήριον κύκλῳ.`
 
@@ -1849,7 +1849,7 @@
 
 - **Analytical (OAV):** And out of [the] basket of the unleavened-bread that [was] before [the face of] YHWH he took one unleavened cake, and one cake of oiled bread, and one wafer, and placed [them] upon the fat-portions and upon the right thigh.
 - **Literary (OLV):** And out of the basket of unleavened bread that was before Yahweh he took one unleavened cake, one cake of bread made with oil, and one wafer, and placed them on the fat portions and on the right thigh.
-- **Dynamic (ODV):** From the basket of unleavened bread placed before Yahweh, he took one unleavened cake, one cake of bread made with olive oil, and one wafer, and laid them on top of the fat portions and the right thigh.
+- **Dynamic (ODV):** From the basket of unleavened bread before Yahweh, he took one unleavened cake, one oil cake, and one wafer. He laid them atop the fat portions and right thigh.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII) is strictly extant across 8:26–28! TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Ninth of 16× H3068 tokens (לִפְנֵי יְהוָה). Harmonized verbatim with Exod 29:23: selects one representative piece from each of the three unleavened bread types—חַלַּת מַצָּה אַחַת (‘one unleavened cake,’ compare כִּכַּר לֶחֶם in Exod 29:23), חַלַּת לֶחֶם שֶׁמֶן אַחַת (‘one cake of oiled bread’), and רָקִיק אֶחָד (‘one thin wafer’)—and stacks them atop the plural fat-portions (הַחֲלָבִים) and right thigh. Notice Swete LXX renames MT סַל הַמַּצּוֹת (‘basket of unleavened bread’) as τοῦ κανοῦ τῆς τελειώσεως (‘the basket of ordination,’ harmonizing with v. 31).
 - *Septuagint (Swete LXX):* `καὶ ἀπὸ τοῦ κανοῦ τῆς τελειώσεως τοῦ ὄντος ἔναντι Κυρίου ἔλαβεν ἄρτον ἕνα ἄζυμον καὶ ἄρτον ἐξ ἐλαίου ἕνα καὶ λάγανον ἕν, καὶ ἐπέθηκεν ἐπὶ τὸ στέαρ καὶ ἐπέθηκεν τὸν βραχίονα τὸν δεξιόν·`
 
@@ -1876,7 +1876,7 @@
 
 - **Analytical (OAV):** And Moses took the breast and waved [elevated] it [as] a wave-offering [elevation-offering] before [the face of] YHWH; from [the] ram of the installation [ordination] it belonged to Moses for a portion, just as YHWH had commanded Moses.
 - **Literary (OLV):** And Moses took the breast and waved it as a wave offering before Yahweh; from the ram of ordination it was Moses’s portion, just as Yahweh commanded Moses.
-- **Dynamic (ODV):** Moses also took the breast and presented it as a special offering before Yahweh; it became Moses’s portion from the ram of ordination, just as Yahweh had commanded Moses.
+- **Dynamic (ODV):** Moses also took the breast and presented it as a special offering before Yahweh. It was Moses’s share from the ordination ram, just as Yahweh had commanded him.
 - *Exegetical Note:* SIXTH OF SEVEN COMPLIANCE REFRAINS & DOUBLE H3068 VERSE (twelfth and thirteenth of 16× H3068 tokens: לִפְנֵי יְהוָה ... צִוָּה יְהוָה). TWO OSHB OVERRIDES: Hiphil wayyiqtol וַיְנִיפֵהוּ (נוּף H5130, ‘waved / elevated it’) prints ‘besprinkle,’ and מֵאֵיל (אַיִל H352a, ‘from the ram’) prints ‘leader; chief.’ Harmonized verbatim with Exod 29:26: as the sole officiating mediator during the inaugural ordination, Moses waves the choice breast (הֶחָזֶה H2373; Swete LXX τὸ στηθύνιον) as locked תְּנוּפָה (H8573; Swete LXX ἐπίθεμα) before Yahweh and receives it as his officiating מָנָה (‘portion / share,’ H4490, matching 7:33), while permanently establishing the breast as Aaron and his sons’ entitlement for all future peace offerings (7:31, 34).
 - *Septuagint (Swete LXX):* `καὶ λαβὼν Μωσῆς τὸ στηθύνιον, ἀφεῖλεν αὐτὸ ἐπίθεμα ἔναντι Κυρίου ἀπὸ τοῦ κριοῦ τῆς τελειώσεως· καὶ ἐγένετο Μωσῇ ἐν μερίδι, καθὰ ἐνετείλατο Κύριος τῷ Μωσῇ.`
 
@@ -1885,7 +1885,7 @@
 
 - **Analytical (OAV):** Then Moses took from [the] oil of anointing and from the blood that [was] upon the altar, and sprinkled [it] upon Aaron, upon his garments, and upon his sons, and upon [the] garments of his sons with him; and he consecrated [set-apart] Aaron, his garments, and his sons, and [the] garments of his sons with him.
 - **Literary (OLV):** Then Moses took some of the anointing oil and some of the blood that was on the altar and sprinkled it on Aaron and his garments, and on his sons and his sons’ garments with him. Thus he consecrated Aaron and his garments, and his sons and his sons’ garments with him.
-- **Dynamic (ODV):** Then Moses took some of the anointing oil and some of the blood from the altar and sprinkled it on Aaron and his garments, as well as on his sons and their garments. In this way he consecrated Aaron and his garments, along with his sons and their garments.
+- **Dynamic (ODV):** Then Moses took some anointing oil and blood from the altar. He sprinkled them on Aaron, his sons, and their garments. So he consecrated Aaron, his sons, and their garments.
 - *Exegetical Note:* SIX CRITICAL OSHB OVERRIDES: Hiphil wayyiqtol וַיַּז (נָזָה H5137, ‘sprinkled’; Swete LXX προσέρανεν) prints Qal gloss ‘spring; leap,’ and all five occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Harmonized verbatim with Exod 29:21: uniting fragrant anointing oil (consecration) with altar blood (atonement/life) and sprinkling both across persons and vestments sets Aaron, his sons, and their clothing definitively apart as holy (Piel wayyiqtol וַיְקַדֵּשׁ, locked קָדַשׁ H6942). MAJOR SWETE LXX OMISSION: Swete LXX omits the entire second half of the verse (וַיְקַדֵּשׁ אֶת־אַהֲרֹן אֶת־בְּגָדָיו וְאֶת־בָּנָיו וְאֶת־בִּגְדֵי בָנָיו אִתּוֹ)—a textbook scribal homoioteleuton caused by the eye skipping from the first final אִתּוֹ (‘with him’) to the identical second אִתּוֹ!
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Μωσῆς ἀπὸ τοῦ ἐλαίου τῆς χρίσεως καὶ ἀπὸ τοῦ αἵματος τοῦ ἐπὶ τοῦ θυσιαστηρίου, καὶ προσέρανεν ἐπὶ Ἀαρὼν καὶ τὰς στολὰς αὐτοῦ καὶ τοὺς υἱοὺς αὐτοῦ καὶ τὰς στολὰς τῶν υἱῶν αὐτοῦ μετ᾽ αὐτοῦ.`
 
@@ -1896,7 +1896,7 @@
 
 - **Analytical (OAV):** And Moses said to Aaron and to his sons, “Boil the flesh [at the] entrance of [the] tent of meeting, and there you [pl.] shall eat it and the bread that [is] in [the] basket of the installation [ordination], just as I commanded, saying, ‘Aaron and his sons shall eat it.’
 - **Literary (OLV):** And Moses said to Aaron and to his sons, “Boil the flesh at the entrance of the tent of meeting, and there eat it and the bread that is in the basket of ordination, just as I commanded: ‘Aaron and his sons shall eat it.’
-- **Dynamic (ODV):** Then Moses said to Aaron and his sons, “Boil the meat at the entrance of the tent of meeting, and eat it there along with the bread in the basket of ordination, just as I commanded: ‘Aaron and his sons must eat it.’
+- **Dynamic (ODV):** Moses told Aaron and his sons, “Boil the meat at the entrance of the tent of meeting. Eat it there with the bread from the ordination basket, just as I commanded: ‘Aaron and his sons must eat it.’
 - *Exegetical Note:* VERIFIED MASADA DSS: MasLevᵇ (Mas1b, Masada VI) is strictly extant here at 8:31 (and again at 8:33–34)! Launches Pericope 4 (vv. 31–36), executing Exod 29:31–35: Aaron and his sons boil (Piel imperative בַּשְּׁלוּ, בָּשַׁל H1310) the remaining flesh of the ordination ram and eat it with the remaining unleavened loaves from סַל הַמִּלֻּאִים (‘the basket of ordination’) at פֶּתַח אֹהֶל מוֹעֵד (expanded by Swete LXX to ἐν τῇ αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου ἐν τόπῳ ἁγίῳ, harmonizing with Exod 29:31). NOTABLE TEXTUAL & VOCALIZATION CRUX: Unvocalized consonantal צויתי is pointed by MT as Piel active צִוֵּיתִי (‘as I commanded,’ Moses speaking with Yahweh’s delegated voice), whereas Swete LXX (ὃν τρόπον συντέτακταί μοι ‘as it was commanded to me’), Samaritan Pentateuch, and the identical form in v. 35 (צֻוֵּיתִי) point it as Pual passive ‘as I was commanded.’
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μωυσῆς πρὸς Ἀαρὼν καὶ τοὺς υἱοὺς αὐτοῦ Ἑψήσατε τὰ κρέα ἐν τῇ αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου ἐν τόπῳ ἁγίῳ, καὶ ἐκεῖ φάγεσθε αὐτὰ καὶ τοὺς ἄρτους ἐν τῷ κανῷ τῆς τελειώσεως, ὃν τρόπον συντέτακταί μοι λέγων Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ φάγονται ταῦτα·`
 
@@ -1932,7 +1932,7 @@
 
 - **Analytical (OAV):** And [at the] entrance of [the] tent of meeting you [pl.] shall remain day and night [for] seven days, and you [pl.] shall keep [the] charge [watch] of YHWH, so that you [pl.] do not die; for thus I have been commanded.”
 - **Literary (OLV):** At the entrance of the tent of meeting you shall remain day and night for seven days, keeping the charge of Yahweh, so that you do not die; for so I have been commanded.”
-- **Dynamic (ODV):** You must stay at the entrance of the tent of meeting day and night for seven days and keep the charge of Yahweh, so that you will not die; for this is what I have been commanded.”
+- **Dynamic (ODV):** Stay at the entrance of the tent of meeting day and night for seven days. Keep Yahweh’s charge so you will not die, because that is what I was commanded.”
 - *Exegetical Note:* CRITICAL OSHB OVERRIDE: Adverb כֵּן (H3651, ‘thus / so’) erroneously prints ‘forasmuch as.’ Fifteenth of 16× H3068 tokens (מִשְׁמֶרֶת יְהוָה). Unites cognate Priestly guard-duty idiom וּשְׁמַרְתֶּם אֶת־מִשְׁמֶרֶת יְהוָה (locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘keep the charge / watch / duty of Yahweh,’ echoing Adam’s sanctuary-guarding call in Gen 2:15 and recurring in Num 1:53; 3:7–8; Swete LXX φυλάξεσθε τὰ φυλάγματα Κυρίου) with the solemn mortal warning וְלֹא תָמוּתוּ (‘so that you do not die,’ anticipating the sudden lethal judgment of 10:1–2!). Unmistakable Pual passive צֻוֵּיתִי (‘I have been commanded,’ צָוָה H6680; expanded by Swete LXX to ἐνετείλατό μοι Κύριος ὁ θεός ‘the Lord God commanded me’) closes Moses’s five-verse charge (vv. 31–35).
 - *Septuagint (Swete LXX):* `καὶ ἐπὶ τὴν θύραν τῆς σκηνῆς τοῦ μαρτυρίου καθήσεσθε ἑπτὰ ἡμέρας, ἡμέραν καὶ νύκτα· φυλάξεσθε τὰ φυλάγματα Κυρίου, ἵνα μὴ ἀποθάνητε· οὕτως γὰρ ἐνετείλατό μοι Κύριος ὁ θεός.`
 
@@ -1972,7 +1972,7 @@
 
 - **Analytical (OAV):** And to [the] sons of Israel you shall speak, saying, ‘Take a male-goat of [the] goats for a sin-offering, and a calf and a lamb, sons of a year [one year old], unblemished [ones], for a burnt-offering,
 - **Literary (OLV):** And speak to the people of Israel: ‘Take a male goat for a sin offering, and a calf and a lamb, both a year old and unblemished, for a burnt offering,
-- **Dynamic (ODV):** Then tell the Israelites, ‘Take a male goat for a purification offering, along with a calf and a lamb—both a year old and without defect—for a burnt offering,
+- **Dynamic (ODV):** Then tell the Israelites, ‘Take a male goat for a purification offering, plus a year-old calf and year-old lamb, both without defect, for a burnt offering,
 - *Exegetical Note:* OSHB OVERRIDE: שְׂעִיר (שָׂעִיר H8163, ‘male goat / shaggy he-goat’) prints ‘satyr; demon.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Moses authorizes Aaron—for the first time exercising his new public mediatorial voice (Piel 2ms תְּדַבֵּר ‘you shall speak’)—to instruct the people of Israel (בְּנֵי יִשְׂרָאֵל; NOTABLE SWETE LXX VARIANT: τῇ γερουσίᾳ Ἰσραήλ ‘to the council of elders of Israel,’ harmonizing with v. 1, plus adding numeral ἕνα ‘one’ before the goat). The people’s opening offerings pair a male goat (שְׂעִיר־עִזִּים, H8163 + H5795, the exact victim that later sparks the crisis of 10:16–20) as a purification offering with a dual burnt offering of two yearling animals—a calf (עֵגֶל H5695) and a lamb (כֶּבֶשׂ H3532), both בְּנֵי־שָׁנָה (‘sons of a year,’ idiomatic for one year old) and locked תְּמִימִם (‘unblemished / without defect’). Nested quotation continues directly into v. 4.
 - *Septuagint (Swete LXX):* `καὶ τῇ γερουσίᾳ Ἰσραὴλ λάλησον λέγων Λάβετε χίμαρον ἐξ αἰγῶν ἕνα περὶ ἁμαρτίας, καὶ μοσχάριον καὶ ἀμνὸν ἐνιαύσιον εἰς ὁλοκάρπωσιν, ἄμωμα,`
 
@@ -1981,7 +1981,7 @@
 
 - **Analytical (OAV):** and an ox [bull] and a ram for peace-offerings to sacrifice before [the face of] YHWH, and a grain-offering mixed [mingled] with oil; for today YHWH appears to you [pl.].’”
 - **Literary (OLV):** and an ox and a ram for peace offerings, to sacrifice before Yahweh, and a grain offering mixed with oil; for today Yahweh will appear to you.’”
-- **Dynamic (ODV):** and an ox and a ram for fellowship offerings to sacrifice before Yahweh, together with a grain offering mixed with olive oil. For today Yahweh will appear to you.’”
+- **Dynamic (ODV):** and an ox and a ram for fellowship offerings before Yahweh, with a grain offering mixed with olive oil. Today Yahweh will appear to you.’”
 - *Exegetical Note:* DOUBLE H3068 VERSE (second and third of 11× H3068 tokens: לִפְנֵי יְהוָה ... הַיּוֹם יְהוָה נִרְאָה). TWO OSHB OVERRIDES: וָאַיִל (אַיִל H352a, ‘ram’) prints ‘leader; chief,’ and Qal passive participle בְּלוּלָה (בָּלַל H1101a, ‘mixed / mingled [with oil]’) prints unrelated homograph H1101b ‘to give provender.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Completes the people’s fourfold inaugural liturgy by pairing locked peace/fellowship offerings (שְׁלָמִים H8002, with cognate infinitive לִזְבֹּחַ ‘to sacrifice,’ זָבַח H2076) and a locked grain offering (מִנְחָה H4503, mixed with שֶׁמֶן ‘olive oil’; Swete LXX renders שׁוֹר ‘ox’ as μόσχον ‘calf’ and מִנְחָה as σεμίδαλιν ‘fine flour’). The closing causal clause כִּי הַיּוֹם יְהוָה נִרְאָה אֲלֵיכֶם uses Niphal qatal נִרְאָה (רָאָה H7200) as a prophetic/imminent perfect expressing absolute certainty (‘appears / will appear today’; Swete LXX future ὀφθήσεται), anticipating the visible theophany of vv. 23–24. Closes both the nested Israelite summons and Moses’s speech begun in v. 2.
 - *Septuagint (Swete LXX):* `καὶ μόσχον καὶ κριὸν εἰς θυσίαν σωτηρίου ἔναντι Κυρίου, καὶ σεμίδαλιν πεφυραμένην ἐν ἐλαίῳ· ὅτι σήμερον Κύριος ὀφθήσεται ἐν ὑμῖν.`
 
@@ -2028,7 +2028,7 @@
 
 - **Analytical (OAV):** And [the] sons of Aaron brought the blood near to him, and he dipped his finger in the blood and put [some] upon [the] horns of the altar; and the [rest of the] blood he poured-out at [the] base of the altar.
 - **Literary (OLV):** And the sons of Aaron brought the blood to him, and he dipped his finger in the blood and put it on the horns of the altar, and poured out the rest of the blood at the base of the altar.
-- **Dynamic (ODV):** Aaron’s sons brought the blood to him, and he dipped his finger in the blood and applied it to the horns of the altar; then he poured out the remaining blood at the base of the altar.
+- **Dynamic (ODV):** Aaron’s sons brought him the blood. He dipped his finger in it and put it on the altar’s horns. Then he poured out the rest at the altar’s base.
 - *Exegetical Note:* OSHB OVERRIDE: Preposition עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Aaron’s four sons (all four still faithfully serving alongside their father before the tragedy of ch. 10) collect the blood and present it to him (Hiphil וַיַּקְרִבוּ, קָרַב H7126). Exact blood-manipulation sequence matching 8:15: Aaron dips (טָבַל H2881) his finger (אֶצְבַּע H676) in the blood, daubs (נָתַן H5414) it upon the four altar horns (קַרְנוֹת הַמִּזְבֵּחַ, H7161), and pours out (disjunctive Qal qatal יָצַק, H3332) the remaining blood at the altar’s base (יְסוֹד H3247; Swete LXX βάσιν). Note the blood is NOT taken inside the Holy Place as in 4:5–7, because this inaugural calf purges the outer altar and Aaron’s household for public liturgy (parallel to 8:15).
 - *Septuagint (Swete LXX):* `καὶ προσήνεγκαν οἱ υἱοὶ Ἀαρὼν τὸ αἷμα πρὸς αὐτόν, καὶ ἔβαψεν τὸν δάκτυλον εἰς τὸ αἷμα καὶ ἐπέθηκεν ἐπὶ τὰ κέρατα τοῦ θυσιαστηρίου, καὶ τὸ αἷμα ἐξέχεεν ἐπὶ τὴν βάσιν τοῦ θυσιαστηρίου·`
 
@@ -2046,7 +2046,7 @@
 
 - **Analytical (OAV):** And the flesh and the hide he burned-up with fire outside the camp.
 - **Literary (OLV):** And the flesh and the hide he burned up with fire outside the camp.
-- **Dynamic (ODV):** The meat and the hide, however, he burned completely with fire outside the camp.
+- **Dynamic (ODV):** But the meat and hide he burned up with fire outside the camp.
 - *Exegetical Note:* Sharp lexical contrast with v. 10 הִקְטִיר (‘turned into fragrant smoke on the altar’): here Qal qatal שָׂרַף בָּאֵשׁ (שָׂרַף H8313, ‘burned up / incinerated with fire’; Swete LXX κατέκαυσεν αὐτὰ πυρί) disposes of the purification calf’s flesh (בָּשָׂר H1320) and hide (עוֹר H5785) outside the camp (מִחוּץ לַמַּחֲנֶה, locked מַחֲנֶה H4264; cf. 4:11–12; 8:17; Heb 13:11)—because an officiating priest may never eat his own purification offering (contrast the people’s goat in v. 15 and 10:17–18). Note Mas1b has a lacuna at v. 11.
 - *Septuagint (Swete LXX):* `καὶ τὰ κρέα καὶ τὴν βύρσαν κατέκαυσεν αὐτὰ πυρὶ ἔξω τῆς παρεμβολῆς.`
 
@@ -2120,7 +2120,7 @@
 
 - **Analytical (OAV):** And the fat-portions from the ox and from the ram—the fat-tail, and that-which-covers [the entrails], and the kidneys, and [the] appendage of the liver—
 - **Literary (OLV):** And the fat portions from the ox and from the ram—the fat tail, the layer covering the entrails, the kidneys, and the long lobe of the liver—
-- **Dynamic (ODV):** They also brought the fat portions from the ox and the ram—the fat tail, the fat covering the internal organs, the kidneys, and the lobe of the liver—
+- **Dynamic (ODV):** They also brought the fat portions from the ox and ram: the fat tail, the fat covering the internal organs, the kidneys, and the lobe of the liver,
 - *Exegetical Note:* OSHB OVERRIDE: הָאַיִל (אַיִל H352a, ‘the ram’) prints ‘leader; chief.’ Syntactically fronts the direct-object list of altar fat portions (plural הַחֲלָבִים, חֵלֶב H2459) either as a continuation of ‘handed’ (v. 18) or as a casus pendens directly resumed by וַיָּשִׂימוּ אֶת־הַחֲלָבִים (‘and they placed the fat portions’) in v. 20—smoothed smoothly across the verse boundary while keeping MT’s terse catalog intact: the broad-tailed sheep’s fat tail (הָאַלְיָה, אַלְיָה H451), the omental covering fat (וְהַמְכַסֶּה, מְכַסֶּה H4374, abbreviated from הַחֵלֶב הַמְכַסֶּה אֶת־הַקֶּרֶב in 3:3), the kidneys (הַכְּלָיֹת H3629), and the liver lobe (יֹתֶרֶת הַכָּבֵד, H3508 + H3516). MAJOR SWETE LXX EXPANSION: Swete LXX harmonizes MT’s abbreviated list directly with Lev 3:3–4, 9–10, expanding it to τὴν ὀσφὺν καὶ τὸ στέαρ τὸ κατακαλύπτον ἐπὶ τῆς κοιλίας καὶ τοὺς δύο νεφροὺς καὶ τὸ στέαρ τὸ ἐπ᾽ αὐτῶν καὶ τὸν λοβὸν τὸν ἐπὶ τοῦ ἥπατος (‘the loin, and the fat covering the belly, and the two kidneys and the fat upon them, and the lobe upon the liver’).
 - *Septuagint (Swete LXX):* `καὶ τὸ στέαρ τὸ ἀπὸ τοῦ μόσχου καὶ τοῦ κριοῦ, τὴν ὀσφὺν καὶ τὸ στέαρ τὸ κατακαλύπτον ἐπὶ τῆς κοιλίας καὶ τοὺς δύο νεφροὺς καὶ τὸ στέαρ τὸ ἐπ᾽ αὐτῶν καὶ τὸν λοβὸν τὸν ἐπὶ τοῦ ἥπατος·`
 
@@ -2181,7 +2181,7 @@
 
 - **Analytical (OAV):** Now [the] sons of Aaron, Nadab and Abihu, each man took his censer [firepan], and they put fire in them and placed incense upon it, and they brought-near before [the face of] YHWH strange [unauthorized] fire, which he had not commanded them.
 - **Literary (OLV):** Now Nadab and Abihu, the sons of Aaron, each took his censer, put fire in it, placed incense on it, and offered unauthorized fire before Yahweh, which he had not commanded them.
-- **Dynamic (ODV):** Now Aaron’s sons Nadab and Abihu each took his censer, put fire in it, placed incense on the fire, and presented unauthorized fire before Yahweh—something he had not commanded them to do.
+- **Dynamic (ODV):** Aaron’s sons Nadab and Abihu each took his censer, put fire in it, and laid incense on it. They presented unauthorized fire before Yahweh, which he had not commanded.
 - *Exegetical Note:* WLC opens the first of three Masoretic paragraph breaks in Leviticus 10 (vv. 1, 8, 12), shattering the jubilant triumph of 9:24 with an abrupt liturgical catastrophe. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 15× across Leviticus 10 (vv. 1, 2 [2×], 3, 6, 7, 8, 11, 12, 13, 15 [2×], 17, 19 [2×]); H430 (אֱלֹהִים), H3069, H3050, and Ketiv/Qere pairs occur 0×; all 20 verses are prose; and Swete LXX aligns 1:1 across all 20 verses. VERIFIED QUMRAN & MASADA BOUNDS FOR LEVITICUS 10: 11QLevᵇ (11Q2, c. 50 CE, DJD XXIII) is strictly extant at 10:1–2; MasLevᵇ (Mas1b, c. 10 BCE–10 CE, Masada VI) is strictly extant at 10:1 and 10:9–20; 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, c. 100 BCE–50 CE) is strictly extant at 10:4–7; zero verified Qumran or Masada manuscripts survive at 10:3 or 10:8! OSHB OVERRIDE: עָלֶיהָ (עַל H5921, ‘upon it,’ 3fs referring to feminine אֵשׁ ‘fire,’ contrasting with 3fp בָהֵן ‘in them’ for the two censers, מַחְתָּה H4289) prints ‘forasmuch as.’ EXEGETICAL CRUX — אֵשׁ זָרָה: Literally ‘strange/alien fire’ (אֵשׁ H784 + זוּר H2114; Swete LXX πῦρ ἀλλότριον, parallel to קְטֹרֶת זָרָה ‘unauthorized incense’ in Exod 30:9; OAV ‘strange [unauthorized] fire,’ OLV/ODV ‘unauthorized fire’). Classical and modern interpreters have proposed several specifics—coals not taken from the outer bronze altar (cf. 16:12), unprescribed incense composition (Exod 30:34–38), uncommanded intrusion into the sanctuary (cf. 16:1–2), or intoxication implied by 10:9—yet the Hebrew text itself defines the transgression concisely and decisively in the closing relative clause אֲשֶׁר לֹא צִוָּה אֹתָם (‘which he had not commanded them’; Swete LXX adds δύο ‘two’ before ‘sons’ and explicit κύριος ‘the Lord’ as subject of ‘commanded’), starkly inverting the sevenfold compliance refrain ‘just as Yahweh commanded’ of chs. 8–9.
 - *Septuagint (Swete LXX):* `Καὶ λαβόντες οἱ δύο υἱοὶ Ἀαρὼν Ναδὰβ καὶ Ἀβιοὺδ ἕκαστος τὸ πυρεῖον αὐτοῦ ἐπέθηκαν ἐπ᾽ αὐτὸ πῦρ καὶ ἐπέβαλον ἐπ᾽ αὐτὸ θυμίαμα, καὶ προσήνεγκαν ἔναντι Κυρίου πῦρ ἀλλότριον ὃ οὐ προσέταξεν κύριος αὐτοῖς.`
 
@@ -2199,7 +2199,7 @@
 
 - **Analytical (OAV):** Then Moses said to Aaron, “This [is] what YHWH spoke, saying, ‘Among those-near to me I will be-shown-holy, and before [upon the face of] all the people I will be-glorified.’” And Aaron was silent.
 - **Literary (OLV):** Then Moses said to Aaron, “This is what Yahweh has declared: ‘Among those who are near me I will be shown holy, and before all the people I will be glorified.’” And Aaron was silent.
-- **Dynamic (ODV):** Then Moses said to Aaron, “This is what Yahweh meant when he declared, ‘Among those who draw near to me I will show myself holy, and before all the people I will be honored.’” And Aaron remained silent.
+- **Dynamic (ODV):** Moses said to Aaron, “This is what Yahweh meant: ‘Among those who approach me, I will show myself holy. Before all the people, I will be honored.’” Aaron remained silent.
 - *Exegetical Note:* Fourth of 15× H3068 tokens (דִּבֶּר יְהוָה). SHOWSTOPPER OSHB OVERRIDE: Qal wayyiqtol וַיִּדֹּם (דָּמַם H1826a, ‘was silent / held his peace / stood mute’) prints the exact opposite homograph H1826b ‘wail’! (Contrast Swete LXX καὶ κατενύχθη Ἀαρών ‘and Aaron was pierced/stunned with grief.’) TWO ADDITIONAL OSHB OVERRIDES: עַל (H5921, ‘before / upon’) prints ‘forasmuch as,’ and הָעָם (עַם H5971, ‘the people’; Swete LXX πάσῃ συναγωγῇ ‘all the congregation’) prints ‘kinsman.’ Moses interprets the shattering tragedy through a solemn divine maxim (set as rhythmic prose across Leviticus, summarizing Yahweh’s Sinai holiness principle of Exod 19:22 and 29:43 rather than quoting a single verbatim prior sentence): בִּקְרֹבַי אֶקָּדֵשׁ וְעַל־פְּנֵי כָל־הָעָם אֶכָּבֵד. Notice the incisive root wordplay between בִּקְרֹבַי (‘among those near to me,’ קָרוֹב H7138, designating the consecrated priests) and Nadab and Abihu’s cultic verb קָרַב (‘brought near,’ v. 1), paired with two Niphal 1cs tolerative/reflexive yiqtols—אֶקָּדֵשׁ (locked קָדַשׁ H6942, ‘I will be shown holy / treated as holy’) and אֶכָּבֵד (כָּבַד H3513, cognate with כָּבוֹד ‘glory’ in 9:6, 23, ‘I will be glorified / honored’). Greater proximity to Yahweh’s holiness brings stricter accountability. Aaron’s stark two-word response—וַיִּדֹּם אַהֲרֹן (‘And Aaron was silent’)—captures speechless parental grief and solemn submission. Note zero verified Qumran or Masada manuscripts survive at 10:3.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μωυσῆς πρὸς Ἀαρών Τοῦτό ἐστιν ὃ εἶπεν Κύριος λέγων Ἐν τοῖς ἐγγίζουσίν μοι ἁγιασθήσομαι, καὶ ἐν πάσῃ συναγωγῇ δοξασθήσομαι· καὶ κατενύχθη Ἀαρών.`
 
@@ -2208,7 +2208,7 @@
 
 - **Analytical (OAV):** And Moses called to Mishael and to Elzaphan, [the] sons of Uzziel, [the] uncle of Aaron, and said to them, “Draw-near, carry your brothers [relatives] away from [the] front of the sanctuary [Holy-Place] to outside the camp.”
 - **Literary (OLV):** Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said to them, “Come near; carry your relatives away from the front of the sanctuary to outside the camp.”
-- **Dynamic (ODV):** Moses summoned Mishael and Elzaphan, the sons of Aaron’s uncle Uzziel, and instructed them, “Come forward and carry your cousins away from the front of the sanctuary to a place outside the camp.”
+- **Dynamic (ODV):** Moses summoned Mishael and Elzaphan, sons of Aaron’s uncle Uzziel. He told them, “Come forward and carry your cousins from the sanctuary entrance outside the camp.”
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, c. 100 BCE–50 CE) is strictly extant at 10:4–7. Moses summons Mishael (מִישָׁאֵל H4332; Swete LXX Μισαδαί via Greek Λ/Δ graphic confusion) and Elzaphan (אֶלְצָפָן H469, spelled אֱלִיצָפָן in Exod 6:22; Swete LXX Ἐλισαφάν), sons of Aaron’s paternal uncle Uzziel (עֻזִּיאֵל H5816 + דֹּד H1730 ‘paternal uncle,’ younger brother of Amram in Exod 6:18, 22; Swete LXX Ἀζιήλ, υἱοὺς τοῦ ἀδελφοῦ τοῦ πατρὸς Ἀαρών). As non-priestly Kohathite Levites, they can handle the corpses of their cousins (אֲחֵיכֶם, אָח H251 in its broad kinship sense ‘relatives / cousins’) without ritually defiling Aaron, Eleazar, and Ithamar during inaugural service (cf. 21:1–4, 11). Phrase מֵאֵת פְּנֵי־הַקֹּדֶשׁ (‘from before the sanctuary / Holy Place,’ locked קֹדֶשׁ H6944; Swete LXX ἐκ προσώπου τῶν ἁγίων) confirms that Nadab and Abihu fell in the courtyard directly before the Tabernacle entrance, whence their bodies are removed outside the camp (אֶל־מִחוּץ לַמַּחֲנֶה).
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσεν Μωυσῆς τὸν Μισαδαὶ καὶ τὸν Ἐλισαφάν, υἱοὺς Ἀζιήλ, υἱοὺς τοῦ ἀδελφοῦ τοῦ πατρὸς Ἀαρών, καὶ εἶπεν αὐτοῖς Προσέλθατε καὶ ἄρατε τοὺς ἀδελφοὺς ὑμῶν ἐκ προσώπου τῶν ἁγίων ἔξω τῆς παρεμβολῆς.`
 
@@ -2226,7 +2226,7 @@
 
 - **Analytical (OAV):** And Moses said to Aaron and to Eleazar and to Ithamar his sons, “Your heads [hair] do not let-hang-loose, and your garments you [pl.] shall not tear, so-that you [pl.] do not die and against all the congregation he become-wroth; rather, your brothers, all [the] house of Israel, shall weep-over the burning which YHWH has kindled [burned].
 - **Literary (OLV):** Then Moses said to Aaron and to Eleazar and Ithamar his sons, “Do not let the hair of your heads hang loose, and do not tear your garments, or you will die and wrath will come upon all the congregation; but let your kinsmen, the whole house of Israel, weep over the burning that Yahweh has kindled.
-- **Dynamic (ODV):** Then Moses told Aaron and his sons Eleazar and Ithamar, “Do not leave your hair unkempt or tear your clothes in mourning, or you will die and wrath will break out against the entire community. Instead, let your relatives, the whole house of Israel, mourn over the fire that Yahweh has kindled.
+- **Dynamic (ODV):** Moses told Aaron and his sons Eleazar and Ithamar, “Do not unbind your hair or tear your clothes. If you do, you will die and wrath will break out against the whole community. Instead, let your relatives, the whole house of Israel, mourn the fire Yahweh has kindled.
 - *Exegetical Note:* Fifth of 15× H3068 tokens (שָׂרַף יְהוָה). FOUR CRITICAL OSHB OVERRIDES: (1) רָאשֵׁיכֶם (רֹאשׁ H7218, ‘your heads [hair]’) prints ‘Rôsh’; (2) Qal jussive תִּפְרָעוּ (פָּרַע H6544b, ‘let [hair] hang loose / unkempt’) prints unrelated homograph H6544a ‘act as leader; lead’!; (3) עַל (H5921, ‘against / upon’) prints ‘forasmuch as’; and (4) בֵּית (בַּיִת H1004, ‘house [of Israel]’) prints ‘between’! VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, extant 10:4–7). Moses bars Aaron and his surviving sons Eleazar and Ithamar (Swete LXX adds τοὺς καταλελιμμένους ‘the remaining ones,’ harmonizing with vv. 12, 16) from the two classic outward rites of Israelite bereavement—leaving hair disheveled (פָּרַע, later codified permanently for the high priest in 21:10; NOTABLE SWETE LXX INTERPRETATION: οὐκ ἀποκιδαρώσετε ‘you shall not remove your turbans’) and tearing garments (פָּרַם H6533, cf. 13:45; 21:10)—so that public mourning by officiating priests would not imply protest against Yahweh’s justice and provoke divine wrath (יִקְצֹף, קָצַף H7107, implicit subject Yahweh; Swete LXX ἔσται θυμός ‘there will be wrath’) upon locked כָּל־הָעֵדָה (‘all the congregation / community’). Instead, lay Israel (‘all the house of Israel’) is granted full liberty to grieve the burning (הַשְּׂרֵפָה אֲשֶׁר שָׂרַף יְהוָה, cognate noun H8316 + verb H8313; Swete LXX shifts to passive ὃν ἐνεπυρίσθησαν ὑπὸ Κυρίου ‘by which they were burned by the Lord’). Moses’s speech continues directly into v. 7.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μωσῆς πρὸς Ἀαρὼν καὶ Ἐλεαζὰρ καὶ Ἰθαμὰρ τοὺς υἱοὺς αὐτοῦ τοὺς καταλελιμμένους Τὴν κεφαλὴν ὑμῶν οὐκ ἀποκιδαρώσετε καὶ τὰ ἱμάτια ὑμῶν οὐ διαρρήξετε, ἵνα μὴ ἀποθάνητε καὶ ἐπὶ πᾶσαν τὴν συναγωγὴν ἔσται θυμός· οἱ ἀδελφοὶ ὑμῶν πᾶς ὁ οἶκος Ἰσραὴλ κλαύσονται τὸν ἐνπυρισμὸν ὃν ἐνεπυρίσθησαν ὑπὸ Κυρίου.`
 
@@ -2284,7 +2284,7 @@
 
 - **Analytical (OAV):** Then Moses spoke to Aaron and to Eleazar and to Ithamar, his sons who remained, “Take the grain-offering that remains from [the] food-offerings of YHWH and eat it [as] unleavened-bread beside the altar, for a holiness of holinesses [most holy] it [is].
 - **Literary (OLV):** Then Moses spoke to Aaron and to Eleazar and Ithamar, his surviving sons: “Take the grain offering that remains from Yahweh’s food offerings and eat it unleavened beside the altar, for it is most holy.
-- **Dynamic (ODV):** Then Moses spoke to Aaron and to his surviving sons, Eleazar and Ithamar: “Take the grain offering that remains from the food offerings presented to Yahweh and eat it without yeast beside the altar, because it is most holy.
+- **Dynamic (ODV):** Moses spoke to Aaron and his surviving sons, Eleazar and Ithamar: “Take the remaining grain offering from Yahweh’s food offerings. Eat it unleavened beside the altar, because it is most holy.
 - *Exegetical Note:* WLC opens the third and final Masoretic paragraph break of Leviticus 10, initiating Pericope 3 (vv. 12–15) to complete the disrupted eighth-day sacrificial meals begun in ch. 9. Ninth of 15× H3068 tokens (מֵאִשֵּׁי יְהוָה). OSHB OVERRIDE: Locked Charter term מֵאִשֵּׁי (אִשֶּׁה H801, ‘from the food offerings’) prints ‘an offering made by fire’—significantly encompassing the unburned priestly grain portion! FIRST OF 3 PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN CH. 10 (token 24, consonantal הוא pointed הִוא, 3fs agreeing with feminine הַמִּנְחָה; alongside vv. 13#9 and 17#11). VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Notice the poignant Hebrew echo on Niphal participle יָתַר (H3498, ‘remain / be left over’): Aaron’s surviving sons (בָּנָיו הַנּוֹתָרִים) must consume the remaining grain offering (הַמִּנְחָה הַנּוֹתֶרֶת, leftover from 9:17) as unleavened cakes (מַצּוֹת, locked H4682) beside the altar (אֵצֶל הַמִּזְבֵּחַ, אֵצֶל H681) in accordance with 6:9–10 (Eng 6:16–17) because it is superlatively sacred (קֹדֶשׁ קָדָשִׁים, ‘most holy’). Moses’s instruction runs across vv. 12–15.
 - *Septuagint (Swete LXX):* `Καὶ εἶπεν Μωυσῆς πρὸς Ἀαρὼν καὶ πρὸς Ἐλεαζὰρ καὶ Ἰθαμὰρ τοὺς υἱοὺς Ἀαρὼν τοὺς καταλειφθέντας Λάβετε τὴν θυσίαν τὴν καταλειφθεῖσαν ἀπὸ τῶν καρπωμάτων Κυρίου, καὶ φάγεσθε ἄζυμα παρὰ τὸ θυσιαστήριον· ἅγια ἁγίων ἐστίν.`
 
@@ -2293,7 +2293,7 @@
 
 - **Analytical (OAV):** And you [pl.] shall eat it in a holy place, for your allotted-due [statute] and [the] allotted-due of your sons it [is] from [the] food-offerings of YHWH; for thus I have been commanded.
 - **Literary (OLV):** You shall eat it in a holy place, because it is your due and your sons’ due from Yahweh’s food offerings; for that is what I have been commanded.
-- **Dynamic (ODV):** You must eat it in a holy place, because it is the share allotted to you and your sons from the food offerings of Yahweh; this is what I have been commanded.
+- **Dynamic (ODV):** Eat it in a holy place. It is the share allotted to you and your sons from Yahweh’s food offerings. That is what I was commanded.
 - *Exegetical Note:* Tenth of 15× H3068 tokens (מֵאִשֵּׁי יְהוָה). TWO OSHB OVERRIDES: Locked Charter term מֵאִשֵּׁי (אִשֶּׁה H801, ‘from the food offerings’) prints ‘an offering made by fire,’ and adverb כֵן (H3651, ‘so / thus’) prints ‘forasmuch as.’ SECOND OF 3 PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN CH. 10 (token 9). VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Reinforces the spatial sanctity rule of 6:9, 19: most-holy portions must be eaten strictly בְּמָקוֹם קָדֹשׁ (‘in a holy place,’ i.e., the Tabernacle courtyard) by the male priests alone as their prescribed portion (חָקְךָ וְחָק־בָּנֶיךָ, חֹק H2706 ‘allotted due / share’; Swete LXX expands to νόμιμον αἰώνιον ‘a perpetual ordinance’), grounded in Moses’s passive divine commission (Pual qatal צֻוֵּיתִי ‘I have been commanded,’ צָוָה H6680).
 - *Septuagint (Swete LXX):* `καὶ φάγεσθε αὐτὴν ἐν τόπῳ ἁγίῳ· νόμιμον αἰώνιον γάρ σοί ἐστιν καὶ νόμιμον τοῖς υἱοῖς σου τοῦτο ἀπὸ τῶν καρπωμάτων Κυρίου· οὕτω γὰρ ἐντέταλταί μοι.`
 
@@ -2302,7 +2302,7 @@
 
 - **Analytical (OAV):** But [the] breast of the wave-offering [elevation-offering] and [the] thigh of the contribution [lifted-portion] you [pl.] may eat in a clean place—you and your sons and your daughters with you—for [as] your allotted-due and [the] allotted-due of your sons they have been given from [the] sacrifices of [the] peace-offerings of [the] sons of Israel.
 - **Literary (OLV):** But the breast of the wave offering and the thigh of the contribution you may eat in any clean place, you and your sons and your daughters with you, for they have been given as your due and your sons’ due from the sacrifices of the peace offerings of the people of Israel.
-- **Dynamic (ODV):** However, you and your sons and daughters may eat the breast of the special offering and the thigh of the sacred offering in any ceremonially clean place, because they have been given to you and your sons as your share from the fellowship sacrifices of the Israelites.
+- **Dynamic (ODV):** You, your sons, and your daughters may eat the special offering’s breast and the sacred offering’s thigh in any clean place. They are given as the share for you and your sons from the fellowship sacrifices of the Israelites.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL CORRECTION (2 OF 2 Sp2fs PAUSAL MIS-TAGS IN LEV 1–15): Token 13 אִתָּךְ (אֵת H854, ‘with you’) is mis-tagged HR/Sp2fs (feminine singular!) in OSHB, whereas it is a standard pausal 2ms suffix addressed strictly to Aaron—matching 2ms אַתָּה, בָנֶיךָ, בְנֹתֶיךָ, and חָקְךָ throughout the sentence (cf. v. 9#7 and non-pausal 2ms אִתְּךָ in v. 15)! VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Contrasts the lesser-holy peace-offering dues (harmonized verbatim with 7:34: חֲזֵה הַתְּנוּפָה locked H8573 ‘breast of the wave/special offering’ and שׁוֹק הַתְּרוּמָה locked H8641 ‘thigh of the contribution/sacred offering,’ from the people’s sacrifices of 9:18–21) with the most-holy grain offering of v. 13: these meats may be eaten anywhere בְּמָקוֹם טָהוֹר (‘in a clean place,’ locked טָהוֹר H2889) by Aaron’s entire household—explicitly including his daughters (וּבְנֹתֶיךָ, בַּת H1323; cf. Num 18:11). MAJOR SWETE LXX DIVERGENCE: Swete LXX assimilates MT ‘in a clean place’ to v. 13’s ἐν τόπῳ ἁγίῳ (‘in a holy place’!) and replaces ‘your daughters’ with καὶ ὁ οἶκός σου (‘and your house’).
 - *Septuagint (Swete LXX):* `καὶ τὸ στηθύνιον τοῦ ⸂⸆⸃ ἀφορίσματος καὶ τὸν βραχίονα τοῦ ἀφαιρέματος φάγεσθε ἐν τόπῳ ἁγίῳ, σὺ καὶ οἱ υἱοί σου καὶ ὁ οἶκός σου μετὰ σοῦ· νόμιμον γὰρ σοὶ καὶ νόμιμον τοῖς υἱοῖς σου ἐδόθη ἀπὸ τῶν θυσιῶν τοῦ σωτηρίου τῶν υἱῶν Ἰσραήλ.`
 
@@ -2311,7 +2311,7 @@
 
 - **Analytical (OAV):** [The] thigh of the contribution and [the] breast of the wave-offering, together-with [upon] [the] food-offerings of the fat-portions, they shall bring to wave [elevate] [as] a wave-offering before [the face of] YHWH; and it shall belong to you and to your sons with you as a statute [due] of perpetuity [forever], just-as YHWH has commanded.”
 - **Literary (OLV):** The thigh of the contribution and the breast of the wave offering they shall bring along with the food offerings of the fat portions, to wave as a wave offering before Yahweh; and it shall belong to you and to your sons with you as a perpetual due, just as Yahweh has commanded.”
-- **Dynamic (ODV):** The Israelites must bring the thigh of the sacred offering and the breast of the special offering together with the fat portions of the food offerings, to wave them as a special offering before Yahweh. They will belong to you and your sons as a lasting share, just as Yahweh has commanded.”
+- **Dynamic (ODV):** They must bring the sacred offering’s thigh and the special offering’s breast with the fat of the food offerings, to wave as a special offering before Yahweh. These belong to you and your sons as a lasting share, as Yahweh commanded.”
 - *Exegetical Note:* DOUBLE H3068 VERSE (eleventh and twelfth of 15× H3068 tokens: לִפְנֵי יְהוָה ... צִוָּה יְהוָה). THREE OSHB OVERRIDES: Associative עַל (H5921, ‘along with / upon’) prints ‘forasmuch as’; locked Charter term אִשֵּׁי (אִשֶּׁה H801, ‘food offerings’) prints ‘an offering made by fire’; and Hiphil infinitive לְהָנִיף (נוּף H5130, ‘to wave / elevate’) prints ‘besprinkle.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Notice non-pausal 2ms אִתְּךָ (token 16), confirming beyond doubt that pausal אִתָּךְ in vv. 9 and 14 is likewise 2ms! Summarizes the permanent presentation rule of 7:30–34 (reversing the pair order to שׁוֹק הַתְּרוּמָה וַחֲזֵה הַתְּנוּפָה) and seals Pericope 3 with לְחָק־עוֹלָם (‘as a perpetual due / lasting share’; Swete LXX adds καὶ ταῖς θυγατράσιν σου ‘and to your daughters’ and τῷ Μωυσῇ ‘to Moses’ at the end).
 - *Septuagint (Swete LXX):* `τὸν βραχίονα τοῦ ἀφαιρέματος καὶ τὸ στηθύνιον τοῦ ἀφορίσματος ἐπὶ τῶν καρπωμάτων τῶν στεάτων προσοίσουσιν, ἀφόρισμα ἀφορίσαι ἔναντι Κυρίου· καὶ ἔσται σοὶ καὶ τοῖς υἱοῖς σου καὶ ταῖς θυγατράσιν σου μετὰ σοῦ νόμιμον αἰώνιον, ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ.`
 
@@ -2322,7 +2322,7 @@
 
 - **Analytical (OAV):** Then [concerning] [the] male-goat of the sin-offering, inquiring Moses inquired diligently, and look, it had been burned-up! And he was angry with Eleazar and with Ithamar, [the] sons of Aaron who remained, saying,
 - **Literary (OLV):** Now Moses diligently inquired about the male goat of the sin offering, and discovered that it had already been burned up. And he was angry with Eleazar and Ithamar, the surviving sons of Aaron, and asked,
-- **Dynamic (ODV):** When Moses made a thorough inquiry about the male goat of the purification offering, he discovered that it had already been burned up. He became angry with Aaron’s surviving sons, Eleazar and Ithamar, and demanded,
+- **Dynamic (ODV):** When Moses inquired carefully about the purification offering’s goat, he found it had already been burned up. He grew angry with Aaron’s surviving sons, Eleazar and Ithamar, and demanded,
 - *Exegetical Note:* MASORETIC TORAH WORD-COUNT MIDPOINT: Emphatic Qal infinitive absolute plus finite qatal דָּרֹשׁ דָּרַשׁ (דָּרַשׁ H1875, ‘inquiring he inquired diligently’; Swete LXX cognate ζητῶν ἐξεζήτησεν) is celebrated in Masoretic marginalia and rabbinic tradition (b. Qiddushin 30a) as the exact midpoint of the entire Torah by word count—דָּרֹשׁ closing the first half and דָּרַשׁ opening the second! THREE OSHB OVERRIDES: שְׂעִיר (H8163, ‘male goat,’ referring back to the people’s purification goat of 9:3, 15) prints ‘satyr; demon,’ and both occurrences of עַל (H5921, ‘with / against’) print ‘forasmuch as.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Launches Pericope 4 (vv. 16–20) with sudden shock (וְהִנֵּה שֹׂרָף, Pual qatal of waste-incineration verb שָׂרַף H8313, avoiding archaic ‘behold’ in OLV/ODV): Moses erupts in anger (וַיִּקְצֹף, קָצַף H7107—the exact verb he used for divine wrath in v. 6!)—yet tactfully directs his rebuke at the surviving sons Eleazar and Ithamar rather than confronting his bereaved elder brother Aaron directly.
 - *Septuagint (Swete LXX):* `Καὶ τὸν χίμαρον τὸν περὶ τῆς ἁμαρτίας ζητῶν ἐξεζήτησεν Μωσῆς, καὶ ὅδε ἐνπεπύριστο· καὶ ἐθυμώθη Μωσῆς ἐπὶ Ἐλεαζὰρ καὶ Ἰθαμὰρ τοὺς υἱοὺς Ἀαρὼν τοὺς καταλελιμμένους λέγων`
 
@@ -2331,7 +2331,7 @@
 
 - **Analytical (OAV):** “Why did you [pl.] not eat the sin-offering in [the] place of the sanctuary [Holy-Place]? For a holiness of holinesses [most holy] it [is], and it he gave to you [pl.] to bear [the] iniquity [guilt] of the congregation, to make-atonement for them before [the face of] YHWH.
 - **Literary (OLV):** “Why did you not eat the sin offering in the precinct of the sanctuary? For it is most holy, and he has given it to you to bear the iniquity of the congregation, to make atonement for them before Yahweh.
-- **Dynamic (ODV):** “Why did you not eat the purification offering in the sanctuary area? It is most holy, and it was given to you to bear the guilt of the community and make atonement for them before Yahweh.
+- **Dynamic (ODV):** “Why didn’t you eat the purification offering in the sanctuary area? It is most holy, given to you to bear the community’s guilt and make atonement for them before Yahweh.
 - *Exegetical Note:* Thirteenth of 15× H3068 tokens (לִפְנֵי יְהוָה). OSHB OVERRIDE: עֲלֵיהֶם (עַל H5921, ‘for / on behalf of them’) prints ‘forasmuch as.’ THIRD AND FINAL PENTATEUCHAL QERE PERPETUUM הִוא TOKEN IN CH. 10 (token 11, consonantal הוא pointed הִוא, 3fs agreeing with feminine הַחַטָּאת). VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Articulating one of Leviticus’s deepest theological explanations of priestly sacrifice, Moses declares that Yahweh (implicit subject of Qal qatal נָתַן ‘he gave’) assigned the people’s purification offering (locked חַטָּאת H2403) to the priests NOT merely as food payment, but לָשֵׂאת אֶת־עֲוֺן הָעֵדָה לְכַפֵּר עֲלֵיהֶם (‘to bear the iniquity/guilt of the congregation, to make atonement for them,’ נָשָׂא H5375 + עָוֺן H5771 + locked עֵדָה H5712 + locked כָּפַר H3722; Swete LXX adds φαγεῖν ‘to eat’ and interprets לָשֵׂאת as ἀφέλητε ‘to take away’): consuming the flesh inside the holy precinct completes the priest’s mediatorial absorption and removal of the community’s guilt! Moses’s rebuke continues into v. 18.
 - *Septuagint (Swete LXX):* `Διὰ τί οὐκ ἐφάγετε τὸ περὶ τῆς ἁμαρτίας ἐν τόπῳ ἁγίῳ; ὅτι γὰρ ἅγια ἁγίων ἐστίν, τοῦτο ἔδωκεν ὑμῖν φαγεῖν, ἵνα ἀφέλητε τὴν ἁμαρτίαν τῆς συναγωγῆς καὶ ἐξιλάσησθε περὶ αὐτῶν ἔναντι Κυρίου.`
 
@@ -2340,7 +2340,7 @@
 
 - **Analytical (OAV):** Look! Its blood was not brought into the Holy-Place within; eating you [pl.] should have eaten it in the sanctuary, just-as I commanded.”
 - **Literary (OLV):** See, its blood was not brought inside the Holy Place; you should certainly have eaten it in the sanctuary, just as I commanded.”
-- **Dynamic (ODV):** Since its blood was not brought inside the Holy Place, you certainly should have eaten the meat in the sanctuary area, just as I commanded.”
+- **Dynamic (ODV):** Since its blood wasn’t brought inside the Holy Place, you certainly should have eaten it in the sanctuary area, just as I commanded.”
 - *Exegetical Note:* VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Directly cites the ritual boundary law codified in Lev 6:23 (Eng 6:30): because the blood of the people’s goat had NOT been carried inside the inner Tent compartment (אֶל־הַקֹּדֶשׁ פְּנִימָה, H6944 + adverb פְּנִימָה H6441 ‘within / inside’; note passive Hophal qatal הוּבָא retains direct-object marker אֶת־דָּמָהּ, a classic Biblical Hebrew passive idiom), its carcass fell under the eaten-offering rule of 6:19 rather than outside-camp incineration! Demonstrative particle הֵן (H2005, avoiding archaic ‘behold’ in OLV/ODV) introduces the premise, followed by emphatic Qal infinitive absolute plus yiqtol אָכוֹל תֹּאכְלוּ (‘eating you should have eaten / you should certainly have eaten’). NOTABLE SWETE LXX VARIANTS: Swete LXX attaches פְּנִימָה (κατὰ πρόσωπον ἔσω) to the second clause and expands כַּאֲשֶׁר צִוֵּיתִי (‘just as I commanded’) to ὃν τρόπον μοι συνέταξεν Κύριος (‘just as the Lord commanded me’).
 - *Septuagint (Swete LXX):* `οὐ γὰρ εἰσήχθη τοῦ αἵματος αὐτοῦ εἰς τὸ ἅγιον· κατὰ πρόσωπον ἔσω φάγεσθε αὐτὸ ἐν τόπῳ ἁγίῳ, ὃν τρόπον μοι συνέταξεν Κύριος.`
 
@@ -2349,7 +2349,7 @@
 
 - **Analytical (OAV):** Then Aaron spoke to Moses, “Look! Today they brought-near their sin-offering and their burnt-offering before [the face of] YHWH, yet things-such-as-these happened-to [encountered] me; and [if] I had eaten a sin-offering today, would it have been good [pleasing] in [the] eyes of YHWH?”
 - **Literary (OLV):** Then Aaron spoke to Moses, “Look, today they have offered their sin offering and their burnt offering before Yahweh, and yet things such as these have happened to me! If I had eaten the sin offering today, would it have been pleasing in the sight of Yahweh?”
-- **Dynamic (ODV):** Aaron answered Moses, “Look, today they presented their purification offering and their burnt offering before Yahweh, and yet such terrible things have happened to me! If I had eaten the purification offering today, would that have been pleasing in Yahweh’s sight?”
+- **Dynamic (ODV):** Aaron answered Moses, “Look, today they presented their purification offering and burnt offering before Yahweh, yet such terrible things have happened to me! If I had eaten the purification offering today, would Yahweh have been pleased?”
 - *Exegetical Note:* DOUBLE H3068 VERSE (fourteenth and fifteenth of 15× H3068 tokens: לִפְנֵי יְהוָה ... בְּעֵינֵי יְהוָה). OSHB OVERRIDE: בְּעֵינֵי (עַיִן H5869, ‘in the eyes / sight of’) prints ‘spring; partridge-spring.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Breaking his heartbreaking silence of v. 3, Aaron steps forward to defend his surviving sons and take personal responsibility. Demonstrative הֵן (H2005; Swete LXX conditional Εἰ ‘if,’ plus λέγων ‘saying’) points to the bitter irony of Day 8: Israel (or Aaron’s sons) faithfully brought their purification offering and burnt offering before Yahweh, yet catastrophic bereavement struck Aaron himself (וַתִּקְרֶאנָה אֹתִי כָּאֵלֶּה, Qal 3fp wayyiqtol of קָרָא II H7122 ‘encounter / happen to,’ avoiding archaic ‘befall / befallen’ in OLV/ODV). Aaron’s poignant rhetorical question—conditional weqatal וְאָכַלְתִּי חַטָּאת הַיּוֹם followed by interrogative הַיִּיטַב בְּעֵינֵי יְהוָה (יָטַב H3190, ‘would it be good/pleasing in Yahweh’s sight?’)—appeals to the deeper spirit of holiness: eating a most-holy sacrifice on the very day of his sons’ judgment, in acute paternal grief (a mourner’s state, cf. Deut 26:14) and amid a sanctuary crisis whose full taint remained uncertain, would have dishonored rather than pleased Yahweh.
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν Ἀαρὼν πρὸς Μωυσῆν λέγων Εἰ σήμερον προσαγιόχασιν τὰ περὶ τῆς ἁμαρτίας αὐτῶν καὶ τὰ ὁλοκαυτώματα αὐτῶν ἔναντι Κυρίου, καὶ συμβέβηκέν μοι ταῦτα, καὶ φάγομαι τὰ περὶ τῆς ἁμαρτίας σήμερον, μὴ ἀρεστὸν ἔσται Κυρίῳ;`
 
@@ -2389,7 +2389,7 @@
 
 - **Analytical (OAV):** Every [animal] parting a hoof and cleaving a cleft of hooves, bringing-up [chewing] cud among the beasts—it you may eat.
 - **Literary (OLV):** Whatever parts the hoof and has a cloven hoof, and chews the cud among the animals, you may eat.
-- **Dynamic (ODV):** You may eat any land animal that has completely split hooves and chews the cud.
+- **Dynamic (ODV):** You may eat any land animal that has fully split hooves and chews the cud.
 - *Exegetical Note:* Establishes the dual cumulative taxonomic standard for edible land quadrupeds using three feminine singular participles agreeing with collective בְּהֵמָה (resumed by 3fs object אֹתָהּ ‘it’): (1) Hiphil מַפְרֶסֶת פַּרְסָה (פָּרַס H6536 + פַּרְסָה H6541, ‘parting a hoof’) intensified by Qal cognate-accusative וְשֹׁסַעַת שֶׁסַע פְּרָסֹת (שָׁסַע H8156 + שֶׁסַע H8157, ‘and cleaving a cleft of hooves’—denoting a fully split, ground-contacting cloven hoof; Swete LXX adds δύο χηλῶν ‘of two hooves’); and (2) Hiphil construct מַעֲלַת גֵּרָה (עָלָה H5927 + גֵּרָה H1625, lit. ‘bringing up cud,’ i.e., ruminating). Both traits must coincide, covering cattle, sheep, goats, deer, gazelles, and antelopes (enumerated in Deut 14:4–5). Mas1b is extant here.
 - *Septuagint (Swete LXX):* `πᾶν κτῆνος διχηλοῦν ὁπλὴν καὶ ὀνυχιστῆρας ὀνυχίζον δύο χηλῶν καὶ ἀνάγον μηρυκισμόν, ἐν τοῖς κτήνεσιν, ταῦτα φάγεσθε.`
 
@@ -2398,7 +2398,7 @@
 
 - **Analytical (OAV):** However, this you shall not eat from those bringing-up the cud or from those parting the hoof: the camel, because bringing-up cud it [is], yet a hoof it [is] not parting—unclean [ritually-impure] it [is] to you;
 - **Literary (OLV):** Yet among those that chew the cud or part the hoof, you shall not eat these: the camel, because it chews the cud but does not part the hoof, is unclean to you;
-- **Dynamic (ODV):** However, you must not eat any animal that only chews the cud or only has split hooves. The camel, though it chews the cud, does not have a divided hoof; it is ceremonially unclean for you.
+- **Dynamic (ODV):** However, you must not eat any animal that only chews the cud or only has split hooves. The camel chews the cud, yet its hoof is not divided. It is ceremonially unclean for you.
 - *Exegetical Note:* Restrictive adverb אַךְ (H389, ‘however / yet’—overriding OSHB gloss ‘surely’) introduces four boundary-case quadrupeds that exhibit only one of the two criteria (vv. 4–7). The camel (הַגָּמָל H1581; Swete LXX τὸν κάμηλον) truly ruminates (מַעֲלֵה גֵרָה), yet its broad leathery footpad joins its two toes underneath rather than forming a true cloven hoof (פַּרְסָה אֵינֶנּוּ מַפְרִיס). First occurrence in ch. 11 of locked adjective טָמֵא (H2931, ‘unclean [ritually-impure]’ / ‘ceremonially unclean’; Swete LXX ἀκάθαρτον), designating ritual unsuitability for table and sanctuary rather than physical dirtiness or moral sin. Swete LXX expands the opening heading with καὶ ὀνυχιζόντων ὀνυχιστῆρας (‘and dividing hoof-clefts’). Mas1b is extant here.
 - *Septuagint (Swete LXX):* `πλὴν ἀπὸ τούτων οὐ φάγεσθε, ἀπὸ τῶν ἀναγόντων μηρυκισμὸν καὶ ἀπὸ τῶν διχηλούντων τὰς ὁπλὰς καὶ ὀνυχιζόντων ὀνυχιστῆρας· τὸν κάμηλον, ὅτι ἀνάγει μηρυκισμὸν τοῦτο ὁπλὴν δὲ οὐ διχηλεῖ, ἀκάθαρτον τοῦτο ὑμῖν·`
 
@@ -2407,7 +2407,7 @@
 
 - **Analytical (OAV):** and the rock-hyrax [rock-badger], because bringing-up cud it [is], yet a hoof it does not part—unclean it [is] to you;
 - **Literary (OLV):** and the rock hyrax, because it chews the cud but does not part the hoof, is unclean to you;
-- **Dynamic (ODV):** The rock hyrax, though it chews the cud, does not have a divided hoof; it is unclean for you.
+- **Dynamic (ODV):** The rock hyrax chews the cud, yet its hoof is not divided. It is unclean for you.
 - *Exegetical Note:* Hebrew הַשָּׁפָן (H8227, cf. Deut 14:7; Ps 104:18; Prov 30:26) denotes the Syrian rock hyrax (Procavia capensis, a small cliff-dwelling herbivore—rendered ‘rock hyrax’ rather than archaic ‘coney,’ which misleads modern readers toward rabbits). ZOOLOGICAL PHENOMENOLOGY: Although the rock hyrax lacks a four-chambered ruminant stomach in modern Linnaean anatomy, observers in the ancient Near East noted its continuous sideways jaw-chewing motion while resting and classified it phenomenologically under מַעֲלֵה גֵרָה (‘chewing the cud’). SWETE LXX SWAP: Swete LXX renders שָׁפָן here as τὸν δασύποδα (‘the hare’) and renders אַרְנֶבֶת in v. 6 as τὸν χοιρογρύλλιον (‘the rock hyrax’), transposing the two Greek animal names. Mas1b is extant here.
 - *Septuagint (Swete LXX):* `καὶ τὸν δασύποδα, ὅτι ἀνάγει μηρυκισμὸν τοῦτο καὶ ὁπλὴν οὐ διχηλεῖ, ἀκάθαρτον τοῦτο ὑμῖν·`
 
@@ -2416,7 +2416,7 @@
 
 - **Analytical (OAV):** and the hare, because bringing-up cud it [f.] [is], yet a hoof it [f.] has not parted—unclean [f.] it [f.] [is] to you;
 - **Literary (OLV):** and the hare, because it chews the cud but does not part the hoof, is unclean to you;
-- **Dynamic (ODV):** The hare, though it chews the cud, does not have a divided hoof; it is unclean for you.
+- **Dynamic (ODV):** The hare chews the cud, yet its hoof is not divided. It is unclean for you.
 - *Exegetical Note:* Grammatically feminine noun הָאַרְנֶבֶת (H768, ‘the hare,’ Lepus capensis) governs feminine participle מַעֲלַת, feminine Qatal הִפְרִיסָה, feminine adjective טְמֵאָה, and two instances of the Pentateuchal Qere Perpetuum pronoun הִוא (tokens #6 and #11: written consonantal הוא, pointed הִוא for 3fs). ZOOLOGICAL PHENOMENOLOGY: Like the rock hyrax (v. 5), the hare is not a four-chambered ruminant in modern taxonomy, yet it exhibits continuous mouth-chewing movements and practices refection (cecotrophy—re-ingesting soft nutrient pellets), matching the ancient observational category ‘chews the cud.’ SWETE LXX SWAP: Swete LXX reads τὸν χοιρογρύλλιον (‘the hyrax’) here, having swapped hare and hyrax across vv. 5–6. Mas1b is extant here.
 - *Septuagint (Swete LXX):* `καὶ τὸν χοιρογρύλλιον, ὅτι ἀνάγει μηρυκισμὸν τοῦτο καὶ ὁπλὴν οὐ διχηλεῖ, ἀκάθαρτον τοῦτο ὑμῖν.`
 
@@ -2425,7 +2425,7 @@
 
 - **Analytical (OAV):** and the pig [swine], because parting a hoof it [is] and cleaving a cleft of a hoof, yet it does not chew cud—unclean it [is] to you.
 - **Literary (OLV):** and the pig, because it parts the hoof and has a cloven hoof, yet does not chew the cud, is unclean to you.
-- **Dynamic (ODV):** And the pig, though it has a completely split hoof, does not chew the cud; it is unclean for you.
+- **Dynamic (ODV):** The pig has a fully split hoof, yet it does not chew the cud. It is unclean for you.
 - *Exegetical Note:* Hebrew הַחֲזִיר (H2386, ‘pig / swine’; Swete LXX τὸν ὗν) represents the reverse boundary case: it possesses fully divided cloven hooves (מַפְרִיס פַּרְסָה ... וְשֹׁסַע שֶׁסַע פַּרְסָה) but does not chew the cud. Notably, MT uses the rare Niphal yiqtol יִגָּר (גָּרַר H1641, ‘chew / ruminate cud’—occurring ONLY here in the OT in this ruminative sense, forming a cognate wordplay with גֵּרָה ‘cud’; contrast usual מַעֲלֶה גֵרָה in vv. 3–6 and Deut 14:8; Swete LXX levels to οὐκ ἀνάγει μηρυκισμόν). Mas1b is extant here.
 - *Septuagint (Swete LXX):* `καὶ τὸν ὗν, ὅτι διχηλεῖ ὁπλὴν τοῦτο καὶ ὀνυχίζει ὄνυχας ὁπλῆς, καὶ τοῦτο οὐκ ἀνάγει μηρυκισμόν, ἀκάθαρτον τοῦτο ὑμῖν.`
 
@@ -2434,7 +2434,7 @@
 
 - **Analytical (OAV):** From their flesh you shall not eat, and their carcass you shall not touch; unclean they [are] to you.
 - **Literary (OLV):** You shall not eat any of their flesh, and you shall not touch their carcasses; they are unclean to you.
-- **Dynamic (ODV):** You must not eat their meat or touch their carcasses; they are unclean for you.
+- **Dynamic (ODV):** You must not eat their meat or touch their carcasses. They are unclean for you.
 - *Exegetical Note:* Closes Pericope 1 with a twofold prohibition covering both dietary consumption of flesh (מִבְּשָׂרָם, partitive מִן + בָּשָׂר H1320) and physical contact with a carcass (בְּנִבְלָתָם, נְבֵלָה H5038; Swete LXX τῶν θνησιμαίων αὐτῶν). Crucially, touching a living unclean work animal (such as a camel or donkey) confers no ritual impurity; only touching a dead carcass (נְבֵלָה) defiles (expanded further in vv. 24–28). Mas1b is extant here.
 - *Septuagint (Swete LXX):* `ἀπὸ τῶν κρεῶν αὐτῶν οὐ φάγεσθε, καὶ τῶν θνησιμαίων αὐτῶν οὐχ ἅψεσθε· ἀκάθαρτα ταῦτα ὑμῖν.`
 
@@ -2454,7 +2454,7 @@
 
 - **Analytical (OAV):** But everything that does not have [there is not to it] fin and scale in the seas and in the streams, of all [the] swarming-things of the waters and of every living creature [soul] that [is] in the waters—a detestable-thing [abhorrence] they [are] to you.
 - **Literary (OLV):** But anything in the seas or in the streams that does not have fins and scales, of all the swarming creatures in the waters and of all the living creatures that are in the waters, is detestable to you.
-- **Dynamic (ODV):** But anything in the seas or streams that does not have fins and scales—whether among the swarming things or any other living creature in the water—is to be detestable to you.
+- **Dynamic (ODV):** But anything in the seas or streams without fins and scales, whether swarming creatures or other living things in the water, is detestable to you.
 - *Exegetical Note:* OSHB OVERRIDE: הַחַיָּה (חַי H2416, ‘living’) prints erroneous homograph gloss ‘kinsfolk.’ LEXICAL DISTINCTION — שֶׁקֶץ (H8263) VS. טָמֵא (H2931) AND תּוֹעֵבָה (H8441): Introduces the dietary-taboo noun שֶׁקֶץ (‘detestable thing / abhorrence’—all 9 Torah occurrences stand exclusively in 7:21 and ch. 11 [8×]), applied specifically to forbidden aquatic, flying, and swarming creatures, whereas טָמֵא (‘unclean’) governs land quadrupeds and carcass contagion, and תּוֹעֵבָה (H8441, 0× in LEV 1–15) is reserved in Leviticus for moral and sexual abominations (chs. 18, 20)—though Swete LXX collapses both שֶׁקֶץ and תּוֹעֵבָה into βδέλυγμα (and omits לָכֶם ‘to you’ here). Both שֶׁרֶץ הַמַּיִם (‘swarming things of the waters,’ H8318) and נֶפֶשׁ הַחַיָּה (‘living creature,’ H5315 + H2416) directly echo Gen 1:20–21, excluding shellfish, crustaceans, eels, catfish, and marine mammals. VERIFIED QUMRAN WITNESS: 1Q3 (1QpaleoLev-Num, Paleo-Hebrew, DJD I) is strictly extant ONLY at 11:10–11 within LEV 1–15; Mas1b is also extant here.
 - *Septuagint (Swete LXX):* `καὶ πάντα ὅσα οὐκ ἔστιν αὐτοῖς πτερύγια οὐδὲ λεπίδες ἐν τῷ ὕδατι ἢ ἐν ταῖς θαλάσσαις καὶ ἐν τοῖς χειμάρροις, ἀπὸ πάντων ὧν ἐρεύγεται τὰ ὕδατα καὶ ἀπὸ πάσης ψυχῆς ζώσης τῆς ἐν τῷ ὕδατι, βδέλυγμά ἐστιν.`
 
@@ -2605,7 +2605,7 @@
 
 - **Analytical (OAV):** As for every beast that [it, f.] [is] parting a hoof, yet a cleft it [f.] is not cleaving, and cud it [f.] is not bringing up—unclean they [are] to you; everyone touching them shall be unclean.
 - **Literary (OLV):** Every animal that parts the hoof yet does not have a cloven hoof, or does not chew the cud, is unclean to you; everyone who touches them shall be unclean.
-- **Dynamic (ODV):** Every animal that has a split hoof that is not completely divided, or that does not chew the cud, is unclean for you; anyone who touches their carcasses will be unclean.
+- **Dynamic (ODV):** Every animal with a split hoof not fully divided, or that does not chew the cud, is unclean for you. Anyone who touches their carcasses will be unclean.
 - *Exegetical Note:* Third Pentateuchal Qere Perpetuum הִוא (token #4, written consonantal הוא, pointed הִוא 3fs) in Leviticus 11, agreeing with feminine בְּהֵמָה. OSHB TAG ANOMALY: OSHB transposes the Strong’s/lemma tags of tokens #7 and #9, tagging noun וְשֶׁסַע (‘cleft’) under verb H8156 and participle שֹׁסַעַת (‘cleaving’) under noun H8157. Encompasses single-hoofed beasts (horses, donkeys, mules) as well as camels and pigs (since Hebrew conjunctive וְ between parallel negative clauses carries inclusive ‘or’ force). Notice MT’s concise כָּל־הַנֹּגֵעַ בָּהֶם יִטְמָא (‘everyone touching them shall be unclean’—implicitly referring to their carcasses from vv. 24–25, clarified in ODV), which Swete LXX explicitly expands to πᾶς ὁ ἁπτόμενος τῶν θνησιμαίων αὐτῶν ἀκάθαρτος ἔσται ἕως ἑσπέρας (‘whoever touches their carcasses shall be unclean until evening’); Swete LXX also omits the negative before ὀνυχίζει. Both Mas1b and 2Q5 are extant here.
 - *Septuagint (Swete LXX):* `καὶ ἐν πᾶσιν τοῖς κτήνεσιν ὅ ἐστιν διχηλοῦν ὁπλὴν καὶ ὀνυχιστῆρας ὀνυχίζει καὶ μηρυκισμὸν οὐ μαρυκᾶται, ἀκάθαρτα ἔσονται ὑμῖν· πᾶς ὁ ἁπτόμενος τῶν θνησιμαίων αὐτῶν ἀκάθαρτος ἔσται ἕως ἑσπέρας.`
 
@@ -2614,7 +2614,7 @@
 
 - **Analytical (OAV):** And everything walking on its paws among every wild-animal that walks on four—unclean they [are] to you; everyone touching their carcass shall be unclean until the evening,
 - **Literary (OLV):** And all that walk on their paws, among all the animals that walk on all fours, are unclean to you; whoever touches their carcass shall be unclean until the evening,
-- **Dynamic (ODV):** Of all the animals that walk on all fours, those that walk on their paws are unclean for you; anyone who touches their carcass will be unclean until evening,
+- **Dynamic (ODV):** Of all four-footed animals, those that walk on their paws are unclean for you. Anyone who touches their carcass will be unclean until evening,
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both tokens of עַל (H5921, ‘on’) print ‘forasmuch as,’ and הַחַיָּה (חַי H2416, ‘wild animal / animal’) prints ‘kinsfolk.’ Dual כַּפָּיו (כַּף H3709, lit. ‘hollow of palm / sole / paw’; Swete LXX ἐπὶ χειρῶν ‘on hands’) denotes padded, clawed quadrupeds (dogs, cats, lions, leopards, wolves, foxes, bears) rather than hoofed ungulates. VERIFIED TRIPLE ANCIENT WITNESS: Starting here (11:27–32), 11Q1 (11QpaleoLevᵃ, Paleo-Hebrew) is extant alongside Mas1b (11:23–40) and 2Q5 (11:24–29).
 - *Septuagint (Swete LXX):* `καὶ πᾶς ὃς πορεύεται ἐπὶ χειρῶν ἐν πᾶσι τοῖς θηρίοις ἃ πορεύεται ἐπὶ τέσσερα, ἀκάθαρτα ὑμῖν ἔσται· πᾶς ὁ ἁπτόμενος τῶν θνησιμαίων αὐτῶν ἀκάθαρτος ἔσται ἕως ἑσπέρας,`
 
@@ -2661,7 +2661,7 @@
 
 - **Analytical (OAV):** And anything upon which [one] of them falls in their death shall be unclean—from any article of wood, or garment, or skin [leather], or sackcloth, any article with which work is done; into the water it shall be brought, and it shall be unclean until the evening, and [then] it shall be clean.
 - **Literary (OLV):** And anything on which one of them falls when it is dead shall be unclean, whether an article of wood, or a garment, or leather, or sackcloth—any article used for work. It shall be put into water and shall be unclean until the evening; then it shall be clean.
-- **Dynamic (ODV):** If any of them dies and falls on something, that object will become unclean—whether it is an article of wood, clothing, leather, or sackcloth, any tool or item used for work. It must be immersed in water and will remain unclean until evening; then it will be clean.
+- **Dynamic (ODV):** If any of them dies and falls on an object, that item becomes unclean, whether wood, clothing, leather, sackcloth, or any tool used for work. Immerse it in water, and it remains unclean until evening. Then it is clean.
 - *Exegetical Note:* FOUR OSHB OVERRIDES: עָלָיו (H5921, ‘on / upon’) prints ‘forasmuch as,’ and all three occurrences of conjunction אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire.’ Prescribes decontamination for reusable household items crafted from wood (כְּלִי־עֵץ), woven fabric (בֶגֶד), tanned hide/leather (עוֹר H5785), or coarse goat-hair sackcloth (שָׂק H8242)—summarized as any functional utensil with which work is performed (כָּל־כְּלִי אֲשֶׁר־יֵעָשֶׂה מְלָאכָה בָּהֶם, Niphal of עָשָׂה + מְלָאכָה H4399). Hophal yiqtol בַּמַּיִם יוּבָא (בּוֹא H935, lit. ‘shall be brought into the water’; Swete LXX εἰς ὕδωρ βαφήσεται ‘shall be dipped into water’) mandates full water immersion followed by waiting until evening, after which the article is restored to clean status (וְטָהֵר, טָהֵר H2891). Mas1b and 11Q1 (final extant verse of 11Q1 in ch. 11) are extant here.
 - *Septuagint (Swete LXX):* `καὶ πᾶν ἐφ᾽ ὃ ἂν ἐπιπέσῃ ἀπ᾽ αὐτῶν τεθνηκότων αὐτῶν ἀκάθαρτον ἔσται, ἀπὸ παντὸς σκεύους ξυλίνου ἢ ἱματίου ἢ δέρματος ἢ σάκκου· πᾶν σκεῦος ὃ ἐὰν ποιηθῇ ἔργον ἐν αὐτῷ εἰς ὕδωρ βαφήσεται, καὶ ἀκάθαρτον ἔσται ἕως ἑσπέρας, καὶ καθαρὸν ἔσται.`
 
@@ -2688,7 +2688,7 @@
 
 - **Analytical (OAV):** And anything upon which [part] of their carcass falls shall be unclean—an oven or a cooking-stove [dual] shall be broken-down; unclean they [are], and unclean they shall be to you.
 - **Literary (OLV):** Everything on which any part of their carcass falls shall be unclean; an oven or a cooking stove shall be broken down, for they are unclean and shall remain unclean to you.
-- **Dynamic (ODV):** Anything that part of their carcass falls on becomes unclean. A clay oven or cooking stove must be smashed; they are unclean and will remain unclean for you.
+- **Dynamic (ODV):** Anything part of their carcass falls on becomes unclean. A clay oven or cooking stove must be smashed. They are unclean and remain unclean for you.
 - *Exegetical Note:* OSHB OVERRIDE: עָלָיו (H5921, ‘on / upon’) prints ‘forasmuch as.’ Extends the porous-clay destruction rule (v. 33) to stationary domestic earthenware baking installations: תַּנּוּר (H8574, cylindrical clay baking oven; Swete LXX κλίβανοι) and dual כִירַיִם (כִּיר H3600, absolute OT hapax, twin-ring clay hearth / cooking pot-stand; Swete LXX κυθρόποδες). Singular Hophal yiqtol יֻתָּץ (נָתַץ H5422, ‘shall be pulled/broken down’) governs both clay fixtures collectively, followed by emphatic plural predicate adjectives affirming that they cannot be salvaged by washing. Mas1b is extant here.
 - *Septuagint (Swete LXX):* `καὶ πᾶν ὃ ἐὰν πέσῃ ἀπὸ τῶν θνησιμαίων αὐτῶν ἐπ᾽ αὐτό, ἀκάθαρτον ἔσται· κλίβανοι καὶ κυθρόποδες καθαιρεθήσονται· ἀκάθαρτα ταῦτά ἐστιν, καὶ ἀκάθαρτα ταῦτα ὑμῖν ἔσονται.`
 
@@ -2735,7 +2735,7 @@
 
 - **Analytical (OAV):** And the one eating from its carcass shall wash his garments and be unclean until the evening; and the one carrying its carcass shall wash his garments and be unclean until the evening.
 - **Literary (OLV):** Whoever eats any of its carcass shall wash his garments and be unclean until the evening, and whoever carries its carcass shall wash his garments and be unclean until the evening.
-- **Dynamic (ODV):** Anyone who eats any of its carcass must wash his clothes and will be unclean until evening, and anyone who carries its carcass must also wash his clothes and will be unclean until evening.
+- **Dynamic (ODV):** Anyone who eats any of its carcass must wash his clothes and will be unclean until evening. Anyone who carries it must also wash his clothes and will be unclean until evening.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both occurrences of Piel yiqtol יְכַבֵּס (כָּבַס H3526, ‘wash [clothes]’) print erroneous gloss ‘highway of fuller’s.’ Parallels vv. 25 and 28 while adding the case of eating (וְהָאֹכֵל מִנִּבְלָתָהּ—e.g., inadvertently or in dire hunger; 17:15 additionally prescribes bathing in water). SWETE LXX EXPANSION: Swete LXX appends καὶ λούσεται ὕδατι (‘and shall bathe in water’) to the second clause (carrying the carcass), harmonizing toward 17:15. Final extant verse of Mas1b (11:23–40); ZERO Qumran or Masada manuscripts survive for 11:41–47.
 - *Septuagint (Swete LXX):* `καὶ ὁ ἐσθίων ἀπὸ τῶν θνησιμαίων τούτων πλυνεῖ τὰ ἱμάτια, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας· καὶ ὁ αἴρων ἀπὸ θνησιμαίων αὐτῶν πλυνεῖ τὰ ἱμάτια καὶ λούσεται ὕδατι, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας.`
 
@@ -2744,7 +2744,7 @@
 
 - **Analytical (OAV):** And every swarming-thing that swarms upon the earth—a detestable-thing it [is]; it shall not be eaten.
 - **Literary (OLV):** Every swarming creature that swarms on the earth is detestable; it shall not be eaten.
-- **Dynamic (ODV):** Every creature that crawls or swarms on the ground is detestable; it must not be eaten.
+- **Dynamic (ODV):** Every creature that crawls or swarms on the ground is detestable. It must not be eaten.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Broadens the legislation beyond the eight household-defiling swarmers (vv. 29–30) into a comprehensive dietary prohibition banning ALL ground-swarming creatures (כָּל־הַשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ) as שֶׁקֶץ (‘detestable thing,’ H8263, seventh of 8× in ch. 11; Niphal yiqtol לֹא יֵאָכֵל ‘it shall not be eaten’). Swete LXX adds ἔσται ὑμῖν (‘shall be to you’) after βδέλυγμα τοῦτο. ZERO Qumran or Masada fragments survive for 11:41–47.
 - *Septuagint (Swete LXX):* `καὶ πᾶν ἑρπετὸν ὃ ἕρπει ἐπὶ τῆς γῆς, βδέλυγμα τοῦτο ἔσται ὑμῖν, οὐ βρωθήσεται.`
 
@@ -2753,7 +2753,7 @@
 
 - **Analytical (OAV):** Everything going upon [its] belly, and everything going upon four, up to everything multiplying feet among all the swarming-things that swarm upon the earth—you shall not eat them, for a detestable-thing they [are].
 - **Literary (OLV):** Whatever moves on its belly, and whatever walks on all fours, or whatever has many feet—all the swarming creatures that swarm on the earth—you shall not eat them, for they are detestable.
-- **Dynamic (ODV):** You must not eat any creature that moves along the ground, whether it slithers on its belly, walks on all fours, or has many feet; they are all detestable.
+- **Dynamic (ODV):** You must not eat any creature that moves on the ground, whether it slithers on its belly, walks on all fours, or has many feet. They are detestable.
 - *Exegetical Note:* THREE OSHB OVERRIDES: All three tokens of עַל (H5921, ‘on / upon’) print ‘forasmuch as.’ MASORETIC SCRIBAL LANDMARK — TORAH LETTER MIDPOINT: In traditional Masoretic manuscripts, the vav of גָּחוֹן (H1512, ‘belly’—occurring ONLY twice in the entire Old Testament, here and Gen 3:14 of the cursed serpent!) is written as an enlarged vav (vav gedolah) marking the exact midpoint of the five books of the Torah by letter count (complementing the word-count midpoint דָּרֹשׁ | דָּרַשׁ at 10:16). Covers three exhaustive locomotion categories of ground swarmers: belly-movers (snakes, worms, slugs), four-footed creepers (lizards, rodents, amphibians), and many-footed invertebrates (עַד כָּל־מַרְבֵּה רַגְלַיִם, Hiphil construct of רָבָה H7235 ‘multiplying feet’—centipedes, millipedes, caterpillars, spiders; Swete LXX translates עַד כָּל as διὰ παντός ‘continually’). Eighth and final occurrence of שֶׁקֶץ (H8263) in ch. 11.
 - *Septuagint (Swete LXX):* `καὶ πᾶς ὁ πορευόμενος ἐπὶ κοιλίας, καὶ πᾶς ὁ πορευόμενος ἐπὶ τέσσερα διὰ παντός, ὃ πολυπληθεῖ ποσὶν ἐν πᾶσιν τοῖς ἑρπετοῖς τοῖς ἕρπουσιν ἐπὶ τῆς γῆς, οὐ φάγεσθε αὐτό, ὅτι βδέλυγμα ὑμῖν ἐστίν.`
 
@@ -2773,7 +2773,7 @@
 
 - **Analytical (OAV):** For I [am] YHWH your God; therefore you shall consecrate yourselves and be holy, for holy [am] I; and you shall not defile your souls [yourselves] with any swarming-thing that creeps upon the earth.
 - **Literary (OLV):** For I am Yahweh your God. Therefore consecrate yourselves and be holy, for I am holy. You shall not defile yourselves with any swarming creature that moves on the earth.
-- **Dynamic (ODV):** For I am Yahweh your God. Set yourselves apart and be holy, because I am holy. Do not defile yourselves through any swarming creature that crawls along the ground.
+- **Dynamic (ODV):** I am Yahweh your God. Set yourselves apart and be holy, because I am holy. Do not defile yourselves through any swarming creature that crawls on the ground.
 - *Exegetical Note:* TWO OSHB OVERRIDES: אֱלֹהֵיכֶם (H430, ‘your God,’ first of 2× in ch. 11) prints ‘rulers; judges; angels,’ and עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ THEOLOGICAL CLIMAX OF LEVITICUS 11: Introduces for the very first time in Scripture the defining holiness refrain of Leviticus—וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי (Hithpael weqatal of locked קָדַשׁ H6942 ‘consecrate yourselves’ + קָדוֹשׁ H6918 ‘holy’; echoed in 19:2; 20:7, 26 and cited in 1 Pet 1:16)—revealing that Israel’s dietary discipline is neither arbitrary taboo nor mere hygiene, but daily lived imitation of Yahweh’s transcendent holiness (imitatio Dei). Notice verb הָרֹמֵשׂ (רָמַשׂ H7430, ‘creeping / moving,’ echoing Gen 1:21, 26, 28, 30) and Piel jussive תְטַמְּאוּ (‘defile’). Swete LXX expands כִּי קָדוֹשׁ אָנִי to ὅτι ἅγιός εἰμι ἐγὼ Κύριος ὁ θεὸς ὑμῶν (‘for I am holy, the Lord your God’). Second of 3× H3068 tokens (יְהוָה).
 - *Septuagint (Swete LXX):* `ὅτι ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν· καὶ ἁγιασθήσεσθε καὶ ἅγιοι ἔσεσθε, ὅτι ἅγιός εἰμι ἐγὼ Κύριος ὁ θεὸς ὑμῶν· καὶ οὐ μιανεῖτε τὰς ψυχὰς ὑμῶν ἐν πᾶσιν τοῖς ἑρπετοῖς τοῖς κινουμένοις ἐπὶ τῆς γῆς·`
 
@@ -2782,7 +2782,7 @@
 
 - **Analytical (OAV):** For I [am] YHWH, the one bringing you up from [the] land of Egypt to be to you for God; therefore you shall be holy, for holy [am] I.
 - **Literary (OLV):** For I am Yahweh who brought you up out of the land of Egypt to be your God; therefore you shall be holy, for I am holy.
-- **Dynamic (ODV):** For I am Yahweh, who brought you up out of the land of Egypt to be your God. Therefore, you must be holy, because I am holy.
+- **Dynamic (ODV):** I am Yahweh, who brought you up out of Egypt to be your God. So you must be holy, because I am holy.
 - *Exegetical Note:* OSHB OVERRIDE: לֵאלֹהִים (H430, ‘to be [your] God,’ second of 2× in ch. 11) prints ‘rulers; judges; angels.’ Anchors the holiness imperative directly in gracious Exodus redemption and covenant adoption: Yahweh uniquely describes himself with Hiphil participle הַמַּעֲלֶה (‘the one bringing you up,’ עָלָה H5927—the sole Leviticus occurrence of this Exodus verb, contrasting with הוֹצִיא ‘brought out’ in 19:36; 22:33; 25:38, 42, 55; 26:13, 45) so as ‘to be your God’ (לִהְיֹת לָכֶם לֵאלֹהִים, echoing Gen 17:7–8; Exod 6:7; 29:45). Holiness is thus Israel’s grateful covenant response to prior divine deliverance, not a means of earning it. Swete LXX again expands final אָנִי to ἐγὼ Κύριος. Third and final H3068 token (יְהוָה) in ch. 11.
 - *Septuagint (Swete LXX):* `ὅτι ἐγώ εἰμι Κύριος ὁ ἀναγαγὼν ὑμᾶς ἐκ γῆς Αἰγύπτου εἶναι ὑμῶν θεός· καὶ ἔσεσθε ἅγιοι, ὅτι ἅγιός εἰμι ἐγὼ Κύριος.`
 
@@ -2822,7 +2822,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, saying, ‘When a woman produces-seed [conceives] and bears a male, then she shall be unclean seven days; as [in the] days of [the] impurity [menstrual-separation] of her indisposition [monthly-period] she shall be unclean.
 - **Literary (OLV):** “Speak to the people of Israel: ‘If a woman conceives and bears a male child, then she shall be unclean seven days; as at the time of her menstrual impurity she shall be unclean.
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘When a woman conceives and gives birth to a son, she will be ceremonially unclean for seven days, just as she is unclean during her monthly period.
+- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘When a woman conceives and gives birth to a son, she is ceremonially unclean for seven days. This matches her monthly period.
 - *Exegetical Note:* Hiphil yiqtol תַזְרִיעַ (זָרַע H2232, lit. ‘produces seed / conceives’—echoing botanical fruitfulness in Gen 1:11–12; Swete LXX passive σπερματισθῇ ‘receives seed / conceives’) followed by Qal weqatal וְיָלְדָה זָכָר (‘and bears a male’) launches the casuistic rule. THEOLOGICAL CLARIFICATION: Childbirth fulfills God’s creation blessing (Gen 1:28) and entails ZERO moral sin; rather, significant postpartum blood loss places the mother in temporary seven-day ceremonial impurity (וְטָמְאָה שִׁבְעַת יָמִים) parallel to ordinary menstruation (כִּימֵי נִדַּת דְּוֺתָהּ, locked נִדָּה H5079 ‘menstrual impurity’ + Qal infinitive construct of דָּוָה H1738 ‘be unwell / menstruate’; Swete LXX τοῦ χωρισμοῦ τῆς ἀφέδρου αὐτῆς; cf. 15:19–24), because blood embodies life departing the body. Swete LXX expands לֵאמֹר (‘saying’) to καὶ ἐρεῖς πρὸς αὐτούς (‘and you shall say to them’).
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Γυνὴ ἥτις ἐὰν σπερματισθῇ καὶ τέκῃ ἄρσεν, καὶ ἀκάθαρτος ἔσται ἑπτὰ ἡμέρας, κατὰ τὰς ἡμέρας τοῦ χωρισμοῦ τῆς ἀφέδρου αὐτῆς ἀκάθαρτος ἔσται·`
 
@@ -2849,7 +2849,7 @@
 
 - **Analytical (OAV):** But if a female she bears, then she shall be unclean two-weeks as [in] her menstrual-impurity; and sixty days and six days she shall remain [continue] in [upon] [the] blood [pl.] of purification.
 - **Literary (OLV):** But if she bears a female child, then she shall be unclean two weeks, as in her menstrual impurity; and she shall continue for sixty-six days in the blood of purification.
-- **Dynamic (ODV):** If she gives birth to a daughter, she will be ceremonially unclean for two weeks, just as during her monthly period, and then she must wait sixty-six more days to be purified from her bleeding.
+- **Dynamic (ODV):** If she gives birth to a daughter, she is unclean for two weeks, as during her monthly period. Then she must wait sixty-six more days to be purified from her bleeding.
 - *Exegetical Note:* TWO OSHB OVERRIDES: עַל (H5921, here ‘in / concerning’ parallel to בְּ in v. 4) prints ‘forasmuch as,’ and טָהֳרָה (H2893, ‘purification’) includes ‘menstruation.’ For a female child (נְקֵבָה H5347), both stages are doubled: dual שְׁבֻעַיִם (שָׁבוּעַ H7620, ‘two weeks’ = 14 days; Swete LXX δὶς ἑπτὰ ἡμέρας ‘twice seven days’) of primary menstrual-like impurity (כְּנִדָּתָהּ, locked H5079) plus sixty-six days in דְּמֵי טָהֳרָה (totaling 14 + 66 = 80 days). Leviticus states no explicit rationale for the doubled interval—scholarly proposals range from the newborn daughter’s own future potential for menstrual and childbearing blood to the absence of eighth-day circumcision—yet notably vv. 6–8 prescribe the exact same purification offering for both son and daughter. SWETE LXX DIVERGENCE: Swete LXX again renders דְּמֵי טָהֳרָה as ἐν αἵματι ἀκαθάρτῳ αὐτῆς (‘in her unclean blood’), matching v. 4.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ θῆλυ τέκῃ, καὶ ἀκάθαρτος ἔσται δὶς ἑπτὰ ἡμέρας κατὰ τὴν ἄφεδρον· καὶ ἑξήκοντα ἡμέρας καὶ ἓξ καθεσθήσεται ἐν αἵματι ἀκαθάρτῳ αὐτῆς.`
 
@@ -2858,7 +2858,7 @@
 
 - **Analytical (OAV):** And at [the] completing of [the] days of her purification, for a son or for a daughter, she shall bring a lamb, a son of its year [a year old], for a burnt-offering, and a young-pigeon [son of a dove] or a turtledove for a sin-offering [purification-offering], to [the] entrance of [the] tent of meeting, to the priest.
 - **Literary (OLV):** And when the days of her purification are completed, whether for a son or for a daughter, she shall bring to the priest at the entrance of the tent of meeting a lamb a year old for a burnt offering, and a young pigeon or a turtledove for a sin offering.
-- **Dynamic (ODV):** When the days of her purification for a son or a daughter are completed, she must bring to the priest at the entrance of the tent of meeting a year-old lamb for a burnt offering and a young pigeon or a turtledove for a purification offering.
+- **Dynamic (ODV):** When her purification days for a son or daughter end, she must go to the priest at the entrance of the tent of meeting. She must bring a year-old lamb for a burnt offering and a young pigeon or turtledove for a purification offering.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both occurrences of conjunction אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire,’ and טָהֳרָהּ (H2893, ‘her purification’) includes ‘menstruation.’ KEY CULTIC LOCKS: Combines locked עֹלָה (H5930, ‘burnt offering’)—a year-old lamb (כֶּבֶשׂ בֶּן־שְׁנָתוֹ, lit. ‘son of its year’; Swete LXX adds ἄμωμον ‘unblemished’)—with locked חַטָּאת (H2403, ‘sin-offering [purification-offering]’ in OAV, ‘sin offering’ in OLV, and ‘purification offering’ in ODV)—a single young pigeon (בֶן־יוֹנָה, H1121 + H3123) or turtledove (תֹר H8449)—brought to the priest at the entrance of the locked tent of meeting (אֹהֶל־מוֹעֵד, H168 + H4150; Swete LXX σκηνῆς τοῦ μαρτυρίου). Requiring a חַטָּאת after normal childbirth decisively demonstrates that חַטָּאת purifies ritual impurity without implying moral transgression.
 - *Septuagint (Swete LXX):* `καὶ ὅταν ἀναπληρωθῶσιν αἱ ἡμέραι καθάρσεως αὐτῆς ἐφ᾽ υἱῷ ἢ ἐπὶ θυγατρί, προσοίσει ἀμνὸν ἐνιαύσιον ἄμωμον εἰς ὁλοκαύτωμα καὶ νοσσὸν περιστερᾶς ἢ τρυγόνα περὶ ἁμαρτίας ἐπὶ τὴν θύραν τῆς σκηνῆς τοῦ μαρτυρίου πρὸς τὸν ἱερέα·`
 
@@ -2867,7 +2867,7 @@
 
 - **Analytical (OAV):** And he shall bring it near before [the face of] YHWH and make-atonement for her, and she shall be clean from [the] fountain [flow] of her blood [pl.]. This [is the] instruction [law] of the one giving birth, for the male or for the female.
 - **Literary (OLV):** And he shall offer it before Yahweh and make atonement for her; then she shall be clean from the flow of her blood. This is the law for a woman who bears a child, whether male or female.
-- **Dynamic (ODV):** The priest will offer it before Yahweh and make atonement for her, and then she will be ceremonially clean from her flow of blood. This is the law for a woman who gives birth to a son or a daughter.
+- **Dynamic (ODV):** The priest will offer it before Yahweh and make atonement for her. Then she will be clean from her bleeding. This is the law for a woman after childbirth, whether a son or a daughter.
 - *Exegetical Note:* TWO OSHB OVERRIDES: עָלֶיהָ (H5921, ‘for her’) prints ‘forasmuch as,’ and אוֹ (H176, ‘or’) prints ‘desire.’ Hiphil weqatal וְהִקְרִיבוֹ (קָרַב H7126 + collective 3ms suffix ‘it,’ referring to the combined offering; Swete LXX omits the pronoun and inserts explicit subject ὁ ἱερεύς ‘the priest’) followed by locked Piel וְכִפֶּר עָלֶיהָ (כָּפַר H3722, ‘make atonement for her’) restores the mother to full cultic purity (Qal weqatal וְטָהֲרָה, טָהֵר H2891; Swete LXX makes the priest the active subject: καὶ καθαριεῖ αὐτήν ‘and he shall cleanse her’). Concrete phrase מִמְּקֹר דָּמֶיהָ (‘from the fountain / flow of her blood [pl.],’ מָקוֹר H4726; Swete LXX ἀπὸ τῆς πηγῆς τοῦ αἵματος αὐτῆς) later echoes directly in Mark 5:29. Notice that the summary subscription זֹאת תּוֹרַת הַיֹּלֶדֶת (‘This is the instruction [law] of the one giving birth,’ locked תּוֹרָה H8451) stands directly before the compassionate poor-family appendix in v. 8. Second and final H3068 token (יְהוָה) in ch. 12.
 - *Septuagint (Swete LXX):* `καὶ προσοίσει ἔναντι Κυρίου, καὶ ἐξιλάσεται περὶ αὐτῆς ὁ ἱερεύς, καὶ καθαριεῖ αὐτὴν ἀπὸ τῆς πηγῆς τοῦ αἵματος αὐτῆς. οὗτος ὁ νόμος τῆς τικτούσης ἄρσεν ἢ θῆλυ.`
 
@@ -2876,7 +2876,7 @@
 
 - **Analytical (OAV):** And if her hand does not find [the] sufficiency of a lamb, then she shall take two turtledoves or two young-pigeons [sons of a dove], one for a burnt-offering and one for a sin-offering [purification-offering]; and the priest shall make-atonement for her, and she shall be clean.’”
 - **Literary (OLV):** And if she cannot afford a lamb, then she shall take two turtledoves or two young pigeons, one for a burnt offering and one for a sin offering; and the priest shall make atonement for her, and she shall be clean.’”
-- **Dynamic (ODV):** But if she cannot afford a lamb, she is to bring two turtledoves or two young pigeons—one for a burnt offering and the other for a purification offering. Then the priest will make atonement for her, and she will be clean.’”
+- **Dynamic (ODV):** If she cannot afford a lamb, she must bring two turtledoves or two young pigeons, one for a burnt offering and one for a purification offering. The priest will make atonement for her, and she will be clean.’”
 - *Exegetical Note:* TWO OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and עָלֶיהָ (H5921, ‘for her’) prints ‘forasmuch as.’ Idiomatic אִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה (lit. ‘if her hand does not find the sufficiency of a lamb / sheep,’ דַּי H1767 + שֶׂה H7716; Swete LXX μὴ εὑρίσκῃ ἡ χεὶρ αὐτῆς τὸ ἱκανὸν εἰς ἀμνόν) mirrors the graduated economic grace of 5:7, 11 and 14:21–22, allowing poor mothers to substitute two turtledoves (שְׁתֵּי־תֹרִים) or two young pigeons (שְׁנֵי בְּנֵי יוֹנָה)—one for a burnt offering (עֹלָה) and one for a purification offering (חַטָּאת, rendered with default masculine אֶחָד ... וְאֶחָד in MT; Swete LXX feminine μίαν ... καὶ μίαν). CANONICAL NEW TESTAMENT FULFILLMENT (LUKE 2:22–24): Luke 2:22–24 directly cites this humble two-bird provision (ζεῦγος τρυγόνων ἢ δύο νεοσσοὺς περιστερῶν, blending LXX 5:11 and 12:8) when Mary and Joseph presented the infant Jesus in the Jerusalem temple forty days after his birth, underscoring the modest economic circumstances of the holy family. Closes the nested divine quotation opened in 12:2.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ εὑρίσκῃ ἡ χεὶρ αὐτῆς τὸ ἱκανὸν εἰς ἀμνόν, καὶ λήμψεται δύο τρυγόνας ἢ δύο νοσσοὺς περιστερῶν, μίαν εἰς ὁλοκαύτωμα καὶ μίαν περὶ ἁμαρτίας· καὶ ἐξιλάσεται περὶ αὐτῆς ὁ ἱερεύς, καὶ καθαρισθήσεται.`
 
@@ -2898,7 +2898,7 @@
 
 - **Analytical (OAV):** “A person [human], when there is on [the] skin of his flesh a swelling [rising], or an eruption [scab], or a bright-spot, and it becomes on [the] skin of his flesh an affliction [plague-mark] of skin-disease [defiling-affliction], then he shall be brought to Aaron the priest or to one of his sons the priests.
 - **Literary (OLV):** “When a person has on the skin of his body a swelling, an eruption, or a bright spot, and it turns into a case of skin disease on the skin of his body, then he shall be brought to Aaron the priest or to one of his sons the priests.
-- **Dynamic (ODV):** “When anyone develops a swelling, a rash, or a bright spot on the skin that could become an infectious skin disease, that person must be brought to Aaron the priest or to one of his sons who are priests.
+- **Dynamic (ODV):** “Suppose someone develops a swelling, a rash, or a bright spot on the skin that might be an infectious skin disease. That person must be brought to Aaron the priest or to one of his priest sons.
 - *Exegetical Note:* CRITICAL LEXICAL LOCK — צָרַעַת (H6883, 21× in ch. 13: 16× human in vv. 2–43, 5× fabric/leather in vv. 47–59; 29× LEV, 30× Torah, 35× OT): Biblical Hebrew צָרַעַת is NOT modern Hansen’s disease (Mycobacterium leprae), which neither bleaches hair white within seven days (vv. 3–5), nor resolves by turning the entire body uniformly white (vv. 12–13), nor infects wool, linen, leather, or stone plaster (13:47–59; 14:34–57). Swete LXX rendered צָרַעַת with Greek λέπρα (from λεπρός ‘scaly’), originally denoting scaly skin eruptions rather than Hansen’s disease; later Latin lepra and English ‘leprosy’ carried that historical label over misleadingly. Following the Pentateuch glossary lock, צָרַעַת is rendered ‘skin disease’ / ‘infectious skin disease’ for human conditions (OAV ‘skin-disease [defiling-affliction]’) and ‘mildew’ for garments and houses, never ‘leprosy.’ Generic אָדָם (H120, casus pendens before כִּי־יִהְיֶה) encompasses any Israelite, man or woman. The three initial symptoms are locked throughout chs. 13–14: שְׂאֵת (H7613, ‘swelling’), סַפַּחַת (H5597, ‘eruption / rash’), and בַּהֶרֶת (H934, ‘bright spot’), while נֶגַע (H5061, lit. ‘stroke, mark, plague-spot’) is locked as ‘affliction’ (OAV) / ‘case / infection’ (OLV/ODV). Note that Swete LXX merges the three Hebrew disjuncts (separated by אוֹ, H176 ‘or,’ overriding OSHB gloss ‘desire’) into a single compound phrase οὐλὴ σημασίας τηλαυγής (‘a bright scar of a mark’). Hophal weqatal וְהוּבָא (בּוֹא H935) denotes formal presentation before the priestly examiner.
 - *Septuagint (Swete LXX):* `Ἀνθρώπῳ ἐάν τινι γένηται ἐν δέρματι χρωτὸς αὐτοῦ οὐλὴ σημασίας τηλαυγής, καὶ γένηται ἐν δέρματι χρωτὸς αὐτοῦ ἁφὴ λέπρας, καὶ ἀχθήσεται πρὸς Ἀαρὼν τὸν ἱερέα ἢ ἕνα τῶν υἱῶν αὐτοῦ τῶν ἱερέων.`
 
@@ -2916,7 +2916,7 @@
 
 - **Analytical (OAV):** And if it [is] a white bright-spot on [the] skin of his flesh, and its appearance [is] not deeper than the skin, and its hair has not turned white, then the priest shall shut-up [isolate] the affliction [afflicted-person] seven days.
 - **Literary (OLV):** But if the bright spot is white on the skin of his body and does not appear to be deeper than the skin, and the hair in it has not turned white, then the priest shall isolate the afflicted person for seven days.
-- **Dynamic (ODV):** However, if the bright spot on the skin is white, does not appear to go deeper than the skin, and the hair in it has not turned white, the priest must isolate the afflicted person for seven days.
+- **Dynamic (ODV):** Suppose the bright spot on the skin is white, looks no deeper than the skin, and its hair has not turned white. The priest must isolate the afflicted person for seven days.
 - *Exegetical Note:* First of 17 surface Pentateuchal Qere Perpetuum הִוא tokens in Leviticus 13 (written consonantal הוא, pointed הִוא for 3fs agreeing with feminine בַּהֶרֶת ‘bright spot’; followed by feminine suffixes on מַרְאֶהָ ‘its appearance’ and שְׂעָרָה ‘its hair,’ written without mappiq). Hiphil weqatal וְהִסְגִּיר (סָגַר H5462 ‘shut up / isolate / quarantine’) takes אֶת־הַנֶּגַע (‘the affliction’) by vivid Hebrew metonymy for ‘the afflicted person’ (preserved transparently in OAV and clarified in OLV/ODV; cf. vv. 12, 13, 17, 31, 33). Major Swete LXX variant: LXX inserts an extra diagnostic clause absent from MT—αὐτὴ δέ ἐστιν ἀμαυρά (‘and it is faint/faded’), likely harmonized from vv. 6, 21, and 26—and shifts grammatical gender unexpectedly between feminine αὐτῆς (‘her skin’) and masculine αὐτοῦ (‘his hair’). Verified Qumran scroll 11Q1 is extant at 13:3–9.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ τηλαυγὴς λευκὴ ἦν ἐν τῷ δέρματι τοῦ χρωτὸς αὐτῆς, καὶ ταπεινὴ μὴ ἦν ἡ ὄψις αὐτῆς ἀπὸ τοῦ δέρματος αὐτῆς, καὶ ἡ θρὶξ αὐτοῦ οὐ μετέβαλεν τρίχα λευκήν, αὐτὴ δέ ἐστιν ἀμαυρά, καὶ ἀφοριεῖ ὁ ἱερεὺς τὴν ἁφὴν ἑπτὰ ἡμέρας.`
 
@@ -2934,7 +2934,7 @@
 
 - **Analytical (OAV):** And the priest shall examine him on the seventh day a second time, and look, [if] the affliction has faded [grown dim] and the affliction has not spread on the skin, then the priest shall pronounce him clean: a scab [harmless-rash] it [is]; and he shall wash his garments and be clean.
 - **Literary (OLV):** The priest shall examine him again on the seventh day, and if the infection has faded and has not spread on the skin, then the priest shall pronounce him clean; it is only a rash. He shall wash his clothes and be clean.
-- **Dynamic (ODV):** On the seventh day after that, the priest will examine him a second time. If the infection has faded and has not spread on the skin, the priest must declare him clean; it is only a harmless rash. The person must wash his clothes, and then he will be clean.
+- **Dynamic (ODV):** On the seventh day after that, the priest will examine him a second time. If the infection has faded and has not spread on the skin, the priest must declare him clean. It is only a harmless rash. The person must wash his clothes, and he will be clean.
 - *Exegetical Note:* Contrast between Piel declarative וְטִהֲרוֹ (טָהֵר H2891 ‘pronounce/declare clean’) and Qal stative וְטָהֵר (‘and he shall be clean’) after laundering his garments (Piel וְכִבֶּס, כָּבַס H3526 ‘wash [cloth/garments],’ overriding OSHB gloss ‘tread / highway of fuller’s’). Verb כֵּהָה (Piel qatal 3ms of כָּהָה H3544 ‘grow dim, fade’; Swete LXX ἀμαυρά ‘faint/dim’) indicates receding inflammation. Introduces מִסְפַּחַת (H4556, 3× OT—strictly vv. 6–8; cognate with סַפַּחַת v. 2; Swete LXX σημασία), denoting a benign, non-spreading surface rash or scab. Notably, v. 6#17 writes plene feminine הִיא (1 of only 3 plene הִיא tokens in ch. 13 alongside vv. 10, 21, contrasting with 17 Qere Perpetuum הִוא forms). Verified Qumran witness 11Q1 is extant at 13:3–9.
 - *Septuagint (Swete LXX):* `καὶ ὄψεται αὐτὸν ὁ ἱερεὺς τῇ ἡμέρᾳ τῇ ἑβδόμῃ τὸ δεύτερον, καὶ ἰδοὺ ἀμαυρὰ ἡ ἁφή, οὐ μετέπεσεν ἡ ἁφὴ ἐν τῷ δέρματι, καθαριεῖ αὐτὸν ὁ ἱερεύς· σημασία γάρ ἐστιν· καὶ πλυνάμενος τὰ ἱμάτια καθαρὸς ἔσται.`
 
@@ -2952,7 +2952,7 @@
 
 - **Analytical (OAV):** And the priest shall look, and look, [if] the scab has spread on the skin, then the priest shall declare him unclean: skin-disease it [is].
 - **Literary (OLV):** The priest shall examine him, and if the rash has spread on the skin, then the priest shall pronounce him unclean; it is a skin disease.
-- **Dynamic (ODV):** The priest must examine him, and if the rash has spread on the skin, the priest must declare him unclean; it is an infectious skin disease.
+- **Dynamic (ODV):** The priest must examine him. If the rash has spread on the skin, the priest must declare him unclean. It is an infectious skin disease.
 - *Exegetical Note:* Active spreading reverses the provisional clearance of v. 6 and confirms defiling צָרַעַת (H6883) without further quarantine. Notice MT omits an explicit object pronoun on opening וְרָאָה הַכֹּהֵן (‘and the priest shall look/examine’), whereas Swete LXX supplies αὐτόν (‘him’). Second Qere Perpetuum הִוא in ch. 13 (13:8#10, 3fs referring to צָרַעַת). Verified Qumran witness 11Q1 is extant at 13:3–9.
 - *Septuagint (Swete LXX):* `καὶ ὄψεται αὐτὸν ὁ ἱερεύς, καὶ ἰδοὺ μετέπεσεν ἡ σημασία ἐν τῷ δέρματι, καὶ μιανεῖ αὐτὸν ὁ ἱερεύς· λέπρα ἐστίν.`
 
@@ -2981,7 +2981,7 @@
 
 - **Analytical (OAV):** a chronic [long-standing] skin-disease it [is] on [the] skin of his flesh; and the priest shall declare him unclean; he shall not isolate him, for unclean he [is].
 - **Literary (OLV):** it is a chronic skin disease on the skin of his body, and the priest shall pronounce him unclean. He shall not isolate him, for he is already unclean.
-- **Dynamic (ODV):** it is a chronic skin disease on his body, and the priest must declare him unclean. The priest does not need to isolate him for observation, because he is already unmistakably unclean.
+- **Dynamic (ODV):** it is a chronic skin disease on his body, and the priest must declare him unclean. He does not need to isolate him, because he is already unclean.
 - *Exegetical Note:* CRITICAL GLOSS TRAP OVERRIDE: Niphal feminine participle נוֹשֶׁנֶת derives from יָשֵׁן II (H3462b ‘be old, long-standing, chronic’; Swete LXX παλαιουμένη ‘growing old / chronic’), NOT homograph יָשֵׁן I (H3462a ‘sleep,’ printed in OSHB!). MAJOR SWETE LXX TEXTUAL VARIANT: MT states לֹא יַסְגִּרֶנּוּ (‘he shall NOT isolate him’ for a seven-day diagnostic test, because chronic uncleanness is already proven—he goes straight under the v. 46 camp exclusion rather than temporary observation); Swete LXX omits the negation לֹא and reads the exact opposite: καὶ ἀφοριεῖ αὐτόν (‘and he shall isolate/separate him’). Third Qere Perpetuum הִוא in ch. 13 (13:11#3).
 - *Septuagint (Swete LXX):* `λέπρα παλαιουμένη ἐστίν· ἐν τῷ δέρματι τοῦ χρωτός ἐστιν· καὶ μιανεῖ αὐτὸν ὁ ἱερεὺς καὶ ἀφοριεῖ αὐτόν, ὅτι ἀκάθαρτός ἐστιν.`
 
@@ -2990,7 +2990,7 @@
 
 - **Analytical (OAV):** And if breaking-out [sprouting] the skin-disease breaks-out on the skin, and the skin-disease covers all [the] skin of the affliction [afflicted-person] from his head and to his feet, for all [the] sight of [the] eyes of the priest,
 - **Literary (OLV):** If the skin disease breaks out fully over the skin, so that the skin disease covers all the skin of the afflicted person from his head to his feet, as far as the priest can see,
-- **Dynamic (ODV):** However, if the infectious skin disease breaks out all over the skin and covers the afflicted person completely from head to foot, as far as the priest can inspect,
+- **Dynamic (ODV):** However, if the infectious skin disease breaks out all over the skin and covers the afflicted person from head to foot, as far as the priest can see,
 - *Exegetical Note:* Emphatic Qal infinitive absolute + yiqtol פָּרוֹחַ תִּפְרַח (פָּרַח H6524 ‘bud, sprout, break out’; Swete LXX ἐξανθοῦσα ἐξανθήσῃ ‘blossoming forth’). Metonymic כָּל־עוֹר הַנֶּגַע (‘all the skin of the affliction’ = ‘all the skin of the afflicted person,’ cf. vv. 4, 13, 17). The visual qualifier לְכָל־מַרְאֵה עֵינֵי הַכֹּהֵן (‘to the full sight of the priest’s eyes,’ overriding OSHB homograph gloss ‘spring’ on עַיִן H5869 and ‘Rôsh’ on רֹאשׁ H7218) establishes that the priestly verdict rests on thorough visual inspection across the entire body.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἐξανθοῦσα ἐξανθήσῃ ἡ λέπρα ἐν τῷ δέρματι, καὶ καλύψῃ ἡ λέπρα πᾶν τὸ δέρμα τῆς ἁφῆς ἀπὸ κεφαλῆς ἕως ποδῶν καθ᾽ ὅλην τὴν ὅρασιν τοῦ ἱερέως,`
 
@@ -2999,7 +2999,7 @@
 
 - **Analytical (OAV):** then the priest shall examine [him], and look, [if] the skin-disease has covered all his flesh, then he shall pronounce-clean the affliction [afflicted-person]; all of it [or: him] has turned white; clean he [is].
 - **Literary (OLV):** then the priest shall examine him, and if the skin disease has covered all his body, he shall pronounce the afflicted person clean; it has all turned white, and he is clean.
-- **Dynamic (ODV):** the priest must examine him, and if the skin disease has covered his entire body, the priest must declare the afflicted person clean. Because his skin has turned completely white, he is clean.
+- **Dynamic (ODV):** the priest must examine him. If the skin disease covers his entire body, the priest must declare him clean. All of it has turned white, so he is clean.
 - *Exegetical Note:* One of the most striking diagnostic principles in Leviticus 13: total, uniform whitening (כֻּלּוֹ הָפַךְ לָבָן) renders the person ritually CLEAN (טָהוֹר הוּא), whereas partial blotched eruption with raw flesh is unclean. This reflects both ancient Priestly purity theology—where active boundary breakdown, oozing, and raw exposed tissue symbolize decay and death, whereas a uniform, stabilized surface has ceased degenerating—and clinical observation of non-ulcerative conditions such as generalized psoriasis or widespread depigmentation. Note metonymic אֶת־הַנָּגַע (‘the affliction’ = ‘the afflicted person,’ retained in OAV and clarified in OLV/ODV; Swete LXX doubles the object as καθαριεῖ αὐτὸν ... τὴν ἁφήν).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεύς, καὶ ἰδοὺ ἐκάλυψεν ἡ λέπρα πᾶν τὸ δέρμα τοῦ χρωτός, καὶ καθαριεῖ αὐτὸν ὁ ἱερεὺς τὴν ἁφήν· ὅτι πᾶν μετέβαλεν λευκόν, καθαρόν ἐστιν.`
 
@@ -3017,7 +3017,7 @@
 
 - **Analytical (OAV):** And the priest shall examine the raw [living] flesh and declare him unclean: the raw [living] flesh, unclean it [is]; skin-disease it [is].
 - **Literary (OLV):** The priest shall examine the raw flesh and pronounce him unclean. The raw flesh is unclean; it is a skin disease.
-- **Dynamic (ODV):** The priest must examine the raw flesh and declare him unclean. That raw flesh is unclean; it is an infectious skin disease.
+- **Dynamic (ODV):** The priest must examine the raw flesh and declare him unclean. That raw flesh is unclean. It is an infectious skin disease.
 - *Exegetical Note:* Confirms that the priest must officially ratify the state of uncleanness (Piel declarative וְטִמְּאוֹ). Notice masculine pronoun הוּא in צָרַעַת הוּא agrees with the masculine subject הַבָּשָׂר הַחַי (‘the raw flesh’) rather than feminine predicate צָרַעַת. Interesting Swete LXX divergence: LXX renders בָּשָׂר חַי as χρὼς ὑγιής (‘healthy/sound flesh,’ contrasting with its own χρὼς ζῶν in v. 14!) and makes the flesh itself the grammatical subject of μιανεῖ αὐτόν (‘the sound flesh will defile him’).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεὺς τὸν χρῶτα τὸν ὑγιῆ, καὶ μιανεῖ αὐτὸν ὁ χρὼς ὁ ὑγιής, ὅτι ἀκάθαρτός ἐστιν· λέπρα ἐστίν.`
 
@@ -3035,7 +3035,7 @@
 
 - **Analytical (OAV):** And the priest shall examine him, and look, [if] the affliction has turned to white, then the priest shall pronounce-clean the affliction [afflicted-person]; clean he [is].
 - **Literary (OLV):** The priest shall examine him, and if the infection has turned white, then the priest shall pronounce the afflicted person clean; he is clean.
-- **Dynamic (ODV):** The priest will examine him, and if the affected area has turned white, the priest must declare the afflicted person clean; he is clean.
+- **Dynamic (ODV):** The priest will examine him. If the affected area has turned white, the priest must declare the afflicted person clean. He is clean.
 - *Exegetical Note:* Concludes the second pericope (vv. 9–17) with priestly verification of re-stabilized skin (Niphal qatal נֶהְפַּךְ ‘has turned,’ Piel declarative וְטִהַר ‘shall pronounce clean,’ with metonymic אֶת־הַנֶּגַע ‘the affliction’ = ‘the afflicted person,’ matching v. 13; Swete LXX retains τὴν ἁφήν followed by masculine καθαρός ἐστιν ‘he is clean’).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεύς, καὶ ἰδοὺ μετέβαλεν ἡ ἁφὴ εἰς τὸ λευκόν, καὶ καθαριεῖ ὁ ἱερεὺς τὴν ἁφήν· καθαρός ἐστιν.`
 
@@ -3073,7 +3073,7 @@
 
 - **Analytical (OAV):** And if the priest examines it, and look, there is no white hair in it and it [is] not lower than the skin, and it [is] faded [dim], then the priest shall isolate him seven days.
 - **Literary (OLV):** But if the priest examines it and finds no white hair in it, and it is not deeper than the skin but has faded, then the priest shall isolate him for seven days.
-- **Dynamic (ODV):** However, if the priest examines it and sees that there is no white hair in it, that it is not lower than the surrounding skin, and that it has faded, the priest must isolate him for seven days.
+- **Dynamic (ODV):** Suppose the priest examines it and finds no white hair, it is not lower than the skin, and it has faded. Then the priest must isolate him for seven days.
 - *Exegetical Note:* Last of the 3 plene feminine הִיא tokens in Leviticus 13 (13:21#13 וְהִיא כֵהָה, contrasting with 17 Qere Perpetuum הִוא forms, including the exact parallel וְהִוא כֵהָה in v. 26!). Feminine adjective כֵהָה (H3544 ‘dim, faded’) corresponds to Swete LXX ἀμαυρά, while feminine אֵינֶנָּה + שְׁפָלָה (‘it is not lower’) agrees with the feminine swelling/bright-spot (note Swete LXX adds τοῦ χρωτός ‘of the body’ after δέρματος).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἴδῃ ὁ ἱερεύς, καὶ ἰδοὺ οὐκ ἔστιν ἐν αὐτῷ θρὶξ λευκή, καὶ ταπεινὸν μὴ ᾖ ἀπὸ τοῦ δέρματος τοῦ χρωτός, καὶ αὐτὴ ᾖ ἀμαυρά, ἀφοριεῖ αὐτὸν ὁ ἱερεὺς ἑπτὰ ἡμέρας.`
 
@@ -3082,7 +3082,7 @@
 
 - **Analytical (OAV):** And if spreading it spreads on the skin, then the priest shall declare him unclean: an affliction it [is].
 - **Literary (OLV):** If it spreads further on the skin, then the priest shall pronounce him unclean; it is an infection.
-- **Dynamic (ODV):** If it spreads further on the skin, the priest must declare him unclean; it is an infectious disease.
+- **Dynamic (ODV):** If it spreads further on the skin, the priest must declare him unclean. It is an infectious disease.
 - *Exegetical Note:* Second emphatic infinitive absolute פָּשֹׂה תִפְשֶׂה (‘spreading it spreads,’ 3fs referring to the swelling/bright-spot; Swete LXX drops the infinitive-absolute doubling here, reading simply ἐὰν δὲ διαχέηται). Textual and morphological note: token 9 prints the Qere Perpetuum surface form הִוא (5th of 17 surface הִוא tokens in ch. 13, here tagged 3ms in OSHB beside masculine נֶגַע though pointed feminine הִוא referencing the feminine lesion). Swete LXX expands MT’s terse נֶגַע הִוא (‘it is an affliction’) by harmonizing with v. 20: ἁφὴ λέπρας ἐστίν, ἐν τῷ ἕλκει ἐξήνθησεν (‘it is an affliction of leprosy; it has broken out in the boil’).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ διαχέηται ἐν τῷ δέρματι, καὶ μιανεῖ αὐτὸν ὁ ἱερεύς· ἁφὴ λέπρας ἐστίν, ἐν τῷ ἕλκει ἐξήνθησεν·`
 
@@ -3091,7 +3091,7 @@
 
 - **Analytical (OAV):** And if in its place [lit. under itself] the bright-spot stands [and] has not spread, [the] scar [inflammation] of the boil it [is]; and the priest shall pronounce him clean.
 - **Literary (OLV):** But if the bright spot remains in its place and has not spread, it is the scar of the boil, and the priest shall pronounce him clean.
-- **Dynamic (ODV):** But if the bright spot stays in one place and does not spread, it is simply the scar from the boil, and the priest must declare him clean.
+- **Dynamic (ODV):** But if the bright spot stays in place and does not spread, it is only the scar from the boil. The priest must declare him clean.
 - *Exegetical Note:* Idiom תַּחְתֶּיהָ תַּעֲמֹד (תַּחַת H8478 + 3fs suffix ‘in its place’ + עָמַד H5975 ‘stand’; Swete LXX κατὰ χώραν μείνῃ ‘remains in its place’) denotes a stationary, non-expanding mark (also v. 28). Introduces rare noun צָרֶבֶת (H6867, from צָרַב ‘scorch, sear,’ occurring only 3× OT: Lev 13:23, 28 and Prov 16:27), denoting the seared ‘scar’ or residual inflammation left by a healed boil or burn (Swete LXX οὐλὴ τοῦ ἕλκους ‘scar of the boil’). Sixth Qere Perpetuum הִוא in ch. 13 (13:23#9).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ κατὰ χώραν μείνῃ τὸ τηλαύγημα καὶ μὴ διαχέηται, οὐλὴ τοῦ ἕλκους ἐστίν, καὶ καθαριεῖ αὐτὸν ὁ ἱερεύς.`
 
@@ -3111,7 +3111,7 @@
 
 - **Analytical (OAV):** then the priest shall examine it, and look, [if] hair has turned white in the bright-spot and its appearance [is] deeper than the skin, skin-disease it [is]; in the burn it has broken-out [sprouted]; and the priest shall declare him unclean: an affliction of skin-disease it [is].
 - **Literary (OLV):** then the priest shall examine it, and if the hair in the bright spot has turned white and it appears deeper than the skin, it is a skin disease; it has broken out in the burn. Therefore the priest shall pronounce him unclean; it is a case of skin disease.
-- **Dynamic (ODV):** the priest must examine it. If the hair in the bright spot has turned white and the spot appears deeper than the surrounding skin, an infectious skin disease has broken out in the burn. The priest must declare him unclean; it is an infectious skin disease.
+- **Dynamic (ODV):** the priest must examine it. If its hair has turned white and the spot looks deeper than the skin, an infectious skin disease has broken out in the burn. The priest must declare him unclean. It is an infectious skin disease.
 - *Exegetical Note:* Contains two Qere Perpetuum הִוא tokens (7th and 8th of 17 in ch. 13: 13:25#14 צָרַעַת הִוא and 13:25#22 נֶגַע צָרַעַת הִוא). Notice the shift from feminine object pronoun אֹתָהּ (‘it,’ the bright spot, v. 25#2) in examination to masculine אֹתוֹ (‘him,’ the afflicted person, v. 25#18) in the forensic verdict וְטִמֵּא אֹתוֹ (Swete LXX reads masculine αὐτόν in both places). Niphal qatal נֶהְפַּךְ (‘has turned’) pairs with Qal qatal 3fs פָּרָחָה (‘it has broken out’).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται αὐτὸν ὁ ἱερεύς, καὶ ἰδοὺ μετέβαλεν θρὶξ λευκὴ εἰς τὸ αὐγάζον, καὶ ἡ ὄψις αὐτοῦ ταπεινὴ ἀπὸ τοῦ δέρματος, λέπρα ἐστίν, ἐν τῷ κατακαύματι ἐξήνθησεν· καὶ μιανεῖ αὐτὸν ὁ ἱερεύς, ἁφὴ λέπρας ἐστίν.`
 
@@ -3120,7 +3120,7 @@
 
 - **Analytical (OAV):** And if the priest examines it, and look, there is no white hair in the bright-spot and it [is] not lower than the skin, and it [is] faded [dim], then the priest shall isolate him seven days.
 - **Literary (OLV):** But if the priest examines it and finds no white hair in the bright spot, and it is not deeper than the skin but has faded, then the priest shall isolate him for seven days.
-- **Dynamic (ODV):** However, if the priest examines it and sees that there is no white hair in the bright spot, that it is not deeper than the surrounding skin, and that it has faded, the priest must isolate him for seven days.
+- **Dynamic (ODV):** Suppose the priest examines it and finds no white hair, it is not deeper than the skin, and it has faded. Then the priest must isolate him for seven days.
 - *Exegetical Note:* Mirrors v. 21 closely, replacing ‘in it’ (בָּהּ) with explicit ‘in the bright spot’ (בַּבֶּהֶרֶת) and writing Qere Perpetuum וְהִוא (9th of 17 in ch. 13, 13:26#13) where v. 21 wrote plene וְהִיא! Both feminine שְׁפָלָה (‘lower’) and כֵהָה (‘faded/dim’) agree with feminine בַּהֶרֶת (Swete LXX neuter ταπεινόν ... ἀμαυρόν matching τὸ αὐγάζον).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἴδῃ ὁ ἱερεύς, καὶ ἰδοὺ οὐκ ἔστιν ἐν τῷ αὐγάζοντι θρὶξ λευκή, καὶ ταπεινὸν μὴ ἦν ἀπὸ τοῦ δέρματος, αὐτὸ δὲ ἀμαυρόν, καὶ ἀφοριεῖ αὐτὸν ὁ ἱερεὺς ἑπτὰ ἡμέρας.`
 
@@ -3129,7 +3129,7 @@
 
 - **Analytical (OAV):** And the priest shall examine him on the seventh day; if spreading it spreads on the skin, then the priest shall declare him unclean: an affliction of skin-disease it [is].
 - **Literary (OLV):** The priest shall examine him on the seventh day. If it has spread further on the skin, then the priest shall pronounce him unclean; it is a case of skin disease.
-- **Dynamic (ODV):** On the seventh day the priest will examine him again. If the spot has spread further on the skin, the priest must declare him unclean; it is an infectious skin disease.
+- **Dynamic (ODV):** On the seventh day the priest will examine him again. If the spot has spread on the skin, the priest must declare him unclean. It is an infectious skin disease.
 - *Exegetical Note:* Third emphatic infinitive absolute פָּשֹׂה תִפְשֶׂה (‘spreading it spreads’; Swete LXX preserves the doubling with διαχύσει διαχέηται). Tenth Qere Perpetuum הִוא in ch. 13 (13:27#14). Telling Swete LXX harmonizing slip: at the end of v. 27, LXX adds ἐν τῷ ἕλκει ἐξήνθησεν (‘it has broken out in the boil’)—copying the phrase mechanically from v. 20/22 even though vv. 24–28 concern a fire burn (κατάκαυμα) rather than a boil (ἕλκος)!
 - *Septuagint (Swete LXX):* `καὶ ὄψεται αὐτὸν ὁ ἱερεὺς τῇ ἡμέρᾳ τῇ ἑβδόμῃ, ἐὰν δὲ διαχύσει διαχέηται ἐν τῷ δέρματι, καὶ μιανεῖ αὐτὸν ὁ ἱερεύς· ἁφὴ λέπρας ἐστίν, ἐν τῷ ἕλκει ἐξήνθησεν.`
 
@@ -3138,7 +3138,7 @@
 
 - **Analytical (OAV):** And if in its place [lit. under itself] the bright-spot stands [and] has not spread on the skin, and it [is] faded [dim], [the] swelling of the burn it [is]; and the priest shall pronounce him clean, for [the] scar [inflammation] of the burn it [is].
 - **Literary (OLV):** But if the bright spot remains in its place and has not spread on the skin, and has faded, it is a swelling from the burn, and the priest shall pronounce him clean; for it is the scar of the burn.
-- **Dynamic (ODV):** But if the bright spot stays in one place, has not spread on the skin, and has faded, it is only a swelling from the burn. The priest must declare him clean, because it is just the scar of the burn.
+- **Dynamic (ODV):** But if the bright spot stays in place, has not spread, and has faded, it is only a swelling from the burn. The priest must declare him clean, because it is the scar of the burn.
 - *Exegetical Note:* Remarkable triple concentration of Qere Perpetuum הִוא in a single verse (11th, 12th, and 13th of 17 in ch. 13: 13:28#8 וְהִוא, #12 הִוא, #18 הִוא). Combines שְׂאֵת הַמִּכְוָה (‘swelling of the burn,’ H7613; Swete LXX οὐλὴ τοῦ κατακαύματος) with צָרֶבֶת הַמִּכְוָה (‘scar/inflammation of the burn,’ H6867; Swete LXX χαρακτὴρ τοῦ κατακαύματος ‘mark/impression of the burn’).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ κατὰ χώραν μείνῃ τὸ αὐγάζον καὶ μὴ διαχυθῇ ἐν τῷ δέρματι, αὐτὴ δὲ ᾖ ἀμαυρά, ἡ οὐλὴ τοῦ κατακαύματός ἐστιν, καὶ καθαριεῖ αὐτὸν ὁ ἱερεύς· ὁ γὰρ χαρακτὴρ τοῦ κατακαύματός ἐστιν.`
 
@@ -3158,7 +3158,7 @@
 
 - **Analytical (OAV):** then the priest shall examine the affliction, and look, [if] its appearance [is] deeper than the skin, and in it [is] thin yellow [golden] hair, then the priest shall declare him unclean: a scalp-infection [scall] it [is]; skin-disease of the head or the beard it [is].
 - **Literary (OLV):** then the priest shall examine the infection, and if it appears deeper than the skin and there is thin yellow hair in it, then the priest shall pronounce him unclean; it is an itch, a skin disease of the head or the beard.
-- **Dynamic (ODV):** the priest must examine the infection. If it appears deeper than the surrounding skin and has thin yellow hair growing in it, the priest must declare the person unclean. It is a scalp or beard infection—an infectious skin disease of the head or beard.
+- **Dynamic (ODV):** the priest must examine the infection. If it looks deeper than the skin and has thin yellow hair in it, the priest must declare the person unclean. It is a scalp or beard infection, an infectious skin disease of the head or beard.
 - *Exegetical Note:* Introduces two specialized terms for hair-follicle lesions: (1) נֶתֶק (H5424, 14× OT—occurring exclusively in Lev 13:30–37 [13×] and the colophon 14:54 [1×]; derived from נָתַק ‘pull off, tear away,’ denoting a scaly/crusty hair-destroying eruption of the scalp or beard; Swete LXX θραῦσμα ‘breaking/eruption’; locked as ‘scalp-infection [scall]’ in OAV, ‘itch’ in OLV, and ‘scalp or beard infection’ in ODV, avoiding archaic ‘scall’ in OLV/ODV); and (2) rare color adjective צָהֹב (H6669 ‘yellow, gleaming golden-yellow,’ occurring strictly 3× OT here at vv. 30, 32, 36; cognate verb צָהַב H6668 ‘gleam’ occurs at Ezra 8:27; Swete LXX ξανθίζουσα ‘yellowish’) paired with דָּק (H1851 ‘thin, fine’; LXX λεπτή).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεὺς τὴν ἁφήν, καὶ ἰδοὺ ἡ ὄψις αὐτῆς ἐνκοιλοτέρα τοῦ δέρματος, ἐν αὐτῇ δὲ θρὶξ ξανθίζουσα λεπτή, καὶ μιανεῖ αὐτὸν ὁ ἱερεύς· θραῦσμά ἐστιν, λέπρα τῆς κεφαλῆς ἢ λέπρα τοῦ πώγωνός ἐστιν.`
 
@@ -3167,7 +3167,7 @@
 
 - **Analytical (OAV):** And when the priest examines the affliction of the scalp-infection, and look, its appearance [is] not deeper than the skin, and there is no black hair in it, then the priest shall isolate the affliction [afflicted-person] of the scalp-infection seven days.
 - **Literary (OLV):** And if the priest examines the infection of the itch and it does not appear deeper than the skin, yet there is no black hair in it, then the priest shall isolate the person with the itch for seven days.
-- **Dynamic (ODV):** However, if the priest examines the scalp or beard infection and sees that it does not appear deeper than the skin, yet there is no black hair growing in it, the priest must isolate the afflicted person for seven days.
+- **Dynamic (ODV):** Suppose the priest examines the scalp or beard infection and it looks no deeper than the skin, yet has no black hair. Then the priest must isolate the afflicted person for seven days.
 - *Exegetical Note:* MAJOR TEXT-CRITICAL VARIANT (MT vs. Swete LXX): MT reads וְשֵׂעָר שָׁחֹר אֵין בּוֹ (‘and there is no BLACK hair in it,’ שָׁחֹר H7838)—consistent with v. 37, where the regrowth of healthy black hair confirms healing, so its absence warrants cautious seven-day isolation. Swete LXX reads instead καὶ θρὶξ ξανθίζουσα οὐκ ἔστιν ἐν αὐτῇ (‘and there is no YELLOW hair in it,’ reflecting Hebrew צָהֹב rather than שָׁחֹר, harmonized with v. 32). All three tiers follow MT ‘black hair’ faithfully. Notice also that Swete LXX shifts Greek spelling within this single verse from τραύματος (‘wound’) to θραύσματος (‘scab/eruption’) for MT’s repeated הַנֶּתֶק.
 - *Septuagint (Swete LXX):* `καὶ ἐὰν ἴδῃ ὁ ἱερεὺς τὴν ἁφὴν τοῦ τραύματος, καὶ ἰδοὺ οὐχ ἡ ὄψις ἐνκοιλοτέρα τοῦ δέρματος, καὶ θρὶξ ξανθίζουσα οὐκ ἔστιν ἐν αὐτῇ, καὶ ἀφοριεῖ ὁ ἱερεὺς τὴν ἁφὴν τοῦ θραύσματος ἑπτὰ ἡμέρας·`
 
@@ -3212,7 +3212,7 @@
 
 - **Analytical (OAV):** then the priest shall examine him, and look, [if] the scalp-infection has spread on the skin, the priest shall not search [inquire] for the yellow hair: unclean he [is].
 - **Literary (OLV):** then the priest shall examine him, and if the itch has spread on the skin, the priest need not look for yellow hair; he is unclean.
-- **Dynamic (ODV):** the priest must examine him again. If the infection has spread on the skin, the priest does not need to look for yellow hair; the person is unclean.
+- **Dynamic (ODV):** the priest must examine him again. If the infection has spread on the skin, he need not look for yellow hair. The person is unclean.
 - *Exegetical Note:* Piel yiqtol לֹא־יְבַקֵּר (בָּקַר H1239 ‘inquire, examine closely, look for’; Swete LXX οὐκ ἐπισκέψεται) simplifies the secondary verdict: renewed spreading after clearance is by itself decisive proof of defiling skin disease, rendering a search for thin yellow hair (הַשֵּׂעָר הַצָּהֹב, H6669) unnecessary.
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεύς, καὶ ἰδοὺ διακέχυται τὸ θραῦσμα ἐν τῷ δέρματι, οὐκ ἐπισκέψεται ὁ ἱερεὺς περὶ τῆς τριχὸς τῆς ξανθῆς, ὅτι ἀκάθαρτός ἐστιν·`
 
@@ -3241,7 +3241,7 @@
 
 - **Analytical (OAV):** then the priest shall examine [them], and look, [if] on [the] skin of their flesh [are] dull white bright-spots, a harmless-rash [tetter] it [is] [that] has broken-out on the skin; clean he [is].
 - **Literary (OLV):** the priest shall examine them, and if the bright spots on the skin of the body are dull white, it is a harmless rash that has broken out on the skin; that person is clean.
-- **Dynamic (ODV):** the priest must examine them. If the spots on the skin are a dull white, it is only a harmless rash that has broken out on the skin; the person is clean.
+- **Dynamic (ODV):** the priest must examine them. If the spots are dull white, it is only a harmless rash on the skin. The person is clean.
 - *Exegetical Note:* OT HAPAX LEGOMENON: בֹּהַק (H933, occurring solely here in the entire Hebrew Bible; Swete LXX ἀλφός, a classical medical term for benign dull-white skin patches or vitiligo; locked as ‘harmless-rash [tetter]’ in OAV and ‘harmless rash’ in OLV/ODV). The dullness of the spots (כֵּהוֹת לְבָנֹת ‘dull white,’ H3544) distinguishes this harmless condition from deep, glistening צָרַעַת. Note Swete LXX omits כֵּהוֹת (‘dull’), repeating αὐγάζοντα λευκαθίζοντα and writing καθαρός ἐστιν twice. VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1) resumes at 13:39–40.
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεύς, καὶ ἰδοὺ ἐν δέρματι τῆς σαρκὸς αὐτοῦ αὐγάσματα αὐγάζοντα λευκαθίζοντα, ἀλφός ἐστιν, καθαρός ἐστιν· ἐξανθήσει ἐν τῷ δέρματι τῆς σαρκὸς αὐτοῦ, καθαρός ἐστιν.`
 
@@ -3252,7 +3252,7 @@
 
 - **Analytical (OAV):** And a man, when his head is made-bare [loses its hair], bald he [is]; clean he [is].
 - **Literary (OLV):** If a man loses the hair from his head, he is bald; he is clean.
-- **Dynamic (ODV):** If a man loses the hair from his head, he is simply bald; he is clean.
+- **Dynamic (ODV):** If a man loses the hair from his head, he is bald. He is clean.
 - *Exegetical Note:* Seventh Masoretic paragraph break in ch. 13 (vv. 40–44 clarify that ordinary hair loss carries zero ritual impurity, while reddish-white eruptions on bald skin are unclean). Niphal yiqtol יִמָּרֵט (מָרַט H4803 ‘be plucked smooth, become bare of hair’; Swete LXX μαδήσῃ) paired with adjective קֵרֵחַ (H7142 ‘bald [at the crown/back of the head]’; LXX φαλακρός). Override OSHB proper-name gloss ‘Rôsh’ on רֹאשׁוֹ (‘his head’). Verified Qumran witness 11Q1 is extant at 13:39–40.
 - *Septuagint (Swete LXX):* `ἐὰν δέ τινι μαδήσῃ ἡ κεφαλὴ αὐτοῦ, φαλακρός ἐστιν, καθαρός ἐστιν·`
 
@@ -3261,7 +3261,7 @@
 
 - **Analytical (OAV):** And if from [the] edge [side] of his face his head is made-bare [loses its hair], bald-foreheaded he [is]; clean he [is].
 - **Literary (OLV):** And if he loses hair from the front of his head, he is bald on his forehead; he is clean.
-- **Dynamic (ODV):** If he loses hair from the front of his scalp, he has a bald forehead; he is clean.
+- **Dynamic (ODV):** If he loses hair from the front of his scalp, he has a bald forehead. He is clean.
 - *Exegetical Note:* Construct phrase מִפְּאַת פָּנָיו (פֵּאָה H6285 ‘side, border, edge’ + פָּנִים H6440 ‘face’; Swete LXX κατὰ πρόσωπον) describes a receding frontal hairline. OT HAPAX LEGOMENON: גִּבֵּחַ (H1371 ‘bald on the forehead’; Swete LXX ἀναφάλαντος), paired with its feminine abstract noun גַּבַּחַת (‘bald forehead,’ H1372) in vv. 42–43 (and metaphorically for cloth in v. 55).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ κατὰ πρόσωπον μαδήσῃ ἡ κεφαλὴ αὐτοῦ, ἀναφάλαντός ἐστιν, καθαρός ἐστιν.`
 
@@ -3288,7 +3288,7 @@
 
 - **Analytical (OAV):** a man afflicted-with-skin-disease he [is]; unclean he [is]; declaring-unclean the priest shall declare him unclean; on his head [is] his affliction.
 - **Literary (OLV):** he is a man with a skin disease; he is unclean. The priest shall surely pronounce him unclean; his infection is on his head.
-- **Dynamic (ODV):** that man has an infectious skin disease and is unclean. The priest must certainly declare him unclean because of the infection on his head.
+- **Dynamic (ODV):** that man has an infectious skin disease and is unclean. The priest must surely declare him unclean because of the infection on his head.
 - *Exegetical Note:* First Leviticus occurrence of Qal passive participle צָרוּעַ (H6879 ‘afflicted with skin disease,’ from צָרַע; also v. 45; rendered ‘afflicted-with-skin-disease’ / ‘man with a skin disease,’ never ‘leper’—see v. 2 note). Emphatic Piel infinitive absolute + yiqtol טַמֵּא יְטַמְּאֶנּוּ (‘declaring-unclean he shall declare him unclean,’ mirrored by Swete LXX μιάνσει μιανεῖ αὐτόν) underscores the finality of the verdict. Note Swete LXX omits MT’s second verbless clause טָמֵא הוּא (‘he is unclean’). Override OSHB proper-name gloss ‘Rôsh’ on בְּרֹאשׁוֹ (‘on his head’).
 - *Septuagint (Swete LXX):* `ἄνθρωπος λεπρός ἐστιν· μιάνσει μιανεῖ αὐτὸν ὁ ἱερεύς, ἐν τῇ κεφαλῇ αὐτοῦ ἡ ἁφὴ αὐτοῦ.`
 
@@ -3319,7 +3319,7 @@
 
 - **Analytical (OAV):** And the garment, when there is in it an affliction of mildew [defiling-affliction], in a garment of wool or in a garment of linen,
 - **Literary (OLV):** When a garment has a mark of mildew in it—whether a woolen garment or a linen garment,
-- **Dynamic (ODV):** When mildew appears in a piece of clothing—whether it is made of wool or linen,
+- **Dynamic (ODV):** When mildew appears in a garment, whether wool or linen,
 - *Exegetical Note:* Eighth and final Masoretic paragraph break in ch. 13 (vv. 47–59, fabric and leather mildew). CRITICAL CHARTER & SCIENTIFIC LOCK: The seamless application of the exact same Hebrew noun צָרַעַת (H6883, 5× in vv. 47–59; Swete LXX λέπρα) to wool (צֶמֶר H6785), linen (פִּשְׁתִּים H6593 ‘flax/linen’), and leather—producing greenish or reddish spreading growths (v. 49) that corrode textiles (v. 55)—proves conclusively that biblical צָרַעַת is NOT Hansen’s disease (‘leprosy’), which is an exclusively biological human bacterial infection. Across vv. 47–59 (and ch. 14 house walls), צָרַעַת is locked as ‘mildew’ (OAV first use ‘mildew [defiling-affliction]’).
 - *Septuagint (Swete LXX):* `Καὶ ἱματίῳ ἐὰν γένηται ἐν αὐτῷ ἁφὴ λέπρας, ἐν ἱματίῳ ἐρεῷ ἢ ἐν ἱματίῳ, στιππυίνῳ,`
 
@@ -3328,7 +3328,7 @@
 
 - **Analytical (OAV):** or in warp or in weft [woof] of the linen or of the wool, or in leather [skin] or in any work [article] of leather [skin],
 - **Literary (OLV):** or in the warp or the weft of linen or wool, or in leather or in anything made of leather—
-- **Dynamic (ODV):** or in the warp or the weft of linen or wool, or in leather or anything made of leather—
+- **Dynamic (ODV):** or in the warp or weft of linen or wool, or in leather or any leather item,
 - *Exegetical Note:* CRITICAL HOMOGRAPH OVERRIDE — עֵרֶב (H6154b, 9× in vv. 48–59): Automated OSHB glosses print ‘mixture / mixed company’ (H6154a, as in Exod 12:38) on all nine occurrences here; however, paired directly with שְׁתִי (H8359 ‘warp,’ the lengthwise loom threads; Swete LXX στήμων), Hebrew עֵרֶב is decisively the technical weaving noun H6154b ‘weft / woof’ (the crosswise woven threads; Swete LXX κρόκη; BDB H6154 II). Locked consistently as ‘warp’ and ‘weft’ across all 9 occurrences in vv. 48–59. Note plural פִּשְׁתִּים (‘linen’) and singular צֶמֶר (‘wool’) reverse the order of v. 47, while מְלֶאכֶת עוֹר (H4399 + H5785, lit. ‘work of skin/leather’) covers any finished leather item.
 - *Septuagint (Swete LXX):* `ἢ ἐν στήμονι ἢ ἐν κρόκῃ, ἢ ἐν τοῖς λινοῖς ἢ ἐν τοῖς ἐρεοῖς, ἢ ἐν δέρματι ἢ ἐν παντὶ ἐργασίμῳ δέρματι,`
 
@@ -3337,7 +3337,7 @@
 
 - **Analytical (OAV):** and the affliction is greenish [yellowish-green] or reddish in the garment, or in the leather, or in the warp, or in the weft, or in any article of leather, an affliction of mildew it [is]; and it shall be shown to the priest.
 - **Literary (OLV):** if the mark is greenish or reddish in the garment, or in the leather, or in the warp, or in the weft, or in any article of leather, it is a case of mildew, and it shall be shown to the priest.
-- **Dynamic (ODV):** if the affected spot is greenish or reddish in the garment, the leather, the warp, the weft, or any leather item, it is a case of mildew and must be shown to the priest.
+- **Dynamic (ODV):** if the spot is greenish or reddish in the garment, warp, weft, or any leather item, it is mildew. It must be shown to the priest.
 - *Exegetical Note:* Reduplicated color adjectives יְרַקְרַק (H3422 ‘greenish / yellowish-green’; Swete LXX χλωρίζουσα) and אֲדַמְדָּם (H125 ‘reddish’; LXX πυρρίζουσα) vividly describe fungal mold pigments on damp textiles and hides (echoed for plastered house walls in 14:37). Rare Hophal weqatal וְהָרְאָה (רָאָה H7200 ‘be shown’) takes אֶת־הַכֹּהֵן as retained indirect object (‘it shall be shown to the priest’; contrast Swete LXX active δείξει τῷ ἱερεῖ ‘he shall show [it] to the priest,’ and LXX reversing leather before garment: ἐν τῷ δέρματι ἢ ἐν τῷ ἱματίῳ).
 - *Septuagint (Swete LXX):* `καὶ γένηται ἡ ἁφὴ χλωρίζουσα ἢ πυρρίζουσα ἐν τῷ δέρματι ἢ ἐν τῷ ἱματίῳ ἢ ἐν τῷ στήμονι ἢ ἐν τῇ κρόκῃ ἢ ἐν παντὶ σκεύει ἐργασίμῳ δέρματος, ἁφὴ λέπρας ἐστίν, καὶ δείξει τῷ ἱερεῖ.`
 
@@ -3355,7 +3355,7 @@
 
 - **Analytical (OAV):** And he shall examine the affliction on the seventh day; if the affliction has spread in the garment, or in the warp, or in the weft, or in the leather, for whatever purpose the leather is made for work, a malignant [destructive] mildew the affliction [is]; unclean it [is].
 - **Literary (OLV):** On the seventh day he shall examine the mark. If the mark has spread in the garment, or in the warp, or in the weft, or in the leather—whatever use the leather is put to—the mark is a destructive mildew; it is unclean.
-- **Dynamic (ODV):** On the seventh day he must examine the spot again. If the mildew has spread in the garment, the warp, the weft, or the leather—no matter what the leather is used for—it is a destructive mildew, and the item is unclean.
+- **Dynamic (ODV):** On the seventh day he must examine the spot again. If the mildew has spread in the garment, warp, weft, or leather, whatever its use, it is a destructive mildew. The item is unclean.
 - *Exegetical Note:* CRITICAL GLOSS OVERRIDE: Hiphil feminine participle מַמְאֶרֶת (מָאַר H3992 ‘prick painfully, corrode, be malignant/destructive,’ occurring 4× OT: Lev 13:51, 52; 14:44; and Ezek 28:24 of a ‘pricking brier’; Swete LXX ἔμμονος ‘persistent, abiding’) is mis-glossed in automated OSHB as ‘excite hostility.’ Locked consistently across Lev 13–14 as ‘malignant [destructive] mildew’ (OAV) and ‘destructive mildew’ (OLV/ODV). Note MT כִּי introduces the conditional protasis (‘if/that’; Swete LXX ἐὰν δέ and supplies explicit subject ὁ ἱερεύς). Relative clause לְכֹל אֲשֶׁר־יֵעָשֶׂה הָעוֹר לִמְלָאכָה (Niphal yiqtol of עָשָׂה H6213) covers any functional leather article (sandals, pouches, belts, wineskins).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεὺς τὴν ἁφὴν τῇ ἡμέρᾳ τῇ ἑβδόμῃ· ἐὰν δὲ διαχέηται ἡ ἁφὴ ἐν τῷ ἱματίῳ ἢ ἐν τῷ στήμονι ἢ ἐν τῇ κρόκῃ ἢ ἐν τῷ δέρματι, κατὰ πάντα ὅσα ἂν ποιηθῇ δέρματα ἐν τῇ ἐργασίᾳ, λέπρα ἔμμονός ἐστιν ἡ ἁφή· ἀκάθαρτός ἐστιν.`
 
@@ -3364,7 +3364,7 @@
 
 - **Analytical (OAV):** And he shall burn-up the garment, or the warp, or the weft, in the wool or in the linen, or any article of leather in which the affliction is; for a malignant [destructive] mildew it [is]; in the fire it shall be burned-up.
 - **Literary (OLV):** He shall burn up the garment, or the warp or the weft, whether of wool or of linen, or any article of leather in which the mark appears; for it is a destructive mildew. It shall be burned up in the fire.
-- **Dynamic (ODV):** He must burn the garment, the warp or weft of wool or linen, or any leather article that has the mildew, because it is a destructive mildew; it must be completely burned up in the fire.
+- **Dynamic (ODV):** He must burn the garment, the warp or weft of wool or linen, or any leather article with the mildew. Because it is a destructive mildew, it must be burned in the fire.
 - *Exegetical Note:* Uses שָׂרַף (H8313, active Qal weqatal וְשָׂרַף and passive Niphal yiqtol 3fs תִּשָּׂרֵף ‘burn up, incinerate’; Swete LXX κατακαύσει / κατακαυθήσεται), the Torah’s strict verb for destructive incineration of waste or contaminated matter—never confused with altar-smoke verb קָטַר (H6999). Fifteenth Qere Perpetuum הִוא in ch. 13 (13:52#25). Notable Swete LXX minus: LXX omits מַמְאֶרֶת (‘destructive/persistent’) here, reading simply ὅτι λέπρα (‘because it is leprosy’) despite translating it in v. 51.
 - *Septuagint (Swete LXX):* `κατακαύσει τὸ ἱμάτιον ἢ τὸν στήμονα ἢ τὴν κρόκην, ἐν τοῖς ἐρεοῖς ἢ ἐν τοῖς λινοῖς ἢ ἐν παντὶ σκεύει δερματίνῳ ἐν ᾧ ἐὰν ᾖ ἐν αὐτῷ ἡ ἁφή· ὅτι λέπρα, ἐν πυρὶ κατακαυθήσεται.`
 
@@ -3391,7 +3391,7 @@
 
 - **Analytical (OAV):** And the priest shall examine the affliction after its being-washed, and look, [if] the affliction has not changed its color [appearance]—even though the affliction has not spread—unclean it [is]; in the fire you shall burn it up; a corrosive-eating [pitting] it [is] on its worn-back [lit. bald-crown] or on its worn-front [lit. bald-forehead].
 - **Literary (OLV):** The priest shall examine the mark after it has been washed, and if the mark has not changed its color, even though the mark has not spread, it is unclean; you shall burn it up in the fire. It is a corrosive rot, whether on the back or on the front of the fabric.
-- **Dynamic (ODV):** After the item has been washed, the priest must examine the affected spot again. If the spot has not changed its color—even if it has not spread—it is unclean, and you must burn it up in the fire. It is a corrosive rot eating away at the material, whether on the back side or the front side.
+- **Dynamic (ODV):** After it is washed, the priest must examine the spot again. If its color has not changed, even if it has not spread, it is unclean. You must burn it in the fire. It is corrosive rot eating into the material, back or front.
 - *Exegetical Note:* Three notable philological gems converge in v. 55: (1) Rare passive infinitive הֻכַּבֵּס (Hothpaal/Hophal-reflexive of כָּבַס H3526, occurring only in vv. 55–56 in the entire OT, taking accusative marker אֶת before its subject!). (2) Noun עֵינוֹ (עַיִן H5869, overriding OSHB ‘partridge-spring’) clearly means ‘its color / surface appearance’ (Swete LXX τὴν ὄψιν), illuminating the idiom בְּעֵינָיו in vv. 5 and 37; notice concessive וְהַנֶּגַע לֹא־פָשָׂה (‘even though the mark has not spread’). (3) OT HAPAX LEGOMENON פְּחֶתֶת (H6356, from פָּחַת ‘hollow out, eat away’—‘corrosive rot / pitting’) plus 16th Qere Perpetuum הִוא (13:55#21) followed by a vivid Hebrew textile metaphor reusing the exact two human baldness nouns from vv. 42–43: בְּקָרַחְתּוֹ אוֹ בְגַבַּחְתּוֹ (lit. ‘on its back-baldness or on its front-baldness,’ i.e., threadbare rot on the underside/inside or outer/front face of the fabric!). Swete LXX paraphrases the bold metaphor completely: ἐστήρισται ἐν τῷ ἱματίῳ ἢ ἐν τῷ στήμονι ἢ ἐν τῇ κρόκῃ (‘it is fixed in the garment or in the warp or in the weft’). Notice 2ms address תִּשְׂרְפֶנּוּ (‘you shall burn it up,’ also v. 57).
 - *Septuagint (Swete LXX):* `καὶ ὄψεται ὁ ἱερεὺς μετὰ τὸ πλυθῆναι αὐτὸ τὴν ἁφήν, καὶ ἥδε μὴ μετέβαλεν τὴν ὄψιν ἡ ἁφή, καὶ ἡ ἁφὴ οὐ διαχεῖται, ἀκάθαρτόν ἐστιν, ἐν πυρὶ κατακαυθήσεται· ἐστήρισται ἐν τῷ ἱματίῳ ἢ ἐν τῷ στήμονι ἢ ἐν τῇ κρόκῃ.`
 
@@ -3400,7 +3400,7 @@
 
 - **Analytical (OAV):** And if the priest examines [it], and look, the affliction has faded [grown dim] after its being-washed, then he shall tear it out from the garment, or from the leather, or from the warp, or from the weft.
 - **Literary (OLV):** But if the priest examines it and the mark has faded after being washed, then he shall tear it out from the garment, or from the leather, or from the warp, or from the weft.
-- **Dynamic (ODV):** However, if the priest examines it and sees that the spot has faded after being washed, he must tear the affected section out of the garment, the leather, the warp, or the weft.
+- **Dynamic (ODV):** If the priest examines it and the spot has faded after washing, he must tear out that section. He must remove it from the garment, leather, warp, or weft.
 - *Exegetical Note:* Second and final OT occurrence of passive infinitive הֻכַּבֵּס (taking accusative אֹתוֹ, matching v. 55). Rather than destroying a salvageable garment when the mold fades (Piel כֵּהָה, H3544), the priest excises the compromised patch (Qal weqatal וְקָרַע, קָרַע H7167 ‘tear out’; Swete LXX ἀπορρήξει) to preserve the rest of the fabric or hide.
 - *Septuagint (Swete LXX):* `καὶ ἐὰν ἴδῃ ὁ ἱερεύς, καὶ ᾖ ἀμαυρὰ ἡ ἁφὴ μετὰ τὸ πλυθῆναι αὐτό, ἀπορρήξει αὐτὸ ἀπὸ τοῦ ἱματίου ἢ ἀπὸ τοῦ δέρματος ἢ ἀπὸ τοῦ στήμονος ἢ ἀπὸ τῆς κρόκης.`
 
@@ -3409,7 +3409,7 @@
 
 - **Analytical (OAV):** And if it appears again in the garment, or in the warp, or in the weft, or in any article of leather, breaking-out [sprouting] it [is]; in the fire you shall burn it up, that in which the affliction [is].
 - **Literary (OLV):** If it appears again in the garment, or in the warp, or in the weft, or in any article of leather, it is breaking out anew; you shall burn up in the fire whatever has the mark in it.
-- **Dynamic (ODV):** If the mildew reappears in the garment, the warp, the weft, or any leather item, it is actively spreading; you must burn the contaminated item in the fire.
+- **Dynamic (ODV):** If the mildew reappears in the garment, warp, weft, or any leather item, it is spreading. You must burn the contaminated item in the fire.
 - *Exegetical Note:* Niphal feminine yiqtol תֵּרָאֶה (‘it appears,’ H7200) and feminine participle פֹּרַחַת (‘breaking out,’ H6524; Swete LXX supplies explicit subject λέπρα ἐξανθοῦσά ἐστιν) refer back to feminine צָרַעַת (‘mildew’). Seventeenth and final Qere Perpetuum הִוא in Leviticus 13 (13:57#14). Notice 2ms active תִּשְׂרְפֶנּוּ (‘you shall burn it up,’ taking appositional object אֵת אֲשֶׁר־בּוֹ הַנָּגַע ‘that in which the affliction is’; Swete LXX smooths to passive κατακαυθήσεται).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ὀφθῇ ἔτι ἐν τῷ ἱματίῳ ἢ ἐν τῷ στήμονι ἢ ἐν τῇ κρόκῃ ἢ ἐν παντὶ σκεύει δερματίνῳ, λέπρα ἐξανθοῦσά ἐστιν· ἐν πυρὶ κατακαυθήσεται ἐν ᾧ ἐστὶν ἡ ἁφή.`
 
@@ -3418,7 +3418,7 @@
 
 - **Analytical (OAV):** And the garment, or the warp, or the weft, or any article of leather which you wash, and the affliction departs from them, then it shall be washed a second time, and it shall be clean.
 - **Literary (OLV):** But the garment, or the warp, or the weft, or any article of leather that you wash, if the mark departs from them, shall be washed a second time, and then it shall be clean.
-- **Dynamic (ODV):** However, if the mildew disappears from the garment, the warp, the weft, or any leather item after you wash it, it must be washed a second time, and then it will be clean.
+- **Dynamic (ODV):** If the mildew disappears from the garment, warp, weft, or leather item after you wash it, wash it again. Then it will be clean.
 - *Exegetical Note:* Contrasts 2ms Piel yiqtol תְּכַבֵּס (‘which you wash’) with passive Pual weqatal וְכֻבַּס שֵׁנִית (‘then it shall be washed a second time,’ H3526; Swete LXX renders both passive πλυθήσεται) once the mark departs (Qal weqatal וְסָר, סוּר H5493 ‘turn aside, depart’; plural suffix מֵהֶם ‘from them’ spans the disjunctive list of items, whereas Swete LXX smooths to singular ἀπ᾽ αὐτοῦ). Final Qal weqatal וְטָהֵר (‘and it shall be clean’) restores the salvaged item to normal camp use.
 - *Septuagint (Swete LXX):* `καὶ τὸ ἱμάτιον ἢ ὁ στήμων ἢ ἡ κρόκη ἢ πᾶν σκεῦος δερμάτινον ὃ πλυθήσεται καὶ ἀποστήσεται ἀπ᾽ αὐτοῦ ἡ ἁφή, καὶ πλυθήσεται τὸ δεύτερον· καθαρὸν ἔσται.`
 
@@ -3485,7 +3485,7 @@
 
 - **Analytical (OAV):** As for the live bird, he shall take it, and the cedar-wood, and the scarlet of crimson-worm [scarlet yarn], and the hyssop, and he shall dip them and the live bird in [the] blood of the slaughtered bird over the living [running] water.
 - **Literary (OLV):** He shall take the live bird, together with the cedarwood, the scarlet yarn, and the hyssop, and dip them and the live bird in the blood of the bird that was slaughtered over the running water.
-- **Dynamic (ODV):** He must then take the live bird along with the cedarwood, the scarlet yarn, and the hyssop, and dip them and the live bird into the blood of the bird that was slaughtered over the running water.
+- **Dynamic (ODV):** He must then take the live bird, cedarwood, scarlet yarn, and hyssop. He will dip them all into the blood of the bird slaughtered over running water.
 - *Exegetical Note:* FOUR OSHB OVERRIDES: All three tokens of חַי (H2416, הַחַיָּה bis ‘live’ and הַחַיִּים ‘living/running’) print ‘kinsfolk,’ and עַל (H5921, ‘over’) prints ‘forasmuch as.’ Preserves MT’s emphatic casus pendens opening (אֶת־הַצִּפֹּר הַחַיָּה יִקַּח אֹתָהּ, ‘As for the live bird, he shall take it’; echoed closely in Swete LXX) and its explicit double resumption (וְטָבַל אוֹתָם וְאֵת הַצִּפֹּר הַחַיָּה, ‘and dip them and the live bird,’ טָבַל H2881). The cedarwood handle, bound with scarlet yarn to the absorbent hyssop bunch, formed an effective ceremonial sprinkler alongside the live bird.
 - *Septuagint (Swete LXX):* `καὶ τὸ ὀρνίθιον τὸ ζῶν, λήμψεται αὐτὸ καὶ τὸ ξύλον τὸ κέδρινον καὶ τὸ κλωστὸν κόκκινον καὶ τὸν ὕσσωπον, καὶ βάψει αὐτὰ καὶ τὸ ὀρνίθιον τὸ ζῶν εἰς τὸ αἷμα τοῦ ὀρνιθίου τοῦ σφαγέντος ἐφ᾽ ὕδατι ζῶντι·`
 
@@ -3503,7 +3503,7 @@
 
 - **Analytical (OAV):** And the one being-cleansed shall wash his garments, and shave all his hair, and bathe in the water, and he shall be clean; and afterward he may come into the camp, yet he shall dwell outside his tent seven days.
 - **Literary (OLV):** The one who is to be cleansed shall wash his clothes, shave off all his hair, and bathe in water, and he shall be clean. After that he may come into the camp, but he shall remain outside his tent for seven days.
-- **Dynamic (ODV):** The person being cleansed must wash his clothes, shave off all his hair, and bathe in water; then he will be ceremonially clean. After that he may return to the camp, but he must stay outside his own tent for seven days.
+- **Dynamic (ODV):** The person being cleansed must wash his clothes, shave off all his hair, and bathe in water. Then he will be clean. He may return to the camp, but he must stay outside his tent for seven days.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Piel וְכִבֶּס (כָּבַס H3526, ‘wash [clothes]’) prints ‘highway of fuller’s,’ and Piel וְגִלַּח (גָּלַח H1548, ‘shave’) prints ‘be bald.’ Strictly maintains the Torah’s verb distinction between laundering fabric (כָּבַס) and bathing the body (Qal וְרָחַץ, רָחַץ H7364). Notice the graded stages of restoration: after this initial outside-camp cleansing, the person is ‘clean’ (וְטָהֵר) enough to re-enter the camp (אֶל־הַמַּחֲנֶה), yet remains excluded from domestic intimacy inside his own tent (מִחוּץ לְאָהֳלוֹ) for a seven-day transitional threshold prior to full sanctuary access (vv. 9–20). NOTABLE SWETE LXX ADAPTATION: LXX renders MT לְאָהֳלוֹ (‘his tent’) as ἔξω τοῦ οἴκου αὐτοῦ (‘outside his house’), adapting the Sinai wilderness setting to settled life in the land.
 - *Septuagint (Swete LXX):* `καὶ πλυνεῖ ὁ καθαρισθεὶς τὰ ἱμάτια αὐτοῦ, καὶ ξυρηθήσεται αὐτοῦ πᾶσαν τὴν τρίχα, καὶ λούσεται ἐν ὕδατι, καὶ καθαρὸς ἔσται, καὶ μετὰ ταῦτα εἰσελεύσεται εἰς τὴν παρεμβολήν· καὶ διατρίψει ἔξω τοῦ οἴκου αὐτοῦ ἑπτὰ ἡμέρας.`
 
@@ -3512,7 +3512,7 @@
 
 - **Analytical (OAV):** And it shall be on the seventh day [that] he shall shave all his hair—his head and his beard and [the] eyebrows of his eyes—even all his hair he shall shave; and he shall wash his garments and bathe his flesh in the water, and he shall be clean.
 - **Literary (OLV):** On the seventh day he shall shave off all his hair—his head, his beard, and his eyebrows; he shall shave off all his hair. Then he shall wash his clothes and bathe his body in water, and he shall be clean.
-- **Dynamic (ODV):** On the seventh day he must shave off all his hair—his head, his beard, his eyebrows, and the rest of his hair. Then he must wash his clothes and bathe his body in water, and he will be clean.
+- **Dynamic (ODV):** On the seventh day he must shave off all his hair, including his head, beard, eyebrows, and body hair. He must wash his clothes and bathe in water, and he will be clean.
 - *Exegetical Note:* SIX CRITICAL OSHB OVERRIDES: Both tokens of גָּלַח (H1548, ‘shave’) print ‘be bald,’ רֹאשׁוֹ (H7218, ‘his head’) prints ‘Rôsh,’ גַּבֹּת (גַּב H1354, ‘arches / brows’) prints ‘back; mound; bulwarks,’ עֵינָיו (עַיִן H5869, ‘his eyes’) prints ‘partridge-spring,’ and וְכִבֶּס (כָּבַס H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Together, גַּבֹּת עֵינָיו (lit. ‘the arches of his eyes’; Swete LXX τὰς ὀφρύας) unambiguously means ‘his eyebrows’—the sole occurrence of this anatomical idiom in the Hebrew Bible. Total removal of all hair (accentuated by repeating וְאֶת־כָּל־שְׂעָרוֹ יְגַלֵּחַ) symbolizes total rebirth from prior impurity (similar to Levitical consecration in Num 8:7). Notice Swete LXX turns both active shaving verbs into passive ξυρηθήσεται (‘he shall be shaved’) and renders בְּשָׂרוֹ (‘his flesh/body’) as τὸ σῶμα αὐτοῦ.
 - *Septuagint (Swete LXX):* `καὶ ἔσται τῇ ἡμέρᾳ τῇ ἑβδόμῃ ξυρηθήσεται πᾶσαν τὴν τρίχα αὐτοῦ, τὴν κεφαλὴν αὐτοῦ καὶ τὸν πώγωνα καὶ τὰς ὀφρύας καὶ πᾶσαν τὴν τρίχα αὐτοῦ ξυρηθήσεται· καὶ πλυνεῖ τὰ ἱμάτια καὶ λούσεται τὸ σῶμα αὐτοῦ ὕδατι, καὶ καθαρὸς ἔσται.`
 
@@ -3523,7 +3523,7 @@
 
 - **Analytical (OAV):** And on the eighth day he shall take two unblemished male-lambs, and one unblemished ewe-lamb, a daughter of her year [a year old], and three tenths [of an ephah] of fine-flour [as] a grain-offering mixed with the oil, and one log of oil.
 - **Literary (OLV):** On the eighth day he shall take two unblemished male lambs, and one unblemished ewe lamb a year old, and three-tenths of an ephah of fine flour for a grain offering mixed with oil, and one log of oil.
-- **Dynamic (ODV):** On the eighth day he must bring two male lambs without defect, one year-old ewe lamb without defect, three-tenths of an ephah of fine flour mixed with olive oil for a grain offering, and one log of oil.
+- **Dynamic (ODV):** On the eighth day he must bring two male lambs and one year-old ewe lamb, all without defect. He must also bring three-tenths of an ephah of fine flour mixed with oil for a grain offering, and one log of oil.
 - *Exegetical Note:* CRITICAL OSHB OVERRIDE: Qal passive participle בְּלוּלָה (בָּלַל H1101a, ‘mixed / mingled [with oil]’; Swete LXX πεφυραμένης) prints erroneous homograph gloss ‘to give provender’ (H1101b). Introduces Pericope 2 (vv. 10–20, eighth-day sanctuary re-admission): the three animals—two unblemished male lambs (כְבָשִׂים תְּמִימִים, locked תָּמִים H8549; Swete LXX adds ἐνιαυσίους ‘a year old’ to match the ewe lamb) for the guilt/reparation and burnt offerings plus one year-old ewe lamb (כַבְשָׂה ... בַּת־שְׁנָתָהּ) for the sin/purification offering—correspond to three tenths of an ephah (שְׁלֹשָׁה עֶשְׂרֹנִים, ~6.6 liters total, one-tenth per lamb, cf. Num 15:4) of fine flour (סֹלֶת H5560) for a locked grain offering (מִנְחָה H4503). FIRST OF ONLY 5 OT OCCURRENCES OF לֹג (H3849, ‘log’—all 5 occur exclusively in Lev 14:10, 12, 15, 21, 24!): the smallest biblical liquid measure (one-twelfth of a hin, roughly 0.3 liters or 10 fluid ounces; Swete LXX translates κοτύλη ‘kotylē’).
 - *Septuagint (Swete LXX):* `καὶ τῇ ἡμέρᾳ τῇ ὀγδόῃ λήμψεται δύο ἀμνοὺς ἐνιαυσίους ἀμώμους, καὶ πρόβατον ἐνιαύσιον ἄμωμον, καὶ τρία δέκατα σεμιδάλεως εἰς θυσίαν πεφυραμένης ἐν ἐλαίῳ, καὶ κοτύλην ἐλαίου μίαν·`
 
@@ -3541,7 +3541,7 @@
 
 - **Analytical (OAV):** And the priest shall take the one male-lamb and bring it near for a guilt-offering [reparation-offering], along with the log of oil, and he shall wave [elevate] them [as] a wave-offering [elevation-offering] before [the face of] YHWH.
 - **Literary (OLV):** The priest shall take one of the male lambs and offer it for a guilt offering, along with the log of oil, and wave them as a wave offering before Yahweh.
-- **Dynamic (ODV):** Then the priest will take one of the male lambs and present it as a reparation offering, together with the log of oil, and present them as a special offering before Yahweh.
+- **Dynamic (ODV):** The priest will take one male lamb as a reparation offering, along with the log of oil. He will present them as a special offering before Yahweh.
 - *Exegetical Note:* Third of 11× H3068 tokens (יְהוָה). OSHB OVERRIDE: Hiphil weqatal וְהֵנִיף (נוּף H5130, ‘wave / elevate / present ritually’) includes erroneous gloss ‘besprinkle.’ Harmonizes locked אָשָׁם (H817, ‘guilt-offering [reparation-offering]’ in OAV, ‘guilt offering’ in OLV, ‘reparation offering’ in ODV; Swete LXX τῆς πλημμελίας; cf. 5:14–26; 7:1–7) and locked תְּנוּפָה (H8573, ‘wave-offering [elevation-offering]’ in OAV, ‘wave offering’ in OLV, ‘special offering’ in ODV; Swete LXX ἀφόρισμα, harmonized with 8:27, 29). Uniquely in the Torah, this guilt-offering lamb is waved ALIVE before Yahweh alongside the log of oil prior to slaughter (v. 13), likely compensating for the healed person’s prolonged deprivation from sanctuary worship and obligations during quarantine.
 - *Septuagint (Swete LXX):* `καὶ λήμψεται ὁ ἱερεὺς τὸν ἀμνὸν τὸν ἕνα, καὶ προσάξει αὐτὸν τῆς πλημμελίας, καὶ τὴν κοτύλην τοῦ ἐλαίου, καὶ ἀφοριεῖ αὐτὸ ἀφόρισμα ἔναντι Κυρίου.`
 
@@ -3550,7 +3550,7 @@
 
 - **Analytical (OAV):** And he shall slaughter the male-lamb in [the] place where he slaughters the sin-offering [purification-offering] and the burnt-offering, in [the] holy place; for like the sin-offering, the guilt-offering [is]—it [belongs] to the priest; a holiness of holinesses [most holy] it [is].
 - **Literary (OLV):** And he shall slaughter the lamb in the place where the sin offering and the burnt offering are slaughtered, in the holy place; for the guilt offering, like the sin offering, belongs to the priest; it is most holy.
-- **Dynamic (ODV):** He will slaughter the lamb in the sacred area where the purification offering and the burnt offering are slaughtered, because the reparation offering, like the purification offering, belongs to the priest; it is most holy.
+- **Dynamic (ODV):** He will slaughter the lamb where the purification offering and burnt offering are slaughtered. Like the purification offering, the reparation offering belongs to the priest. It is most holy.
 - *Exegetical Note:* Directly echoes Lev 7:1–7 (especially 7:2, 6–7): the guilt-offering lamb is slaughtered in the courtyard north of the bronze altar (1:11; 6:18; בִּמְקוֹם הַקֹּדֶשׁ = the consecrated courtyard precinct, NOT the covered Holy Place inside the Tent), and its meat belongs exclusively to the officiating priest as superlative קֹדֶשׁ קָדָשִׁים (‘most holy,’ locked H6944 bis). Harmonizes locked חַטָּאת (H2403, ‘sin-offering [purification-offering]’ / ‘sin offering’ / ‘purification offering’), locked עֹלָה (H5930, ‘burnt offering’), and locked אָשָׁם (H817). NOTABLE SWETE LXX DIVERGENCES: LXX shifts singular וְשָׁחַט / יִשְׁחַט to plural σφάξουσιν / σφάζουσιν, reverses the order of burnt offering before sin offering (τὰ ὁλοκαυτώματα καὶ τὰ περὶ ἁμαρτίας), and inverts the comparison clause to ‘the sin offering is like the guilt offering.’
 - *Septuagint (Swete LXX):* `καὶ σφάξουσιν τὸν ἀμνὸν ἐν τόπῳ οὗ σφάζουσιν τὰ ὁλοκαυτώματα καὶ τὰ περὶ ἁμαρτίας, ἐν τόπῳ ἁγίῳ· ἔστιν γὰρ τὸ περὶ ἁμαρτίας ὥσπερ τὸ τῆς πλημμελίας, ἔστιν τῷ ἱερεῖ· ἅγια ἁγίων ἐστίν.`
 
@@ -3559,7 +3559,7 @@
 
 - **Analytical (OAV):** And the priest shall take from [the] blood of the guilt-offering, and the priest shall put [it] upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot.
 - **Literary (OLV):** The priest shall take some of the blood of the guilt offering, and the priest shall put it on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot.
-- **Dynamic (ODV):** The priest will take some of the blood from the reparation offering and apply it to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot.
+- **Dynamic (ODV):** The priest will take blood from the reparation offering and put it on the person being cleansed. He will dab it on his right earlobe, right thumb, and right big toe.
 - *Exegetical Note:* THREE OSHB OVERRIDES: All three occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ REMARKABLE LITURGICAL PARALLEL WITH PRIESTLY ORDINATION (EXOD 29:20; LEV 8:23–24): Harmonized verbatim with 8:23–24, the officiating priest daubs blood onto the exact three right-side extremities anointed when Aaron and his sons were ordained—right ear lobe (תְּנוּךְ אֹזֶן ... הַיְמָנִית, H8571 + H241 + H3233; Swete LXX τὸν λοβὸν τοῦ ὠτὸς ... τοῦ δεξιοῦ), right thumb (בֹּהֶן יָדוֹ הַיְמָנִית, H931), and right big toe (בֹּהֶן רַגְלוֹ הַיְמָנִית). Just as ordination moved Aaron from ordinary status into priestly holiness, this extremity rite formally re-consecrates the formerly exiled sufferer into Israel’s ‘kingdom of priests’ (Exod 19:6).
 - *Septuagint (Swete LXX):* `καὶ λήμψεται ὁ ἱερεὺς ἀπὸ τοῦ αἵματος τοῦ τῆς πλημμελίας, καὶ ἐπιθήσει ὁ ἱερεὺς ἐπὶ τὸν λοβὸν τοῦ ὠτὸς τοῦ καθαριζομένου τοῦ δεξιοῦ καὶ ἐπὶ τὸ ἄκρον τῆς χειρὸς τῆς δεξιᾶς καὶ ἐπὶ τὸ ἄκρον τοῦ ποδὸς τοῦ δεξιοῦ·`
 
@@ -3586,7 +3586,7 @@
 
 - **Analytical (OAV):** And from [the] remainder of the oil that [is] upon his palm, the priest shall put upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot, upon [the] blood of the guilt-offering.
 - **Literary (OLV):** And some of the rest of the oil that is in his palm the priest shall put on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot, on top of the blood of the guilt offering.
-- **Dynamic (ODV):** Then the priest will apply some of the oil remaining in his palm to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot, right over the blood of the reparation offering.
+- **Dynamic (ODV):** Then the priest will put some oil left in his palm on the person being cleansed. He will apply it to the right earlobe, right thumb, and right big toe, over the reparation offering blood.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:16–21). FIVE OSHB OVERRIDES: All five occurrences of עַל (H5921, ‘upon / on / on top of’) print ‘forasmuch as.’ Noun יֶתֶר (H3499, ‘remainder / rest’) introduces the oil applied directly atop the guilt-offering blood (עַל דַּם הָאָשָׁם) on all three extremities—uniting sacrificial blood purification (v. 14) with joyful oil consecration (cf. 8:30). SWETE LXX HARMONIZATION: Swete LXX expands MT עַל דַּם הָאָשָׁם (‘upon the blood of the guilt offering’) to ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελίας (‘upon the place of the blood of the guilt offering’), harmonizing directly with the longer Hebrew wording in v. 28 (עַל־מְקוֹם דַּם הָאָשָׁם).
 - *Septuagint (Swete LXX):* `τὸ δὲ καταλειφθὲν ἔλαιον τὸ ὂν ἐν τῇ χειρὶ ἐπιθήσει ὁ ἱερεὺς ἐπὶ τὸν λοβὸν τοῦ ὠτὸς τοῦ καθαριζομένου τοῦ δεξιοῦ καὶ ἐπὶ τὸ ἄκρον τῆς χειρὸς τῆς δεξιᾶς καὶ ἐπὶ τὸ ἄκρον τοῦ ποδὸς τοῦ δεξιοῦ, ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελίας·`
 
@@ -3613,7 +3613,7 @@
 
 - **Analytical (OAV):** And the priest shall cause-to-ascend [offer up] the burnt-offering and the grain-offering to the altar; and the priest shall make-atonement for him, and he shall be clean.
 - **Literary (OLV):** And the priest shall offer up the burnt offering and the grain offering on the altar. Thus the priest shall make atonement for him, and he shall be clean.
-- **Dynamic (ODV):** and offer up both the burnt offering and the grain offering on the altar. In this way the priest will make atonement for him, and he will be completely clean.
+- **Dynamic (ODV):** and offer up the burnt offering and grain offering on the altar. In this way the priest will make atonement for him, and he will be clean.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:16–21). OSHB OVERRIDE: עָלָיו (H5921, ‘for him’) prints ‘forasmuch as.’ Preserves the vivid Hebrew cognate paronomasia between Hiphil weqatal וְהֶעֱלָה (עָלָה H5927, ‘cause to ascend / offer up’) and feminine noun הָעֹלָה (H5930, ‘the burnt offering [ascending offering]’), offered together with the three-tenths-ephah grain offering (הַמִּנְחָה H4503) upon the altar (הַמִּזְבֵּחָה with directional he). Final Qal weqatal וְטָהֵר (‘and he shall be clean’; Swete LXX passive καθαρισθήσεται) seals full restoration to Israel’s sanctuary worship. SWETE LXX PLUS: Swete LXX appends ἀπέναντι Κυρίου (‘before the Lord’) after ἐπὶ τὸ θυσιαστήριον; absent from MT (so no Divine Name appears in MT v. 20).
 - *Septuagint (Swete LXX):* `καὶ ἀνοίσει ὁ ἱερεὺς τὸ ὁλοκαύτωμα καὶ τὴν θυσίαν ἐπὶ τὸ θυσιαστήριον ἀπέναντι Κυρίου· καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεύς, καὶ καθαρισθήσεται.`
 
@@ -3624,7 +3624,7 @@
 
 - **Analytical (OAV):** But if poor he [is], and his hand does not reach [cannot afford it], then he shall take one male-lamb [as] a guilt-offering for a wave-offering to make-atonement for him, and one tenth [of an ephah] of fine-flour mixed with the oil for a grain-offering, and a log of oil,
 - **Literary (OLV):** But if he is poor and cannot afford so much, then he shall take one male lamb for a guilt offering to be waved, to make atonement for him, and one-tenth of an ephah of fine flour mixed with oil for a grain offering, and a log of oil,
-- **Dynamic (ODV):** However, if he is poor and cannot afford all of this, he must bring one male lamb as a reparation offering to be presented as a special offering to make atonement for him, along with one-tenth of an ephah of fine flour mixed with olive oil for a grain offering, a log of oil,
+- **Dynamic (ODV):** If he is poor and cannot afford this, he must bring one male lamb as a reparation offering. Present it as a special offering to make atonement for him. He must also bring one-tenth of an ephah of fine flour mixed with oil for a grain offering, a log of oil,
 - *Exegetical Note:* Second Masoretic paragraph break in Leviticus 14 (introducing Pericope 3, vv. 21–32: compassionate economic relief for the poor). VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1) concludes its middle ch. 14 block here (extant 14:16–21). TWO OSHB OVERRIDES: עָלָיו (H5921, ‘for him’) prints ‘forasmuch as,’ and Qal passive participle בָּלוּל (בָּלַל H1101a, ‘mixed [with oil]’) prints ‘to give provender.’ Combines adjective דַּל (H1800, ‘poor / destitute’) with idiomatic וְאֵין יָדוֹ מַשֶּׂגֶת (lit. ‘and his hand does not reach/attain,’ Hiphil participle of נָשַׂג H5381; parallel to 5:7, 11; 12:8; Swete LXX πένηται ἡ χεὶρ αὐτοῦ καὶ μὴ εὑρίσκῃ). The costly three-lamb requirement (v. 10) drops to a single guilt-offering lamb plus a proportionally reduced one-tenth ephah of fine flour (עִשָּׂרוֹן סֹלֶת אֶחָד, ~2.2 liters) and one log of oil (4th of 5 OT occurrences of לֹג H3849; Swete LXX adds μίαν ‘one’).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ πένηται ἡ χεὶρ αὐτοῦ καὶ μὴ εὑρίσκῃ, λήμψεται ἀμνὸν ἕνα εἰς ὃ ἐπλημμέλησεν εἰς ἀφαίρεμα ὥστε ἐξιλάσασθαι περὶ αὐτοῦ, καὶ δέκατον σεμιδάλεως πεφυραμένης ἐν ἐλαίῳ εἰς θυσίαν, καὶ κοτύλην ἐλαίου μίαν,`
 
@@ -3633,7 +3633,7 @@
 
 - **Analytical (OAV):** and two turtledoves or two young-pigeons [sons of a dove], such as his hand can reach [afford]; and one shall be a sin-offering [purification-offering] and the other a burnt-offering.
 - **Literary (OLV):** and two turtledoves or two young pigeons, whichever he can afford; the one shall be a sin offering and the other a burnt offering.
-- **Dynamic (ODV):** and two turtledoves or two young pigeons, whichever he can afford—one for a purification offering and the other for a burnt offering.
+- **Dynamic (ODV):** and two turtledoves or two young pigeons, whichever he can afford, one for a purification offering and one for a burnt offering.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, DJD XII) begins its Leviticus 14 coverage here (strictly extant 14:22–34 and 40–54). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Substitutes two inexpensive birds—turtledoves (תֹרִים H8449) or young pigeons (בְּנֵי יוֹנָה, H1121 + H3123; harmonized verbatim with 1:14; 5:7; 12:8)—for the ewe lamb (sin/purification offering) and second male lamb (burnt offering) of v. 10, ensuring poverty never bars a healed Israelite from full restoration to worship. Note MT uses default masculine אֶחָד ... וְהָאֶחָד (as in 12:8), whereas Swete LXX uses feminine ἡ μία ... καὶ ἡ μία agreeing with Greek τρυγόνας.
 - *Septuagint (Swete LXX):* `καὶ δύο τρυγόνας ἢ δύο νοσσοὺς περιστερῶν, ὅσα εὗρεν ἡ χεὶρ αὐτοῦ, καὶ ἔσται ἡ μία περὶ ἁμαρτίας καὶ ἡ μία εἰς ὁλοκαύτωμα·`
 
@@ -3660,7 +3660,7 @@
 
 - **Analytical (OAV):** And he shall slaughter [the] male-lamb of the guilt-offering, and the priest shall take from [the] blood of the guilt-offering and put [it] upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot.
 - **Literary (OLV):** And he shall slaughter the lamb of the guilt offering; and the priest shall take some of the blood of the guilt offering and put it on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot.
-- **Dynamic (ODV):** Then he will slaughter the lamb for the reparation offering, take some of its blood, and apply it to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot.
+- **Dynamic (ODV):** He will slaughter the reparation offering lamb and take some of its blood. He will put it on the person’s right earlobe, right thumb, and right big toe.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). THREE OSHB OVERRIDES: All three occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Repeats the ordination-like extremity blood rite of v. 14 (and 8:23–24) in full detail, underscoring that the poor worshiper receives the exact same sacred dignity and full priestly consecration as the wealthy.
 - *Septuagint (Swete LXX):* `καὶ σφάξει τὸν ἀμνὸν τῆς πλημμελίας, καὶ λήμψεται ὁ ἱερεὺς ἀπὸ τοῦ αἵματος τοῦ τῆς πλημμελίας, καὶ ἐπιθήσει ἐπὶ τὸν λοβὸν τοῦ ὠτὸς τοῦ δεξιοῦ τοῦ καθαριζομένου καὶ ἐπὶ τὸ ἄκρον τῆς χειρὸς τῆς δεξιᾶς καὶ ἐπὶ τὸ ἄκρον τοῦ ποδὸς τοῦ δεξιοῦ.`
 
@@ -3687,7 +3687,7 @@
 
 - **Analytical (OAV):** And the priest shall put [some] of the oil that [is] upon his palm upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot, upon [the] place of [the] blood of the guilt-offering.
 - **Literary (OLV):** And the priest shall put some of the oil that is in his palm on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot, in the place where the blood of the guilt offering was put.
-- **Dynamic (ODV):** He will then apply some of the oil from his palm to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot—on the exact same places where the blood of the reparation offering was applied.
+- **Dynamic (ODV):** He will put some oil from his palm on the person’s right earlobe, right thumb, and right big toe. He will apply it right over the reparation offering blood.
 - *Exegetical Note:* DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, extant 14:22–34) and 4QLevᵈ (4Q26, extant 14:27–29) are extant here. FIVE OSHB OVERRIDES: All five occurrences of עַל (H5921, ‘upon / on / in’) print ‘forasmuch as.’ Parallel to v. 17, adding explicit noun מְקוֹם (מָקוֹם H4725, ‘place’) in עַל־מְקוֹם דַּם הָאָשָׁם (‘upon the place of the blood of the guilt offering’; Swete LXX ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελίας—the exact wording LXX retrojected back into v. 17!).
 - *Septuagint (Swete LXX):* `καὶ ἐπιθήσει ὁ ἱερεὺς ἀπὸ τοῦ ἐλαίου τοῦ ἐπὶ τῆς χειρὸς αὐτοῦ ἐπὶ τὸν λοβὸν τοῦ ὠτὸς τοῦ καθαριζομένου τοῦ δεξιοῦ καὶ ἐπὶ τὸ ἄκρον τῆς χειρὸς αὐτοῦ τῆς δεξιᾶς καὶ ἐπὶ τὸ ἄκρον τοῦ ποδὸς αὐτοῦ τοῦ δεξιοῦ, ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελίας·`
 
@@ -3705,7 +3705,7 @@
 
 - **Analytical (OAV):** And he shall offer [do] the one of the turtledoves or of the young-pigeons [sons of the dove], from what his hand can reach [afford],
 - **Literary (OLV):** And he shall offer one of the turtledoves or young pigeons, whichever he can afford,
-- **Dynamic (ODV):** Then he will offer the turtledoves or the young pigeons that the person can afford—
+- **Dynamic (ODV):** Then he will offer the turtledoves or young pigeons that the person can afford,
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Syntactically forms a continuous legal period with v. 31: ‘the one’ (הָאֶחָד) introduces the pair of birds (turtledoves תֹּרִים or young pigeons בְּנֵי הַיּוֹנָה) specified according to the worshiper’s means (מֵאֲשֶׁר תַּשִּׂיג יָדוֹ, Hiphil נָשַׂג H5381), whose dual ritual assignments follow directly in v. 31.
 - *Septuagint (Swete LXX):* `καὶ ποιήσει μίαν τῶν τρυγόνων ἢ ἀπὸ τῶν νοσσῶν τῶν περιστερῶν, καθότι εὗρεν αὐτοῦ ἡ χείρ,`
 
@@ -3842,7 +3842,7 @@
 
 - **Analytical (OAV):** And he shall tear-down the house—its stones and its timber and all [the] plaster [dust] of the house—and he shall bring [them] out to outside the city, to an unclean place.
 - **Literary (OLV):** He shall tear down the house—its stones, its timber, and all the plaster of the house—and carry them outside the city to an unclean place.
-- **Dynamic (ODV):** The house must be torn down—its stones, its timber, and all its plaster—and carried outside the city to an unclean place.
+- **Dynamic (ODV):** The house must be torn down, including its stones, timber, and plaster, and carried outside the city to an unclean place.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). TWO OSHB OVERRIDES: Both tokens of בַּיִת (H1004a, ‘house’) print ‘between.’ Just as incurable fabric mildew demands incineration (13:52, 57), persistent structural fungal rot demands total demolition (Qal weqatal וְנָתַץ, נָתַץ H5422, ‘pull down / tear down,’ impersonal 3ms—pluralized in Swete LXX καθελοῦσιν ... ἐξοίσουσιν) of masonry (אֲבָנָיו), wooden roof beams/lintels (עֵצָיו, H6086), and lime mortar (עֲפַר הַבָּיִת), removing the contaminated rubble outside the city. Note Swete LXX reverses MT’s order to ‘its timber and its stones’ (τὰ ξύλα αὐτῆς καὶ τοὺς λίθους αὐτῆς).
 - *Septuagint (Swete LXX):* `καὶ καθελοῦσιν τὴν οἰκίαν, καὶ τὰ ξύλα αὐτῆς καὶ τοὺς λίθους αὐτῆς καὶ πάντα τὸν χοῦν ἐξοίσουσιν ἔξω τῆς πόλεως εἰς τόπον ἀκάθαρτον·`
 
@@ -3851,7 +3851,7 @@
 
 - **Analytical (OAV):** Moreover, the one entering into the house all [the] days of his shutting it up shall be unclean until the evening.
 - **Literary (OLV):** Anyone who enters the house while it is shut up shall be unclean until the evening.
-- **Dynamic (ODV):** Furthermore, anyone who enters the house at any time while it is closed up will be ceremonially unclean until evening.
+- **Dynamic (ODV):** Anyone who enters the house while it is closed up will be ceremonially unclean until evening.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). OSHB OVERRIDE: הַבַּיִת (H1004a, ‘the house’) prints ‘between.’ Idiomatic construct chain כָּל־יְמֵי הִסְגִּיר אֹתוֹ (lit. ‘all the days of [the priest’s] shutting it up,’ Hiphil of סָגַר H5462 functioning as a nominalized clause; Swete LXX passive πάσας τὰς ἡμέρας ἃς ἀφωρισμένη ἐστίν) imposes light evening-level uncleanness (יִטְמָא עַד־הָעָרֶב) for brief entry into a quarantined building, contrasting with the heavier laundry requirement for prolonged stays in v. 47.
 - *Septuagint (Swete LXX):* `καὶ ὁ εἰσπορευόμενος εἰς τὴν οἰκίαν πάσας τὰς ἡμέρας ἃς ἀφωρισμένη ἐστὶν ἀκάθαρτος ἔσται ἕως ἑσπέρας,`
 
@@ -3871,7 +3871,7 @@
 
 - **Analytical (OAV):** But if entering the priest enters and examines [it], and look, the affliction has not spread in the house after being-plastered [as to] the house, then the priest shall pronounce the house clean, for the affliction has been healed.
 - **Literary (OLV):** But if the priest comes and inspects it, and the mark has not spread in the house after the house was replastered, then the priest shall pronounce the house clean, for the mark is healed.
-- **Dynamic (ODV):** However, if the priest comes back to inspect it and sees that the mildew has not spread in the house after it was replastered, he must declare the house clean, because the mildew is gone.
+- **Dynamic (ODV):** Suppose the priest returns and sees that the mildew has not spread after replastering. Then he must declare the house clean, because the mildew is gone.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). THREE OSHB OVERRIDES: All three tokens of בַּיִת (H1004a, ‘house’) print ‘between.’ Opens Pericope 5 (vv. 48–57, house purification and master colophon) with emphatic infinitive absolute + finite verb בֹּא יָבֹא (‘entering he enters / indeed comes’; Swete LXX παραγενόμενος εἰσέλθῃ; note Swete LXX also doubles the negation οὐ διαχύσει οὐ διαχεῖται). Impersonal Niphal infinitive construct הִטֹּחַ (טוּחַ H2902) governs definite accusative אֶת־הַבָּיִת (‘after the house was replastered,’ same passive-plus-accusative syntax as 13:55–56). Remarkably, Niphal נִרְפָּא הַנָּגַע (‘the affliction has been healed,’ רָפָא H7495) uses the exact medical verb applied to healed human skin in 14:3, showing the deep conceptual unity between person and dwelling in Leviticus.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ παραγενόμενος εἰσέλθῃ ὁ ἱερεὺς καὶ ἴδῃ, καὶ ἰδοὺ οὐ διαχύσει οὐ διαχεῖται ἡ ἁφὴ ἐν τῇ οἰκίᾳ μετὰ τὸ ἐξαλειφθῆναι τὴν οἰκίαν, καὶ καθαριεῖ ὁ ἱερεὺς τὴν οἰκίαν, ὅτι ἰάθη ἡ ἁφή.`
 
@@ -3898,7 +3898,7 @@
 
 - **Analytical (OAV):** and he shall take the cedar-wood, and the hyssop, and the scarlet of crimson-worm [scarlet yarn], and the live bird, and dip them in [the] blood of the slaughtered bird and in the living [running] water, and sprinkle toward [on] the house seven times.
 - **Literary (OLV):** and he shall take the cedarwood, the hyssop, the scarlet yarn, and the live bird, and dip them in the blood of the slaughtered bird and in the running water, and sprinkle the house seven times.
-- **Dynamic (ODV):** Then he will take the cedarwood, the hyssop, the scarlet yarn, and the live bird, dip them into the blood of the slaughtered bird and the running water, and sprinkle the house seven times.
+- **Dynamic (ODV):** He will take the cedarwood, hyssop, scarlet yarn, and live bird, and dip them in the bird’s blood and running water. Then he will sprinkle the house seven times.
 - *Exegetical Note:* VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). FOUR OSHB OVERRIDES: Both tokens of חַי (H2416, הַחַיָּה ‘live’ and הַחַיִּים ‘living/running’) print ‘kinsfolk,’ Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap,’ and הַבַּיִת (H1004a, ‘the house’) prints ‘between.’ Preserves MT’s exact item order here (cedarwood, hyssop, scarlet yarn, live bird—reversing hyssop before scarlet yarn relative to vv. 4, 6, 49; echoed in v. 52). SWETE LXX HARMONIZATION: Swete LXX reorders MT’s list back to ‘cedarwood, scarlet yarn, hyssop, live bird’ (matching vv. 4, 6, 49) and renders וּבַמַּיִם הַחַיִּים (‘and in the running water’) as ἐφ᾽ ὕδατι ζῶντι (‘over running water,’ matching v. 6).
 - *Septuagint (Swete LXX):* `καὶ λήμψεται τὸ ξύλον τὸ κέδρινον καὶ τὸ κεκλωσμένον κόκκινον καὶ τὸν ὕσσωπον καὶ τὸ ὀρνίθιον τὸ ζῶν, καὶ βάψει αὐτὸ εἰς τὸ αἷμα τοῦ ὀρνιθίου τοῦ ἐσφαγμένου ἐφ᾽ ὕδατι ζῶντι, καὶ περιρανεῖ ἐν αὐτοῖς ἐπὶ τὴν οἰκίαν ἑπτάκις.`
 
@@ -4046,7 +4046,7 @@
 
 - **Analytical (OAV):** And everyone touching anything that was under him shall be unclean until the evening; and the one carrying them shall wash his garments and bathe in the water, and be unclean until the evening.
 - **Literary (OLV):** And whoever touches anything that was under him shall be unclean until the evening; and whoever carries those things shall wash his clothes and bathe in water, and be unclean until the evening.
-- **Dynamic (ODV):** Anyone who touches anything that was under him will be unclean until evening, and anyone who carries such items must wash his clothes and bathe in water, and he will be unclean until evening.
+- **Dynamic (ODV):** Anyone who touches anything that was under him will be unclean until evening. Whoever carries such items must wash his clothes and bathe in water, remaining unclean until evening.
 - *Exegetical Note:* OSHB OVERRIDE: יְכַבֵּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Distinguishes lighter touch (וְכָל־הַנֹּגֵעַ) of anything beneath the afflicted man (אֲשֶׁר יִהְיֶה תַחְתָּיו, e.g., riding gear or bedding—incurring evening-length impurity without laundering or bathing stated) from full physical carrying (וְהַנּוֹשֵׂא אוֹתָם, ‘whoever carries them,’ נָשָׂא H5375, which requires both laundering and bathing). Swete LXX mirrors MT closely (ὅσα ἐὰν ᾖ ὑποκάτω αὐτοῦ ... καὶ ὁ αἴρων αὐτά). DSS WITNESS: Qumran scroll 4Q23 (4QLev-Numᵃ, extant at 15:10–11 and 19–24) attests vv. 10–11.
 - *Septuagint (Swete LXX):* `καὶ πᾶς ὁ ἁπτόμενος ὅσα ἐὰν ᾖ ὑποκάτω αὐτοῦ ἀκάθαρτος ἔσται ἕως ἑσπέρας· καὶ ὁ αἴρων αὐτὰ πλυνεῖ τὰ ἱμάτια αὐτοῦ καὶ λούσεται ὕδατι, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας.`
 
@@ -4055,7 +4055,7 @@
 
 - **Analytical (OAV):** And everyone whom the one-having-a-discharge touches—and his hands he has not rinsed in the water—shall wash his garments and bathe in the water, and be unclean until the evening.
 - **Literary (OLV):** If the one with a discharge has not rinsed his hands in water and touches someone, that person shall wash his clothes and bathe in water, and be unclean until the evening.
-- **Dynamic (ODV):** If the man with a discharge has not rinsed his hands in water and touches someone, that person must wash his clothes and bathe in water, and he will be unclean until evening.
+- **Dynamic (ODV):** If the man with a discharge touches someone without rinsing his hands, that person must wash his clothes and bathe. He will be unclean until evening.
 - *Exegetical Note:* OSHB OVERRIDE: וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Circumstantial disjunctive clause וְיָדָיו לֹא־שָׁטַף בַּמָּיִם (‘without having rinsed his hands in water,’ Qal qatal of שָׁטַף H7857 ‘rinse’) introduces a practical safeguard: if the afflicted man rinses his hands first, hand contact does not convey the impurity transmitted by unwashed hands (contrast touching his body in v. 7). SWETE LXX DIFFERENCES: Swete LXX omits בַּמָּיִם after νένιπται (‘has not washed his hands’) and explicitly adds τὸ σῶμα (‘the body’) with λούσεται (‘shall bathe’). Qumran scroll 4Q23 (4QLev-Numᵃ) is extant at 15:10–11.
 - *Septuagint (Swete LXX):* `καὶ ὅσων ἐὰν ἅψηται ὁ γονορρυὴς καὶ τὰς χεῖρας οὐ νένιπται, πλυνεῖ τὰ ἱμάτια καὶ λούσεται τὸ σῶμα ὕδατι, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας.`
 
@@ -4073,7 +4073,7 @@
 
 - **Analytical (OAV):** And when the one-having-a-discharge is clean from his discharge, then he shall count for himself seven days for his purification, and wash his garments, and bathe his flesh in living [running] water; and he shall be clean.
 - **Literary (OLV):** And when the one with a discharge is cleansed of his discharge, then he shall count for himself seven days for his purification, and wash his clothes and bathe his body in running water; and he shall be clean.
-- **Dynamic (ODV):** When the man with a discharge is healed from his discharge, he must count off seven days for his purification, wash his clothes, and bathe his body in fresh running water; then he will be clean.
+- **Dynamic (ODV):** When the man is healed from his discharge, he must count off seven days for purification. He must wash his clothes and bathe in fresh running water. Then he will be clean.
 - *Exegetical Note:* THREE OSHB OVERRIDES: טָהֳרָתוֹ (H2893, ‘his purification’) includes misleading ‘menstruation,’ וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s,’ and חַיִּים (חַי H2416, ‘living / running [water]’) prints erroneous homograph gloss ‘kinsfolk.’ Once the abnormal flow ceases (וְכִי־יִטְהַר, Qal yiqtol of טָהֵר H2891), a seven-day waiting interval confirms recovery before full ritual washing in מַיִם חַיִּים (‘living / running water’—fresh spring or flowing stream water symbolizing vitality, as in 14:5–6, 50–52; Num 19:17). MAJOR SWETE LXX OMISSION: Swete LXX renders בְּמַיִם חַיִּים simply as ὕδατι (‘in water’), omitting the vital adjective חַיִּים (‘living/running’) preserved in MT (which LXX renders ὕδωρ ζῶν in ch. 14).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ καθαρισθῇ ὁ γονορρυὴς ἐκ τῆς ῥύσεως αὐτοῦ, καὶ ἐξαριθμήσεται αὐτῷ ἑπτὰ ἡμέρας εἰς τὸν καθαρισμόν, καὶ πλυνεῖ τὰ ἱμάτια αὐτοῦ καὶ λούσεται τὸ σῶμα ὕδατι, καὶ καθαρὸς ἔσται.`
 
@@ -4176,7 +4176,7 @@
 
 - **Analytical (OAV):** And if lying a man lies with her, and her menstrual-impurity comes [is] upon him, then he shall be unclean seven days; and every bed on which he lies shall be unclean.
 - **Literary (OLV):** And if any man actually lies with her and her menstrual impurity comes upon him, he shall be unclean seven days, and every bed on which he lies shall be unclean.
-- **Dynamic (ODV):** If a man has sexual relations with her and her menstrual impurity comes on him, he will be unclean for seven days, and any bed he lies on will also be unclean.
+- **Dynamic (ODV):** If a man has sexual relations with her and her menstrual impurity touches him, he is unclean for seven days. Any bed he lies on will also be unclean.
 - *Exegetical Note:* OSHB OVERRIDE: Both occurrences of עָלָיו (H5921, ‘upon him / on it’) print ‘forasmuch as.’ Emphatic Qal infinitive absolute + yiqtol שָׁכֹב יִשְׁכַּב (‘lying ... lies / actually lies,’ שָׁכַב H7901; echoed by Swete LXX cognate κοίτῃ τις κοιμηθῇ) paired with jussive וּתְהִי נִדָּתָהּ עָלָיו (‘and her menstrual impurity comes upon him,’ locked נִדָּה H5079) states the ritual consequence—seven days of severe impurity making his own bed unclean—likely addressing inadvertent onset of menstruation during intercourse; deliberate sexual relations during menstruation are later banned under the cutting-off (karet) penalty in 18:19 and 20:18. Final verse of both 4Q23 (4QLev-Numᵃ, extant 15:19–24) and 4Q26 (4QLevᵈ, extant 15:20–24) in ch. 15.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ κοίτῃ τις κοιμηθῇ μετ᾽ αὐτῆς, καὶ γένηται ἡ ἀκαθαρσία αὐτῆς ἐπ᾽ αὐτῷ, καὶ ἀκάθαρτος ἔσται ἑπτὰ ἡμέρας· καὶ πᾶσα κοίτη ἐφ᾽ ᾗ ἂν κοιμηθῇ ἐπ᾽ αὐτῆς ἀκάθαρτος ἔσται.`
 
@@ -4187,7 +4187,7 @@
 
 - **Analytical (OAV):** And a woman, when a discharge of her blood flows many days outside [not in] [the] time of her menstrual-impurity, or when she has-a-discharge beyond her menstrual-impurity, all [the] days of [the] discharge of her uncleanness she shall be as [in the] days of her menstrual-impurity: unclean [is] she.
 - **Literary (OLV):** And if a woman has a discharge of blood for many days outside the time of her menstrual impurity, or if it continues beyond her menstrual impurity, all the days of her unclean discharge she shall be as in the days of her menstrual impurity; she is unclean.
-- **Dynamic (ODV):** When a woman has a flow of blood for many days outside her regular monthly period, or if her bleeding continues beyond her normal menstrual impurity, she will be ceremonially unclean for all the days of her abnormal discharge, just as during her menstrual period.
+- **Dynamic (ODV):** Suppose a woman bleeds for many days outside her regular period, or beyond her normal monthly time. She will be ceremonially unclean throughout that abnormal discharge, as during her menstrual period.
 - *Exegetical Note:* WLC opens the fourth and final paragraph break of ch. 15, introducing Section A′ of the chiasm: abnormal, non-menstrual female hemorrhage (vv. 25–30), directly balancing abnormal male discharge (vv. 2–15). THREE OSHB OVERRIDES: רַבִּים (רַב H7227, ‘many’) prints ‘chief,’ אוֹ (H176, ‘or’) prints ‘desire,’ and עַל (H5921, temporal ‘beyond / in addition to’; Swete LXX μετά ‘after’) prints ‘forasmuch as.’ QERE PERPETUUM: Final token 24 הִוא (written הוא, pointed feminine הִוא) is the third and final Pentateuchal 3fs Qere Perpetuum pronoun in ch. 15. Notice the syntactic shift from 3ms יָזוּב (agreeing with masculine subject זוֹב דָּמָהּ, ‘a flow of her blood flows’) to 3fs תָזוּב (agreeing with אִשָּׁה, ‘she has a discharge’). CANONICAL NEW TESTAMENT ECHO: This exact rule directly illuminates the twelve-year hemorrhaging woman in Mark 5:25–34 (par. Matt 9:20–22; Luke 8:43–48), whose chronic bleeding placed her in prolonged ritual exclusion until she touched Jesus’s cloak in faith—and instead of contracting impurity, Jesus transmitted healing purity to make her clean.
 - *Septuagint (Swete LXX):* `Καὶ γυνὴ ἐὰν ῥέῃ ῥύσει αἵματος ἡμέρας πλείους οὐκ ἐν καιρῷ τῆς ἀφέδρου αὐτῆς, ἐὰν καὶ ῥέῃ μετὰ τὴν ἄφεδρον αὐτῆς, πᾶσαι αἱ ἡμέραι ῥύσεως ἀκαθαρσίας αὐτῆς καθάπερ αἱ ἡμέραι τῆς ἀφέδρου, ἀκάθαρτος ἔσται.`
 
@@ -4196,7 +4196,7 @@
 
 - **Analytical (OAV):** Every bed on which she lies all [the] days of her discharge shall be to her like [the] bed of her menstrual-impurity; and every article on which she sits shall be unclean, like [the] uncleanness of her menstrual-impurity.
 - **Literary (OLV):** Every bed on which she lies all the days of her discharge shall be to her as the bed of her menstrual impurity, and everything on which she sits shall be unclean, as in the uncleanness of her menstrual impurity.
-- **Dynamic (ODV):** Any bed she lies on during the days of her discharge will be unclean like her bed during her monthly period, and anything she sits on will be unclean just as during her menstrual impurity.
+- **Dynamic (ODV):** Any bed she lies on during her discharge is unclean, like her bed during her monthly period. Anything she sits on is unclean, as during her menstrual impurity.
 - *Exegetical Note:* OSHB OVERRIDE: Both occurrences of עָלָיו (עַל H5921, ‘on it’) print ‘forasmuch as.’ Extends the transmission rules of normal menstruation (v. 20) across the full duration of an abnormal hemorrhage (כָּל־יְמֵי זוֹבָהּ), using locked נִדָּה (H5079, ‘menstrual impurity’) twice (כְּמִשְׁכַּב נִדָּתָהּ and כְּטֻמְאַת נִדָּתָהּ). Swete LXX closely follows MT (κατὰ τὴν κοίτην τῆς ἀφέδρου ... κατὰ τὴν ἀκαθαρσίαν τῆς ἀφέδρου), omitting only the feminine possessive pronouns on ἀφέδρου and ῥύσεως.
 - *Septuagint (Swete LXX):* `καὶ πᾶσαν κοίτην ἐφ᾽ ἣν ἂν κοιμηθῇ ἐπ᾽ αὐτῆς πάσας τὰς ἡμέρας τῆς ῥύσεως κατὰ τὴν κοίτην τῆς ἀφέδρου ἔσται αὐτῇ, καὶ πᾶν σκεῦος ἐφ᾽ ὃ ἐὰν καθίσῃ ἐπ᾽ αὐτὸ ἀκάθαρτον ἔσται κατὰ τὴν ἀκαθαρσίαν τῆς ἀφέδρου.`
 
@@ -4205,7 +4205,7 @@
 
 - **Analytical (OAV):** And everyone touching them shall be unclean, and shall wash his garments and bathe in the water, and be unclean until the evening.
 - **Literary (OLV):** And whoever touches those things shall be unclean, and shall wash his clothes and bathe in water, and be unclean until the evening.
-- **Dynamic (ODV):** Anyone who touches those things will be unclean; that person must wash his clothes and bathe in water, and he will be unclean until evening.
+- **Dynamic (ODV):** Anyone who touches those things will be unclean. That person must wash his clothes and bathe in water, remaining unclean until evening.
 - *Exegetical Note:* OSHB OVERRIDE: וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Preposition + 3mp suffix בָּם (‘them’) refers back to the contaminated bed and seats of v. 26 (matching vv. 21–22 for normal menstruation). MAJOR SWETE LXX DIVERGENCE: Against MT plural בָּם (‘them’), Swete LXX reads feminine singular πᾶς ὁ ἁπτόμενος αὐτῆς (‘whoever touches her’), shifting the object of touch directly to the woman herself (and also inserting τὸ σῶμα ‘the body’ with λούσεται).
 - *Septuagint (Swete LXX):* `πᾶς ὁ ἁπτόμενος αὐτῆς ἀκάθαρτος ἔσται, καὶ πλυνεῖ τὰ ἱμάτια καὶ λούσεται τὸ σῶμα ὕδατι, καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας.`
 
@@ -4261,7 +4261,7 @@
 
 - **Analytical (OAV):** and [of] the one-who-is-unwell in her menstrual-impurity, and [of] the one-having-a-discharge [with] his discharge, for the male and for the female, and for a man who lies with an unclean [woman].”
 - **Literary (OLV):** and for her who is unwell with her menstrual impurity, and for anyone who has a discharge, male or female, and for a man who lies with a woman who is unclean.”
-- **Dynamic (ODV):** for a woman in her menstrual impurity, for anyone—male or female—who has a discharge, and for a man who has sexual relations with a woman who is ceremonially unclean.”
+- **Dynamic (ODV):** for a woman in her menstrual impurity, for any man or woman with a discharge, and for a man who has sexual relations with an unclean woman.”
 - *Exegetical Note:* Completes the closing summary subscription (v. 32) and closes the overarching divine speech opened in 15:2. Feminine adjective וְהַדָּוָה (דָּוֶה H1739, ‘unwell / menstruating,’ cognate with דְּוֺתָהּ in 12:2) paired with locked נִדָּה (H5079, ‘menstrual impurity’) is rendered τῇ αἱμορροούσῃ (‘the one with a flow of blood’) in Swete LXX—the exact Greek participle later echoed in Matt 9:20 of the hemorrhaging woman healed by Jesus. Clause וְהַזָּב אֶת־זוֹבוֹ לַזָּכָר וְלַנְּקֵבָה (‘whoever has a discharge, for the male and for the female’) explicitly pairs abnormal male (vv. 2–15) and abnormal female (vv. 25–30) discharges side by side, while the final phrase (וּלְאִישׁ אֲשֶׁר יִשְׁכַּב עִם־טְמֵאָה; Swete LXX μετὰ ἀποκαθημένης ‘with a secluded/menstruating woman’) summarizes v. 24.
 - *Septuagint (Swete LXX):* `καὶ τῇ αἱμορροούσῃ ἐν τῇ ἀφέδρῳ αὐτῆς, καὶ ὁ γονορρυὴς ἐν τῇ ῥύσει αὐτοῦ, τῷ ἄρσενι ἢ τῇ θηλείᾳ, καὶ τῷ ἀνδρὶ ὃς ἂν κοιμηθῇ μετὰ ἀποκαθημένης.`
 
@@ -4283,7 +4283,7 @@
 
 - **Analytical (OAV):** And YHWH said to Moses, “Speak to Aaron your brother, and let him not come at every time into the Holy Place, inside [the] curtain [inner-veil], before [the] face of the atonement-cover [propitiatory] that [is] upon the ark, so that he does not die; for in the cloud I will appear over the atonement-cover.
 - **Literary (OLV):** And Yahweh said to Moses, “Speak to Aaron your brother, that he must not come at any time he pleases into the Holy Place behind the curtain, before the atonement cover that is on the ark, so that he does not die; for I will appear in the cloud over the atonement cover.
-- **Dynamic (ODV):** Yahweh said to Moses, “Tell your brother Aaron that he must not enter the Holy Place behind the inner curtain whenever he wishes, coming before the atonement cover on the ark, or he will die; for I appear in the cloud above the atonement cover.
+- **Dynamic (ODV):** Yahweh said to Moses, “Tell your brother Aaron not to come whenever he wishes into the Holy Place behind the inner curtain, before the atonement cover on the ark. Otherwise he will die, because I appear in the cloud above the atonement cover.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant at 16:2–4. THREE OSHB OVERRIDES: מִבֵּית (בַּיִת H1004, idiomatic spatial preposition ‘inside / behind’ the curtain) erroneously prints ‘between,’ and both tokens of עַל (H5921, ‘upon / over’) print ‘forasmuch as.’ CHARTER LOCK — כַּפֹּרֶת (H3727, 7× in Lev 16: vv. 2 [2×], 13, 14 [2×], 15 [2×]): Derived from Piel כִּפֶּר (‘purge, make atonement,’ H3722), the solid gold slab atop the Ark of the Testimony (אָרוֹן H727) is rendered ‘atonement-cover [propitiatory]’ in OAV and ‘atonement cover’ in OLV/ODV rather than William Tyndale’s traditional ‘mercy seat’ (modeled on Martin Luther’s Gnadenstuhl ‘seat of grace’); Swete LXX translates ἱλαστήριον (‘place/means of propitiation/atonement’), the exact Greek term echoed in Rom 3:25 and Heb 9:5. In ch. 16, הַקֹּדֶשׁ (‘the Holy Place,’ H6944) explicitly qualified by מִבֵּית לַפָּרֹכֶת (‘inside/behind the inner curtain,’ locked פָּרֹכֶת H6532; LXX καταπέτασμα) designates the innermost sanctum (Most Holy Place). NOTABLE SWETE LXX PLUS: Swete LXX expands הָאָרֹן (‘the ark’) to τῆς κιβωτοῦ τοῦ μαρτυρίου (‘the ark of the testimony’). Phrase בֶּעָנָן אֵרָאֶה (Niphal yiqtol of רָאָה H7200, ‘I will appear / let myself be seen in the cloud’) refers either to Yahweh’s abiding theophanic glory-cloud (Exod 40:34–35) or to the protective cloud of incense required upon entry (v. 13); note negator וְלֹא יָמוּת carries final/preventive force (‘so that he does not die’). Yahweh’s continuous speech to Moses opens here and runs through v. 34a.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς Μωυσῆν Λάλησον πρὸς Ἀαρὼν τὸν ἀδελφόν σου, καὶ μὴ εἰσπορευέσθω πᾶσαν ὥραν εἰς τὸ ἅγιον ἐσώτερον τοῦ καταπετάσματος εἰς πρόσωπον τοῦ ἱλαστηρίου, ὅ ἐστιν ἐπὶ τῆς κιβωτοῦ τοῦ μαρτυρίου, καὶ οὐκ ἀποθανεῖται· ἐν γὰρ νεφέλῃ ὀφθήσομαι ἐπὶ τοῦ ἱλαστηρίου.`
 
@@ -4301,7 +4301,7 @@
 
 - **Analytical (OAV):** A holy linen tunic he shall put on, and linen undergarments shall be upon his flesh, and with a linen sash he shall gird [himself], and with a linen turban he shall wrap [his head]; holy garments [are] they, and he shall bathe his flesh in the water and put them on.
 - **Literary (OLV):** He shall put on the holy linen tunic, and have linen undergarments on his body, and tie a linen sash around himself, and wear a linen turban; these are holy garments. He shall bathe his body in water and then put them on.
-- **Dynamic (ODV):** He must put on the sacred linen tunic, with linen undergarments next to his body; he must tie a linen sash around his waist and wrap a linen turban on his head. These are sacred garments, so he must bathe his body in water before putting them on.
+- **Dynamic (ODV):** He must wear the sacred linen tunic with linen undergarments next to his body. He must tie a linen sash around his waist and wrap a linen turban on his head. These are sacred garments, so he must bathe in water before putting them on.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, extant 16:2–4; lacunose across 16:5–33). OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Strikingly, to enter the Most Holy Place on the Day of Atonement Aaron sets aside the ornate golden high-priestly regalia of Exod 28 (ephod, breastpiece, blue robe, golden frontlet) and wears four unadorned white linen (בַּד H906, 4× in this verse; 6× in ch. 16) garments: tunic (כְּתֹנֶת H3801), undergarments/drawers (מִכְנָס H4370), sash (אַבְנֵט H73), and turban (מִצְנֶפֶת H4701, paired in cognate wordplay with Qal yiqtol יִצְנֹף from צָנַף H6801 ‘wrap/wind around’). Though austere and humble, they are explicitly declared בִּגְדֵי־קֹדֶשׁ (‘holy garments,’ H899 + H6944), requiring full ritual bathing (וְרָחַץ בַּמַּיִם אֶת־בְּשָׂרוֹ, רָחַץ H7364) beforehand—the chronological prerequisite to dressing (v. 4b explains how v. 4a is carried out; Swete LXX emphasizes completeness by adding πᾶν ‘all’ before τὸ σῶμα αὐτοῦ).
 - *Septuagint (Swete LXX):* `καὶ χιτῶνα λινοῦν ἡγιασμένον ἐνδύσεται, καὶ περισκελὲς λινοῦν ἔσται ἐπὶ τοῦ χρωτὸς αὐτοῦ, καὶ ζώνῃ λινῇ ζώσεται, καὶ κίδαριν λινῆν περιθήσεται· ἱμάτια ἅγιά ἐστιν, καὶ λούσεται ὕδατι πᾶν τὸ σῶμα αὐτοῦ καὶ ἐνδύσεται αὐτά.`
 
@@ -4337,7 +4337,7 @@
 
 - **Analytical (OAV):** And Aaron shall cast [put] lots upon the two male goats: one lot for YHWH and one lot for Azazel.
 - **Literary (OLV):** And Aaron shall cast lots over the two male goats, one lot for Yahweh and the other lot for Azazel.
-- **Dynamic (ODV):** Aaron is to cast lots for the two male goats—one lot for Yahweh and the other lot for Azazel.
+- **Dynamic (ODV):** Aaron is to cast lots for the two male goats, one lot for Yahweh and the other for Azazel.
 - *Exegetical Note:* CANONICAL LANDMARK — FIRST OCCURRENCE OF עֲזָאזֵל (H5799, ‘AZAZEL,’ 4× EXCLUSIVE TO LEVITICUS 16: vv. 8, 10 [2×], 26): TWO OSHB OVERRIDES: עַל (H5921, ‘upon / over’) prints ‘forasmuch as,’ and הַשְּׂעִירִם (H8163b, ‘male goats’) prints ‘satyr; demon.’ Sacred lots (גּוֹרָלוֹת, גּוֹרָל H1486, small marked stones or wooden plaques drawn from a vessel; cf. Prov 16:33) leave the choice wholly to Yahweh (fifth of 12× H3068 tokens). Three main philological proposals have been offered for עֲזָאזֵל: (1) a proper name for a desert demon or hostile wilderness figure standing in structural antithesis to לַיהוָה (‘for Yahweh,’ cf. the desert goat-demons in 17:7 and the later fallen-angel tradition in 1 Enoch 8–10—crucially, the goat is NOT sacrificed to Azazel, but sent away alive carrying purged iniquity back to the chaotic wilderness); (2) an abstract noun meaning ‘entire removal’ (by metathesis of root ʿzl, reflected in BDB H5799); or (3) a folk compound of עֵז (‘goat’) + אָזַל (‘depart / go away’), inspiring Swete LXX τῷ ἀποπομπαίῳ (‘for the one sent away / carrying away’; εἰς τὴν ἀποπομπήν at v. 10; εἰς ἄφεσιν ‘for release’ at v. 26), Vulgate caper emissarius (‘emissary goat’), and William Tyndale’s 1530 coined English word ‘scapegoat’ (escape-goat). CHARTER LOCK: Transliterated strictly as ‘Azazel’ across all three tiers (OAV, OLV, ODV) at all four occurrences. (All Qumran manuscripts are lacunose at vv. 8–10.)
 - *Septuagint (Swete LXX):* `καὶ ἐπιθήσει Ἀαρὼν ἐπὶ τοὺς δύο χιμάρους κλῆρον ἕνα τῷ κυρίῳ καὶ κλῆρον ἕνα τῷ ἀποπομπαίῳ.`
 
@@ -4393,7 +4393,7 @@
 
 - **Analytical (OAV):** And he shall take from [the] blood of the young-bull and sprinkle [it] with his finger upon [the] front [face] of the atonement-cover eastward, and in front of the atonement-cover he shall sprinkle seven times from the blood with his finger.
 - **Literary (OLV):** He shall take some of the blood of the bull and sprinkle it with his finger on the front of the atonement cover, eastward, and in front of the atonement cover he shall sprinkle some of the blood seven times with his finger.
-- **Dynamic (ODV):** He must take some of the bull’s blood and sprinkle it with his finger on the east side of the atonement cover, and then sprinkle some of the blood with his finger seven times in front of the atonement cover.
+- **Dynamic (ODV):** He must take some of the bull’s blood and sprinkle it with his finger on the east side of the atonement cover. Then he will sprinkle blood with his finger seven times in front of the atonement cover.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both Hiphil forms of נָזָה (H5137, weqatal וְהִזָּה and yiqtol יַזֶּה, ‘sprinkle’ droplets with the finger; Swete LXX ῥανεῖ) erroneously print Qal homograph ‘spring; leap,’ and עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Fourth and fifth of 7× occurrences of locked כַּפֹּרֶת (‘atonement cover,’ H3727). Specifies an exact two-part purification sprinkling inside the Most Holy Place: first, onto the eastern front face of the atonement cover (עַל־פְּנֵי הַכַּפֹּרֶת קֵדְמָה, directional קֵדְמָה H6924 ‘eastward,’ facing the tabernacle entrance), and second, sevenfold (שֶׁבַע־פְּעָמִים, signifying complete ritual purging) on the ground/air directly in front of (לִפְנֵי) the atonement cover. (Zero extant Qumran witnesses survive at vv. 5–14.)
 - *Septuagint (Swete LXX):* `καὶ λήμψεται ἀπὸ τοῦ αἵματος τοῦ μόσχου καὶ ῥανεῖ τῷ δακτύλῳ ἐπὶ τὸ ἱλαστήριον κατὰ ἀνατολάς· κατὰ πρόσωπον τοῦ ἱλαστηρίου ῥανεῖ ἑπτάκις ἀπὸ τοῦ αἵματος τῷ δακτύλῳ.`
 
@@ -4402,7 +4402,7 @@
 
 - **Analytical (OAV):** And he shall slaughter the male goat of the sin-offering that [is] for the people and bring its blood inside the curtain, and do with its blood just as he did with [the] blood of the young-bull, and sprinkle it upon the atonement-cover and in front of the atonement-cover.
 - **Literary (OLV):** Then he shall slaughter the goat of the sin offering that is for the people and bring its blood behind the curtain, and do with its blood as he did with the blood of the bull, sprinkling it over the atonement cover and in front of the atonement cover.
-- **Dynamic (ODV):** Next he is to slaughter the goat for the people’s purification offering, carry its blood behind the inner curtain, and do with its blood just as he did with the bull’s blood, sprinkling it on the atonement cover and in front of it.
+- **Dynamic (ODV):** Next he must slaughter the goat for the people’s purification offering and carry its blood behind the inner curtain. He will do with it as he did with the bull’s blood, sprinkling it on and in front of the atonement cover.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) begins its extant Leviticus 16 preservation here (strictly extant across 16:15–29; 11Q1 remains lacunose). FIVE OSHB OVERRIDES: שְׂעִיר (H8163b, ‘male goat’) prints ‘satyr; demon’; לָעָם (עַם H5971, ‘for the people’) prints ‘kinsman’; מִבֵּית (בַּיִת H1004, ‘inside / behind’ the curtain) prints ‘between’; Hiphil וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap’; and עַל (H5921) prints ‘forasmuch as.’ Sixth and seventh (final) occurrences of locked כַּפֹּרֶת (‘atonement cover,’ H3727) in Leviticus. Repeating the exact blood choreography of v. 14 with the blood of Israel’s goat, Aaron purges the inner sanctum on behalf of the entire nation. Note Swete LXX adds ἔναντι Κυρίου (‘before the Lord’) after τοῦ λαοῦ.
 - *Septuagint (Swete LXX):* `καὶ σφάξει τὸν χίμαρον τὸν περὶ τῆς ἁμαρτίας τὸν περὶ τοῦ λαοῦ ἔναντι Κυρίου, καὶ εἰσοίσει ἀπὸ τοῦ αἵματος αὐτοῦ ἐσώτερον τοῦ καταπετάσματος, καὶ ποιήσει τὸ αἷμα αὐτοῦ ὃν τρόπον ἐποίησεν τὸ αἷμα τοῦ μόσχου, καὶ ῥανεῖ τὸ αἷμα αὐτοῦ ἐπὶ τὸ ἱλαστήριον κατὰ πρόσωπον τοῦ ἱλαστηρίου,`
 
@@ -4411,7 +4411,7 @@
 
 - **Analytical (OAV):** And he shall make-atonement for the Holy Place because of [from] [the] uncleannesses of [the] sons of Israel and because of their transgressions, for all their sins; and thus he shall do for [the] tent of meeting that dwells with them in [the] midst of their uncleannesses.
 - **Literary (OLV):** Thus he shall make atonement for the Holy Place because of the impurities of the people of Israel and because of their transgressions, all their sins. And so he shall do for the tent of meeting, which dwells with them in the midst of their impurities.
-- **Dynamic (ODV):** In this way he will make atonement for the Holy Place because of the uncleanness and rebellions of the Israelites—all their sins. He must do the same for the tent of meeting, which remains among them in the midst of their uncleanness.
+- **Dynamic (ODV):** In this way he will make atonement for the Holy Place because of Israel’s uncleanness, rebellions, and all their sins. He must do the same for the tent of meeting, standing among them in their uncleanness.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, extant 16:15–29). TWO OSHB OVERRIDES: עַל (H5921, ‘for / over’) and וְכֵן (כֵּן H3651, ‘and thus / so’) both print ‘forasmuch as.’ Articulates the theological rationale of Yom Kippur’s sanctuary blood-rites: Israel’s accumulated ritual impurities (טֻמְאֹת, H2932), willful rebellions (פִּשְׁעֵיהֶם, פֶּשַׁע H6588), and comprehensive moral sins (לְכָל־חַטֹּאתָם, H2403—moral sense) spiritually pollute Yahweh’s dwelling from afar, threatening divine departure unless annually purged (כָּפַר H3722, cognate with Akkadian kuppuru ‘wipe clean / decontaminate’). Remarkably, Qal active participle הַשֹּׁכֵן (locked שָׁכַן H7931, ‘which dwells’) personifies the tent of meeting itself as abiding ‘with them in the midst of their uncleannesses’ (Swete LXX softens the bold personification to τῇ ἐκτισμένῃ ‘which has been built/established’). Clause ‘and so he shall do for the tent of meeting’ extends the identical bull-and-goat sprinkling ritual to the outer chamber (the Holy Place before the curtain).
 - *Septuagint (Swete LXX):* `καὶ ἐξιλάσεται τὸ ἅγιον ἀπὸ τῶν ἀκαθαρσιῶν τῶν υἱῶν Ἰσραὴλ καὶ ἀπὸ τῶν ἀδικημάτων αὐτῶν περὶ πασῶν τῶν ἁμαρτιῶν αὐτῶν· καὶ οὕτω ποιήσει τῇ σκηνῇ τοῦ μαρτυρίου τῇ ἐκτισμένῃ ἐν αὐτοῖς ἐν μέσῳ τῆς ἀκαθαρσίας αὐτῶν.`
 
@@ -4420,7 +4420,7 @@
 
 - **Analytical (OAV):** And no person [any human] shall be in [the] tent of meeting when he enters to make-atonement in the Holy Place until he comes out, and he has made-atonement for himself and for his household and for all [the] assembly of Israel.
 - **Literary (OLV):** No one may be in the tent of meeting from the time he enters to make atonement in the Holy Place until he comes out and has made atonement for himself and for his household and for all the assembly of Israel.
-- **Dynamic (ODV):** No one else may be inside the tent of meeting from the time Aaron goes in to make atonement in the Holy Place until he comes out, having made atonement for himself, for his household, and for the entire assembly of Israel.
+- **Dynamic (ODV):** No one else may be inside the tent of meeting from when Aaron enters to make atonement in the Holy Place until he leaves. He will make atonement for himself, his household, and the entire assembly of Israel.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, extant 16:15–29). OSHB OVERRIDE: בֵּיתוֹ (בַּיִת H1004, ‘his household’) prints ‘between.’ Hebrew universal negation כָּל־אָדָם לֹא־יִהְיֶה (lit. ‘every human shall not be’ = ‘no one at all shall be’) enforces total solitude inside the entire tent of meeting—excluding even Aaron’s fellow priests—during the high priest’s solitary mediation (cf. Heb 9:7). Locked קָהָל (H6951, ‘assembly’; Swete LXX συναγωγῆς υἱῶν Ἰσραήλ) encompasses the entire covenant community alongside Aaron and his priestly household.
 - *Septuagint (Swete LXX):* `καὶ πᾶς ἄνθρωπος οὐκ ἔσται ἐν τῇ σκηνῇ τοῦ μαρτυρίου, εἰσπορευομένου αὐτοῦ ἐξιλάσασθαι ἐν τῷ ἁγίῳ, ἕως ἂν ἐξέλθῃ· καὶ ἐξιλάσεται περὶ αὑτοῦ καὶ τοῦ οἴκου αὐτοῦ, καὶ περὶ πάσης συναγωγῆς υἱῶν Ἰσραήλ.`
 
@@ -4459,7 +4459,7 @@
 - *Ketiv/Qere:* Ketiv `ידו` / Qere `יָדָיו`
 - **Analytical (OAV):** And Aaron shall lay [press] both his hands upon [the] head of the live male goat and confess over it all [the] iniquities of [the] sons of Israel and all their transgressions, with respect to all their sins; and he shall put them upon [the] head of the male goat and send [it] away by [the] hand of a designated [timely] man into the wilderness.
 - **Literary (OLV):** And Aaron shall lay both his hands on the head of the live goat, and confess over it all the iniquities of the people of Israel, and all their transgressions, all their sins; and he shall put them on the head of the goat and send it away into the wilderness in the care of a designated man.
-- **Dynamic (ODV):** Aaron is to lay both hands on the head of the live goat and confess over it all the wickedness and rebellion of the Israelites—all their sins—placing them on the goat’s head. He will then send the goat away into the wilderness in the care of an appointed man.
+- **Dynamic (ODV):** Aaron must lay both hands on the live goat’s head and confess Israel’s wickedness, rebellion, and all their sins. He will place them on the goat’s head and send it into the wilderness with an appointed man.
 - *Exegetical Note:* MASORETIC KETIV / QERE HARD LOCK (16:21): The Masoretic Ketiv (consonantal written text) reads defective ידו (singular/defective dual ‘his hand[s]’), whereas the Masoretic Qere (traditional read text, followed in all primary tiers) points dual יָדָיו (‘his [two] hands’), corroborated explicitly by the immediately preceding feminine dual numeral שְׁתֵּי (‘both / two,’ H8147), by Swete LXX τὰς χεῖρας αὐτοῦ (‘his hands’), and by the Samaritan Pentateuch (ידיו). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) is extant across 16:15–29 (whereas 11QpaleoLevᵃ [11Q1] is lacunose here). Uniquely in Leviticus, Aaron leans BOTH hands (contrast the single hand יָדוֹ in ordinary animal sacrifices, Lev 1:4; 3:2; 4:4) to symbolize total corporate transfer of guilt. TEN OSHB OVERRIDES: Three tokens of עַל (H5921) print ‘forasmuch as’; both tokens of רֹאשׁ (H7218, ‘head’) print ‘Rôsh’; both tokens of הַשָּׂעִיר (H8163b, ‘male goat’) print ‘satyr; demon’; הַחַי (H2416a, ‘live’) prints ‘kinsfolk’; Hithpael וְהִתְוַדָּה (יָדָה H3034, ‘confess’; Swete LXX ἐξαγορεύσει) erroneously prints Qal ‘throw; cast; shoot’; and directional הַמִּדְבָּרָה (H4057a, ‘into the wilderness’) prints ‘mouth.’ The comprehensive sin triad—עֲוֺנֹת (‘iniquities / twisted guilt,’ H5771), פִּשְׁעֵיהֶם (‘rebellious transgressions,’ H6588), and חַטֹּאתָם (‘sins,’ H2403)—leaves no category of offense unconfessed. HAPAX LEGOMENON: אִישׁ עִתִּי (עִתִּי H6261, derived from עֵת ‘appointed time,’ occurring ONLY here in the OT; Swete LXX ἀνθρώπου ἑτοίμου ‘a ready man’) denotes a designated attendant standing ready for the appointed task.
 - *Septuagint (Swete LXX):* `καὶ ἐπιθήσει Ἀαρὼν τὰς χεῖρας αὐτοῦ ἐπὶ τὴν κεφαλὴν τοῦ χιμάρου τοῦ ζῶντος, καὶ ἐξαγορευσει ἐπ᾽ αὐτοῦ πάσας τὰς ἀνομίας τῶν υἱῶν Ἰσραὴλ καὶ πάσας τὰς ἀδικίας αὐτῶν καὶ πάσας τὰς ἁμαρτίας αὐτῶν, καὶ ἐπιθήσει αὐτὰς ἐπὶ τὴν κεφαλὴν τοῦ χιμάρου τοῦ ζῶντος, καὶ ἐξαποστελεῖ ἐν χειρὶ ἀνθρώπου ἑτοίμου εἰς τὴν ἔρημον·`
 
@@ -4506,7 +4506,7 @@
 
 - **Analytical (OAV):** And the one who sends-away the male goat to Azazel shall wash his garments and bathe his flesh in water, and afterward he may come into the camp.
 - **Literary (OLV):** The one who sends the goat away to Azazel shall wash his clothes and bathe his body in water, and afterward he may enter the camp.
-- **Dynamic (ODV):** The man who sent the goat away to Azazel must wash his clothes and bathe his body in water; after that, he may return to the camp.
+- **Dynamic (ODV):** The man who sent the goat away to Azazel must wash his clothes and bathe in water. After that, he may return to the camp.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, extant 16:15–29). THREE OSHB OVERRIDES: הַשָּׂעִיר (H8163b, ‘male goat’) prints ‘satyr; demon’; locked עֲזָאזֵל (H5799, fourth and final occurrence in Scripture—transliterated ‘Azazel’ across all three tiers; Swete LXX paraphrases τὸν διεσταλμένον εἰς ἄφεσιν ‘the one set apart for release’) prints ‘entire removal’; and כֵן (H3651, in וְאַחֲרֵי־כֵן ‘and afterward’) prints ‘forasmuch as.’ Because the designated attendant handled the sin-laden goat banished to the wilderness (vv. 21–22), he contracts temporary ritual impurity and must launder his clothes (Piel כָּבַס H3526) and bathe his body (Qal רָחַץ H7364) before re-entering the locked camp (מַחֲנֶה H4264).
 - *Septuagint (Swete LXX):* `καὶ ὁ ἐξαποστέλλων τὸν χίμαρον τὸν διεσταλμένον εἰς ἄφεσιν πλυνεῖ τὰ ἱμάτια καὶ λούσεται τὸ σῶμα αὐτοῦ ὕδατι, καὶ μετὰ ταῦτα εἰσελεύσεται εἰς τὴν παρεμβολήν.`
 
@@ -4515,7 +4515,7 @@
 
 - **Analytical (OAV):** And the young-bull of the sin-offering and the male goat of the sin-offering, whose blood was brought in to make-atonement in the Holy Place, one shall bring outside the camp; and they shall burn in the fire their hides and their flesh and their dung.
 - **Literary (OLV):** And the bull for the sin offering and the goat for the sin offering, whose blood was brought in to make atonement in the Holy Place, shall be carried outside the camp; their hides, their flesh, and their dung shall be burned in the fire.
-- **Dynamic (ODV):** The bull and the goat for the purification offerings, whose blood was brought into the Holy Place to make atonement, must be taken outside the camp, and their hides, flesh, and offal must be burned with fire.
+- **Dynamic (ODV):** Take the purification offering bull and goat outside the camp, since their blood entered the Holy Place to make atonement. Their hides, flesh, and offal must be burned with fire.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, extant 16:15–29). OSHB OVERRIDE: שְׂעִיר (H8163b, ‘male goat’) prints ‘satyr; demon.’ Following the rule of Lev 4:11–12, 21 and 6:30 (MT 6:23), purification offerings whose blood is brought inside the sanctuary cannot be eaten by the priests because they have absorbed the sanctuary’s defilement; instead, their entire carcasses—hides (עוֹר H5785), flesh (בָּשָׂר H1320), and dung/entrail-contents (פֶּרֶשׁ H6569)—are carried outside the camp (אֶל־מִחוּץ לַמַּחֲנֶה; Swete LXX ἔξω τῆς παρεμβολῆς, directly cited typologically in Heb 13:11–13) and incinerated with Qal שָׂרַף (H8313, disposal burning, contrasting with altar offering קָטַר in v. 25). Note the Hebrew syntax: Hophal passive הוּבָא retains the object marker אֶת־דָּמָם (‘whose blood was brought in’), and impersonal 3ms Hiphil יוֹצִיא (‘one shall bring out’ / passive ‘shall be carried out’; Swete LXX plural ἐξοίσουσιν) shifts to 3cp וְשָׂרְפוּ (‘they shall burn’).
 - *Septuagint (Swete LXX):* `καὶ τὸν μόσχον τὸν περὶ τῆς ἁμαρτίας καὶ τὸν χίμαρον τὸν περὶ τῆς ἁμαρτίας, ὧν τὸ αἷμα εἰσηνέχθη ἐξιλάσασθαι ἐν τῷ ἁγίῳ, ἐξοίσουσιν αὐτὰ ἔξω τῆς παρεμβολῆς, καὶ κατακαύσουσιν αὐτὰ ἐν πυρί, καὶ τὰ δέρματα αὐτῶν καὶ τὰ κρέα αὐτῶν καὶ τὴν κόπρον αὐτῶν.`
 
@@ -4524,7 +4524,7 @@
 
 - **Analytical (OAV):** And the one who burns them shall wash his garments and bathe his flesh in water, and afterward he may come into the camp.
 - **Literary (OLV):** The one who burns them shall wash his clothes and bathe his body in water, and afterward he may enter the camp.
-- **Dynamic (ODV):** The one who burns them must wash his clothes and bathe his body in water; after that, he may return to the camp.
+- **Dynamic (ODV):** The one who burns them must wash his clothes and bathe in water. After that, he may return to the camp.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, extant 16:15–29). OSHB OVERRIDE: כֵן (H3651, in וְאַחֲרֵי־כֵן ‘and afterward’) prints ‘forasmuch as.’ Exact structural parallel to v. 26: just as the attendant who dismissed the live goat to Azazel contracted ritual impurity by transporting Israel’s confessed sins, so the attendant who incinerated the defilement-absorbing carcasses outside the camp (Qal active participle הַשֹּׂרֵף, שָׂרַף H8313) must launder his garments (כָּבַס) and bathe (רָחַץ) before re-entering the camp.
 - *Septuagint (Swete LXX):* `ὁ δὲ κατακαίων αὐτὰ πλυνεῖ τὰ ἱμάτια καὶ λούσεται τὸ σῶμα αὐτοῦ ὕδατι, καὶ μετὰ ταῦτα εἰσελεύσεται εἰς τὴν παρεμβολήν.`
 
@@ -4535,7 +4535,7 @@
 
 - **Analytical (OAV):** And it shall be for you a statute forever: in the seventh month, on the tenth of the month, you shall afflict [humble] your souls [yourselves] and do no work at all, [neither] the native-born nor the sojourner who sojourns in your midst.
 - **Literary (OLV):** And it shall be a perpetual statute for you: in the seventh month, on the tenth day of the month, you shall afflict yourselves and shall do no work at all, neither the native-born nor the sojourner who resides among you.
-- **Dynamic (ODV):** This is to be a lasting statute for you: on the tenth day of the seventh month you must deny yourselves and do no work at all—neither the native-born nor the resident alien living among you.
+- **Dynamic (ODV):** This is a lasting statute for you. On the tenth day of the seventh month, deny yourselves and do no work, whether native-born or resident alien living among you.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) reaches its final extant verse in Leviticus 16 here (16:15–29; vv. 30–33 have zero extant Qumran witnesses). TWO CRITICAL OSHB OVERRIDES: Piel yiqtol תְּעַנּוּ (עָנָה H6031b, ‘afflict / humble / deny’) erroneously prints homograph ‘be occupied; busied with’ (H6031c); and Qal active participle הַגָּר (גּוּר H1481a, ‘who sojourns / resides’) prints homograph ‘dread; be afraid’ (H1481c). Shifts from Aaron’s ritual actions (vv. 2–28) to the whole congregation’s perpetual annual obligations (locked חֻקַּת עוֹלָם, H2708 + H5769) on the tenth day of the seventh month (Tishri 10, matching Lev 23:27–32 and Num 29:7). NOTABLE SWETE LXX MINUS: Codex Vaticanus (Swete LXX base) omits בֶּעָשׂוֹר לַחֹדֶשׁ (‘on the tenth of the month’) here, reading simply ἐν τῷ μηνὶ τῷ ἑβδόμῳ (‘in the seventh month’). Idiom תְּעַנּוּ אֶת־נַפְשֹׁתֵיכֶם (Swete LXX ταπεινώσατε τὰς ψυχὰς ὑμῶν ‘humble your souls’) is the classic biblical expression for penitent fasting and self-denial (explicitly linked with fasting in Ps 35:13 and Isa 58:3, 5; cf. Acts 27:9 ‘the Fast’). Strict total-cessation work ban (כָּל־מְלָאכָה לֹא תַעֲשׂוּ ‘do no work at all,’ matching the weekly Sabbath in 23:3 and stricter than festival ‘laborious work’ bans) binds both the native-born (אֶזְרָח H249) and the locked sojourner/resident alien (גֵּר H1616).
 - *Septuagint (Swete LXX):* `Καὶ ἔσται τοῦτο ὑμῖν νόμιμον αἰώνιον· ἐν τῷ μηνὶ τῷ ἑβδόμῳ ταπεινώσατε τὰς ψυχὰς ὑμῶν καὶ πᾶν ἔργον οὐ ποιήσετε, ὁ αὐτόχθων καὶ ὁ προσήλυτος ὁ προσκείμενος ἐν ὑμῖν.`
 
@@ -4544,7 +4544,7 @@
 
 - **Analytical (OAV):** For on this day he shall make-atonement for you to cleanse you; from all your sins before [the face of] YHWH you shall be clean.
 - **Literary (OLV):** For on this day atonement shall be made for you to cleanse you; you shall be clean before Yahweh from all your sins.
-- **Dynamic (ODV):** For on this day atonement will be made for you to cleanse you; then you will be clean from all your sins before Yahweh.
+- **Dynamic (ODV):** On this day atonement will be made for you to cleanse you. You will be clean from all your sins before Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE: עֲלֵיכֶם (עַל H5921, ‘for you’) prints ‘forasmuch as.’ Climactic theological promise of the Day of Atonement, uniting Piel כִּפֶּר (impersonal/priestly 3ms יְכַפֵּר ‘he shall make atonement’ / ‘atonement shall be made’) with both transitive Piel לְטַהֵר (‘to cleanse you’) and intransitive Qal תִּטְהָרוּ (‘you shall be clean,’ טָהֵר H2891) in the presence of Yahweh (eleventh of 12× H3068 tokens). Notice the Masoretic accentuation (athnach on אֶתְכֶם) links ‘from all your sins before Yahweh’ directly with the concluding verb ‘you shall be clean,’ whereas Swete LXX attaches ἀπὸ πασῶν τῶν ἁμαρτιῶν ὑμῶν ἔναντι Κυρίου to the infinitive καθαρίσαι ὑμᾶς, closing with standalone καὶ καθαρισθήσεσθε (‘and you shall be cleansed’).
 - *Septuagint (Swete LXX):* `ἐν γὰρ τῇ ἡμέρᾳ ταύτῃ ἐξιλάσεται περὶ ὑμῶν, καθαρίσαι ὑμᾶς ἀπὸ πασῶν τῶν ἁμαρτιῶν ὑμῶν ἔναντι Κυρίου· καὶ καθαρισθήσεσθε.`
 
@@ -4553,7 +4553,7 @@
 
 - **Analytical (OAV):** A Sabbath of solemn-rest it [is] for you, and you shall afflict [humble] your souls [yourselves]—a statute forever.
 - **Literary (OLV):** It is a Sabbath of solemn rest for you, and you shall afflict yourselves; it is a perpetual statute.
-- **Dynamic (ODV):** It is a Sabbath of complete rest for you, and you must deny yourselves; it is a lasting statute.
+- **Dynamic (ODV):** It is a Sabbath of complete rest for you, and you must deny yourselves. It is a lasting statute.
 - *Exegetical Note:* OSHB OVERRIDE: Piel weqatal וְעִנִּיתֶם (עָנָה H6031b, ‘afflict / humble / deny’) erroneously prints ‘be occupied; busied with.’ First occurrence in Leviticus of the superlative construct phrase שַׁבַּת שַׁבָּתוֹן (locked שַׁבָּת H7676 + intensive abstract שַׁבָּתוֹן H7677, occurring only 11× across the entire OT—all in Exodus [3×] and Leviticus [8×]; OAV ‘Sabbath of solemn-rest,’ OLV ‘Sabbath of solemn rest,’ ODV ‘Sabbath of complete rest’; Swete LXX σάββατα σαββάτων ἀνάπαυσις), reserved exclusively for total cessation on the weekly Sabbath (Exod 31:15; 35:2; Lev 23:3), the Day of Atonement (Lev 16:31; 23:32), and the seventh Sabbatical Year (Lev 25:4). Reaffirms self-denial (fasting and humility) as a perpetual statute (חֻקַּת עוֹלָם).
 - *Septuagint (Swete LXX):* `σάββατα σαββάτων ἀνάπαυσις αὕτη ἔσται ὑμῖν, καὶ ταπεινώσετε τὰς ψυχὰς ὑμῶν· νόμιμον αἰώνιον.`
 
@@ -4562,7 +4562,7 @@
 
 - **Analytical (OAV):** And the priest who is anointed [whom one anoints] and who is ordained [whose hand one fills] to serve-as-priest in place of his father shall make-atonement, and he shall put on the linen garments, the holy garments,
 - **Literary (OLV):** And the priest who is anointed and ordained to serve as priest in his father’s place shall make atonement; he shall put on the linen garments, the holy garments,
-- **Dynamic (ODV):** The priest who is anointed and ordained to succeed his father as high priest is to make atonement; he must put on the sacred linen garments
+- **Dynamic (ODV):** The priest anointed and ordained to succeed his father will make atonement. He must put on the sacred linen garments
 - *Exegetical Note:* Establishes hereditary continuity beyond Aaron’s lifetime: the Day of Atonement ritual passes to each successor high priest—identified by two active impersonal 3ms verbs functioning as passives (rendered plural in Swete LXX χρίσωσιν ... τελειώσουσιν): אֲשֶׁר־יִמְשַׁח אֹתוֹ (‘whom one anoints’ = ‘who is anointed,’ מָשַׁח H4886, cf. Lev 8:12) and וַאֲשֶׁר יְמַלֵּא אֶת־יָדוֹ (‘whose hand one fills’ = ‘who is ordained / installed,’ classic Priestly ordination idiom מִלֵּא יָד from Exod 28:41; 29:9; Lev 8:33) to serve as priest (Piel infinitive לְכַהֵן, H3547) in place of his father (תַּחַת אָבִיו). Reaffirms the white linen vestments (בִּגְדֵי הַבָּד, v. 4) appositionally called בִּגְדֵי הַקֹּדֶשׁ (‘the holy garments’).
 - *Septuagint (Swete LXX):* `ἐξιλάσεται ὁ ἱερεύς, ὃν ἂν χρίσωσιν αὐτὸν καὶ ὃν ἂν τελειώσουσιν τὰς χεῖρας αὐτοῦ ἱερατεύειν μετὰ τὸν πατέρα αὐτοῦ, καὶ ἐνδύσεται τὴν στολὴν τὴν λινῆν, στολὴν ἁγίαν·`
 
@@ -4580,7 +4580,7 @@
 
 - **Analytical (OAV):** And this shall be for you a statute forever, to make-atonement for [the] sons of Israel for [from] all their sins once in the year.” And he did just as YHWH commanded Moses.
 - **Literary (OLV):** And this shall be a perpetual statute for you, to make atonement for the people of Israel for all their sins once a year.” And he did just as Yahweh commanded Moses.
-- **Dynamic (ODV):** This is to be a lasting statute for you, to make atonement for the Israelites for all their sins once a year.” And he did just as Yahweh had commanded Moses.
+- **Dynamic (ODV):** This is to be a lasting statute for you, to make atonement for the Israelites for all their sins once a year.” And he did as Yahweh had commanded Moses.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) resumes extant preservation here at 16:34 (continuing unbroken into 17:1–5). OSHB OVERRIDE: עַל (H5921, ‘for’) prints ‘forasmuch as.’ Closes Yahweh’s continuous speech opened in v. 2 with the threefold seal ‘a perpetual statute’ (חֻקַּת עוֹלָם, vv. 29, 31, 34), explicitly limiting inner-sanctum entry to אַחַת בַּשָּׁנָה (‘once a year’; Swete LXX ἅπαξ τοῦ ἐνιαυτοῦ, echoed verbatim in Heb 9:7). The brief narrative compliance colophon וַיַּעַשׂ כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה (twelfth and final H3068 token in ch. 16) leaves the 3ms subject of Qal wayyiqtol וַיַּעַשׂ (‘and he did’) implicit—referring either to Aaron executing the Day of Atonement rite as prescribed or to Moses faithfully delivering the instructions to Aaron (cf. v. 2); Swete LXX resolves the ambiguity by shifting to a future passive linked to the previous clause: ἅπαξ τοῦ ἐνιαυτοῦ ποιηθήσεται (‘once a year it shall be done, as the Lord commanded Moses’).
 - *Septuagint (Swete LXX):* `καὶ ἔσται τοῦτο ὑμῖν νόμιμον αἰώνιον ἐξιλάσκεσθαι περὶ τῶν υἱῶν Ἰσραὴλ ἀπὸ πασῶν τῶν ἁμαρτιῶν αὐτῶν· ἅπαξ τοῦ ἐνιαυτοῦ ποιηθήσεται, καθὰ συνέταξεν Κύριος τῷ Μωυσῇ.`
 
@@ -4629,7 +4629,7 @@
 
 - **Analytical (OAV):** This is so that [the] sons of Israel may bring their sacrifices that they [are] sacrificing upon [the] face of the open field, and bring them to YHWH, to [the] entrance of [the] tent of meeting, to the priest, and sacrifice them [as] sacrifices of peace-offerings to YHWH.
 - **Literary (OLV):** This is so that the people of Israel may bring their sacrifices that they sacrifice in the open field, that they may bring them to Yahweh, to the priest at the entrance of the tent of meeting, and sacrifice them as sacrifices of peace offerings to Yahweh.
-- **Dynamic (ODV):** This rule is so that the Israelites will bring to Yahweh the sacrifices they have been offering in the open fields—bringing them to the priest at the entrance of the tent of meeting and sacrificing them to Yahweh as fellowship offerings.
+- **Dynamic (ODV):** The Israelites must bring to Yahweh the sacrifices they have been offering in open fields. They must bring them to the priest at the entrance of the tent of meeting as fellowship offerings to Yahweh.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) ends its extant Leviticus 17 coverage here (17:1–5; lacunose across 17:6–16), while 4QLevᵈ (4Q26, 17:2–11) continues. OSHB OVERRIDE: עַל (H5921, in עַל־פְּנֵי הַשָּׂדֶה ‘upon the face of the open field’) prints ‘forasmuch as.’ Double H3068 verse (fifth and sixth of 9× tokens). Purpose conjunction לְמַעַן אֲשֶׁר (‘in order that / so that’) explains the pastoral aim of vv. 3–4: redirecting Israel’s existing habit of slaughtering animals in the open countryside (participial אֲשֶׁר הֵם זֹבְחִים ‘which they have been sacrificing’) to Yahweh’s authorized priest at the tent of meeting as locked זִבְחֵי שְׁלָמִים (H2077 + H8002, OAV ‘sacrifices of peace-offerings,’ OLV ‘sacrifices of peace offerings,’ ODV ‘fellowship offerings’; Swete LXX θυσίαν σωτηρίου), eliminating illicit rural shrines.
 - *Septuagint (Swete LXX):* `ὅπως ἀναφέρωσιν οἱ υἱοὶ Ἰσραὴλ τὰς θυσίας αὐτῶν ὅσας ἂν αὐτοὶ σφάξουσιν ἐν τοῖς πεδίοις, καὶ οἴσουσιν τῷ κυρίῳ ἐπὶ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου πρὸς τὸν ἱερέα, καὶ θύσουσιν θυσίαν σωτηρίου τῷ κυρίῳ αὐτά·`
 
@@ -4676,7 +4676,7 @@
 
 - **Analytical (OAV):** And any man whatever from [the] house of Israel or from the sojourner who sojourns in their midst who eats any blood, I will set my face against the living-being [person] who eats the blood, and I will cut him [her] off from [the] midst of his [her] people.
 - **Literary (OLV):** If anyone of the house of Israel or of the sojourners who reside among them eats any blood, I will set my face against the person who eats the blood and will cut that person off from among his people.
-- **Dynamic (ODV):** If any Israelite or any resident alien living among them eats any blood, I will set my face against the person who eats blood and cut that person off from the people.
+- **Dynamic (ODV):** If any Israelite or resident alien living among them eats blood, I will set my face against that person. I will cut that person off from the people.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, extant 17:2–11). THREE OSHB OVERRIDES: מִבֵּית (H1004, ‘from the house of’) prints ‘between’; הַגָּר (גּוּר H1481a, ‘who sojourns / resides’) prints ‘dread; be afraid’; and עַמָּהּ (עַם H5971, ‘his/her people’) prints ‘kinsman.’ Escalating from the passive karet formula of vv. 4 and 9 (וְנִכְרַת), Yahweh now intervenes personally in dramatic first-person divine speech: וְנָתַתִּי פָנַי בַּנֶּפֶשׁ ... וְהִכְרַתִּי אֹתָהּ (‘I will set my face against that person ... and I will cut them off,’ Hiphil of locked כָּרַת H3772; Swete LXX ἐπιστήσω τὸ πρόσωπόν μου ... καὶ ἀπολῶ αὐτήν)—the unmistakable idiom of direct divine judicial hostility (recurring in Lev 20:3, 5, 6; 26:17). Notice the feminine singular participle הָאֹכֶלֶת and 3fs suffixes אֹתָהּ / עַמָּהּ agree grammatically with feminine noun נֶפֶשׁ (locked H5315, ‘living being / person’), applying equally to men and women, native Israelites and resident aliens (cf. Gen 9:4; Lev 3:17; 7:26–27).
 - *Septuagint (Swete LXX):* `Καὶ ἄνθρωπος ἄνθρωπος τῶν υἱῶν Ἰσραὴλ ἢ τῶν προσηλύτων τῶν προσκειμένων ἐν ὑμῖν ὃς ἂν φάγῃ πᾶν αἷμα, καὶ ἐπιστήσω τὸ πρόσωπόν μου ἐπὶ τὴν ψυχὴν τὴν ἔσθουσαν τὸ αἷμα καὶ ἀπολῶ αὐτὴν ἐκ τοῦ λαοῦ αὐτῆς.`
 
@@ -4685,7 +4685,7 @@
 
 - **Analytical (OAV):** For [the] life [nepeš] of the flesh [is] in the blood, and I myself have given it to you upon the altar to make-atonement for your lives; for the blood—it makes-atonement by [virtue of] the life.
 - **Literary (OLV):** For the life of the flesh is in the blood, and I have given it to you on the altar to make atonement for your lives; for it is the blood that makes atonement by the life.
-- **Dynamic (ODV):** For the life of a creature is in its blood, and I have given it to you to make atonement for yourselves on the altar; it is the blood, because of the life in it, that makes atonement.
+- **Dynamic (ODV):** The life of a creature is in its blood, and I have given it to you on the altar to make atonement for your lives. It is the blood that makes atonement through the life in it.
 - *Exegetical Note:* THEOLOGICAL CORNERSTONE OF BIBLICAL BLOOD ATONEMENT: VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, DJD XII) reaches its final extant verse in ch. 17 here (17:2–11; 11Q1 is lacunose across 17:6–16). TWO OSHB OVERRIDES: Both tokens of עַל (H5921, ‘upon / for’) print ‘forasmuch as.’ PENTATEUCHAL QERE PERPETUUM: Token #5 הִוא (written הוא, pointed הִוא, 3fs) agrees with feminine נֶפֶשׁ (‘life / living self,’ H5315). Notice the emphatic independent pronoun וַאֲנִי (‘and I myself’): sacrificial blood is not a human bribe offered to coerce God, but Yahweh’s own gracious gift placed upon the altar for human atonement (locked כָּפַר H3722). CRITICAL SYNTAX OF FINAL CLAUSE (כִּי־הַדָּם הוּא בַּנֶּפֶשׁ יְכַפֵּר): Emphatic resumptive pronoun הוּא highlights ‘the blood itself,’ while preposition בְּ in בַּנֶּפֶשׁ admits two classic grammatical parses: (1) beth instrumenti (instrumental—‘by means of / by virtue of the life [that is in it],’ directly supported by 17:11a ‘the life of the flesh is in the blood’ and 17:14 ‘its blood is with its life’); and (2) beth pretii (price / substitution—‘at the price of / in exchange for the life’), explicitly adopted by Swete LXX ἀντὶ τῆς ψυχῆς (‘in place of the life/soul’; Swete LXX also harmonizes 11a to v. 14 by reading πάσης σαρκὸς αἷμα αὐτοῦ ἐστιν ‘of all flesh is its blood’). Forms the direct Old Testament anchor for Heb 9:22 (‘without the shedding of blood there is no forgiveness’).
 - *Septuagint (Swete LXX):* `ἡ γὰρ ψυχὴ πάσης σαρκὸς αἷμα αὐτοῦ ἐστιν, καὶ ἐγὼ δέδωκα αὐτὸ ὑμῖν ἐπὶ τοῦ θυσιαστηρίου ἐξιλάσκεσθαι περὶ τῶν ψυχῶν ὑμῶν· τὸ γὰρ αἷμα αὐτοῦ ἀντὶ τῆς ψυχῆς ἐξιλάσεται.`
 
@@ -4714,7 +4714,7 @@
 
 - **Analytical (OAV):** For [as for the] life of all flesh, its blood [is] in [with] its life; and I said to [the] sons of Israel: [The] blood of any flesh you shall not eat, for [the] life of all flesh—its blood [is] it; everyone who eats it shall be cut-off.
 - **Literary (OLV):** For the life of every creature—its blood is its life. Therefore I have said to the people of Israel: You shall not eat the blood of any creature, for the life of every creature is its blood; whoever eats it shall be cut off.
-- **Dynamic (ODV):** Because the life of every creature is bound up in its blood, I have told the Israelites: You must never eat the blood of any creature, for the life of every creature is its blood; anyone who eats it must be cut off.
+- **Dynamic (ODV):** Because the life of every creature is in its blood, I told the Israelites never to eat the blood of any creature. The life of every creature is its blood. Anyone who eats it must be cut off.
 - *Exegetical Note:* PENTATEUCHAL QERE PERPETUUM: Token #21 הִוא (written הוא, pointed הִוא, 3fs) agrees with feminine נֶפֶשׁ (‘life,’ H5315). Reinforces v. 11 with a solemn twofold aphorism anchoring the universal blood prohibition: first, the densely phrased כִּי־נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ בְנַפְשׁוֹ הוּא (lit. ‘for [the] life of all flesh, its blood is in/with/as its life,’ where בְּ functions either as beth essentiae ‘equivalent to its life’ or accompaniment ‘bound up with its life,’ directly clarifying בַּנֶּפֶשׁ in v. 11; Swete LXX simplifies both clauses identically to ἡ γὰρ ψυχὴ πάσης σαρκὸς αἷμα αὐτοῦ ἐστιν); and second, the stark equation כִּי נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ הִוא (‘for the life of all flesh is its blood’). Concluding verdict כָּל־אֹכְלָיו יִכָּרֵת (construct plural participle + 3ms suffix ‘all its eaters’ governing singular Niphal verb יִכָּרֵת, locked כָּרַת H3772 ‘shall be cut off’) seals the prohibition unconditionally.
 - *Septuagint (Swete LXX):* `ἡ γὰρ ψυχὴ πάσης σαρκὸς αἷμα αὐτοῦ ἐστιν, καὶ εἶπα τοῖς υἱοῖς Ἰσραήλ Αἷμα πάσης σαρκὸς οὐ φάγεσθε, ὅτι ἡ ψυχὴ πάσης σαρκὸς αἷμα αὐτοῦ ἐστίν· πᾶς ὁ ἔσθων αὐτὸ ἐξολεθρευθήσεται.`
 
@@ -4723,7 +4723,7 @@
 
 - **Analytical (OAV):** And every living-being [person] who eats a carcass [what died naturally] or what was torn [by wild beasts], whether among the native-born or among the sojourner, shall wash his garments and bathe in water and be unclean until the evening; then he shall be clean.
 - **Literary (OLV):** And every person who eats what dies of itself or what is torn by beasts, whether native-born or a sojourner, shall wash his clothes and bathe himself in water and be unclean until the evening; then he shall be clean.
-- **Dynamic (ODV):** Anyone, whether native-born or resident alien, who eats an animal found dead or torn by wild beasts must wash his clothes and bathe in water; he will remain ceremonially unclean until evening, and then he will be clean.
+- **Dynamic (ODV):** Anyone, native-born or resident alien, who eats an animal found dead or torn by wild beasts must wash his clothes and bathe. He will remain unclean until evening, and then he will be clean.
 - *Exegetical Note:* Addresses animals whose blood was never properly drained because they died naturally (נְבֵלָה H5038, ‘carcass / what dies of itself’; Swete LXX θνησιμαῖον) or were mauled by predators (טְרֵפָה H2966, ‘what is torn by wild beasts’; Swete LXX θηριάλωτον). While Exod 22:31 (MT 22:30) and Deut 14:21 prohibit Israelites from intentionally eating such meat (and Lev 22:8 forbids priests absolutely), Lev 17:15—consistent with Lev 11:39–40—provides the ritual purification remedy for inadvertent or survival consumption, applying identically to the native-born (אֶזְרָח H249) and the locked sojourner/resident alien (גֵּר H1616): laundering garments (כָּבַס H3526), bathing (רָחַץ H7364), and remaining locked unclean (טָמֵא H2930) until sundown (עַד־הָעֶרֶב). Note the grammatical gender shift from feminine subject נֶפֶשׁ (governing 3fs תֹּאכַל) to masculine singular verbs and suffix (וְכִבֶּס בְּגָדָיו וְרָחַץ ... וְטָמֵא ... וְטָהֵר) by sense.
 - *Septuagint (Swete LXX):* `καὶ πᾶσα ψυχὴ ἥτις φάγεται θνησιμαῖον ἢ θηριάλωτον, ἐν τοῖς αὐτόχθοσιν ἢ ἐν τοῖς προσηλύτοις, πλυνεῖ τὰ ἱμάτια αὐτοῦ καὶ λούσεται ὕδατι, καὶ ἀκάθαρτος ἕως ἑσπέρας, καὶ καθαρὸς ἔσται.`
 
@@ -4763,7 +4763,7 @@
 
 - **Analytical (OAV):** According-to [the] practice [doing] of [the] land of Egypt, in which you dwelt, you shall not do; and according-to [the] practice [doing] of [the] land of Canaan, into which I [am] bringing you there, you shall not do; and in their statutes [customs] you shall not walk.
 - **Literary (OLV):** You shall not follow the practices of the land of Egypt, where you lived, nor follow the practices of the land of Canaan, to which I am bringing you; you shall not walk in their customs.
-- **Dynamic (ODV):** You must not live according to the practices of the land of Egypt, where you used to live, nor follow the practices of the land of Canaan, where I am bringing you. You must not follow their customs.
+- **Dynamic (ODV):** Do not live by the practices of Egypt, where you lived, or follow those of Canaan, where I am bringing you. Do not follow their customs.
 - *Exegetical Note:* OSHB OVERRIDE: Token 11 כְּנַעַן (H3667, proper geographic name ‘Canaan’) prints erroneous homograph gloss ‘merchant; s.’ Frames Israel’s holiness geographically between the bondage they left (אֶרֶץ־מִצְרַיִם, where royal sibling marriage was attested in pharaonic courts) and the promised land ahead (אֶרֶץ־כְּנַעַן, where Hiphil participle מֵבִיא ‘am bringing’ emphasizes Yahweh’s present, active guidance). Note the deliberate irony in וּבְחֻקֹּתֵיהֶם לֹא תֵלֵכוּ (locked חֻקָּה H2708, ‘statutes / enactments / customs’): pagan practices masquerade as fixed cultural ordinances, standing in sharp antithesis to Yahweh’s own חֻקֹּתַי (‘my statutes’) in v. 4. SWETE LXX DIVERGENCE: Swete LXX renders the first לֹא תַעֲשׂוּ as passive οὐ ποιηθήσεται (‘it shall not be done’) while keeping active οὐ ποιήσετε (‘you shall not do’) in the second clause.
 - *Septuagint (Swete LXX):* `κατὰ τὰ ἐπιτηδεύματα γῆς Αἰγύπτου, ἐν ᾗ κατοικήσατε ἐπ᾽ αὐτῇ, οὐ ποιηθήσεται· καὶ κατὰ τὰ ἐπιτηδεύματα γῆς Χανάαν, εἰς ἣν ἐγὼ εἰσάγω ὑμᾶς ἐκεῖ, οὐ ποιήσετε, καὶ τοῖς νομίμοις αὐτῶν οὐ πορεύσεσθε.`
 
@@ -4801,7 +4801,7 @@
 
 - **Analytical (OAV):** [The] nakedness of your father and [the] nakedness of your mother you shall not uncover; your mother [is] she—you shall not uncover her nakedness.
 - **Literary (OLV):** You shall not uncover the nakedness of your father and the nakedness of your mother; she is your mother—you shall not uncover her nakedness.
-- **Dynamic (ODV):** You must not dishonor your father by having sexual relations with your mother. She is your mother; you must not have sexual relations with her.
+- **Dynamic (ODV):** Do not dishonor your father by having sexual relations with your mother. She is your mother. Do not have sexual relations with her.
 - *Exegetical Note:* WLC opens a paragraph break launching the specific 2ms kinship prohibitions (vv. 7–18, addressed directly to each Israelite male). Syntax of עֶרְוַת אָבִיךָ וְעֶרְוַת אִמְּךָ (‘the nakedness of your father and the nakedness of your mother’): the prefixed conjunction וְ is widely understood epexegetically (‘your father’s nakedness—that is, your mother’s nakedness,’ confirmed by the explanatory motive clause אִמְּךָ הִוא ‘she is your mother’ and by the identical logic of v. 8 equating a father’s wife with the father’s own nakedness), though some interpreters also see a secondary ban on sexual violation of a father (cf. Gen 9:22; Swete LXX renders literally πατρός σου καὶ ... μητρός σου). PENTATEUCHAL QERE PERPETUUM: Token 8 הִוא (first of 10× in ch. 18) is written consonantal הוא and pointed הִוא for 3fs ‘she.’
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην πατρός σου καὶ ἀσχημοσύνην μητρός σου οὐκ ἀποκαλύψεις· μήτηρ γάρ σού ἐστιν καὶ οὐκ ἀποκαλύψεις τὴν ἀσχημοσύνην αὐτῆς.`
 
@@ -4810,7 +4810,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] wife of your father you shall not uncover; [the] nakedness of your father [is] she [it].
 - **Literary (OLV):** You shall not uncover the nakedness of your father’s wife; it is your father’s nakedness.
-- **Dynamic (ODV):** You must not have sexual relations with your father’s wife; that would dishonor your father.
+- **Dynamic (ODV):** Do not have sexual relations with your father’s wife. That would dishonor your father.
 - *Exegetical Note:* WLC opens a paragraph break. Prohibits sexual union with a stepmother or any other wife/concubine of one’s father (אֵשֶׁת־אָבִיךָ, distinct from one’s biological mother in v. 7), even after the father’s death or divorce, because her intimate union remains legally bound to the father’s honor (עֶרְוַת אָבִיךָ הִוא, ‘it is your father’s nakedness,’ with feminine Pentateuchal Qere Perpetuum הִוא at token 8 agreeing with feminine noun עֶרְוָה). This transgression appears in Reuben’s violation of Bilhah (Gen 35:22; 49:4), Absalom’s political usurpation of David’s concubines (2 Sam 16:22), the capital penalty of Lev 20:11, and Paul’s shock at the Corinthian case (1 Cor 5:1). Swete LXX mirrors MT 1:1.
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην γυναικὸς πατρός σου οὐκ ἀποκαλύψεις· ἀσχημοσύνη πατρός σού ἐστιν.`
 
@@ -4819,7 +4819,7 @@
 
 - **Analytical (OAV):** [The] nakedness of your sister, [the] daughter of your father or [the] daughter of your mother, born-of [the] house or born outside—you shall not uncover their nakedness.
 - **Literary (OLV):** You shall not uncover the nakedness of your sister, the daughter of your father or the daughter of your mother, whether born at home or elsewhere—you shall not uncover their nakedness.
-- **Dynamic (ODV):** You must not have sexual relations with your sister, whether she is your father’s daughter or your mother’s daughter, whether born in the same household or elsewhere.
+- **Dynamic (ODV):** Do not have sexual relations with your sister, whether your father’s daughter or your mother’s daughter, born at home or elsewhere.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both occurrences of conjunction אוֹ (H176, ‘or,’ tokens 5 and 10) print erroneous homograph gloss ‘desire,’ and token 9 בַּיִת (H1004, ‘house / home’) prints ‘between.’ WLC opens a paragraph break. Prohibits union with any full sister or half-sister—paternal (בַת־אָבִיךָ) or maternal (בַת־אִמֶּךָ)—whether born within the father’s household (מוֹלֶדֶת בַּיִת, מוֹלֶדֶת H4138 ‘birth / kindred’) or outside it through another marriage or union (מוֹלֶדֶת חוּץ; Swete LXX ἐνδογενοῦς γεγεννημένης ἢ ἔξω). Note that MT uses the 3fp suffix עֶרְוָתָן (‘their nakedness,’ encompassing all named sister categories; Swete LXX smooths to singular αὐτῆς). Under Sinai covenant law, this explicitly supersedes the pre-Sinaitic patriarchal precedent of Abraham and Sarah (Gen 20:12).
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην τῆς ἀδελφῆς σου ἐκ πατρός σου ἢ μητρός σου, ἐνδογενοῦς γεγεννημένης ἢ ἔξω, οὐκ ἀποκαλύψεις ἀσχημοσύνην αὐτῆς.`
 
@@ -4828,7 +4828,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] daughter of your son or [the] daughter of your daughter—you shall not uncover their nakedness, for your nakedness [are] they.
 - **Literary (OLV):** You shall not uncover the nakedness of your son’s daughter or of your daughter’s daughter, for their nakedness is your own nakedness.
-- **Dynamic (ODV):** You must not have sexual relations with your son’s daughter or your daughter’s daughter, for they are your own flesh and blood.
+- **Dynamic (ODV):** Do not have sexual relations with your son’s daughter or your daughter’s daughter. They are your own flesh and blood.
 - *Exegetical Note:* OSHB OVERRIDE: Token 4 אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ WLC opens a paragraph break. Prohibits union with either a paternal granddaughter (בַּת־בִּנְךָ) or a maternal granddaughter (בַת־בִּתְּךָ), using 3fp resumptive suffix עֶרְוָתָן (‘their nakedness’) and 3fp pronoun הֵנָּה (H2007, ‘they’) in the motive clause כִּי עֶרְוָתְךָ הֵנָּה (‘for they are your own nakedness,’ i.e., direct lineal extensions of one’s own body). Although a man’s own biological daughter is not listed in a separate verse, prohibiting a granddaughter here—and prohibiting both a woman and her daughter in v. 17—presupposes and seals the prohibition of one’s own daughter a fortiori. Swete LXX mirrors MT 1:1.
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην θυγατρὸς υἱοῦ σου ἢ θυγατρὸς θυγατρός σου, οὐκ ἀποκαλύψεις τὴν ἀσχημοσύνην αὐτῶν, ὅτι σὴ ἀσχημοσύνη ἐστίν.`
 
@@ -4837,7 +4837,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] daughter of [the] wife of your father, begotten-of your father—your sister [is] she; you shall not uncover her nakedness.
 - **Literary (OLV):** You shall not uncover the nakedness of your father’s wife’s daughter, born to your father; she is your sister—you shall not uncover her nakedness.
-- **Dynamic (ODV):** You must not have sexual relations with the daughter of your father’s wife, born to your father; she is your sister, so you must not have sexual relations with her.
+- **Dynamic (ODV):** Do not have sexual relations with your father’s wife’s daughter, born to your father. She is your sister. Do not have sexual relations with her.
 - *Exegetical Note:* WLC opens a paragraph break. Closes a potential legal loophole left by v. 9: even if a father’s other wife is not the addressee’s mother, any daughter she bears to the father (מוֹלֶדֶת אָבִיךָ, ‘begotten of your father’; Swete LXX condenses to ὁμοπατρία ἀδελφή ‘sister by the same father’) is still the man’s paternal half-sister (אֲחוֹתְךָ הִוא, with Pentateuchal Qere Perpetuum הִוא at token 8). Compare Tamar’s desperate plea to her half-brother Amnon in 2 Sam 13:13 (though she speaks in terror to stall him, Lev 18:9, 11 and 20:17 strictly forbid such union).
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην θυγατρὸς γυναικὸς πατρός σου οὐκ ἀποκαλύψεις· ὁμοπατρία ἀδελφή σού ἐστιν, οὐκ ἀποκαλύψεις τὴν ἀσχημοσύνην αὐτῆς.`
 
@@ -4846,7 +4846,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] sister of your father you shall not uncover; [the] near-flesh [close-relative] of your father [is] she.
 - **Literary (OLV):** You shall not uncover the nakedness of your father’s sister; she is your father’s close relative.
-- **Dynamic (ODV):** You must not have sexual relations with your father’s sister; she is your father’s close blood relative.
+- **Dynamic (ODV):** Do not have sexual relations with your father’s sister. She is your father’s close relative.
 - *Exegetical Note:* WLC opens a paragraph break. Prohibits sexual union with a paternal aunt (אֲחוֹת־אָבִיךָ), grounded in consanguinity via שְׁאֵר אָבִיךָ (שְׁאֵר H7607, ‘near flesh / close blood relative,’ echoing v. 6; Swete LXX οἰκεία γὰρ πατρός σού ἐστιν) and Pentateuchal Qere Perpetuum הִוא (token 8). Remarkably, Moses’s own father Amram had married his paternal aunt Jochebed in Egypt before Sinai (Exod 6:20; Num 26:59)—demonstrating how Israel’s new holiness legislation consciously broke with earlier customs.
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην ἀδελφῆς πατρός σου οὐκ ἀποκαλύψεις· οἰκεία γὰρ πατρός σού ἐστιν.`
 
@@ -4855,7 +4855,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] sister of your mother you shall not uncover, for [the] near-flesh [close-relative] of your mother [is] she.
 - **Literary (OLV):** You shall not uncover the nakedness of your mother’s sister, for she is your mother’s close relative.
-- **Dynamic (ODV):** You must not have sexual relations with your mother’s sister, for she is your mother’s close blood relative.
+- **Dynamic (ODV):** Do not have sexual relations with your mother’s sister. She is your mother’s close relative.
 - *Exegetical Note:* WLC opens a paragraph break. Establishes exact maternal symmetry with v. 12 by forbidding sexual union with a maternal aunt (אֲחוֹת־אִמְּךָ), adding explicit causal conjunction כִּי (‘for’) before שְׁאֵר אִמְּךָ הִוא (‘she is your mother’s close relative,’ with Pentateuchal Qere Perpetuum הִוא at token 9). Compare the corresponding penalty of bearing iniquity in Lev 20:19. Swete LXX aligns 1:1.
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην ἀδελφῆς μητρός σου οὐκ ἀποκαλύψεις· οἰκεία γὰρ μητρός σού ἐστιν.`
 
@@ -4864,7 +4864,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] brother of your father you shall not uncover; to his wife you shall not approach—your aunt [is] she.
 - **Literary (OLV):** You shall not uncover the nakedness of your father’s brother; you shall not approach his wife—she is your aunt.
-- **Dynamic (ODV):** You must not dishonor your father’s brother by approaching his wife for sexual relations; she is your aunt.
+- **Dynamic (ODV):** Do not dishonor your father’s brother by approaching his wife. She is your aunt.
 - *Exegetical Note:* WLC opens a paragraph break. Provides an explicit internal gloss on how the idiom ‘uncover [a male kinsman’s] nakedness’ operates in this chapter: ‘You shall not uncover the nakedness of your father’s brother’ is immediately explained by ‘you shall not approach his wife’ (אֶל־אִשְׁתּוֹ לֹא תִקְרָב, echoing the verb קָרַב in v. 6). Noun דֹּדָתְךָ (דּוֹדָה H1733, ‘aunt’—specifically paternal uncle’s wife here and in 20:20, or paternal aunt in Exod 6:20; Swete LXX generalizes to συγγενής ‘kinswoman’) stands with Pentateuchal Qere Perpetuum הִוא (token 11).
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην ἀδελφοῦ τοῦ πατρός σου οὐκ ἀποκαλύψεις, καὶ πρὸς τὴν γυναῖκα αὐτοῦ οὐκ εἰσελεύσῃ· συγγενὴς γάρ σού ἐστιν.`
 
@@ -4873,7 +4873,7 @@
 
 - **Analytical (OAV):** [The] nakedness of your daughter-in-law you shall not uncover; [the] wife of your son [is] she—you shall not uncover her nakedness.
 - **Literary (OLV):** You shall not uncover the nakedness of your daughter-in-law; she is your son’s wife—you shall not uncover her nakedness.
-- **Dynamic (ODV):** You must not have sexual relations with your daughter-in-law; she is your son’s wife, so you must not have sexual relations with her.
+- **Dynamic (ODV):** Do not have sexual relations with your daughter-in-law. She is your son’s wife. Do not have sexual relations with her.
 - *Exegetical Note:* WLC opens a paragraph break. Prohibits sexual union with a daughter-in-law (כַּלָּתְךָ, כַּלָּה H3618; Swete LXX νύμφης σου), reinforced by the kinship identification אֵשֶׁת בִּנְךָ הִוא (‘she is your son’s wife,’ with Pentateuchal Qere Perpetuum הִוא at token 7). In Lev 20:12 this violation carries the capital penalty and is branded תֶּבֶל (‘perversion’); compare the pre-Sinaitic narrative of Judah and Tamar in Gen 38. Swete LXX inserts causal γάρ (‘for’).
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην νύμφης σου οὐκ ἀποκαλύψεις· γυνὴ γὰρ υἱοῦ σού ἐστιν, οὐκ ἀποκαλύψεις τὴν ἀσχημοσύνην αὐτῆς.`
 
@@ -4882,7 +4882,7 @@
 
 - **Analytical (OAV):** [The] nakedness of [the] wife of your brother you shall not uncover; [the] nakedness of your brother [is] she [it].
 - **Literary (OLV):** You shall not uncover the nakedness of your brother’s wife; it is your brother’s nakedness.
-- **Dynamic (ODV):** You must not have sexual relations with your brother’s wife; that would dishonor your brother.
+- **Dynamic (ODV):** Do not have sexual relations with your brother’s wife. That would dishonor your brother.
 - *Exegetical Note:* WLC opens a paragraph break. Prohibits sexual union with a sister-in-law (אֵשֶׁת־אָחִיךָ), identifying her marital bond as the brother’s own honor (עֶרְוַת אָחִיךָ הִוא, with Pentateuchal Qere Perpetuum הִוא at token 8; cf. Lev 20:21 where the sanction is childlessness). Within Pentateuchal law, the sole statutory exception is levirate marriage when a brother dies leaving no son to preserve his name and inheritance (Deut 25:5–10); John the Baptist later invoked this exact prohibition against Herod Antipas for taking his living brother Philip’s wife (Mark 6:18). DSS WITNESS: Verified Qumran scroll 4Q23 (4QLev-Numᵃ, DJD XII, strictly extant at 18:16–18, 20–21) begins its Leviticus 18 attestation here.
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην γυναικὸς ἀδελφοῦ σου οὐκ ἀποκαλύψεις· ἀσχημοσύνη ἀδελφοῦ σού ἐστιν.`
 
@@ -4891,7 +4891,7 @@
 
 - **Analytical (OAV):** [The] nakedness of a woman and her daughter you shall not uncover; [the] daughter of her son and [the] daughter of her daughter you shall not take to uncover her nakedness; near-relatives [blood-kin] [are] they—depravity [wickedness] [is] it.
 - **Literary (OLV):** You shall not uncover the nakedness of a woman and of her daughter, and you shall not take her son’s daughter or her daughter’s daughter to uncover her nakedness; they are close relatives—it is depravity.
-- **Dynamic (ODV):** You must not have sexual relations with both a woman and her daughter, nor marry her son’s daughter or her daughter’s daughter to have sexual relations with them; they are closely related to her, and such a thing is depravity.
+- **Dynamic (ODV):** Do not have sexual relations with both a woman and her daughter. Nor marry her son’s daughter or daughter’s daughter for sexual relations. They are her close relatives. That is depravity.
 - *Exegetical Note:* WLC opens the final individual paragraph break in the kinship series (vv. 6–17). Prohibits simultaneous or sequential sexual union with a woman and her lineal female descendants—her daughter, her son’s daughter, or her daughter’s daughter (note singular distributive suffix עֶרְוָתָהּ ‘her nakedness,’ which Swete LXX pluralizes to αὐτῶν ‘their’). Features the OT hapax collective feminine noun שַׁאֲרָה (H7608, ‘close blood relatives,’ cognate with שְׁאֵר in vv. 6, 12, 13; Swete LXX οἰκεῖαι γάρ σού εἰσιν) and the first Leviticus occurrence of locked moral noun זִמָּה (H2154, ‘depravity / wicked scheme’; Swete LXX ἀσέβημα ‘impiety’; cf. 19:29; 20:14 where both parties are burned with fire). Pentateuchal Qere Perpetuum הִוא stands at token 19. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here.
 - *Septuagint (Swete LXX):* `ἀσχημοσύνην γυναικὸς καὶ θυγατρὸς αὐτῆς οὐκ ἀποκαλύψεις· τὴν θυγατέρα τοῦ υἱοῦ αὐτῆς καὶ τὴν θυγατέρα τῆς θυγατρὸς αὐτῆς οὐ λήμψῃ ἀποκαλύψαι τὴν ἀσχημοσύνην αὐτῶν· οἰκεῖαι γάρ σού εἰσιν, ἀσέβημά ἐστιν.`
 
@@ -4900,7 +4900,7 @@
 
 - **Analytical (OAV):** And a woman in-addition-to her sister you shall not take as-a-rival, to uncover her nakedness beside her during her lifetime.
 - **Literary (OLV):** And you shall not take a woman in addition to her sister as a rival wife, to uncover her nakedness beside her while she is still alive.
-- **Dynamic (ODV):** You must not marry your wife’s sister as a rival wife and have sexual relations with her while your wife is still alive.
+- **Dynamic (ODV):** Do not marry your wife’s sister as a rival wife and have sexual relations with her while your wife lives.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Token 6 לִצְרֹר (צָרַר H6887, Qal infinitive construct) prints erroneous homograph gloss ‘confine; bind; besiege’ instead of ‘be a rival [wife]’ (cognate with צָרָה ‘rival wife’ in 1 Sam 1:6; Swete LXX ἀντίζηλον ‘rival’); token 9 עָלֶיהָ (עַל H5921, ‘beside her / in addition to her’) prints ‘forasmuch as’; and token 10 בְּחַיֶּיהָ (חַי H2416, ‘during her lifetime / while she lives’) prints ‘kinsfolk.’ Prohibits sororal polygamy—the exact household tragedy experienced by Jacob with Leah and Rachel (Gen 29:15–30:24)—while the explicit qualifier בְּחַיֶּיהָ (‘while she is still alive’) leaves a widower free to marry his deceased wife’s sister. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here.
 - *Septuagint (Swete LXX):* `γυναῖκα ἐπὶ ἀδελφῇ αὐτῆς οὐ λήμψῃ ἀντίζηλον, ἀποκαλύψαι τὴν ἀσχημοσύνην αὐτῆς ἐπ᾽ αὐτῇ, ἔτι ζώσης αὐτῆς.`
 
@@ -4929,7 +4929,7 @@
 
 - **Analytical (OAV):** And from your seed [offspring] you shall not give to cause-to-pass-over to Molech, and you shall not profane [the] name of your God; I [am] YHWH.
 - **Literary (OLV):** And you shall not give any of your offspring to pass over to Molech, and so profane the name of your God. I am Yahweh.
-- **Dynamic (ODV):** You must not hand over any of your children to be sacrificed to Molech, for you must not profane the name of your God. I am Yahweh.
+- **Dynamic (ODV):** Do not hand over any of your children to be sacrificed to Molech, and do not profane the name of your God. I am Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE: Token 10 אֱלֹהֶיךָ (H430, ‘your God,’ third of 4× in ch. 18) prints ‘rulers; judges; divine ones; angels.’ CANONICAL LANDMARK — MOLECH & FIRST OCCURRENCE OF חָלַל III IN LEVITICUS: Placed right in the center of vv. 19–23 because both adultery and child sacrifice destroy Israel’s ‘seed’ (זֶרַע H2233, linking v. 20 לְזָרַע and v. 21 מִזַּרְעֲךָ). Hiphil infinitive לְהַעֲבִיר (עָבַר H5674, ‘cause to pass over [through fire]’) is elliptical for the child-sacrifice formula ‘pass through fire’ (Deut 18:10; 2 Kgs 23:10; Jer 32:35; cf. Lev 20:2–5). Locked proper name לַמֹּלֶךְ (H4432, ‘Molech,’ first of 5× in Leviticus and 9× in the OT) combines the consonants of מֶלֶךְ (‘king,’ cognate with Canaanite/Ammonite underworld deity Malik/Milcom) with the dysphemistic vowels of בֹּשֶׁת (‘shame’); modern scholarship also debates links to Punic epigraphic mlk (‘molk,’ a technical term for a votive child sacrifice). SWETE LXX DIVERGENCE: Swete LXX reads the unpointed consonants as מֶלֶךְ (‘ruler’) and translates λατρεύειν ἄρχοντι (‘to serve a ruler’), and renders אֶת־שֵׁם אֱלֹהֶיךָ as τὸ ὄνομα τὸ ἅγιον (‘the holy name’). First of 16× occurrences in Lev 18–22 of locked verb חָלַל III (H2490, ‘profane / desecrate,’ direct antonym of קָדַשׁ). Sixth of 7× H3068 tokens and fifth of 6× אֲנִי יְהוָה refrains. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here (last extant verse of 4Q23 in ch. 18).
 - *Septuagint (Swete LXX):* `καὶ ἀπὸ τοῦ σπέρματός σου οὐ δώσεις λατρεύειν ἄρχοντι, καὶ οὐ βεβηλώσεις τὸ ὄνομα τὸ ἅγιον· ἐγὼ Κύριος.`
 
@@ -4938,7 +4938,7 @@
 
 - **Analytical (OAV):** And with a male you shall not lie [the] lyings of a woman; an abomination [detestable-thing] [is] it.
 - **Literary (OLV):** You shall not lie with a male as with a woman; it is an abomination.
-- **Dynamic (ODV):** You must not lie with a man as one lies with a woman; it is a detestable thing.
+- **Dynamic (ODV):** You must not lie with a male as with a woman. It is a detestable thing.
 - *Exegetical Note:* CANONICAL LEXICAL LANDMARK — FIRST OCCURRENCE OF תּוֹעֵבָה IN LEVITICUS: Preposition אֶת (H854, ‘with’) + זָכָר (H2145, ‘a male’) + cognate adverbial accusative מִשְׁכְּבֵי אִשָּׁה (lit. ‘lyings of a woman,’ plural of abstraction of מִשְׁכָּב H4904 denoting sexual intercourse as with a woman; Swete LXX μετὰ ἄρσενος οὐ κοιμηθήσῃ κοίτην γυναικός) directly parallels Lev 20:13. First of 6× occurrences in Leviticus (18:22, 26, 27, 29, 30; 20:13) of locked noun תּוֹעֵבָה (H8441, ‘abomination [detestable-thing]’ in OAV, ‘abomination’ in OLV, ‘detestable thing’ in ODV; Swete LXX βδέλυγμα), which throughout vv. 26–30 is then expanded to brand the entire catalog of violations in ch. 18. Tenth and final Pentateuchal Qere Perpetuum הִוא in ch. 18 stands at token 8 (agreeing with feminine תּוֹעֵבָה). (Zero Qumran scrolls are extant at vv. 22–26.)
 - *Septuagint (Swete LXX):* `καὶ μετὰ ἄρσενος οὐ κοιμηθήσῃ κοίτην γυναικός· βδέλυγμα γάρ ἐστιν.`
 
@@ -4947,7 +4947,7 @@
 
 - **Analytical (OAV):** And with any beast [animal] you shall not give your lying [emission] to become-unclean by it; and a woman shall not stand before a beast to mate-with-it—a perversion [unnatural-confusion] [is] it.
 - **Literary (OLV):** And you shall not lie with any animal and so defile yourself with it, nor shall any woman stand before an animal to mate with it; it is a perversion.
-- **Dynamic (ODV):** You must not have sexual relations with any animal and defile yourself with it. A woman must not present herself to an animal to mate with it; that is a perversion.
+- **Dynamic (ODV):** Do not have sexual relations with any animal and defile yourself. A woman must not present herself to an animal to mate with it. That is a perversion.
 - *Exegetical Note:* Prohibits bestiality for both men (repeating the שְׁכָבְתְּךָ idiom of v. 20) and women (וְאִשָּׁה לֹא־תַעֲמֹד לִפְנֵי בְהֵמָה לְרִבְעָהּ, Qal infinitive construct of רָבַע H7250 ‘mate / copulate’ with 3fs suffix; cf. capital penalty in Exod 22:19 [MT 22:18] and Lev 20:15–16). First of ONLY two occurrences in the entire Old Testament (here and 20:12) of locked rare noun תֶּבֶל (H8397, ‘perversion [unnatural-confusion],’ traditionally linked to בָּלַל ‘mix / confuse’ as a violation of the created boundaries of Genesis 1; Swete LXX μυσερόν ‘loathsome’). Note Swete LXX expands the first clause with εἰς σπερματισμόν (‘for emission of seed,’ harmonizing with v. 20) and inserts πᾶν (‘every’) before the second τετράπουν (‘quadruped’).
 - *Septuagint (Swete LXX):* `καὶ πρὸς πᾶν τετράπουν οὐ δώσεις τὴν κοίτην σου εἰς σπερματισμὸν ἐκμιανθῆναι πρὸς αὐτό· καὶ γυνὴ οὐ στήσεται πρὸς πᾶν τετράπουν βιβασθῆναι· μυσερὸν γάρ ἐστιν.`
 
@@ -4976,7 +4976,7 @@
 
 - **Analytical (OAV):** Therefore you yourselves shall keep my statutes and my judgments, and you shall not do any of all these abominations—the native-born and the sojourner [resident-alien] who sojourns in your midst—
 - **Literary (OLV):** But you shall keep my statutes and my judgments and shall not do any of these abominations—neither the native-born nor the resident alien who lives among you—
-- **Dynamic (ODV):** But you must keep my statutes and my rulings and must not commit any of these detestable practices—neither the native-born nor the resident alien living among you—
+- **Dynamic (ODV):** Keep my statutes and rulings, and do not commit any of these detestable practices, whether native-born or resident alien among you.
 - *Exegetical Note:* OSHB OVERRIDE: Token 14 הַגָּר (Qal active participle of גּוּר H1481a, ‘who sojourns / resides as a resident alien’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c). Independent 2mp pronoun אַתֶּם (‘you yourselves’) creates sharp ethical contrast with the Canaanite inhabitants of v. 25, resuming the exact covenant pair חֻקֹּתַי וְאֶת־מִשְׁפָּטַי from v. 5. Locked plural הַתּוֹעֵבֹת (תּוֹעֵבָה H8441, ‘abominations / detestable practices’) explicitly subsumes all the prohibitions of vv. 6–23. Crucially, because these sins defile the shared land itself, the law binds both הָאֶזְרָח (‘the native-born,’ H249) and locked הַגֵּר הַגָּר בְּתוֹכְכֶם (‘the resident alien who sojourns among you,’ H1616; Swete LXX ὁ προσγενόμενος προσήλυτος). Swete LXX again adds πάντα (‘all’) twice.
 - *Septuagint (Swete LXX):* `καὶ φυλάξεσθε πάντα τὰ νόμιμά μου καὶ πάντα τὰ προστάγματά μου, καὶ οὐ ποιήσετε ἀπὸ πάντων τῶν βδελυγμάτων τούτων, ὁ ἐνχώριος ἢ ὁ προσγενόμενος προσήλυτος ἐν ὑμῖν·`
 
@@ -4994,7 +4994,7 @@
 
 - **Analytical (OAV):** so-that the land shall not vomit you out in your defiling it, just-as it vomited-out the nation that [was] before you.
 - **Literary (OLV):** so that the land may not vomit you out when you defile it, as it vomited out the nation that was before you.
-- **Dynamic (ODV):** Otherwise, if you defile the land, it will vomit you out just as it vomited out the nation that was there before you.
+- **Dynamic (ODV):** Otherwise, if you defile the land, it will vomit you out as it vomited out the nation before you.
 - *Exegetical Note:* Delivers the urgent warning without partiality: Yahweh’s covenant election grants Israel zero immunity from the moral law of the land! Pairs two verbal stems of קוֹא (H6958, ‘vomit out’) in a single sentence—Hiphil yiqtol לֹא־תָקִיא (‘may not vomit out’) and Qal qatal קָאָה (‘it vomited out’)—around Piel infinitive construct בְּטַמַּאֲכֶם (‘when you defile [it]’). Notice MT’s collective singular הַגּוֹי (‘the nation,’ H1471), whereas Swete LXX harmonizes to plural τοῖς ἔθνεσιν (‘the nations,’ matching v. 24) and again softens both occurrences of קוֹא to προσοχθίζω (‘be disgusted with’). DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here.
 - *Septuagint (Swete LXX):* `καὶ ἵνα μὴ προσοχθίσῃ ὑμῖν ἡ γῆ ἐν τῷ μιαίνειν ὑμᾶς αὐτήν, ὃν τρόπον προσώχθισεν τοῖς ἔθνεσιν τοῖς πρὸ ὑμῶν.`
 
@@ -5003,7 +5003,7 @@
 
 - **Analytical (OAV):** For everyone who does any of all these abominations—even the souls [persons] who do [them] shall be cut-off from [the] midst of their people.
 - **Literary (OLV):** For whoever commits any of these abominations, the persons who do them shall be cut off from among their people.
-- **Dynamic (ODV):** Indeed, anyone who commits any of these detestable practices must be cut off from their people.
+- **Dynamic (ODV):** Anyone who commits any of these detestable practices must be cut off from their people.
 - *Exegetical Note:* OSHB OVERRIDE: Token 12 עַמָּם (עַם H5971, singular with 3mp suffix, ‘their people’) prints gloss ‘kinsman.’ Complements the corporate threat of exile (v. 28) with the individual covenantal excision sanction (karet): Niphal weqatal וְנִכְרְתוּ (locked כָּרַת H3772, ‘shall be cut off’; Swete LXX ἐξολεθρευθήσονται ‘shall be utterly destroyed’) applied to הַנְּפָשׁוֹת הָעֹשֹׂת (‘the souls / persons who do [them],’ locked נֶפֶשׁ H5315; compare the detailed judicial penalties later enumerated in ch. 20). DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here.
 - *Septuagint (Swete LXX):* `ὅτι πᾶς ὃς ἂν ποιήσῃ ἀπὸ πάντων τῶν βδελυγμάτων τούτων, ἐξολεθρευθήσονται αἱ ψυχαὶ αἱ ποιοῦσαι ἐκ τοῦ λαοῦ αὐτῶν.`
 
@@ -5012,7 +5012,7 @@
 
 - **Analytical (OAV):** Therefore you shall keep my charge, so-as not to do any of [the] abominable statutes [customs] that were done before you, and you shall not defile yourselves by them; I [am] YHWH your God.’”
 - **Literary (OLV):** So keep my charge not to practice any of these abominable customs that were practiced before you, and never defile yourselves by them. I am Yahweh your God.’”
-- **Dynamic (ODV):** So keep my requirements and do not practice any of the detestable customs that were practiced before you, and do not defile yourselves with them. I am Yahweh your God.’”
+- **Dynamic (ODV):** Keep my requirements and do not follow any detestable customs practiced before you, and do not defile yourselves with them. I am Yahweh your God.’”
 - *Exegetical Note:* OSHB OVERRIDE: Token 16 אֱלֹהֵיכֶם (H430, ‘your God,’ fourth and final occurrence in ch. 18) prints ‘rulers; judges; divine ones; angels.’ Forms a tight literary inclusio with vv. 2–5: cognate pairing וּשְׁמַרְתֶּם אֶת־מִשְׁמַרְתִּי (שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘keep my charge / obligation’), ironical construct מֵחֻקּוֹת הַתּוֹעֵבֹת (‘of the abominable customs,’ lit. ‘statutes of the abominations,’ echoing בְחֻקֹּתֵיהֶם in v. 3), Niphal qatal נַעֲשׂוּ (‘were done’), and Hithpael yiqtol וְלֹא תִטַּמְּאוּ (‘and you shall not defile yourselves’). Seals the chapter with the seventh and final H3068 token and sixth אֲנִי יְהוָה refrain (Swete LXX inserts causal ὅτι ‘because’ before ἐγὼ Κύριος ὁ θεὸς ὑμῶν), closing the nested divine quotation opened in 18:2. DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here.
 - *Septuagint (Swete LXX):* `καὶ φυλάξετε τὰ προστάγματά μου, ὅπως μὴ ποιήσητε ἀπὸ πάντων τῶν νομίμων τῶν ἐβδελυγμένων ὃ γέγονεν πρὸ τοῦ ὑμᾶς· καὶ οὐ μιανθήσεσθε ἐν αὐτοῖς, ὅτι ἐγὼ Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5061,7 +5061,7 @@
 
 - **Analytical (OAV):** And when you sacrifice a sacrifice of peace-offerings to YHWH, for your acceptance you shall sacrifice it.
 - **Literary (OLV):** And when you offer a sacrifice of peace offerings to Yahweh, you shall offer it so that you may be accepted.
-- **Dynamic (ODV):** When you sacrifice a fellowship offering to Yahweh, you must offer it in a way that will be accepted on your behalf.
+- **Dynamic (ODV):** When you sacrifice a fellowship offering to Yahweh, offer it so it will be accepted for you.
 - *Exegetical Note:* Moves directly from rejecting idols (v. 4) to proper covenant fellowship meals with Yahweh (vv. 5–8), recapitulating the peace-offering regulations of Lev 7:15–18. Combines Qal תִזְבְּחוּ with cognate noun זֶבַח (H2076 / H2077, ‘sacrifice’) and locked plural שְׁלָמִים (H8002, ‘peace-offerings’ in OAV/OLV, ‘fellowship offering’ in ODV; Swete LXX θυσίαν σωτηρίου ‘sacrifice of well-being/salvation’). Prepositional phrase לִרְצֹנְכֶם (רָצוֹן H7522, ‘for your acceptance / so that you may be accepted,’ cf. 1:3; 22:19, 29) makes ritual compliance essential to divine acceptance. SWETE LXX SCRIBAL CORRUPTION: Swete LXX Codex Vaticanus prints δεκάτην ὑμῶν (‘your tenth/tithe’), a famous inner-Greek corruption of original δεκτήν (‘acceptable’). Fifth of 22× H3068 tokens. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here.
 - *Septuagint (Swete LXX):* `Καὶ ἐὰν θύσητε θυσίαν σωτηρίου τῷ κυρίῳ, δεκάτην ὑμῶν θύσετε·`
 
@@ -5070,7 +5070,7 @@
 
 - **Analytical (OAV):** On [the] day of your sacrifice it shall be eaten, and on the next-day; and that-which-remains until [the] third day shall be burned in the fire.
 - **Literary (OLV):** It shall be eaten on the day you sacrifice it or on the next day, and whatever remains until the third day shall be burned with fire.
-- **Dynamic (ODV):** It must be eaten on the day you sacrifice it or on the following day; anything left over until the third day must be burned in fire.
+- **Dynamic (ODV):** Eat it on the day you sacrifice it or the next day. Burn anything left on the third day.
 - *Exegetical Note:* Specifies the two-day sacred eating window (בְּיוֹם זִבְחֲכֶם ... וּמִמָּחֳרָת, matching vow and freewill peace offerings in 7:16–17; contrast thanksgiving offerings limited to one day in 7:15; 22:30). Niphal participle וְהַנּוֹתָר (יָתַר H3498, ‘that which remains over’) left to day three must be completely destroyed by fire (בָּאֵשׁ יִשָּׂרֵף, Niphal of שָׂרַף H8313) rather than decaying or being put to common use. Swete LXX mirrors MT 1:1. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here.
 - *Septuagint (Swete LXX):* `ᾗ ἂν ἡμέρᾳ θύσητε βρωθήσεται καὶ τῇ αὔριον· καὶ ἐὰν καταλειφθῇ ἕως ἡμέρας τρίτης, ἐν πυρὶ κατακαυθήσεται.`
 
@@ -5079,7 +5079,7 @@
 
 - **Analytical (OAV):** And if being-eaten it is eaten on the third day, a foul-thing [tainted-meat] [is] it; it shall not be accepted.
 - **Literary (OLV):** If it is eaten at all on the third day, it is tainted; it shall not be accepted.
-- **Dynamic (ODV):** If any of it is eaten at all on the third day, it is tainted and unfit; the offering will not be accepted.
+- **Dynamic (ODV):** If any of it is eaten on the third day, it is tainted. It will not be accepted.
 - *Exegetical Note:* Emphatic Niphal infinitive absolute + Niphal yiqtol הֵאָכֹל יֵאָכֵל (‘being eaten it is eaten’ / ‘is eaten at all,’ mirrored by Swete LXX βρώσει βρωθῇ) brands any third-day meat with the rare technical cultic term פִּגּוּל (H6292, ‘tainted / foul / rejected meat’—occurring only 4× in the OT: Lev 7:18; 19:7; Isa 65:4; Ezek 4:14; Swete LXX ἄθυτον ‘unfit for sacrifice’). Niphal yiqtol לֹא יֵרָצֶה employs homograph רָצָה I (H7521, ‘be accepted favorably,’ contrasting with רָצָה II ‘pay off / make amends’ in Lev 26:34, 41, 43). DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ βρώσει βρωθῇ τῇ ἡμέρᾳ τῇ τρίτῃ, ἄθυτόν ἐστιν, οὐ δεχθήσεται·`
 
@@ -5088,7 +5088,7 @@
 
 - **Analytical (OAV):** And the one eating it shall bear his iniquity, because [the] holy-thing of YHWH he has profaned; and that soul [person] shall be cut-off from his kin [peoples].
 - **Literary (OLV):** Everyone who eats it shall bear his iniquity, because he has profaned what is holy to Yahweh, and that person shall be cut off from his people.
-- **Dynamic (ODV):** Anyone who eats it will be held responsible for his guilt, because he has desecrated what is holy to Yahweh; that person must be cut off from his people.
+- **Dynamic (ODV):** Anyone who eats it bears his guilt, because he has desecrated what is holy to Yahweh. That person must be cut off from his people.
 - *Exegetical Note:* OSHB GLOSS NOTE: Token 12 מֵעַמֶּיהָ (plural of עַם H5971 with 3fs suffix agreeing with feminine הַנֶּפֶשׁ) means ‘from his/its people [kin],’ matching the standard Levitical karet formula. Notice MT’s morphologically plural construct participle וְאֹכְלָיו (lit. ‘its eaters’) functioning idiomatically with distributive singular predicates (עֲוֺנוֹ יִשָּׂא ... חִלֵּל; Swete LXX renders singular ὁ δὲ ἔσθων αὐτό in clause 1 but plural αἱ ψυχαὶ αἱ ἔσθουσαι in clause 2). Locked Piel חִלֵּל (חָלַל III H2490, ‘profaned / desecrated’; Swete LXX ἐβεβήλωσεν) defines the core offense: treating קֹדֶשׁ יְהוָה (locked קֹדֶשׁ H6944, ‘the holy thing of Yahweh’) as ordinary food incurs locked excision וְנִכְרְתָה (כָּרַת H3772). Pentateuchal Qere Perpetuum הַהִוא stands at token 11. Sixth of 22× H3068 tokens. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here (last extant verse of 4Q23 in ch. 19).
 - *Septuagint (Swete LXX):* `ὁ δὲ ἔσθων αὐτὸ ἁμαρτίαν λήμψεται, ὅτι τὰ ἅγια Κυρίου ἐβεβήλωσεν· καὶ ἐξολεθρευθήσονται αἱ ψυχαὶ αἱ ἔσθουσαι ἐκ τοῦ λαοῦ αὐτῶν.`
 
@@ -5099,7 +5099,7 @@
 
 - **Analytical (OAV):** And in your [pl.] reaping [the] harvest of your [pl.] land, you [sg.] shall not finish [the] edge [corner] of your field to reap, and [the] gleaning of your harvest you shall not glean.
 - **Literary (OLV):** When you reap the harvest of your land, you shall not reap your field right up to its edge, nor shall you gather the gleanings of your harvest.
-- **Dynamic (ODV):** When you reap the harvest of your land, do not harvest all the way to the edges of your field, and do not gather the gleanings left behind from your harvest.
+- **Dynamic (ODV):** When you reap your land’s harvest, do not reap to the edges of your field or gather its gleanings.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both occurrences of verb קָצַר (H7114b, token 1 וּבְקֻצְרְכֶם ‘when you reap’ and token 9 לִקְצֹר ‘to reap’) print erroneous homograph gloss ‘be short; shorten’ (H7114a). Pivots seamlessly from sanctuary sacrifice (vv. 5–8) to concrete economic solidarity with the vulnerable (vv. 9–10, repeated in 23:22 and expanded in Deut 24:19–22; vividly illustrated in Ruth 2). Notice the engaging shift from corporate 2mp protasis (‘when you [pl.] reap the harvest of your [pl.] land’) to personal 2ms landowner obligations (‘your [sg.] field ... your [sg.] harvest’). Leaving פְּאַת שָׂדְךָ (‘the edge/corner of your field,’ foundation of rabbinic peʾah charity law) and the fallen stalks (cognate לֶקֶט ... תְלַקֵּט) protects the dignity of the poor by letting them harvest their own food rather than beg. (ZERO Qumran or Masada fragments are extant across 19:9–29.)
 - *Septuagint (Swete LXX):* `Καὶ ἐκθεριζόντων ὑμῶν τὸν θερισμὸν τῆς γῆς ὑμῶν, οὐ συντελέσετε τὸν θερισμὸν ὑμῶν τοῦ ἀγροῦ σου ἐκθερίσαι, καὶ τὰ ἀποπίπτοντα τοῦ θερισμοῦ σου οὐ συλλέξεις·`
 
@@ -5108,7 +5108,7 @@
 
 - **Analytical (OAV):** And your vineyard you shall not strip-bare, and [the] fallen-grapes of your vineyard you shall not glean; for the poor and for the sojourner [resident-alien] you shall leave them; I [am] YHWH your God.
 - **Literary (OLV):** And you shall not strip your vineyard bare, nor shall you gather the fallen grapes of your vineyard; you shall leave them for the poor and for the resident alien. I am Yahweh your God.
-- **Dynamic (ODV):** Do not strip your vineyard bare or pick up the fallen grapes of your vineyard; leave them for the poor and for the resident alien. I am Yahweh your God.
+- **Dynamic (ODV):** Do not strip your vineyard bare or pick up its fallen grapes. Leave them for the poor and the resident alien. I am Yahweh your God.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Token 3 תְעוֹלֵל (Poel of עָלַל H5953, ‘glean / strip bare a vineyard a second time’; Swete LXX ἐπανατρυγήσεις) prints erroneous gloss ‘act; play the child’; token 10 תַּעֲזֹב (Qal of עָזַב H5800a, ‘leave’) prints homograph gloss ‘restore; repair’ (H5800b); and token 14 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels.’ Features OT hapax noun פֶּרֶט (H6528, ‘fallen / scattered grapes’; Swete LXX τοὺς ῥῶγας). Pairs Israel’s two landless classes—the poor (הֶעָנִי H6041) and the locked resident alien (הַגֵּר H1616; Swete LXX τῷ προσηλύτῳ)—anchoring agrarian generosity directly in Yahweh’s sovereign ownership of the land. Seventh of 22× H3068 tokens and fourth of 16× אֲנִי יְהוָה refrains.
 - *Septuagint (Swete LXX):* `καὶ τὸν ἀμπελῶνά σου οὐκ ἐπανατρυγήσεις, οὐδὲ τοὺς ῥῶγας τοῦ ἀμπελῶνός σου συλλέξεις· τῷ πτωχῷ καὶ τῷ προσηλύτῳ καταλείψεις αὐτά· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5117,7 +5117,7 @@
 
 - **Analytical (OAV):** You [pl.] shall not steal, and you shall not deal-deceitfully, and you shall not lie, each against his fellow-citizen [neighbor].
 - **Literary (OLV):** You shall not steal, you shall not deal falsely, and you shall not lie to one another.
-- **Dynamic (ODV):** You must not steal, you must not cheat, and you must not lie to one another.
+- **Dynamic (ODV):** Do not steal, cheat, or lie to one another.
 - *Exegetical Note:* Echoes the Eighth and Ninth Commandments (Exod 20:15–16) in rapid staccato 2mp prohibitions: גָּנַב (H1589, ‘steal’), Piel כָּחַשׁ (H3584, ‘deny falsely / cheat / deal deceitfully,’ cf. Lev 6:2 [MT 5:21]), and Piel שָׁקַר (H8266, ‘deal falsely / lie’) directed אִישׁ בַּעֲמִיתוֹ (‘each against his fellow citizen / neighbor,’ locked עָמִית H5997; Swete LXX renders the third clause οὐ συκοφαντήσει ἕκαστος τὸν πλησίον ‘each shall not falsely accuse his neighbor’).
 - *Septuagint (Swete LXX):* `οὐ κλέψετε, οὐ ψεύσεσθε, οὐ συκοφαντήσει ἕκαστος τὸν πλησίον.`
 
@@ -5126,7 +5126,7 @@
 
 - **Analytical (OAV):** And you [pl.] shall not swear by my name to falsehood, and so profane [the] name of your [sg.] God; I [am] YHWH.
 - **Literary (OLV):** You shall not swear by my name falsely, and so profane the name of your God. I am Yahweh.
-- **Dynamic (ODV):** You must not swear falsely by my name, for that would desecrate the name of your God. I am Yahweh.
+- **Dynamic (ODV):** Do not swear falsely by my name and desecrate the name of your God. I am Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE: Token 8 אֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; angels.’ Echoes the Third Commandment (Exod 20:7; cf. Matt 5:33), binding truthful speech directly to the holiness of Yahweh’s name: Niphal תִשָּׁבְעוּ בִשְׁמִי לַשָּׁקֶר (‘swear by my name for falsehood,’ שָׁבַע H7650 + שֶׁקֶר H8267) leads inevitably to resultative Piel weqatal וְחִלַּלְתָּ (locked חָלַל III H2490, ‘and so profane,’ shifting sharply from 2mp to direct 2ms address!). SWETE LXX DIVERGENCE: Swete LXX converts the result clause into a second negated plural command (καὶ οὐ βεβηλώσετε ‘and you shall not profane’) and expands final אֲנִי יְהוָה with ὁ θεὸς ὑμῶν (‘your God’). Eighth of 22× H3068 tokens and fifth of 16× אֲנִי יְהוָה refrains.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ὀμεῖσθε τῷ ὀνόματί μου ἐπ᾽ ἀδίκῳ, καὶ οὐ βεβηλώσετε τὸ ὄνομα τοῦ θεοῦ ὑμῶν· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5135,7 +5135,7 @@
 
 - **Analytical (OAV):** You shall not oppress your neighbor, and you shall not rob; [the] wages of a hired-worker shall not remain-overnight with you until morning.
 - **Literary (OLV):** You shall not oppress your neighbor or rob him; the wages of a hired worker shall not stay with you overnight until morning.
-- **Dynamic (ODV):** You must not exploit your neighbor or rob him. You must not hold back the wages of a hired worker overnight until morning.
+- **Dynamic (ODV):** Do not exploit or rob your neighbor. Do not hold back a hired worker’s wages overnight until morning.
 - *Exegetical Note:* OSHB OVERRIDE: Token 8 תָלִין (Qal yiqtol 3fs of לוּן H3885a, ‘lodge / remain overnight,’ agreeing with feminine פְּעֻלַּת; Swete LXX κοιμηθήσεται ‘shall sleep’) prints erroneous homograph gloss ‘murmur; cause to murmur’ (H3885b). First occurrence in Leviticus 19 of locked ethical noun רֵעַ (H7453, ‘neighbor / fellow,’ recurring in vv. 16, 18; Swete LXX τὸν πλησίον). Paired verbs עָשַׁק (H6231, ‘oppress / extort / defraud’) and גָּזַל (H1497, ‘rob / seize by force’) culminate in protecting day-laborers (שָׂכִיר H7916) who depended on each day’s earnings (פְּעֻלָּה H6468) to feed their families that evening—paralleled in Deut 24:14–15 and echoed in Jas 5:4.
 - *Septuagint (Swete LXX):* `οὐκ ἀδικήσεις τὸν πλησίον, καὶ οὐχ ἁρπᾷ, καὶ οὐ μὴ κοιμηθήσεται ὁ μισθὸς τοῦ μισθωτοῦ παρὰ σοὶ ἕως πρωί.`
 
@@ -5144,7 +5144,7 @@
 
 - **Analytical (OAV):** You shall not curse a deaf [person], and before [the face of] a blind [person] you shall not put a stumbling-block, but you shall fear your God; I [am] YHWH.
 - **Literary (OLV):** You shall not curse the deaf or put a stumbling block before the blind, but you shall fear your God. I am Yahweh.
-- **Dynamic (ODV):** You must not curse a deaf person or place a stumbling block in front of a blind person; instead, revere your God. I am Yahweh.
+- **Dynamic (ODV):** Do not curse a deaf person or put a stumbling block before a blind person. Revere your God. I am Yahweh.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 2 תְקַלֵּל (Piel of קָלַל H7043, ‘curse / revile’) prints Qal gloss ‘be slight; swift; trifling’; token 10 מֵּאֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; angels.’ Safeguards those who cannot detect or retaliate against hidden malice—the deaf (חֵרֵשׁ H2795) cannot hear a spoken curse, and the blind (עִוֵּר H5787) cannot see an obstacle (מִכְשׁוֹל H4383; Swete LXX σκάνδαλον, later broadened in Jewish and Pauline ethics to forbidding misleading advice or spiritual entrapment, cf. Rom 14:13; Deut 27:18). Crucially, the sanction rests on וְיָרֵאתָ מֵּאֱלֹהֶיךָ (‘and you shall fear your God,’ locked יָרֵא H3372): even when no human witness knows, Yahweh hears and sees! Swete LXX inserts Κύριον before τὸν θεόν σου and adds ὁ θεὸς ὑμῶν at verse end. Ninth of 22× H3068 tokens and sixth of 16× אֲנִי יְהוָה refrains.
 - *Septuagint (Swete LXX):* `οὐ κακῶς ἐρεῖς κωφόν, καὶ ἀπέναντι τυφλοῦ οὐ προσθήσεις σκάνδαλον· καὶ φοβηθήσῃ Κύριον τὸν θεόν σου· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5153,7 +5153,7 @@
 
 - **Analytical (OAV):** You [pl.] shall not do injustice in the judgment; you [sg.] shall not lift [the] face of [the] poor, and you shall not honor [the] face of [the] great; in righteousness you shall judge your fellow-citizen [neighbor].
 - **Literary (OLV):** You shall commit no injustice in judgment; you shall not favor the poor or defer to the powerful, but judge your neighbor with righteousness.
-- **Dynamic (ODV):** Do not pervert justice when judging a case; do not show partiality to the poor or favoritism to the powerful, but judge your fellow citizen fairly.
+- **Dynamic (ODV):** Do not pervert justice when judging. Do not favor the poor or defer to the powerful. Judge your fellow citizen fairly.
 - *Exegetical Note:* Articulates the Torah’s uncompromising standard of blind judicial impartiality (cf. Exod 23:2–3, 6–8; Deut 1:17; 16:19; Jas 2:1–9): forbidding BOTH sentimental favoritism toward the weak (לֹא־תִשָּׂא פְנֵי־דָל, lit. ‘do not lift up the face of the poor,’ נָשָׂא פָנִים being the Hebrew idiom for partiality; Swete LXX οὐ λήμψῃ πρόσωπον πτωχοῦ) AND sycophantic deference to the powerful (וְלֹא תֶהְדַּר פְּנֵי גָדוֹל, using הָדַר H1921 ‘honor / defer to’—the very verb positively commanded toward elders outside the courtroom in v. 32!). Notice the shift from corporate 2mp (לֹא־תַעֲשׂוּ עָוֶל בַּמִּשְׁפָּט, repeated verbatim in v. 35) to individual judge 2ms (תִשָּׂא ... תֶהְדַּר ... תִּשְׁפֹּט) judging locked עֲמִיתֶךָ (H5997) in righteousness (בְּצֶדֶק H6664).
 - *Septuagint (Swete LXX):* `οὐ ποιήσετε ἄδικον ἐν κρίσει· οὐ λήμψῃ πρόσωπον πτωχοῦ οὐδὲ θαυμάσεις πρόσωπον δυνάστου, ἐν δικαιοσύνῃ κρινεῖς τὸν πλησίον σου.`
 
@@ -5162,7 +5162,7 @@
 
 - **Analytical (OAV):** You shall not go [about as] a slanderer among your kin [peoples]; you shall not stand against [by] [the] blood of your neighbor; I [am] YHWH.
 - **Literary (OLV):** You shall not go about as a slanderer among your people, and you shall not stand against the blood of your neighbor. I am Yahweh.
-- **Dynamic (ODV):** Do not go about spreading slander among your people, and do not endanger your neighbor’s life or stand idly by when his life is at stake. I am Yahweh.
+- **Dynamic (ODV):** Do not spread slander among your people. Do not endanger your neighbor’s life. I am Yahweh.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 4 בְּעַמֶּיךָ (plural of עַם H5971 with 2ms suffix, ‘among your people / kin’) prints singular ‘kinsman,’ and token 7 עַל (H5921, ‘against / by / over’) prints ‘forasmuch as.’ Pairs two lethal threats to community solidarity: (1) הָלַךְ רָכִיל (‘go about as a slanderer / talebearer,’ רָכִיל H7400, cogn. רֹכֵל ‘peddler,’ depicting a malicious gossip peddling ruinous rumors; Swete LXX πορεύσῃ δόλῳ ‘walk with deceit’); and (2) לֹא תַעֲמֹד עַל־דַּם רֵעֶךָ (lit. ‘you shall not stand over/against the blood of your neighbor,’ locked רֵעַ H7453), which encompasses both bearing hostile capital witness/profiting from a neighbor’s death AND standing passively by when a neighbor’s life is in mortal peril (famous basis of Jewish duty-to-rescue law). Swete LXX adds ὁ θεὸς ὑμῶν at clause end. Tenth of 22× H3068 tokens and seventh of 16× אֲנִי יְהוָה refrains.
 - *Septuagint (Swete LXX):* `οὐ πορεύσῃ δόλῳ ἐν τῷ ἔθνει σου· οὐκ ἐπιστήσῃ ἐφ᾽ αἷμα τοῦ πλησίον σου· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5171,7 +5171,7 @@
 
 - **Analytical (OAV):** You shall not hate your brother in your heart; reproving you shall reprove your fellow-citizen [neighbor], and you shall not bear sin on-account-of him.
 - **Literary (OLV):** You shall not hate your brother in your heart, but you shall surely reprove your neighbor, so that you do not bear sin because of him.
-- **Dynamic (ODV):** Do not harbor hatred against your brother in your heart. Instead, honestly confront your neighbor when he wrongs you, so that you will not incur guilt because of him.
+- **Dynamic (ODV):** Do not hate your brother in your heart. Rebuke your neighbor openly, so you do not incur guilt because of him.
 - *Exegetical Note:* OSHB OVERRIDE: Token 12 עָלָיו (עַל H5921, ‘because of him / on his account’) prints ‘forasmuch as.’ Penetrates from outward speech (v. 16) straight into inward motivation—בִּלְבָבֶךָ (‘in your heart,’ לֵבָב H3824; Swete LXX τῇ διανοίᾳ σου ‘in your mind’), anticipating Jesus’s teaching on heart-anger in Matt 5:21–26. Emphatic Hiphil infinitive absolute + yiqtol הוֹכֵחַ תּוֹכִיחַ (יָכַח H3198, ‘reproving you shall reprove’ / ‘surely reprove’; Swete LXX ἐλεγμῷ ἐλέγξεις) commands candid, restorative confrontation (cf. Matt 18:15; Luke 17:3) rather than festering silent resentment. Final clause וְלֹא־תִשָּׂא עָלָיו חֵטְא (‘and you shall not bear sin on account of him,’ חֵטְא H2399) warns both against incurring personal guilt through hidden malice and against becoming complicit by failing to warn a brother in error.
 - *Septuagint (Swete LXX):* `οὐ μισήσεις τὸν ἀδελφόν σου τῇ διανοίᾳ σου· ἐλεγμῷ ἐλέγξεις τὸν πλησίον σου, καὶ οὐ λήμψῃ δι᾽ αὐτὸν ἁμαρτίαν.`
 
@@ -5180,7 +5180,7 @@
 
 - **Analytical (OAV):** You shall not take-vengeance and you shall not keep [a grudge against] [the] sons of your people, but you shall love [show-love to] your neighbor as yourself; I [am] YHWH.
 - **Literary (OLV):** You shall not take vengeance or bear a grudge against your own people, but you shall love your neighbor as yourself. I am Yahweh.
-- **Dynamic (ODV):** Do not seek revenge or hold a grudge against anyone among your people; instead, love your neighbor as yourself. I am Yahweh.
+- **Dynamic (ODV):** Do not seek revenge or hold a grudge against your people. Instead, love your neighbor as yourself. I am Yahweh.
 - *Exegetical Note:* CANONICAL SUMMIT OF BIBLICAL ETHICS — LOVE YOUR NEIGHBOR AS YOURSELF: OSHB gloss note on token 7 עַמֶּךָ (עַם H5971, ‘your people,’ printed ‘kinsman’). Prohibits both outward retaliation (לֹא־תִקֹּם, נָקַם H5358 ‘take vengeance’; Swete LXX οὐκ ἐκδικᾶταί σου ἡ χείρ ‘your hand shall not avenge’) and inward lingering resentment (וְלֹא־תִטֹּר, נָטַר H5201 ‘keep [wrath] / bear a grudge,’ elliptical idiom as in Jer 3:5; Ps 103:9; Swete LXX οὐ μηνιεῖς), crowning the entire ethical sequence with וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ (‘and you shall love your neighbor as yourself,’ locked אָהַב H157 + locked רֵעַ H7453). CRUCIAL HEBREW SYNTAX: Unlike usual direct-object אָהַב אֶת־, the dative construction אָהַב + לְ occurs ONLY three times in the entire Old Testament—here (19:18), its exact twin for the resident alien (19:34), and Hiram’s treaty loyalty to David (1 Kgs 5:15)—signifying concrete, active covenantal care and practical goodwill rather than mere private emotion! Likewise, כָּמוֹךָ carries rich dual force: both adverbial (‘love him as you love yourself’) and substantive (‘for he is a fellow human being like yourself’). Verbatim Swete LXX καὶ ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν is cited by Jesus as the second great commandment summing up the Law and the Prophets (Matt 22:39; Mark 12:31; Luke 10:27), by Paul as the fulfillment of the entire Torah (Rom 13:9; Gal 5:14), and by James as the ‘royal law’ (Jas 2:8). Eleventh of 22× H3068 tokens and eighth of 16× אֲנִי יְהוָה refrains. (Zero Qumran scrolls are extant at 19:18.)
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐκδικᾶταί σου ἡ χείρ, καὶ οὐ μηνιεῖς τοῖς υἱοῖς τοῦ λαοῦ σου, καὶ ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν· ἐγώ εἰμι Κύριος.`
 
@@ -5191,7 +5191,7 @@
 
 - **Analytical (OAV):** My statutes you [pl.] shall keep: your [sg.] livestock you shall not cause-to-mate [with] two-kinds; your field you shall not sow [with] two-kinds; and a garment of two-kinds, mixed-fabric, shall not come-up upon you.
 - **Literary (OLV):** You shall keep my statutes. You shall not let your livestock breed with a different kind; you shall not sow your field with two kinds of seed, nor shall you wear a garment woven of two kinds of material.
-- **Dynamic (ODV):** You must keep my statutes. Do not crossbreed two different kinds of livestock, do not plant your field with two kinds of seed, and do not wear clothing woven from two different kinds of material.
+- **Dynamic (ODV):** Keep my statutes. Do not crossbreed two kinds of livestock, sow your field with two kinds of seed, or wear clothing of mixed material.
 - *Exegetical Note:* OSHB OVERRIDE: Token 17 עָלֶיךָ (עַל H5921, ‘upon you’) prints ‘forasmuch as.’ Opens the second major half of Leviticus 19 with the programmatic summons אֶת־חֻקֹּתַי תִּשְׁמֹרוּ (‘You shall keep my statutes,’ locked חֻקָּה H2708; Swete LXX singular Τὸν νόμον μου). Threefold dual noun כִּלְאַיִם (H3610, ‘two different kinds’—occurring only here and Deut 22:9) guards God’s creational order of distinct ‘kinds’ (לְמִינוֹ, Gen 1:11–25) across animal husbandry (Hiphil תַרְבִּיעַ from רָבַע H7250 ‘mate’), agriculture (שָׂדְךָ ‘your field’—note Swete LXX harmonizes to ἀμπελῶνά σου ‘your vineyard’ after Deut 22:9!), and textiles via rare noun שַׁעַטְנֵז (H8162, ‘mixed fabric,’ probably an Egyptian loanword occurring ONLY here and Deut 22:11 where it is explicitly defined as wool and linen together; Swete LXX κίβδηλον ‘adulterated/counterfeit’). Only the high priest’s ephod and Tabernacle curtains legitimately blended wool and linen, reserving mixed fabric for sacred space.
 - *Septuagint (Swete LXX):* `Τὸν νόμον μου φυλάξεσθε· τὰ κτήνη σου οὐ κατοχεύσεις ἑτεροζύγῳ, καὶ τὸν ἀμπελῶνά σου οὐ κατασπερεῖς διάφορον, καὶ ἱμάτιον ἐκ δύο ὑφασμένον κίβδηλον οὐκ ἐπιβαλεῖς σεαυτῷ.`
 
@@ -5200,7 +5200,7 @@
 
 - **Analytical (OAV):** And a man, when he lies with a woman [with] an emission [lying] of seed, and she [is] a female-servant designated [betrothed] to a man, and ransomed she has not been ransomed, or freedom has not been given to her—an inquiry [judicial-penalty] there shall be; they shall not be put-to-death, because she was not freed.
 - **Literary (OLV):** If a man lies with a female servant designated for another man, and she has not yet been ransomed or given her freedom, a judicial penalty shall be imposed; they shall not be put to death, because she was not free.
-- **Dynamic (ODV):** If a man has sexual relations with a servant woman who is pledged to another man, and she has not yet been ransomed or granted her freedom, there must be a judicial inquiry and penalty. However, they must not be put to death, because she had not been set free.
+- **Dynamic (ODV):** If a man has sexual relations with a servant woman pledged to another man, and she has not been ransomed or freed, there must be a judicial inquiry. They must not be put to death, because she was not free.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 10 נֶחֱרֶפֶת (Niphal participle of חָרַף H2778b, ‘designated / betrothed / promised [to a man]’; Swete LXX διαπεφυλαγμένη ‘reserved’) prints erroneous homograph gloss ‘reproach; taunt’ (H2778a); token 15 אוֹ (H176, ‘or’) prints ‘desire.’ WLC opens a paragraph break for this specialized casuistic case (vv. 20–22), mediating between the sexual ethics of ch. 18 and the full adultery penalty of 20:10 / Deut 22:22–24. Pentateuchal Qere Perpetuum וְהִוא stands at token 8. Features Hophal infinitive absolute + Niphal qatal of locked פָּדָה (H6299, וְהָפְדֵּה לֹא נִפְדָּתָה ‘has not been ransomed at all’), OT hapax noun חֻפְשָׁה (H2668, ‘freedom’) + Pual hapax חֻפָּשָׁה (H2666, ‘was set free’), and OT hapax legal noun בִּקֹּרֶת (H1244, from בָּקַר ‘inquire / examine’—denoting a formal judicial inquiry, penalty, or compensation; Swete LXX ἐπισκοπὴ ἔσται αὐτοῖς ‘there shall be an investigation/visitation for them’; rabbinic tradition interpreted it as scourging). Because the betrothed maidservant had not yet received full emancipated legal status, the capital sanction does not apply, and the offending man must still bring an expiatory reparation offering (vv. 21–22).
 - *Septuagint (Swete LXX):* `καὶ ἐάν τις κοιμηθῇ μετὰ γυναικὸς κοίτην σπέρματος, καὶ αὕτη οἰκέτις διαπεφυλαγμένη ἀνθρώπῳ, καὶ αὕτη λύτροις οὐ λελύτρωται ἢ ἐλευθερία οὐκ ἐδόθη αὐτῇ, ἐπισκοπὴ ἔσται αὐτοῖς· οὐκ ἀποθανοῦνται, ὅτι οὐκ ἀπηλευθερώθη.`
 
@@ -5218,7 +5218,7 @@
 
 - **Analytical (OAV):** And the priest shall make-atonement for him with [the] ram of the guilt-offering [reparation-offering] before [the face of] YHWH for his sin which he sinned, and it shall be forgiven to him from his sin which he sinned.
 - **Literary (OLV):** And the priest shall make atonement for him with the ram of the guilt offering before Yahweh for the sin that he has committed, and he shall be forgiven for the sin that he has committed.
-- **Dynamic (ODV):** With the ram of the reparation offering, the priest will make atonement for him before Yahweh for the sin he has committed, and his sin will be forgiven.
+- **Dynamic (ODV):** With that ram, the priest will make atonement for him before Yahweh for his sin, and he will be forgiven.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Token 4 בְּאֵיל (אַיִל H352, ‘with the ram’) prints ‘leader; chief,’ and both occurrences of עַל (H5921, tokens 2 and 8, ‘for him / for’) print ‘forasmuch as.’ Unites four locked Levitical salvation terms in a single verse: Piel וְכִפֶּר (כָּפַר H3722, ‘make atonement’), אָשָׁם (H817, ‘guilt / reparation offering’), חַטָּאת (H2403, here moral ‘sin’ with cognate Qal qatal חָטָא ‘sinned’), and the SOLE occurrence in Lev 16–27 of locked God-only verb סָלַח (H5545, Niphal weqatal וְנִסְלַח לוֹ ‘and it shall be forgiven him [by Yahweh]’; Swete LXX ἀφεθήσεται αὐτῷ). Thirteenth of 22× H3068 tokens.
 - *Septuagint (Swete LXX):* `καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεὺς ἐν τῷ κριῷ τῆς πλημμελίας ἔναντι Κυρίου περὶ τῆς ἁμαρτίας ἧς ἥμαρτεν, καὶ ἀφεθήσεται αὐτῷ ἡ ἁμαρτία ἣν ἥμαρτεν.`
 
@@ -5227,7 +5227,7 @@
 
 - **Analytical (OAV):** And when you come into the land and plant any tree of food, then you shall count-as-uncircumcised its uncircumcised-thing, its fruit; three years it shall be to you uncircumcised—it shall not be eaten.
 - **Literary (OLV):** When you come into the land and plant any kind of tree for food, you shall regard its fruit as uncircumcised; for three years it shall be uncircumcised to you—it shall not be eaten.
-- **Dynamic (ODV):** When you enter the land and plant any kind of fruit tree, you must treat its fruit as forbidden. For three years it will be off-limits to you; it must not be eaten.
+- **Dynamic (ODV):** When you enter the land and plant any fruit tree, treat its fruit as forbidden. For three years it is off-limits. Do not eat it.
 - *Exegetical Note:* WLC opens a paragraph break introducing the five-year fruit-tree ordinance (vv. 23–25), the earliest legislation looking directly ahead to settled agrarian life in Canaan (וְכִי־תָבֹאוּ אֶל־הָאָרֶץ, where Swete LXX adds ἣν Κύριος ὁ θεὸς δίδωσιν ὑμῖν ‘which the Lord God gives you’). BOLD HORTICULTURAL METAPHOR: MT deploys three cognate forms of the circumcision root—denominative Qal weqatal וַעֲרַלְתֶּם (עָרֵל H6188, ‘count as uncircumcised/foreskin’), noun עָרְלָתוֹ (עׇרְלָה H6190, ‘its foreskin / uncircumcised fruit,’ in apposition with אֶת־פִּרְיוֹ ‘its fruit’), and plural adjective עֲרֵלִים (H6189, ‘uncircumcised / forbidden’)—extending Israel’s covenant sign of consecration even to the orchards of the promised land! Swete LXX demetaphorizes to περικαθαριεῖτε τὴν ἀκαθαρσίαν αὐτοῦ ... ἀπερικάθαρτος (‘purge away its uncleanness ... unpurged’). OAV and OLV retain the vivid ‘uncircumcised’ imagery; ODV conveys the practical force (‘forbidden / off-limits’) clearly.
 - *Septuagint (Swete LXX):* `Ὅταν δὲ εἰσέλθητε εἰς τὴν γῆν ἣν Κύριος ὁ θεὸς δίδωσιν ὑμῖν, καὶ καταφυτεύσετε πᾶν ξύλον βρώσιμον, καὶ περικαθαριεῖτε τὴν ἀκαθαρσίαν αὐτοῦ· ὁ καρπὸς αὐτοῦ τρία ἔτη ἔσται ὑμῖν ἀπερικάθαρτος, οὐ βρωθήσεται.`
 
@@ -5245,7 +5245,7 @@
 
 - **Analytical (OAV):** And in the fifth year you shall eat its fruit, to add [increase] for you its yield; I [am] YHWH your God.
 - **Literary (OLV):** And in the fifth year you may eat of its fruit, so that its yield may increase for you. I am Yahweh your God.
-- **Dynamic (ODV):** Then in the fifth year you may eat its fruit, so that your harvest will be all the richer. I am Yahweh your God.
+- **Dynamic (ODV):** In the fifth year, you may eat its fruit, so your harvest will increase. I am Yahweh your God.
 - *Exegetical Note:* OSHB OVERRIDE: Token 11 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels.’ In year five the orchard’s fruit enters ordinary enjoyment, accompanied by a covenant promise that harmonizes divine blessing with sound Mediterranean arboriculture: Hiphil infinitive לְהוֹסִיף לָכֶם תְּבוּאָתוֹ (יָסַף H3254 ‘increase / add’ + תְּבוּאָה H8393 ‘yield / produce’; Swete LXX πρόσθεμα ὑμῖν τὰ γενήματα αὐτοῦ) promises greater long-term abundance (removing early blossoms in years 1–3 strengthens root and branch growth in young fruit trees). Fifteenth of 22× H3068 tokens and ninth of 16× אֲנִי יְהוָה refrains.
 - *Septuagint (Swete LXX):* `ἐν δὲ τῷ ἔτει τῷ πέμπτῳ φάγεσθε τὸν καρπόν, πρόσθεμα ὑμῖν τὰ γενήματα αὐτοῦ· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5256,7 +5256,7 @@
 
 - **Analytical (OAV):** You shall not eat upon [with] the blood; you shall not practice-divination, and you shall not practice-soothsaying.
 - **Literary (OLV):** You shall not eat anything with the blood; you shall not practice divination or soothsaying.
-- **Dynamic (ODV):** You must not eat any meat with the blood still in it. Do not practice divination or fortune-telling.
+- **Dynamic (ODV):** Do not eat meat with the blood still in it. Do not practice divination or fortune-telling.
 - *Exegetical Note:* OSHB OVERRIDE: Token 3 עַל (H5921, ‘with / upon / over’) prints erroneous gloss ‘forasmuch as.’ MAJOR SWETE LXX TEXT-CRITICAL DIVERGENCE: MT לֹא תֹאכְלוּ עַל־הַדָּם (‘you shall not eat with/over the blood’) directly echoes the blood prohibition of Lev 17:10–14 and the exact idiom of Saul’s exhausted soldiers eating meat ‘with the blood’ (עַל־הַדָּם, 1 Sam 14:32–34), while its immediate pairing with occult verbs here also evokes ancient Near Eastern rites of eating over a blood-pit to summon underworld spirits (cf. Homer, Odyssey 11). Strikingly, Swete LXX reads Μὴ ἔσθετε ἐπὶ τῶν ὀρέων (‘Do not eat upon the mountains’!), evidently reading or misreading consonantal על הדם as על ההרים (‘upon the mountains,’ echoing Ezekiel’s polemic against high-place idol feasts in Ezek 18:6, 11, 15; 22:9). Paired occult verbs Piel תְנַחֲשׁוּ (נָחַשׁ H5172, ‘practice divination / read omens,’ cf. Gen 44:5; Deut 18:10) and Poel תְעוֹנֵנוּ (עָנַן H6049, ‘practice soothsaying / interpret clouds or times’; Swete LXX οἰωνιεῖσθε οὐδὲ ὀρνιθοσκοπήσεσθε ‘practice augury or bird-omen divination’) forbid seeking hidden knowledge apart from Yahweh. (Zero Qumran scrolls are extant at 19:26.)
 - *Septuagint (Swete LXX):* `Μὴ ἔσθετε ἐπὶ τῶν ὀρέων, καὶ οὐκ οἰωνιεῖσθε οὐδὲ ὀρνιθοσκοπήσεσθε.`
 
@@ -5283,7 +5283,7 @@
 
 - **Analytical (OAV):** Do not profane your daughter to cause-her-to-be-a-prostitute, so-that the land shall not play-the-prostitute and the land be filled [with] depravity [wickedness].
 - **Literary (OLV):** Do not profane your daughter by making her a prostitute, so that the land does not fall into prostitution and become full of depravity.
-- **Dynamic (ODV):** Do not degrade your daughter by turning her into a prostitute, or the land will sink into prostitution and be filled with depravity.
+- **Dynamic (ODV):** Do not degrade your daughter by making her a prostitute, or the land will turn to prostitution and fill with depravity.
 - *Exegetical Note:* Employs locked Piel jussive אַל־תְּחַלֵּל (חָלַל III H2490, ‘do not profane / desecrate / degrade’; Swete LXX οὐ βεβηλώσεις), elevating a daughter’s bodily and moral dignity to the realm of sacred holiness! Hiphil infinitive לְהַזְנוֹתָהּ (זָנָה H2181, ‘to cause her to engage in prostitution’) prohibits fathers from exploiting daughters either economically or in Canaanite fertility cults (cf. Deut 23:17–18), warning through cognate Qal תִזְנֶה that household exploitation spreads covenant unfaithfulness across the entire land until it overflows with locked זִמָּה (H2154, ‘depravity / wicked scheme,’ echoing 18:17; Swete LXX ἀνομίας ‘lawlessness’). Last verse in the 19:9–29 Qumran lacuna.
 - *Septuagint (Swete LXX):* `οὐ βεβηλώσεις τὴν θυγατέρα σου ἐκπορνεῦσαι αὐτήν· καὶ οὐκ ἐκπορνεύσει ἡ γῆ, καὶ ἡ γῆ πλησθήσεται ἀνομίας.`
 
@@ -5292,7 +5292,7 @@
 
 - **Analytical (OAV):** My Sabbaths you shall keep, and my sanctuary you shall fear [revere]; I [am] YHWH.
 - **Literary (OLV):** You shall keep my Sabbaths and revere my sanctuary. I am Yahweh.
-- **Dynamic (ODV):** You must keep my Sabbaths and revere my sanctuary. I am Yahweh.
+- **Dynamic (ODV):** Keep my Sabbaths and revere my sanctuary. I am Yahweh.
 - *Exegetical Note:* Resumes the Sabbath anchor of v. 3 and pairs sacred TIME (locked שַׁבְּתֹתַי ‘my Sabbaths,’ H7676) with sacred SPACE (locked מִקְדָּשִׁי ‘my sanctuary,’ H4720; Swete LXX plural τῶν ἁγίων μου ‘my holy things’), forming an exact twin of Lev 26:2 (which frames the blessings and curses). Locked verb יָרֵא (H3372, ‘fear / revere’) deliberately binds reverence for parents (v. 3), God (vv. 14, 32), and God’s dwelling place (v. 30) into one seamless ethic of holy awe. Seventeenth of 22× H3068 tokens and eleventh of 16× אֲנִי יְהוָה refrains. DSS WITNESS: Verified Paleo-Hebrew Qumran scroll 1Q3 (1QpaleoLev-Num, DJD I, strictly extant at 19:30–34) begins its Leviticus 19 attestation here.
 - *Septuagint (Swete LXX):* `τὰ σάββατά μου φυλάξεσθε, καὶ ἀπὸ τῶν ἁγίων μου φοβηθήσεσθε· ἐγώ εἰμι Κύριος.`
 
@@ -5301,7 +5301,7 @@
 
 - **Analytical (OAV):** Do not turn to the mediums [ghost-spirits], and to the necromancers [knowing-spirits] do not seek, to become-unclean by them; I [am] YHWH your God.
 - **Literary (OLV):** Do not turn to mediums or seek out spiritists, so as to be defiled by them. I am Yahweh your God.
-- **Dynamic (ODV):** Do not turn to mediums or consult spiritists, for you will be defiled by them. I am Yahweh your God.
+- **Dynamic (ODV):** Do not turn to mediums or consult spiritists, or you will be defiled by them. I am Yahweh your God.
 - *Exegetical Note:* OSHB OVERRIDE: Token 13 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels’ (and note token 4 הָאֹבֹת H178 prints homograph ‘skin-bottle’ before ‘necromancer; ghost’). Deliberately echoes the opening syntax of v. 4 (אַל־תִּפְנוּ אֶל־ ‘do not turn to...’), placing necromancy alongside idolatry as direct spiritual defilement (לְטָמְאָה בָהֶם, cf. the capital and karet penalties in 20:6, 27 and Saul’s tragic consultation at Endor in 1 Sam 28). Paired terms הָאֹבֹת (אוֹב H178, ‘mediums / spirits of the dead’; Swete LXX ἐνγαστριμύθοις ‘ventriloquists’) and הַיִּדְּעֹנִים (יִדְּעֹנִי H3049, from יָדַע ‘know,’ ‘spiritists / familiar spirits / necromancers’; Swete LXX τοῖς ἐπαοιδοῖς ‘enchanters’) always appear together in Israel’s anti-necromancy legislation (cf. Deut 18:11). Eighteenth of 22× H3068 tokens and twelfth of 16× אֲנִי יְהוָה refrains. DSS WITNESS: 1Q3 (1QpaleoLev-Num) is extant here.
 - *Septuagint (Swete LXX):* `οὐκ ἐπακολουθήσετε ἐνγαστριμύθοις, καὶ τοῖς ἐπαοιδοῖς οὐ προσκολληθήσεσθε ἐκμιανθῆναι ἐν αὐτοῖς. ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5310,7 +5310,7 @@
 
 - **Analytical (OAV):** Before [the face of] gray-hair you shall rise-up, and you shall honor [the] face of an aged [elderly] person, and you shall fear your God; I [am] YHWH.
 - **Literary (OLV):** You shall rise before the gray-headed and honor the presence of an elderly person, and you shall fear your God. I am Yahweh.
-- **Dynamic (ODV):** Stand up in the presence of the gray-haired, show honor to the elderly, and revere your God. I am Yahweh.
+- **Dynamic (ODV):** Rise before the gray-haired, honor the elderly, and revere your God. I am Yahweh.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 3 תָּקוּם (Qal yiqtol 2ms of קוּם H6965, ‘rise / stand up’) prints bizarre cipher-gloss ‘Leb Qamay’ (an atbash entry for Babylon from Jer 51:1!); token 8 מֵּאֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; angels.’ Employs warm Hebrew metonymy שֵׂיבָה (H7872, ‘gray hair / hoary head,’ Swete LXX πολιοῦ) paired with זָקֵן (H2205, ‘old / elderly person,’ Swete LXX πρεσβυτέρου), commanding concrete physical courtesy (‘stand up before’ and ‘honor the face/presence of,’ rehabilitating verb הָדַר H1921 which v. 15 forbade in courtroom favoritism!). Like v. 14 (protecting the deaf and blind), respect for the elderly is anchored directly in וְיָרֵאתָ מֵּאֱלֹהֶיךָ (‘fear your God’). Swete LXX adds ὁ θεὸς ὑμῶν at clause end. Nineteenth of 22× H3068 tokens and thirteenth of 16× אֲנִי יְהוָה refrains. DSS WITNESS: 1Q3 (1QpaleoLev-Num) is extant here.
 - *Septuagint (Swete LXX):* `ἀπὸ προσώπου πολιοῦ ἐξαναστήσῃ, καὶ τιμήσεις πρόσωπον πρεσβυτέρου· καὶ φοβηθήσῃ τὸν θεόν σου· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5330,7 +5330,7 @@
 
 - **Analytical (OAV):** Like a native-born among you shall the sojourner [resident-alien] who sojourns with you be to you, and you shall love [show-love to] him as yourself, for sojourners [resident-aliens] you were in [the] land of Egypt; I [am] YHWH your God.
 - **Literary (OLV):** The resident alien who lives with you shall be to you as the native-born among you, and you shall love him as yourself, for you were resident aliens in the land of Egypt. I am Yahweh your God.
-- **Dynamic (ODV):** Treat the resident alien living among you as one of your native-born citizens, and love him as yourself, for you yourselves were resident aliens in the land of Egypt. I am Yahweh your God.
+- **Dynamic (ODV):** Treat the resident alien among you as native-born. Love him as yourself, because you were resident aliens in Egypt. I am Yahweh your God.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 6 הַגָּר (Qal active participle of גּוּר H1481a, ‘who sojourns / resides’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c); token 18 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels.’ TWIN LOVE COMMAND — RADICAL UNIVERSALIZATION OF 19:18: Whereas 19:18 applied neighbor-love within Israel (בְּנֵי עַמֶּךָ), 19:34 extends the EXACT SAME rare dative command וְאָהַבְתָּ לוֹ כָּמוֹךָ (‘and you shall love him as yourself,’ locked אָהַב H157 + לְ; Swete LXX καὶ ἀγαπήσεις αὐτὸν ὡς σεαυτόν) verbatim to הַגֵּר הַגָּר אִתְּכֶם (‘the resident alien who sojourns with you,’ granting full civic parity כְּאֶזְרָח מִכֶּם ‘as the native-born among you,’ Swete LXX ὁ αὐτόχθων)! Grounds this extraordinary social ethic in Israel’s own lived historical memory of vulnerability and deliverance (כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם, cf. Deut 10:19), laying the direct Old Testament foundation for Jesus’s Parable of the Good Samaritan (Luke 10:25–37). Twentieth of 22× H3068 tokens and fourteenth of 16× אֲנִי יְהוָה refrains. DOUBLE DSS WITNESS: Both 1Q3 (1QpaleoLev-Num, extant 19:30–34) and 4Q26a (4QLevᵉ, DJD XII, extant 19:34–37) overlap at this landmark verse!
 - *Septuagint (Swete LXX):* `ὡς ὁ αὐτόχθων ἐν ὑμῖν ἔσται ὁ προσήλυτος ὁ προσπορευόμενος πρὸς ὑμᾶς, καὶ ἀγαπήσεις αὐτὸν ὡς σεαυτόν· ὅτι προσήλυτοι ἐγενήθητε ἐν γῇ Αἰγύπτῳ· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5357,7 +5357,7 @@
 
 - **Analytical (OAV):** And you shall keep all my statutes and all my judgments, and you shall do them; I [am] YHWH.’”
 - **Literary (OLV):** And you shall observe all my statutes and all my judgments, and do them. I am Yahweh.’”
-- **Dynamic (ODV):** So carefully observe all my statutes and all my rulings, and put them into practice. I am Yahweh.’”
+- **Dynamic (ODV):** Keep all my statutes and rulings, and obey them. I am Yahweh.’”
 - *Exegetical Note:* Closes the Holiness Code’s centerpiece chapter with an emphatic inclusio uniting both key Torah pairs—כָּל־חֻקֹּתַי (‘all my statutes,’ locked חֻקָּה H2708) and כָּל־מִשְׁפָּטַי (‘all my judgments,’ locked מִשְׁפָּט H4941)—paired with active obedience וַעֲשִׂיתֶם אֹתָם (‘and do them,’ echoing 18:4–5, 26, 30 and 19:19): holiness is never merely theoretical knowledge, but embodied covenant practice. SWETE LXX NOTE: Swete LXX renders plural חֻקֹּתַי as singular τὸν νόμον μου (‘my law’) and expands the climactic final refrain אֲנִי יְהוָה to ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν (‘I am the Lord your God’). Twenty-second and final H3068 token and sixteenth אֲנִי יְהוָה refrain in ch. 19, closing the nested divine quotation opened in 19:2. DSS WITNESS: 4Q26a (4QLevᵉ) is extant here.
 - *Septuagint (Swete LXX):* `καὶ φυλάξεσθε πάντα τὸν νόμον μου καὶ πάντα τὰ προστάγματά μου, καὶ ποιήσετε αὐτά· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5379,7 +5379,7 @@
 
 - **Analytical (OAV):** “And to [the] sons of Israel you shall say: ‘Any man [man by man] from [the] sons of Israel or [and] from the sojourner [resident-alien] who sojourns in Israel who gives from his seed [offspring] to Molech—dying he shall be put-to-death; [the] people of the land shall stone him with stone[s].
 - **Literary (OLV):** “Say also to the people of Israel: ‘Any one of the people of Israel, or of the resident aliens who live in Israel, who gives any of his offspring to Molech shall surely be put to death; the people of the land shall stone him to death.
-- **Dynamic (ODV):** “Give this message to the Israelites: ‘Any Israelite or any resident alien living in Israel who sacrifices any of his children to Molech must surely be put to death; the people of the land must stone him to death.
+- **Dynamic (ODV):** “Tell the Israelites: ‘Any Israelite or resident alien in Israel who sacrifices his children to Molech must surely be put to death. The people of the land must stone him.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 11 הַגָּר (Qal active participle of גּוּר H1481a, ‘who sojourns / resides as a resident alien’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c); and token 19 עַם (H5971, ‘[the] people [of the land]’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: Both 11Q1 (11QpaleoLevᵃ, extant 20:1–6) and 4Q26a (4QLevᵉ, extant 20:1–3, 27) attest this verse. Opens Yahweh’s nested speech through Moses to Israel (running uninterrupted through v. 27). Distributive doubling אִישׁ אִישׁ (‘man by man / anyone,’ H376) explicitly binds both native Israelites and locked הַגֵּר הַגָּר בְּיִשְׂרָאֵל (‘the resident alien who sojourns in Israel,’ H1616; Swete LXX τῶν γεγενημένων προσηλύτων ‘proselytes’). Locked proper name לַמֹּלֶךְ (H4432, ‘Molech,’ matching 18:21) pairs the consonants of מֶלֶךְ (‘king,’ Canaanite/Ammonite underworld deity) with the vowels of בֹּשֶׁת (‘shame’), though epigraphic Punic mlk (‘molk,’ a votive child-sacrifice term) is also debated; Swete LXX translates ἄρχοντι (‘to a ruler’). Emphatic Qal infinitive absolute + Hophal yiqtol מוֹת יוּמָת (‘dying he shall be put to death / shall surely be put to death,’ מוּת H4191) is executed corporately by עַם הָאָרֶץ (‘the people of the land,’ collective citizenry; Swete LXX τὸ ἔθνος τὸ ἐπὶ τῆς γῆς) using collective singular בָאָבֶן (‘with stones,’ אֶבֶן H68; Swete LXX plural ἐν λίθοις).
 - *Septuagint (Swete LXX):* `Καὶ τοῖς υἱοῖς Ἰσραὴλ λαλήσεις Ἐάν τις ἀπὸ τῶν υἱῶν Ἰσραὴλ ἢ ἀπὸ τῶν γεγενημένων προσηλύτων ἐν Ἰσραὴλ ὃς ἂν δῷ τοῦ σπέρματος αὐτοῦ ἄρχοντι, θανάτῳ θανατούσθω· τὸ ἔθνος τὸ ἐπὶ τῆς γῆς λιθοβολήσουσιν αὐτὸν ἐν λίθοις.`
 
@@ -5388,7 +5388,7 @@
 
 - **Analytical (OAV):** And I myself will set my face against that man, and I will cut him off from [the] midst of his people, because from his seed [offspring] he gave to Molech, so-as to defile my sanctuary and to profane [the] name of my holiness [my holy name].
 - **Literary (OLV):** I myself will set my face against that man and will cut him off from among his people, because he has given of his offspring to Molech, defiling my sanctuary and profaning my holy name.
-- **Dynamic (ODV):** I myself will set my face against that man and cut him off from his people, because by sacrificing his children to Molech he has defiled my sanctuary and profaned my holy name.
+- **Dynamic (ODV):** I will set my face against that man and cut him off from his people. By sacrificing his children to Molech, he has defiled my sanctuary and profaned my holy name.
 - *Exegetical Note:* OSHB OVERRIDE: Token 10 עַמּוֹ (עַם H5971, ‘his people’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: Both 11Q1 (11QpaleoLevᵃ, extant 20:1–6) and 4Q26a (4QLevᵉ, extant 20:1–3) attest this verse. Emphatic independent pronoun וַאֲנִי (‘And I myself’) intensifies the covenant-curse idiom אֶתֵּן אֶת־פָּנַי בָּאִישׁ הַהוּא (‘I will set my face against that man,’ cf. 17:10; 20:5, 6; 26:17), followed by active divine excision (karet) via Hiphil weqatal וְהִכְרַתִּי (locked כָּרַת H3772, ‘cut off’; Swete LXX ἀπολῶ ‘destroy’). Preposition לְמַעַן (H4616) carries consequential force (‘so as to / resulting in’) governing two Piel infinitives: טַמֵּא אֶת־מִקְדָּשִׁי (‘defile my sanctuary,’ מִקְדָּשׁ H4720, showing that abominable idolatry pollutes Yahweh’s sanctuary even from afar!) and locked חָלַל III וּלְחַלֵּל אֶת־שֵׁם קָדְשִׁי (‘profane my holy name,’ H2490 + H8034 + H6944; Swete LXX ἄρχοντι for Molech and τὸ ὄνομα τῶν ἡγιασμένων μοι ‘the name of the things consecrated to me’).
 - *Septuagint (Swete LXX):* `καὶ ἐγὼ ἐπιστήσω τὸ πρόσωπόν μου ἐπὶ τὸν ἄνθρωπον ἐκεῖνον καὶ ἀπολῶ αὐτὸν ἐκ τοῦ λαοῦ αὐτοῦ, ὅτι τοῦ σπέρματος αὐτοῦ ἔδωκεν ἄρχοντι, ἵνα μιάνῃ τὰ ἅγιά μου καὶ βεβηλώσῃ τὸ ὄνομα τῶν ἡγιασμένων μοι.`
 
@@ -5397,7 +5397,7 @@
 
 - **Analytical (OAV):** And if hiding they hide—[the] people of the land—their eyes from that man when he gives from his seed [offspring] to Molech, so-as not to put him to death,
 - **Literary (OLV):** And if the people of the land ever close their eyes to that man when he gives any of his offspring to Molech, and do not put him to death,
-- **Dynamic (ODV):** And if the people of the land deliberately look the other way when that man sacrifices any of his children to Molech and fail to put him to death,
+- **Dynamic (ODV):** If the people of the land look the other way when that man gives his children to Molech and fail to execute him,
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 4 עַם (H5971, ‘people [of the land]’) prints ‘kinsman,’ and token 7 עֵינֵיהֶם (עַיִן H5869, ‘their eyes’) prints erroneous homograph gloss ‘spring; partridge-spring; dragon-spring.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 20:1–6) attests this verse (note 4Q26a is lacunose across vv. 4–26). Intensive Hiphil infinitive absolute + Hiphil yiqtol הַעְלֵם יַעְלִימוּ (עָלַם H5956, ‘hiding they hide / deliberately close [their eyes]’; Swete LXX ὑπερόψει ὑπερίδωσιν ‘overlooking they overlook’) indicts willful judicial negligence—refusing to execute capital justice via Hiphil infinitive construct לְבִלְתִּי הָמִית אֹתוֹ (‘so as not to put him to death’). Note Swete LXX renders עַם הָאָרֶץ as οἱ αὐτόχθονες τῆς γῆς (‘the native-born of the land’) and לַמֹּלֶךְ as ἄρχοντι.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ὑπερόψει ὑπερίδωσιν οἱ αὐτόχθονες τῆς γῆς τοῖς ὀφθαλμοῖς αὐτῶν ἀπὸ τοῦ ἀνθρώπου ἐκείνου, ἐν τῷ δοῦναι αὐτὸν τοῦ σπέρματος αὐτοῦ ἄρχοντι, τοῦ μὴ ἀποκτεῖναι αὐτόν·`
 
@@ -5406,7 +5406,7 @@
 
 - **Analytical (OAV):** then I myself will set my face against that man and against his clan [family], and I will cut-off him and all those-prostituting-themselves after him, to prostitute-themselves after Molech, from [the] midst of their people.
 - **Literary (OLV):** then I myself will set my face against that man and against his clan, and I will cut off from among their people both him and all who follow him in prostituting themselves after Molech.
-- **Dynamic (ODV):** then I myself will set my face against that man and his entire family, and I will cut off from their people both him and everyone who follows him in unfaithful worship of Molech.
+- **Dynamic (ODV):** then I will set my face against that man and his clan. I will cut off from their people both him and everyone who follows him in unfaithful worship of Molech.
 - *Exegetical Note:* OSHB OVERRIDE: Token 18 עַמָּם (עַם H5971, ‘their people’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 20:1–6) attests this verse. Apodosis of v. 4: Qal weqatal וְשַׂמְתִּי (שׂוּם H7760, varying נָתַן of v. 3) followed by emphatic pronoun אֲנִי (‘I myself’) widens Yahweh’s direct excision (כָּרַת H3772) beyond the offender to his complicit clan (מִשְׁפַּחְתּוֹ, מִשְׁפָּחָה H4940) and all who join his idolatry—described by the vivid covenant-infidelity verb זָנָה (H2181, participle הַזֹּנִים + infinitive לִזְנוֹת ‘prostitute oneself / act unfaithfully,’ cf. Exod 34:15–16; Lev 17:7; 20:6). NOTABLE SWETE LXX DIVERGENCE: Swete LXX blunts the first זָנָה to τοὺς ὁμονοοῦντας αὐτῷ (‘those who are of one mind / conspire with him’) and pluralizes articular הַמֹּלֶךְ to εἰς τοὺς ἄρχοντας (‘after the rulers’).
 - *Septuagint (Swete LXX):* `καὶ ἐπιστήσω τὸ πρόσωπόν μου ἐπὶ τὸν ἄνθρωπον ἐκεῖνον καὶ τὴν συγγενίαν αὐτοῦ, καὶ ἀπολῶ αὐτὸν καὶ πάντας τοὺς ὁμονοοῦντας αὐτῷ, ὥστε ἐκπορνεύειν αὐτὸν εἰς τοὺς ἄρχοντας, ἐκ τοῦ λαοῦ αὐτῶν.`
 
@@ -5415,7 +5415,7 @@
 
 - **Analytical (OAV):** And the soul [person] who turns to the mediums [necromancers] and to the spiritists [familiar-spirits] to prostitute-himself after them—I will set my face against that soul [person] and will cut him off from [the] midst of his people.
 - **Literary (OLV):** If a person turns to mediums and spiritists, prostituting himself after them, I will set my face against that person and will cut him off from among his people.
-- **Dynamic (ODV):** If anyone turns to mediums and spiritists and acts unfaithfully by following them, I will set my face against that person and cut him off from his people.
+- **Dynamic (ODV):** If anyone turns to mediums and spiritists, acting unfaithfully after them, I will set my face against that person and cut him off from his people.
 - *Exegetical Note:* OSHB OVERRIDE: Token 18 עַמּוֹ (עַם H5971, ‘his people’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 20:1–6) concludes its extant Leviticus 20 attestation here. PENTATEUCHAL QERE PERPETUUM: Token 14 הַהִוא (written ההוא, pointed הַהִוא, 3fs) agrees with grammatically feminine הַנֶּפֶשׁ (locked נֶפֶשׁ H5315, ‘soul / person’), before the closing clause shifts to generic masculine אֹתוֹ ... עַמּוֹ (‘him ... his people’; Swete LXX levels to feminine αὐτὴν ... αὐτῆς). Pairs two occult practitioners also banned in 19:31 and condemned to stoning in 20:27 (framing the chapter): הָאֹבֹת (אוֹב H178, ‘mediums / ghosts of the dead’; Swete LXX ἐνγαστριμύθοις ‘ventriloquists,’ reflecting the muffled voice associated with consulting the dead, Isa 29:4) and הַיִּדְּעֹנִים (יִדְּעֹנִי H3049, from יָדַע ‘know’: ‘necromancers / spiritists / familiar spirits’; Swete LXX ἐπαοιδοῖς ‘enchanters’). Consulting the dead is branded spiritual prostitution (לִזְנוֹת אַחֲרֵיהֶם, linking directly to the Molech idolatry of v. 5).
 - *Septuagint (Swete LXX):* `καὶ ψυχὴ ἣ ἐὰν ἐπακολουθήσῃ ἐνγαστριμύθοις ἢ ἐπαοιδοῖς ὥστε ἐκπορνεῦσαι ὀπίσω αὐτῶν, ἐπιστήσω τὸ πρόσωπόν μου ἐπὶ τὴν ψυχὴν ἐκείνην καὶ ἀπολῶ αὐτὴν ἐκ τοῦ λαοῦ αὐτῆς.`
 
@@ -5424,7 +5424,7 @@
 
 - **Analytical (OAV):** Therefore consecrate yourselves [set yourselves apart] and be holy, for I [am] YHWH your God.
 - **Literary (OLV):** Consecrate yourselves, therefore, and be holy, for I am Yahweh your God.
-- **Dynamic (ODV):** So set yourselves apart as holy and live holy lives, because I am Yahweh your God.
+- **Dynamic (ODV):** Set yourselves apart and be holy, because I am Yahweh your God.
 - *Exegetical Note:* OSHB OVERRIDE: Token 7 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 2× in ch. 20) prints ‘rulers; judges; divine ones; angels.’ Second of 5× H3068 tokens and first of 4× אֲנִי יְהוָה refrains in ch. 20 (vv. 7, 8, 24, 26). Hithpael weqatal וְהִתְקַדִּשְׁתֶּם (locked קָדַשׁ H6942, ‘consecrate yourselves / set yourselves apart as holy’) paired with Qal weqatal וִהְיִיתֶם קְדֹשִׁים (‘and be holy,’ קָדוֹשׁ H6918) directly echoes the Holiness Code banner of 11:44 and 19:2, anchoring vv. 1–6 and bridging into vv. 9–21. SWETE LXX DIVERGENCE: Swete LXX omits וְהִתְקַדִּשְׁתֶּם and adds ἅγιος (‘holy’) into the motive clause (καὶ ἔσεσθε ἅγιοι, ὅτι ἅγιος ἐγὼ Κύριος ὁ θεὸς ὑμῶν), harmonizing toward 19:2 and 20:26. Note ZERO verified Qumran manuscripts are extant at 20:7–19.
 - *Septuagint (Swete LXX):* `καὶ ἔσεσθε ἅγιοι, ὅτι ἅγιος ἐγὼ Κύριος ὁ θεὸς ὑμῶν·`
 
@@ -5433,7 +5433,7 @@
 
 - **Analytical (OAV):** And you shall keep my statutes and do them; I [am] YHWH who sanctifies [makes-holy] you.
 - **Literary (OLV):** You shall keep my statutes and do them; I am Yahweh who makes you holy.
-- **Dynamic (ODV):** Carefully obey my statutes and put them into practice, for I am Yahweh who sets you apart as holy.
+- **Dynamic (ODV):** Keep my statutes and obey them. I am Yahweh, who makes you holy.
 - *Exegetical Note:* Third of 5× H3068 tokens and second of 4× אֲנִי יְהוָה refrains in ch. 20. Balances Israel’s active covenant obedience—וּשְׁמַרְתֶּם אֶת־חֻקֹּתַי וַעֲשִׂיתֶם אֹתָם (locked שָׁמַר H8104 + חֻקָּה H2708 + עָשָׂה H6213)—with Yahweh’s foundational sanctifying initiative in the first Leviticus appearance of the Holiness Code’s participial seal אֲנִי יְהוָה מְקַדִּשְׁכֶם (Piel active participle of קָדַשׁ H6942 + 2mp suffix, ‘I am Yahweh who sanctifies / makes you holy,’ recurring in 21:8, 15, 23; 22:9, 16, 32; cf. Exod 31:13). Swete LXX mirrors MT 1:1 (ἐγὼ Κύριος ὁ ἁγιάζων ὑμᾶς).
 - *Septuagint (Swete LXX):* `καὶ φυλάξεσθε τὰ προστάγματά μου καὶ ποιήσετε αὐτά, ἐγὼ Κύριος ὁ ἁγιάζων ὑμᾶς.`
 
@@ -5444,7 +5444,7 @@
 
 - **Analytical (OAV):** For any man [man by man] who curses his father and [or] his mother—dying he shall be put-to-death; his father and [or] his mother he has cursed; his bloodguilt [bloods] [is] upon him.
 - **Literary (OLV):** For anyone who curses his father or his mother shall surely be put to death; he has cursed his father or his mother—his bloodguilt is upon him.
-- **Dynamic (ODV):** Anyone who curses his father or his mother must surely be put to death. Because he has cursed his father or his mother, he is responsible for his own death.
+- **Dynamic (ODV):** Anyone who curses his father or mother must surely be put to death. He cursed his father or mother, so his bloodguilt is on him.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both tokens of Piel קָלַל (H7043, yiqtol יְקַלֵּל at #5 and qatal קִלֵּל at #14, ‘curse / revile / treat with contempt’) print the unrelated Qal gloss ‘be slight; swift; trifling; be abated.’ Launches the family and sexual penalty code (vv. 9–21) with the severe violation of the Fifth Commandment (Exod 20:12; 21:17; Lev 19:3; quoted directly by Jesus in Matt 15:4 and Mark 7:10). Hebrew conjunction וְ in אָבִיו וְאֶת־אִמּוֹ carries disjunctive legal scope (‘father or mother,’ explicitly rendered ἢ τὴν μητέρα αὐτοῦ in Swete LXX). FIRST OF 6× BLOODGUILT FORMULAS IN LEVITICUS 20 (vv. 9, 11, 12, 13, 16, 27): Plural construct דָּמָיו בּוֹ (lit. ‘his bloods [are] upon him,’ דָּם H1818; Swete LXX ἔνοχος ἔσται ‘he shall be liable/guilty’) declares that the offender alone bears legal liability for his execution, exonerating the community of innocent bloodshed (cf. Josh 2:19; 2 Sam 1:16; Ezek 18:13).
 - *Septuagint (Swete LXX):* `ἄνθρωπος ἄνθρωπος ὃς ἂν κακῶς εἴπῃ τὸν πατέρα αὐτοῦ ἢ τὴν μητέρα αὐτοῦ θανάτῳ θανατούσθω· πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ κακῶς εἶπεν, ἔνοχος ἔσται.`
 
@@ -5453,7 +5453,7 @@
 
 - **Analytical (OAV):** And a man who commits-adultery with [the] wife of a man—who commits-adultery with [the] wife of his neighbor—dying shall be put-to-death the adulterer and the adulteress.
 - **Literary (OLV):** If a man commits adultery with another man’s wife—commits adultery with the wife of his neighbor—both the adulterer and the adulteress shall surely be put to death.
-- **Dynamic (ODV):** If a man commits adultery with another man’s wife—with the wife of his neighbor—both the man and the woman who committed adultery must surely be put to death.
+- **Dynamic (ODV):** If a man commits adultery with another man’s wife, his neighbor’s wife, both the adulterer and the adulteress must surely be put to death.
 - *Exegetical Note:* Casuistic penalty corresponding to 18:20 and the Seventh Commandment (Exod 20:14; cf. Deut 22:22; John 8:5). MT preserves an emphatic double relative clause (אֲשֶׁר יִנְאַף אֶת־אֵשֶׁת אִישׁ אֲשֶׁר יִנְאַף אֶת־אֵשֶׁת רֵעֵהוּ, clarifying ‘a man’s wife’ specifically as ‘the wife of his neighbor,’ רֵעַ H7453; Swete LXX inserts disjunctive ἤ ‘or’ between them). Crucially, MT employs two symmetrical Qal active participles of נָאַף (H5003)—masculine הַנֹּאֵף (‘the adulterer’) and feminine הַנֹּאָפֶת (‘the adulteress’)—holding both consenting parties equally responsible under the singular-leading verb מוֹת־יוּמַת (Swete LXX pluralizes θανατούσθωσαν and shifts the woman to passive participle ἡ μοιχευομένη).
 - *Septuagint (Swete LXX):* `ἄνθρωπος ὃς ἂν μοιχεύσηται γυναῖκα ἀνδρός, ἢ ὃς ἂν μοιχεύσηται γυναῖκα τοῦ πλησίον, θανάτῳ θανατούσθωσαν ὁ μοιχεύων καὶ ἡ μοιχευομένη.`
 
@@ -5462,7 +5462,7 @@
 
 - **Analytical (OAV):** And a man who lies with [the] wife of his father—[the] nakedness of his father he has uncovered; dying they shall be put-to-death, [the] two of them; their bloodguilt [bloods] [is] upon them.
 - **Literary (OLV):** If a man lies with his father’s wife, he has uncovered his father’s nakedness; both of them shall surely be put to death—their bloodguilt is upon them.
-- **Dynamic (ODV):** If a man has sexual relations with his father’s wife, he has dishonored his father. Both of them must surely be put to death; they are responsible for their own deaths.
+- **Dynamic (ODV):** If a man lies with his father’s wife, he has dishonored his father. Both must surely be put to death. Their bloodguilt is on them.
 - *Exegetical Note:* Capital penalty corresponding to the apodictic prohibition of 18:8 (sexual union with a stepmother or other wife of one’s father, cf. Gen 35:22; 1 Cor 5:1). Retains the locked legal euphemism עֶרְוַת אָבִיו גִּלָּה (‘uncovered his father’s nakedness,’ עֶרְוָה H6172 + Piel גָּלָה H1540) in OAV and OLV while unpacking the honor-violation idiom in ODV, matching 18:8. Both consenting partners (שְׁנֵיהֶם, dual ‘the two of them’) receive capital sentence with the second of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם; Swete LXX ἔνοχοί εἰσιν, with singular verb θανατούσθω before ἀμφότεροι).
 - *Septuagint (Swete LXX):* `ἐάν τις κοιμηθῇ μετὰ γυναικὸς τοῦ πατρὸς αὐτοῦ, ἀσχημοσύνην τοῦ πατρὸς αὐτοῦ ἀπεκάλυψεν, θανατούσθω· ἀμφότεροι ἔνοχοί εἰσιν.`
 
@@ -5471,7 +5471,7 @@
 
 - **Analytical (OAV):** And a man who lies with his daughter-in-law—dying they shall be put-to-death, [the] two of them; a perversion [unnatural-confusion] they have done; their bloodguilt [bloods] [is] upon them.
 - **Literary (OLV):** If a man lies with his daughter-in-law, both of them shall surely be put to death; they have committed a perversion—their bloodguilt is upon them.
-- **Dynamic (ODV):** If a man has sexual relations with his daughter-in-law, both of them must surely be put to death. What they have done is a perversion; they are responsible for their own deaths.
+- **Dynamic (ODV):** If a man lies with his daughter-in-law, both must surely be put to death. It is a perversion. Their bloodguilt is on them.
 - *Exegetical Note:* Capital penalty corresponding to 18:15 (union with a son’s wife, כַּלָּתוֹ H3618; Swete LXX νύμφης αὐτοῦ). Features the second and final occurrence in the entire Old Testament of locked rare noun תֶּבֶל (H8397, ‘perversion [unnatural-confusion],’ linked to בָּלַל ‘confuse / mix’ and used elsewhere only of bestiality in 18:23; Swete LXX paraphrases ἠσεβήκασιν γάρ ‘for they have acted impiously’). Closes with the third of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם).
 - *Septuagint (Swete LXX):* `καὶ ἐάν τις κοιμηθῇ μετὰ νύμφης αὐτοῦ, θανάτῳ θανατούσθωσαν ἀμφότεροι· ἠσεβήκασιν γάρ, ἔνοχοί εἰσιν.`
 
@@ -5480,7 +5480,7 @@
 
 - **Analytical (OAV):** And a man who lies with a male [the] lyings of a woman—an abomination [detestable-thing] they have done, [the] two of them; dying they shall be put-to-death; their bloodguilt [bloods] [is] upon them.
 - **Literary (OLV):** If a man lies with a male as with a woman, both of them have committed an abomination; they shall surely be put to death—their bloodguilt is upon them.
-- **Dynamic (ODV):** If a man lies with a man as one lies with a woman, both of them have committed a detestable thing. They must surely be put to death; they are responsible for their own deaths.
+- **Dynamic (ODV):** If a man lies with a man as one lies with a woman, both have committed a detestable thing. They must surely be put to death. Their bloodguilt is on them.
 - *Exegetical Note:* Capital penalty corresponding to 18:22, repeating the exact Hebrew construction יִשְׁכַּב אֶת־זָכָר מִשְׁכְּבֵי אִשָּׁה (lit. ‘lies with a male [the] lyings of a woman,’ זָכָר H2145 + plural construct מִשְׁכָּב H4904; Swete LXX κοιμηθῇ μετὰ ἄρσενος κοίτην γυναικός). Marks the sixth and final occurrence in Leviticus (18:22, 26, 27, 29, 30; 20:13) of locked noun תּוֹעֵבָה (H8441, ‘abomination [detestable-thing]’ in OAV, ‘abomination’ in OLV, ‘detestable thing’ in ODV; Swete LXX βδέλυγμα), alongside the fourth of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם).
 - *Septuagint (Swete LXX):* `καὶ ὃς ἂν κοιμηθῇ μετὰ ἄρσενος κοίτην γυναικός, βδέλυγμα ἐποίησαν ἀμφότεροι· θανατούσθωσαν, ἔνοχοί εἰσιν.`
 
@@ -5489,7 +5489,7 @@
 
 - **Analytical (OAV):** And a man who takes a woman and her mother—depravity [wickedness] [is] it; with fire they shall burn him and them, so-that there shall not be depravity in your midst.
 - **Literary (OLV):** If a man takes both a woman and her mother, it is depravity; he and they shall be burned with fire, so that there may be no depravity among you.
-- **Dynamic (ODV):** If a man marries both a woman and her mother, it is depravity. Both he and they must be burned with fire, so that no such depravity exists among you.
+- **Dynamic (ODV):** If a man marries a woman and her mother, it is depravity. Burn him and them with fire, so no such depravity remains among you.
 - *Exegetical Note:* Capital penalty corresponding to 18:17 (taking both a woman and her mother/daughter in marriage or sexual union). Twice employs locked moral noun זִמָּה (H2154, ‘depravity / wicked scheme,’ matching 18:17; Swete LXX ἀνόμημα / ἀνομία ‘lawlessness’), paired with Pentateuchal Qere Perpetuum הִוא (token 9, written הוא, pointed הִוא, agreeing with feminine זִמָּה). Specifies burning with fire (בָּאֵשׁ יִשְׂרְפוּ אֹתוֹ וְאֶתְהֶן, indefinite 3mp active Qal of שָׂרַף H8313 with 3ms ‘him’ and 3fp ‘them [fem.]’)—one of only two offenses in Leviticus penalized by fire (here and the priest’s daughter in 21:9; cf. Gen 38:24; Josh 7:15, 25).
 - *Septuagint (Swete LXX):* `ὃς ἐὰν λάβῃ γυναῖκα καὶ τὴν μητέρα αὐτῆς, ἀνόμημά ἐστιν· ἐν πυρὶ κατακαύσουσιν αὐτὸν καὶ αὐτὰς, καὶ οὐκ ἔσται ἀνομία ἐν ὑμῖν.`
 
@@ -5498,7 +5498,7 @@
 
 - **Analytical (OAV):** And a man who gives his lying [emission] to a beast [animal]—dying he shall be put-to-death; and the beast [animal] you [pl.] shall kill.
 - **Literary (OLV):** If a man lies with an animal, he shall surely be put to death, and you shall kill the animal.
-- **Dynamic (ODV):** If a man has sexual relations with an animal, he must surely be put to death, and you must also kill the animal.
+- **Dynamic (ODV):** If a man has sexual relations with an animal, he must surely be put to death. Kill the animal too.
 - *Exegetical Note:* Capital penalty corresponding to 18:23a and Exod 22:19 (MT 22:18), repeating the legal idiom יִתֵּן שְׁכָבְתּוֹ בִּבְהֵמָה (שְׁכֹבֶת H7903 ‘lying / emission’ + בְּהֵמָה H929 ‘animal / beast’; Swete LXX δῷ κοιτασίαν αὐτοῦ ἐν τετράποδι). Shifts smoothly from 3ms passive execution (מוֹת יוּמָת) to corporate 2mp Qal yiqtol תַּהֲרֹגוּ (הָרַג H2026, ‘you shall kill’) for the animal so that no living reminder of the defiling violation remains in the community.
 - *Septuagint (Swete LXX):* `καὶ ὃς ἂν δῷ κοιτασίαν αὐτοῦ ἐν τετράποδι, θανάτῳ θανατούσθω, καὶ τὸ τετράπουν ἀποκτενεῖτε.`
 
@@ -5507,7 +5507,7 @@
 
 - **Analytical (OAV):** And a woman who approaches any beast [animal] to mate with it—then you [ms.] shall kill the woman and the beast [animal]; dying they shall be put-to-death; their bloodguilt [bloods] [is] upon them.
 - **Literary (OLV):** If a woman approaches any animal to mate with it, you shall kill the woman and the animal; they shall surely be put to death—their bloodguilt is upon them.
-- **Dynamic (ODV):** If a woman approaches any animal to mate with it, you must kill both the woman and the animal. They must surely be put to death; they are responsible for their own deaths.
+- **Dynamic (ODV):** If a woman approaches any animal to mate with it, kill both the woman and the animal. They must surely be put to death. Their bloodguilt is on them.
 - *Exegetical Note:* Capital penalty corresponding to 18:23b, pairing Qal yiqtol תִּקְרַב (‘approaches,’ קָרַב H7126) with Qal infinitive construct לְרִבְעָה אֹתָהּ (רָבַע H7250 ‘mate / copulate’ + preposition אֵת H854 ‘with it’; Swete LXX renders passively βιβασθῆναι αὐτὴν ὑπ᾽ αὐτοῦ ‘to be mounted by it’). Notice MT shifts to 2ms weqatal וְהָרַגְתָּ (‘you [sg.] shall kill,’ addressing corporate Israel as a single body, whereas Swete LXX harmonizes to 2mp ἀποκτενεῖτε matching v. 15) followed by plural מוֹת יוּמָתוּ (Swete LXX singular θανατούσθω) and the fifth of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם).
 - *Septuagint (Swete LXX):* `καὶ γυνὴ ἥτις προσελεύσεται πρὸς πᾶν κτῆνος βιβασθῆναι αὐτὴν ὑπ᾽ αὐτοῦ, ἀποκτενεῖτε τὴν γυναῖκα καὶ τὸ κτῆνος· θανάτῳ θανατούσθω, ἔνοχοί εἰσιν.`
 
@@ -5518,7 +5518,7 @@
 
 - **Analytical (OAV):** And a man who takes his sister, [the] daughter of his father or [the] daughter of his mother, and sees her nakedness, and she sees his nakedness—a disgrace [reproach] [is] it, and they shall be cut-off before [the] eyes of [the] sons of their people; [the] nakedness of his sister he has uncovered; his iniquity he shall bear.
 - **Literary (OLV):** If a man takes his sister, a daughter of his father or a daughter of his mother, and sees her nakedness and she sees his nakedness, it is a disgrace, and they shall be cut off in the sight of their own people. He has uncovered his sister’s nakedness; he shall bear his iniquity.
-- **Dynamic (ODV):** If a man marries his sister, whether his father’s daughter or his mother’s daughter, and they have sexual relations with each other, it is a shameful act. They must be cut off publicly in the sight of their people. He has dishonored his sister; he will bear his guilt.
+- **Dynamic (ODV):** If a man marries his sister, his father’s or mother’s daughter, and they see each other’s nakedness, it is disgraceful. Cut them off publicly before their people. He has dishonored his sister and bears his guilt.
 - *Exegetical Note:* CRITICAL HOMOGRAPH ALERT — H2617 חֶסֶד II (‘DISGRACE / SHAMEFUL ACT,’ NOT ‘STEADFAST LOVE’!): Token 18 חֶסֶד (חֶסֶד הוּא) is the SOLE occurrence of H2617 in the entire book of Leviticus and belongs strictly to rare homograph חֶסֶד II (BDB H2617b, ‘disgrace, reproach, shameful deed,’ cognate with Aramaic חִסּוּדָא and attested again in Prov 14:34)—the exact semantic opposite of Torah’s locked covenant noun חֶסֶד I (‘steadfast love,’ 20× in Gen–Deut)! Confirmed unequivocally by Swete LXX ὄνειδός ἐστιν (‘it is a reproach/disgrace’). THREE OSHB OVERRIDES: Token 8 אוֹ (H176, ‘or’) prints ‘desire’; token 21 לְעֵינֵי (עַיִן H5869, ‘before the eyes / in the sight of’) prints ‘spring; partridge-spring’; and token 23 עַמָּם (עַם H5971, ‘their people’) prints ‘kinsman.’ Launches Pericope 3 (excision and childlessness sanctions, vv. 17–21), corresponding to 18:9, 11. Mutual seeing of nakedness (וְרָאָה ... וְהִיא־תִרְאֶה) establishes consenting sexual intercourse, penalized by public excision (locked כָּרַת H3772, לְעֵינֵי בְּנֵי עַמָּם) and bearing iniquity (עֲוֺנוֹ יִשָּׂא, singular in MT; Swete LXX pluralizes ἁμαρτίαν κομιοῦνται ‘they shall bear sin’).
 - *Septuagint (Swete LXX):* `ὃς ἐὰν λάβῃ τὴν ἀδελφὴν αὐτοῦ ἐκ πατρὸς αὐτοῦ ἢ ἐκ μητρὸς αὐτοῦ, καὶ ἴδῃ τὴν ἀσχημοσύνην αὐτῆς καὶ αὕτη ἴδῃ τὴν ἀσχημοσύνην αὐτοῦ, ὄνειδός ἐστιν, ἐξολεθρευθήσονται ἐνώπιον υἱῶν γένους αὐτῶν· ἀσχημοσύνην ἀδελφῆς αὐτοῦ ἀπεκάλυψεν, ἁμαρτίαν κομιοῦνται.`
 
@@ -5527,7 +5527,7 @@
 
 - **Analytical (OAV):** And a man who lies with a menstruating [unwell] woman and uncovers her nakedness—her fountain [source] he has laid-bare, and she has uncovered [the] fountain [source] of her blood; and they shall be cut-off, [the] two of them, from [the] midst of their people.
 - **Literary (OLV):** If a man lies with a menstruating woman and uncovers her nakedness, he has laid bare her flow, and she has uncovered the flow of her blood; both of them shall be cut off from among their people.
-- **Dynamic (ODV):** If a man has sexual relations with a woman during her menstrual period, both he and she have exposed the source of her bleeding; both of them must be cut off from their people.
+- **Dynamic (ODV):** If a man lies with a menstruating woman, both have exposed the source of her bleeding. Both must be cut off from their people.
 - *Exegetical Note:* OSHB OVERRIDE: Token 21 עַמָּם (עַם H5971, ‘their people’) prints ‘kinsman.’ Excision (karet) penalty corresponding to intentional intercourse during menstruation in 18:19 (contrasting sharply with the seven-day ritual uncleanness for inadvertent menstrual onset during intercourse in 15:24). Adjective דָּוָה (דָּוֶה H1739, ‘unwell / menstruating,’ cf. 12:2; 15:33; Swete LXX ἀποκαθημένης) is paired with the concrete bodily metaphor מְקֹרָהּ / מְקוֹר דָּמֶיהָ (מָקוֹר H4726, ‘spring / fountain / source [of her blood]’; Swete LXX πηγήν / ῥύσιν τοῦ αἵματος) and parallel verbs Hiphil הֶעֱרָה (עָרָה H6168, ‘laid bare,’ cf. v. 19) and Piel גִּלְּתָה (‘uncovered,’ holding both parties jointly responsible for locked כָּרַת excision).
 - *Septuagint (Swete LXX):* `καὶ ἀνὴρ ὃς ἂν κοιμηθῇ μετὰ γυναικὸς ἀποκαθημένης καὶ ἀποκαλύψῃ τὴν ἀσχημοσύνην αὐτῆς, τὴν πηγὴν αὐτῆς ἀπεκάλυψεν, καὶ αὕτη ἀπεκάλυψεν τὴν ῥύσιν τοῦ αἵματος αὐτῆς· ἐξολεθρευθήσονται ἀμφότεροι ἐκ τοῦ γένους αὐτῶν.`
 
@@ -5536,7 +5536,7 @@
 
 - **Analytical (OAV):** And [the] nakedness of [the] sister of your mother or [and] [the] sister of your father you shall not uncover, for his close-relative [flesh] he has laid-bare; their iniquity they shall bear.
 - **Literary (OLV):** You shall not uncover the nakedness of your mother’s sister or of your father’s sister, for that is to lay bare one’s own close relative; they shall bear their iniquity.
-- **Dynamic (ODV):** You must not have sexual relations with your mother’s sister or your father’s sister, for that would violate a close blood relative; both of them will bear their guilt.
+- **Dynamic (ODV):** Do not have sexual relations with your mother’s or father’s sister. That violates a close blood relative. Both will bear their guilt.
 - *Exegetical Note:* Sanction corresponding to 18:12–13 (paternal and maternal aunts). Notably reverses the order of 18:12–13 by placing ‘mother’s sister’ before ‘father’s sister’ (Swete LXX harmonizes back to ἀδελφῆς πατρός σου καὶ ἀδελφῆς μητρός σου ‘your father’s sister and your mother’s sister’). Grammatically displays a striking stylistic switch inside a single verse: shifting from 3ms casuistic laws to 2ms apodictic prohibition (לֹא תְגַלֵּה, ‘you shall not uncover’), then immediately resuming 3ms/3mp casuistic diction (כִּי אֶת־שְׁאֵרוֹ הֶעֱרָה עֲוֺנָם יִשָּׂאוּ, שְׁאֵר H7607 ‘close blood relative / flesh’ + Hiphil עָרָה H6168 ‘laid bare’). The penalty ‘they shall bear their iniquity’ leaves direct retribution in Yahweh’s hands rather than prescribing human execution.
 - *Septuagint (Swete LXX):* `καὶ ἀσχημοσύνην ἀδελφῆς πατρός σου καὶ ἀδελφῆς μητρός σου οὐκ ἀποκαλύψεις· τὴν γὰρ οἰκειότητα ἀπεκάλυψεν, ἁμαρτίαν ἀποίσονται.`
 
@@ -5545,7 +5545,7 @@
 
 - **Analytical (OAV):** And a man who lies with his aunt—[the] nakedness of his uncle he has uncovered; their sin they shall bear; childless they shall die.
 - **Literary (OLV):** If a man lies with his aunt, he has uncovered his uncle’s nakedness; they shall bear their sin—they shall die childless.
-- **Dynamic (ODV):** If a man has sexual relations with his uncle’s wife, he has dishonored his uncle. Both of them will bear their sin, and they will die childless.
+- **Dynamic (ODV):** If a man lies with his uncle’s wife, he has dishonored his uncle. Both will bear their sin and die childless.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 1QpaleoLev-Num (1Q3, DJD I, strictly extant at 20:20–24) begins its Leviticus 20 attestation here. Corresponds to 18:14, explicitly pairing דֹּדָתוֹ (דּוֹדָה H1733, ‘his aunt,’ here paternal uncle’s wife) with דֹּדוֹ (דּוֹד H1730, ‘his paternal uncle’; Swete LXX generalizes both to τῆς συγγενοῦς αὐτοῦ ‘his kinswoman’ and omits the clause חֶטְאָם יִשָּׂאוּ ‘they shall bear their sin’!). Introduces the rare divine sanction עֲרִירִים יָמֻתוּ (עֲרִירִי H6185, ‘stripped / childless,’ occurring only 4× in the OT: Gen 15:2; Lev 20:20, 21; Jer 22:30; Swete LXX ἄτεκνοι ἀποθανοῦνται)—signifying either divinely imposed barrenness or the legal exclusion of any offspring from inheriting the offender’s family line.
 - *Septuagint (Swete LXX):* `ὃς ἂν κοιμηθῇ μετὰ τῆς συγγενοῦς αὐτοῦ, ἀσχημοσύνην τῆς συγγενοῦς αὐτοῦ ἀπεκάλυψεν· ἄτεκνοι ἀποθανοῦνται.`
 
@@ -5554,7 +5554,7 @@
 
 - **Analytical (OAV):** And a man who takes [the] wife of his brother—an impurity [abhorrent-defilement] [is] it; [the] nakedness of his brother he has uncovered; childless they shall be.
 - **Literary (OLV):** If a man takes his brother’s wife, it is an impurity; he has uncovered his brother’s nakedness—they shall be childless.
-- **Dynamic (ODV):** If a man marries his brother’s wife, it is an impure act; he has dishonored his brother, and they will remain childless.
+- **Dynamic (ODV):** If a man marries his brother’s wife, it is impure. He has dishonored his brother. They will remain childless.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) attests this verse. Corresponds to 18:16 (taking a brother’s wife; the sole Pentateuchal statutory exception is levirate marriage when a brother dies leaving no son, Deut 25:5–10). Locked noun נִדָּה (H5079)—used for ritual menstrual separation in 15:19–33 and 18:19—is here extended to denote severe moral ‘impurity / indecency’ (Swete LXX ἀκαθαρσία αὐτοῦ ἐστίν), paired with the third and final Pentateuchal Qere Perpetuum הִוא in ch. 20 (token 8, written הוא, pointed הִוא). Notice MT varies the clause ‘they shall die childless’ of v. 20 to עֲרִירִים יִהְיוּ (‘they shall be childless’), whereas Swete LXX harmonizes back to ἄτεκνοι ἀποθανοῦνται (‘they shall die childless’).
 - *Septuagint (Swete LXX):* `ὃς ἂν λάβῃ τὴν γυναῖκα τοῦ ἀδελφοῦ αὐτοῦ, ἀκαθαρσία αὐτοῦ ἐστίν· ἀσχημοσύνην ἀδελφοῦ αὐτοῦ ἀπεκάλυψεν, ἄτεκνοι ἀποθανοῦνται.`
 
@@ -5565,7 +5565,7 @@
 
 - **Analytical (OAV):** Therefore you shall keep all my statutes and all my judgments [ordinances] and do them, so-that the land to which I [am] bringing you there to dwell in it shall not vomit you out.
 - **Literary (OLV):** You shall therefore keep all my statutes and all my judgments and do them, so that the land to which I am bringing you to live may not vomit you out.
-- **Dynamic (ODV):** You must therefore obey all my statutes and all my rulings and put them into practice, so that the land to which I am bringing you to live will not vomit you out.
+- **Dynamic (ODV):** Obey all my statutes and rulings, and follow them. Then the land I am bringing you to will not vomit you out.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) attests this verse. Launches the concluding holiness exhortation (vv. 22–26), closely mirroring 18:26–28. Pairs locked covenant terms חֻקֹּתַי (חֻקָּה H2708, ‘my statutes’) and מִשְׁפָּטַי (מִשְׁפָּט H4941, ‘my judgments / rulings’) with the visceral Priestly personification וְלֹא־תָקִיא אֶתְכֶם הָאָרֶץ (Hiphil yiqtol 3fs of קוֹא H6958, ‘may not vomit you out,’ preserved concretely across all three tiers just as in 18:25, 28; Swete LXX again softens to οὐ μὴ προσοχθίσῃ ὑμῖν ‘shall not be disgusted with you’). Note the redundant Hebrew locative reinforcement שָׁמָּה ... בָּהּ (‘there ... in it’).
 - *Septuagint (Swete LXX):* `Καὶ φυλάξασθε πάντα τὰ προστάγματά μου καὶ τὰ κρίματά μου, καὶ ποιήσετε αὐτά· καὶ οὐ μὴ προσοχθίσῃ ὑμῖν ἡ γῆ εἰς ἣν ἐγὼ εἰσάγω ὑμᾶς ἐκεῖ κατοικεῖν ἐπ᾽ αὐτῆς.`
 
@@ -5574,7 +5574,7 @@
 
 - **Analytical (OAV):** And you shall not walk in [the] statutes [customs] of the nation which I [am] sending-away [driving-out] from before your face; for all these [things] they did, and I loathed [abhorred] them.
 - **Literary (OLV):** And you shall not walk in the customs of the nation that I am driving out before you, for they did all these things, and therefore I abhorred them.
-- **Dynamic (ODV):** You must not follow the customs of the nation I am driving out ahead of you. Because they committed all these practices, I came to abhor them.
+- **Dynamic (ODV):** Do not follow the customs of the nation I am driving out before you. Because they did all these things, I abhorred them.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) attests this verse. Directly echoes 18:3, 24, 28: locked חֻקֹּת (H2708) ironically designates pagan cultural ‘customs,’ and MT uses collective singular הַגּוֹי (‘the nation,’ locked גּוֹי H1471, matching 18:28; Swete LXX harmonizes to plural τῶν ἐθνῶν ‘the nations’). Expresses Yahweh’s visceral moral revulsion through Qal wayyiqtol 1cs וָאָקֻץ בָּם (קוּץ H6973, ‘feel a sickening loathing / abhor’; Swete LXX ἐβδελυξάμην αὐτούς ‘I detested them’).
 - *Septuagint (Swete LXX):* `καὶ οὐχὶ πορεύεσθε τοῖς νομίμοις τῶν ἐθνῶν, οὓς ἐξαποστέλλω ἀφ᾽ ὑμῶν· ὅτι ταῦτα πάντα ἐποίησαν, καὶ ἐβδελυξάμην αὐτούς.`
 
@@ -5583,7 +5583,7 @@
 
 - **Analytical (OAV):** And I said to you, “You yourselves shall possess their ground [land], and I myself will give it to you to possess it, a land flowing-with milk and honey.” I [am] YHWH your God, who has separated you from the peoples.
 - **Literary (OLV):** But I have said to you, “You shall inherit their land, and I will give it to you to possess, a land flowing with milk and honey.” I am Yahweh your God, who has separated you from the peoples.
-- **Dynamic (ODV):** But I told you, “You will take possession of their land; I myself will give it to you as your own—a land flowing with milk and honey.” I am Yahweh your God, who has set you apart from the other peoples.
+- **Dynamic (ODV):** But I told you, “You will possess their land. I will give it to you, a land flowing with milk and honey.” I am Yahweh your God, who set you apart from the peoples.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 18 אֱלֹהֵיכֶם (H430, ‘your God,’ second of 2× in ch. 20) prints ‘rulers; judges; divine ones; angels,’ and token 23 הָעַמִּים (עַם H5971, ‘the peoples’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) concludes its Leviticus 20 attestation here. Fourth of 5× H3068 tokens and third of 4× אֲנִי יְהוָה refrains in ch. 20. Recalls Yahweh’s Exodus promise (Exod 3:8, 17; 13:5; 33:3) with emphatic pronouns אַתֶּם (‘you yourselves’) and וַאֲנִי (‘and I myself’), contrasting locked אֲדָמָה (H127, ‘ground / arable land,’ אַדְמָתָם) with אֶרֶץ זָבַת חָלָב וּדְבָשׁ (‘a land flowing with milk and honey,’ H776 + H2100 + H2461 + H1706; Swete LXX renders תִּירְשׁוּ as imperative κληρονομήσατε and adds πάντων ‘all’ before τῶν ἐθνῶν). CREATION-SEPARATION BRIDGE (FIRST OF 4× בָּדַל IN vv. 24–26): Hiphil qatal הִבְדַּלְתִּי (locked בָּדַל H914, ‘separated / set apart’; Swete LXX διώρισα) deliberately links Israel’s covenant election to God’s creational separations in Gen 1:4–18.
 - *Septuagint (Swete LXX):* `καὶ εἶπα ὑμῖν Ὑμεῖς κληρονομήσατε τὴν γῆν αὐτῶν, καὶ ἐγὼ δώσω ὑμῖν αὐτὴν ἐν κτήσει, γῆν ῥέουσαν γάλα καὶ μέλι· ἐγὼ Κύριος ὁ θεὸς ὑμῶν, ὃς διώρισα ὑμᾶς ἀπὸ πάντων τῶν ἐθνῶν.`
 
@@ -5592,7 +5592,7 @@
 
 - **Analytical (OAV):** Therefore you shall separate [distinguish] between the clean beast [animal] and the unclean, and between the unclean bird [flying-creature] and the clean; and you shall not make your souls [yourselves] detestable by beast [animal] or by bird [flying-creature] or by anything that creeps-on the ground, which I have separated for you to treat-as-unclean.
 - **Literary (OLV):** You shall therefore separate the clean animal from the unclean, and the unclean bird from the clean. You shall not make yourselves detestable by animal or by bird or by anything that moves along the ground, which I have set apart for you to treat as unclean.
-- **Dynamic (ODV):** Therefore you must distinguish between clean and unclean animals and between unclean and clean birds. Do not make yourselves detestable through any animal, bird, or creature that moves along the ground, which I have separated for you as unclean.
+- **Dynamic (ODV):** Distinguish between clean and unclean animals, and between unclean and clean birds. Do not make yourselves detestable through any animal, bird, or creeping thing I have separated as unclean.
 - *Exegetical Note:* CREATION-SEPARATION BRIDGE (SECOND AND THIRD OF 4× בָּדַל IN vv. 24–26): Directly grounds Israel’s daily dietary distinctions (Lev 11) in Yahweh’s election of Israel (v. 24)—because Yahweh separated (הִבְדַּלְתִּי, locked בָּדַל H914) Israel from the nations, Israel must visibly enact that separation (וְהִבְדַּלְתֶּם) at every meal! Notice MT’s deliberate chiastic alternation of locked טָהוֹר (H2889, ‘clean’) and טָמֵא (H2931, ‘unclean’)—‘clean animal → unclean,’ then ‘unclean bird → clean’ (Swete LXX smooths the second pair to ‘clean → unclean’ and adds αὐτούς after ἀφοριεῖτε). Piel yiqtol וְלֹא־תְשַׁקְּצוּ אֶת־נַפְשֹׁתֵיכֶם (שָׁקַץ H8262, ‘make yourselves detestable,’ echoing Lev 11:43) is paired with Qal yiqtol תִּרְמֹשׂ הָאֲדָמָה (‘creeps/moves on the ground,’ רָמַשׂ H7430 + locked אֲדָמָה H127, echoing Gen 1:25; Lev 11:44) and declarative Piel infinitive construct לְטַמֵּא (‘to regard/hold as unclean’; Swete LXX ἐν ἀκαθαρσίᾳ ‘in uncleanness’). Note ZERO verified Qumran scrolls are extant at 20:25–26.
 - *Septuagint (Swete LXX):* `καὶ ἀφοριεῖτε αὐτοὺς ἀνὰ μέσον τῶν κτηνῶν τῶν καθαρῶν καὶ ἀνὰ μέσον τῶν κτηνῶν τῶν ἀκαθάρτων, καὶ ἀνὰ μέσον τῶν πετεινῶν τῶν καθαρῶν καὶ τῶν ἀκαθάρτων· καὶ οὐ βδελύξετε τὰς ψυχὰς ὑμῶν ἐν τοῖς κτήνεσιν καὶ ἐν τοῖς πετεινοῖς καὶ ἐν πᾶσιν τοῖς ἑρπετοῖς τῆς γῆς, ἃ ἐγὼ ἀφώρισα ὑμῖν ἐν ἀκαθαρσίᾳ.`
 
@@ -5601,7 +5601,7 @@
 
 - **Analytical (OAV):** And you shall be to me holy, for holy [am] I, YHWH; and I have separated you from the peoples to be to me [mine].
 - **Literary (OLV):** You shall be holy to me, for I Yahweh am holy and have separated you from the peoples, so that you may be mine.
-- **Dynamic (ODV):** You must be holy to me, because I, Yahweh, am holy, and I have set you apart from the other peoples to belong to me.
+- **Dynamic (ODV):** Be holy to me, because I, Yahweh, am holy. I have set you apart from the peoples to belong to me.
 - *Exegetical Note:* OSHB OVERRIDE: Token 11 הָעַמִּים (עַם H5971, ‘the peoples’) prints ‘kinsman.’ Fifth and final H3068 token and fourth of 4× אֲנִי יְהוָה refrains in ch. 20. Crowns the entire chapter with a double relational frame לִי ... לִהְיוֹת לִי (‘to me ... to be mine’), combining the holiness imperative (וִהְיִיתֶם לִי קְדֹשִׁים כִּי קָדוֹשׁ אֲנִי יְהוָה, echoing 11:44–45; 19:2; 20:7) with the fourth and climactic occurrence of locked בָּדַל (H914, Hiphil wayyiqtol וָאַבְדִּל ‘and I have separated you’) in vv. 24–26: Israel’s separation is never mere isolation, but consecration for belonging exclusively to Yahweh (cf. Exod 19:5–6). SWETE LXX EXPANSION: Swete LXX expands יְהוָה to Κύριος ὁ θεὸς ὑμῶν (‘the Lord your God’) and inserts πάντων (‘all’) before τῶν ἐθνῶν.
 - *Septuagint (Swete LXX):* `καὶ ἔσεσθέ μοι ἅγιοι, ὅτι ἐγὼ ἅγιος, Κύριος ὁ θεὸς ὑμῶν, ὁ ἀφορίσας ὑμᾶς ἀπὸ πάντων τῶν ἐθνῶν εἶναι ἐμοί.`
 
@@ -5610,7 +5610,7 @@
 
 - **Analytical (OAV):** And a man or a woman—when there is in them a medium-spirit [ghost] or a necromancer-spirit [familiar-spirit]—dying they shall be put-to-death; with stone[s] they shall stone them; their bloodguilt [bloods] [is] upon them.’”
 - **Literary (OLV):** A man or a woman who is a medium or a spiritist shall surely be put to death. They shall be stoned to death; their bloodguilt is upon them.’”
-- **Dynamic (ODV):** Any man or woman who practices as a medium or a spiritist must surely be put to death. They must be stoned to death; they are responsible for their own deaths.’”
+- **Dynamic (ODV):** Any man or woman who acts as a medium or spiritist must surely be put to death. Stone them. Their bloodguilt is on them.’”
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both tokens of conjunction אוֹ (H176, ‘or,’ tokens 2 and 8) print erroneous homograph gloss ‘desire.’ VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, DJD XII, strictly extant at 20:1–3 and 20:27) attests this closing verse. Forms a deliberate structural inclusio with v. 6 (and links back to 19:31): whereas v. 6 assigned divine excision (karet) to lay Israelites who consult mediums, v. 27 assigns community capital stoning (בָּאֶבֶן יִרְגְּמוּ אֹתָם, matching Molech execution in v. 2) to any male or female practitioner ‘in whom there is an ʾōb or a yiddĕʿōnî’ (H178 + H3049, indicating claimed possession or mediumship; cf. 1 Sam 28:7–9; Acts 16:16). Concludes the chapter with the sixth and final bloodguilt formula (דְּמֵיהֶם בָּם) and closes Yahweh’s nested speech opened in v. 2. SWETE LXX DIVERGENCE: Swete LXX inserts ἀμφότεροι (‘both’) and renders indefinite 3mp יִרְגְּמוּ as 2mp imperative λίθοις λιθοβολήσατε αὐτούς (‘stone them with stones’).
 - *Septuagint (Swete LXX):* `Καὶ ἀνὴρ ἢ γυνὴ ὃς ἂν γένηται αὐτῶν ἐνγαστρίμυθος ἢ ἐπαοιδός, θανάτῳ θανατούσθωσαν ἀμφότεροι· λίθοις λιθοβολήσατε αὐτούς, ἔνοχοί εἰσιν.`
 
@@ -5623,7 +5623,7 @@
 
 - **Analytical (OAV):** And YHWH said to Moses, “Speak to the priests, [the] sons of Aaron, and you shall say to them: ‘For a dead-person [corpse] none [he] shall defile himself among his kin [people],
 - **Literary (OLV):** And Yahweh said to Moses, “Speak to the priests, the sons of Aaron, and say to them: ‘No one shall make himself unclean for a dead person among his people,
-- **Dynamic (ODV):** Yahweh said to Moses, “Speak to the priests, the sons of Aaron, and tell them: ‘A priest must not make himself ceremonially unclean for any dead person among his people,
+- **Dynamic (ODV):** Yahweh said to Moses, “Speak to the priests, Aaron’s sons, and tell them: ‘A priest must not make himself unclean for any dead person among his people,
 - *Exegetical Note:* WLC opens the first of three Masoretic paragraph breaks in Leviticus 21 (vv. 1, 10, 16), advancing from Israel’s national holiness (chs. 18–20) to the heightened holiness required of the Aaronide priesthood (chs. 21–22). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 8× across Leviticus 21 (vv. 1, 6, 8, 12, 15, 16, 21, 23), including 4× in the Holiness Code refrain אֲנִי יְהוָה (vv. 8, 12, 15, 23); H430 (אֱלֹהִים, ‘God’) occurs 10× (vv. 6 [3×], 7, 8, 12 [2×], 17, 21, 22); 1 Masoretic Ketiv/Qere pair occurs at 21:5; 1 OSHB Sp2fs pausal 2ms mis-tag occurs at 21:8#10; all 24 verses are prose (0 poetic verses); and Swete LXX aligns 1:1 across all 24 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 21: 4QLevᵉ (4Q26a, DJD XII) is strictly extant at 21:1–4, 9–12, 21–24; 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant only at 21:6–11[12] (lacunose at 21:1–5 and 21:13–24); 4QLevᵇ (4Q24, DJD XII) is strictly extant at 21:17–20 and 21:24; 1QpaleoLev-Num (1Q3, DJD I) is strictly extant at 21:24; ZERO verified Qumran manuscripts survive at 21:5 or 21:13–16. Unusual triple use of אָמַר (וַיֹּאמֶר ... אֱמֹר ... וְאָמַרְתָּ) opens Yahweh’s first speech (vv. 1–15; first of 8× H3068 tokens). Technical priestly shorthand לְנֶפֶשׁ (locked נֶפֶשׁ H5315, short for נֶפֶשׁ מֵת in v. 11, cf. 19:28; 22:4; Num 6:6) denotes ‘a dead person / corpse’; Hithpael yiqtol 3ms לֹא־יִטַּמָּא (טָמֵא H2930, distributive singular; Swete LXX pluralizes οὐ μιανθήσονται and adds λέγων) regulates contact with death among בְּעַמָּיו (plural of עַם H5971 with 3ms suffix, properly ‘his kin / his people’). VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ) attests 21:1–4.
 - *Septuagint (Swete LXX):* `Καὶ εἶπεν Κύριος πρὸς Μωυσῆν λέγων Εἰπὸν τοῖς ἱερεῦσιν τοῖς υἱοῖς Ἀαρὼν καὶ ἐρεῖς πρὸς αὐτούς Ἐν ταῖς ψυχαῖς οὐ μιανθήσονται ἐν τῷ ἔθνει αὐτῶν,`
 
@@ -5632,7 +5632,7 @@
 
 - **Analytical (OAV):** except for his near-flesh [blood-relative] who [is] closest to him—for his mother, and for his father, and for his son, and for his daughter, and for his brother,
 - **Literary (OLV):** except for his closest blood relatives—his mother, his father, his son, his daughter, his brother,
-- **Dynamic (ODV):** except for his closest blood relatives—his mother or father, his son or daughter, his brother,
+- **Dynamic (ODV):** except his closest blood relatives: his mother, father, son, daughter, brother,
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:1–4) attests this verse. Compound exception כִּי אִם (‘except for’) limits permitted priestly corpse-defilement strictly to שְׁאֵרוֹ הַקָּרֹב אֵלָיו (‘his near flesh / closest blood relative,’ שְׁאֵר H7607 + קָרוֹב H7138, matching the kinship vocabulary of 18:6, 12–13): five immediate blood relatives—notably naming his mother (לְאִמּוֹ) before his father (וּלְאָבִיו, matching 19:3; Swete LXX inverts to πατρὶ καὶ μητρί ‘father and mother’ and pluralizes ‘sons and daughters’!). Because a priest’s wife is bound by marriage rather than consanguinity (שְׁאֵר), ancient Jewish and modern commentators alike debate whether a wife is implicitly included (cf. Ezek 24:15–18) or excluded under v. 4.
 - *Septuagint (Swete LXX):* `ἀλλ᾽ ἢ ἐν τῷ οἰκείῳ τῷ ἔγγιστα αὐτῶν, ἐπὶ πατρὶ καὶ μητρί, καὶ υἱοῖς καὶ θυγατράσιν, ἐπ᾽ ἀδελφῷ`
 
@@ -5641,7 +5641,7 @@
 
 - **Analytical (OAV):** and for his sister, the virgin, who [is] near to him, who has not belonged to a man [husband]—for her he may defile himself.
 - **Literary (OLV):** or his virgin sister who is near to him because she has had no husband; for her he may make himself unclean.
-- **Dynamic (ODV):** or his unmarried virgin sister who depends on him because she has no husband; for her he may make himself unclean.
+- **Dynamic (ODV):** or his unmarried virgin sister who depends on him. For her he may make himself unclean.
 - *Exegetical Note:* VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:1–4) attests this verse. Adds a sixth permitted relative—an unmarried virgin sister (הַבְּתוּלָה, בְּתוּלָה H1330; Swete LXX παρθένῳ) who remains ‘near to him’ (הַקְּרוֹבָה אֵלָיו, still under the paternal household’s care, explicitly clarified by אֲשֶׁר לֹא־הָיְתָה לְאִישׁ ‘who has not belonged to a husband,’ whereas a married sister’s burial falls to her husband’s family). Closing Hithpael yiqtol לָהּ יִטַּמָּא carries permissive legal force (‘for her he may defile himself’; Swete LXX broadens לָהּ to plural ἐπὶ τούτοις ‘for these’).
 - *Septuagint (Swete LXX):* `καὶ ἀδελφῇ παρθένῳ τῇ ἐγγιζούσῃ αὐτῷ τῇ μὴ ἐκδεδομένῃ ἀνδρί, ἐπὶ τούτοις μιανθήσεται.`
 
@@ -5660,7 +5660,7 @@
 - *Ketiv/Qere:* Ketiv `יקרחה` / Qere `יִקְרְחוּ`
 - **Analytical (OAV):** They shall not make-bald a bald-spot on their head, and [the] edge of their beard they shall not shave-off, and in their flesh they shall not cut a gash [incision].
 - **Literary (OLV):** They shall not make bald patches on their heads, nor shave off the edges of their beards, nor make any cuts in their flesh.
-- **Dynamic (ODV):** Priests must not shave bald spots on their heads, trim off the edges of their beards, or make cuts in their bodies.
+- **Dynamic (ODV):** Priests must not shave bald spots on their heads, trim their beard edges, or cut their flesh.
 - *Exegetical Note:* OSHB OVERRIDE: Token 4 בְּרֹאשָׁם (רֹאשׁ H7218, ‘on their head[s]’) prints erroneous proper-noun gloss ‘Rôsh.’ MASORETIC KETIV / QERE (1 OF 1 IN LEVITICUS 21): At token 2, the consonantal Ketiv reads singular יקרחה (likely a scribal assimilation of final vav to the final he of the immediately following cognate accusative קָרְחָה ‘baldness,’ or an archaic collective/energetic singular), while the Masoretic Qere reads 3mp Qal yiqtol יִקְרְחוּ (קָרַח H7139, ‘they shall [not] make bald’). Primary tiers strictly follow the Masoretic Qere, which matches the plural verbs and suffixes throughout the verse (בְּרֹאשָׁם, יְגַלֵּחוּ, בִּבְשָׂרָם, יִשְׂרְטוּ) and is corroborated by SP (יקרחו) and Swete LXX (plural οὐ ξυρηθήσεσθε ‘you shall not be shaved’). SWETE LXX PLUS: Swete LXX adds ἐπὶ νεκρῷ (‘for a dead person’), harmonizing with 19:28 and 21:1. Prohibits three Canaanite bereavement self-mutilation rites (parallel to 19:27–28; Deut 14:1; Ezek 44:20): shaving bald spots (קָרַח + קָרְחָה H7144), shaving beard edges (פֵּאָה H6285 + זָקָן H2206 + Piel גָּלַח H1548), and gashing the flesh (שָׂרַט H8295 + שֶׂרֶט H8296). Note ZERO verified Qumran manuscripts are extant at 21:5 (11Q1 and 4Q26a are both lacunose here).
 - *Septuagint (Swete LXX):* `καὶ φαλάκρωμα οὐ ξυρηθήσεσθε τὴν κεφαλὴν ἐπὶ νεκρῷ, καὶ τὴν ὄψιν τοῦ πώγωνος οὐ ξυρήσονται, καὶ ἐπὶ τὰς σάρκας αὐτῶν οὐ κατατεμοῦσιν ἐντομίδας.`
 
@@ -5669,7 +5669,7 @@
 
 - **Analytical (OAV):** Holy they shall be to their God, and they shall not profane [the] name of their God; for the food-offerings [gift-offerings] of YHWH—[the] bread [food] of their God—they [are] presenting [bringing-near], and they shall be holiness [holy].
 - **Literary (OLV):** They shall be holy to their God and shall not profane the name of their God; for they offer the food offerings of Yahweh, the bread of their God—therefore they shall be holy.
-- **Dynamic (ODV):** They must be holy to their God and must not profane the name of their God. Because they are the ones who present the food offerings of Yahweh, the food of their God, they must remain holy.
+- **Dynamic (ODV):** They must be holy to their God and not profane his name. They present the food offerings of Yahweh, the food of their God, so they must be holy.
 - *Exegetical Note:* FOUR CRITICAL OSHB OVERRIDES: All three occurrences of אֱלֹהֵיהֶם (H430, ‘their God,’ tokens 3, 7, 13—first three of 10× H430 in ch. 21) print ‘rulers; judges; divine ones; angels’; and token 10 אִשֵּׁי (CHARTER LOCK אִשֶּׁה H801, ‘food offerings’) mis-prints lemma אִשָּׁה and outdated gloss ‘an offering made by fire.’ Second of 8× H3068 tokens (אִשֵּׁי יְהוָה). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, strictly extant at 21:6–11[12]) begins its Leviticus 21 attestation here. Directly explains the locked sense of אִשֶּׁה (‘food offering’) by apposing it immediately to לֶחֶם אֱלֹהֵיהֶם (‘the bread/food of their God,’ לֶחֶם H3899—standard sacrificial idiom for altar portions presented at Yahweh’s table, recurring in vv. 8, 17, 21, 22; cf. Num 28:2; Mal 1:7, without implying divine hunger [Ps 50:12–13]; Swete LXX avoids the anthropomorphism by translating δῶρα τοῦ θεοῦ αὐτῶν ‘the gifts of their God’!). Pairs locked חָלַל III (יְחַלְּלוּ, ‘profane’) with closing nominal predicate וְהָיוּ קֹדֶשׁ (lit. ‘and they shall be holiness,’ קֹדֶשׁ H6944).
 - *Septuagint (Swete LXX):* `ἅγιοι ἔσονται τῷ θεῷ αὐτῶν, καὶ οὐ βεβηλώσουσιν τὸ ὂνομα τοῦ θεοῦ αὐτῶν· τὰς γὰρ θυσίας Κυρίου δῶρα τοῦ θεοῦ αὐτῶν αὐτοὶ προσφέρουσιν, καὶ ἔσονται ἅγιοι.`
 
@@ -5678,7 +5678,7 @@
 
 - **Analytical (OAV):** A woman [who is] a prostitute or [and] a defiled [profaned] woman they shall not take, and a woman divorced [driven-out] from her husband they shall not take, for holy [is] he to his God.
 - **Literary (OLV):** They shall not marry a prostitute or a defiled woman, nor shall they marry a woman divorced from her husband, for the priest is holy to his God.
-- **Dynamic (ODV):** Priests must not marry a prostitute, a woman who has been defiled, or a woman divorced from her husband, because a priest is holy to his God.
+- **Dynamic (ODV):** Priests must not marry a prostitute, a defiled woman, or a divorced woman. Each priest is holy to his God.
 - *Exegetical Note:* OSHB OVERRIDE: Token 14 לֵאלֹהָיו (H430, ‘to his God,’ fourth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) attests this verse. Restricts priestly marriage to preserve the ritual dignity and unquestioned lineage of the altar ministry, barring three categories (note conjunctive וְ in זֹנָה וַחֲלָלָה carries disjunctive or hendiadys force): a prostitute (זֹנָה H2181), a defiled/profaned woman (locked חֲלָלָה H2491, first of 2× [here and v. 14], cognate with חָלַל III, denoting a woman sexually violated or disqualified from priestly purity; Swete LXX βεβηλωμένην), and a woman divorced from her husband (Qal passive participle גְּרוּשָׁה from גָּרַשׁ H1644 ‘driven out / divorced’; Swete LXX ἐκβεβλημένην). Motive clause shifts from 3mp to distributive 3ms כִּי־קָדֹשׁ הוּא לֵאלֹהָיו (‘for he is holy to his God’); note Swete LXX omits the second לֹא יִקָּחוּ and expands לֵאלֹהָיו to τῷ κυρίῳ θεῷ αὐτοῦ (‘to the Lord his God’).
 - *Septuagint (Swete LXX):* `γυναῖκα πόρνην καὶ βεβηλωμένην οὐ λήμψονται, καὶ γυναῖκα ἐκβεβλημένην ἀπὸ ἀνδρὸς αὐτῆς. ἅγιός ἐστιν τῷ κυρίῳ θεῷ αὐτοῦ,`
 
@@ -5687,7 +5687,7 @@
 
 - **Analytical (OAV):** And you [ms.] shall treat him as holy, for the bread [food] of your God he [is] presenting [bringing-near]; holy he shall be to you [ms.], for holy [am] I, YHWH, who sanctifies [makes-holy] you [pl.].
 - **Literary (OLV):** You shall treat him as holy, for he offers the bread of your God; he shall be holy to you, for I, Yahweh, who make you holy, am holy.
-- **Dynamic (ODV):** You must regard the priest as holy, because he offers the food of your God. Treat him as holy, because I, Yahweh, who set you apart as holy, am holy.
+- **Dynamic (ODV):** Treat him as holy, because he offers the food of your God. He must be holy to you, for I, Yahweh, who make you holy, am holy.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL CORRECTION (Sp2fs PAUSAL 2ms MIS-TAG): Token 10 לָּךְ (‘to you’) is erroneously tagged HR/Sp2fs (feminine singular!) in OSHB, whereas it is a standard pausal masculine singular (2ms) suffix addressing corporate Israel (matching 2ms Piel weqatal וְקִדַּשְׁתּוֹ ‘you shall treat him as holy’ and 2ms אֱלֹהֶיךָ ‘your God’ in the exact same verse!). OSHB OVERRIDE: Token 5 אֱלֹהֶיךָ (H430, ‘your God,’ fifth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ Third of 8× H3068 tokens and first of 4× אֲנִי יְהוָה refrains in ch. 21 (vv. 8, 12, 15, 23). VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) attests this verse. Declarative Piel וְקִדַּשְׁתּוֹ (locked קָדַשׁ H6942, ‘regard/treat him as holy’) momentarily turns to the whole Israelite community, obligating the laity to respect and enforce priestly purity (cf. v. 24), anchored in Yahweh’s own holiness and sanctifying work (מְקַדִּשְׁכֶם, echoing 20:8). SWETE LXX DIVERGENCE: Swete LXX shifts וְקִדַּשְׁתּוֹ to 3ms ἁγιάσει (‘he shall sanctify’), adds Κυρίου (‘of the Lord your God’), omits לָּךְ, and changes final 2mp מְקַדִּשְׁכֶם to 3mp αὐτούς (‘them’).
 - *Septuagint (Swete LXX):* `καὶ ἁγιάσει αὐτόν· τὰ δῶρα Κυρίου θεοῦ ὑμῶν οὗτος προσφέρει· ἅγιος ἔσται, ὅτι ἅγιος ἐγὼ Κύριος ὁ ἁγιάζων αὐτούς.`
 
@@ -5696,7 +5696,7 @@
 
 - **Analytical (OAV):** And [the] daughter of any priest—if she profanes-herself by playing-the-prostitute, her father she [is] profaning; with fire she shall be burned.
 - **Literary (OLV):** And the daughter of any priest, if she profanes herself by prostitution, profanes her father; she shall be burned with fire.
-- **Dynamic (ODV):** If a priest’s daughter profanes herself by turning to prostitution, she profanes her father; she must be burned with fire.
+- **Dynamic (ODV):** If a priest’s daughter profanes herself by prostitution, she profanes her father. Burn her with fire.
 - *Exegetical Note:* CRITICAL LEXICAL LOCK — תֵחֵל (חָלַל III vs. חָלַל IV): Token 5 Niphal yiqtol 3fs תֵחֵל (H2490) belongs decisively to locked חָלַל III (‘profanes herself / defiles herself’), NOT homograph חָלַל IV (‘begins to,’ which takes Hiphil vocalization תָּחֵל), confirmed by (1) the Masoretic Niphal pointing תֵחֵל, (2) Swete LXX ἐὰν βεβηλωθῇ τοῦ ἐκπορνεῦσαι (‘if she is profaned by prostituting herself’), and (3) the deliberate root wordplay with Piel active participle מְחַלֶּלֶת (‘she profanes [her father],’ also חָלַל III) in the very next clause (though a minor scholarly hypothesis explores חָלַל IV ‘begins to practice prostitution’). VERIFIED QUMRAN DSS: BOTH 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) AND 4Q26a (4QLevᵉ, extant 21:9–12) attest this verse! Fronting אֶת־אָבִיהָ emphasizes that her violation desecrates her father’s sacred priestly office (Swete LXX softens to τὸ ὄνομα τοῦ πατρὸς αὐτῆς ‘the name of her father’). Niphal yiqtol בָּאֵשׁ תִּשָּׂרֵף (‘she shall be burned with fire,’ שָׂרַף H8313) is only the second burning penalty in Leviticus (cf. 20:14; Gen 38:24).
 - *Septuagint (Swete LXX):* `καὶ θυγάτηρ ἀνθρώπου ἱερέως ἐὰν βεβηλωθῇ τοῦ ἐκπορνεῦσαι, τὸ ὄνομα τοῦ πατρὸς αὐτῆς αὐτὴ βεβηλοῖ. ἐπὶ πυρὸς κατακαυθήσεται.`
 
@@ -5707,7 +5707,7 @@
 
 - **Analytical (OAV):** And the priest who [is] highest [great] among his brothers, upon whose head [the] oil of the anointing has been poured and whose hand has been filled [ordained] to wear the garments—his head [hair] he shall not let-hang-loose, and his garments he shall not tear.
 - **Literary (OLV):** The priest who is highest among his brothers, on whose head the anointing oil has been poured and who has been consecrated to wear the garments, shall not leave his hair disheveled or tear his garments.
-- **Dynamic (ODV):** The high priest, the one among his brothers on whose head the anointing oil has been poured and who has been ordained to wear the sacred garments, must not leave his hair unkempt or tear his clothes in mourning.
+- **Dynamic (ODV):** The high priest, the one among his brothers on whose head the anointing oil was poured and who was ordained to wear the garments, must not leave his hair unkempt. He must not tear his clothes.
 - *Exegetical Note:* WLC opens the second Masoretic paragraph break of Leviticus 21 (Pericope 2, vv. 10–15). FOUR CRITICAL OSHB OVERRIDES: Token 6 עַל (H5921, ‘upon’) prints ‘forasmuch as’; tokens 7 and 17 רֹאשׁוֹ (רֹאשׁ H7218, ‘his head [hair]’) print ‘Rôsh’; and token 19 יִפְרָע (פָּרַע H6544b, ‘let [hair] hang loose / unkempt’) prints unrelated homograph H6544a ‘act as leader; lead’! VERIFIED QUMRAN DSS: BOTH 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) AND 4Q26a (4QLevᵉ, extant 21:9–12) attest this verse. CANONICAL LANDMARK: First biblical occurrence of the title הַכֹּהֵן הַגָּדוֹל (‘the high priest,’ lit. ‘the great[est] priest among his brothers,’ מֵאֶחָיו; Swete LXX ὁ ἱερεὺς ὁ μέγας), defined by his two inaugural rites from Exod 29 / Lev 8: Hophal יוּצַק (‘has been poured,’ יָצַק H3332) of the anointing oil (שֶׁמֶן הַמִּשְׁחָה, H8081 + H4888) and the ordination idiom וּמִלֵּא אֶת־יָדוֹ (impersonal Piel weqatal ‘has filled his hand,’ i.e., ‘has been ordained/installed,’ cf. Exod 28:41; Lev 8:33) to wear the high-priestly vestments (הַבְּגָדִים). Codifies permanently for every high priest the bereavement ban first given to Aaron in Lev 10:6: neither letting hair hang loose (פָּרַע; SWETE LXX INTERPRETATION: οὐκ ἀποκιδαρώσει ‘shall not take off the turban’) nor tearing garments (פָּרַם H6533).
 - *Septuagint (Swete LXX):* `Καὶ ὁ ἱερεὺς ὁ μέγας ἀπὸ τῶν ἀδελφῶν αὐτοῦ, τοῦ ἐπικεχυμένου ἐπὶ τὴν κεφαλὴν τοῦ ἐλαίου τοῦ χριστοῦ καὶ τετελειωμένου ἐνδύσασθαι τὰ ἱμάτια, τὴν κεφαλὴν οὐκ ἀποκιδαρώσει καὶ τὰ ἱμάτια οὐ διαρρήξει,`
 
@@ -5716,7 +5716,7 @@
 
 - **Analytical (OAV):** And near [to] any dead-persons [corpses] he shall not go-in; for his father or [and] for his mother he shall not defile himself.
 - **Literary (OLV):** He shall not go near any dead body, nor make himself unclean even for his father or for his mother.
-- **Dynamic (ODV):** He must not go near any dead body, nor make himself ceremonially unclean even for his own father or mother.
+- **Dynamic (ODV):** He must not go near any dead body. He must not defile himself even for his father or mother.
 - *Exegetical Note:* OSHB OVERRIDE: Token 1 וְעַל (עַל H5921, ‘near / to [any dead body]’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: BOTH 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) AND 4Q26a (4QLevᵉ, extant 21:9–12) attest this verse. Explicitly spells out the shorthand לְנֶפֶשׁ of v. 1 as כָּל־נַפְשֹׁת מֵת (lit. ‘any souls/persons of a dead one,’ plural construct נַפְשֹׁת H5315 + Qal participle מֵת H4191 ‘dead’; cf. Num 6:6 for the Nazirite; Swete LXX singular πάσῃ ψυχῇ τετελευτηκυίᾳ). Whereas ordinary priests are granted compassionate exception for six closest blood kin (vv. 2–3), the high priest’s supreme consecration bars corpse-defilement even for his own father or mother (here naming father before mother, contrasting with v. 2).
 - *Septuagint (Swete LXX):* `καὶ ἐπὶ πάσῃ ψυχῇ τετελευτηκυίᾳ οὐκ εἰσελεύσεται, ἐπὶ πατρὶ αὐτοῦ οὐδὲ ἐπὶ μητρὶ αὐτοῦ οὐ μιανθήσεται,`
 
@@ -5725,7 +5725,7 @@
 
 - **Analytical (OAV):** And from the sanctuary he shall not go-out, and he shall not profane the sanctuary of his God, for [the] consecration [crown] of [the] oil of [the] anointing of his God [is] upon him; I [am] YHWH.
 - **Literary (OLV):** He shall not go out of the sanctuary, nor profane the sanctuary of his God, for the consecration of the anointing oil of his God is upon him. I am Yahweh.
-- **Dynamic (ODV):** He must not leave the sanctuary or profane the sanctuary of his God, because the consecration of his God’s anointing oil rests upon him. I am Yahweh.
+- **Dynamic (ODV):** He must not leave the sanctuary or profane the sanctuary of his God, because his God’s anointing oil rests on him. I am Yahweh.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both occurrences of אֱלֹהָיו (H430, ‘his God,’ tokens 9 and 14—sixth and seventh of 10× in ch. 21) print ‘rulers; judges; divine ones; angels,’ and token 15 עָלָיו (עַל H5921, ‘upon him’) prints ‘forasmuch as.’ Fourth of 8× H3068 tokens and second of 4× אֲנִי יְהוָה refrains in ch. 21. VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:9–12) concludes this fragment here, while 11Q1 (11QpaleoLevᵃ) terminates at the bottom-column boundary of 21:11[12]. Echoes Lev 10:7 directly: the high priest must not abandon sanctuary service to join a funeral procession (which would profane [חָלַל III] מִקְדַּשׁ אֱלֹהָיו, H4720), because he bears נֵזֶר שֶׁמֶן מִשְׁחַת אֱלֹהָיו (‘the consecration [crown] of the anointing oil of his God,’ נֵזֶר H5145—the exact term designating both the high priest’s sacred gold diadem in Exod 29:6 / Lev 8:9 and the Nazirite’s consecrated head in Num 6:7; Swete LXX paraphrases τὸ ἅγιον ἔλαιον τὸ χριστὸν τοῦ θεοῦ ‘the holy anointed oil of God’).
 - *Septuagint (Swete LXX):* `καὶ ἐκ τῶν ἁγίων οὐκ ἐξελεύσεται καὶ οὐ βεβηλώσει τὸ ἡγιασμένον τοῦ θεοῦ αὐτοῦ, ὃτι τὸ ἅγιον ἔλαιον τὸ χριστὸν τοῦ θεοῦ ἐπ᾽ αὐτῷ· ἐγὼ Κύριος.`
 
@@ -5743,7 +5743,7 @@
 
 - **Analytical (OAV):** A widow, or [and] a divorced-woman, or [and] a defiled [profaned] woman, [or] a prostitute—these he shall not take; rather, only a virgin from his own kin [people] he shall take [as] a wife,
 - **Literary (OLV):** A widow, or a divorced woman, or a defiled woman, or a prostitute—these he shall not marry; he shall take as his wife only a virgin from his own people,
-- **Dynamic (ODV):** He must not marry a widow, a divorced woman, a woman who has been defiled, or a prostitute; he must marry only a virgin from his own people,
+- **Dynamic (ODV):** He must not marry a widow, a divorced woman, a defiled woman, or a prostitute. He may marry only a virgin from his own people,
 - *Exegetical Note:* Expands the three marital exclusions of ordinary priests (v. 7) by adding אַלְמָנָה (H490, ‘a widow’; compare Ezek 44:22, which later allows a priest’s widow) alongside גְּרוּשָׁה (‘divorced woman,’ H1644), locked חֲלָלָה (‘defiled / profaned woman,’ H2491, second of 2× in Leviticus), and asyndetic זֹנָה (‘prostitute,’ H2181; Swete LXX supplies καί before πόρνην), all resumed emphatically by demonstrative אֶת־אֵלֶּה (‘these’). Positive rule כִּי אִם־בְּתוּלָה מֵעַמָּיו (‘only a virgin from his own kin/people,’ עַם H5971 plural with suffix) ensures an Israelite bride of unimpeachable covenant standing (interpreted in rabbinic halakhah as any Israelite woman of legitimate descent, and in stricter Second Temple circles such as Philo as a woman of priestly lineage).
 - *Septuagint (Swete LXX):* `χήραν δὲ καὶ ἐκβεβλημένην καὶ βεβηλωμένην καὶ πόρνην, ταύτας οὐ λήμψεται, ἀλλ᾽ ἢ παρθένον ἐκ τοῦ λαοῦ αὐτοῦ λήμψεται γυναῖκα·`
 
@@ -5752,7 +5752,7 @@
 
 - **Analytical (OAV):** so-that he shall not profane his seed [offspring] among his kin [people]; for I [am] YHWH who sanctifies [makes-holy] him.’”
 - **Literary (OLV):** that he may not profane his offspring among his people; for I am Yahweh who makes him holy.’”
-- **Dynamic (ODV):** so that he will not profane his children among his people, because I am Yahweh who sets him apart as holy.’”
+- **Dynamic (ODV):** so he does not profane his offspring among his people. I am Yahweh, who makes him holy.’”
 - *Exegetical Note:* Fifth of 8× H3068 tokens and third of 4× אֲנִי יְהוָה refrains in ch. 21. States the dynastic purpose of vv. 13–14: preventing any disqualifying taint (locked חָלַל III, וְלֹא־יְחַלֵּל) upon the high priest’s hereditary lineage (זַרְעוֹ, locked זֶרַע H2233 ‘seed / offspring’) among his people (בְּעַמָּיו, עַם H5971 plural), sealed by Yahweh’s personal sanctifying guarantee מְקַדְּשׁוֹ (Piel active participle of קָדַשׁ H6942 + 3ms suffix, ‘who sanctifies / makes him holy’; Swete LXX ὁ ἁγιάζων αὐτόν). Closes Yahweh’s first speech opened in 21:1.
 - *Septuagint (Swete LXX):* `καὶ οὐ βεβηλώσει τὸ σπέρμα αὐτοῦ ἐν τῷ λαῷ αὐτοῦ· ἐγὼ Κύριος ὁ ἁγιάζων αὐτόν.`
 
@@ -5772,7 +5772,7 @@
 
 - **Analytical (OAV):** “Speak to Aaron, saying: ‘No man from your seed [offspring] throughout their generations in whom there is a defect [blemish] shall draw-near to present [bring-near] [the] bread [food] of his God.
 - **Literary (OLV):** “Speak to Aaron: ‘None of your offspring throughout their generations who has a physical defect shall approach to offer the bread of his God.
-- **Dynamic (ODV):** “Tell Aaron: ‘None of your descendants in future generations who has a physical defect may come near to offer the food of his God.
+- **Dynamic (ODV):** “Tell Aaron: ‘No descendant of yours with a physical defect may come near to offer the food of his God.
 - *Exegetical Note:* OSHB OVERRIDE: Token 16 אֱלֹהָיו (H430, ‘his God,’ eighth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, DJD XII, strictly extant at 21:17–20 and 21:24) begins its Leviticus 21 attestation here. Opens Yahweh’s second speech (vv. 17–23). Features sharp root wordplay in לֹא יִקְרַב לְהַקְרִיב (Qal yiqtol + Hiphil infinitive construct of קָרַב H7126, ‘shall not draw near to bring near [offer]’) governing לֶחֶם אֱלֹהָיו (‘the bread/food of his God,’ echoing vv. 6, 8; Swete LXX again softens to τὰ δῶρα τοῦ θεοῦ αὐτοῦ ‘the gifts of his God’ and shifts 3mp לְדֹרֹתָם to 2mp εἰς τὰς γενεὰς ὑμῶν). First of 5× occurrences in vv. 17–23 of locked noun מוּם (H3971, ‘defect / blemish’; Swete LXX μῶμος; vv. 17, 18, 21 [2×], 23), mirroring the parallel wholeness requirement for sacrificial animals in Lev 22:17–25.
 - *Septuagint (Swete LXX):* `Εἰπὸν Ἀαρών Ἄνθρωπος ἐκ τοῦ γένους σου εἰς τὰς γενεὰς ὑμῶν, τίνι ἐὰν ᾖ ἐν αὐτῷ μῶμος, οὐ προσελεύσεται προσφέρειν τὰ δῶρα τοῦ θεοῦ αὐτοῦ.`
 
@@ -5781,7 +5781,7 @@
 
 - **Analytical (OAV):** For any man in whom [is] a defect [blemish] shall not draw-near: a blind man, or lame, or mutilated-in-face [disfigured], or having-a-limb-too-long,
 - **Literary (OLV):** For no one who has a defect shall draw near: no man who is blind or lame, or who has a disfigured face or a limb too long,
-- **Dynamic (ODV):** No man who has any physical defect may come near—no one who is blind or lame, or who has a disfigured face or an overgrown limb,
+- **Dynamic (ODV):** No man with a defect may come near: no one blind, lame, with a disfigured face, or an overgrown limb,
 - *Exegetical Note:* CRITICAL HOMOGRAPH OVERRIDE — חָרֻם (חָרַם II, H2763b, HAPAX LEGOMENON!): Token 14 Qal passive participle חָרֻם prints erroneous OSHB homograph gloss ‘ban; devote; exterminate’ (חָרַם I, as in 27:28–29!), whereas here it is exclusively hapax homograph חָרַם II (‘mutilated / disfigured in the face / flat-nosed / slit-nosed’; BDB H2763b)—confirmed decisively by Swete LXX κολοβόριν (‘with a mutilated/shortened nose’)! THREE ADDITIONAL OSHB OVERRIDES: All three tokens of conjunction אוֹ (H176, ‘or,’ tokens 11, 13, 15) print ‘desire.’ VERIFIED QUMRAN DSS: 4Q24 (4QLevᵇ, extant 21:17–20) attests this verse. Begins a twelvefold catalog of visible physical defects (vv. 18–20): (1) עִוֵּר (‘blind,’ H5787), (2) פִסֵּחַ (‘lame,’ H6455; Swete LXX reverses order to χωλός ἢ τυφλός ‘lame or blind’), (3) חָרֻם (‘disfigured/mutilated face’), and (4) שָׂרוּעַ (Qal passive participle of שָׂרַע H8311, ‘extended / having a limb disproportionately long,’ paired with stunted קָלוּט in 22:23; Swete LXX interprets ὠτότμητος ‘with slit/cut ears’).
 - *Septuagint (Swete LXX):* `πᾶς ἄνθρωπος ᾧ ἂν ᾖ ἐν αὐτῷ μῶμος οὐ προσελεύσεται· ἄνθρωπος χωλός ἢ τυφλὸς ἢ κολοβόριν ἢ ὠτότμητος,`
 
@@ -5790,7 +5790,7 @@
 
 - **Analytical (OAV):** or a man in whom there is a fracture [injury] of foot or a fracture [injury] of hand,
 - **Literary (OLV):** or a man who has a crippled foot or a crippled hand,
-- **Dynamic (ODV):** or anyone with a crippled foot or a crippled hand,
+- **Dynamic (ODV):** or a man who has a crippled foot or hand,
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both tokens of conjunction אוֹ (H176, ‘or,’ tokens 1 and 8) print erroneous homograph gloss ‘desire.’ VERIFIED QUMRAN DSS: 4Q24 (4QLevᵇ, extant 21:17–20) attests this verse. Lists defects 5 and 6 in the twelvefold catalog: שֶׁבֶר רָגֶל (‘fracture / crippling injury of a foot,’ שֶׁבֶר H7667 + רֶגֶל H7272) or שֶׁבֶר יָד (‘fracture / crippling injury of a hand,’ יָד H3027). Note Swete LXX inverts the pair to σύντριμμα χειρὸς ἢ σύντριμμα ποδός (‘a crushing/fracture of a hand or a fracture of a foot’).
 - *Septuagint (Swete LXX):* `ἄνθρωπος ᾧ ἐστὶν ἐν αὐτῷ σύντριμμα χειρὸς ἢ σύντριμμα ποδός,`
 
@@ -5799,7 +5799,7 @@
 
 - **Analytical (OAV):** or hunchbacked, or dwarfed [withered], or [having] a defect [cloudiness] in his eye, or an itching-disease, or scabs, or crushed testicles.
 - **Literary (OLV):** or a hunchback or a dwarf, or a man with a defect in his eye, or an itching disease, or scabs, or crushed testicles.
-- **Dynamic (ODV):** or anyone who is hunchbacked or dwarfed, or who has a cloudy defect in his eye, a chronic skin rash, running scabs, or crushed testicles.
+- **Dynamic (ODV):** or is hunchbacked, dwarfed, or has an eye defect, a skin rash, scabs, or crushed testicles.
 - *Exegetical Note:* SEVEN OSHB OVERRIDES: All six tokens of conjunction אוֹ (H176, ‘or,’ tokens 1, 3, 5, 8, 10, 12) print erroneous homograph gloss ‘desire,’ and token 7 בְּעֵינוֹ (עַיִן H5869, ‘in his eye’) prints ‘spring; partridge-spring; dragon-spring.’ VERIFIED QUMRAN DSS: 4Q24 (4QLevᵇ, extant 21:17–20) concludes this fragment here. Completes the twelvefold catalog with defects 7–12, rich in OT hapax legomena and rare medical nouns: (7) גִּבֵּן (H1384, OT hapax, ‘hunchbacked / crook-backed’; Swete LXX κυρτός); (8) דַּק (H1851, lit. ‘thin / small’: ‘dwarfed / withered / emaciated’; Swete LXX ἔφηλος ‘freckled / having an eye spot’); (9) תְּבַלֻּל בְּעֵינוֹ (H8400, OT hapax from בָּלַל ‘mix/blur’: ‘a blurring / cloudiness / cataract-like defect in his eye’; Swete LXX πτίλος τοὺς ὀφθαλμούς ‘bleary-eyed’); (10) גָּרָב (H1618, only here, 22:22, Deut 28:27: ‘itching skin disease / eczema’; Swete LXX ψώρα ἀγρία); (11) יַלֶּפֶת (H3217, only here and 22:22: ‘scabs / scaly skin eruption’; Swete LXX λιχήν); and (12) מְרוֹחַ אָשֶׁךְ (double OT hapax H4790 + H810: ‘crushed testicles,’ cf. Deut 23:2 [Eng 23:1]; Swete LXX μόνορχις ‘having one testicle’).
 - *Septuagint (Swete LXX):* `ἢ κυρτὸς ἢ ἔφηλος ἢ πτίλος τοὺς ὀφθαλμούς, ἢ ἄνθρωπος ᾧ ἂν ᾖ ἐν αὐτῷ ψώρα ἀγρία ἢ λιχὴν ἢ μόνορχις,`
 
@@ -5808,7 +5808,7 @@
 
 - **Analytical (OAV):** No man in whom [is] a defect [blemish] from [the] seed [offspring] of Aaron the priest shall approach to present [bring-near] the food-offerings [gift-offerings] of YHWH; a defect [is] in him—the bread [food] of his God he shall not approach to present [bring-near].
 - **Literary (OLV):** No man of the offspring of Aaron the priest who has a defect shall come near to offer the food offerings of Yahweh; since he has a defect, he shall not come near to offer the bread of his God.
-- **Dynamic (ODV):** No descendant of Aaron the priest who has a physical defect may approach the altar to present the food offerings of Yahweh. Because he has a defect, he must not approach to offer the food of his God.
+- **Dynamic (ODV):** No descendant of Aaron with a defect may present the food offerings of Yahweh. Because he has a defect, he must not offer the food of his God.
 - *Exegetical Note:* TWO CRITICAL OSHB OVERRIDES: Token 13 אִשֵּׁי (CHARTER LOCK אִשֶּׁה H801, ‘food offerings,’ matching v. 6) prints lemma אִשָּׁה and gloss ‘an offering made by fire’; and token 19 אֱלֹהָיו (H430, ‘his God,’ ninth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ Seventh of 8× H3068 tokens (אִשֵּׁי יְהוָה; NOTABLE SWETE LXX DIVERGENCE: Swete LXX renders יְהוָה as τῷ θεῷ σου ‘to your God’ rather than Κυρίου, and inserts causal ὅτι ‘because’ before μῶμος ἐν αὐτῷ!). VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, DJD XII, strictly extant at 21:21–24) resumes attestation here. Summarizes vv. 17–20 with an emphatic double prohibition using Qal נָגַשׁ (H5066, ‘approach / come near’) + Hiphil הִקְרִיב (‘present / offer’), pivoted around the stark parenthetical explanation מוּם בּוֹ (‘a defect is in him’).
 - *Septuagint (Swete LXX):* `πᾶς ᾧ ἐστὶν ἐν αὐτῷ μῶμος ἐκ τοῦ σπέρματος Ἀαρὼν τοῦ ἱερέως οὐ προσεγγιεῖ τοῦ προσενεγκεῖν τὰς θυσίας τῷ θεῷ σου· ὅτι μῶμος ἐν αὐτῷ, τὰ δῶρα τοῦ θεοῦ οὐ προσελεύσεται προσενεγκεῖν.`
 
@@ -5817,7 +5817,7 @@
 
 - **Analytical (OAV):** [The] bread [food] of his God—from [the] most-holy-things and from the holy-things—he may eat.
 - **Literary (OLV):** He may eat the bread of his God, both of the most holy things and of the holy things.
-- **Dynamic (ODV):** He may still eat the food of his God, both from the most holy offerings and from the holy offerings.
+- **Dynamic (ODV):** He may still eat his God’s food, from both the most holy and the holy offerings.
 - *Exegetical Note:* OSHB OVERRIDE: Token 2 אֱלֹהָיו (H430, ‘his God,’ tenth and final occurrence in ch. 21) prints ‘rulers; judges; divine ones; angels.’ VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:21–24) attests this verse. Crucial humane and theological safeguard: fronting לֶחֶם אֱלֹהָיו (‘the bread/food of his God’) with permissive Qal yiqtol יֹאכֵל (‘he may eat’), Yahweh guarantees that a priest with a physical defect retains full consecrated status and full priestly livelihood—sharing in both מִקָּדְשֵׁי הַקֳּדָשִׁים (‘the most holy offerings’ eaten only by male priests in the sanctuary courtyard, Lev 6–7) and מִן־הַקֳּדָשִׁים (‘the holy offerings’ shared with his household, Lev 22:10–13). This unequivocally demonstrates that physical disability is neither moral sin nor ritual impurity (cf. 22:3–4), solely an exclusion from visible sanctuary-wholeness symbolism at the altar and inner curtain (v. 23).
 - *Septuagint (Swete LXX):* `τὰ δῶρα τοῦ θεοῦ τὰ ἅγια τῶν ἁγίων καὶ ἀπὸ τῶν ἁγίων φάγεται·`
 
@@ -5826,7 +5826,7 @@
 
 - **Analytical (OAV):** Only to the curtain [inner-veil] he shall not come, and to the altar he shall not approach, because a defect [is] in him, so-that he shall not profane my sanctuaries; for I [am] YHWH who sanctifies [makes-holy] them.’”
 - **Literary (OLV):** However, he shall not go near the curtain or approach the altar, because he has a defect, so that he does not profane my sanctuaries; for I am Yahweh who makes them holy.’”
-- **Dynamic (ODV):** However, he must not go near the inner curtain or approach the altar, because he has a defect; he must not profane my sacred precincts, for I am Yahweh who sets them apart as holy.’”
+- **Dynamic (ODV):** Yet he must not go near the inner curtain or approach the altar, because he has a defect. He must not profane my sanctuaries. I am Yahweh, who makes them holy.’”
 - *Exegetical Note:* OSHB OVERRIDE: Token 1 אַךְ (H389, restrictive ‘only / however’) prints ‘surely.’ Eighth and final H3068 token and fourth of 4× אֲנִי יְהוָה refrains in ch. 21. VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:21–24) attests this verse. Draws the exact spatial boundary for a priest with a defect: excluded strictly from locked הַפָּרֹכֶת (‘the inner curtain / veil,’ H6532; Swete LXX τὸ καταπέτασμα) and locked הַמִּזְבֵּחַ (‘the altar,’ H4196), so as not to profane (locked חָלַל III) plural מִקְדָּשַׁי (‘my sanctuaries / sacred precincts,’ מִקְדָּשׁ H4720 plural with 1cs suffix—encompassing the Holy Place, Most Holy Place, and courtyard altar zone; SWETE LXX DIVERGENCE: Swete LXX shifts to singular third-person τὸ ἅγιον τοῦ θεοῦ αὐτοῦ ‘the sanctuary of his God’). Closes Yahweh’s second speech (opened in 21:17) with the participial covenant seal כִּי אֲנִי יְהוָה מְקַדְּשָׁם (‘for I am Yahweh who sanctifies them,’ 3mp suffix referring to the sacred precincts and/or the consecrated priests).
 - *Septuagint (Swete LXX):* `πλὴν πρὸς τὸ καταπέτασμα οὐ προσελεύσεται, καὶ πρὸς τὸ θυσιαστήριον οὐκ ἐγγιεῖ, ὅτι μῶμον ἔχει· καὶ οὐ βεβηλώσει τὸ ἅγιον τοῦ θεοῦ αὐτοῦ, ὅτι ἐγώ εἰμι Κύριος ὁ ἁγιάζων αὐτούς.`
 
@@ -5835,7 +5835,7 @@
 
 - **Analytical (OAV):** So Moses spoke to Aaron and to his sons and to all [the] sons of Israel.
 - **Literary (OLV):** So Moses spoke to Aaron and to his sons and to all the people of Israel.
-- **Dynamic (ODV):** So Moses delivered all these instructions to Aaron, to his sons, and to all the Israelites.
+- **Dynamic (ODV):** So Moses delivered these instructions to Aaron, his sons, and all the Israelites.
 - *Exegetical Note:* VERIFIED TRIPLE QUMRAN DSS ATTESTATION: Three distinct Qumran scrolls—4Q24 (4QLevᵇ, DJD XII), 4Q26a (4QLevᵉ, DJD XII), and 1Q3 (1QpaleoLev-Num, DJD I)—are all verified extant at this closing verse! Significantly, although the laws of ch. 21 govern the priests and high priest directly (vv. 1, 17), Moses proclaims them not only to Aaron and his sons but also ‘to all the people of Israel’ (וְאֶל־כָּל־בְּנֵי יִשְׂרָאֵל), confirming that the entire covenant congregation shares responsibility for honoring and safeguarding the holiness of its priesthood (cf. v. 8). Swete LXX mirrors MT 1:1.
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν Μωυσῆς πρὸς Ἀαρὼν καὶ τοὺς υἱοὺς αὐτοῦ καὶ πρὸς πάντας υἱοὺς Ἰσραήλ.`
 
@@ -5857,7 +5857,7 @@
 
 - **Analytical (OAV):** “Speak to Aaron and to his sons, that they separate-themselves [keep-aloof] from [the] holy-things of [the] sons of Israel—which they set-apart [consecrate] to me—and not profane [the] name of my holiness; I [am] YHWH.
 - **Literary (OLV):** “Speak to Aaron and to his sons, that they keep themselves separate from the holy things of the people of Israel, which they dedicate to me, so that they do not profane my holy name. I am Yahweh.
-- **Dynamic (ODV):** “Tell Aaron and his sons to keep themselves reverently separate from the sacred offerings that the Israelites dedicate to me, so that they do not profane my holy name. I am Yahweh.
+- **Dynamic (ODV):** “Tell Aaron and his sons to keep reverently separate from the sacred offerings the Israelites dedicate to me. They must not profane my holy name. I am Yahweh.
 - *Exegetical Note:* Opens Yahweh’s direct speech to Moses (vv. 2–16) with Niphal yiqtol וְיִנָּזְרוּ (נָזַר H5144, ‘separate themselves / keep reverently aloof’—the same root as Nazirite consecration, here denoting scrupulous abstention from eating sacred portions while ritually unclean; Swete LXX προσεχέτωσαν ‘let them take heed / keep away from’). Hebrew syntax displays hyperbaton: the relative clause אֲשֶׁר הֵם מַקְדִּשִׁים לִי (‘which they [the Israelites] dedicate to me,’ Hiphil participle of locked קָדַשׁ H6942) stands after וְלֹא יְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי (‘and not profane my holy name,’ locked חָלַל III H2490 ‘profane / desecrate’; Swete LXX οὐ βεβηλώσουσιν), though semantically it modifies מִקָּדְשֵׁי בְנֵי־יִשְׂרָאֵל (‘from the holy offerings of the Israelites’). Second of 21× H3068 tokens and first of 9× אֲנִי יְהוָה refrains in ch. 22. DSS WITNESSES: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num) are extant here.
 - *Septuagint (Swete LXX):* `Εἰπὸν Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ, καὶ προσεχέτωσαν ἀπὸ τῶν ἁγίων τῶν υἱῶν Ἰσραήλ, καὶ οὐ βεβηλώσουσιν τὸ ὄνομα τὸ ἅγιόν μου, ὅσα αὐτοὶ ἁγιάζουσίν μοι· ἐγὼ Κύριος.`
 
@@ -5866,7 +5866,7 @@
 
 - **Analytical (OAV):** Say to them, ‘Throughout your generations, any man from all your offspring who draws-near to the holy-things that [the] sons of Israel set-apart [consecrate] to YHWH, while his uncleanness [is] upon him—that living-being [person] shall be cut-off from before my face; I [am] YHWH.
 - **Literary (OLV):** Say to them, ‘Throughout your generations, if any man among all your offspring approaches the holy things that the people of Israel dedicate to Yahweh while he has an uncleanness on him, that person shall be cut off from my presence. I am Yahweh.
-- **Dynamic (ODV):** Tell them, ‘For all generations to come, if any of your descendants approaches the sacred offerings that the Israelites dedicate to Yahweh while he is ceremonially unclean, that person must be cut off from my presence. I am Yahweh.
+- **Dynamic (ODV):** Tell them, ‘In every generation, any descendant of yours who approaches the sacred offerings dedicated to Yahweh while unclean must be cut off from my presence. I am Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE & QERE PERPETUUM: Token 18 עָלָיו (עַל H5921, ‘upon him’) prints erroneous gloss ‘forasmuch as’; token 21 הַהִוא is the standard Pentateuchal Qere Perpetuum (written הוא, pointed הִוא, feminine singular agreeing with הַנֶּפֶשׁ ‘that person’). Opens the nested direct address Moses is to deliver to the priests (vv. 3–16). Circumstantial clause וְטֻמְאָתוֹ עָלָיו (‘while his uncleanness is upon him,’ טֻמְאָה H2932) triggers the priestly karet excision penalty (Niphal weqatal וְנִכְרְתָה, locked כָּרַת H3772) uniquely phrased מִלְּפָנַי (‘from before my face / from my presence’; Swete LXX ἀπ᾽ ἐμοῦ ‘from me’), denoting permanent exclusion from priestly ministry before Yahweh or divine execution. SWETE LXX PLUS: Swete LXX expands final אֲנִי יְהוָה to ἐγὼ Κύριος ὁ θεὸς ὑμῶν (‘I am the Lord your God’). Double H3068 verse (third and fourth of 21×) and second of 9× אֲנִי יְהוָה refrains. DSS WITNESSES: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num) are extant here.
 - *Septuagint (Swete LXX):* `εἰπὸν αὐτοῖς Εἰς τὰς γενεὰς ὑμῶν πᾶς ἄνθρωπος ὃς ἂν προσέλθῃ ἀπὸ τοῦ σπέρματος ὑμῶν πρὸς τὰ ἅγια ὅσα ἂν ἁγιάζωσιν οἱ υἱοὶ Ἰσραὴλ τῷ κυρίῳ, καὶ ἡ ἀκαθαρσία αὐτοῦ ἐπ᾽ αὐτῷ ᾖ, ἐξολεθρευθήσεται ἡ ψυχὴ ἐκείνη ἀπ᾽ ἐμοῦ· ἐγὼ Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -5875,7 +5875,7 @@
 
 - **Analytical (OAV):** Any man [man by man] from [the] offspring of Aaron who [is] afflicted-with-skin-disease or having-a-discharge shall not eat of the holy-things until he is clean; and the one who touches anyone made-unclean by a corpse [dead-body], or a man from whom an emission [lying] of seed goes-out,
 - **Literary (OLV):** No man of the offspring of Aaron who has a skin disease or a discharge may eat of the holy things until he is clean. Whoever touches anything made unclean by a dead body, or a man who has an emission of semen,
-- **Dynamic (ODV):** No descendant of Aaron who has an infectious skin disease or a bodily discharge may eat any of the sacred offerings until he is ceremonially clean. The same applies to anyone who touches something defiled by a corpse, or any man who has an emission of semen,
+- **Dynamic (ODV):** No descendant of Aaron with a skin disease or bodily discharge may eat the sacred offerings until he is clean. Neither may anyone who touches a corpse or a man who has an emission of semen,
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDES: Token 23 מִמֶּנּוּ (H4480 מִן + 3ms suffix ‘from him,’ matching Swete LXX ἐξ αὐτοῦ and the exact parallel in Lev 15:16) is erroneously tagged ‘Prep + Suff-Pron-1cp’ (‘from us’) in OSHB—because 3ms and 1cp share identical consonantal/pointed form מִמֶּנּוּ—and MUST be translated 3ms ‘from him’ (compare 22:30#6 and 27:9#11); additionally, both tokens of אוֹ (#7, #19, H176 ‘or’) print erroneous gloss ‘desire.’ Summarizes the major purity categories from Lev 13–15 and Num 19: Qal passive participle צָרוּעַ (צָרַע H6879, ‘afflicted with a skin disease,’ consistent with Lev 13–14), Qal active participle זָב (זוּב H2100, ‘having a bodily discharge,’ Lev 15:2–15), טְמֵא־נֶפֶשׁ (‘made unclean by a corpse,’ where נֶפֶשׁ H5315 denotes a dead body as in 19:28; 21:1, 11), and שִׁכְבַת־זָרַע (‘emission of semen,’ Lev 15:16). SWETE LXX PLUS: Swete LXX adds τοῦ ἱερέως (‘the priest’) after Ἀαρών. TRIPLE DSS WITNESS: 4Q24 (4QLevᵇ), 1Q3 (1QpaleoLev-Num), and 4Q26a (4QLevᵉ) are all extant here.
 - *Septuagint (Swete LXX):* `καὶ ἄνθρωπος ἐκ τοῦ σπέρματος Ἀαρὼν τοῦ ἱερέως, καὶ οὗτος λεπρᾷ ἢ γονορρυής, τῶν ἁγίων οὐκ ἔδεται ἕως ἂν καθαρισθῇ· καὶ ὁ ἁπτόμενος πάσης ἀκαθαρσίας ψυχῆς, ἢ ἄνθρωπος ᾧ ἂν ἐξέλθῃ ἐξ αὐτοῦ κοίτη σπέρματος,`
 
@@ -5884,7 +5884,7 @@
 
 - **Analytical (OAV):** or a man who touches any swarming-thing by which he becomes-unclean, or a human by whom he becomes-unclean, with-respect-to any of his uncleanness—
 - **Literary (OLV):** or a man who touches any swarming creature by which he may become unclean, or a person from whom he may contract any kind of uncleanness—
-- **Dynamic (ODV):** or anyone who touches a swarming creature that makes him unclean, or touches any person who makes him unclean, whatever the uncleanness may be—
+- **Dynamic (ODV):** or touches any swarming creature or any person who makes him unclean, whatever that uncleanness is.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both tokens of אוֹ (#1, #10, H176 ‘or’) print erroneous gloss ‘desire.’ Continues the casuistic list from v. 4b (completed in v. 6), covering carcasses of unclean swarming creatures (שֶׁרֶץ H8318, cf. Lev 11:29–31; Swete LXX explicitly inserts ἀκαθάρτου ‘unclean’ before ἑρπετοῦ) and physical contact with any impure human (אָדָם H120) regardless of the source of that person’s defilement (לְכֹל טֻמְאָתוֹ, e.g., childbirth, skin disease, or bodily discharge). Notice Hebrew Qal yiqtol יִטְמָא־לוֹ (‘becomes unclean by it/him,’ with dative-instrumental preposition לְ), whereas Swete LXX converts the creature and person into active causative subjects (ὃ μιανεῖ αὐτόν ‘which will defile him’). TRIPLE DSS WITNESS: 4Q24 (4QLevᵇ), 1Q3 (1QpaleoLev-Num), and 4Q26a (4QLevᵉ) are all extant here.
 - *Septuagint (Swete LXX):* `ὅστις ἂν ἅψηται παντὸς ἑρπετοῦ ἀκαθάρτου ὃ μιανεῖ αὐτόν, ἢ ἐπ᾽ ἀνθρώπῳ ἐν ᾧ μιανεῖ αὐτὸν κατὰ πᾶσαν ἀκαθαρσίαν αὐτοῦ,`
 
@@ -5893,7 +5893,7 @@
 
 - **Analytical (OAV):** a living-being [person] who touches it [such a one] shall be unclean until the evening, and he shall not eat from the holy-things unless he has bathed his flesh in the water.
 - **Literary (OLV):** the person who touches any such thing shall be unclean until the evening and shall not eat of the holy things unless he has bathed his body in water.
-- **Dynamic (ODV):** anyone who touches any of these will be ceremonially unclean until evening and must not eat any of the sacred offerings unless he has bathed his body in water.
+- **Dynamic (ODV):** Whoever touches these is unclean until evening. He must not eat sacred offerings until he bathes his body in water.
 - *Exegetical Note:* Supplies the main apodosis to vv. 4b–5: masculine singular suffix בּוֹ (‘it / such a one’) gathers up the entire preceding series of defiling contacts (Swete LXX renders plural αὐτῶν ‘them’). Shifts naturally from feminine noun נֶפֶשׁ (‘person,’ with 3fs verbs תִּגַּע and וְטָמְאָה) to masculine singular priest subject (יֹאכַל ... רָחַץ בְּשָׂרוֹ). Compound conditional כִּי אִם (‘unless / except if’) followed by Qal qatal רָחַץ (H7364, ‘has bathed’) establishes full ritual immersion of the body (בְּשָׂרוֹ, locked בָּשָׂר H1320; Swete LXX τὸ σῶμα αὐτοῦ) as the prerequisite to sunset restoration (v. 7). TRIPLE DSS WITNESS: 4Q24 (4QLevᵇ), 1Q3 (1QpaleoLev-Num), and 4Q26a (4QLevᵉ) all reach the end of their shared overlap here.
 - *Septuagint (Swete LXX):* `ψυχὴ ἥτις ἂν ἅψηται αὐτῶν ἀκάθαρτος ἔσται ἕως ἑσπέρας· οὐκ ἔδεται ἀπὸ τῶν ἁγίων, ἐὰν μὴ λούσηται τὸ σῶμα αὐτοῦ ὕδατι`
 
@@ -5902,7 +5902,7 @@
 
 - **Analytical (OAV):** And when the sun has gone-down, then he shall be clean; and afterward he may eat from the holy-things, for his bread [food] [is] it.
 - **Literary (OLV):** When the sun has set, he shall be clean, and afterward he may eat of the holy things, because they are his food.
-- **Dynamic (ODV):** When the sun sets, he will be clean, and after that he may eat from the sacred offerings, because they are his food.
+- **Dynamic (ODV):** When the sun sets, he is clean and may eat the sacred offerings, for they are his food.
 - *Exegetical Note:* Dual temporal weqatal idiom וּבָא הַשֶּׁמֶשׁ וְטָהֵר (‘and the sun goes down [sets] and he shall be clean,’ בּוֹא H935 + טָהֵר H2891; Swete LXX καὶ δύῃ ὁ ἥλιος, καὶ καθαρὸς ἔσται) confirms that minor ritual impurity ends only after BOTH bathing (v. 6) and sunset (the close of the liturgical day). Concluding motive clause כִּי לַחְמוֹ הוּא (‘for it is his bread/food,’ לֶחֶם H3899) underscores the practical grace of the purity system: because Levitical priests received no tribal land inheritance (Num 18:20), their family sustenance depended directly on eating the sacred portions. (Zero extant Qumran fragments survive at 22:7; 4Q24 resumes at 22:8.)
 - *Septuagint (Swete LXX):* `καὶ δύῃ ὁ ἥλιος, καὶ καθαρὸς ἔσται· καὶ τότε φάγεται τῶν ἁγίων, ὅτι ἄρτος ἐστὶν αὐτοῦ.`
 
@@ -5920,7 +5920,7 @@
 
 - **Analytical (OAV):** And they shall keep my charge, and not bear sin upon [because of] it and die in [by] it when they profane it; I [am] YHWH who sets-them-apart [makes-them-holy].
 - **Literary (OLV):** They shall keep my charge, so that they do not incur sin on account of it and die for profaning it. I am Yahweh who sanctifies them.
-- **Dynamic (ODV):** The priests must keep my requirements so that they do not incur guilt and die for profaning the sacred offerings. I am Yahweh, who makes them holy.
+- **Dynamic (ODV):** The priests must keep my charge, or they will incur guilt and die for profaning it. I am Yahweh, who makes them holy.
 - *Exegetical Note:* OSHB OVERRIDE: Token 6 עָלָיו (עַל H5921, ‘because of it / on account of it’) prints erroneous gloss ‘forasmuch as.’ Closes the first pericope (vv. 1–9) with solemn cognate wording וְשָׁמְרוּ אֶת־מִשְׁמַרְתִּי (‘and they shall keep my charge/obligation,’ locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931; Swete LXX φυλάξονται τὰ φυλάγματά μου). The three 3ms suffixes (עָלָיו, בוֹ, יְחַלְּלֻהוּ—using locked חָלַל III H2490 ‘profane’) refer collectively to the sacred offering or Yahweh’s holy charge (Swete LXX renders plural αὐτά in the first and third clauses, and adds ὁ θεός inside the closing self-identification formula). Bearing sin (נָשָׂא חֵטְא, H5375 + H2399) carries mortal peril (וּמֵתוּ בוֹ, recalling Nadab and Abihu in Lev 10:1–2). Sixth of 21× H3068 tokens and fourth of 9× אֲנִי יְהוָה refrains (with Piel participle מְקַדְּשָׁם ‘who makes them holy,’ locked קָדַשׁ H6942). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ φυλάξονται τὰ φυλάγματά μου, ἵνα μὴ λάβωσιν δι᾽ αὐτὰ ἁμαρτίαν, καὶ ἀποθάνωσιν δι᾽ αὐτό· ἐὰν δὲ βεβηλώσουσιν αὐτά, ἐγὼ Κύριος ὁ θεὸς ὁ ἁγιάζων αὐτούς.`
 
@@ -5931,7 +5931,7 @@
 
 - **Analytical (OAV):** And no unauthorized-person [outsider] shall eat a holy-thing; a temporary-resident of a priest or a hired-worker shall not eat a holy-thing.
 - **Literary (OLV):** No layperson shall eat of a holy thing; neither a temporary resident of a priest nor a hired worker shall eat of a holy thing.
-- **Dynamic (ODV):** No one outside a priest’s household may eat any sacred offering—neither a temporary resident living with a priest nor a hired worker may eat it.
+- **Dynamic (ODV):** No outsider may eat a sacred offering. Neither a priest’s temporary resident nor a hired worker may eat it.
 - *Exegetical Note:* Shifts from priestly purity (vv. 1–9) to household boundaries governing who may eat the lesser sacred portions (‘holy things,’ קֹדֶשׁ H6944, as distinct from ‘most holy’ portions reserved strictly for male priests inside the sanctuary courtyard, Num 18:9–13). Crucial lexical nuance: זָר (H2114, ‘stranger / outsider / unauthorized person’) here denotes ANY non-priest—including lay Israelites outside the Aaronic line—not merely a foreigner (though Swete LXX renders ἀλλογενής ‘foreigner’). Both temporary household guests/boarders (תּוֹשָׁב H8453; Swete LXX πάροικος) and wage-earning day-laborers (שָׂכִיר H7916; Swete LXX μισθωτός) are excluded because they do not legally belong to the priest’s family unit. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Καὶ πᾶς ἀλλογενὴς οὐ φάγεται ἅγια· πάροικος ἱερέως ἢ μισθωτὸς οὐ φάγεται ἅγια.`
 
@@ -5940,7 +5940,7 @@
 
 - **Analytical (OAV):** But a priest, if he buys a living-being [person], a purchase of his silver, he may eat of it; and one-born in his house—they may eat of his bread [food].
 - **Literary (OLV):** But if a priest buys a person with his money, that person may eat of it; and those born in his household may eat of his food.
-- **Dynamic (ODV):** However, if a priest purchases a slave with his own money, that slave may eat it, and those born in his household may also share his food.
+- **Dynamic (ODV):** If a priest buys a slave with his money, that slave may eat it. Those born in his household may also eat his food.
 - *Exegetical Note:* OSHB OVERRIDE: Token 11 בֵּיתוֹ (בַּיִת H1004, ‘his house / household’) prints erroneous gloss ‘between.’ Contrasts directly with v. 10: permanent dependents incorporated into the priestly household—whether purchased with silver (cognate יִקְנֶה ... קִנְיַן כַּסְפּוֹ, קָנָה H7069 + קִנְיָן H7075 + כֶּסֶף H3701) or born within the estate (יְלִיד בֵּיתוֹ, יָלִיד H3211, matching the exact twin covenant-household categories of Gen 17:12–13 and Exod 12:44)—participate in the priest’s table and eat his sacred food (בּוֹ ‘of it’ and בְלַחְמוֹ ‘of his food’; Swete LXX renders both as ἐκ τῶν ἄρτων αὐτοῦ). Notice collective singular יְלִיד בֵּיתוֹ followed by resumptive plural pronoun הֵם and plural verb יֹאכְלוּ (‘they may eat’). DOUBLE DSS WITNESS: Both 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ, extant 22:11–17) attest vv. 11–17.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἱερεὺς κτήσηται ψυχὴν ἔνκτητον ἀργυρίου, οὗτος φάγεται ἐκ τῶν ἄρτων αὐτοῦ· καὶ οἰκογενεῖς αὐτοῦ, καὶ οὗτοι φάγονται τῶν ἄρτων αὐτοῦ.`
 
@@ -5958,7 +5958,7 @@
 
 - **Analytical (OAV):** But a daughter of a priest, if she becomes a widow or divorced, and offspring [seed] there is not to her, and she returns to [the] house of her father as in her youth, from [the] bread [food] of her father she may eat; yet no unauthorized-person [outsider] shall eat of it.
 - **Literary (OLV):** But if a priest’s daughter is widowed or divorced and has no offspring, and she returns to her father’s house as in her youth, she may eat of her father’s food; yet no layperson shall eat of it.
-- **Dynamic (ODV):** But if a priest’s daughter is widowed or divorced, has no children, and returns to live in her father’s household as in her youth, she may eat her father’s food again. Still, no outsider may eat any of it.
+- **Dynamic (ODV):** If a priest’s daughter is widowed or divorced, has no children, and returns to her father’s home as in her youth, she may eat his food. Still, no outsider may eat it.
 - *Exegetical Note:* OSHB OVERRIDE: Token 12 בֵּית (בַּיִת H1004, ‘house / household’) prints erroneous gloss ‘between.’ Provides a compassionate social safety net for a vulnerable priest’s daughter: if she becomes widowed (אַלְמָנָה H490) or divorced (Qal passive participle גְּרוּשָׁה, גָּרַשׁ H1644—conjunction וְ functions disjunctively as ‘or’; note Swete LXX omits ‘or’ and reads χήρα ἐκβεβλημένη ‘a divorced widow’!) and has no children (וְזֶרַע אֵין לָהּ, locked זֶרַע H2233) to tie her legally to her late or former husband’s household, returning to her father’s home restores her former right (כִּנְעוּרֶיהָ ‘as in her youth,’ H5271) to eat the priestly food—while reiterating the strict boundary against any layperson (כָל־זָר). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ).
 - *Septuagint (Swete LXX):* `καὶ θυγάτηρ ἱερέως ἐὰν γένηται χήρα ἐκβεβλημένη, σπέρμα δὲ μὴ ἦν αὐτῇ, ἐπαναστρέψει ἐπὶ τὸν οἶκον τὸν πατρικὸν κατὰ τὴν νεότητα αὐτῆς, ἀπὸ τῶν ἄρτων τοῦ πατρὸς αὐτῆς φάγεται. καὶ πᾶς ἀλλογενὴς οὐ φάγεται ἀπ᾽ αὐτῶν.`
 
@@ -5967,7 +5967,7 @@
 
 - **Analytical (OAV):** And a man, if he eats a holy-thing in inadvertence, then he shall add its fifth upon it, and he shall give to the priest the holy-thing.
 - **Literary (OLV):** And if anyone eats a holy thing unintentionally, he shall add one-fifth to its value and give the holy thing to the priest.
-- **Dynamic (ODV):** If anyone eats a sacred offering by mistake, he must repay the priest for the sacred offering and add one-fifth to its value.
+- **Dynamic (ODV):** If anyone eats a sacred offering by mistake, he must repay the priest with one-fifth added.
 - *Exegetical Note:* WLC opens a minor paragraph break (petuchah/setumah) for the concluding restitution and warning clauses (vv. 14–16). OSHB OVERRIDE: Token 8 עָלָיו (עַל H5921, ‘to it / upon it’) prints erroneous gloss ‘forasmuch as.’ Directly echoes the reparation-offering principle of Lev 5:15–16: inadvertent misappropriation (בִּשְׁגָגָה, שְׁגָגָה H7684; Swete LXX κατὰ ἄγνοιαν ‘in ignorance’) of sacred food requires full replacement of the consecrated item (אֶת־הַקֹּדֶשׁ) plus a twenty-percent surcharge (חֲמִשִׁיתוֹ ‘its fifth,’ H2549, matching Lev 5:16; 6:5 [MT 5:24]; 27:13–31). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ).
 - *Septuagint (Swete LXX):* `καὶ ἄνθρωπος ὃς ἂν φάγῃ ἅγια κατὰ ἄγνοιαν, καὶ προσθήσει τὸ ἐπίπεμπτον αὐτοῦ ἐπ᾽ αὐτὸ καὶ δώσει τῷ ἱερεῖ τὸ ἅγιον.`
 
@@ -5976,7 +5976,7 @@
 
 - **Analytical (OAV):** And they shall not profane [the] holy-things of [the] sons of Israel—that which they lift-up [contribute] to YHWH—
 - **Literary (OLV):** The priests shall not profane the holy things of the people of Israel, which they offer as a contribution to Yahweh,
-- **Dynamic (ODV):** The priests must not profane the sacred offerings that the Israelites present as a contribution to Yahweh,
+- **Dynamic (ODV):** The priests must not profane the sacred offerings the Israelites contribute to Yahweh,
 - *Exegetical Note:* Unites locked חָלַל III (H2490, Piel יְחַלְּלוּ ‘profane’; Swete LXX βεβηλώσουσιν) with Hiphil יָרִימוּ (רוּם H7311, ‘lift up / set apart as a contribution,’ verbal cognate of תְּרוּמָה in v. 12; Swete LXX ἀφαιροῦσιν). The 3mp subject of לֹא יְחַלְּלוּ refers to the priests, who bear stewardship responsibility for guarding the sanctity of the offerings contributed by the Israelites (בְּנֵי יִשְׂרָאֵל, subject of יָרִימוּ) against unauthorized consumption. Seventh of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ).
 - *Septuagint (Swete LXX):* `καὶ οὐ βεβηλώσουσιν τὰ ἅγια τῶν υἱῶν Ἰσραὴλ ἃ αὐτοὶ ἀφαιροῦσιν τῷ κυρίῳ,`
 
@@ -5985,7 +5985,7 @@
 
 - **Analytical (OAV):** and [so] cause them to bear iniquity of guilt in their eating their holy-things; for I [am] YHWH who sets-them-apart [makes-them-holy].’”
 - **Literary (OLV):** and so cause them to bear iniquity bringing guilt by eating their holy things; for I am Yahweh who sanctifies them.’”
-- **Dynamic (ODV):** causing them to incur guilt and punishment by eating their sacred offerings unlawfully; for I am Yahweh, who makes them holy.’”
+- **Dynamic (ODV):** causing them to bear guilt by eating them unlawfully. I am Yahweh, who makes them holy.’”
 - *Exegetical Note:* NOTABLE SYNTAX & SWETE LXX DIVERGENCE: Causative Hiphil weqatal וְהִשִּׂיאוּ (נָשָׂא H5375, ‘and so cause [them] to bear’) with direct object אוֹתָם (‘them’) admits two classic parses: (1) the priests, by careless laxity, would cause the lay Israelites to incur ‘iniquity of guilt’ (עֲוֺן אַשְׁמָה, H5771 + H819) when eating consecrated offerings unlawfully; OR (2) reflexive—the Israelites (or offending priests) would bring guilt upon themselves, the reading explicitly chosen by Swete LXX (ἐπάξουσιν ἐφ᾽ ἑαυτοὺς ἀνομίαν πλημμελίας ‘they shall bring upon themselves lawlessness of trespass’). Closes both the inner address to the priests (opened in v. 3) and Yahweh’s first speech block (opened in v. 2) with the solemn covenantal seal כִּי אֲנִי יְהוָה מְקַדְּשָׁם (eighth of 21× H3068 tokens and fifth of 9× אֲנִי יְהוָה refrains). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ).
 - *Septuagint (Swete LXX):* `καὶ ἐπάξουσιν ἐφ᾽ ἑαυτοὺς ἀνομίαν πλημμελίας ἐν τῷ ἐσθίειν αὐτοὺς τὰ ἃγια αὐτῶν· ὅτι ἐγὼ Κύριος ὁ ἁγιάζων αὐτούς.`
 
@@ -6005,7 +6005,7 @@
 
 - **Analytical (OAV):** “Speak to Aaron and to his sons and to all [the] sons of Israel, and you shall say to them, ‘Any man [man by man] from [the] house of Israel or from the sojourner [resident-alien] in Israel who brings-near his offering for any of their vows or for any of their freewill-offerings that they bring-near to YHWH for a burnt-offering—
 - **Literary (OLV):** “Speak to Aaron and to his sons and to all the people of Israel and say to them, ‘When any man of the house of Israel or of the resident aliens in Israel presents his offering, whether for any of their vows or for any of their freewill offerings that they present to Yahweh as a burnt offering,
-- **Dynamic (ODV):** “Speak to Aaron, his sons, and all the Israelites, and tell them, ‘When anyone from the house of Israel or any resident alien living in Israel presents an offering to Yahweh as a burnt offering—whether to fulfill a vow or as a freewill offering—
+- **Dynamic (ODV):** “Speak to Aaron, his sons, and all the Israelites: ‘When any Israelite or resident alien in Israel presents a burnt offering to Yahweh, for a vow or as a freewill offering,
 - *Exegetical Note:* OSHB OVERRIDE: Token 14 מִבֵּית (בַּיִת H1004, ‘from the house of’) prints erroneous gloss ‘between.’ Unlike v. 2 (addressed only to Aaron and his sons), this command encompasses ALL Israel AND resident aliens (locked גֵּר H1616; Swete LXX expands to ‘the sons of the proselytes who attach themselves to them in Israel’ and renders כָּל־בְּנֵי יִשְׂרָאֵל as πάσῃ συναγωγῇ Ἰσραήλ ‘all the congregation of Israel’). Covers both obligatory vows (נֶדֶר H5088) and spontaneous freewill offerings (נְדָבָה H5071) presented as locked burnt offerings (עֹלָה H5930; קָרְבָּן H7133). SWETE LXX VARIANT: Swete LXX renders לַיהוָה as τῷ θεῷ (‘to God’). Tenth of 21× H3068 tokens in ch. 22. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Λάλησον Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ καὶ πάσῃ συναγωγῇ Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Ἄνθρωπος ἂνθρωπος ἀπὸ τῶν υἱῶν Ἰσραὴλ ἢ τῶν υἱῶν τῶν προσηλύτων τῶν προσκειμένων πρὸς αὐτοὺς ἐν Ἰσραὴλ ὃς ἂν προσενέγκῃ τὰ δῶρα αὐτοῦ κατὰ πᾶσαν ὁμολογίαν αὐτῶν ἢ κατὰ πᾶσαν αἵρέσιν αὐτῶν, ὅσα ἂν προσενέγκωσιν τῷ θεῷ εἰς ὁλοκαύτωμα,`
 
@@ -6014,7 +6014,7 @@
 
 - **Analytical (OAV):** for your acceptance, an unblemished [complete] male from the cattle, from the sheep, or from the goats [it shall be].
 - **Literary (OLV):** to be accepted on your behalf, it shall be an unblemished male from the cattle, from the sheep, or from the goats.
-- **Dynamic (ODV):** to be accepted on your behalf, you must offer a male without defect from the cattle, the sheep, or the goats.
+- **Dynamic (ODV):** to be accepted, it must be a male without defect from the cattle, sheep, or goats.
 - *Exegetical Note:* Compact 6-token verbless apodosis to v. 18 establishing the baseline standard for burnt offerings (cf. Lev 1:3, 10): לִרְצֹנְכֶם (‘for your acceptance / to be accepted on your behalf,’ רָצוֹן H7522; Swete LXX δεκτὰ ὑμῖν), it must be locked תָּמִים (H8549, ‘unblemished / without defect’; Swete LXX ἄμωμα) and male (זָכָר H2145) across all three clean herd/flock species—cattle (בָּקָר H1241), sheep (using the metathesized variant כֶּשֶׂב H3775 for כֶּבֶשׂ, also in v. 27), or goats (עֵז H5795). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `δεκτὰ ὑμῖν ἄμωμα ἄρσενα ἐκ τῶν βουκολίων καὶ ἐκ τῶν προβάτων καὶ ἐκ τῶν αἰγῶν.`
 
@@ -6023,7 +6023,7 @@
 
 - **Analytical (OAV):** Anything in which [there is] a defect [blemish] you shall not bring-near, for not for acceptance shall it be for you.
 - **Literary (OLV):** You shall not present anything that has a defect, for it will not be acceptable on your behalf.
-- **Dynamic (ODV):** Do not present any animal that has a defect, because it will not be accepted on your behalf.
+- **Dynamic (ODV):** Do not present any animal with a defect. It will not be accepted for you.
 - *Exegetical Note:* States the categorical principle behind the defect catalogue that follows (vv. 22–24): any animal bearing locked מוּם (H3971, ‘defect / blemish’; Swete LXX μῶμον) fails to achieve לְרָצוֹן (‘acceptance / divine favor,’ H7522)—a standard later invoked by Malachi to rebuke contemptuous worship (Mal 1:8, 13–14) and echoed in New Testament Christology (1 Pet 1:19). Swete LXX shifts 2mp תַקְרִיבוּ to 3mp προσάξουσιν and adds Κυρίῳ (‘to the Lord’). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `πάντα ὅσα ἂν ἔχῃ μῶμον ἐν αὐτῷ οὐ προσάξουσιν Κυρίῳ, διότι οὐ δεκτὸν ἔσται ὑμῖν.`
 
@@ -6032,7 +6032,7 @@
 
 - **Analytical (OAV):** And a man, when he brings-near a sacrifice of peace-offerings to YHWH to fulfill [make-special] a vow or for a freewill-offering, from the herd [cattle] or from the flock, unblemished [complete] it shall be for acceptance; no defect [blemish] at all shall be in it.
 - **Literary (OLV):** And when anyone presents a sacrifice of peace offerings to Yahweh to fulfill a special vow or as a freewill offering, from the herd or from the flock, it must be unblemished to be accepted; there shall be no defect in it.
-- **Dynamic (ODV):** When anyone presents a fellowship offering to Yahweh from the herd or the flock, either to fulfill a special vow or as a freewill offering, it must be without defect in order to be accepted; it must have no blemish of any kind.
+- **Dynamic (ODV):** When anyone presents a fellowship offering to Yahweh from the herd or flock, for a special vow or freewill offering, it must be without defect to be accepted. It must have no blemish.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both tokens of אוֹ (#9, #12, H176 ‘or’) print erroneous gloss ‘desire.’ Extends the unblemished standard (locked תָּמִים H8549; מוּם H3971) from burnt offerings (v. 18) to locked זֶבַח־שְׁלָמִים (OAV ‘sacrifice of peace-offerings,’ OLV ‘sacrifice of peace offerings,’ ODV ‘fellowship offering,’ H2077 + H8002; Swete LXX θυσίαν σωτηρίου), where females as well as males were permitted (Lev 3:1, 6), hence זָכָר (‘male’) is omitted here. Technical Piel infinitive idiom לְפַלֵּא־נֶדֶר (פָּלָא H6381, literally ‘make extraordinary/distinct a vow’ = ‘fulfill a special vow,’ cf. Num 15:3, 8; Lev 27:2). SWETE LXX PLUS: Swete LXX adds ἢ ἐν ταῖς ἑορταῖς ὑμῶν (‘or at your festivals’) after κατὰ αἵρεσιν. Eleventh of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) begins its sole extant band in Lev 22 here (22:21–27), overlapping with 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἄνθρωπος ὃς ἂν προσενέγκῃ θυσίαν σωτηρίου τῷ κυρίῳ, διαστείλας εὐχὴν κατὰ αἵρεσιν ἢ ἐν ταῖς ἑορταῖς ὑμῶν, ἐκ τῶν βουκολίων ἢ ἐκ τῶν προβάτων, ἄμωμον ἔσται εἰσδεκτόν, πᾶς μῶμος οὐκ ἔσται ἐν αὐτῷ.`
 
@@ -6041,7 +6041,7 @@
 
 - **Analytical (OAV):** Blind, or broken, or mutilated, or having-a-running-sore, or itching-disease, or scabs—you shall not bring-near these to YHWH, and a food-offering [gift-offering] you shall not put from them upon the altar to YHWH.
 - **Literary (OLV):** Animals that are blind or injured or maimed or have a running sore or an itching disease or scabs—you shall not present these to Yahweh or make any of them a food offering on the altar to Yahweh.
-- **Dynamic (ODV):** You must not present to Yahweh any animal that is blind, injured, or maimed, or that has a running sore, an itching disease, or scabs, nor may you place any of them on the altar as a food offering to Yahweh.
+- **Dynamic (ODV):** Do not present to Yahweh any animal that is blind, injured, maimed, or has a running sore, itching disease, or scabs. Do not place any of them on the altar as a food offering to Yahweh.
 - *Exegetical Note:* SEVEN OSHB OVERRIDES & CHARTER LOCK: All five tokens of אוֹ (#2, #4, #6, #8, #10, H176 ‘or’) print ‘desire’; token 20 עַל (H5921, ‘upon / on’) prints ‘forasmuch as’; and token 16 אִשֶּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering’ (OAV ‘food-offering [gift-offering]’). Catalogues six disqualifying animal pathologies paralleling the priestly defect list of Lev 21:18–20: (1) עַוֶּרֶת (H5788, ‘blind / blindness’), (2) שָׁבוּר (H7665, ‘broken / fractured limb’), (3) חָרוּץ (H2782 Qal passive participle, ‘cut / maimed / mutilated’; Swete LXX specifies γλωσσότμητον ‘with a cut tongue’), (4) OT hapax יַבֶּלֶת (H2990, ‘running / discharging sore / ulcer’; Swete LXX μυρμηκιῶντα ‘covered with warts’), (5) גָּרָב (H1618, ‘itching disease / mange,’ cf. 21:20), and (6) יַלֶּפֶת (H3217, ‘scabs / scaly skin eruption,’ cf. 21:20; Swete LXX λιχῆνας). Double H3068 verse (twelfth and thirteenth of 21×). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `τυφλὸν ἢ συντετριμμένον ἢ γλωσσότμητον ἢ μυρμηκιῶντα ἢ ψωραγριῶντα ἢ λιχῆνας ἔχοντα, οὐ προσάξουσιν ταῦτα τῷ κυρίῳ, καὶ εἰς κάρπωσιν οὐ δώσετε ἀπ᾽ αὐτῶν ἐπὶ τὸ θυσιαστήριον τῷ κυρίῳ.`
 
@@ -6050,7 +6050,7 @@
 
 - **Analytical (OAV):** As for a bull [ox] or a sheep [or goat] with-a-limb-too-long or stunted, as a freewill-offering you [sg.] may make [offer] it, but for a vow it shall not be accepted.
 - **Literary (OLV):** You may present as a freewill offering an ox or a sheep that has a limb too long or too short, but for a vow it shall not be accepted.
-- **Dynamic (ODV):** You may present as a freewill offering a bull or a sheep with a limb that is too long or stunted, but it will not be accepted for a vow.
+- **Dynamic (ODV):** You may offer a bull or sheep with a limb too long or stunted as a freewill offering. It will not be accepted for a vow.
 - *Exegetical Note:* Permits a single narrow concession for minor congenital disproportion (non-pathological asymmetry): Qal passive participles שָׂרוּעַ (שָׂרַע H8311, ‘over-extended / limb too long,’ also in 21:18) and OT hapax קָלוּט (קָלַט H7038, ‘drawn in / stunted / limb too short’—Swete LXX translates the pair ὠτότμητον ἢ κολοβόκερκον ‘ear-clipped or dock-tailed’!). Such an animal may serve as a spontaneous freewill offering (נְדָבָה H5071; note Swete LXX paraphrases σφάγια ποιήσεις αὐτὰ σεαυτῷ ‘you shall slaughter them for yourself’ as domestic meat!), yet for a solemn binding vow (נֵדֶר H5088) it לֹא יֵרָצֶה (Niphal yiqtol of רָצָה I H7521, ‘shall not be accepted favorably,’ contrasting with homograph רָצָה II ‘pay off / make amends’ in Lev 26:34, 41, 43). Note שֶׂה (H7716) covers a single head of the flock (either sheep or goat). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ μόσχον ἢ πρόβατον ὠτότμητον ἢ κολοβόκερκον σφάγια ποιήσεις αὐτὰ σεαυτῷ, εἰς δὲ εὐχήν σου οὐ προσδεχθήσεται.`
 
@@ -6059,7 +6059,7 @@
 
 - **Analytical (OAV):** And what-is-bruised, or crushed, or torn, or cut you shall not bring-near to YHWH, and in your land you shall not do [this].
 - **Literary (OLV):** Any animal whose testicles are bruised or crushed or torn or cut you shall not present to Yahweh; you shall not do such things in your land.
-- **Dynamic (ODV):** You must not present to Yahweh any animal whose testicles are bruised, crushed, torn, or cut; you must not practice this in your land.
+- **Dynamic (ODV):** Do not present to Yahweh any animal whose testicles are bruised, crushed, torn, or cut. Do not practice this in your land.
 - *Exegetical Note:* Lists four Qal passive participles describing ancient methods of castration or genital injury: מָעוּךְ (מָעַךְ H4600, ‘pressed / bruised’), כָּתוּת (כָּתַת H3807, ‘beaten / crushed’), נָתוּק (נָתַק H5423, ‘pulled away / torn’), and כָּרוּת (כָּרַת H3772, ‘cut off’; Swete LXX θλαδίαν καὶ ἐκτεθλιμμένον καὶ ἐκτομίαν καὶ ἀπεσπασμένον), echoing the priestly bodily-wholeness rule in Lev 21:20 (and Deut 23:1 [MT 23:2]). Concluding clause וּבְאַרְצְכֶם לֹא תַעֲשׂוּ (‘and in your land you shall not do [this]’) was understood in classical Jewish halakhah as a broad prohibition against castrating livestock anywhere in the land of Israel (though some interpreters read ‘do’ in its sacrificial sense ‘offer,’ cf. v. 23). Fourteenth of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `θλαδίαν καὶ ἐκτεθλιμμένον καὶ ἐκτομίαν καὶ ἀπεσπασμένον, οὐ προσάξεις αὐτὰ τῷ κυρίῳ, καὶ ἐπὶ τῆς γῆς ὑμῶν οὐ ποιήσετε.`
 
@@ -6068,7 +6068,7 @@
 
 - **Analytical (OAV):** And from [the] hand of a son of foreignness [a foreigner] you shall not bring-near [the] bread [food] of your God from any of these, for their disfigurement [is] in them, a defect [blemish] [is] in them; they shall not be accepted for you.’”
 - **Literary (OLV):** Nor shall you present as the food of your God any such animals from the hand of a foreigner, since their mutilation is in them and there is a defect in them; they shall not be accepted on your behalf.’”
-- **Dynamic (ODV):** Nor may you accept any such animals from a foreigner to present as the food of your God, because their deformity and defect are in them; they will not be accepted on your behalf.’”
+- **Dynamic (ODV):** Do not accept such animals from a foreigner as the food of your God. Their deformity and defect bar them from acceptance on your behalf.’”
 - *Exegetical Note:* OSHB OVERRIDE: Token 8 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 2× H430 tokens in ch. 22) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Remarkably presupposes that foreigners (בֶּן־נֵכָר, literally ‘son of foreignness,’ H1121 + H5236; Swete LXX ἀλλογενοῦς) WERE permitted to bring unblemished offerings to Yahweh’s sanctuary (cf. 1 Kgs 8:41–43)—only defective animals from their hand are barred, lest Israel lower the standard of ‘the food of your God’ (לֶחֶם אֱלֹהֵיכֶם, echoing 21:6, 8, 17, 21–22; Swete LXX softens ‘food/bread’ to τὰ δῶρα ‘the gifts’). Features rare noun מָשְׁחָת (H4893, Torah hapax; 2× in OT: here and Isa 52:14 [construct מִשְׁחַת], from שָׁחַת ‘mar / ruin / corrupt,’ meaning ‘mutilation / disfigurement / corruption’; Swete LXX φθαρτά) paired with locked מוּם (‘defect’) and Niphal רָצָה I (לֹא יֵרָצוּ ‘shall not be accepted’). Closes both the inner address and Yahweh’s second speech block (opened in v. 18). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἐκ χειρὸς ἀλλογενοῦς οὐ προσοίσετε τὰ δῶρα τοῦ θεοῦ ὑμῶν ἀπὸ πάντων τούτων, ὅτι φθαρτά ἐστιν ἐν αὐτοῖς, μῶμος ἐν αὐτοῖς· οὐ δεχθήσεται ὑμῖν.`
 
@@ -6088,7 +6088,7 @@
 
 - **Analytical (OAV):** “When an ox [bull] or a sheep or a goat is born, then it shall be seven days under [with] its mother; and from the eighth day and onward it shall be accepted for an offering of a food-offering to YHWH.
 - **Literary (OLV):** “When an ox or a sheep or a goat is born, it shall remain seven days with its mother, and from the eighth day onward it shall be acceptable as a food offering to Yahweh.
-- **Dynamic (ODV):** “When a calf, a lamb, or a kid is born, it must remain with its mother for seven days; from the eighth day onward, it will be accepted as a food offering to Yahweh.
+- **Dynamic (ODV):** “When a calf, lamb, or kid is born, leave it with its mother seven days. From the eighth day on, it is accepted as a food offering to Yahweh.
 - *Exegetical Note:* THREE OSHB OVERRIDES & CHARTER LOCK: Both tokens of אוֹ (#2, #4, H176 ‘or’) print ‘desire’; token 18 אִשֶּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering’ (paired here in construct קָרְבַּן אִשֶּׁה ‘an offering of a food offering,’ Swete LXX εἰς δῶρα, κάρπωμα Κυρίῳ). Opens Yahweh’s final direct speech of the chapter (vv. 27–33). Directly parallels Exod 22:30 (MT 22:29) and mirrors the eighth-day circumcision of human infants (Lev 12:3): seven full days ‘under its mother’ (תַּחַת אִמּוֹ, vivid pastoral idiom for nursing beneath the dam) honors both maternal instinct and the infant animal’s viability before it may be accepted (Niphal יֵרָצֶה, רָצָה I H7521) at the altar. Sixteenth of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ, reaching its final extant verse in ch. 22 here) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Μόσχον ἢ πρόβατον ἢ αἶγα, ὡς ἂν τεχθῇ, καὶ ἔσται ἑπτὰ ἡμέρας ὑπὸ τὴν μητέρα· τῇ δὲ ἡμέρᾳ τῇ ὀγδόῃ καὶ ἐπέκεινα δεχθήσεται εἰς δῶρα, κάρπωμα Κυρίῳ.`
 
@@ -6097,7 +6097,7 @@
 
 - **Analytical (OAV):** And an ox [cow] or a sheep [or goat], it and its young you shall not slaughter on one [the same] day.
 - **Literary (OLV):** And whether an ox or a sheep, you shall not slaughter both it and its young on the same day.
-- **Dynamic (ODV):** You must not slaughter a cow or a sheep or a goat and its young on the same day.
+- **Dynamic (ODV):** Do not slaughter a cow, sheep, or goat and its young on the same day.
 - *Exegetical Note:* OSHB OVERRIDE: Token 2 אוֹ (H176, ‘or’) prints erroneous gloss ‘desire.’ Stands alongside Exod 23:19 (not boiling a young goat in its mother’s milk) and Deut 22:6–7 (not taking a mother bird with her fledglings) as one of the Torah’s signature statutes of creaturely compassion, forbidding the simultaneous slaughter of parent and offspring (אֹתוֹ וְאֶת־בְּנוֹ) on a single day. Grammatically masculine Hebrew nouns שׁוֹר (‘ox/cow,’ H7794) and שֶׂה (‘sheep/goat,’ H7716) with 3ms suffixes function epicenely (applying especially to the mother, which Swete LXX makes explicit by shifting to feminine singular: αὐτὴν καὶ τὰ παιδία αὐτῆς ‘her and her young’). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ μόσχον ἢ πρόβατον, αὐτὴν καὶ τὰ παιδία αὐτῆς, οὐ σφάξεις ἐν ἡμέρᾳ μιᾷ.`
 
@@ -6106,7 +6106,7 @@
 
 - **Analytical (OAV):** And when you sacrifice a sacrifice of thanksgiving to YHWH, for your acceptance you shall sacrifice [it].
 - **Literary (OLV):** And when you sacrifice a thanksgiving sacrifice to Yahweh, you shall sacrifice it so that you may be accepted.
-- **Dynamic (ODV):** When you offer a thanksgiving sacrifice to Yahweh, you must offer it in a way that will be accepted on your behalf.
+- **Dynamic (ODV):** When you offer a thanksgiving sacrifice to Yahweh, offer it so it will be accepted for you.
 - *Exegetical Note:* Reaffirms the timing regulation for the thanksgiving peace offering (זֶבַח־תּוֹדָה, H2077 + H8426, consistent with Lev 7:12–15), using the exact acceptance idiom לִרְצֹנְכֶם (‘for your acceptance,’ H7522) established in 19:5 and 22:19. Notice Swete LXX renders תּוֹדָה expressively as εὐχὴν χαρμοσύνης (‘a vow of gladness’) and shifts the opening verb to 2ms θύσῃς before returning to 2mp θύσετε. Seventeenth of 21× H3068 tokens in ch. 22. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ θύσῃς θυσίαν εὐχὴν χαρμοσύνης Κυρίῳ, εἰσδεκτὸν ὑμῖν θύσετε αὐτό·`
 
@@ -6115,7 +6115,7 @@
 
 - **Analytical (OAV):** On that day it shall be eaten; you shall not leave [any] of it until morning; I [am] YHWH.
 - **Literary (OLV):** It shall be eaten on that same day; you shall leave none of it until morning. I am Yahweh.
-- **Dynamic (ODV):** It must be eaten on that same day; you must leave none of it until morning. I am Yahweh.
+- **Dynamic (ODV):** Eat it that same day. Leave none until morning. I am Yahweh.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token 6 מִמֶּנּוּ (H4480 מִן + 3ms suffix ‘of it / from it,’ referring to the thanksgiving sacrifice) is erroneously tagged ‘Prep + Suff-Pron-1cp’ (‘from us’) in OSHB—the second of three such mis-tags in Lev 16–27 (alongside 22:4#23 and 27:9#11)—and MUST be rendered 3ms ‘of it’ (explicitly confirmed by Swete LXX ἀπὸ τῶν κρεῶν ‘from the meats’!). Whereas vow and freewill peace offerings could be eaten across two days (7:16; 19:6), the thanksgiving sacrifice had to be consumed on the very same day (cf. 7:15), naturally encouraging generous hospitality and communal feasting with neighbors, Levites, and the poor. Eighteenth of 21× H3068 tokens and sixth of 9× אֲנִי יְהוָה refrains. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `αὐτῇ τῇ ἡμέρᾳ ἐκείνῃ βρωθήσεται, οὐκ ἀπολείψετε ἀπὸ τῶν κρεῶν εἰς τὸ πρωί· ἐγώ εἰμι Κύριος.`
 
@@ -6124,7 +6124,7 @@
 
 - **Analytical (OAV):** So you shall keep my commandments and do them; I [am] YHWH.
 - **Literary (OLV):** So you shall keep my commandments and do them. I am Yahweh.
-- **Dynamic (ODV):** Therefore you must keep my commands and put them into practice. I am Yahweh.
+- **Dynamic (ODV):** Keep my commands and obey them. I am Yahweh.
 - *Exegetical Note:* Compact 6-token covenantal summation bridging the specific priestly and sacrificial regulations of chs. 21–22 to the supreme theological principle of vv. 32–33: locked שָׁמַר (H8104, ‘keep / guard’) + מִצְוֺתַי (‘my commandments,’ H4687) + active obedience וַעֲשִׂיתֶם אֹתָם (‘and do them,’ echoing 19:37; 20:8). SWETE LXX MINUS: Codex Vaticanus (Swete LXX base) omits the closing refrain אֲנִי יְהוָה here. Nineteenth of 21× H3068 tokens and seventh of 9× אֲנִי יְהוָה refrains in ch. 22. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Καὶ φυλάξετε τὰς ἐντολάς μου καὶ ποιήσετε αὐτάς.`
 
@@ -6133,7 +6133,7 @@
 
 - **Analytical (OAV):** And you shall not profane [the] name of my holiness, and I will be sanctified [treated-as-holy] in [the] midst of [the] sons of Israel; I [am] YHWH who sets-you-apart [makes-you-holy],
 - **Literary (OLV):** You shall not profane my holy name, that I may be treated as holy among the people of Israel. I am Yahweh who sanctifies you,
-- **Dynamic (ODV):** You must not profane my holy name, for I must be acknowledged as holy among the Israelites. I am Yahweh, who makes you holy,
+- **Dynamic (ODV):** Do not profane my holy name. I must be acknowledged as holy among the Israelites. I am Yahweh, who makes you holy,
 - *Exegetical Note:* THEOLOGICAL SUMMIT OF LEVITICUS 22 — PROFANATION vs. SANCTIFICATION OF THE NAME: Sets the negative command וְלֹא תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי (locked חָלַל III H2490, ‘profane / desecrate’; Swete LXX οὐ βεβηλώσετε τὸ ὄνομα τοῦ ἁγίου, dropping the 1cs suffix!) in direct antithesis to Niphal weqatal וְנִקְדַּשְׁתִּי (locked קָדַשׁ H6942, ‘I will be sanctified / treated as holy / show myself holy’; Swete LXX ἁγιασθήσομαι). Became the foundational biblical text for the twin Jewish ethical pillars of Hillul HaShem (‘profaning the Name’) and Qiddush HaShem (‘sanctifying the Name’), echoed in Ezek 36:23 and in the opening petition of the Lord’s Prayer (Matt 6:9; Luke 11:2, ἁγιασθήτω τὸ ὄνομά σου). Twentieth of 21× H3068 tokens and eighth of 9× אֲנִי יְהוָה refrains (with Piel participle מְקַדִּשְׁכֶם ‘who makes you holy’). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ οὐ βεβηλώσετε τὸ ὄνομα τοῦ ἁγίου, καὶ ἁγιασθήσομαι ἐν μέσῳ τῶν υἱῶν Ἰσραήλ· ἐγὼ Κύριος ὁ ἁγιάζων ὑμᾶς,`
 
@@ -6164,7 +6164,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, and you shall say to them, ‘[The] appointed-times [festivals] of YHWH, which you shall proclaim [as] sacred-convocations—these [are] my appointed-times:
 - **Literary (OLV):** “Speak to the people of Israel and say to them, ‘These are the appointed festivals of Yahweh that you shall proclaim as holy convocations; these are my appointed festivals:
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘These are the appointed festivals of Yahweh that you are to proclaim as sacred assemblies—my appointed festivals:
+- **Dynamic (ODV):** “Tell the Israelites, ‘These are Yahweh’s appointed festivals that you must proclaim as sacred assemblies. They are my appointed festivals:
 - *Exegetical Note:* Programmatic heading introducing the two master liturgical terms governing all of Lev 23 and Num 28–29: (1) locked מוֹעֵד (H4150, plural construct מוֹעֲדֵי יְהוָה ‘appointed times/festivals of Yahweh,’ echoed from Gen 1:14, where celestial luminaries were created specifically לְמוֹעֲדִים ‘for appointed times’!; Swete LXX αἱ ἑορταὶ Κυρίου); and (2) locked מִקְרָא־קֹדֶשׁ (H4744 + H6944, occurring 11× across Lev 23—OAV ‘sacred-convocation,’ OLV ‘holy convocation,’ ODV ‘sacred assembly’; Swete LXX κλητὰς ἁγίας, paired here in cognate wordplay with verb תִּקְרְאוּ from קָרָא H7121 ‘proclaim / summon’). Emphatic possessive closure אֵלֶּה הֵם מוֹעֲדָי (‘these are MY appointed festivals’) stresses that sacred time belongs to Yahweh’s sovereign covenant calendar rather than human invention. Second of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Αἱ ἑορταὶ Κυρίου ἃς καλέσετε αὐτὰς κλητὰς ἁγίας, αὗταί εἰσιν ἑορταί μου.`
 
@@ -6173,7 +6173,7 @@
 
 - **Analytical (OAV):** Six days work shall be done, but on the seventh day [is] a Sabbath of solemn-rest, a sacred-convocation; no work at all shall you do; a Sabbath it [is] to YHWH in all your dwelling-places.
 - **Literary (OLV):** For six days work may be done, but the seventh day is a Sabbath of solemn rest, a holy convocation. You shall do no work at all; it is a Sabbath to Yahweh in all your dwelling places.
-- **Dynamic (ODV):** Work may be done for six days, but the seventh day is a Sabbath of complete rest, a day of sacred assembly. You must do no work at all; wherever you live, it is a Sabbath to Yahweh.
+- **Dynamic (ODV):** Work may be done six days, but the seventh day is a Sabbath of complete rest and a sacred assembly. Do no work at all. Wherever you live, it is a Sabbath to Yahweh.
 - *Exegetical Note:* PENTATEUCHAL QERE PERPETUUM: Token 16 הִוא (written הוא, pointed הִוא, 3fs agreeing with feminine שַׁבָּת). Places the weekly Sabbath at the very summit of the calendar before the annual cycle begins in v. 4. TWO-TIER WORK PROHIBITION LOCK (IDENTICAL IN LEV 23 AND NUM 28–29): Uses the stricter Tier 1 formula כָּל־מְלָאכָה לֹא תַעֲשׂוּ (‘you shall do no work at all,’ H4399—total cessation including meal preparation, reserved strictly for the weekly Sabbath here and the Day of Atonement in 16:29; 23:28, 30, 31; Num 29:7), standing in deliberate legal contrast to the Tier 2 festival ban כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (‘no laborious/ordinary work,’ first appearing in v. 7). Features locked superlative שַׁבַּת שַׁבָּתוֹן (H7676 + H7677, OAV ‘Sabbath of solemn-rest,’ OLV ‘Sabbath of solemn rest,’ ODV ‘Sabbath of complete rest,’ identical to 16:31 and 23:32), uniquely expanding the weekly Sabbath into a מִקְרָא־קֹדֶשׁ (‘holy convocation’) observed nationwide בְּכֹל מוֹשְׁבֹתֵיכֶם (‘in all your dwelling places,’ H4186). Note Swete LXX shifts the opening Niphal תֵּעָשֶׂה to active 2ms ποιήσεις and adds τῷ κυρίῳ after κλητὴ ἁγία. Third of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Ἓξ ἡμέρας ποιήσεις ἔργα, καὶ τῇ ἡμέρᾳ τῇ ἑβδόμῃ σάββατα ἀνάπαυσις κλητὴ ἁγία τῷ κυρίῳ· πᾶν ἔργον οὐ ποιήσεις, σάββατά ἐστιν τῷ κυρίῳ ὑμῶν ἐν πάσῃ κατοικίᾳ ὑμῶν.`
 
@@ -6202,7 +6202,7 @@
 
 - **Analytical (OAV):** And on [the] fifteenth day of this month [is] [the] pilgrim-festival [feast] of the unleavened-bread to YHWH; seven days unleavened-bread you shall eat.
 - **Literary (OLV):** And on the fifteenth day of the same month is the Festival of Unleavened Bread to Yahweh; for seven days you shall eat unleavened bread.
-- **Dynamic (ODV):** On the fifteenth day of that month is Yahweh’s Festival of Unleavened Bread; for seven days you must eat bread made without yeast.
+- **Dynamic (ODV):** On the fifteenth day of that month is Yahweh’s Festival of Unleavened Bread. Eat bread without yeast for seven days.
 - *Exegetical Note:* Pairs locked חַג (H2282, OAV ‘pilgrim-festival [feast],’ OLV/ODV ‘Festival’—specifically denoting the three joyous pilgrimage feasts, contrasting with solemn non-pilgrimage מוֹעֲדִים like Day of Atonement) with locked מַצָּה (H4682, ‘unleavened bread,’ Swete LXX ἑορτὴ τῶν ἀζύμων), running seven days from Nisan 15 through Nisan 21 (matching Exod 12:15–20; 23:15; Num 28:17). Sixth of 36× H3068 tokens in ch. 23. DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num).
 - *Septuagint (Swete LXX):* `καὶ ἐν τῇ πεντεκαιδεκάτῃ ἡμέρᾳ τοῦ μηνὸς τούτου ἑορτὴ τῶν ἀζύμων τῷ κυρίῳ· ἑπτὰ ἡμέρας ἄζυμα ἔδεσθε.`
 
@@ -6211,7 +6211,7 @@
 
 - **Analytical (OAV):** On the first day a sacred-convocation shall be for you; any work of laborious-service you shall not do.
 - **Literary (OLV):** On the first day you shall have a holy convocation; you shall do no laborious work.
-- **Dynamic (ODV):** On the first day you are to hold a sacred assembly, and you must do no ordinary work.
+- **Dynamic (ODV):** Hold a sacred assembly on the first day, and do no ordinary work.
 - *Exegetical Note:* TWO-TIER WORK PROHIBITION LOCK — TIER 2 (FIRST OCCURRENCE): Introduces the standard festival work ban כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (construct מְלָאכָה H4399 + עֲבֹדָה H5656, literally ‘any work of laborious service’; Swete LXX πᾶν ἔργον λατρευτὸν οὐ ποιήσετε; locked identically across Lev 23:7, 8, 21, 25, 35, 36 and Num 28:18, 25, 26; 29:1, 12, 35 as OAV ‘any work of laborious-service,’ OLV ‘no laborious work,’ ODV ‘no ordinary work’). Whereas the weekly Sabbath (v. 3) and Day of Atonement (vv. 28–31) prohibit ALL work (כָּל־מְלָאכָה), festival holy convocations ban regular occupational and agricultural labor while permitting festival food preparation (explicitly stated in Exod 12:16). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num).
 - *Septuagint (Swete LXX):* `καὶ ἡ ἡμέρα ἡ πρώτη κλητὴ ἁγία ἔσται ὑμῖν, πᾶν ἔργον λατρευτὸν οὐ ποιήσετε·`
 
@@ -6220,7 +6220,7 @@
 
 - **Analytical (OAV):** And you shall bring-near a food-offering [gift-offering] to YHWH seven days; on the seventh day [is] a sacred-convocation; any work of laborious-service you shall not do.’”
 - **Literary (OLV):** But you shall present a food offering to Yahweh for seven days. On the seventh day is a holy convocation; you shall do no laborious work.’”
-- **Dynamic (ODV):** For seven days you must present a food offering to Yahweh, and on the seventh day hold a sacred assembly; you must do no ordinary work.’”
+- **Dynamic (ODV):** Present a food offering to Yahweh for seven days. Hold a sacred assembly on the seventh day, and do no ordinary work.’”
 - *Exegetical Note:* OSHB OVERRIDE & CHARTER LOCK: Token 2 אִשֶּׁה (H801, glossed ‘an offering made by fire’; Swete LXX ὁλοκαυτώματα ‘burnt offerings’) follows the CHARTER LOCK ‘food offering’ (OAV ‘food-offering [gift-offering]’; occurs 10× across Lev 23). Whereas Lev 23 summarizes the daily festival sacrifices simply as ‘a food offering to Yahweh for seven days,’ Num 28:19–24 supplies the exact daily sacrificial quota (two young bulls, one ram, seven yearling lambs as burnt offerings, plus one male goat as a sin/purification offering). Closes both the inner address and Yahweh’s first speech block (opened in v. 2). Seventh of 36× H3068 tokens in ch. 23. DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num, reaching its final extant verse in Lev 23 here).
 - *Septuagint (Swete LXX):* `καὶ προσάξετε ὁλοκαυτώματα τῷ κυρίῳ ἑπτὰ ἡμέρας, καὶ ἡ ἑβδόμη ἡμέρα κλητὴ ἁγία ἔσται ὑμῖν· πᾶν ἔργον λατρευτὸν οὐ ποιήσετε.`
 
@@ -6240,7 +6240,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, and you shall say to them, ‘When you come into the land which I [am] giving to you and you reap its harvest, then you shall bring [the] sheaf of [the] firstfruits [first-part] of your harvest to the priest.
 - **Literary (OLV):** “Speak to the people of Israel and say to them, ‘When you come into the land that I give you and reap its harvest, you shall bring the sheaf of the firstfruits of your harvest to the priest,
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘When you enter the land I am giving you and reap its harvest, you must bring to the priest a sheaf of the first grain you harvest.
+- **Dynamic (ODV):** “Tell the Israelites, ‘When you enter the land I am giving you and reap its harvest, bring the priest a sheaf of your first grain.
 - *Exegetical Note:* OSHB OVERRIDE: Token 15 וּקְצַרְתֶּם (Qal weqatal of קָצַר H7114b, ‘and you reap’) prints erroneous homograph gloss ‘be short; shorten’ (H7114a). Opens the agrarian harvest rituals (vv. 10–22, absent as a separate rite from Num 28–29) that take effect upon entering Canaan (‘the land which I am giving to you,’ echoing Lev 14:34; 19:23). Crucial lexical note: עֹמֶר (H6016; Swete LXX δράγμα) here denotes a cut ‘sheaf / bundle’ of new spring barley (cf. Deut 24:19; Ruth 2:7), NOT the dry volume measure ‘omer’ of Exod 16:16. Locked רֵאשִׁית (H7225, ‘first-part / firstfruits,’ Swete LXX ἀπαρχήν) marks the consecration of the entire harvest to Yahweh through its first cut stalks (typologically echoed by Paul in 1 Cor 15:20, 23). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Εἰπὸν τοῖς υἱοῖς Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Ὅταν εἰσέλθητε εἰς τὴν γῆν ἣν ἐγὼ δίδωμι ὑμῖν καὶ θερίζητε τὸν θερισμὸν αὐτῆς, καὶ οἴσετε δράγμα ἀπαρχὴν τοῦ θερισμοῦ ὑμῶν πρὸς τὸν ἱερέα·`
 
@@ -6249,7 +6249,7 @@
 
 - **Analytical (OAV):** And he shall wave the sheaf before [the face of] YHWH for your acceptance; on [the] morrow [day] after the Sabbath the priest shall wave it.
 - **Literary (OLV):** and he shall wave the sheaf before Yahweh so that you may be accepted; on the day after the Sabbath the priest shall wave it.
-- **Dynamic (ODV):** He will elevate the sheaf before Yahweh so that it will be accepted on your behalf; the priest is to present it on the day after the Sabbath.
+- **Dynamic (ODV):** He will elevate the sheaf before Yahweh for your acceptance. The priest is to present it the day after the Sabbath.
 - *Exegetical Note:* FAMOUS CALENDRICAL CRUX & SWETE LXX SPLIT (23:11 vs. 23:15): Hebrew מִמָּחֳרַת הַשַּׁבָּת (‘on the day after the Sabbath,’ מׇחֳרָת H4283 + locked שַׁבָּת H7676) sparked one of the most celebrated calendrical debates of Second Temple Judaism: (1) The Pharisaic and Rabbinic tradition understood הַשַּׁבָּת here as the first festival rest day of Unleavened Bread (Nisan 15, v. 7), fixing the sheaf offering permanently on Nisan 16—the exact interpretation explicitly written into Swete LXX here at 23:11: τῇ ἐπαύριον τῆς πρώτης (‘on the day after the first [day]’)! (2) By contrast, the Sadducees, Boethusians, Samaritans, Karaites, and Qumran community understood הַשַּׁבָּת literally as the weekly Saturday Sabbath falling during (or, at Qumran, after) Unleavened Bread week, fixing both the Firstfruits Sheaf and Pentecost (v. 16) permanently on Sunday—a literal phrasing that Swete LXX itself reverts to just four verses later at 23:15 (ἀπὸ τῆς ἐπαύριον τῶν σαββάτων ‘from the day after the Sabbath’!). All three tiers faithfully preserve literal ‘the day after the Sabbath’ (OAV ‘morrow [day] after the Sabbath’). Hiphil נוּף (H5130, ‘wave / elevate,’ cognate of locked תְּנוּפָה H8573) presents the sheaf לִרְצֹנְכֶם (‘for your acceptance’). Ninth of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἀνοίσει τὸ δράγμα ἔναντι Κυρίου δεκτὸν ὑμῖν, τῇ ἐπαύριον τῆς πρώτης ἀνοίσει αὐτὸ ὁ ἱερεύς.`
 
@@ -6258,7 +6258,7 @@
 
 - **Analytical (OAV):** And on [the] day of your waving the sheaf, you shall make [offer] an unblemished [complete] male-lamb, a son of his [first] year, for a burnt-offering to YHWH.
 - **Literary (OLV):** And on the day when you wave the sheaf, you shall offer an unblemished male lamb a year old as a burnt offering to Yahweh.
-- **Dynamic (ODV):** On the day you present the sheaf, you must offer a year-old male lamb without defect as a burnt offering to Yahweh,
+- **Dynamic (ODV):** That day, offer a year-old male lamb without defect as a burnt offering to Yahweh.
 - *Exegetical Note:* Accompanies the barley-sheaf presentation with a yearling male lamb (כֶּבֶשׂ תָּמִים בֶּן־שְׁנָתוֹ, locked תָּמִים H8549 ‘unblemished / without defect’; Swete LXX πρόβατον ἄμωμον ἐνιαύσιον) as a locked burnt offering (עֹלָה H5930). Notice 2mp suffix on Hiphil infinitive הֲנִיפְכֶם (‘your waving’): though the priest performs the physical rite (v. 11), he acts as the congregation’s covenant representative. Tenth of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ποιήσετε ἐν τῇ ἡμέρᾳ ἐν ᾗ ἂν φέρητε τὸ δράγμα πρόβατον ἄμωμον ἐνιαύσιον εἰς ὁλοκαύτωμα τῷ κυρίῳ,`
 
@@ -6267,7 +6267,7 @@
 
 - **Analytical (OAV):** And its grain-offering [shall be] two-tenths [of an ephah] of fine-flour mixed with the oil—a food-offering to YHWH, a soothing aroma—and its drink-offering [shall be] wine, a fourth of the hin.
 - **Literary (OLV):** And the grain offering with it shall be two-tenths of an ephah of fine flour mixed with oil, a food offering to Yahweh for a pleasing aroma, and the drink offering with it shall be of wine, a fourth of a hin.
-- **Dynamic (ODV):** along with its grain offering of two-tenths of an ephah of fine flour mixed with olive oil—a food offering to Yahweh with a pleasing aroma—and its drink offering of a fourth of a hin of wine.
+- **Dynamic (ODV):** Add its grain offering: two-tenths of an ephah of fine flour mixed with oil, a food offering to Yahweh with a pleasing aroma. Also add a quarter-hin of wine as its drink offering.
 - *Exegetical Note:* TWO OSHB OVERRIDES & CHARTER LOCK: Token 5 בְּלוּלָה (Qal passive participle of בָּלַל H1101, ‘mixed / blended [with oil]’) prints erroneous homograph gloss ‘to give provender’; token 7 אִשֶּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering.’ Unusually doubles the normal lamb grain offering (one-tenth ephah in Num 15:4) to two-tenths of an ephah (שְׁנֵי עֶשְׂרֹנִים, ~4.4 liters) of fine flour (סֹלֶת H5560) in honor of the grain harvest, paired with locked רֵיחַ נִיחֹחַ (OAV ‘soothing aroma,’ OLV/ODV ‘pleasing aroma,’ H7381 + H5207) and a quarter-hin (~0.9 liters) wine libation (locked נֶסֶךְ H5262). ORTHOGRAPHIC NOTE: Token 11 וְנִסְכֹּה preserves the archaic -ōh spelling of the 3ms pronominal suffix (written with final ה instead of ו, as in Gen 49:11). Eleventh of 36× H3068 tokens in ch. 23 (note Swete LXX adds a second Κυρίῳ after ὀσμὴ εὐωδίας). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ τὴν θυσίαν αὐτοῦ δύο δέκατα σεμιδάλεως ἀναπεποιημένης ἐν ἐλαίῳ· θυσία τῷ κυρίῳ, ὀσμὴ εὐωδίας Κυρίῳ· καὶ σπονδὴ αὐτοῦ τὸ τέταρτον τοῦ ἳν οἴνου.`
 
@@ -6276,7 +6276,7 @@
 
 - **Analytical (OAV):** And bread or roasted-grain or fresh-grain you shall not eat until [the] very [substance of] this day, until your bringing [the] offering of your God; [it is] a statute forever throughout your generations in all your dwelling-places.
 - **Literary (OLV):** And you shall eat neither bread nor roasted grain nor fresh grain until this very day, until you have brought the offering of your God; it is a perpetual statute throughout your generations in all your dwelling places.
-- **Dynamic (ODV):** You must not eat any bread, roasted grain, or fresh grain from the new harvest until that very day, when you have brought this offering to your God. This is a lasting statute for all generations to come, wherever you live.
+- **Dynamic (ODV):** Eat no bread, roasted grain, or fresh grain until that day, when you bring this offering to your God. This is a lasting statute for every generation, wherever you live.
 - *Exegetical Note:* OSHB OVERRIDE: Token 14 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 5× H430 tokens in ch. 23) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Prohibits eating any part of the new crop—whether baked into bread (לֶחֶם H3899), parched over fire (קָלִי H7039, ‘roasted grain’), or eaten raw as fresh green kernels (כַּרְמֶל H3759b, ‘fresh grain / new ears,’ cf. Lev 2:14; Swete LXX πεφρυγμένα χίδρα νέα)—until the Firstfruits Sheaf has been dedicated to God (historical fulfillment explicitly noted in Josh 5:11). First of five occurrences in Lev 23 (vv. 14, 21, 28, 29, 30) of the emphatic idiom עֶצֶם הַיּוֹם הַזֶּה (‘this very day,’ literally ‘the bone/substance of this day,’ H6106), sealed by locked חֻקַּת עוֹלָם (‘a perpetual/lasting statute,’ H2708 + H5769). Yahweh’s continuous speech opened at v. 10 proceeds seamlessly into the fifty-day countdown of vv. 15–22. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἄρτον καὶ πεφρυγμένα χίδρα νέα οὐ φάγεσθε ἕως εἰς αὐτὴν τὴν ἡμέραν ταύτην, ἕως ἂν προσενέγκητε ὑμεῖς τὰ δῶρα τῷ θεῷ ὑμῶν· νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν ἐν πάσῃ κατοικίᾳ ὑμῶν.`
 
@@ -6287,7 +6287,7 @@
 
 - **Analytical (OAV):** And you shall count for yourselves from [the] morrow [day] after the Sabbath, from [the] day of your bringing [the] sheaf of the wave-offering: seven complete [full] weeks [Sabbaths] there shall be.
 - **Literary (OLV):** You shall count for yourselves from the day after the Sabbath, from the day that you brought the sheaf of the wave offering: there shall be seven full weeks.
-- **Dynamic (ODV):** From the day after the Sabbath—the day you brought the sheaf of the elevation offering—you must count off seven full weeks.
+- **Dynamic (ODV):** Count seven full weeks from the day after the Sabbath, the day you brought the sheaf of the elevation offering.
 - *Exegetical Note:* WLC opens a new paragraph break (within Yahweh’s continuous speech opened at v. 10) for the fifty-day countdown to the Festival of Weeks (Shavuot / Pentecost; cf. Exod 23:16 ‘Festival of Harvest’; Exod 34:22; Deut 16:9–10). SWETE LXX SPLIT (COMPARE 23:11): Whereas Swete LXX interpreted מִמָּחֳרַת הַשַּׁבָּת at 23:11 as τῇ ἐπαύριον τῆς πρώτης (‘the day after the first [day],’ i.e., Nisan 16), here at 23:15 Swete LXX translates literally ἀπὸ τῆς ἐπαύριον τῶν σαββάτων (‘from the day after the Sabbath’)! Plural שֶׁבַע שַׁבָּתוֹת תְּמִימֹת (literally ‘seven complete Sabbaths,’ using locked תָּמִים H8549 in its temporal sense ‘full / complete’) idiomatically means ‘seven complete seven-day weeks’ (confirmed by Swete LXX ἑπτὰ ἑβδομάδας ὁλοκλήρους and Deut 16:9 שִׁבְעָה שָׁבֻעֹת), generating the Jewish liturgical Counting of the Omer. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Καὶ ἀριθμήσετε ὑμεῖς ἀπὸ τῆς ἐπαύριον τῶν σαββάτων, ἀπὸ τῆς ἡμέρας ἧς ἂν προσενέγκητε τὸ δράγμα τοῦ ἐπιθέματος, ἑπτὰ ἑβδομάδας ὁλοκλήρους·`
 
@@ -6296,7 +6296,7 @@
 
 - **Analytical (OAV):** Until [the] morrow [day] after the seventh Sabbath you shall count fifty days, and you shall bring-near a new grain-offering to YHWH.
 - **Literary (OLV):** You shall count fifty days to the day after the seventh Sabbath; then you shall present a new grain offering to Yahweh.
-- **Dynamic (ODV):** Count fifty days, up to the day after the seventh Sabbath, and then present an offering of new grain to Yahweh.
+- **Dynamic (ODV):** Count fifty days, to the day after the seventh Sabbath. Then present a new grain offering to Yahweh.
 - *Exegetical Note:* Establishes the exact fifty-day interval (חֲמִשִּׁים יוֹם; Swete LXX πεντήκοντα ἡμέρας, whence the Greek festival name Πεντηκοστή ‘Pentecost,’ Tob 2:1; 2 Macc 12:32; Acts 2:1; 1 Cor 16:8) from the spring barley sheaf (vv. 10–11) to the early-summer wheat harvest, marked by locked מִנְחָה חֲדָשָׁה (‘a new grain offering,’ H4503 + H2319; Swete LXX θυσίαν νέαν, corresponding to יוֹם הַבִּכּוּרִים ‘the day of the firstfruits’ in Num 28:26). Twelfth of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `ἕως τῆς ἐπαύριον τῆς ἐσχάτης ἑβδομάδος ἀριθμήσετε πεντήκοντα ἡμέρας, καὶ προσοίσετε θυσίαν νέαν τῷ κυρίῳ.`
 
@@ -6305,7 +6305,7 @@
 
 - **Analytical (OAV):** From your dwelling-places you shall bring two loaves of bread of a wave-offering; [of] two-tenths [of an ephah] of fine-flour they shall be; [with] leaven they shall be baked, [as] firstfruits to YHWH.
 - **Literary (OLV):** From your dwelling places you shall bring two loaves of bread to be waved, made of two-tenths of an ephah of fine flour; they shall be baked with leaven, as firstfruits to Yahweh.
-- **Dynamic (ODV):** From wherever you live, bring two loaves of bread for an elevation offering, made with two-tenths of an ephah of fine flour and baked with yeast, as a firstfruits offering to Yahweh.
+- **Dynamic (ODV):** From your homes, bring two loaves for an elevation offering. Bake them with two-tenths of an ephah of fine flour and yeast, as firstfruits to Yahweh.
 - *Exegetical Note:* RARE MASORETIC ORTHOGRAPHY & LEAVENED OFFERING: Token 2 תָּבִיאּוּ (‘you shall bring,’ Hiphil of בּוֹא) contains one of only four Masoretic occurrences in the entire Hebrew Bible of a dagesh inside the consonant aleph (alongside Gen 43:26; Ezra 8:18; Job 33:21), signaling careful consonantal pronunciation. Remarkably, these two wheat-harvest loaves (לֶחֶם תְּנוּפָה שְׁתַּיִם, locked תְּנוּפָה H8573; Swete LXX ἐπίθεμα) are explicitly commanded to be baked WITH leaven (חָמֵץ תֵּאָפֶינָה, H2557 + אָפָה H644)—unlike altar grain offerings where leaven is strictly forbidden (Lev 2:11)—because these loaves represent ordinary household bread of the new wheat harvest and are NOT burned on the altar fire, but rather waved before Yahweh and given wholly to the officiating priest (v. 20; cf. Lev 7:13). Locked בִּכּוּרִים (H1061, ‘firstfruits’; Swete LXX πρωτογενημάτων). Thirteenth of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `ἀπὸ τῆς κατοικίας ὑμῶν προσοίσετε ἄρτους ἐπίθεμα, δύο ἄρτους· ἐκ δύο δεκάτων σεμιδάλεως ἔσονται, ἐζυμωμένοι πεφθήσονται πρωτογενημάτων τῷ κυρίῳ.`
 
@@ -6314,7 +6314,7 @@
 
 - **Analytical (OAV):** And you shall bring-near with [upon] the bread seven unblemished [complete] male-lambs, sons of a year, and one young-bull, a son of [the] herd, and two rams; they shall be a burnt-offering to YHWH, with their grain-offering and their drink-offerings—a food-offering of a soothing aroma to YHWH.
 - **Literary (OLV):** And with the bread you shall present seven unblemished male lambs a year old, one young bull from the herd, and two rams. They shall be a burnt offering to Yahweh, with their grain offering and their drink offerings, a food offering with a pleasing aroma to Yahweh.
-- **Dynamic (ODV):** Along with the bread, you must present seven year-old male lambs without defect, one young bull, and two rams. These will be a burnt offering to Yahweh, together with their grain offerings and drink offerings—a food offering with a pleasing aroma to Yahweh.
+- **Dynamic (ODV):** With the bread, present seven year-old male lambs without defect, one young bull, and two rams. These are a burnt offering to Yahweh, with their grain and drink offerings. They are a food offering with a pleasing aroma to Yahweh.
 - *Exegetical Note:* THREE OSHB OVERRIDES & CHARTER LOCK: Token 2 עַל (H5921, ‘with / alongside’) prints ‘forasmuch as’; token 13 וְאֵילִם (אַיִל H352, ‘and rams’) prints erroneous homograph ‘leader; chief’; and token 20 אִשֵּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering.’ IMPORTANT LEV 23:18 vs. NUM 28:27 QUOTA COMPARISON: Masoretic Lev 23:18 specifies 7 yearling lambs, 1 young bull, and 2 rams for the burnt offering accompanying the two firstfruits loaves, whereas Num 28:27 specifies 2 young bulls, 1 ram, and 7 yearling lambs for the Festival of Weeks (Shavuot) public burnt offering (plus 1 male goat for a sin/purification offering in both texts, Lev 23:19 / Num 28:30). Classical Jewish tradition (b. Menahot 45b) resolved the difference by treating the Lev 23:18 sacrifices as the special accompaniment to the two wave-loaves offered in addition to the standard festival musaf of Num 28:27, while modern textual scholars preserve both distinct priestly traditions faithfully without harmonizing away MT. Swete LXX shifts opening וְהִקְרַבְתֶּם to 3ms προσάξει and adds ἀμώμους (‘unblemished’) after the two rams. Double H3068 verse (fourteenth and fifteenth of 36×). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ προσάξει μετὰ τῶν ἄρτων ἑπτὰ ἀμνοὺς ἀμώμους ἐνιαυσίους καὶ μόσχον ἕνα ἐκ βουκολίου καὶ κριοὺς δύο ἀμώμους· ἔσονται ὁλοκαύτωμα τῷ κυρίῳ, καὶ αἱ θυσίαι αὐτῶν καὶ αἱ σπονδαὶ αὐτῶν· θυσίαν ὀσμὴν εὐωδίας τῷ κυρίῳ.`
 
@@ -6323,7 +6323,7 @@
 
 - **Analytical (OAV):** And you shall make [offer] one male-goat of [the] goats for a sin-offering [purification-offering], and two male-lambs, sons of a year, for a sacrifice of peace-offerings.
 - **Literary (OLV):** And you shall offer one male goat for a sin offering, and two male lambs a year old as a sacrifice of peace offerings.
-- **Dynamic (ODV):** You must also offer one male goat for a purification offering and two year-old male lambs for a fellowship offering.
+- **Dynamic (ODV):** Also offer one male goat as a purification offering and two year-old male lambs as a fellowship offering.
 - *Exegetical Note:* OSHB OVERRIDE: Token 2 שְׂעִיר (שָׂעִיר H8163b, ‘male goat,’ clarified by עִזִּים ‘of the goats’; Swete LXX χίμαρον ἐξ αἰγῶν) prints erroneous homograph ‘satyr; demon’ (contrast H8163c ‘goat-demons’ at Lev 17:7!). Completes the unique Festival of Weeks sacrificial ensemble with locked חַטָּאת (H2403, OAV ‘sin-offering [purification-offering],’ OLV ‘sin offering,’ ODV ‘purification offering’) and two yearling lambs for a locked peace/fellowship offering (זֶבַח שְׁלָמִים, H2077 + H8002)—the ONLY communal (national) peace offering prescribed in the entire Torah calendar! SWETE LXX PLUS: Swete LXX shifts to 3mp ποιήσουσιν and adds μετὰ τῶν ἄρτων τοῦ πρωτογενήματος (‘with the loaves of the firstfruits’) at verse end. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ποιήσουσιν χίμαρον ἐξ αἰγῶν ἕνα περὶ ἁμαρτίας καὶ δύο ἀμνοὺς ἐνιαυσίους εἰς θυσίαν σωτηρίου μετὰ τῶν ἄρτων τοῦ πρωτογενήματος·`
 
@@ -6332,7 +6332,7 @@
 
 - **Analytical (OAV):** And the priest shall wave them with [upon] [the] bread of the firstfruits [as] a wave-offering before [the face of] YHWH, together-with [the] two male-lambs; holy they shall be to YHWH, for the priest.
 - **Literary (OLV):** And the priest shall wave them with the bread of the firstfruits as a wave offering before Yahweh, along with the two lambs; they shall be holy to Yahweh for the priest.
-- **Dynamic (ODV):** The priest will elevate the two lambs along with the bread of the firstfruits as a special offering before Yahweh; they are sacred to Yahweh and belong to the priest.
+- **Dynamic (ODV):** The priest will elevate the two lambs with the firstfruits bread before Yahweh. They are holy to Yahweh and belong to the priest.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both tokens of עַל (#4, #10, H5921, ‘with / together with’) print erroneous gloss ‘forasmuch as.’ Hebrew syntax exhibits a resumptive clarifying phrase: ‘the priest shall wave them (אֹתָם) with the bread of the firstfruits as a wave offering before Yahweh—together with the two lambs (עַל־שְׁנֵי כְּבָשִׂים),’ clarifying that the peace-offering lambs of v. 19 (unique among peace offerings!) are elevated alongside the two leavened firstfruits loaves (v. 17) and designated wholly קֹדֶשׁ ... לַיהוָה לַכֹּהֵן (‘holy to Yahweh, belonging to the priest’; Swete LXX expands לַכֹּהֵן to τῷ ἱερεῖ τῷ προσφέροντι αὐτά, αὐτῷ ἔσται ‘to the priest who offers them, they shall be his’). Double H3068 verse (sixteenth and seventeenth of 36×). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἐπιθήσει αὐτὰ ὁ ἱερεὺς μετὰ τῶν ἄρτων τοῦ πρωτογενήματος ἐπίθεμα ἔναντι Κυρίου μετὰ τῶν δύο ἀμνῶν· ἅγια ἔσονται τῷ κυρίῳ· τῷ ἱερεῖ τῷ προσφέροντι αὐτά, αὐτῷ ἔσται.`
 
@@ -6341,7 +6341,7 @@
 
 - **Analytical (OAV):** And you shall proclaim on [the] very [substance of] this day—a sacred-convocation it shall be for you; any work of laborious-service you shall not do; [it is] a statute forever in all your dwelling-places throughout your generations.
 - **Literary (OLV):** And you shall make a proclamation on this very day; you shall have a holy convocation. You shall do no laborious work; it is a perpetual statute in all your dwelling places throughout your generations.
-- **Dynamic (ODV):** On that very day you are to proclaim a sacred assembly and do no ordinary work. This is a lasting statute wherever you live, for all generations to come.
+- **Dynamic (ODV):** On that day, proclaim a sacred assembly and do no ordinary work. This is a lasting statute for every generation, wherever you live.
 - *Exegetical Note:* Concludes the Festival of Weeks liturgy with the standard Tier 2 festival triad: locked מִקְרָא־קֹדֶשׁ (‘holy convocation / sacred assembly,’ paired with cognate וּקְרָאתֶם ‘you shall proclaim’), locked Tier 2 work prohibition כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (‘no laborious/ordinary work,’ matching Num 28:26), and locked חֻקַּת עוֹלָם (‘perpetual/lasting statute’) throughout all dwelling places and generations. Notice v. 21 reverses the order of v. 14 (‘in all your dwelling places throughout your generations,’ whereas Swete LXX harmonizes back to the sequence of v. 14). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ καλέσετε ταύτην τὴν ἡμέραν κλητήν· ἁγία ἔσται ὑμῖν, πᾶν ἔργον λατρευτὸν οὐ ποιήσετε ἐν αὐτῇ· νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν ἐν πάσῃ τῇ κατοικίᾳ ὑμῶν.`
 
@@ -6350,7 +6350,7 @@
 
 - **Analytical (OAV):** And in your [pl.] reaping [the] harvest of your [pl.] land, you [sg.] shall not finish [the] edge [corner] of your field in your reaping, and [the] gleaning of your harvest you shall not glean; for the poor and for the sojourner [resident-alien] you shall leave them; I [am] YHWH your God.’”
 - **Literary (OLV):** And when you reap the harvest of your land, you shall not reap your field right up to its edge, nor shall you gather the gleanings of your harvest; you shall leave them for the poor and for the resident alien. I am Yahweh your God.’”
-- **Dynamic (ODV):** When you reap the harvest of your land, do not harvest all the way to the edges of your field, and do not gather the gleanings left behind from your harvest; leave them for the poor and for the resident alien. I am Yahweh your God.’”
+- **Dynamic (ODV):** When you reap your land’s harvest, do not reap to the edges of your field or gather its gleanings. Leave them for the poor and the resident alien. I am Yahweh your God.’”
 - *Exegetical Note:* FOUR OSHB OVERRIDES: Both occurrences of קָצַר (#1 וּבְקֻצְרְכֶם and #9 בְּקֻצְרֶךָ, H7114b ‘reaping’) print homograph ‘be short; shorten’ (H7114a); token 16 תַּעֲזֹב (עָזַב H5800a, ‘you shall leave’) prints homograph ‘restore; repair’ (H5800b); and token 20 אֱלֹהֵיכֶם (H430, ‘your God,’ second of 5× H430 tokens in ch. 23) prints ‘rulers; judges; divine ones; angels.’ VERBATIM HARMONIZATION WITH LEV 19:9–10: Purposefully inserts the agrarian compassion statute right at the climax of the barley-and-wheat harvest festivals (vv. 9–22), declaring that genuine festival gratitude to Yahweh is inseparable from concrete economic solidarity with the poor (הֶעָנִי H6041) and the locked resident alien (הַגֵּר H1616; Swete LXX τῷ προσηλύτῳ)—retaining the engaging shift from 2mp protasis (‘when you [pl.] reap’) to personal 2ms landowner duties (‘your [sg.] field ... your [sg.] harvest’). Closes both the inner address and Yahweh’s second speech block (opened in v. 10) with the first of 2× אֲנִי יְהוָה אֱלֹהֵיכֶם refrains in ch. 23 (eighteenth of 36× H3068 tokens). DOUBLE DSS WITNESS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) begins its sole extant band in Lev 23 here (23:22–29), overlapping with 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Καὶ ὅταν θερίζητε τὸν θερισμὸν τῆς γῆς ὑμῶν, οὐ συντελέσετε τὸ λοιπὸν τοῦ θερισμοῦ τοῦ ἀγροῦ σου ἐν τῷ θερίζειν σε, καὶ τὰ ἀποπίπτοντα τοῦ θερισμοῦ σου οὐ συλλέξεις· τῷ πτωχῷ καὶ τῷ προσηλύτῳ ὑπολείψῃ αὐτό· ἐγὼ Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -6370,7 +6370,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, saying, ‘In the seventh month, on [the] first of the month, there shall be for you a solemn-rest, a memorial of shouting [trumpet-blast], a sacred-convocation.
 - **Literary (OLV):** “Speak to the people of Israel: ‘In the seventh month, on the first day of the month, you shall observe a solemn rest, a memorial marked by trumpet blasts, a holy convocation.
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘On the first day of the seventh month you must observe a day of complete rest, a memorial marked by trumpet blasts and a sacred assembly.
+- **Dynamic (ODV):** “Tell the Israelites, ‘On the first day of the seventh month, observe a day of complete rest. Mark it with trumpet blasts as a memorial and a sacred assembly.
 - *Exegetical Note:* Inaugurates the seventh month (Tishri 1, later celebrated in Jewish tradition as Rosh Hashanah, the civil New Year and Day of Remembrance) with three cumulative designations: (1) standalone locked שַׁבָּתוֹן (H7677, OAV ‘solemn-rest,’ OLV ‘solemn rest,’ ODV ‘day of complete rest’; Swete LXX ἀνάπαυσις); (2) זִכְרוֹן תְּרוּעָה (‘a memorial of loud blast / trumpet blast,’ זִכָּרוֹן H2146 + תְּרוּעָה H8643, matching יוֹם תְּרוּעָה ‘a day of trumpet blasts’ in Num 29:1; Swete LXX μνημόσυνον σαλπίγγων ‘a memorial of trumpets,’ cf. Num 10:10 where silver trumpets are blown over festival offerings as a ‘remembrance [זִכָּרוֹן] before your God’); and (3) locked מִקְרָא־קֹדֶשׁ (‘holy convocation / sacred assembly’). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ λέγων Τοῦ μηνὸς τοῦ ἑβδόμου μιᾷ τοῦ μηνὸς ἔσται ὑμῖν ἀνάπαυσις, μνημόσυνον σαλπίγγων, κλητὴ ἁγία ἔσται ὑμῖν·`
 
@@ -6379,7 +6379,7 @@
 
 - **Analytical (OAV):** Any work of laborious-service you shall not do, and you shall bring-near a food-offering to YHWH.’”
 - **Literary (OLV):** You shall do no laborious work, and you shall present a food offering to Yahweh.’”
-- **Dynamic (ODV):** You must do no ordinary work, and you must present a food offering to Yahweh.’”
+- **Dynamic (ODV):** Do no ordinary work, and present a food offering to Yahweh.’”
 - *Exegetical Note:* OSHB OVERRIDE & CHARTER LOCK: Token 7 אִשֶּׁה (H801, glossed ‘an offering made by fire’; Swete LXX ὁλοκαύτωμα) follows the CHARTER LOCK ‘food offering’ (detailed in Num 29:2–6 as one young bull, one ram, seven yearling lambs, and one male goat, in addition to the monthly new-moon offerings). Enforces the locked Tier 2 festival work ban כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (‘no laborious/ordinary work’). Closes both the inner address and Yahweh’s third speech block (opened in v. 24). Twentieth of 36× H3068 tokens in ch. 23. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ, ending its contiguous run across 23:1–25 here before one final isolated fragment at 23:40).
 - *Septuagint (Swete LXX):* `πᾶν ἔργον λατρευτὸν οὐ ποιήσετε, καὶ προσάξετε ὁλοκαύτωμα Κυρίῳ.`
 
@@ -6399,7 +6399,7 @@
 
 - **Analytical (OAV):** “Surely [However], on the tenth of this seventh month, [the] Day of the Atonements it [is]; a sacred-convocation it shall be for you, and you shall afflict [humble] your souls [yourselves], and you shall bring-near a food-offering to YHWH.
 - **Literary (OLV):** “Now on the tenth day of this seventh month is the Day of Atonement. It shall be for you a time of holy convocation, and you shall afflict yourselves and present a food offering to Yahweh.
-- **Dynamic (ODV):** “Now the tenth day of this seventh month is the Day of Atonement. Hold a sacred assembly, deny yourselves, and present a food offering to Yahweh.
+- **Dynamic (ODV):** “The tenth day of this seventh month is the Day of Atonement. Hold a sacred assembly, deny yourselves, and present a food offering to Yahweh.
 - *Exegetical Note:* TWO OSHB OVERRIDES & CHARTER LOCK: Token 13 וְעִנִּיתֶם (Piel weqatal of עָנָה H6031b, ‘afflict / humble / deny [yourselves]’) prints erroneous homograph gloss ‘be occupied; busied with’ (H6031c); token 17 אִשֶּׁה (H801, glossed ‘an offering made by fire’; Swete LXX ὁλοκαύτωμα) follows the CHARTER LOCK ‘food offering.’ Opens Yahweh’s direct speech to Moses (vv. 27–32; no nested ‘Speak to’ frame) with restrictive/emphatic particle אַךְ (H389, ‘surely / now / however,’ marking the unique solemnity of this day among all festivals; Swete LXX renders simply Καί). First occurrence in the Bible of the canonical title יוֹם הַכִּפֻּרִים (locked ‘Day of Atonement,’ intensive plural כִּפֻּרִים H3725, also in v. 28 and 25:9; Swete LXX ἡμέρα ἐξιλασμοῦ), uniting penitent fasting/self-denial (תְּעַנּוּ/עִנִּיתֶם אֶת־נַפְשֹׁתֵיכֶם, harmonized 100% with Lev 16:29, 31) with a holy convocation and food offering (detailed in Num 29:8–11). Twenty-second of 36× H3068 tokens in ch. 23. DSS WITNESS: 11Q1 (11QpaleoLevᵃ).
 - *Septuagint (Swete LXX):* `Καὶ τῇ δεκάτῃ τοῦ μηνὸς τοῦ ἑβδόμου τούτου ἡμέρα ἐξιλασμοῦ, κλητὴ ἁγία ἔσται ὑμῖν· καὶ ταπεινώσετε τὰς ψυχὰς ὑμῶν, καὶ προσάξετε ὁλοκαύτωμα τῷ κυρίῳ.`
 
@@ -6408,7 +6408,7 @@
 
 - **Analytical (OAV):** And no work at all shall you do on [the] very [substance of] this day, for a day of atonements it [is], to make-atonement for you before [the face of] YHWH your God.
 - **Literary (OLV):** And you shall do no work at all on this very day, for it is a Day of Atonement, to make atonement for you before Yahweh your God.
-- **Dynamic (ODV):** You must do no work at all on that very day, because it is the Day of Atonement, when atonement is made for you before Yahweh your God.
+- **Dynamic (ODV):** Do no work at all on that day. It is the Day of Atonement, to make atonement for you before Yahweh your God.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 13 עֲלֵיכֶם (עַל H5921, ‘for you / on your behalf’) prints ‘forasmuch as’; token 16 אֱלֹהֵיכֶם (H430, ‘your God,’ third of 5× H430 tokens in ch. 23) prints ‘rulers; judges; divine ones; angels.’ TWO-TIER WORK PROHIBITION LOCK — TIER 1: Explicitly shifts from the festival Tier 2 ban (v. 25) to the stricter Tier 1 total-cessation ban וְכָל־מְלָאכָה לֹא תַעֲשׂוּ (‘you shall do no work at all,’ identical to the weekly Sabbath in v. 3 and Lev 16:29; Num 29:7), grounded in the supreme redemptive purpose לְכַפֵּר עֲלֵיכֶם לִפְנֵי יְהוָה אֱלֹהֵיכֶם (‘to make atonement for you before Yahweh your God,’ locked כָּפַר H3722). Twenty-third of 36× H3068 tokens in ch. 23. DSS WITNESS: 11Q1 (11QpaleoLevᵃ).
 - *Septuagint (Swete LXX):* `πᾶν ἔργον οὐ ποιήσετε ἐν αὐτῇ τῇ ἡμέρᾳ ταύτῃ· ἔστιν γὰρ ἡμέρα ἐξιλασμοῦ αὕτη ὑμῖν, ἐξιλάσασθαι περὶ ὑμῶν ἔναντι Κυρίου τοῦ θεοῦ ὑμῶν.`
 
@@ -6417,7 +6417,7 @@
 
 - **Analytical (OAV):** For every living-being [person] who is not afflicted [humbled] on [the] very [substance of] this day shall be cut-off from his kin [people].
 - **Literary (OLV):** For whoever is not afflicted on this very day shall be cut off from his people.
-- **Dynamic (ODV):** Anyone who does not deny himself on that very day must be cut off from his people.
+- **Dynamic (ODV):** Anyone who does not deny himself on that day must be cut off from his people.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 6 תְעֻנֶּה (Pual yiqtol 3fs of עָנָה H6031b, ‘is afflicted / humbled / denies himself,’ passive/reflexive counterpart to Piel עִנִּיתֶם in v. 27; Swete LXX ταπεινωθήσεται) prints erroneous homograph ‘be occupied; busied with’; token 11 מֵעַמֶּיהָ (plural of עַם H5971 + 3fs suffix agreeing with feminine הַנֶּפֶשׁ, ‘from his/her kin/people’) prints ‘kinsman.’ Attaches the severe karet excision penalty (locked כָּרַת H3772, ‘be cut off’) to anyone who refuses penitent self-denial on the Day of Atonement—underscoring that priestly atonement requires the worshiper’s humble corporate participation. DSS WITNESS: 11Q1 (11QpaleoLevᵃ) reaches its final extant verse in Leviticus 23 here (23:22–29); vv. 30–39 have zero extant Qumran manuscripts.
 - *Septuagint (Swete LXX):* `πᾶσα ψυχὴ ἥτις μὴ ταπεινωθήσεται ἐν αὐτῇ τῇ ἡμέρᾳ ταύτῃ ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ αὐτῆς.`
 
@@ -6426,7 +6426,7 @@
 
 - **Analytical (OAV):** And every living-being [person] who does any work at all on [the] very [substance of] this day—then I will destroy that living-being [person] from [the] midst of his people.
 - **Literary (OLV):** And whoever does any work at all on this very day, that person I will destroy from among his people.
-- **Dynamic (ODV):** I will destroy from among his people anyone who does any work at all on that very day.
+- **Dynamic (ODV):** I will destroy from among his people anyone who does any work on that day.
 - *Exegetical Note:* PENTATEUCHAL QERE PERPETUUM & OSHB OVERRIDE: Token 13 הַהִוא (written הוא, pointed הִוא, 3fs agreeing with הַנֶּפֶשׁ) is the standard Torah feminine pronoun; token 15 עַמָּהּ (עַם H5971, ‘his/her people’) prints ‘kinsman.’ TWO-TIER WORK PROHIBITION LOCK — TIER 1: Enforces total cessation (כָּל־מְלָאכָה ‘any work at all’) with a strikingly rare first-person divine threat—Hiphil weqatal וְהַאֲבַדְתִּי (אָבַד H6, retaining the full prefix ה rather than syncopating to וְאַאֲבַדְתִּי: ‘I myself will destroy’), elevating passive karet (v. 29) into direct divine judgment! SWETE LXX DIVERGENCE: Swete LXX softens Yahweh’s active first-person threat into an intransitive middle/passive: ἀπολεῖται ἡ ψυχὴ ἐκείνη (‘that soul shall perish’). (Zero extant Qumran fragments survive at 23:30–39.)
 - *Septuagint (Swete LXX):* `καὶ πᾶσα ψυχὴ ἥτις ποιήσει ἔργον ἐν αὐτῇ τῇ ἡμέρᾳ ταύτῃ, ἀπολεῖται ἡ ψυχὴ ἐκείνη ἐκ τοῦ λαοῦ αὐτῆς.`
 
@@ -6435,7 +6435,7 @@
 
 - **Analytical (OAV):** No work at all shall you do; [it is] a statute forever throughout your generations in all your dwelling-places.
 - **Literary (OLV):** You shall do no work at all. It is a perpetual statute throughout your generations in all your dwelling places.
-- **Dynamic (ODV):** You must do no work at all. This is a lasting statute for all generations to come, wherever you live.
+- **Dynamic (ODV):** Do no work at all. This is a lasting statute for every generation, wherever you live.
 - *Exegetical Note:* Repeats the Tier 1 total-cessation work prohibition כָּל־מְלָאכָה לֹא תַעֲשׂוּ (‘you shall do no work at all’) a third time across vv. 28–31 for unmistakable emphasis, sealing it with locked חֻקַּת עוֹלָם (‘a perpetual/lasting statute,’ H2708 + H5769) binding every Israelite household across all generations and settlements (בְּכֹל מֹשְׁבֹתֵיכֶם; Swete LXX plural ἐν πάσαις κατοικίαις ὑμῶν).
 - *Septuagint (Swete LXX):* `πᾶν ἔργον οὐ ποιήσετε· νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν ἐν πάσαις κατοικίαις ὑμῶν.`
 
@@ -6444,7 +6444,7 @@
 
 - **Analytical (OAV):** A Sabbath of solemn-rest it [is] for you, and you shall afflict [humble] your souls [yourselves]; on [the] ninth of the month in the evening, from evening until evening, you shall keep [rest] your Sabbath.”
 - **Literary (OLV):** It shall be to you a Sabbath of solemn rest, and you shall afflict yourselves. On the ninth day of the month beginning at evening, from evening to evening shall you keep your Sabbath.”
-- **Dynamic (ODV):** It is a Sabbath of complete rest for you, and you must deny yourselves. From the evening of the ninth day of the month until the following evening, you must observe your Sabbath.”
+- **Dynamic (ODV):** It is a Sabbath of complete rest for you, and you must deny yourselves. Observe your Sabbath from the evening of the ninth day until the next evening.”
 - *Exegetical Note:* OSHB OVERRIDE: Token 5 וְעִנִּיתֶם (Piel weqatal of עָנָה H6031b, ‘afflict / humble / deny’) prints erroneous homograph ‘be occupied; busied with.’ Harmonizes verbatim with Lev 16:31 on locked superlative שַׁבַּת שַׁבָּתוֹן (OAV ‘Sabbath of solemn-rest,’ OLV ‘Sabbath of solemn rest,’ ODV ‘Sabbath of complete rest’; Swete LXX σάββατα σαββάτων) and establishes the canonical biblical evening-to-evening liturgical day (מֵעֶרֶב עַד־עֶרֶב, echoing the creation refrain ‘there was evening and there was morning’ in Gen 1:5): the tenth-day fast begins at dusk on the ninth day (בְּתִשְׁעָה לַחֹדֶשׁ בָּעֶרֶב) and lasts twenty-four hours until dusk of the tenth. Closes with cognate Qal verb + noun תִּשְׁבְּתוּ שַׁבַּתְּכֶם (locked שָׁבַת H7673b ‘observe Sabbath’ + שַׁבָּת H7676; Swete LXX σαββατιεῖτε τὰ σάββατα ὑμῶν), ending Yahweh’s fourth speech block (opened in v. 27).
 - *Septuagint (Swete LXX):* `σάββατα σαββάτων ἔσται ὑμῖν, καὶ ταπεινώσετε τὰς ψυχὰς ὑμῶν· ἀπὸ ἐνάτης τοῦ μηνὸς ἀπὸ ἑσπέρας ἕως ἑσπέρας σαββατιεῖτε τὰ σάββατα ὑμῶν.`
 
@@ -6464,7 +6464,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, saying, ‘On [the] fifteenth day of this seventh month [is] [the] pilgrim-festival [feast] of the booths seven days to YHWH.
 - **Literary (OLV):** “Speak to the people of Israel: ‘On the fifteenth day of this seventh month begins the Festival of Booths to Yahweh, for seven days.
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘On the fifteenth day of this seventh month begins Yahweh’s Festival of Shelters, and it lasts for seven days.
+- **Dynamic (ODV):** “Tell the Israelites, ‘On the fifteenth day of this seventh month begins Yahweh’s Festival of Shelters. It lasts seven days.
 - *Exegetical Note:* Opens the climactic autumn pilgrimage feast on the full moon of the seventh month (Tishri 15–21, matching Num 29:12–34 and Deut 16:13–15): locked חַג הַסֻּכּוֹת (חַג H2282 + סֻכָּה H5521 ‘booth / leafy shelter / hut’; OAV ‘pilgrim-festival [feast] of the booths,’ OLV ‘Festival of Booths,’ ODV ‘Festival of Shelters’; Swete LXX ἑορτὴ σκηνῶν, whence the traditional English title ‘Feast of Tabernacles,’ cf. John 7:2 σκηνοπηγία). Twenty-fifth of 36× H3068 tokens in ch. 23.
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ λέγων Τῇ πεντεκαιδεκάτῃ τοῦ μηνὸς τοῦ ἑβδόμου τούτου ἑορτὴ σκηνῶν ἑπτὰ ἡμέρας τῷ κυρίῳ.`
 
@@ -6473,7 +6473,7 @@
 
 - **Analytical (OAV):** On the first day [is] a sacred-convocation; any work of laborious-service you shall not do.
 - **Literary (OLV):** On the first day shall be a holy convocation; you shall do no laborious work.
-- **Dynamic (ODV):** The first day is a sacred assembly; you must do no ordinary work.
+- **Dynamic (ODV):** The first day is a sacred assembly. Do no ordinary work.
 - *Exegetical Note:* Sets the opening day (Tishri 15) as a locked מִקְרָא־קֹדֶשׁ (‘holy convocation / sacred assembly’) governed by the locked Tier 2 festival work ban כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (‘no laborious/ordinary work,’ matching v. 7 and Num 29:12).
 - *Septuagint (Swete LXX):* `καὶ ἡ ἡμέρα ἡ πρώτη κλητὴ ἁγία, πᾶν ἔργον λατρευτὸν οὐ ποιήσετε.`
 
@@ -6482,7 +6482,7 @@
 
 - **Analytical (OAV):** Seven days you shall bring-near a food-offering to YHWH; on the eighth day a sacred-convocation shall be for you, and you shall bring-near a food-offering to YHWH; a solemn-assembly [closing-gathering] it [is]; any work of laborious-service you shall not do.
 - **Literary (OLV):** For seven days you shall present a food offering to Yahweh. On the eighth day you shall hold a holy convocation and present a food offering to Yahweh; it is a solemn assembly; you shall do no laborious work.
-- **Dynamic (ODV):** For seven days present food offerings to Yahweh. On the eighth day hold a sacred assembly and present a food offering to Yahweh; it is a solemn assembly, and you must do no ordinary work.
+- **Dynamic (ODV):** For seven days, present food offerings to Yahweh. On the eighth day, hold a sacred assembly and present a food offering to Yahweh. It is a solemn assembly. Do no ordinary work.
 - *Exegetical Note:* TWO OSHB OVERRIDES, CHARTER LOCK & QERE PERPETUUM: Both tokens of אִשֶּׁה (#4, #13, H801, glossed ‘an offering made by fire’; Swete LXX ὁλοκαυτώματα) follow the CHARTER LOCK ‘food offering’ (whose elaborate seventy-bull descending quota across the seven days is detailed in Num 29:13–34!); token 16 הִוא is the Pentateuchal Qere Perpetuum (written הוא, pointed הִוא, 3fs agreeing with feminine עֲצֶרֶת). Crowns the seven-day feast with an eighth day (Tishri 22, later Jewish Shemini Atzeret, echoed in Neh 8:18 and John 7:37 ‘the last and greatest day of the festival’) designated locked עֲצֶרֶת (H6116, ‘solemn assembly / closing gathering,’ matching Num 29:35 and Deut 16:8; Swete LXX ἐξόδιον ‘closing festival’) under the Tier 2 festival work ban (כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ). Double H3068 verse (twenty-sixth and twenty-seventh of 36×).
 - *Septuagint (Swete LXX):* `ἑπτὰ ἡμέρας προσάξετε ὁλοκαυτώματα τῷ κυρίῳ· καὶ ἡ ἡμέρα ἡ ὀγδόη ἁγία κλητὴ ἔσται ὑμῖν, καὶ προσάξετε ὁλοκαυτώματα Κυρίῳ· ἐξόδιόν ἐστιν, πᾶν ἔργον λατρευτὸν οὐ ποιήσετε.`
 
@@ -6491,7 +6491,7 @@
 
 - **Analytical (OAV):** These [are] [the] appointed-times of YHWH, which you shall proclaim [as] sacred-convocations, to bring-near a food-offering to YHWH—burnt-offering and grain-offering, sacrifice and drink-offerings, [the] matter of a day on its day—
 - **Literary (OLV):** These are the appointed festivals of Yahweh that you shall proclaim as holy convocations, for presenting to Yahweh food offerings, burnt offerings and grain offerings, sacrifices and drink offerings, each on its proper day,
-- **Dynamic (ODV):** These are Yahweh’s appointed festivals that you must proclaim as sacred assemblies for presenting food offerings to Yahweh—burnt offerings and grain offerings, sacrifices and drink offerings, each on its appointed day—
+- **Dynamic (ODV):** These are Yahweh’s appointed festivals, which you must proclaim as sacred assemblies. Present food offerings to Yahweh: burnt offerings, grain offerings, sacrifices, and drink offerings, each on its day.
 - *Exegetical Note:* OSHB OVERRIDE & CHARTER LOCK: Token 10 אִשֶּׁה (H801, glossed ‘an offering made by fire’; Swete LXX καρπώματα) follows the CHARTER LOCK ‘food offering.’ Forms an intentional inclusio with vv. 2 and 4 (‘These are the appointed festivals of Yahweh...’), summarizing all four sacrificial categories offered across the annual calendar: locked burnt offering (עֹלָה H5930), grain offering (מִנְחָה H4503—note Swete LXX merges מִנְחָה and זֶבַח into a single θυσίας αὐτῶν), sacrifice (זֶבַח H2077), and drink offerings (נְסָכִים H5262), closing with the distributive idiom דְּבַר־יוֹם בְּיוֹמוֹ (‘each on its proper day,’ literally ‘the matter of a day in its day,’ cf. Exod 5:13; 16:4; Swete LXX τὸ καθ᾽ ἡμέραν εἰς ἡμέραν). Double H3068 verse (twenty-eighth and twenty-ninth of 36×).
 - *Septuagint (Swete LXX):* `αὗται αἱ ἑορταὶ Κυρὶῳ ἃς καλέσετε κλητὰς ἁγίας, ὥστε προσενέγκαι καρπώματα τῷ κυρίῳ, ὁλοκαυτώματα καὶ θυσίας αὐτῶν καὶ σπονδὰς αὐτῶν τὸ καθ᾽ ἡμέραν εἰς ἡμέραν·`
 
@@ -6500,7 +6500,7 @@
 
 - **Analytical (OAV):** besides [the] Sabbaths of YHWH, and besides your gifts, and besides all your vows, and besides all your freewill-offerings which you give to YHWH.
 - **Literary (OLV):** besides the Sabbaths of Yahweh, and besides your gifts, and besides all your vow offerings, and besides all your freewill offerings that you give to Yahweh.
-- **Dynamic (ODV):** in addition to Yahweh’s Sabbaths, and in addition to your gifts, all your vow offerings, and all your freewill offerings that you give to Yahweh.
+- **Dynamic (ODV):** These are in addition to Yahweh’s Sabbaths, your gifts, your vows, and your freewill offerings given to Yahweh.
 - *Exegetical Note:* Fourfold rhythmic repetition of compound preposition מִלְּבַד (‘besides / in addition to,’ בַּד H905; Swete LXX fourfold πλὴν) establishes the crucial liturgical principle repeated throughout Num 28–29 (cf. Num 29:39): public festival sacrifices NEVER replace or cancel the regular weekly Sabbath offerings (שַׁבְּתֹת יְהוָה) or individual Israelites’ personal gifts (מַתְּנוֹתֵיכֶם H4979), vows (נִדְרֵיכֶם H5088), and freewill offerings (נִדְבוֹתֵיכֶם H5071). Double H3068 verse (thirtieth and thirty-first of 36×).
 - *Septuagint (Swete LXX):* `πλὴν τῶν σαββάτων Κυρίου καὶ πλὴν τῶν δομάτων ὑμῶν καὶ πλὴν πασῶν τῶν εὐχῶν ὑμῶν καὶ πλὴν τῶν ἑκουσίων ὑμῶν ἃ ἂν δῶτε τῷ κυρίῳ.`
 
@@ -6509,7 +6509,7 @@
 
 - **Analytical (OAV):** Surely [Moreover], on [the] fifteenth day of the seventh month, when you gather-in [the] produce of the land, you shall celebrate [the] pilgrim-festival [feast] of YHWH seven days; on the first day [is] a solemn-rest, and on the eighth day [is] a solemn-rest.
 - **Literary (OLV):** On the fifteenth day of the seventh month, when you have gathered in the produce of the land, you shall celebrate the festival of Yahweh for seven days. On the first day shall be a solemn rest, and on the eighth day shall be a solemn rest.
-- **Dynamic (ODV):** So beginning on the fifteenth day of the seventh month, after you have gathered in the harvest of the land, celebrate Yahweh’s festival for seven days; the first day is a day of complete rest, and the eighth day is also a day of complete rest.
+- **Dynamic (ODV):** On the fifteenth day of the seventh month, after gathering the land’s produce, celebrate Yahweh’s festival for seven days. The first day is a day of complete rest. The eighth day is also a day of complete rest.
 - *Exegetical Note:* Opens a rich supplementary appendix on the agricultural and historical observance of the Festival of Booths (vv. 39–43) with emphatic particle אַךְ (H389; Swete LXX Καί). Explicitly links Tishri 15 with the autumn ‘Festival of Ingathering’ (חַג הָאָסִף, Exod 23:16; 34:22) via temporal infinitive בְּאָסְפְּכֶם אֶת־תְּבוּאַת הָאָרֶץ (‘when you have gathered in the produce of the land,’ אָסַף H622 + תְּבוּאָה H8393). Features cognate locked verb + noun תָּחֹגּוּ אֶת־חַג־יְהוָה (‘celebrate the festival of Yahweh,’ חָגַג H2287 + חַג H2282) and brackets the feast with two standalone locked שַׁבָּתוֹן rest days (Days 1 and 8, OAV ‘solemn-rest,’ OLV ‘solemn rest,’ ODV ‘day of complete rest’; Swete LXX ἀνάπαυσις). Thirty-second of 36× H3068 tokens in ch. 23.
 - *Septuagint (Swete LXX):* `Καὶ ἐν τῇ πεντεκαιδεκάτῃ ἡμέρᾳ τοῦ μηνὸς τοῦ ἑβδόμου τούτου, ὅταν συντελέσητε τὰ γενήματα τῆς γῆς, ἑορτάσατε τῷ κυρίῳ ζ᾽ ἡμέρας· τῇ ἡμέρᾳ τῇ πρώτῃ ἀνάπαυσις, καὶ τῇ ἡμέρᾳ τῇ ὀγδόῃ ἀνάπαυσις.`
 
@@ -6518,7 +6518,7 @@
 
 - **Analytical (OAV):** And you shall take for yourselves on the first day [the] fruit of splendid [majestic] trees, branches [palms] of palm-trees, and boughs of leafy [thick-foliaged] trees, and willows [poplars] of a brook [wadi]; and you shall rejoice before [the face of] YHWH your God seven days.
 - **Literary (OLV):** On the first day you shall take the fruit of majestic trees, palm branches, boughs of thick-foliaged trees, and willows beside the stream, and you shall rejoice before Yahweh your God for seven days.
-- **Dynamic (ODV):** On the first day you are to take choice fruit from majestic trees, palm branches, boughs of leafy trees, and willows from the streams, and rejoice before Yahweh your God for seven days.
+- **Dynamic (ODV):** On the first day, take choice fruit from majestic trees, palm branches, leafy boughs, and stream willows. Rejoice before Yahweh your God for seven days.
 - *Exegetical Note:* OSHB OVERRIDE: Token 18 אֱלֹהֵיכֶם (H430, ‘your God,’ fourth of 5× H430 tokens in ch. 23) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Prescribes the joyful botanical bouquet that became the classic Jewish Four Species (Arbaʿah Minim) of Sukkot (compare Neh 8:15, where branches also roofed the booths): (1) פְּרִי עֵץ הָדָר (‘fruit of splendid/majestic trees,’ H6529 + H6086 + H1926, traditionally identified as the fragrant citron [etrog]; Swete LXX καρπὸν ξύλου ὡραῖον); (2) כַּפֹּת תְּמָרִים (‘fronds/branches of date-palms,’ H3709 + H8558, lulav); (3) עֲנַף עֵץ־עָבֹת (‘boughs of leafy/interwoven-foliage trees,’ H6057 + H6086 + H5687, traditionally myrtle [hadas]); and (4) עַרְבֵי־נָחַל (‘willows/poplars of the wadi/brook,’ H6155 + H5158, aravah—note Swete LXX expands into two plants: ἰτέας καὶ ἄγνου κλάδους ‘willow and chaste-tree branches’!). Commanded joy (וּשְׂמַחְתֶּם לִפְנֵי יְהוָה אֱלֹהֵיכֶם, שָׂמַח H8055, cf. Deut 16:14–15) marks Booths as ‘the Season of our Rejoicing.’ SWETE LXX HOMOIOTELEUTON BRIDGE: Swete LXX attaches τοῦ ἐνιαυτοῦ (‘of the year,’ from בַּשָּׁנָה in MT 23:41a) directly onto the end of 23:40 after skipping 23:41a (see note on v. 41!). Thirty-third of 36× H3068 tokens in ch. 23. DSS WITNESS: 4Q24 (4QLevᵇ, DJD XII) preserves its sole isolated final fragment in Lev 23 right here at 23:40!
 - *Septuagint (Swete LXX):* `καὶ λήμψεσθε τῇ πρώτῃ καρπὸν ξύλου ὡραῖον καὶ κάλλυνθρα φοινίκων καὶ κλάδους ξύλου δασεῖς καὶ ἰτέας καὶ ἄγνου κλάδους ἐκ χειμάρρου, εὐφρανθῆναι ἔναντι Κυρίου τοῦ θεοῦ ὑμῶν ἑπτὰ ἡμέρας τοῦ ἐνιαυτοῦ·`
 
@@ -6527,7 +6527,7 @@
 
 - **Analytical (OAV):** And you shall celebrate it [as] a pilgrim-festival [feast] to YHWH seven days in the year; [it is] a statute forever throughout your generations; in the seventh month you shall celebrate it.
 - **Literary (OLV):** You shall celebrate it as a festival to Yahweh for seven days in the year. It is a perpetual statute throughout your generations; you shall celebrate it in the seventh month.
-- **Dynamic (ODV):** Celebrate this as a festival to Yahweh for seven days each year. This is a lasting statute for all generations to come; celebrate it in the seventh month.
+- **Dynamic (ODV):** Celebrate this festival to Yahweh seven days each year. It is a lasting statute for every generation. Celebrate it in the seventh month.
 - *Exegetical Note:* MAJOR SWETE LXX HOMOIOTELEUTON OMISSION (23:41a): Because MT 23:40b ends with שִׁבְעַת יָמִים (‘seven days’) and MT 23:41a repeats the exact same two words שִׁבְעַת יָמִים (‘seven days’), the Vorlage or scribe of Swete LXX (Codex Vaticanus) suffered textbook parablepsis/homoioteleuton—jumping straight from שִׁבְעַת יָמִים at the end of v. 40 to שִׁבְעַת יָמִים inside v. 41a, omitting the entire opening clause וְחַגֹּתֶם אֹתוֹ חַג לַיהוָה שִׁבְעַת יָמִים (‘and you shall celebrate it as a festival to Yahweh seven days’), attaching בַּשָּׁנָה (τοῦ ἐνιαυτοῦ) to the end of v. 40, and beginning v. 41 abruptly with νόμιμον αἰώνιον (‘a perpetual statute’). MT preserves the complete original text, confirmed by the cognate framing וְחַגֹּתֶם אֹתוֹ חַג ... תָּחֹגּוּ אֹתוֹ (locked חָגַג H2287 + חַג H2282) and locked חֻקַּת עוֹלָם (‘a perpetual/lasting statute’). Thirty-fourth of 36× H3068 tokens in ch. 23. (Zero extant Qumran fragments survive across 23:41–44.)
 - *Septuagint (Swete LXX):* `νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν. ἐν τῷ μηνὶ τῷ ἑβδόμῳ ἑορτάσετε αὐτήν·`
 
@@ -6536,7 +6536,7 @@
 
 - **Analytical (OAV):** In the booths you shall dwell seven days; every native-born in Israel shall dwell in the booths,
 - **Literary (OLV):** You shall dwell in booths for seven days. All who are native-born in Israel shall dwell in booths,
-- **Dynamic (ODV):** You must live in temporary shelters for seven days; every native-born Israelite must live in temporary shelters,
+- **Dynamic (ODV):** Live in temporary shelters for seven days. Every native-born Israelite must live in shelters,
 - *Exegetical Note:* Commands Israel to dwell (יָשַׁב H3427, ‘sit / live / dwell’) for seven days in temporary leafy huts/booths (בַּסֻּכֹּת, סֻכָּה H5521; Swete LXX ἐν σκηναῖς). Notice the grammatical constructio ad sensum in the second clause: collective singular subject כָּל־הָאֶזְרָח בְּיִשְׂרָאֵל (locked אֶזְרָח H249, ‘every native-born person in Israel’; Swete LXX πᾶς ὁ αὐτόχθων) takes plural verb יֵשְׁבוּ (‘they shall dwell,’ regularized to singular κατοικήσει in Swete LXX). Historically, living in booths recalled both seasonal vineyard/harvest field-huts and Israel’s wilderness journey (v. 43).
 - *Septuagint (Swete LXX):* `ἐν σκηναῖς κατοικήσετε ἑπτὰ ἡμέρας, πᾶς ὁ αὐτόχθων ἐν Ἰσραὴλ κατοικήσει ἐν σκηναῖς·`
 
@@ -6545,7 +6545,7 @@
 
 - **Analytical (OAV):** in-order-that your generations may know that in the booths I caused [the] sons of Israel to dwell when I brought them out from [the] land of Egypt; I [am] YHWH your God.’”
 - **Literary (OLV):** so that your generations may know that I made the people of Israel dwell in booths when I brought them out of the land of Egypt. I am Yahweh your God.’”
-- **Dynamic (ODV):** so that your descendants will know that I had the Israelites live in temporary shelters when I brought them out of the land of Egypt. I am Yahweh your God.’”
+- **Dynamic (ODV):** so your descendants know I had the Israelites live in shelters when I brought them out of Egypt. I am Yahweh your God.’”
 - *Exegetical Note:* OSHB OVERRIDE: Token 16 אֱלֹהֵיכֶם (H430, ‘your God,’ fifth and final H430 token in ch. 23) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Historicizes the autumn harvest celebration as living intergenerational pedagogy (לְמַעַן יֵדְעוּ דֹרֹתֵיכֶם ‘so that your generations may know,’ echoing the first wilderness campsite Succoth [‘Booths’] in Exod 12:37; 13:20): by stepping outside solid stone houses into fragile branch-roofed shelters for seven days each year, every generation relives Israel’s vulnerability and Yahweh’s sheltering providence in the Exodus! SWETE LXX VARIANT: Swete LXX reads ὅπως ἴδωσιν (‘so that they may see’) instead of MT יֵדְעוּ (‘may know’—likely an inner-Greek spelling confusion between εἰδῶσιν ‘know’ and ἴδωσιν ‘see’). Closes both the inner address and Yahweh’s fifth speech block (opened in v. 34) with the second and final אֲנִי יְהוָה אֱלֹהֵיכֶם refrain in ch. 23 (thirty-fifth of 36× H3068 tokens).
 - *Septuagint (Swete LXX):* `ὅπως ἴδωσιν αἱ γενεαὶ ὑμῶν ὅτι ἐν σκηναῖς κατοίκισα τοὺς υἱοὺς Ἰσραὴλ ἐν τῷ ἐξαγαγεῖν με αὐτοὺς ἐκ γῆς Αἰγύπτου. ἐγὼ Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -6554,7 +6554,7 @@
 
 - **Analytical (OAV):** And Moses declared [spoke] [the] appointed-times of YHWH to [the] sons of Israel.
 - **Literary (OLV):** Thus Moses declared to the people of Israel the appointed festivals of Yahweh.
-- **Dynamic (ODV):** So Moses announced all of Yahweh’s appointed festivals to the Israelites.
+- **Dynamic (ODV):** So Moses announced Yahweh’s appointed festivals to the Israelites.
 - *Exegetical Note:* Brief narrative compliance colophon sealing the entire sacred calendar of Leviticus 23 (closing the frame opened at 23:1–2): Piel wayyiqtol וַיְדַבֵּר מֹשֶׁה אֶת־מֹעֲדֵי יְהוָה (‘and Moses spoke/declared the appointed festivals of Yahweh,’ using locked מוֹעֵד H4150 in direct-object construction, Swete LXX καὶ ἐλάλησεν Μωυσῆς τὰς ἑορτὰς Κυρίου). Thirty-sixth and final H3068 token in Leviticus 23.
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν Μωυσῆς τὰς ἑορτὰς Κυρίου τοῖς υἱοῖς Ἰσραήλ.`
 
@@ -6585,7 +6585,7 @@
 
 - **Analytical (OAV):** Outside [the] curtain [inner-veil] of the testimony in [the] tent of meeting, Aaron shall arrange [tend] it from evening until morning before [the face of] YHWH continually—a statute of perpetuity [forever] throughout your generations.
 - **Literary (OLV):** Outside the curtain of the testimony in the tent of meeting, Aaron shall tend it from evening until morning before Yahweh continually; it shall be a perpetual statute throughout your generations.
-- **Dynamic (ODV):** Outside the inner curtain that shields the covenant tablets in the tent of meeting, Aaron must tend the lamp from evening until morning in the presence of Yahweh continually. This is a lasting statute for all your generations.
+- **Dynamic (ODV):** Outside the inner curtain of the covenant tablets in the tent of meeting, Aaron must tend the lamp from evening until morning before Yahweh continually. This is a lasting statute for your generations.
 - *Exegetical Note:* Closely parallels Exod 27:21, anchoring the lampstand’s location outside locked פָּרֹכֶת הָעֵדֻת (‘the curtain of the testimony,’ H6532 + H5715—the second and final occurrence of עֵדוּת in Leviticus after 16:13, referring to the Decalogue tablets inside the Ark) within locked אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX σκηνῇ τοῦ μαρτυρίου). Qal yiqtol יַעֲרֹךְ (עָרַךְ H6186, ‘arrange / set in order / tend’) links the tending of the lamps (vv. 3–4) directly to the arranging of the twelve loaves (v. 8, cognate with מַעֲרָכוֹת in v. 6). NOTABLE SWETE LXX HARMONIZATION: Whereas MT names Aaron alone here (אַהֲרֹן), Swete LXX harmonizes with Exod 27:21 by expanding to Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ (‘Aaron and his sons’) with plural verb καύσουσιν (‘shall burn’). Concludes with locked Priestly formula חֻקַּת עוֹלָם לְדֹרֹתֵיכֶם (‘a perpetual/lasting statute throughout your generations,’ H2708 + H5769). Second of 12× H3068 tokens in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `ἔξωθεν τοῦ καταπετάσματος ἐν τῇ σκηνῇ τοῦ μαρτυρίου· καύσουσιν αὐτὸν Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ ἀπὸ ἑσπέρας ἕως πρωὶ ἐνώπιον Κυρίου ἐνδελεχῶς· νόμιμον αἰώνιον εἰς τὰς γενεὰς ὑμῶν.`
 
@@ -6594,7 +6594,7 @@
 
 - **Analytical (OAV):** Upon the pure lampstand he shall arrange [tend] the lamps before [the face of] YHWH continually.
 - **Literary (OLV):** He shall tend the lamps on the pure lampstand before Yahweh continually.
-- **Dynamic (ODV):** He must keep the lamps in order on the pure lampstand in the presence of Yahweh continually.
+- **Dynamic (ODV):** He must tend the lamps on the pure lampstand before Yahweh continually.
 - *Exegetical Note:* OSHB OVERRIDE: Token 1 עַל (H5921, ‘upon / on’) prints erroneous gloss ‘forasmuch as.’ Features the SOLE occurrence of locked מְנוֹרָה (H4501, ‘lampstand,’ Swete LXX λυχνίας; never archaic ‘candlestick’) in Leviticus, qualified by locked טָהוֹר (H2889, ‘pure’—referring to its unalloyed pure-gold construction, Exod 25:31; 31:8; 39:37). Notice MT shifts from singular collective נֵר (‘lamp,’ v. 2) to plural הַנֵּרוֹת (‘the lamps,’ the seven oil lamps atop the branches of the menorah, Exod 25:37). SWETE LXX VARIANTS: Swete LXX shifts 3ms יַעֲרֹךְ to 2mp καύσετε (‘you shall burn’) and replaces final תָּמִיד (‘continually’) with ἕως τὸ πρωί (‘until the morning,’ echoing v. 3). Third of 12× H3068 tokens in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `ἐπὶ τῆς λυχνίας τῆς καθαρᾶς καύσετε τοὺς λύχνους ἔναντι Κυρίου ἕως τὸ πρωί.`
 
@@ -6623,7 +6623,7 @@
 
 - **Analytical (OAV):** And you shall put upon [each] row pure frankincense, and it shall be for the bread as a memorial-portion, a food-offering [gift-offering] to YHWH.
 - **Literary (OLV):** You shall put pure frankincense on each row, that it may go with the bread as a memorial portion, as a food offering to Yahweh.
-- **Dynamic (ODV):** Put pure frankincense beside each row as a memorial portion representing the bread, a food offering to Yahweh.
+- **Dynamic (ODV):** Put pure frankincense beside each row as a memorial portion for the bread, a food offering to Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE & CHARTER LOCK: Token 2 עַל (H5921, ‘upon / beside’) prints ‘forasmuch as’; token 9 אִשֶּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering’ (‘food-offering [gift-offering]’ in OAV)—indeed, Lev 24:7–9 is a primary biblical proof that אִשֶּׁה encompasses unburned cultic food gifts, since the twelve loaves are eaten completely by the priests (v. 9) while the pure frankincense (לְבֹנָה זַכָּה, H3828 + H2134, placed in golden bowls atop or beside each row) serves as the bread’s אַזְכָּרָה (‘memorial portion,’ H234, cf. Lev 2:2, 9, 16) burned on the altar each Sabbath. MAJOR SWETE LXX PLUS: Swete LXX explicitly adds καὶ ἅλα (‘and salt’—λίβανον καθαρὸν καὶ ἅλα), harmonizing the Bread of the Presence with the salt-of-the-covenant command of Lev 2:13 (and renders אִשֶּׁה as προκείμενα ‘set forth’!). Fifth of 12× H3068 tokens in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἐπιθήσετε ἐπὶ τὸ θέμα λίβανον καθαρὸν καὶ ἅλα, καὶ ἔσονται εἰς ἄρτους εἰς ἀνάμνησιν προκείμενα τῷ κυρίῳ.`
 
@@ -6632,7 +6632,7 @@
 
 - **Analytical (OAV):** On [each] Sabbath day, on [each] Sabbath day he shall arrange it before [the face of] YHWH continually, from [on behalf of] [the] sons of Israel, [as] a covenant of perpetuity [forever].
 - **Literary (OLV):** Every Sabbath day he shall arrange it before Yahweh continually; it is from the people of Israel as an everlasting covenant.
-- **Dynamic (ODV):** Every Sabbath day this bread must be set out in order before Yahweh continually on behalf of the Israelites, as an everlasting covenant.
+- **Dynamic (ODV):** Every Sabbath day, arrange it before Yahweh continually on behalf of the Israelites as an everlasting covenant.
 - *Exegetical Note:* Distributive Hebrew repetition בְּיוֹם הַשַּׁבָּת בְּיוֹם הַשַּׁבָּת (lit. ‘on the Sabbath day, on the Sabbath day,’ locked שַׁבָּת H7676) expresses regular weekly renewal: fresh loaves replace the previous week’s twelve every Sabbath (cf. 1 Chr 9:32). Impersonal/priestly 3ms יַעַרְכֶנּוּ (‘he shall arrange it,’ עָרַךְ H6186, rendered passively in Swete LXX προθήσεται ‘shall be set forth’) presents the twelve-tribe bread מֵאֵת בְּנֵי־יִשְׂרָאֵל (‘from the people of Israel’; Swete LXX paraphrases ἐνώπιον ‘before’) as a striking בְּרִית עוֹלָם (‘everlasting covenant,’ locked בְּרִית H1285 + עוֹלָם H5769)—a perpetual weekly table-sign of Israel’s unbroken covenant fellowship before Yahweh. Sixth of 12× H3068 tokens in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `τῇ ἡμέρᾳ τῶν σαββάτων προθήσεται ἔναντι Κυρίου διὰ παντός, ἐνώπιον τῶν υἱῶν Ἰσραήλ διαθήκην αἰώνιον.`
 
@@ -6641,7 +6641,7 @@
 
 - **Analytical (OAV):** And it shall belong to Aaron and to his sons, and they shall eat it in a holy place, for holiness of holinesses [most holy] [is] it to him from [the] food-offerings of YHWH, [as] a perpetual due.”
 - **Literary (OLV):** It shall belong to Aaron and his sons, and they shall eat it in a holy place, for it is most holy to him from the food offerings of Yahweh, a perpetual due.”
-- **Dynamic (ODV):** It belongs to Aaron and his sons, who must eat it in a holy place, because it is a most holy portion for them from Yahweh’s food offerings—a permanent share.”
+- **Dynamic (ODV):** It belongs to Aaron and his sons. They must eat it in a holy place, because it is most holy from Yahweh’s food offerings, a permanent share.”
 - *Exegetical Note:* CHARTER LOCK: Token 12 מֵאִשֵּׁי (plural construct of אִשֶּׁה H801, OSHB gloss ‘an offering made by fire’) renders locked ‘food offerings,’ confirming once again that unburned sanctuary bread belongs among the אִשֵּׁי יְהוָה! Feminine verb וְהָיְתָה (‘and it shall belong,’ agreeing with feminine הַמַּעֲרֶכֶת ‘the arranged bread’ or collective לֶחֶם) transitions smoothly to masculine suffixes וַאֲכָלֻהוּ / הוּא (‘they shall eat it ... it is’). Superlative construct קֹדֶשׁ קָדָשִׁים (‘most holy,’ locked קֹדֶשׁ H6944) restricts consumption of the removed loaves to Aaron’s priestly family בְּמָקוֹם קָדֹשׁ (‘in a holy place,’ i.e., the Tabernacle courtyard; compare the famous emergency exception granted to David’s hungry companions in 1 Sam 21:1–6, cited by Jesus in Matt 12:3–4; Mark 2:25–26; Luke 6:3–4!). Concludes with חָק־עוֹלָם (‘a perpetual due / permanent share,’ H2706 + H5769), closing Yahweh’s first speech (vv. 2–9). Seventh of 12× H3068 tokens in ch. 24. DOUBLE DSS WITNESS: 11QpaleoLevᵃ (11Q1, strictly extant 24:9–14) begins its Leviticus 24 band here alongside 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἔσται Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ, καὶ φάγονται αὐτὰ ἐν τόπῳ ἁγίῳ· ἔστιν γὰρ ἅγια τῶν ἁγίων τοῦτο αὐτῶν ἀπὸ τῶν θυσιαζομένων τῷ κυρίῳ, νόμιμον αἰώνιον.`
 
@@ -6652,7 +6652,7 @@
 
 - **Analytical (OAV):** And a son of an Israelite woman went out—and he [was] [the] son of an Egyptian man—among [the] sons of Israel; and [the] son of the Israelite woman and an Israelite man fought [quarreled] in the camp.
 - **Literary (OLV):** Now the son of an Israelite woman, whose father was an Egyptian, went out among the people of Israel; and the son of the Israelite woman and an Israelite man broke into a fight in the camp.
-- **Dynamic (ODV):** Now a man whose mother was an Israelite and whose father was an Egyptian went out among the Israelites, and a fight broke out in the camp between him and an Israelite man.
+- **Dynamic (ODV):** A man whose mother was Israelite and whose father was Egyptian went out among the Israelites. He and an Israelite man began fighting in the camp.
 - *Exegetical Note:* FOUR CRITICAL OSHB OVERRIDES: Both יִשְׂרְאֵלִית (#4, #15, H3482) print erroneous gloss ‘Jisreelitess’ and הַיִּשְׂרְאֵלִי (#17, H3481) prints ‘a Jisreelite’—ALL THREE mean ‘Israelite’ (never Jezreelite!); token 12 וַיִּנָּצוּ (Niphal wayyiqtol 3mp of נָצָה H5327a, ‘fought / quarreled / brawled’; Swete LXX ἐμαχέσαντο, cf. Exod 2:13; 21:22) prints erroneous homograph gloss ‘fall in ruins’ (H5327b). WLC opens a major paragraph break introducing Pericope 3 (vv. 10–16)—the only narrative legal case study in Leviticus outside ch. 10 (Nadab and Abihu). Disjunctive circumstantial clause וְהוּא בֶּן־אִישׁ מִצְרִי (‘whose father was an Egyptian,’ recalling the ‘mixed multitude’ of Exod 12:38) creates the exact jurisdictional question the narrative resolves: because patrilineal descent determined tribal membership in Israel, does a man of mixed Egyptian paternity living in the camp (מַחֲנֶה H4264) stand under the same capital blasphemy statute as a native Israelite? DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ, extant 24:9–14) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Καὶ ἐξῆλθεν υἱὸς γυναικὸς Ἰσραηλείτιδος, καὶ οὗτος ἦν υἱὸς Αἰγυπτίου ἐν τοῖς υἱοῖς Ἰσραήλ. καὶ ἐμαχέσαντο ἐν τῇ παρεμβολῇ ὁ ἐκ τῆς Ἰσραηλείτιδος καὶ ὁ ἄνθρωπος ὁ Ἰσραηλείτης,`
 
@@ -6688,7 +6688,7 @@
 
 - **Analytical (OAV):** “Bring-out the one-who-cursed to outside the camp, and let all the hearers lean [lay] their hands upon his head, and let all the congregation stone him.
 - **Literary (OLV):** “Bring the one who cursed outside the camp, and let all who heard him lay their hands on his head, and let the whole congregation stone him.
-- **Dynamic (ODV):** “Take the one who uttered the curse outside the camp. All who heard him must lay their hands on his head, and then the entire community must stone him to death.
+- **Dynamic (ODV):** “Take the one who cursed outside the camp. All who heard him must lay their hands on his head. Then the entire community must stone him.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Token 3 הַמְקַלֵּל (Piel active participle of קָלַל H7043, ‘the one who cursed’) prints Qal ‘be slight’; token 12 עַל (H5921, ‘upon / on’) prints ‘forasmuch as’; token 13 רֹאשׁוֹ (רֹאשׁ H7218, ‘his head’) prints erroneous proper-name gloss ‘Rôsh.’ Opens Yahweh’s judicial response (vv. 14–22). Execution takes place outside the sacred perimeter of the camp (מִחוּץ לַמַּחֲנֶה, locked מַחֲנֶה H4264; Swete LXX ἔξω τῆς παρεμβολῆς). Uniquely in biblical criminal procedure, all witnesses who heard the blasphemy (כָל־הַשֹּׁמְעִים) lean their hands upon the offender’s head (וְסָמְכוּ ... אֶת־יְדֵיהֶם עַל־רֹאשׁוֹ, סָמַךְ H5564)—both testifying to his guilt and ritually transferring the defiling contamination of the overheard curse back onto the blasphemer’s own head before the whole congregation (locked עֵדָה H5712) stones him (רָגַם H7275). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ, reaching its final extant verse of ch. 24 here; completely lacunose across 24:15–23) and 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `Ἐξάγαγε τὸν καταρασάμενον ἔξω τῆς παρεμβολῆς, καὶ ἐπιθήσουσιν πάντες οἱ ἀκούσαντες τὰς χεῖρας αὐτῶν ἐπὶ τὴν κεφαλὴν αὐτοῦ, καὶ λιθοβολήσουσιν αὐτὸν πᾶσα ἡ συναγωγή.`
 
@@ -6706,7 +6706,7 @@
 
 - **Analytical (OAV):** And [the] one blaspheming [piercing] [the] name of YHWH—dying he shall be put to death; stoning all the congregation shall stone him; like the sojourner [resident-alien], like the native-born, when he blasphemes [pierces] [the] Name, he shall be put to death.
 - **Literary (OLV):** Whoever blasphemes the name of Yahweh shall surely be put to death; the whole congregation shall certainly stone him. The resident alien as well as the native-born, when he blasphemes the Name, shall be put to death.
-- **Dynamic (ODV):** Anyone who blasphemes the name of Yahweh must certainly be put to death; the entire community must stone him. Whether resident alien or native-born, when he blasphemes the Name, he must be put to death.
+- **Dynamic (ODV):** Whoever blasphemes the name of Yahweh must surely be put to death. The entire community must stone him. Resident alien or native-born, whoever blasphemes the Name must be put to death.
 - *Exegetical Note:* CRITICAL PHILOLOGICAL & SECOND TEMPLE HISTORY LANDMARK — נָקַב (H5344) vs. SWETE LXX ὀνομάζων: Intensifies v. 15 with twin infinitive absolute constructions—מוֹת יוּמָת (‘dying he shall be put to death / shall surely be put to death,’ H4191) and רָגוֹם יִרְגְּמוּ־בוֹ (‘stoning they shall stone him / shall certainly stone him,’ H7275)—executed corporately by כָּל־הָעֵדָה (‘all the congregation’; Swete LXX expands to πᾶσα συναγωγὴ Ἰσραήλ) and binding כַּגֵּר כָּאֶזְרָח (‘the resident alien as well as the native-born,’ locked גֵּר H1616 + אֶזְרָח H249), directly resolving the mixed-parentage question of v. 10. Both participle נֹקֵב (‘blaspheming [piercing]’) and infinitive construct בְּנָקְבוֹ (‘when he blasphemes [pierces]’) derive from נָקַב (H5344, parallel to Piel קָלַל ‘curse’ in vv. 11, 14–15, 23). Crucially, however, Swete LXX translates נָקַב via its alternate sense ‘designate/utter by name’: ὀνομάζων δὲ τὸ ὄνομα Κυρίου θανάτῳ θανατούσθω ... ἐν τῷ ὀνομάσαι αὐτὸν τὸ ὄνομα Κυρίου τελευτάτω (‘Whoever names/pronounces the name of the Lord shall surely be put to death ... when he utters the name of the Lord, let him die,’ also expanding anarthrous שֵׁם in v. 16b to ‘the name of the Lord’)! That Alexandrian Greek rendering became the foundational Second Temple halakhic proof-text forbidding vocalization of the Tetragrammaton (יהוה), directly shaping the HaShem (‘the Name’) and ʾădōnāy/Κύριος substitution traditions. Tenth of 12× H3068 tokens in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ, sole verified Qumran witness extant at 24:16).
 - *Septuagint (Swete LXX):* `ὀνομάζων δὲ τὸ ὄνομα Κυρίου θανάτῳ θανατούσθω· λίθοις λιθοβολείτω αὐτὸν πᾶσα συναγωγὴ Ἰσραήλ· ἐάν τε προσήλυτος ἐάν τε αὐτόχθων, ἐν τῷ ὀνομάσαι αὐτὸν τὸ ὄνομα Κυρίου τελευτάτω.`
 
@@ -6735,7 +6735,7 @@
 
 - **Analytical (OAV):** And a man who puts [inflicts] a defect [injury] in his fellow-citizen—as he has done, so shall it be done to him:
 - **Literary (OLV):** If anyone injures his neighbor, as he has done, so shall it be done to him:
-- **Dynamic (ODV):** If anyone inflicts a permanent injury on a fellow citizen, whatever he has done must be done to him:
+- **Dynamic (ODV):** If anyone injures a fellow citizen, whatever he did must be done to him:
 - *Exegetical Note:* OSHB OVERRIDE: Token 8 כֵּן (H3651, ‘so / thus’) prints erroneous gloss ‘forasmuch as.’ Remarkably applies the exact same noun מוּם (‘defect / disfigurement / blemish,’ H3971; Swete LXX μῶμον) that defined physical disqualifications of priests and sacrificial animals in Lev 21–22 to permanent bodily injury inflicted upon a locked עָמִית (‘fellow citizen / neighbor,’ H5997)—underscoring the sacred wholeness of every human body created in God’s image. Parallel Qal/Niphal cadence כַּאֲשֶׁר עָשָׂה כֵּן יֵעָשֶׂה לּוֹ (‘as he has done, so shall it be done to him’) introduces the centerpiece talionic formula of v. 20. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ ἐάν τις δῷ μῶμον τῷ πλησίον, ὡς ἐποίησεν αὐτῷ, ὡσαύτως ἀντιποιηθήσεται αὐτῷ·`
 
@@ -6744,7 +6744,7 @@
 
 - **Analytical (OAV):** fracture for fracture, eye for eye, tooth for tooth; as he puts [inflicts] a defect [injury] in a person, so shall it be put [inflicted] on him.
 - **Literary (OLV):** fracture for fracture, eye for eye, tooth for tooth; whatever injury he has given a person shall be given to him.
-- **Dynamic (ODV):** fracture for fracture, eye for eye, tooth for tooth; whatever injury he inflicts on another person must be inflicted on him in return.
+- **Dynamic (ODV):** fracture for fracture, eye for eye, tooth for tooth. As he injured another person, so it must be done to him.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Both tokens of עַיִן (#4, #6, H5869, ‘eye’) print erroneous geographic gloss ‘spring; partridge-spring; dragon-spring’; token 14 כֵּן (H3651, ‘so’) prints ‘forasmuch as.’ States the classic biblical lex talionis triad—שֶׁבֶר תַּחַת שֶׁבֶר (‘fracture for fracture,’ H7667; Swete LXX σύντριμμα ἀντὶ συντρίμματος), עַיִן תַּחַת עַיִן (‘eye for eye’), שֵׁן תַּחַת שֵׁן (‘tooth for tooth,’ H8127)—closely paralleling Exod 21:24 and Deut 19:21 (and cited by Jesus in Matt 5:38). Far from licensing personal vengeance, biblical lex talionis functioned judicially to curb escalating blood-feuds by capping penalties strictly at exact equivalence, and—unlike Hammurabi’s Code (which varied penalties by social class)—applied identically to every human person (בָּאָדָם), with rabbinic jurisprudence administering non-fatal injuries via calibrated monetary restitution (cf. Exod 21:18–19; Num 35:31). Notice parallel active/passive יִתֵּן ... יִנָּתֶן (Qal/Niphal of נָתַן H5414). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `σύντριμμα ἀντὶ συντρίμματος, ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ, ὀδόντα ἀντὶ ὀδόντος, καθότι ἂν δῷ μῶμον τῷ ἀνθρώπῳ, οὕτως δοθήσεται αὐτῷ.`
 
@@ -6753,7 +6753,7 @@
 
 - **Analytical (OAV):** And [the] one striking [down] a domestic-animal shall repay it, and [the] one striking [down] a human shall be put to death.
 - **Literary (OLV):** Whoever kills an animal shall make restitution for it, and whoever kills a human being shall be put to death.
-- **Dynamic (ODV):** Whoever kills an animal must make restitution for it, but whoever kills a human being must be put to death.
+- **Dynamic (ODV):** Whoever kills an animal must repay it. Whoever kills a human being must be put to death.
 - *Exegetical Note:* Compact 6-token chiastic summary inverting vv. 17–18 (animal restitution first, human capital punishment second) to seal the proportionate-justice unit. NOTABLE SWETE LXX MINUS: Swete LXX omits the entire first clause (וּמַכֵּה בְהֵמָה יְשַׁלְּמֶנָּה ‘whoever kills an animal shall make restitution for it’)—an apparent scribal eye-skip (homoioarchton) from the first וּמַכֵּה to the second וּמַכֵּה—retaining only the human homicide sentence (ὃς ἂν πατάξῃ ἄνθρωπον, καὶ ἀποθάνῃ, θανάτῳ θανατούσθω). DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `ὃς ἂν πατάξῃ ἂνθρωπον, καὶ ἀποθάνῃ, θανάτῳ θανατούσθω·`
 
@@ -6762,7 +6762,7 @@
 
 - **Analytical (OAV):** One standard-of-justice [judgment] shall there be for you; as for the sojourner [resident-alien], so for the native-born it shall be, for I [am] YHWH your God.’”
 - **Literary (OLV):** You shall have one standard of justice; it shall be the same for the resident alien as for the native-born, for I am Yahweh your God.’”
-- **Dynamic (ODV):** You must have one standard of justice, applying equally to the resident alien and the native-born, for I am Yahweh your God.’”
+- **Dynamic (ODV):** Have one standard of justice for the resident alien and the native-born alike. I am Yahweh your God.’”
 - *Exegetical Note:* OSHB OVERRIDE: Token 11 אֱלֹהֵיכֶם (H430, ‘your God,’ second and final H430 token in ch. 24) prints ‘rulers; judges; angels.’ Crowns the entire legal block (vv. 15–22) with the Torah’s landmark principle of universal civic equality before the law: מִשְׁפַּט אֶחָד (locked מִשְׁפָּט H4941 in construct before cardinal אֶחָד, ‘one standard of justice’; Swete LXX δικαίωσις μία) applies identically כַּגֵּר כָּאֶזְרָח (‘for the resident alien as for the native-born,’ echoing v. 16, Exod 12:49, and Num 15:16, 29), protecting resident aliens from second-class status while holding them equally accountable to covenant law. Sealed by the sole אֲנִי יְהוָה אֱלֹהֵיכֶם Holiness Code refrain in ch. 24, closing both Moses’s nested statutory quote (opened in v. 15) and Yahweh’s outer oracle (opened in v. 14). Eleventh of 12× H3068 tokens in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ).
 - *Septuagint (Swete LXX):* `δικαίωσις μία ἔσται τῷ προσηλύτῳ καὶ τῷ ἐνχωρίῳ, ὅτι ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -6771,7 +6771,7 @@
 
 - **Analytical (OAV):** And Moses spoke to [the] sons of Israel, and they brought-out the one-who-cursed to outside the camp and stoned him [with] stone[s]; and [the] sons of Israel did just as YHWH had commanded Moses.
 - **Literary (OLV):** Then Moses spoke to the people of Israel, and they brought the one who had cursed outside the camp and stoned him with stones. Thus the people of Israel did just as Yahweh had commanded Moses.
-- **Dynamic (ODV):** So Moses spoke to the Israelites, and they took the one who had uttered the curse outside the camp and stoned him to death. The Israelites did just as Yahweh had commanded Moses.
+- **Dynamic (ODV):** So Moses spoke to the Israelites. They took the one who cursed outside the camp and stoned him. The Israelites did just as Yahweh commanded Moses.
 - *Exegetical Note:* OSHB OVERRIDE: Token 8 הַמְקַלֵּל (Piel active participle of קָלַל H7043, ‘the one who had cursed’) prints Qal ‘be slight.’ Reports Israel’s prompt execution of the divine sentence from v. 14 using collective singular adverbial accusative אָבֶן (‘with stone[s],’ H68; Swete LXX plural ἐν λίθοις), and closes the chapter with the signature Priestly obedience formula וּבְנֵי־יִשְׂרָאֵל עָשׂוּ כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה (‘and the people of Israel did just as Yahweh had commanded Moses,’ echoing Lev 8:36; 16:34). Twelfth and final H3068 token in ch. 24. DSS WITNESS: 4Q24 (4QLevᵇ, closing its fragmentary ch. 24 coverage 24:2–23).
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν Μωσῆς τοῖς υἱοῖς Ἰσραήλ, καὶ ἐξήγαγον τὸν καταρασάμενον ἔξω τῆς παρεμβολῆς καὶ ἐλιθοβόλησαν αὐτὸν ἐν λίθοις· καὶ οἱ υἱοὶ Ἰσραὴλ ἐποίησαν καθὰ συνέταξεν Κύριος τῷ Μωυσῇ.`
 
@@ -6793,7 +6793,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel and say to them, ‘When you come into the land that I [am] giving to you, then the land shall rest [keep] a Sabbath to YHWH.
 - **Literary (OLV):** “Speak to the people of Israel and say to them, ‘When you come into the land that I am giving you, the land shall keep a Sabbath to Yahweh.
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘When you enter the land that I am giving you, the land itself must observe a Sabbath rest to Yahweh.
+- **Dynamic (ODV):** “Tell the Israelites, ‘When you enter the land I am giving you, the land must keep a Sabbath to Yahweh.
 - *Exegetical Note:* Opens Yahweh’s sweeping Sinai legislation (vv. 2–55) and Moses’s nested proclamation to Israel (running continuously through v. 55). Extends the Sabbath rhythm of creation (Gen 2:2–3) and the weekly seventh day directly to the arable soil itself via cognate verb-and-noun pairing וְשָׁבְתָה הָאָרֶץ שַׁבָּת לַיהוָה (locked שָׁבַת H7673 ‘rest / cease’ + locked שַׁבָּת H7676 ‘Sabbath’; Swete LXX ἀναπαύσεται ἡ γῆ ... σάββατα τῷ κυρίῳ), establishing that the promised land is never a mere commodity to be exhausted. NOTABLE SWETE LXX PLUS: Swete LXX repeats the relative clause ἣν ἐγὼ δίδωμι ὑμῖν (‘which I give to you’) a second time after ἡ γῆ. Second of 6× H3068 tokens in ch. 25.
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἐρεῖς πρὸς αὐτούς Ἐὰν εἰσέλθητε εἰς τὴν γῆν ἣν ἐγὼ δίδωμι ὑμῖν, καὶ ἀναπαύσεται ἡ γῆ ἣν ἐγὼ δίδωμι ὑμῖν σάββατα τῷ κυρίῳ.`
 
@@ -6802,7 +6802,7 @@
 
 - **Analytical (OAV):** Six years you shall sow your field, and six years you shall prune your vineyard, and you shall gather in its yield [produce].
 - **Literary (OLV):** For six years you shall sow your field, and for six years you shall prune your vineyard and gather in its produce;
-- **Dynamic (ODV):** For six years you may sow your fields and prune your vineyards and gather in their crops.
+- **Dynamic (ODV):** For six years, sow your fields, prune your vineyards, and gather their crops.
 - *Exegetical Note:* Expands the seventh-year fallow law of Exod 23:10–11 into a full agrarian rhythm, pairing grain cultivation (זָרַע H2232, ‘sow your field’) with viticulture (זָמַר H2168, ‘prune your vineyard,’ Swete LXX τεμεῖς—distinct homograph from זָמַר ‘make music / sing praise’). Feminine 3fs suffix on תְּבוּאָתָהּ (‘its yield / produce,’ תְּבוּאָה H8393) refers back to feminine הָאָרֶץ (‘the land,’ v. 2). Notice the smooth covenantal alternation between 2mp Israel (v. 2) and distributive 2ms landowner (‘your field ... your vineyard’) throughout vv. 3–7.
 - *Septuagint (Swete LXX):* `ἓξ ἔτη σπερεῖς τὸν ἀγρόν σου, καὶ ἓξ ἔτη τεμεῖς τὴν ἄμπελόν σου καὶ συνάξεις τὸν καρπὸν αὐτῆς·`
 
@@ -6811,7 +6811,7 @@
 
 - **Analytical (OAV):** And in the seventh year a Sabbath of solemn-rest shall there be for the land, a Sabbath to YHWH; your field you shall not sow, and your vineyard you shall not prune.
 - **Literary (OLV):** but in the seventh year there shall be a Sabbath of solemn rest for the land, a Sabbath to Yahweh: you shall not sow your field or prune your vineyard.
-- **Dynamic (ODV):** But in the seventh year the land must have a Sabbath of complete rest, a Sabbath to Yahweh. Do not sow your fields or prune your vineyards.
+- **Dynamic (ODV):** In the seventh year, the land must have a Sabbath of complete rest, a Sabbath to Yahweh. Do not sow your fields or prune your vineyards.
 - *Exegetical Note:* Applies the supreme Priestly rest superlative שַׁבַּת שַׁבָּתוֹן (locked H7676 + H7677: OAV ‘Sabbath of solemn-rest,’ OLV ‘Sabbath of solemn rest,’ ODV ‘Sabbath of complete rest’; Swete LXX σάββατα ἀνάπαυσις)—otherwise reserved solely for the weekly Sabbath (Exod 31:15; 35:2; Lev 23:3) and the Day of Atonement (Lev 16:31; 23:32)—to the seventh Sabbatical year for the land, elevating ecological rest to the level of sacred worship (‘a Sabbath to Yahweh’). Third of 6× H3068 tokens in ch. 25.
 - *Septuagint (Swete LXX):* `τῷ δὲ ἔτει τῷ ἑβδόμῳ σάββατα ἀνάπαυσις ἔσται τῇ γῇ, σάββατα τῷ κυρίῳ· τὸν ἀγρόν σου οὐ σπερεῖς καὶ τὴν ἄμπελόν σου οὐ τεμεῖς,`
 
@@ -6820,7 +6820,7 @@
 
 - **Analytical (OAV):** [The] aftergrowth of your harvest you shall not reap, and [the] grapes of your untrimmed [consecrated] vine[s] you shall not gather; a year of solemn-rest it shall be for the land.
 - **Literary (OLV):** You shall not reap the aftergrowth of your harvest, nor gather the grapes of your untrimmed vines; it shall be a year of solemn rest for the land.
-- **Dynamic (ODV):** Do not harvest what grows of itself after your reaping, and do not gather the grapes from your unpruned vines; the land is to have a year of complete rest.
+- **Dynamic (ODV):** Do not harvest what grows by itself, or gather grapes from your unpruned vines. The land must have a year of complete rest.
 - *Exegetical Note:* OSHB OVERRIDE: Token 5 תִקְצוֹר (Qal yiqtol 2ms of קָצַר H7114a, ‘reap / harvest’; Swete LXX ἐκθερίσεις) prints erroneous homograph gloss ‘be short; shorten’ (H7114b). Prohibits organized commercial reaping or vintage storage of two vivid volunteer yields: (1) סְפִיחַ קְצִירְךָ (סָפִיחַ H5599, ‘aftergrowth’ sprouting spontaneously from spilled grain kernels; Swete LXX τὰ αὐτόματα ἀναβαίνοντα); and (2) עִנְּבֵי נְזִירֶךָ (נָזִיר H5139, lit. ‘grapes of your consecrated/untended [vines]’; Swete LXX τοῦ ἁγιάσματός σου)—a striking poetic metaphor comparing unpruned Sabbatical vines to the uncut, consecrated hair of a Nazirite (Num 6:5), paired with technical grape-harvesting verb בָּצַר (H1219). Concludes with locked שְׁנַת שַׁבָּתוֹן (‘a year of solemn/complete rest’).
 - *Septuagint (Swete LXX):* `καὶ τὰ αὐτόματα ἀναβαίνοντα τοῦ ἀγροῦ σου οὐκ ἐκθερίσεις καὶ τὴν σταφυλὴν τοῦ ἁγιάσματός σου οὐκ ἐκτρυγήσεις· ἐνιαυτὸς ἀναπαύσεως ἔσται τῇ γῇ.`
 
@@ -6829,7 +6829,7 @@
 
 - **Analytical (OAV):** And [the] Sabbath [yield] of the land shall be for you [pl.] for food—for you [sg.], and for your male-servant, and for your female-servant, and for your hired-worker, and for your temporary-resident who sojourn with you;
 - **Literary (OLV):** The Sabbath produce of the land shall provide food for you—for yourself, for your male and female servants, for your hired worker, and for the temporary resident who lives with you,
-- **Dynamic (ODV):** Whatever the land yields during its Sabbath rest will be food for all of you—for yourself, your male and female servants, your hired workers, and the temporary residents who live among you,
+- **Dynamic (ODV):** What the land yields in its Sabbath rest is food for all of you: yourself, your male and female servants, your hired workers, and the temporary residents living among you.
 - *Exegetical Note:* OSHB OVERRIDE & PAUSAL 2ms MIS-TAG (#1 of 14 in ch. 25): Token 11 הַגָּרִים (Qal active participle of גּוּר H1481a, ‘who sojourn / reside’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c); token 12 עִמָּךְ (tagged HR/Sp2fs in OSHB) is a masculine singular pausal form (2ms ‘with you,’ addressing the Israelite landowner, matching 2ms לְךָ, עַבְדְּךָ, אֲמָתֶךָ, שְׂכִירְךָ, and תוֹשָׁבְךָ throughout the verse!). While v. 5 forbids commercial reaping and stockpiling, v. 6 clarifies that שַׁבַּת הָאָרֶץ (metonymy: ‘the Sabbath produce of the land’) remains freely available for daily eating (לְאָכְלָה) on equal terms by landowner, male servant (עֶבֶד H5650), female servant (אָמָה H519), hired laborer (שָׂכִיר H7916), and temporary resident (locked תּוֹשָׁב H8453)—temporarily suspending class privilege over the soil’s natural bounty.
 - *Septuagint (Swete LXX):* `καὶ ἔσται τὰ σάββατα τῆς γῆς βρώματά σοι καὶ τῷ παιδί σου καὶ τῇ παιδίσκῃ σου καὶ τῷ μισθωτῷ σου καὶ τῷ παροίκῳ τῷ προσκειμένῳ πρὸς σέ·`
 
@@ -6838,7 +6838,7 @@
 
 - **Analytical (OAV):** and for your livestock and for the wild-animals that [are] in your land shall all its yield [produce] be to eat.
 - **Literary (OLV):** and for your livestock and for the wild animals in your land—all its yield shall be for food.
-- **Dynamic (ODV):** as well as for your livestock and the wild animals in your land; all its natural produce may be eaten.
+- **Dynamic (ODV):** All its produce may also be eaten by your livestock and the wild animals in your land.
 - *Exegetical Note:* OSHB OVERRIDE: Token 2 וְלַחַיָּה (feminine collective noun חַיָּה H2416c, ‘and for the wild animals’; Swete LXX τοῖς θηρίοις) prints erroneous homograph gloss ‘kinsfolk.’ Completes the ecological solidarity of the Sabbatical year (paralleling Exod 23:11): domesticated livestock (בְּהֵמָה H929) and untamed wildlife (חַיָּה) share openly in all the land’s spontaneous produce (כָל־תְּבוּאָתָהּ) for food (לֶאֱכֹל).
 - *Septuagint (Swete LXX):* `καὶ τοῖς κτήνεσίν σου καὶ τοῖς θηρίοις τοῖς ἐν τῇ γῇ σου ἔσται πᾶν τὸ γένημα αὐτοῦ εἰς βρῶσιν.`
 
@@ -6849,7 +6849,7 @@
 
 - **Analytical (OAV):** And you shall count for yourself seven Sabbaths [weeks] of years, seven years seven times; and [the] days [time] of [the] seven Sabbaths of the years shall be for you forty-nine years.
 - **Literary (OLV):** You shall count off seven weeks of years—seven years seven times—so that the span of those seven weeks of years totals forty-nine years.
-- **Dynamic (ODV):** Count off seven sabbatical cycles of seven years—seven times seven years—making a total period of forty-nine years.
+- **Dynamic (ODV):** Count off seven cycles of seven years, seven years seven times. That makes forty-nine years in total.
 - *Exegetical Note:* WLC opens a major paragraph break launching Pericope 2 (vv. 8–24) and the Torah’s crowning socioeconomic institution: the fiftieth Year of Jubilee. Structurally mirrors the 7 × 7 = 49-day count leading to the fiftieth-day Festival of Weeks (Shavuot/Pentecost) in Lev 23:15–16, here scaled to years: שֶׁבַע שַׁבְּתֹת שָׁנִים (‘seven Sabbaths/weeks of years,’ H7676 + H8141; Swete LXX ἑπτὰ ἀναπαύσεις ἐτῶν / ἑπτὰ ἑβδομάδες ἐτῶν) totaling תֵּשַׁע וְאַרְבָּעִים שָׁנָה (‘forty-nine years’). Idiomatic construct יְמֵי (‘days of’) denotes a span or period of time.
 - *Septuagint (Swete LXX):* `Καὶ ἐξαριθμήσεις σεαυτῷ ἑπτὰ ἀναπαύσεις ἐτῶν, ἑπτὰ ἔτη ἑπτάκις· καὶ ἔσονταί σοι ἑπτὰ ἑβδομάδες ἐτῶν ἐννέα καὶ τεσσεράκοντα ἔτη.`
 
@@ -6858,7 +6858,7 @@
 
 - **Analytical (OAV):** Then you shall cause a ram’s-horn [shofar] of loud-blast to pass [resound] in the seventh month, on the tenth [day] of the month; on the Day of Atonements [Atonement] you shall cause [the] ram’s-horn to pass [resound] throughout all your land.
 - **Literary (OLV):** Then you shall sound the loud blast of the ram’s horn on the tenth day of the seventh month; on the Day of Atonement you shall sound the ram’s horn throughout all your land.
-- **Dynamic (ODV):** Then on the tenth day of the seventh month—the Day of Atonement—have the ram’s horn sounded loudly; sound the ram’s horn throughout your entire land.
+- **Dynamic (ODV):** On the tenth day of the seventh month, the Day of Atonement, sound the ram’s horn loudly. Sound it throughout your entire land.
 - *Exegetical Note:* LOCKED CULTIC VOCABULARY — שׁוֹפָר (H7782) & יוֹם הַכִּפֻּרִים (H3725): Both occurrences of שׁוֹפָר here belong to ONLY 5× in the entire Torah (Exod 19:16, 19; 20:18 at Sinai, plus Lev 25:9 bis), kept strictly distinct from the hammered silver priestly trumpets (חֲצֹצְרוֹת, Num 10) by locking ‘ram’s horn’ (‘ram’s-horn [shofar]’ in OAV; Swete LXX σάλπιγξ). Paired in construct with תְּרוּעָה (‘loud/joyous blast,’ H8643, echoing 23:24) and governed by Hiphil עָבַר (וְהַעֲבַרְתָּ / תַּעֲבִירוּ, lit. ‘cause the horn to pass/resound across the land’; Swete LXX διαγγελεῖτε ‘proclaim,’ adding ἐν πάσῃ τῇ γῇ ὑμῶν in 9a as well as 9b), the Jubilee blast is deliberately timed to בְּיוֹם הַכִּפֻּרִים (locked ‘Day of Atonement,’ Month 7, Day 10, cf. Lev 16:29; 23:27–28)—inseparably binding vertical reconciliation with Yahweh to horizontal economic release and social restoration!
 - *Septuagint (Swete LXX):* `καὶ διαγγελεῖτε σάλπιγγος φωνῇ ἐν πάσῃ τῇ γῇ ὑμῶν, ἐν τῷ μηνὶ τῷ ἑβδόμῳ, τῇ δεκάτῃ τοῦ μηνός· τῇ ἡμέρᾳ τοῦ ἱλασμοῦ, διαγγελεῖτε σάλπιγγι ἐν πάσῃ τῇ γῇ ὑμῶν.`
 
@@ -6867,7 +6867,7 @@
 
 - **Analytical (OAV):** And you shall consecrate [set-apart] the fiftieth year, and you shall proclaim release [liberty] throughout the land to all its inhabitants; a Jubilee [ram’s-horn-year] it shall be for you, and you shall return each man to his ancestral-property, and each man to his clan [family] you shall return.
 - **Literary (OLV):** You shall consecrate the fiftieth year and proclaim liberty throughout the land to all its inhabitants. It shall be a Jubilee for you, when each of you shall return to his ancestral property and each of you shall return to his clan.
-- **Dynamic (ODV):** Consecrate the fiftieth year and proclaim freedom throughout the land to all its inhabitants. It will be a Jubilee year for you; each of you will return to your ancestral property and each of you will return to your family clan.
+- **Dynamic (ODV):** Consecrate the fiftieth year and proclaim freedom throughout the land to all its inhabitants. It is a Jubilee for you. Each of you will return to your ancestral property and clan.
 - *Exegetical Note:* MONUMENTAL CANONICAL & HISTORICAL LANDMARK — דְּרוֹר (H1865) & יוֹבֵל (H3104): (1) דְּרוֹר (‘release / liberty / freedom,’ occurring 7× in socio-legal contexts across the OT: Lev 25:10; Isa 61:1; Jer 34:8, 15, 17 bis; Ezek 46:17, plus liquid myrrh in Exod 30:23) is directly cognate with Old Babylonian/Akkadian (an)durāru—the royal restoration edict canceling debts, liberating debt-slaves, and returning alienated family land—yet in Israel Yahweh institutionalizes it as a permanent, recurring fifty-year cycle rather than an ad hoc kingly whim! Swete LXX renders דְּרוֹר as ἄφεσις (‘release / remission’), the exact Greek term echoed via Isa 61:1 in Jesus’s inaugural Nazareth manifesto (Luke 4:18–19, κηρύξαι αἰχμαλώτοις ἄφεσιν ... ἐνιαυτὸν Κυρίου δεκτόν). In modern history, v. 10b (‘Proclaim liberty throughout the land to all its inhabitants’) was immortalized on the 1751 Philadelphia Liberty Bell. (2) יוֹבֵל (H3104, 20× in Lev 25 and 27: 14× in ch. 25 [vv. 10, 11, 12, 13, 15, 28 (2×), 30, 31, 33, 40, 50, 52, 54], 6× in ch. 27 [vv. 17, 18 (2×), 21, 23, 24]; 22× Torah, 27× OT) literally means ‘ram / ram’s horn’ (so Exod 19:13; Josh 6:4–13) and here specializes as the locked title ‘Jubilee’ (‘Jubilee [ram’s-horn-year]’ in OAV at first use; Swete LXX ἐνιαυτὸς ἀφέσεως σημασία ‘year of release, a signal’). (3) Chiastic restoration binds returning to ancestral land (locked אֲחֻזָּה H272) with returning to kinship community (מִשְׁפָּחָה H4940). Note Pentateuchal Qere Perpetuum הִוא (#12, written הוא, pointed הִוא, 3fs referring to ‘the year’). Zero verified Qumran scrolls are extant at 25:10.
 - *Septuagint (Swete LXX):* `καὶ ἁγιάσατε τὸ ἔτος τὸ πεντηκοστὸν ἐνιαυτόν, καὶ διαβοήσετε ἄφεσιν ἐπὶ τῆς γῆς πᾶσιν τοῖς κατοικοῦσιν αὐτήν· ἐνιαυτὸς ἀφέσεως σημασία αὕτη ἔσται ὑμῖν, καὶ ἀπελεύσεται εἷς ἕκαστος εἰς τὴν κτῆσιν αὐτοῦ, καὶ ἕκαστος εἰς τὴν πατρίδα αὐτοῦ ἀπελεύσεσθε.`
 
@@ -6876,7 +6876,7 @@
 
 - **Analytical (OAV):** A Jubilee [is] it; the fiftieth year shall be for you: you shall not sow, and you shall not reap its aftergrowth, and you shall not gather its untrimmed [consecrated] vines.
 - **Literary (OLV):** That fiftieth year shall be a Jubilee for you: you shall not sow, nor reap its aftergrowth, nor gather the grapes of its untrimmed vines.
-- **Dynamic (ODV):** The fiftieth year is to be a Jubilee for you; do not sow, do not harvest what grows of itself, and do not gather grapes from the unpruned vines.
+- **Dynamic (ODV):** The fiftieth year is a Jubilee for you. Do not sow, harvest what grows by itself, or gather grapes from unpruned vines.
 - *Exegetical Note:* OSHB OVERRIDE: Token 11 תִקְצְרוּ (Qal yiqtol 2mp of קָצַר H7114a, ‘reap / harvest’) prints erroneous homograph gloss ‘be short; shorten’ (H7114b). Note Pentateuchal Qere Perpetuum הִוא (#2, written הוא, pointed הִוא, 3fs). Repeats the exact Sabbatical agricultural cessations of vv. 4–5—no sowing, no reaping of spontaneous סְפִיחֶיהָ (‘its aftergrowth,’ H5599), and no harvesting of unpruned נְזִרֶיהָ (‘its untrimmed/consecrated vines,’ H5139; Swete LXX τὰ ἡγιασμένα αὐτῆς)—signifying that the fiftieth Jubilee year stands as a second consecutive fallow year directly following the forty-ninth (seventh Sabbatical) year (addressed practically by the triple-harvest promise of vv. 20–22).
 - *Septuagint (Swete LXX):* `ἀφέσεως σημασία αὕτη, τὸ ἔτος τὸ πεντηκοστὸν ἐνιαυτὸς ἔσται ὑμῖν· οὐ σπερεῖτε, οὐδὲ ἀμήσετε τὰ αὐτόματα ἀναβαίνοντα αὐτῆς, καὶ οὐ τρυγήσετε τὰ ἡγιασμένα αὐτῆς·`
 
@@ -6885,7 +6885,7 @@
 
 - **Analytical (OAV):** For a Jubilee [is] it; holiness [holy] it shall be to you; from the field you shall eat its yield [produce].
 - **Literary (OLV):** For it is a Jubilee; it shall be holy to you. You may eat directly from the field whatever it produces.
-- **Dynamic (ODV):** Because it is a Jubilee, it must be sacred to you; you may eat directly from the fields whatever they produce on their own.
+- **Dynamic (ODV):** Because it is a Jubilee, it is holy to you. Eat directly from the fields whatever they produce.
 - *Exegetical Note:* Note Pentateuchal Qere Perpetuum הִוא (#3, written הוא, pointed הִוא, 3fs). Declares the Jubilee year locked קֹדֶשׁ (‘holy / sacred,’ H6944)—consecrated time belonging to Yahweh just like the weekly Sabbath (Gen 2:3; Exod 20:8). Phrase מִן־הַשָּׂדֶה תֹּאכְלוּ אֶת־תְּבוּאָתָהּ (‘from the field you shall eat its produce’) contrasts picking daily sustenance directly off the open field with commercial harvesting and storage in barns (mirroring the Sabbatical-year provision of vv. 6–7).
 - *Septuagint (Swete LXX):* `ὅτι ἀφέσεως σημασία ἐστίν, ἅγιον ἔσται ὑμῖν· ἀπὸ τῶν πεδίων φάγεσθε τὰ γενήματα αὐτῆς.`
 
@@ -6894,7 +6894,7 @@
 
 - **Analytical (OAV):** In this year of the Jubilee you shall return, each man to his ancestral-property.
 - **Literary (OLV):** In this Year of Jubilee each of you shall return to his ancestral property.
-- **Dynamic (ODV):** In this Year of Jubilee everyone is to return to his own ancestral property.
+- **Dynamic (ODV):** In this Year of Jubilee, everyone returns to his ancestral property.
 - *Exegetical Note:* Resumes the land-restoration decree of v. 10b (בִּשְׁנַת הַיּוֹבֵל הַזֹּאת תָּשֻׁבוּ אִישׁ אֶל־אֲחֻזָּתוֹ, locked יוֹבֵל H3104 + אֲחֻזָּה H272) as the thematic heading for the fair-pricing regulations of vv. 14–17. Grammatical detail: MT pairs 2mp verb תָּשֻׁבוּ (‘you shall return’) with distributive singular subject אִישׁ (‘each man’); Swete LXX smooths to 3ms ἐπανελεύσεται.
 - *Septuagint (Swete LXX):* `ἐν τῷ ἔτει τῆς ἀφέσεως σημασίᾳ αὐτῆς ἐπανελεύσεται εἰς τὴν κτῆσιν αὐτοῦ.`
 
@@ -6912,7 +6912,7 @@
 
 - **Analytical (OAV):** According-to [the] number of years after the Jubilee you shall buy from your fellow-citizen; according-to [the] number of years of yields [crops] he shall sell to you.
 - **Literary (OLV):** You shall buy from your neighbor according to the number of years since the Jubilee, and he shall sell to you according to the number of years of crops.
-- **Dynamic (ODV):** You must buy from your neighbor based on the number of years since the last Jubilee, and he must set the price based on the number of remaining crop years.
+- **Dynamic (ODV):** Buy from your neighbor based on the years since the last Jubilee. He must price it based on the remaining crop years.
 - *Exegetical Note:* PAUSAL 2ms MIS-TAG (#2 of 14 in ch. 25) & MORPHOLOGICAL NOTE: Token 12 לָךְ (tagged HR/Sp2fs in OSHB) is a masculine singular pausal form (2ms ‘to you,’ matching 2ms תִּקְנֶה and עֲמִיתֶךָ); note also token 9 שְׁנֵי (construct plural of שָׁנֶה H8141, ‘years of [crops]’) is mis-tagged ‘Card-Masc-Dual-Const’ in OSHB (confusing it with numeral שְׁנַיִם ‘two’). Sets out the Jubilee prorating formula: because ancestral land reverts automatically in the fiftieth year, the years elapsed since the last Jubilee (אַחַר הַיּוֹבֵל) fix how many annual harvests (שְׁנֵי־תְבוּאֹת) remain until the next Jubilee.
 - *Septuagint (Swete LXX):* `κατὰ ἀριθμὸν ἐτῶν μετὰ τὴν σημασίαν κτήσῃ παρὰ τοῦ πλησίον, κατὰ ἀριθμὸν ἐνιαυτῶν γενημάτων ἀποδώσεταί σοι.`
 
@@ -6921,7 +6921,7 @@
 
 - **Analytical (OAV):** According-to [the] abundance of the years you shall increase its purchase-price, and according-to [the] fewness of the years you shall diminish its purchase-price, for [a] number of yields [crops] he [is] selling to you.
 - **Literary (OLV):** If the years are many, you shall increase the price, and if the years are few, you shall reduce the price, for it is the number of crops that he is selling to you.
-- **Dynamic (ODV):** When the years are many, you are to increase the price, and when the years are few, you are to lower the price, because what he is really selling you is the number of harvests.
+- **Dynamic (ODV):** When many years remain, raise the price. When few remain, lower it. What he sells you is the number of harvests.
 - *Exegetical Note:* PAUSAL 2ms MIS-TAG (#3 of 14 in ch. 25): Token 16 לָךְ (tagged HR/Sp2fs in OSHB) is a masculine singular pausal form (2ms ‘to you’). Features balanced Hebrew cognate wordplay pairing רֹב (‘abundance,’ H7230) with Hiphil תַּרְבֶּה (‘increase,’ H7235) and Qal infinitive מְעֹט (‘fewness,’ H4591) with Hiphil תַּמְעִיט (‘reduce/diminish,’ H4591) applied to מִקְנָתוֹ (‘its purchase price,’ H4736). Concluding explanatory clause כִּי מִסְפַּר תְּבוּאֹת הוּא מֹכֵר לָךְ (‘for a number of crops he is selling to you’) explicitly redefines Israelite land conveyances as temporary agricultural leases rather than permanent alienations of soil.
 - *Septuagint (Swete LXX):* `καθότι ἂν πλεῖον τῶν ἐτῶν πληθύνῃ τὴν ἔνκτησιν αὐτοῦ, καὶ καθότι ἂν ἔλαττον τῶν ἐτῶν ἐλαττονώσῃ τὴν κτῆσιν αὐτοῦ· ὅτι ἀριθμὸν γενημάτων αὐτοῦ οὕτως ἀποδώσεταί σοι.`
 
@@ -6939,7 +6939,7 @@
 
 - **Analytical (OAV):** And you shall do my statutes and keep my judgments and do them, and you shall dwell upon the land in security.
 - **Literary (OLV):** Therefore you shall do my statutes and keep my judgments and perform them, and you shall dwell in the land in security.
-- **Dynamic (ODV):** Follow my statutes and be careful to keep my rulings, and you will live securely in the land.
+- **Dynamic (ODV):** Follow my statutes and keep my rulings. Then you will live safely in the land.
 - *Exegetical Note:* OSHB OVERRIDE: Token 10 עַל (H5921, ‘upon / in’) prints erroneous gloss ‘forasmuch as.’ Pairs locked חֻקֹּתַי (‘my statutes,’ H2708) and מִשְׁפָּטַי (‘my judgments/rulings,’ H4941) with double insistence on obedience (וַעֲשִׂיתֶם ... תִּשְׁמְרוּ וַעֲשִׂיתֶם; cf. 18:4; 19:37), promising secure residence on the land (וִישַׁבְתֶּם עַל־הָאָרֶץ לָבֶטַח, בֶּטַח H983 ‘security / safety’; Swete LXX πεποιθότες ‘confidently,’ anticipating the covenant blessings of 26:5).
 - *Septuagint (Swete LXX):* `Καὶ ποιήσετε πάντα τὰ δικαιώματά μου καὶ πάσας τὰς κρίσεις μου, καὶ φυλάξασθε καὶ ποιήσετε αὐτά, καὶ κατοικήσετε πεποιθότες·`
 
@@ -6975,7 +6975,7 @@
 
 - **Analytical (OAV):** And you shall sow [in] the eighth year, and you shall eat from the old yield [produce]; until the ninth year, until [the] coming in of its yield, you shall eat [the] old.
 - **Literary (OLV):** When you sow in the eighth year, you will still be eating from the old crop; until the ninth year, when its crop comes in, you shall eat the old.
-- **Dynamic (ODV):** While you plant during the eighth year, you will continue eating from the old harvest; you will eat from the old store until the ninth year, when the new harvest comes in.
+- **Dynamic (ODV):** When you sow in the eighth year, you will still eat from the old harvest. You will eat from the old store until the ninth year’s harvest comes in.
 - *Exegetical Note:* Clarifies the autumn-to-autumn Israelite agricultural calendar: after the seventh fallow year ends in autumn, farmers sow grain in the eighth year (direct accusative of time אֵת הַשָּׁנָה הַשְּׁמִינִת) while living off the stored sixth-year surplus (יָשָׁן H3465, ‘old [crop],’ 2×) right into the ninth year until the newly planted harvest ripens and is brought in (עַד־בּוֹא תְּבוּאָתָהּ). NOTABLE SWETE LXX EXPANSION: Swete LXX intensifies the final יָשָׁן into παλαιὰ παλαιῶν (‘old of the old’), harmonizing with the abundance blessing of Lev 26:10.
 - *Septuagint (Swete LXX):* `καὶ σπερεῖτε τὸ ἔτος τὸ ὄγδοον, καὶ φάγεσθε ἀπὸ τῶν γενημάτων παλαιά· ἕως τοῦ ἔτους τοῦ ἐνάτου, ἕως ἂν ἔλθῃ τὸ γένημα αὐτῆς, φάγεσθε παλαιὰ παλαιῶν.`
 
@@ -6984,7 +6984,7 @@
 
 - **Analytical (OAV):** And the land shall not be sold in perpetuity [finality], for to me [belongs] the land; for sojourners [resident-aliens] and temporary-residents [tenants] [are] you with me.
 - **Literary (OLV):** The land shall not be sold in perpetuity, for the land is mine; for you are resident aliens and tenants with me.
-- **Dynamic (ODV):** The land must never be sold permanently, because the land belongs to me; you are only resident aliens and tenants living on my land.
+- **Dynamic (ODV):** Never sell the land permanently, because the land is mine. You are resident aliens and tenants with me.
 - *Exegetical Note:* THEOLOGICAL SUMMIT OF LEVITICUS 25 — YAHWEH’S ABSOLUTE LAND TENURE: Rare legal noun צְמִיתֻת (H6783, occurring ONLY here and v. 30 in the entire OT, from root צמת ‘cut off / finalize,’ meaning ‘in perpetuity / permanently / beyond recall’; Swete LXX εἰς βεβαίωσιν) is barred forever from Israelite farmland on two radical theological grounds: (1) כִּי־לִי הָאָרֶץ (‘for the land is mine’—directly paralleling כִּי־לִי בְנֵי־יִשְׂרָאֵל עֲבָדִים ‘for the people of Israel are my servants’ at v. 55!); and (2) כִּי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִי (locked גֵּר H1616 + תּוֹשָׁב H8453, ‘for you are resident aliens and tenants with me,’ echoing Abraham’s self-description in Gen 23:4 and later woven into Israel’s piety and New Testament theology in 1 Chr 29:15; Ps 39:12; Heb 11:13; 1 Pet 2:11). Zero verified Qumran scrolls are extant at 25:23.
 - *Septuagint (Swete LXX):* `Καὶ ἡ γῆ οὐ πραθήσεται εἰς βεβαίωσιν, ἐμὴ γάρ ἐστιν ἡ γῆ· διότι προσήλυτοι καὶ πάροικοι ὑμεῖς ἐστε ἐναντίον μου·`
 
@@ -7004,7 +7004,7 @@
 
 - **Analytical (OAV):** If your brother becomes-poor and sells [some] of his ancestral-property, then his kinsman-redeemer who [is] nearest to him shall come and redeem [the] sale [what was sold] of his brother.
 - **Literary (OLV):** If your brother becomes poor and sells part of his ancestral property, then his nearest kinsman-redeemer shall come and redeem what his brother has sold.
-- **Dynamic (ODV):** If a fellow Israelite becomes poor and sells some of his ancestral property, his nearest relative must come and redeem what his kinsman has sold.
+- **Dynamic (ODV):** If a fellow Israelite grows poor and sells some ancestral property, his nearest relative must come and redeem what he sold.
 - *Exegetical Note:* TWO CRITICAL OSHB OVERRIDES: Both גֹאֲלוֹ (#7, Qal active participle ‘his kinsman-redeemer’) and וְגָאַל (#10, Qal weqatal ‘and shall redeem’) come from locked verb גָּאַל (H1350, 22× in Lev 25 and 27), where automated OSHB glosses erroneously overwrite the verb with the noun ‘redemption’! WLC opens a major paragraph break initiating Pericope 3 (vv. 25–34, Stage 1: ancestral farmland [vv. 25–28] and Stage 2: city houses and Levitical towns [vv. 29–34]). Rare Qal verb מוּךְ (H4134, ‘sink low / grow poor’) occurs ONLY 5× in the entire OT—all five in Leviticus (25:25, 35, 39, 47; 27:8). Places primary family-solidarity duty on גֹאֲלוֹ הַקָּרֹב אֵלָיו (‘his nearest kinsman-redeemer,’ Swete LXX ὁ ἀγχιστεύων ἐγγίζων ἔγγιστα αὐτοῦ—famously enacted in Ruth 3–4 and Jer 32:6–15).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ πένηται ὁ ἀδελφός σου ὁ μετὰ σοῦ καὶ ἀποδώσεται ἀπὸ τῆς κατασχέσεως αὐτοῦ, καὶ ἔλθῃ ὁ ἀγχιστεύων ἐγγίζων ἔγγιστα αὐτοῦ καὶ λυτρώσεται τὴν πρᾶσιν τοῦ ἀδελφοῦ αὐτοῦ.`
 
@@ -7013,7 +7013,7 @@
 
 - **Analytical (OAV):** And [as for] a man who has no kinsman-redeemer, yet his hand attains [prosperity] and he finds enough for his redemption,
 - **Literary (OLV):** If a man has no one to redeem it, and then himself becomes prosperous and finds sufficient means to redeem it,
-- **Dynamic (ODV):** If a man has no relative to redeem it for him, but later prospers and acquires enough money to buy it back himself,
+- **Dynamic (ODV):** If he has no redeemer, but prospers and acquires enough to buy it back himself,
 - *Exegetical Note:* OSHB OVERRIDE: Token 6 גֹּאֵל (Qal active participle of locked גָּאַל H1350, ‘kinsman-redeemer / one to redeem’) prints erroneous noun gloss ‘redemption.’ Employs the vivid Hebrew economic idiom וְהִשִּׂיגָה יָדוֹ (Hiphil of נָשַׂג H5381 + יָד H3027, lit. ‘his hand reaches/attains,’ meaning ‘he acquires sufficient means / becomes prosperous,’ cf. Lev 14:21; 25:47, 49; Swete LXX εὐπορηθῇ τῇ χειρί) paired with וּמָצָא כְּדֵי גְאֻלָּתוֹ (‘and finds enough for its redemption’).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ ᾖ τινι ὁ ἀγχιστεύων, καὶ εὐπορηθῇ τῇ χειρὶ καὶ εὑρεθῇ αὐτῷ τὸ ἱκανὸν λύτρα αὐτοῦ·`
 
@@ -7022,7 +7022,7 @@
 
 - **Analytical (OAV):** then he shall reckon [calculate] [the] years since his sale and return [refund] the remainder [balance] to the man to whom he sold [it], and he shall return to his ancestral-property.
 - **Literary (OLV):** he shall calculate the years since its sale and refund the balance to the man to whom he sold it; then he shall return to his ancestral property.
-- **Dynamic (ODV):** he must calculate the years since the sale, refund the remaining balance to the man who bought it, and return to his ancestral property.
+- **Dynamic (ODV):** he must count the years since the sale, refund the balance to the buyer, and return to his ancestral property.
 - *Exegetical Note:* MORPHOLOGICAL NOTE: Token 3 שְׁנֵי (construct plural of שָׁנֶה H8141, ‘years of [his sale]’) is mis-tagged ‘Card-Masc-Dual-Const’ in OSHB (confusing it with numeral שְׁנַיִם ‘two,’ just as in v. 15). Applies the exact prorating formula of vv. 15–16 to early redemption: Piel וְחִשַּׁב (locked חָשַׁב H2803, ‘calculate / reckon’) counts the harvest-years already enjoyed by the buyer and deducts them from the original purchase price, refunding solely הָעֹדֵף (Qal participle of עָדַף H5736, ‘the remainder / balance’ representing unharvested years remaining until Jubilee) so the original owner returns immediately to his אֲחֻזָּה. Final verse of the 25:1–27 Qumran lacuna.
 - *Septuagint (Swete LXX):* `καὶ συλλογιεῖται τὰ ἔτη τῆς πράσεως αὐτοῦ, καὶ ἀποδώσει ὅπερ ἔχει τῷ ἀνθρώπῳ ᾧ ἀπέδοτο ἑαυτὸν αὐτῷ, καὶ ἀπελεύσεται εἰς τὴν κατάσχεσιν αὐτοῦ.`
 
@@ -7031,7 +7031,7 @@
 
 - **Analytical (OAV):** But if his hand does not find enough to repay him, then what he sold shall remain in [the] hand of the one buying it until [the] year of the Jubilee; and in the Jubilee it shall go out [be released], and he shall return to his ancestral-property.
 - **Literary (OLV):** But if he does not have sufficient means to repay him, then what he sold shall remain in the possession of the buyer until the Year of Jubilee; in the Jubilee it shall be released, and he shall return to his ancestral property.
-- **Dynamic (ODV):** But if he cannot acquire enough money to repay the buyer, what he sold remains in the buyer’s possession until the Year of Jubilee. In the Jubilee it will be released, and he will return to his property.
+- **Dynamic (ODV):** If he cannot repay the buyer, what he sold stays with the buyer until the Jubilee. In the Jubilee it is released, and he returns to his property.
 - *Exegetical Note:* Guarantees the ultimate Jubilee safety net when neither kinsman (v. 25) nor self-redemption (vv. 26–27) succeeds: using the technical release verb וְיָצָא בַּיֹּבֵל (Qal יָצָא H3318, lit. ‘it shall go out [be released] in the Jubilee,’ vv. 28, 30, 31, 33, 41, 54), the land reverts debt-free to its ancestral family. NOTABLE SWETE LXX VARIANT: Swete LXX inexplicably inserts ἕκτου (‘sixth’—ἕως τοῦ ἕκτου ἔτους τῆς ἀφέσεως ‘until the sixth year of release’), likely an intrusive harmonization with the six-year servitude cycle of Exod 21:2 and Deut 15:12. DOUBLE DSS WITNESS BEGINS: Both 11QpaleoLevᵃ (11Q1, strictly extant 25:28–36) and 4QLevᵇ (4Q24, DJD XII, extant 25:28–29) commence their Leviticus 25 coverage right here!
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ εὑρεθῇ ἡ χεὶρ αὐτοῦ τὸ ἱκανὸν ὥστε ἀποδοῦναι αὐτά, καὶ ἔσται ἡ πρᾶσις τῷ κτησαμένῳ αὐτὰ ἕως τοῦ ἕκτου ἔτους τῆς ἀφέσεως, καὶ ἐξελεύσεται τῇ ἀφέσει, καὶ ἀπελεύσεται εἰς τὴν κατάπαυσιν αὐτοῦ.`
 
@@ -7040,7 +7040,7 @@
 
 - **Analytical (OAV):** And if a man sells a dwelling-house of a walled city, then its redemption [right-of-redemption] shall be until [the] completion of [the] year of its sale; [for] days [a full year] shall its right-of-redemption be.
 - **Literary (OLV):** If a man sells a dwelling house in a walled city, he may redeem it until the end of a full year from its sale; for a full year he shall have the right of redemption.
-- **Dynamic (ODV):** If someone sells a residential house inside a walled city, he retains the right to buy it back for one full year after the sale; his right of redemption lasts for a full year.
+- **Dynamic (ODV):** If someone sells a house inside a walled city, he may redeem it for one full year after the sale. That right lasts one year.
 - *Exegetical Note:* OSHB OVERRIDE: Token 4 בֵּית (construct of בַּיִת H1004, ‘house’) prints erroneous gloss ‘between.’ Introduces the crucial urban exception (Stage 2, vv. 29–34): because a residential dwelling inside a fortified city (בֵּית־מוֹשַׁב עִיר חוֹמָה, H1004 + H4186 + H5892 + H2346) is commercial/urban real estate rather than agrarian livelihood soil, its right of redemption (גְּאֻלָּתוֹ) expires at the end of a full year (עַד־תֹּם שְׁנַת מִמְכָּרוֹ), reinforced by the Hebrew idiom יָמִים (‘days’ = ‘a full year,’ cf. Gen 24:55; Judg 17:10; 1 Sam 27:7; Swete LXX ἐνιαυτὸς ἡμερῶν ‘a year of days’). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ, extant 25:28–36) and 4Q24 (4QLevᵇ, closing its first ch. 25 band 25:28–29).
 - *Septuagint (Swete LXX):* `Ἐὰν δέ τις ἀποδῶται οἰκίαν οἰκητὴν ἐν πόλει τετειχισμένῃ, καὶ ἔσται ἡ λύτρωσις αὐτῆς· ἕως πληρωθῇ ἐνιαυτὸς ἡμερῶν, ἔσται ἡ λύτρωσις αὐτῆς.`
 
@@ -7050,7 +7050,7 @@
 - *Ketiv/Qere:* Ketiv `לא` / Qere `לוֹ`
 - **Analytical (OAV):** And if it is not redeemed until [the] filling [completion] for it of a full [complete] year, then the house that [is] in the city that has [to it] a wall shall stand-confirmed in perpetuity [finality] to the one buying it throughout his generations; it shall not go out [be released] in the Jubilee.
 - **Literary (OLV):** If it is not redeemed within a full year, then the house in the city that has a wall shall belong in perpetuity to the buyer throughout his generations; it shall not be released in the Jubilee.
-- **Dynamic (ODV):** If it is not redeemed before a full year has passed, the house in the walled city will belong permanently to the buyer and his descendants; it will not be released in the Jubilee.
+- **Dynamic (ODV):** If it is not redeemed within a full year, the walled-city house belongs permanently to the buyer and his descendants. It is not released in the Jubilee.
 - *Exegetical Note:* HIGHEST-IMPACT MASORETIC KETIV/QERE IN LEVITICUS (לא / לוֹ): At token 14 (אֲשֶׁר־לוֹ חֹמָה), the written Ketiv reads negative particle לא (‘not’—which would yield ‘in the city that has NO wall,’ flatly contradicting both v. 29 ‘a walled city’ and v. 31 ‘unwalled villages’!), whereas the Masoretic Qere reads preposition + 3ms suffix לוֹ (‘to it / that has [a wall],’ masculine suffix by construct attraction or ad sensum to עִיר)—one of the classic fifteen Masoretic homophonic לא/לוֹ (lōʾ / lô) pairs in the Hebrew Bible. All primary tiers follow the Masoretic Qere לוֹ, which is UNANIMOUSLY confirmed by the Paleo-Hebrew Dead Sea Scroll 11QpaleoLevᵃ (11Q1, strictly extant 25:28–36, explicitly writing לו in the text stream!), Samaritan Pentateuch (לו), and Swete LXX (ἐν πόλει τῇ ἐχούσῃ τεῖχος ‘in a city that has a wall’). (Later rabbinic midrash ingeniously harmonized both readings to mean a city walled in Joshua’s day even if its wall had subsequently fallen.) THREE OSHB OVERRIDES: Token 3 יִגָּאֵל (Niphal of locked גָּאַל H1350, ‘be redeemed’) prints noun ‘redemption’; token 9 וְקָם (Qal of קוּם H6965, ancient legal conveyance term ‘shall stand confirmed / belong permanently,’ cf. Gen 23:17, 20; Swete LXX κυρωθήσεται) prints cipher-gloss ‘Leb Qamay’; token 10 הַבַּיִת (H1004, ‘the house’) prints ‘between.’ Features locked תְמִימָה (‘full / complete,’ H8549, temporal sense matching 23:15) and the second and final OT occurrence of צְמִיתֻת (‘in perpetuity,’ H6783, contrasting urban houses directly with inalienable farmland in v. 23!). DSS WITNESS: 11Q1 (11QpaleoLevᵃ, sole verified Qumran witness extant at 25:30).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ λυτρωθῇ ἕως ἂν πληρωθῇ αὐτῆς ἐνιαυτὸς ὅλος, κυρωθήσεται ἡ οἰκία ἡ οὖσα ἐν πόλει τῇ ἐχούσῃ τεῖχος βεβαίως τῷ κτησαμένῳ αὐτὴν εἰς τὰς γενεὰς αὐτοῦ, καὶ οὐκ ἐξελεύσεται ἐν τῇ ἀφέσει.`
 
@@ -7059,7 +7059,7 @@
 
 - **Analytical (OAV):** But [the] houses of the villages that have no wall around [them] shall be reckoned with [the] open-field of the land; redemption [a right-of-redemption] shall be for it, and in the Jubilee it shall go out [be released].
 - **Literary (OLV):** But the houses of villages that have no wall around them shall be reckoned as open country; they may be redeemed, and in the Jubilee they shall be released.
-- **Dynamic (ODV):** However, houses in villages without walls around them are to be treated like open farmland; they may always be redeemed, and they will be released in the Jubilee.
+- **Dynamic (ODV):** Houses in unwalled villages count as open farmland. They may always be redeemed, and they are released in the Jubilee.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Token 1 וּבָתֵּי (plural construct of בַּיִת H1004, ‘and the houses of’) prints ‘between’; token 8 עַל (H5921, ‘with / as’) prints ‘forasmuch as.’ Unwalled agricultural settlements (הַחֲצֵרִים, חָצֵר H2691b ‘open villages/hamlets’; Swete LXX ἐπαύλεσιν) are legally classified with arable farmland (עַל־שְׂדֵה הָאָרֶץ יֵחָשֵׁב, Niphal of locked חָשַׁב H2803), preserving both permanent right of redemption (גְּאֻלָּה) and automatic Jubilee release so peasant farming families cannot be permanently uprooted from the countryside. Notice MT’s distributive 3ms verb/pronouns (יֵחָשֵׁב ... לּוֹ ... יֵצֵא, rendered plural in Swete LXX). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ, extant 25:28–36) and 11Q2 (11QLevᵇ, DJD XXIII, strictly extant 25:31–33 and 46).
 - *Septuagint (Swete LXX):* `αἱ δὲ οἰκίαι αἱ ἐν ἐπαύλεσιν, αἷς οὐκ ἔστιν ἐν αὐταῖς τεῖχος κύκλῳ, πρὸς τὸν ἀγρὸν τῆς γῆς λογισθήτωσαν· λυτρωταὶ διὰ παντὸς ἔσονται, καὶ ἐν τῇ ἀφέσει ἐξελεύσονται.`
 
@@ -7068,7 +7068,7 @@
 
 - **Analytical (OAV):** And [as for the] cities of the Levites, [the] houses of [the] cities of their ancestral-property—a redemption of perpetuity [everlasting right-of-redemption] shall belong to the Levites.
 - **Literary (OLV):** As for the cities of the Levites, the Levites shall have a perpetual right of redemption for the houses in the cities of their possession.
-- **Dynamic (ODV):** As for the towns of the Levites, the Levites always retain the right to redeem the houses in the towns that belong to them.
+- **Dynamic (ODV):** The Levites always retain the right to redeem houses in the towns that belong to them.
 - *Exegetical Note:* OSHB OVERRIDE: Token 3 בָּתֵּי (plural construct of בַּיִת H1004, ‘houses of’) prints erroneous gloss ‘between.’ Carves out a permanent protection for the forty-eight Levitical towns (Num 35:1–8; Josh 21): because the tribe of Levi (לֵוִי H3881) received no landed tribal territory, their town houses—even inside walled cities—enjoy גְּאֻלַּת עוֹלָם (‘a perpetual right of redemption,’ H1353 + H5769; Swete LXX λυτρωταὶ διὰ παντός) rather than falling under the one-year forfeiture rule of vv. 29–30. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 11Q2 (11QLevᵇ).
 - *Septuagint (Swete LXX):* `καὶ αἱ πόλεις τῶν Λευειτῶν, οἰκίαι τῶν πόλεων αὐτῶν κατασχέσεως, λυτρωταὶ διὰ παντὸς ἔσονται τοῖς Λευείταις·`
 
@@ -7077,7 +7077,7 @@
 
 - **Analytical (OAV):** And whoever redeems [or: whatever may be redeemed] from the Levites, then [the] sale of a house and [in] [the] city of his ancestral-property shall go out [be released] in the Jubilee, for [the] houses of [the] cities of the Levites—it [is] their ancestral-property in [the] midst of [the] sons of Israel.
 - **Literary (OLV):** And whatever one of the Levites may redeem, the sold house in the city of his possession shall be released in the Jubilee, for the houses of the cities of the Levites are their ancestral property among the people of Israel.
-- **Dynamic (ODV):** Any house belonging to the Levites is redeemable, and a sold house in any of their towns must be released in the Jubilee, because the houses in the Levitical towns are their ancestral property among the Israelites.
+- **Dynamic (ODV):** Any house belonging to the Levites is redeemable. A sold house in their towns is released in the Jubilee, because those houses are their ancestral property among the Israelites.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Token 2 יִגְאַל (Qal yiqtol of locked גָּאַל H1350, ‘redeems’) prints noun ‘redemption’; tokens 7 בַּיִת and 12 בָתֵּי (H1004, ‘house / houses’) print ‘between.’ Note Pentateuchal Qere Perpetuum הִוא (#15, written הוא, pointed הִוא, 3fs attracted to feminine predicate אֲחֻזָּתָם). GRAMMATICAL CRUX IN v. 33a (וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם): Literally ‘and whoever/whatever redeems from the Levites, then the sold house and [hendiadys: in] the city of his possession shall be released in the Jubilee.’ While the Latin Vulgate conjectured a negative (‘if it is NOT redeemed,’ supposing omitted לֹא), ALL Hebrew and Greek ancient witnesses—MT, SP, Swete LXX (καὶ ὃς ἂν λυτρωσάμενος παρὰ τῶν Λευειτῶν), 11Q1, and 11Q2—preserve the positive verb without negation: whether understood as ‘whatever a Levite may redeem [i.e., any redeemable Levitical house]’ or ‘even if one Levite buys/redeems from another Levite,’ the sold house still reverts to its original Levitical family at Jubilee because those town houses constitute their sole ancestral property (אֲחֻזָּתָם) in Israel. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 11Q2 (11QLevᵇ, closing its 25:31–33 band).
 - *Septuagint (Swete LXX):* `καὶ ὃς ἂν λυτρωσάμενος παρὰ τῶν Λευειτῶν, καὶ ἐξελεύσεται ἡ διάπρασις αὐτῶν οἰκιῶν πόλεως κατασχέσεως αὐτῶν ἐν τῇ ἀφέσει, ὅτι οἰκίαι τῶν πόλεων τῶν Λευειτῶν κατάσχεσις αὐτῶν ἐν μέσῳ υἱῶν Ἰσραήλ.`
 
@@ -7086,7 +7086,7 @@
 
 - **Analytical (OAV):** But [the] field of [the] pastureland of their cities shall not be sold, for a possession of perpetuity [everlasting possession] [is] it for them.
 - **Literary (OLV):** But the pastureland of their cities may not be sold, for it is their perpetual possession.
-- **Dynamic (ODV):** The open pastureland around their towns must never be sold, because it belongs to them as a permanent possession.
+- **Dynamic (ODV):** The pastureland around their towns must never be sold. It is their permanent possession.
 - *Exegetical Note:* Protects the open grazing belt surrounding each Levitical town—שְׂדֵה מִגְרַשׁ עָרֵיהֶם (מִגְרָשׁ H4054, ‘pastureland / open common-land’ extending 1,000 cubits beyond the town walls, Num 35:2–5; Swete LXX οἱ ἀγροὶ ἀφωρισμένοι ‘the fields set apart’)—as wholly inalienable: unlike Levitical houses (vv. 32–33), common pastureland may not even be temporarily leased or sold, because it is their communal אֲחֻזַּת עוֹלָם (‘perpetual possession’). DSS WITNESS: 11Q1 (11QpaleoLevᵃ, extant 25:28–36).
 - *Septuagint (Swete LXX):* `καὶ οἱ ἀγροὶ ἀφωρισμένοι ταῖς πόλεσιν αὐτῶν οὐ πραθήσονται, ὅτι κατάσχεσις αἰωνία τοῦτο αὐτῶν ἐστιν.`
 
@@ -7097,7 +7097,7 @@
 
 - **Analytical (OAV):** And if your brother becomes-poor and his hand falters [totters] with you, then you shall uphold [strengthen] him—[like] a sojourner [resident-alien] and temporary-resident—so that he may live with you.
 - **Literary (OLV):** If your brother becomes poor and cannot maintain himself with you, you shall support him as you would a resident alien and a temporary resident, so that he may live with you.
-- **Dynamic (ODV):** If a fellow Israelite becomes poor and cannot support himself among you, you must help him just as you would a resident alien or temporary resident, so that he can continue to live among you.
+- **Dynamic (ODV):** If a fellow Israelite grows poor and cannot support himself, help him like a resident alien or temporary resident. Then he can live among you.
 - *Exegetical Note:* TWO PAUSAL 2ms MIS-TAGS (#4 & #5 of 14 in ch. 25): Both tokens of עִמָּךְ (#6 and #12, tagged HR/Sp2fs in OSHB) are masculine singular pausal forms (2ms ‘with you,’ matching 2ms אָחִיךָ and וְהֶחֱזַקְתָּ). WLC opens a major paragraph break introducing Pericope 4 (vv. 35–38, Stage 3 of poverty relief: interest-free communal support before debt-servitude occurs). Employs an unforgettable physical metaphor: when a kinsman’s ‘hand totters/falters’ (וּמָטָה יָדוֹ, מוֹט H4131, losing the ability to sustain himself), his neighbor must ‘take firm hold of / uphold’ him (Hiphil וְהֶחֱזַקְתָּ בּוֹ, חָזַק H2388; Swete LXX ἀντιλήμψῃ αὐτοῦ). Concise apposition גֵּר וְתוֹשָׁב (‘[as] a resident alien and temporary resident,’ comparative ὡς supplied explicitly in Swete LXX) reminds Israel that just as Yahweh welcomes Israel as resident aliens on his land (v. 23), they must extend sustaining hospitality to impoverished kin so they remain alive in community (וָחַי עִמָּךְ). DSS WITNESS: 11Q1 (11QpaleoLevᵃ, extant 25:28–36).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ πένηται ὁ ἀδελφός σου καὶ ἀδυνατήσει ταῖς χερσὶν παρὰ σοῦ, ἀντιλήμψῃ αὐτοῦ ὡς προσηλύτου καὶ παροίκου, καὶ ζήσεται ὁ ἀδελφός σου μετὰ σοῦ.`
 
@@ -7106,7 +7106,7 @@
 
 - **Analytical (OAV):** Do not take from him interest [biting-usury] or profit [increase], but you shall fear your God, so that your brother may live with you.
 - **Literary (OLV):** Take no interest or profit from him, but fear your God, so that your brother may live beside you.
-- **Dynamic (ODV):** Do not charge him interest or make any profit from him, but revere your God so that your fellow Israelite may continue to live with you.
+- **Dynamic (ODV):** Do not charge him interest or profit from him. Revere your God, so your fellow Israelite can live with you.
 - *Exegetical Note:* OSHB OVERRIDE & PAUSAL 2ms MIS-TAG (#6 of 14 in ch. 25): Token 7 מֵאֱלֹהֶיךָ (H430, ‘your God,’ third of 7× H430 tokens in ch. 25) prints ‘rulers; judges; angels’; token 10 עִמָּךְ (tagged HR/Sp2fs in OSHB) is a masculine singular pausal form (2ms ‘with you’). Forbids profiting from a needy neighbor’s distress via two comprehensive lending terms: נֶשֶׁךְ (H5392, lit. ‘a bite,’ i.e., interest deducted or charged on loans; Swete LXX τόκον) and תַּרְבִּית (H8636, ‘increase / accrued profit,’ paired with מַרְבִּית in v. 37; cf. Exod 22:25 [MT 22:24]; Deut 23:19–20; Ps 15:5). Second of three וְיָרֵאתָ מֵאֱלֹהֶיךָ (‘fear your God’) ethical anchors in ch. 25 (note Swete LXX expands with ἐγὼ Κύριος ‘I am the Lord’). DSS WITNESS: 11Q1 (11QpaleoLevᵃ, reaching its final extant verse in ch. 25 here; completely lacunose across 25:37–55).
 - *Septuagint (Swete LXX):* `οὐ λήμψῃ παρ᾽ αὐτοῦ τόκον οὐδὲ ἐπὶ πλήθει, καὶ φοβηθήσῃ τὸν θεόν σου· ἐγὼ Κύριος· καὶ ζήσεται ὁ ἀδελφός σου μετὰ σοῦ.`
 
@@ -7135,7 +7135,7 @@
 
 - **Analytical (OAV):** And if your brother becomes-poor with you and sells-himself to you, you shall not make-him-serve [exact] [the] service of a slave;
 - **Literary (OLV):** If your brother becomes poor beside you and sells himself to you, you shall not make him serve as a slave;
-- **Dynamic (ODV):** If a fellow Israelite becomes poor among you and sells himself to you, you must not make him work as a slave.
+- **Dynamic (ODV):** If a fellow Israelite grows poor and sells himself to you, do not make him work as a slave.
 - *Exegetical Note:* TWO PAUSAL 2ms MIS-TAGS (#7 & #8 of 14 in ch. 25): Both עִמָּךְ (#4) and לָךְ (#6, tagged HR/Sp2fs in OSHB) are masculine singular pausal forms (2ms ‘with you / to you,’ matching 2ms אָחִיךָ and תַעֲבֹד). WLC opens a major paragraph break launching Pericope 5 (vv. 39–46, Stage 4: debt-servitude when poverty deepens beyond land sale and loans). Niphal reflexive וְנִמְכַּר־לָךְ (‘sells himself to you,’ מָכַר H4376) indicates voluntary debt-indenture to survive destitution; emphatic triple repetition of root עבד in לֹא־תַעֲבֹד בּוֹ עֲבֹדַת עָבֶד (lit. ‘you shall not exact upon him the labor of a slave,’ using עָבַד בְּ ‘impose forced labor on,’ echoing Exod 1:14; Swete LXX οὐ δουλεύσει σοι δουλίαν οἰκέτου) forbids reducing a fellow covenant member to chattel slavery.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ταπεινωθῇ ὁ ἀδελφός σου παρὰ σοὶ καὶ πραθῇ σοι, οὐ δουλεύσει σοι δουλίαν οἰκέτου·`
 
@@ -7144,7 +7144,7 @@
 
 - **Analytical (OAV):** like a hired-worker, like a temporary-resident he shall be with you; until [the] year of the Jubilee he shall serve [work] with you.
 - **Literary (OLV):** he shall be with you as a hired worker and as a temporary resident; he shall serve with you until the Year of Jubilee.
-- **Dynamic (ODV):** Treat him like a hired worker or a temporary resident; he is to work for you until the Year of Jubilee.
+- **Dynamic (ODV):** Treat him like a hired worker or temporary resident. He will work for you until the Year of Jubilee.
 - *Exegetical Note:* TWO PAUSAL 2ms MIS-TAGS (#9 & #10 of 14 in ch. 25): Both tokens of עִמָּךְ (#4 and #9, tagged HR/Sp2fs in OSHB) are masculine singular pausal forms (2ms ‘with you’). Notice the deliberate prepositional shift from v. 39 to v. 40: Israel must never exact slave labor ‘upon him’ (תַעֲבֹד בּוֹ, v. 39), but instead he works ‘with you’ (יַעֲבֹד עִמָּךְ, v. 40) with the dignity of a contracted hired laborer (שָׂכִיר H7916) and resident tenant (תּוֹשָׁב H8453) until automatic release at the Year of Jubilee (note the complementary seventh-year release statutes in Exod 21:2 and Deut 15:12).
 - *Septuagint (Swete LXX):* `ὡς μισθωτὸς ἢ πάροικος ἔσται σοι, ἕως τοῦ ἔτους τῆς ἀφέσεως ἐργᾶται παρὰ σοί`
 
@@ -7153,7 +7153,7 @@
 
 - **Analytical (OAV):** Then he shall go out [be released] from with you, he and his children [sons] with him, and he shall return to his clan [family], and to [the] ancestral-property of his fathers he shall return.
 - **Literary (OLV):** Then he shall go out from you, he and his children with him, and shall return to his own clan and to the ancestral property of his fathers.
-- **Dynamic (ODV):** Then he and his children with him must be released from your service, and he will return to his clan and to the ancestral property of his ancestors.
+- **Dynamic (ODV):** Then he and his children are released from you. He will return to his clan and to the ancestral property of his fathers.
 - *Exegetical Note:* PAUSAL 2ms MIS-TAG (#11 of 14 in ch. 25): Token 2 מֵעִמָּךְ (tagged HR/R/Sp2fs in OSHB) is a masculine singular pausal form (2ms ‘from with you’). Guarantees whole-family liberation (הוּא וּבָנָיו עִמּוֹ ‘he and his children with him,’ Swete LXX τὰ τέκνα αὐτοῦ) and uses a joyful chiastic frame of שׁוּב (‘return,’ H7725)—וְשָׁב אֶל־מִשְׁפַּחְתּוֹ וְאֶל־אֲחֻזַּת אֲבֹתָיו יָשׁוּב—directly echoing the Jubilee proclamation of v. 10 so that freedom is accompanied by the economic restoration of ancestral land.
 - *Septuagint (Swete LXX):* `καὶ ἐξελεύσεται τῇ ἀφέσει καὶ τὰ τέκνα αὐτοῦ μετ᾽ αὐτοῦ, καὶ ἀπελεύσεται εἰς τὴν γενεὰν αὐτοῦ· εἰς τὴν κατάσχεσιν τὴν πατρικὴν ἀποδραμεῖται.`
 
@@ -7162,7 +7162,7 @@
 
 - **Analytical (OAV):** For my servants [are] they, whom I brought out from [the] land of Egypt; they shall not be sold [as the] sale of a slave.
 - **Literary (OLV):** For they are my servants, whom I brought out of the land of Egypt; they shall not be sold as slaves.
-- **Dynamic (ODV):** Because the Israelites are my servants, whom I brought out of the land of Egypt, they must never be sold as slaves.
+- **Dynamic (ODV):** The Israelites are my servants, whom I brought out of Egypt. They must never be sold as slaves.
 - *Exegetical Note:* Grounds Israelite liberty in the Exodus liberation through an arresting theological irony on locked עֶבֶד (H5650, ‘servant / slave’): precisely because Israelites are Yahweh’s own redeemed ‘servants’ (כִּי־עֲבָדַי הֵם, repeated as the chapter’s climax in v. 55), no human being may buy or sell them in מִמְכֶּרֶת עָבֶד (‘a sale as a slave,’ featuring OT hapax feminine noun מִמְכֶּרֶת H4466 ‘sale’; Swete LXX ἐν πράσει οἰκέτου). Exclusive belonging to Yahweh dismantles human ownership over fellow covenant members.
 - *Septuagint (Swete LXX):* `διότι οἰκέται μού εἰσιν οὗτοι οὓς ἐξήγαγον ἐκ γῆς Αἰγύπτου, οὐ πραθήσεται ἐν πράσει οἰκέτου.`
 
@@ -7180,7 +7180,7 @@
 
 - **Analytical (OAV):** And [as for] your male-slave and your female-slave who shall belong to you: from the nations that [are] around you, from them you may buy a male-slave and a female-slave.
 - **Literary (OLV):** As for the male and female slaves whom you may have: you may buy male and female slaves from among the nations that are around you.
-- **Dynamic (ODV):** Your male and female slaves are to come from the nations around you; from them you may buy male and female slaves.
+- **Dynamic (ODV):** Your male and female slaves may come from the nations around you. From them you may buy slaves.
 - *Exegetical Note:* PAUSAL 2ms MIS-TAG (#12 of 14 in ch. 25): Token 5 לָךְ (tagged HR/Sp2fs in OSHB) is a masculine singular pausal form (2ms ‘to you,’ matching 2ms עַבְדְּךָ and אֲמָתְךָ). Draws a stark ancient legal distinction between fellow Israelite debt-workers (vv. 39–43, who remain temporary hired kin freed at Jubilee) and foreign chattel slaves (עֶבֶד וְאָמָה, H5650 + H519; Swete LXX παῖς/δοῦλος and παιδίσκη/δούλη) purchased from surrounding non-Israelite peoples (מֵאֵת הַגּוֹיִם אֲשֶׁר סְבִיבֹתֵיכֶם, locked גּוֹי H1471 ‘nations,’ never anachronistic ‘heathen/Gentiles’; note Israelite law elsewhere still guarantees Sabbath rest, physical-injury emancipation, and refuge for escaped slaves in Exod 20:10; 21:20, 26–27; Deut 23:15–16). Final verse of the 25:37–44 Qumran lacuna.
 - *Septuagint (Swete LXX):* `καὶ παῖς καὶ παιδίσκη ὅσοι ἂν γένωνταί σοι ἀπὸ τῶν ἐθνῶν ὅσοι κύκλῳ σού εἰσιν, ἀπ᾽ αὐτῶν κτήσεσθε δοῦλον καὶ δούλην.`
 
@@ -7188,8 +7188,8 @@
 > **Hebrew (WLC):** וְגַם מִבְּנֵי הַתּוֹשָׁבִים הַגָּרִים עִמָּכֶם מֵהֶם תִּקְנוּ וּמִמִּשְׁפַּחְתָּם אֲשֶׁר עִמָּכֶם אֲשֶׁר הוֹלִידוּ בְּאַרְצְכֶם וְהָיוּ לָכֶם לַאֲחֻזָּה
 
 - **Analytical (OAV):** And also from [the] children [sons] of the temporary-residents who sojourn with you, from them you may buy, and from their clans [families] who [are] with you, whom they have fathered [born] in your land; and they may become for you a possession [property].
-- **Literary (OLV):** You may also buy from among the children of the temporary residents who sojourn with you and from their clans that are with you, who have been born in your land; and they may become your property.
-- **Dynamic (ODV):** You may also buy from among the children of the temporary residents living among you and members of their clans born in your land, and they will become your property.
+- **Literary (OLV):** You may also buy from among the sons of the temporary residents who sojourn with you and from their clans that are with you, who have been born in your land; and they may become your property.
+- **Dynamic (ODV):** You may also buy from the children of temporary residents living among you and from clans born in your land. They become your property.
 - *Exegetical Note:* OSHB OVERRIDE: Token 4 הַגָּרִים (Qal active participle of גּוּר H1481a, ‘who sojourn / reside’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c). Extends the foreign-servant provision of v. 44 to non-Israelite temporary residents (מִבְּנֵי הַתּוֹשָׁבִים הַגָּרִים עִמָּכֶם, locked תּוֹשָׁב H8453) and their Israel-born descendants (אֲשֶׁר הוֹלִידוּ בְּאַרְצְכֶם, Hiphil יָלַד H3205), who—unlike Israelite debt-servants—may be held as permanent household property (לַאֲחֻזָּה, H272; Swete LXX εἰς κατάσχεσιν). DSS WITNESS: 4QLevᵇ (4Q24, DJD XII) resumes its Leviticus 25 attestation here (strictly extant 25:45–49).
 - *Septuagint (Swete LXX):* `καὶ ἀπὸ τῶν υἱῶν τῶν παροίκων τῶν ὄντων ἐν ὑμῖν, ἀπὸ τούτων κτήσεσθε καὶ ἀπὸ τῶν συγγενῶν αὐτῶν ὅσοι ἂν γένωνται ἐν τῇ γῇ ὑμῶν· ἔστωσαν ὑμῖν εἰς κατάσχεσιν.`
 
@@ -7209,7 +7209,7 @@
 
 - **Analytical (OAV):** And if [the] hand of a sojourner [resident-alien] and temporary-resident with you attains [wealth], and your brother becomes-poor with him and sells-himself to a sojourner [and] temporary-resident with you, or to an offshoot [member] of a sojourner’s clan,
 - **Literary (OLV):** If a resident alien or temporary resident among you becomes rich, and your brother beside him becomes poor and sells himself to the resident alien or temporary resident among you, or to a member of the resident alien’s clan,
-- **Dynamic (ODV):** If a resident alien or temporary resident living among you becomes wealthy, and a fellow Israelite becomes poor and sells himself to that resident alien or to a member of the resident alien’s clan,
+- **Dynamic (ODV):** If a resident alien living among you grows wealthy, and a fellow Israelite grows poor and sells himself to that resident alien or a member of his clan,
 - *Exegetical Note:* OSHB OVERRIDE & FINAL TWO PAUSAL 2ms MIS-TAGS (#13 & #14 of 14 in ch. 25): Token 14 אוֹ (H176, ‘or’) prints erroneous gloss ‘desire’; both tokens of עִמָּךְ (#6 and #13, tagged HR/Sp2fs in OSHB) are masculine singular pausal forms (2ms ‘with you,’ completing all 14× pausal 2ms mis-tags in Leviticus 25!). WLC opens the sixth and final paragraph break of Leviticus 25 (Pericope 6, vv. 47–55), remarkably assuming that a resident alien (גֵּר וְתוֹשָׁב) living in Israel enjoyed full economic freedom to prosper (תַשִּׂיג יַד ‘hand attains [wealth],’ cf. v. 26) and even employ an impoverished Israelite. Features OT hapax masculine noun עֵקֶר (H6133, ‘offshoot / stock / member [of a clan]’; Swete LXX ἐκ γενετῆς προσηλύτῳ ‘a proselyte by birth’). DSS WITNESS: 4Q24 (4QLevᵇ, extant 25:45–49).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ εὕρῃ ἡ χεὶρ τοῦ προσηλύτου ἢ τοῦ παροίκου τοῦ παρὰ σοί, καὶ ἀπορηθεὶς ὁ ἀδελφός σου πραθῇ τῷ προσηλύτῳ ἢ τῷ παροίκῳ τῷ παρὰ σοὶ ἐκ γενετῆς προσηλύτῳ,`
 
@@ -7227,7 +7227,7 @@
 
 - **Analytical (OAV):** or his uncle or his uncle’s son may redeem him, or [one] from [the] close-flesh of his body [blood-relative] from his clan may redeem him; or [if] his hand attains [the means], then he may redeem himself.
 - **Literary (OLV):** or his uncle or his cousin may redeem him, or a close blood relative from his clan may redeem him; or if he grows prosperous, he may redeem himself.
-- **Dynamic (ODV):** or his uncle or his cousin may redeem him, or any close blood relative from his clan may redeem him; or if he acquires enough money, he may redeem himself.
+- **Dynamic (ODV):** or his uncle, cousin, or any close blood relative from his clan may redeem him. If he acquires the money, he may redeem himself.
 - *Exegetical Note:* SEVEN OSHB OVERRIDES: All four tokens of אוֹ (#1, #3, #7, #12, H176, ‘or’) print erroneous gloss ‘desire’; all three verbal forms of locked גָּאַל (H1350)—יִגְאָלֶנּוּ (#6, #11, ‘may redeem him’) and Niphal reflexive וְנִגְאָל (#15, ‘may redeem himself’)—print erroneous noun gloss ‘redemption.’ Maps the Torah’s fullest legal hierarchy of kinship-redemption obligations (continuing v. 48): (1) brother, (2) paternal uncle (דֹדוֹ H1730; Swete LXX ἀδελφὸς πατρὸς αὐτοῦ), (3) paternal cousin (בֶן־דֹּדוֹ), (4) any close blood relative (מִשְּׁאֵר בְּשָׂרוֹ, the exact kinship idiom of Lev 18:6) within his clan (מִמִּשְׁפַּחְתּוֹ), or (5) self-redemption if his hand attains the means (הִשִּׂיגָה יָדוֹ, echoing v. 26). DSS WITNESS: 4Q24 (4QLevᵇ, closing its 25:45–49 band; lacunose at 25:50).
 - *Septuagint (Swete LXX):* `ἀδελφὸς πατρὸς αὐτοῦ ἢ υἱὸς ἀδελφοῦ πατρὸς λυτρώσεται αὐτόν, ἢ ἀπὸ τῶν οἰκείων τῶν σαρκῶν αὐτοῦ ἐκ τῆς φυλῆς αὐτοῦ λυτρώσεται αὐτόν· ἐὰν δὲ εὐπορηθεὶς ταῖς χερσὶν λυτρώσηται ἑαυτόν,`
 
@@ -7236,7 +7236,7 @@
 
 - **Analytical (OAV):** And he shall reckon [calculate] with the one buying him from [the] year of his being sold to him until [the] year of the Jubilee, and [the] silver [price] of his sale shall be according-to [the] number of years; like [the] days [time] of a hired-worker shall it be with him.
 - **Literary (OLV):** He shall calculate with his buyer from the year he sold himself to him until the Year of Jubilee, and the price of his sale shall be according to the number of years; his time with him shall be reckoned like that of a hired worker.
-- **Dynamic (ODV):** He and his buyer must count the time from the year he sold himself until the Year of Jubilee. His sale price will be based on the number of years, reckoned at the rate of a hired worker.
+- **Dynamic (ODV):** He and his buyer must count the years from his sale until the Jubilee. Set his price by the remaining years at a hired worker’s rate.
 - *Exegetical Note:* Extends the transparent Jubilee prorating math of farmland (vv. 15–16, 27) directly to human labor redemption, ensuring fairness to BOTH the impoverished Israelite and the resident-alien buyer: Piel וְחִשַּׁב (locked חָשַׁב H2803, ‘calculate / reckon’) divides the initial purchase sum (כֶּסֶף מִמְכָּרוֹ) across the years from sale (Niphal infinitive construct הִמָּכְרוֹ) until the next Jubilee, crediting each year already worked at the equitable wage-rate of a hired laborer (כִּימֵי שָׂכִיר, lit. ‘like the days/time of a hired worker’; Swete LXX ὡς μισθίου ἔτος ἐξ ἔτους). (Zero verified Qumran scrolls are extant at 25:50.)
 - *Septuagint (Swete LXX):* `καὶ συλλογιεῖται πρὸς τὸν κεκτημένον αὐτὸν ἀπὸ τοῦ ἔτους οὗ ἀπέδοτο ἑαυτὸν αὐτῷ ἕως τοῦ ἐνιαυτοῦ τῆς ἀφέσεως, καὶ ἔσται τὸ ἀργύριον τῆς πράσεως αὐτοῦ ὡς μισθίου· ἔτος ἐξ ἔτους ἔσται μετ᾽ αὐτοῦ.`
 
@@ -7254,7 +7254,7 @@
 
 - **Analytical (OAV):** And if few remain of the years until [the] year of the Jubilee, then he shall reckon [calculate] with him; according-to his years he shall repay his redemption-price.
 - **Literary (OLV):** If only a few years remain until the Year of Jubilee, he shall calculate with him; in proportion to his remaining years he shall pay back for his redemption.
-- **Dynamic (ODV):** If only a few years remain until the Year of Jubilee, he must calculate them and pay for his redemption in proportion to those years.
+- **Dynamic (ODV):** If few years remain until the Jubilee, calculate them and pay his redemption in proportion to those years.
 - *Exegetical Note:* Balances v. 51 (many years remaining) with its mirror case (מְעַט נִשְׁאַר בַּשָּׁנִים ‘few years remain,’ שָׁאַר H7604): the redeemer calculates the balance with the buyer (וְחִשַּׁב־לוֹ) and pays strictly in proportion to the few remaining years (כְּפִי שָׁנָיו). SWETE LXX VERSE-DIVISION NOTE: In Swete’s printed edition, the opening two words of v. 53 (ὡς μισθωτὸς ‘as a hired worker’) are punctuated onto the end of v. 52 before v. 53 continues with ἐνιαυτὸς ἐξ ἐνιαυτοῦ. DSS WITNESS: 4Q24 (4QLevᵇ, reaching its final extant verse of ch. 25 at 25:52; zero verified Qumran scrolls survive at 25:53–55).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ὀλίγον καταλειφθῇ ἀπὸ τῶν ἐτῶν εἰς τὸν ἐνιαυτὸν τῆς ἀφέσεως, καὶ συλλογιεῖται αὐτῷ κατὰ τὰ ἔτη αὐτοῦ, καὶ ἀποδώσει τὰ λύτρα αὐτοῦ. ὡς μισθωτὸς`
 
@@ -7263,7 +7263,7 @@
 
 - **Analytical (OAV):** Like a hired-worker year by year he shall be with him; he shall not rule-over him with harshness [ruthlessness] in your sight [eyes].
 - **Literary (OLV):** He shall be with him as a worker hired year by year; he shall not rule over him harshly in your sight.
-- **Dynamic (ODV):** He is to be treated like a worker hired from year to year; you must see to it that his master does not rule over him ruthlessly.
+- **Dynamic (ODV):** Treat him as a worker hired year by year. See to it that his master does not rule over him ruthlessly.
 - *Exegetical Note:* TWO CRITICAL OSHB OVERRIDES: Token 7 יִרְדֶּנּוּ (Qal yiqtol 3ms + 3ms suffix of locked רָדָה I H7287a, ‘rule over him’) prints erroneous homograph gloss ‘scrape out’ (H7287b); token 9 לְעֵינֶיךָ (עַיִן H5869, ‘in your sight / eyes’) prints erroneous geographic gloss ‘spring; partridge-spring; dragon-spring.’ Third and final occurrence of the Exodus-bondage term בְּפֶרֶךְ (‘with harshness / ruthlessness,’ H6531, cf. vv. 43, 46; Exod 1:13–14). Crucially, the concluding phrase לְעֵינֶיךָ (‘in your [2ms Israel’s] sight’) makes the entire Israelite community legally and morally responsible for intervening if a wealthy resident alien abuses an indentured Israelite! Note Swete LXX shifts 3ms יִרְדֶּנּוּ (‘he shall not rule over him’) to 2ms οὐ κατατενεῖς αὐτόν (‘you shall not oppress him’).
 - *Septuagint (Swete LXX):* `ἐνιαυτὸς ἐξ ἐνιαυτοῦ ἔσται μετ᾽ αὐτοῦ· οὐ κατατενεῖς αὐτὸν ἐν τῷ μόχθῳ ἐνώπιόν σου.`
 
@@ -7272,7 +7272,7 @@
 
 - **Analytical (OAV):** And if he is not redeemed by these [means], then he shall go out [be released] in [the] year of the Jubilee, he and his children [sons] with him.
 - **Literary (OLV):** If he is not redeemed in any of these ways, then he and his children with him shall be released in the Year of Jubilee.
-- **Dynamic (ODV):** Even if he is not redeemed in any of these ways, he and his children must be set free in the Year of Jubilee.
+- **Dynamic (ODV):** If he is not redeemed in these ways, he and his children go free in the Year of Jubilee.
 - *Exegetical Note:* OSHB OVERRIDE: Token 3 יִגָּאֵל (Niphal yiqtol 3ms of locked גָּאַל H1350, ‘be redeemed’) prints erroneous noun gloss ‘redemption.’ Phrase בְּאֵלֶּה (‘by these [means/relatives],’ referring to the kinsman-redeemers and self-redemption avenues of vv. 48–49; Swete LXX renders temporally μετὰ ταῦτα ‘after these things’) affirms that even when no relative can afford to buy back an Israelite from a resident alien, Jubilee still guarantees complete liberation for him and his entire family (וְיָצָא בִּשְׁנַת הַיֹּבֵל הוּא וּבָנָיו עִמּוֹ, matching v. 41 verbatim).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ λυτρῶται μετὰ ταῦτα, ἐξελεύσεται ἐν τῷ ἔτει τῆς ἀφέσεως αὐτὸς καὶ τὰ παιδία αὐτοῦ μετ᾽ αὐτοῦ.`
 
@@ -7281,7 +7281,7 @@
 
 - **Analytical (OAV):** For to me [the] sons of Israel [are] servants; my servants [are] they, whom I brought out from [the] land of Egypt; I [am] YHWH your God.’”
 - **Literary (OLV):** For it is to me that the people of Israel are servants; they are my servants whom I brought out of the land of Egypt. I am Yahweh your God.’”
-- **Dynamic (ODV):** For the Israelites belong to me as servants; they are my servants, whom I brought out of the land of Egypt. I am Yahweh your God.’”
+- **Dynamic (ODV):** The Israelites are my servants, whom I brought out of Egypt. I am Yahweh your God.’”
 - *Exegetical Note:* OSHB OVERRIDE: Token 15 אֱלֹהֵיכֶם (H430, ‘your God,’ seventh and final H430 token in ch. 25) prints ‘rulers; judges; angels.’ THEOLOGICAL CLIMAX OF LEVITICUS 25: Directly mirrors the chapter’s twin land charter in v. 23 (כִּי־לִי הָאָרֶץ ‘for to me belongs the land’) with emphatic doubled assertion כִּי־לִי בְנֵי־יִשְׂרָאֵל עֲבָדִים עֲבָדַי הֵם (‘for to me the people of Israel are servants; my servants are they,’ echoing v. 42)—declaring that neither Israel’s soil (v. 23) nor Israel’s people (v. 55) may ever fall into permanent human possession because both belong exclusively to the redeeming God of the Exodus! Sealed by the third and final אֲנִי יְהוָה אֱלֹהֵיכֶם Holiness Code refrain of ch. 25 (note Swete LXX omits the closing formula אֲנִי יְהוָה אֱלֹהֵיכֶם altogether!), closing both Moses’s nested proclamation and Yahweh’s Sinai speech (opened in v. 2). Sixth and final H3068 token in ch. 25.
 - *Septuagint (Swete LXX):* `ὅτι ἐμοὶ οἱ υἱοὶ Ἰσραὴλ οἰκέται εἰσίν· παῖδές μου οὗτοί εἰσιν οὕς ἐξήγαγον ἐκ γῆς Αἰγύπτου.`
 
@@ -7294,7 +7294,7 @@
 
 - **Analytical (OAV):** You shall not make for yourselves worthless-idols, and a carved-image or a sacred-pillar [standing-stone] you shall not set-up for yourselves, and a stone of carved-figure you shall not place in your land to bow-down upon it; for I [am] YHWH your God.
 - **Literary (OLV):** You shall not make worthless idols for yourselves, nor set up a carved image or a sacred pillar for yourselves, nor place a figured stone in your land to bow down before it; for I am Yahweh your God.
-- **Dynamic (ODV):** Do not make worthless idols for yourselves, do not set up any carved image or sacred stone pillar, and do not place any carved stone in your land to bow down to it, for I am Yahweh your God.
+- **Dynamic (ODV):** Do not make worthless idols, erect carved images or sacred pillars, or place carved stones in your land to bow to them. I am Yahweh your God.
 - *Exegetical Note:* WLC opens a major paragraph break inaugurating Leviticus 26—the covenant blessings and curses climaxing the Holiness Code and continuing Yahweh’s Mount Sinai discourse begun in Lev 25:1–2 without a new speech-introduction formula (hence no opening quotation marks at v. 1, closing direct divine speech at v. 45 before the narrator’s colophon in v. 46). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 6× across Leviticus 26 (vv. 1, 2, 13, 44, 45, 46—5× in the אֲנִי יְהוָה refrain plus 1× in the Sinai colophon); H430 (אֱלֹהִים, ‘God’) occurs 5× (vv. 1, 12, 13, 44, 45); Ketiv/Qere pairs occur 0×; all 46 verses are prose (0 poetic verses); and Swete LXX aligns 1:1 across all 46 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 26: 4QLXXLevᵃ (4Q119, DJD IX, Greek parchment) is strictly extant only at 26:2–16; 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant only at 26:17–26; and 4QLev-Numᵃ (4Q23, DJD XII) is strictly extant only at 26:26 and 26:28–33; zero extant Qumran fragments survive at 26:1, 26:27, or 26:34–46. TWO OSHB OVERRIDES: Hiphil yiqtol תָקִימוּ (קוּם H6965, ‘set up / erect’) erroneously prints ‘Leb Qamay,’ and preposition עָלֶיהָ (עַל H5921, ‘upon it / before it’) prints ‘forasmuch as.’ Fourfold anti-idolatry catalogue bans אֱלִילִם (H457, ‘worthless idols,’ cf. Lev 19:4; Swete LXX χειροποίητα ‘hand-made things’), פֶּסֶל (H6459, ‘carved image’), locked מַצֵּבָה (H4676, ‘sacred pillar / standing stone’; LXX στήλην), and אֶבֶן מַשְׂכִּית (H68 + H4906, ‘figured/carved stone,’ a sculpted cultic pavement or relief stone; Swete LXX renders λίθον σκοπόν ‘a watch-stone / landmark stone’). NOTABLE SWETE LXX PLUS: Swete LXX prefixes Ἐγὼ Κύριος ὁ θεὸς ὑμῶν (‘I am the Lord your God’) at the opening of v. 1 as well as at its close, creating an inclusio. First of 6× H3068 tokens and first of 5× H430 tokens in ch. 26.
 - *Septuagint (Swete LXX):* `Ἐγὼ Κύριος ὁ θεὸς ὑμῶν· οὐ ποιήσετε ὑμῖν αὐτοῖς χειροποίητα οὐδὲ γλυπτά, οὐδὲ στήλην ἀναστήσετε ὑμῖν, οὐδὲ λίθον σκοπὸν θήσετε ἐν τῇ γῇ ὑμῶν προσκυνῆσαι αὐτῷ· ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν.`
 
@@ -7303,7 +7303,7 @@
 
 - **Analytical (OAV):** My Sabbaths you shall keep, and my sanctuary you shall fear [revere]; I [am] YHWH.
 - **Literary (OLV):** You shall keep my Sabbaths and revere my sanctuary. I am Yahweh.
-- **Dynamic (ODV):** You must keep my Sabbaths and revere my sanctuary. I am Yahweh.
+- **Dynamic (ODV):** Keep my Sabbaths and revere my sanctuary. I am Yahweh.
 - *Exegetical Note:* Verbatim repetition of Lev 19:30, locking the dual pillars of sacred time (שַׁבְּתֹתַי, locked שַׁבָּת H7676, now encompassing the Sabbatical and Jubilee cycles of ch. 25 as well as the weekly Sabbath) and sacred space (מִקְדָּשִׁי, H4720 ‘sanctuary’; Swete LXX τῶν ἁγίων μου) directly as the hinge introducing the covenant sanctions of vv. 3–45. Both verbs stand in fronted-object Qal yiqtol 2mp (תִּשְׁמֹרוּ from locked שָׁמַר H8104; תִּירָאוּ from locked יָרֵא H3372 ‘fear / revere’). Second of 6× H3068 tokens in ch. 26. DSS WITNESS: 4QLXXLevᵃ (4Q119, DJD IX) begins its extant Greek span across 26:2–16 here.
 - *Septuagint (Swete LXX):* `τὰ σάββατά μου φυλάξεσθε, καὶ ἀπὸ τῶν ἁγίων μου φοβηθήσεσθε· ἐγώ εἰμι Κύριος.`
 
@@ -7323,7 +7323,7 @@
 
 - **Analytical (OAV):** then I will give your rains in their appointed-time, and the land shall give its produce, and [the] tree of the field shall give its fruit.
 - **Literary (OLV):** then I will give you your rains in their season, and the land shall yield its produce, and the trees of the field shall yield their fruit.
-- **Dynamic (ODV):** then I will send you rain in its proper season, the land will yield its crops, and the trees of the field will bear their fruit.
+- **Dynamic (ODV):** I will send your rain in its season. The land will yield crops, and the trees will bear fruit.
 - *Exegetical Note:* Triple repetition of Qal נָתַן (H5414: weqatal וְנָתַתִּי, weqatal וְנָתְנָה, yiqtol יִתֵּן) traces a cascading chain of gift from Yahweh to the land (הָאָרֶץ) to the orchard trees (collective singular עֵץ הַשָּׂדֶה, ‘tree[s] of the field’; Swete LXX plural τὰ ξύλα τῶν πεδίων). Plural גִשְׁמֵיכֶם (גֶּשֶׁם H1653, ‘rains’) with בְּעִתָּם (‘in their season,’ H6256) covers both autumn early rains for plowing and spring latter rains for grain ripening (directly paralleling Deut 28:12 ‘the rain of your land in its season’). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ δώσω τὸν ὑετὸν ὑμῖν ἐν καιρῷ αὐτοῦ, καὶ ἡ γῆ δώσει τὰ γενήματα αὐτῆς, καὶ τὰ ξύλα τῶν πεδίων ἀποδώσει τὸν καρπὸν αὐτῶν·`
 
@@ -7332,7 +7332,7 @@
 
 - **Analytical (OAV):** And threshing shall overtake for you [the] grape-harvest, and [the] grape-harvest shall overtake [the] sowing; and you shall eat your bread to satiety, and you shall dwell in security in your land.
 - **Literary (OLV):** Your threshing shall overtake the grape harvest, and the grape harvest shall overtake the sowing; you shall eat your bread to the full and live securely in your land.
-- **Dynamic (ODV):** Your grain threshing will last right up to the grape harvest, and the grape harvest will continue until planting time. You will have all the food you want to eat, and you will live safely in your land.
+- **Dynamic (ODV):** Threshing will last until grape harvest, and grape harvest until planting time. You will eat your fill and live safely in your land.
 - *Exegetical Note:* Hyperbolic agricultural abundance depicted via Hiphil נָשַׂג (H5381, weqatal וְהִשִּׂיג and yiqtol יַשִּׂיג ‘overtake / reach’): the spring grain threshing (דַּיִשׁ H1786) runs unbroken until the late-summer grape vintage (בָּצִיר H1210), which in turn runs unbroken until autumn sowing (זָרַע H2233; cf. Amos 9:13). Adverbial prepositional phrases לָשֹׂבַע (H7648, ‘to satiety/fullness’) and לָבֶטַח (H983, ‘in security’) seal material sufficiency. NOTABLE SWETE LXX TRANSPOSITION/PLUS: Swete LXX appends καὶ πόλεμος οὐ διελεύσεται διὰ τῆς γῆς ὑμῶν (‘and war shall not pass through your land’) at the end of v. 5, anticipating and relocating the sword-peace clause that MT places at the end of v. 6 (and which Swete LXX omits from v. 6). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ καταλήμψεται ὑμῖν ὁ ἄμητος τὸν τρύγητον, καὶ ὁ τρύγητος καταλήμψεται τὸν σπόρον, καὶ φάγεσθε τὸν ἄρτον ὑμῶν εἰς πλησμονήν, καὶ κατοικήσετε μετὰ ἀσφαλίας ἐπὶ τῆς γῆς ὑμῶν, καὶ πόλεμος οὐ διελεύσεται διὰ τῆς γῆς ὑμῶν·`
 
@@ -7341,7 +7341,7 @@
 
 - **Analytical (OAV):** And I will give peace [wholeness] in the land, and you shall lie-down with no one causing-terror; and I will cause-to-cease harmful wild-animals from the land, and a sword shall not pass through your land.
 - **Literary (OLV):** I will establish peace in the land, and you shall lie down with none to frighten you. I will clear harmful wild animals from the land, and no sword shall sweep through your land.
-- **Dynamic (ODV):** I will establish peace throughout the land, and you will lie down to sleep with no one to frighten you. I will remove dangerous wild animals from the land, and no enemy army will march through your country.
+- **Dynamic (ODV):** I will establish peace in the land, and you will sleep without fear. I will remove dangerous wild animals, and no sword will cross your land.
 - *Exegetical Note:* OSHB OVERRIDE: Noun חַיָּה (חַי H2416, collective ‘wild animal[s] / beast[s]’) erroneously prints ‘kinsfolk’; paired with רָעָה (H7451, ‘harmful / fierce’), it denotes predatory beasts (Swete LXX θηρία πονηρά; reversed in v. 22). Locks שָׁלוֹם (H7965, ‘peace / wholeness / well-being’; LXX εἰρήνην) and Hiphil weqatal וְהִשְׁבַּתִּי (שָׁבַת H7673, ‘cause to cease / rid’). Idiomatic undisturbed-sleep formula וּשְׁכַבְתֶּם וְאֵין מַחֲרִיד (Hiphil participle of חָרַד H2729, ‘one causing trembling/terror’) recurs in prophetic restoration oracles (Mic 4:4; Ezek 34:28; Zeph 3:13). SWETE LXX MINUS: Having transposed the war-peace clause to the end of v. 5, Swete LXX omits MT’s final clause וְחֶרֶב לֹא־תַעֲבֹר בְּאַרְצְכֶם (‘and a sword shall not pass through your land’) here. DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ δώσω εἰρήνην ἐν τῇ γῇ ὑμῶν, καὶ κοιμηθήσεσθε καὶ οὐκ ἔσται ὑμᾶς ὁ ἐκφοβῶν, καὶ ἀπολῶ θηρία πονηρὰ ἐκ τῆς γῆς ὑμῶν.`
 
@@ -7350,7 +7350,7 @@
 
 - **Analytical (OAV):** And you shall pursue your enemies, and they shall fall before your face by the sword.
 - **Literary (OLV):** You shall pursue your enemies, and they shall fall before you by the sword.
-- **Dynamic (ODV):** You will chase down your enemies, and they will fall before you by the sword.
+- **Dynamic (ODV):** You will chase your enemies, and they will fall before you by the sword.
 - *Exegetical Note:* Six-token verse moving from domestic peace (v. 6) to decisive defensive victory if attacked: Qal weqatal וּרְדַפְתֶּם (רָדַף H7291, ‘pursue / chase’) followed by וְנָפְלוּ לִפְנֵיכֶם לֶחָרֶב (‘and they shall fall before you to/by the sword,’ where preposition לְ expresses the instrument or fate of slaughter; Swete LXX renders לֶחָרֶב as φόνῳ ‘in slaughter’ here, switching to μαχαίρᾳ ‘by the sword’ in v. 8). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ διώξεσθε τοὺς ἐχθροὺς ὑμῶν, καὶ πεσοῦνται ἐναντίον ὑμῶν φόνῳ·`
 
@@ -7359,7 +7359,7 @@
 
 - **Analytical (OAV):** And five from among you shall pursue a hundred, and a hundred from among you shall pursue ten-thousand; and your enemies shall fall before your face by the sword.
 - **Literary (OLV):** Five of you shall pursue a hundred, and a hundred of you shall pursue ten thousand, and your enemies shall fall before you by the sword.
-- **Dynamic (ODV):** Five of you will chase a hundred, and a hundred of you will put ten thousand to flight, and your enemies will fall before you by the sword.
+- **Dynamic (ODV):** Five of you will chase a hundred, and a hundred will rout ten thousand. Your enemies will fall by your sword.
 - *Exegetical Note:* Exponential military disproportion highlighting divine empowerment rather than human numbers: 5 rout 100 (1:20 ratio), and 100 rout רְבָבָה (H7233, ‘ten thousand / a myriad,’ 1:100 ratio; cf. Deut 32:30; Josh 23:10). Note the chiasm between the two pursuit clauses (verb–subject–object in clause 1, וְרָדְפוּ מִכֶּם חֲמִשָּׁה מֵאָה, reversed to subject–object–verb in clause 2, וּמֵאָה מִכֶּם רְבָבָה יִרְדֹּפוּ). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ διώξονται ἐξ ὑμῶν πέντε ἑκατόν, καὶ ἑκατὸν ὑμῶν διώξονται μυριάδας, καὶ πεσοῦνται οἱ ἐχθροὶ ὑμῶν ἐναντίον ὑμῶν μαχαίρᾳ.`
 
@@ -7368,7 +7368,7 @@
 
 - **Analytical (OAV):** And I will turn toward you, and I will make you fruitful, and I will multiply you, and I will confirm [establish] my covenant with you.
 - **Literary (OLV):** I will turn to you with favor and make you fruitful and multiply you, and I will confirm my covenant with you.
-- **Dynamic (ODV):** I will look on you with favor, make you fruitful, increase your numbers, and uphold my covenant with you.
+- **Dynamic (ODV):** I will favor you, make you fruitful, increase your numbers, and uphold my covenant with you.
 - *Exegetical Note:* OSHB OVERRIDE: Hiphil weqatal וַהֲקִימֹתִי (קוּם H6965, ‘confirm / maintain / uphold [my covenant],’ not ‘create a new covenant’—cf. Gen 6:18; 17:7) erroneously prints ‘Leb Qamay.’ Opening idiom וּפָנִיתִי אֲלֵיכֶם (פָּנָה H6437, ‘turn toward you’ in gracious attention; Swete LXX ἐπιβλέψω ἐφ᾽ ὑμᾶς ‘I will look favorably upon you’) leads directly into the twin creational and Abrahamic blessing verbs Hiphil וְהִפְרֵיתִי (פָּרָה H6509, ‘make fruitful’) and Hiphil וְהִרְבֵּיתִי (רָבָה H7235, ‘multiply’; echoing Gen 1:28; 17:2, 6, 20; Exod 1:7). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ ἐπιβλέψω ἐφ᾽ ὑμᾶς, καὶ αὐξανῶ ὑμᾶς καὶ πληθυνῶ ὑμᾶς, καὶ στήσω τὴν διαθήκην μου μεθ᾽ ὑμῶν·`
 
@@ -7377,7 +7377,7 @@
 
 - **Analytical (OAV):** And you shall eat old [store] long-stored, and old [grain] from before [the] new you shall bring-out.
 - **Literary (OLV):** You shall still eat grain long stored away, and clear out the old before the new.
-- **Dynamic (ODV):** You will still be eating grain stored from previous harvests, and you will have to clear out the old grain to make room for the new.
+- **Dynamic (ODV):** You will still eat old grain from past harvests, clearing it out to store the new.
 - *Exegetical Note:* OSHB OVERRIDE: Niphal passive participle נוֹשָׁן (יָשֵׁן H3462, here homograph ‘grow old / long-stored,’ matching adjective יָשָׁן H3465 ‘old’) erroneously prints ‘sleep; go to sleep.’ Superlative paronomasia יָשָׁן נוֹשָׁן (‘old [grain] grown very old’; Swete LXX expands to παλαιὰ καὶ παλαιὰ παλαιῶν ‘old things and oldest of old’) pictures granaries overflowing across multiple years so that older reserves must be cleared out (Hiphil תּוֹצִיאוּ, יָצָא H3318) simply to store the incoming harvest (מִפְּנֵי חָדָשׁ, ‘because of / before the new’), directly echoing the Sabbatical surplus promise of Lev 25:20–22. DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `καὶ φάγεσθε παλαιὰ καὶ παλαιὰ παλαιῶν, καὶ παλαιὰ ἐκ προσώπου νέων ἐξοίσετε·`
 
@@ -7386,7 +7386,7 @@
 
 - **Analytical (OAV):** And I will set my dwelling-place [tabernacle] in your midst, and my soul [life] shall not abhor you.
 - **Literary (OLV):** I will make my dwelling place among you, and my soul shall not abhor you.
-- **Dynamic (ODV):** I will establish my dwelling place among you, and I will never reject you in disgust.
+- **Dynamic (ODV):** I will set my dwelling place among you, and I will not abhor you.
 - *Exegetical Note:* MAJOR TEXT-CRITICAL DIVERGENCE (MT vs. SWETE LXX): MT reads וְנָתַתִּי מִשְׁכָּנִי בְּתוֹכְכֶם (‘and I will set my dwelling place [tabernacle] in your midst,’ locked מִשְׁכָּן H4908—crowning the Exodus–Leviticus sanctuary theology of Exod 25:8; 29:45 and directly echoed in Ezek 37:27 and Rev 21:3). By contrast, Swete LXX renders τὴν διαθήκην μου (‘my covenant’) instead of ‘my tabernacle’—probably an interpretive harmonization with v. 9 (τὴν διαθήκην μου) or a theological rendering equating God’s abiding presence with his covenant; note the early Greek scroll 4QLXXLevᵃ (4Q119, DJD IX) is extant in fragmentary form across 26:2–16. Second clause introduces the crucial verb גָּעַל (H1602, ‘abhor / loathe / recoil from in disgust’; Swete LXX βδελύξεται), which recurs 5× across ch. 26 (vv. 11, 15, 30, 43, 44): here Yahweh pledges not to abhor Israel, reversed under persistent covenant rebellion in v. 30 and triumphantly negated again in exilic mercy in v. 44.
 - *Septuagint (Swete LXX):* `καὶ θήσω τὴν διαθήκην μου ἐν ὑμῖν, καὶ οὐ βδελύξεται ἡ ψυχή μου ὑμᾶς·`
 
@@ -7404,7 +7404,7 @@
 
 - **Analytical (OAV):** I [am] YHWH your God, who brought you out from [the] land of Egypt from being slaves to them; and I broke [the] bars of your yoke, and I made you walk upright [erect].
 - **Literary (OLV):** I am Yahweh your God, who brought you out of the land of Egypt so that you should no longer be their slaves; I have broken the bars of your yoke and made you walk upright.
-- **Dynamic (ODV):** I am Yahweh your God, who brought you out of Egypt so that you would no longer be slaves to the Egyptians. I broke the bars of your yoke and enabled you to walk with your heads held high.
+- **Dynamic (ODV):** I am Yahweh your God, who brought you out of Egypt from slavery. I broke the bars of your yoke and made you walk tall.
 - *Exegetical Note:* Covenantal self-identification formula anchoring obedience in past Exodus liberation (cf. Exod 20:2; Lev 25:38, 55). Privative preposition מִן on infinitive construct מִהְיֹת (‘from being [slaves to them]’; Swete LXX renders as a genitive absolute ὄντων ὑμῶν δούλων ‘when you were slaves’) is followed by two consecutive wayyiqtol verbs: וָאֶשְׁבֹּר מֹטֹת עֻלְּכֶם (‘and I shattered the wooden bars/pegs of your yoke,’ מוֹטָה H4133 + עֹל H5923—the yoke-bars pinning draft animals or captives in servitude) and Hiphil וָאוֹלֵךְ אֶתְכֶם קוֹמְמִיּוּת (יָלַךְ H3212 + hapax adverb קוֹמְמִיּוּת H6968 from קוּם ‘stand upright,’ picturing emancipated people walking tall and free rather than stooped under a slavemaster’s burden; Swete LXX μετὰ παρρησίας ‘with boldness/openness’). Third of 6× H3068 tokens and third of 5× H430 tokens in ch. 26. DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν ὁ ἐξαγαγὼν ὑμᾶς ἐκ γῆς Αἰγύπτου, ὄντων ὑμῶν δούλων, καὶ συνέτριψα τὸν δεσμὸν τοῦ ζυγοῦ ὑμῶν καὶ ἤγαγον ὑμᾶς μετὰ παρρησίας.`
 
@@ -7415,7 +7415,7 @@
 
 - **Analytical (OAV):** But if you will not listen to me and will not do all these commandments,
 - **Literary (OLV):** But if you will not listen to me and will not carry out all these commandments,
-- **Dynamic (ODV):** However, if you refuse to listen to me and fail to obey all these commands,
+- **Dynamic (ODV):** If you refuse to listen to me and disobey all these commands,
 - *Exegetical Note:* WLC opens a major paragraph break marking the dramatic pivot from blessings (vv. 3–13) to five escalating cycles of covenant curses (vv. 14–39), mirroring the disproportionate length of curse sanctions in ancient Near Eastern suzerainty treaties. Qal yiqtol תִשְׁמְעוּ לִי (locked שָׁמַע H8085 + לְ, ‘listen to / heed / obey me’; Swete LXX ὑπακούσητέ μου) opens the first warning stage (vv. 14–17). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ μὴ ὑπακούσητέ μου, μηδὲ ποιήσητε τὰ προστάγματά μου ταῦτα,`
 
@@ -7424,7 +7424,7 @@
 
 - **Analytical (OAV):** and if in my statutes you reject [spurn], and if my judgments your soul abhors, so as not to do all my commandments, to break [annul] my covenant,
 - **Literary (OLV):** and if you spurn my statutes and your soul abhors my judgments, so that you will not do all my commandments, and so break my covenant,
-- **Dynamic (ODV):** and if you reject my statutes and despise my decrees, failing to obey all my commands and breaking my covenant,
+- **Dynamic (ODV):** and if you reject my statutes, despise my decrees, fail to obey all my commands, and break my covenant,
 - *Exegetical Note:* TWO CRITICAL OSHB OVERRIDES: Qal yiqtol תִּמְאָסוּ (מָאַס H3988a, ‘reject / spurn / despise’; also vv. 43, 44) erroneously prints homograph H3988b ‘flow; run,’ and Hiphil infinitive construct לְהַפְרְכֶם (פָּרַר H6565, ‘breaking / annulling [a covenant]’; also v. 44) prints ‘split; divide.’ Notice the exact moral reversal of v. 11: Israel’s soul first ‘abhors’ (תִּגְעַל נַפְשְׁכֶם, גָּעַל H1602; Swete LXX προσοχθίσῃ) Yahweh’s judgments (locked מִשְׁפָּט H4941), culminating in unilateral covenant violation (לְהַפְרְכֶם אֶת־בְּרִיתִי, LXX διασκεδάσαι τὴν διαθήκην μου). DSS WITNESS: 4QLXXLevᵃ (4Q119) is extant across 26:2–16.
 - *Septuagint (Swete LXX):* `ἀλλὰ ἀπειθήσητε αὐτοῖς, καὶ τοῖς κρίμασίν μου προσοχθίσῃ ἡ ψυχὴ ὑμῶν ὥστε ὑμᾶς μὴ ποιεῖν πάσας τὰς ἐντολάς μου, ὥστε διασκεδάσαι τὴν διαθήκην μου·`
 
@@ -7433,7 +7433,7 @@
 
 - **Analytical (OAV):** I also will do this to you: and I will appoint over you sudden-terror, the wasting-disease and the fever, consuming eyes and causing-to-pine-away life [soul]; and you shall sow in vain your seed, and your enemies shall eat it.
 - **Literary (OLV):** then I will do this to you: I will visit you with sudden terror, with wasting disease and fever that dim the eyes and drain away life. And you shall sow your seed in vain, for your enemies shall eat it.
-- **Dynamic (ODV):** then this is what I will do to you: I will bring sudden terror upon you, along with wasting disease and burning fever that destroy your sight and drain away your life. You will plant your crops in vain, because your enemies will eat the harvest.
+- **Dynamic (ODV):** then I will do this: I will bring sudden terror, wasting disease, and fever that dim your eyes and drain your life. You will plant in vain, for your enemies will eat the harvest.
 - *Exegetical Note:* TWO OSHB OVERRIDES: עֲלֵיכֶם (עַל H5921, ‘over / upon you’) prints ‘forasmuch as,’ and עֵינַיִם (עַיִן H5869, ‘eyes’) prints ‘spring; partridge-spring.’ Emphatic reciprocal אַף־אֲנִי (‘I also / I in turn’) introduces Hiphil weqatal וְהִפְקַדְתִּי (פָּקַד H6485, ‘appoint over / visit upon’) governing בֶּהָלָה (H928, ‘sudden terror / dismay’; Swete LXX ἀπορίαν ‘distress/want’) and the exact twin ailments harmonized with Deut 28:22: הַשַּׁחֶפֶת (H7829, ‘wasting disease / consumption’; LXX ψώραν ‘scab’) and הַקַּדַּחַת (H6920, ‘fever’; LXX ἴκτερα ‘jaundice’). Feminine plural participles מְכַלּוֹת עֵינַיִם וּמְדִיבֹת נָפֶשׁ (כָּלָה H3615 + Hiphil דּוּב H1727 ‘cause to pine/grieve away’) directly anticipate the matching noun pair in Deut 28:65. Final clause reverses vv. 4–5: Israel sows לָרִיק (H7385, ‘in vain / for emptiness’) while raiders consume the crop (cf. Judg 6:3–4). DSS WITNESS: 4QLXXLevᵃ (4Q119) ends its extant Greek span (26:2–16) here.
 - *Septuagint (Swete LXX):* `καὶ ἐγὼ ποιήσω οὕτως ὑμῖν, καὶ ἐπισυστήσω ἐφ᾽ ὑμᾶς τήν ἀπορίαν τήν τε ψώραν καὶ τὸν ἴκτερα καὶ σφακελίζοντας τοὺς ὀφθαλμοὺς ὑμῶν καὶ τὴν ψυχὴν ὑμῶν ἐκτήκουσαν· καὶ σπερεῖτε διὰ κενῆς τὰ σπέρματα ὑμῶν καὶ ἔδονται οἱ ὑπεναντίοι ὑμῶν.`
 
@@ -7442,7 +7442,7 @@
 
 - **Analytical (OAV):** And I will set my face against you, and you shall be struck-down before your enemies; and those who hate you shall have-dominion [rule] over you, and you shall flee when there is no one pursuing you.
 - **Literary (OLV):** I will set my face against you, and you shall be defeated before your enemies; those who hate you shall rule over you, and you shall flee when no one pursues you.
-- **Dynamic (ODV):** I will turn my face against you, and you will be defeated by your enemies. Those who hate you will rule over you, and you will flee even when no one is chasing you.
+- **Dynamic (ODV):** I will set my face against you. You will fall before your enemies. Those who hate you will rule over you, and you will flee when no one pursues.
 - *Exegetical Note:* OSHB OVERRIDE: Qal weqatal וְרָדוּ (locked רָדָה I H7287a, ‘have dominion / rule over,’ cf. Lev 25:43, 46, 53) erroneously prints homograph H7287b ‘scrape out’; notably Swete LXX translates διώξονται (‘will pursue’), apparently reading or assimilating to רָדַף (‘pursue’) in the following clause. Directly reverses the military blessings of vv. 6–8: Yahweh’s turning favorably toward Israel (v. 9) flips to וְנָתַתִּי פָנַי בָּכֶם (‘I will set my face against you,’ cf. Lev 17:10; 20:3), Israel is struck down (Niphal וְנִגַּפְתֶּם, נָגַף H5062), and paranoid flight replaces serene sleep (וְנַסְתֶּם וְאֵין־רֹדֵף אֶתְכֶם, cf. Prov 28:1). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) begins its extant Leviticus 26 band (26:17–26) here.
 - *Septuagint (Swete LXX):* `καὶ ἐπιστήσω τὸ πρόσωπόν μου ἐφ᾽ ὑμᾶς, καὶ πεσεῖσθε ἐναντίον τῶν ἐχθρῶν, καὶ διώξονται ὑμᾶς οἱ μισοῦντες ὑμᾶς, καὶ φεύξεσθε οὐθενὸς διώκοντος ὑμᾶς.`
 
@@ -7453,7 +7453,7 @@
 
 - **Analytical (OAV):** And if until these [things] you do not listen to me, then I will add to discipline [chasten] you sevenfold for your sins.
 - **Literary (OLV):** And if in spite of these things you will not listen to me, then I will discipline you sevenfold more for your sins.
-- **Dynamic (ODV):** If after all this you still refuse to listen to me, I will punish you seven times harder for your sins.
+- **Dynamic (ODV):** If you still refuse to listen, I will punish you seven times harder for your sins.
 - *Exegetical Note:* WLC opens a major paragraph break launching the second curse cycle (vv. 18–20) and the first of four escalating ‘sevenfold’ refrains (שֶׁבַע עַל/כְּ־חַטֹּאתֵיכֶם, vv. 18, 21, 24, 28—using symbolic completeness ‘seven’ for full redemptive-corrective severity). OSHB OVERRIDE: עַל (H5921, ‘for / on account of’) prints ‘forasmuch as.’ Idiom עַד־אֵלֶּה (‘up to / in spite of these things’; Swete LXX ἕως τούτου) introduces Hiphil/Qal auxiliary וְיָסַפְתִּי (‘I will add / continue further’) + Piel infinitive construct לְיַסְּרָה (יָסַר H3256, ‘discipline / chasten’; LXX παιδεῦσαι—indicating pedagogical correction aimed at repentance, cf. v. 23). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ ἐὰν ἕως τούτου μὴ ὑπακούσητέ μου, καὶ προσθήσω τοῦ παιδεῦσαι ὑμᾶς ἑπτάκις ἐπὶ ταῖς ἁμαρτίαις ὑμῶν·`
 
@@ -7462,7 +7462,7 @@
 
 - **Analytical (OAV):** And I will break [the] pride of your strength; and I will make your heavens [skies] like iron, and your land [earth] like bronze.
 - **Literary (OLV):** I will break the pride of your power, and I will make your sky like iron and your earth like bronze.
-- **Dynamic (ODV):** I will shatter your stubborn pride, and I will make the sky above you like iron and the ground beneath you like bronze.
+- **Dynamic (ODV):** I will shatter your stubborn pride. I will make your sky like iron and your ground like bronze.
 - *Exegetical Note:* COSMIC INVERSION ALERT (LEV 26:19 vs. DEU 28:23): Here MT sets שְׁמֵיכֶם כַּבַּרְזֶל (‘your sky like iron,’ H1270—impenetrable, withholding all rain) and אַרְצְכֶם כַּנְּחֻשָׁה (‘your earth like bronze,’ H5154—baked hard and sterile as cast metal), confirmed verbatim by Swete LXX (τὸν οὐρανὸν ὑμῖν σιδηροῦν καὶ τὴν γῆν ὑμῶν ὡσεὶ χαλκῆν). Deut 28:23 famously inverts the exact polarity (sky bronze, earth iron); primary tiers preserve each book’s exact MT imagery without harmonizing. Construct chain גְּאוֹן עֻזְּכֶם (‘pride of your strength/power,’ גָּאוֹן H1347 + עֹז H5797; echoed in Ezek 24:21; 30:6; 33:28) targets arrogant self-sufficiency. VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ συντρίψω τὴν ὕβριν τῆς ὑπερηφανίας ὑμῶν, καὶ θήσω τὸν οὐρανὸν ὑμῖν σιδηροῦν καὶ τὴν γῆν ὑμῶν ὡσεὶ χαλκῆν.`
 
@@ -7471,7 +7471,7 @@
 
 - **Analytical (OAV):** And your strength shall be spent in vain; and your land shall not give its produce, and [the] tree of the land shall not give its fruit.
 - **Literary (OLV):** Your strength shall be spent in vain, for your land shall not yield its produce, and the trees of the land shall not yield their fruit.
-- **Dynamic (ODV):** You will wear out your strength for nothing, because your land will produce no crops and the trees of the land will bear no fruit.
+- **Dynamic (ODV):** You will spend your strength for nothing. Your land will yield no crops, and your trees will bear no fruit.
 - *Exegetical Note:* OSHB OVERRIDE: Noun כֹּחֲכֶם (כֹּחַ H3581a, ‘your strength / vigor’; Swete LXX ἡ ἰσχὺς ὑμῶν) erroneously prints homograph H3581b ‘chameleon’ (from Lev 11:30)! Point-for-point negation of v. 4: Qal weqatal וְתַם (תָּמַם H8552, ‘be exhausted / spent’) + לָרִיק (H7385, ‘in vain’), followed by negated נָתַן twice (‘your land shall not yield its produce, and the tree[s] of the land shall not yield their fruit’; note MT uses עֵץ הָאָרֶץ here versus עֵץ הַשָּׂדֶה in v. 4, while Swete LXX harmonizes back to τοῦ ἀγροῦ ‘of the field’). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ ἔσται εἰς κενὸν ἡ ἰσχὺς ὑμῶν, καὶ οὐ δώσει ἡ γῆ ὑμῶν τὸν σπόρον αὐτῆς, καὶ τὸ ξύλον τοῦ ἀγροῦ ὑμῶν οὐ δώσει τὸν καρπὸν αὐτοῦ.`
 
@@ -7480,7 +7480,7 @@
 
 - **Analytical (OAV):** And if you walk with me in hostility [contrariness] and are not willing to listen to me, then I will add upon you a blow [plague] sevenfold according to your sins.
 - **Literary (OLV):** Then if you walk contrary to me and refuse to listen to me, I will bring on you further plagues sevenfold according to your sins.
-- **Dynamic (ODV):** If you remain hostile toward me and refuse to listen to me, I will multiply your afflictions seven times over, as your sins deserve.
+- **Dynamic (ODV):** If you remain hostile and refuse to listen, I will strike you with plagues seven times over for your sins.
 - *Exegetical Note:* OSHB OVERRIDE: עֲלֵיכֶם (עַל H5921, ‘upon you’) prints ‘forasmuch as.’ Launches the third curse cycle (vv. 21–22) and introduces the first of 7× occurrences of the rare noun קֶרִי (H7147, EXCLUSIVE in the entire Hebrew Bible to Lev 26:21, 23, 24, 27, 28, 40, 41!). Derived from קָרָה (‘encounter / meet’), adverbial הָלַךְ עִם ... קֶרִי denotes stubborn ‘opposition / contrariness / hostility’ (or treating Yahweh’s warnings as mere chance; Swete LXX consistently renders πλάγιοι ‘sideways / perverse / contrary’). Second of four sevenfold escalations (מַכָּה שֶׁבַע כְּחַטֹּאתֵיכֶם, מַכָּה H4347 ‘blow / stroke / plague’; LXX πληγὰς ἑπτά). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ ἐὰν μετὰ ταῦτα πορεύησθε πλάγιοι καὶ μὴ βούλησθε ὑπακούειν μου, προσθήσω ὑμῖν πληγὰς ἑπτὰ κατὰ τὰς ἁμαρτίας ὑμῶν·`
 
@@ -7489,7 +7489,7 @@
 
 - **Analytical (OAV):** And I will let-loose among you the wild-beast of the field, and it shall bereave you [of children] and cut-off your livestock and make you few; and your roads shall become desolate.
 - **Literary (OLV):** I will release wild animals among you to strip you of your children, cut down your livestock, and reduce your numbers, until your roads lie empty.
-- **Dynamic (ODV):** I will unleash wild animals against you, and they will rob you of your children, destroy your livestock, and reduce your numbers so severely that your roads will lie deserted.
+- **Dynamic (ODV):** I will unleash wild animals to rob you of children, kill your livestock, and thin your numbers until your roads lie empty.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Construct noun חַיַּת (חַי H2416, ‘wild beast[s] of the field,’ reversing v. 6) erroneously prints ‘kinsfolk,’ and Piel weqatal וְשִׁכְּלָה (שָׁכֹל H7921, ‘bereave [of children]’) prints noun ‘barrenness.’ Four devastating feminine singular actions of collective חַיַּת הַשָּׂדֶה (‘wild beasts of the field’; cf. Deut 32:24; Ezek 14:15) reverse the fruitfulness and safety blessings of vv. 6 and 9: bereaving children, cutting off livestock (Hiphil וְהִכְרִיתָה, locked כָּרַת H3772), diminishing population (Hiphil וְהִמְעִיטָה, מָעַט H4591), and leaving highways deserted (Niphal וְנָשַׁמּוּ, שָׁמֵם H8074). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ ἀποστέλλω ἐφ᾽ ὑμᾶς τὰ θήρια τὰ ἄγρια τῆς γῆς καὶ κατέδεται ὑμᾶς καὶ ἐξαναλώσει τὰ κτήνη ὑμῶν, καὶ ὀλιγοστοὺς ποιήσω ὑμᾶς, καὶ ἐρημωθήσονται αἱ ὁδοὶ ὑμῶν.`
 
@@ -7498,7 +7498,7 @@
 
 - **Analytical (OAV):** And if by these [things] you are not disciplined [corrected] to me, but walk with me in hostility [contrariness],
 - **Literary (OLV):** And if by these things you are not turned to me through discipline, but walk contrary to me,
-- **Dynamic (ODV):** If in spite of these disciplines you still refuse to accept my correction and continue to oppose me,
+- **Dynamic (ODV):** If these disciplines fail to turn you back and you still oppose me,
 - *Exegetical Note:* Opens the fourth curse cycle (vv. 23–26) with Niphal yiqtol תִוָּסְרוּ לִי (יָסַר H3256, ‘let yourselves be disciplined / corrected toward me’—pregnant preposition לִי signifying turning back to Yahweh in repentance; Swete LXX παιδευθῆτε) paired with the second of 7× קֶרִי (H7147, ‘in hostility / contrary’; LXX πλάγιοι). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ ἐπὶ τούτοις ἐὰν μὴ παιδευθῆτε ἀλλὰ πορεύησθε πρὸς μὲ πλάγιοι,`
 
@@ -7507,7 +7507,7 @@
 
 - **Analytical (OAV):** then I also will walk with you in hostility [contrariness], and I—even I—will strike you sevenfold for your sins.
 - **Literary (OLV):** then I also will walk contrary to you, and I myself will strike you sevenfold for your sins.
-- **Dynamic (ODV):** then I myself will act with hostility toward you, and I will strike you seven times harder for your sins.
+- **Dynamic (ODV):** then I will oppose you and strike you seven times harder for your sins.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘for / because of’) prints ‘forasmuch as.’ Measure-for-measure lexical retaliation: Israel’s walking בְּקֶרִי (vv. 21, 23) provokes Yahweh himself (emphatic אַף־אֲנִי and גַּם־אָנִי) to walk בְּקֶרִי (third of 7× קֶרִי H7147) against them, launching the third sevenfold chastening (Hiphil וְהִכֵּיתִי, נָכָה H5221 ‘strike’). NOTABLE SWETE LXX PLUS: Swete LXX renders בְּקֶרִי as θυμῷ πλαγίῳ (‘in contrary wrath’), importing ‘wrath’ early from v. 28 (בַּחֲמַת־קֶרִי). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `πορεύσομαι κἀγὼ μεθ᾽ ὑμῶν θυμῷ πλαγίῳ, καὶ πατάξω ὑμᾶς κἀγὼ ἑπτάκις ἀντὶ τῶν ἁμαρτιῶν ὑμῶν.`
 
@@ -7516,7 +7516,7 @@
 
 - **Analytical (OAV):** And I will bring upon you a sword avenging [the] vengeance of [the] covenant; and when you are gathered into your cities, I will send pestilence into your midst, and you shall be given into [the] hand of an enemy.
 - **Literary (OLV):** I will bring upon you a sword to avenge the broken covenant. When you huddle inside your cities, I will send plague among you, and you shall be handed over to your enemy.
-- **Dynamic (ODV):** I will bring a sword against you to avenge the breaking of the covenant. When you take refuge inside your walled cities, I will send a deadly plague among you, and you will be handed over to your enemies.
+- **Dynamic (ODV):** I will bring a sword to avenge the broken covenant. When you crowd into your cities, I will send plague among you and hand you over to your enemies.
 - *Exegetical Note:* OSHB OVERRIDE: עֲלֵיכֶם (עַל H5921, ‘upon you’) prints ‘forasmuch as.’ Striking personification חֶרֶב נֹקֶמֶת נְקַם־בְּרִית (Qal participle + cognate noun of נָקַם H5358/H5359, ‘a sword avenging the vengeance of the covenant’; Swete LXX μάχαιραν ἐκδικοῦσαν δίκην διαθήκης), depicting invasion as legal enforcement of treaty sanctions. Fleeing rural villages into fortified towns (Niphal וְנֶאֱסַפְתֶּם אֶל־עָרֵיכֶם) traps the population under siege, where cramped sanitation breeds דֶבֶר (H1698, ‘pestilence / epidemic plague’; Swete LXX θάνατον ‘death’), forcing surrender (Niphal וְנִתַּתֶּם בְּיַד־אוֹיֵב). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) is extant across 26:17–26.
 - *Septuagint (Swete LXX):* `καὶ ἐπάξω ἐφ᾽ ὑμᾶς μάχαιραν ἐκδικοῦσαν δίκην διαθήκης, καὶ καταφεύξεσθε εἰς τὰς πόλεις ὑμῶν· καὶ ἐξαποστελῶ θάνατον εἰς ὑμᾶς, καὶ παραδοθήσεσθε εἰς χεῖρας ἐχθρῶν.`
 
@@ -7525,7 +7525,7 @@
 
 - **Analytical (OAV):** When I break for you [the] staff of bread, ten women shall bake your bread in one oven, and they shall return your bread by weight; and you shall eat, and you shall not be satisfied.
 - **Literary (OLV):** When I break your staff of bread, ten women shall bake your bread in a single oven and ration it back to you by weight; you shall eat, yet never be full.
-- **Dynamic (ODV):** When I cut off your supply of bread, ten women will be able to bake all your bread in a single oven, and they will ration it out by weight. You will eat, yet you will never have enough.
+- **Dynamic (ODV):** When I cut off your bread supply, ten women will bake your bread in one oven and ration it by weight. You will eat, yet stay hungry.
 - *Exegetical Note:* Siege famine portrayed through the classic Hebrew metaphor מַטֵּה־לֶחֶם (‘staff of bread,’ locked מַטֶּה H4294 + לֶחֶם H3899, i.e., bread as the physical support of life; cf. Ps 105:16; Ezek 4:16; 5:16; 14:13; Swete LXX interprets σιτοδείᾳ ἄρτων ‘scarcity of bread’). Normally each household used its own clay oven (תַּנּוּר H8574); famine shrinks rations so drastically that ten households share a single firing and dole out loaves בַּמִּשְׁקָל (‘by weight,’ H4948), directly inverting v. 5 (‘eat your bread to satiety’). VERIFIED QUMRAN DSS OVERLAP: Both 11QpaleoLevᵃ (11Q1, final extant verse of 26:17–26) and 4QLev-Numᵃ (4Q23, extant at 26:26 and 26:28–33) preserve text here.
 - *Septuagint (Swete LXX):* `ἐν τῷ θλίψαι ὑμᾶς σιτοδείᾳ ἄρτων, καὶ πέψουσιν δέκα γυναῖκες τοὺς ἄρτους ὑμῶν ἐν κλιβάνῳ ἑνί, καὶ ἀποδώσουσιν τοὺς ἄρτους ὑμῶν ἐν σταθμῷ· καὶ φάγεσθε καὶ οὐ μὴ ἐμπλησθῆτε.`
 
@@ -7536,7 +7536,7 @@
 
 - **Analytical (OAV):** And if in-spite-of this you do not listen to me, and you walk with me in hostility [contrariness],
 - **Literary (OLV):** And if in spite of this you will not listen to me, but walk contrary to me,
-- **Dynamic (ODV):** If in spite of all this you still refuse to listen to me and persist in opposing me,
+- **Dynamic (ODV):** If after all this you still refuse to listen and oppose me,
 - *Exegetical Note:* WLC opens the final major paragraph break of the chapter, introducing the fifth and most harrowing curse cycle (vv. 27–39): siege cannibalism, cultic destruction, ruined cities, and exile. Fourth of 7× קֶרִי (H7147, ‘in hostility / contrary’; Swete LXX πλάγιοι). Both 11Q1 and 4Q23 are lacunose at v. 27 (zero extant Qumran witnesses for this verse).
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ ἐπὶ τούτοις μὴ ὑπακούσητέ μου καὶ πορεύησθε πρὸς μὲ πλάγιοι,`
 
@@ -7545,7 +7545,7 @@
 
 - **Analytical (OAV):** then I will walk with you in wrath of hostility [contrariness], and I—even I—will discipline [chasten] you sevenfold for your sins.
 - **Literary (OLV):** then I will walk contrary to you in fury, and I myself will discipline you sevenfold for your sins.
-- **Dynamic (ODV):** then I will turn against you in fierce anger, and I myself will punish you seven times over for your sins.
+- **Dynamic (ODV):** I will turn against you in fierce anger and punish you seven times over for your sins.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘for / because of’) prints ‘forasmuch as.’ Intensifies v. 24 by prefixing construct noun חֲמַת (חֵמָה H2534, ‘heat / burning fury / wrath’) directly onto the fifth of 7× קֶרִי (H7147: בַּחֲמַת־קֶרִי ‘in wrathful hostility’; Swete LXX ἐν θυμῷ πλαγίῳ), introducing the fourth and final sevenfold escalation (Piel וְיִסַּרְתִּי, יָסַר H3256). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) resumes its extant span across 26:28–33 here.
 - *Septuagint (Swete LXX):* `καὶ αὐτὸς πορεύσομαι μεθ᾽ ὑμῶν ἐν θυμῷ πλαγίῳ, καὶ παιδεύσω ὑμᾶς ἐγὼ ἑπτάκις κατὰ τὰς ἁμαρτίας ὑμῶν·`
 
@@ -7554,7 +7554,7 @@
 
 - **Analytical (OAV):** And you shall eat [the] flesh of your sons, and [the] flesh of your daughters you shall eat.
 - **Literary (OLV):** You shall eat the flesh of your sons, and you shall eat the flesh of your daughters.
-- **Dynamic (ODV):** You will be reduced to eating the flesh of your own sons and daughters.
+- **Dynamic (ODV):** You will eat the flesh of your own sons and daughters.
 - *Exegetical Note:* Six-token verse framed in grim Hebrew chiasm (וַאֲכַלְתֶּם בְּשַׂר בְּנֵיכֶם וּבְשַׂר בְּנֹתֵיכֶם תֹּאכֵלוּ: verb–object–object–verb), spelling out the ultimate horror of prolonged siege starvation—a standard ancient Near Eastern treaty curse paralleled directly in Deut 28:53–57 and tragically fulfilled during the sieges of Samaria (2 Kgs 6:28–29) and Jerusalem (Lam 2:20; 4:10; Jer 19:9). Retains locked בָּשָׂר (H1320, ‘flesh’; Swete LXX τὰς σάρκας). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 26:28–33.
 - *Septuagint (Swete LXX):* `καὶ φάγεσθε τὰς σάρκας τῶν υἱῶν ὑμῶν, καὶ τὰς σάρκας τῶν θυγατέρων ὑμῶν φάγεσθε·`
 
@@ -7563,7 +7563,7 @@
 
 - **Analytical (OAV):** And I will destroy your high-places, and I will cut-down your incense-altars, and I will cast your corpses upon [the] corpses of your detestable-idols; and my soul [life] shall abhor you.
 - **Literary (OLV):** I will ruin your high places, shatter your incense altars, and hurl your corpses upon the lifeless frames of your idols; my soul shall abhor you.
-- **Dynamic (ODV):** I will destroy your pagan shrines, smash your incense altars, and pile your corpses on top of your lifeless idols, and I will turn away from you in disgust.
+- **Dynamic (ODV):** I will destroy your high places, smash your incense altars, and pile your corpses on your lifeless idols. I will abhor you.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, ‘upon’) prints ‘forasmuch as.’ Directly confronts the idolatry banned in v. 1 through three rare cultic terms: בָּמֹתֵיכֶם (בָּמָה H1116, ‘high places / hilltop shrines’; Swete LXX στήλας ‘pillars’), חַמָּנֵיכֶם (חַמָּן H2553, ‘incense altars / braziers’ attested in Palmyrene and Nabataean epigraphy, formerly glossed ‘sun-pillars’ in older lexicons; Swete LXX ξύλινα χειροποίητα ‘wooden hand-made objects’), and גִּלּוּלֵיכֶם (גִּלּוּל H1544, ‘detestable/lifeless idols’—its first appearance in the OT and a signature term 39× in Ezekiel, sarcastically vocalized like שִׁקּוּצִים ‘abominations’ or גְּלָלִים ‘dung-pellets’). Scathing irony calls the shattered idols ‘corpses’ (פִּגְרֵי, פֶּגֶר H6297 twice) defiled together with their dead worshipers (cf. Ezek 6:4–5). Closing clause וְגָעֲלָה נַפְשִׁי אֶתְכֶם (third of 5× גָּעַל H1602) delivers the devastating reversal of the promise of v. 11. VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 26:28–33.
 - *Septuagint (Swete LXX):* `καὶ ἐρημώσω τὰς στήλας ὑμῶν, καὶ ἐξολεθρεύσω τὰ ξύλινα χειροποίητα ὑμῶν, καὶ θήσω τὰ κῶλα ὑμῶν ἐπὶ τὰ κῶλα τῶν εἰδώλων ὑμῶν, καὶ προσοχθιεῖ ἡ ψυχή μου ὑμῖν·`
 
@@ -7572,7 +7572,7 @@
 
 - **Analytical (OAV):** And I will turn your cities [into] a ruin, and I will make-desolate your sanctuaries, and I will not smell [accept] your soothing aroma [pleasing-scent].
 - **Literary (OLV):** I will lay your cities waste and make your sanctuaries desolate, and I will not smell your pleasing aromas.
-- **Dynamic (ODV):** I will reduce your cities to ruins, lay waste your sanctuaries, and take no pleasure in the aroma of your offerings.
+- **Dynamic (ODV):** I will ruin your cities, lay waste your sanctuaries, and refuse the pleasing aroma of your offerings.
 - *Exegetical Note:* Destruction strikes both urban settlements (חָרְבָּה H2723, ‘ruin / wasteland’) and sacred precincts (plural מִקְדְּשֵׁיכֶם, H4720 ‘your sanctuaries,’ denoting either the central sanctuary complex with its courts or unauthorized local shrines; Swete LXX τὰ ἅγια ὑμῶν). Final clause וְלֹא אָרִיחַ בְּרֵיחַ נִיחֹחֲכֶם plays Hiphil רוּחַ (H7306, ‘smell / inhale with acceptance’) against the locked sacrificial formula רֵיחַ נִיחֹחַ (H7381 + H5207, OAV ‘soothing aroma,’ OLV/ODV ‘pleasing aroma’; Swete LXX paraphrases τῆς ὀσμῆς τῶν θυσιῶν ὑμῶν ‘the scent of your sacrifices’; cf. Amos 5:21). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 26:28–33.
 - *Septuagint (Swete LXX):* `καὶ θήσω τὰς πόλεις ὑμῶν ἐρήμους, καὶ ἐξερημώσω τὰ ἅγια ὑμῶν, καὶ οὐ μὴ ὀσφρανθῶ τῆς ὀσμῆς τῶν θυσιῶν ὑμῶν·`
 
@@ -7581,7 +7581,7 @@
 
 - **Analytical (OAV):** And I myself will make-desolate the land, and your enemies who dwell in it shall be appalled over it.
 - **Literary (OLV):** I myself will lay the land desolate, until even the enemies who occupy it stand appalled.
-- **Dynamic (ODV):** I myself will lay the land waste so completely that even your enemies who come to live there will be appalled at it.
+- **Dynamic (ODV):** I will lay the land waste until even the enemies living there stand appalled.
 - *Exegetical Note:* OSHB OVERRIDE: עָלֶיהָ (עַל H5921, ‘over / at it’) prints ‘forasmuch as.’ Brilliant Hebrew paronomasia exploits the double valence of root שָׁמֵם (H8074): Hiphil וַהֲשִׁמֹּתִי אֲנִי (‘I myself will make desolate / devastate,’ with emphatic pronoun אֲנִי) triggers Qal וְשָׁמְמוּ עָלֶיהָ (‘shall be appalled / awestruck at it’; Swete LXX ἐξερημώσω ... θαυμάσονται). Even conquering occupiers recoil at the uncanny devastation (cf. Deut 29:22–28; 1 Kgs 9:8). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 26:28–33.
 - *Septuagint (Swete LXX):* `καὶ ἐξερημώσω ἐγὼ τὴν γῆν ὑμῶν, καὶ θαυμάσονται ἐπ᾽ αὐτῇ οἱ ἐχθροὶ ὑμῶν οἱ ἐνοικοῦντες ἐν αὐτῇ·`
 
@@ -7590,7 +7590,7 @@
 
 - **Analytical (OAV):** And you I will scatter among the nations, and I will unsheathe [empty-out] a sword after you; and your land shall become a desolation, and your cities shall become a ruin.
 - **Literary (OLV):** And I will scatter you among the nations and unsheathe the sword after you; your land shall be a desolation, and your cities shall be a waste.
-- **Dynamic (ODV):** I will scatter you among the nations and pursue you with a drawn sword. Your land will become a wasteland, and your cities will lie in ruins.
+- **Dynamic (ODV):** I will scatter you among the nations with a drawn sword behind you. Your land will be a wasteland, and your cities ruins.
 - *Exegetical Note:* Fronted object pronoun וְאֶתְכֶם emphasizes Israel’s exile via Piel אֱזָרֶה (זָרָה H2219, ‘winnow / scatter to the wind,’ cf. Deut 28:64; Ezek 5:10; 12:15; Swete LXX διασπερῶ ‘disperse,’ root of diaspora). Vivid military idiom וַהֲרִיקֹתִי אַחֲרֵיכֶם חָרֶב (Hiphil רוּק H7324, literally ‘empty out [from its scabbard] a sword after you,’ cf. Exod 15:9; Ezek 5:2, 12; Swete LXX paraphrases ἐξαναλώσει ὑμᾶς ἐπιπορευομένη ἡ μάχαιρα ‘the advancing sword will consume you’) pairs with the twin nouns שְׁמָמָה (H8077, ‘desolation’) and חָרְבָּה (H2723, ‘ruin / waste’). VERIFIED QUMRAN DSS: Final extant verse of 4QLev-Numᵃ (4Q23) in Leviticus 26; zero extant Qumran fragments survive across 26:34–46.
 - *Septuagint (Swete LXX):* `καὶ διασπερῶ ὑμᾶς εἰς τὰ ἔθνη, καὶ ἐξαναλώσει ὑμᾶς ἐπιπορευομένη ἡ μάχαιρα· καὶ ἔσται ἡ γῆ ὑμῶν ἔρημος, καὶ αἱ πόλεις ὑμῶν ἔσονται ἔρημοι.`
 
@@ -7599,7 +7599,7 @@
 
 - **Analytical (OAV):** Then the land shall make-up-for [enjoy] its Sabbaths all [the] days of its being desolate, while you [are] in [the] land of your enemies; then the land shall rest and make-up-for [pay-off] its Sabbaths.
 - **Literary (OLV):** Then the land shall enjoy its Sabbaths all the days that it lies desolate, while you are in the land of your enemies; then the land shall rest and make up for its Sabbaths.
-- **Dynamic (ODV):** Then the land will enjoy its missed Sabbath years all the time it lies desolate while you are in the land of your enemies; then the land will finally rest and make up for its Sabbaths.
+- **Dynamic (ODV):** Then the land will enjoy its Sabbaths while lying desolate during your exile. It will rest and make up for its Sabbaths.
 - *Exegetical Note:* CRITICAL LEXICAL LOCK — רָצָה II (H7521, 5× in Lev 26: vv. 34 [2×], 41, 43 [2×]): Whereas elsewhere in Leviticus (19:7; 22:23, 25, 27) H7521 is רָצָה I (‘be accepted favorably’ of sacrifices), here both Qal yiqtol תִּרְצֶה and archaic-ending Hiphil weqatal וְהִרְצָת (final -āt for -āh) deploy רָצָה II (‘pay off / satisfy a debt / make up for’) while simultaneously resonating with רָצָה I (‘enjoy / take pleasure in,’ reflected in Swete LXX εὐδοκήσει ‘will take delight in’). Do NOT render ‘be accepted’! The land forcibly collects the overdue seventh-year Sabbatical rests (Lev 25:1–7) that disobedient Israel denied it—the exact verse cited in 2 Chr 36:21 to interpret the seventy-year Babylonian exile! Note Hophal infinitive construct הֳשַׁמָּה (שָׁמֵם H8074 + 3fs suffix, ‘its being made desolate’) paired with Qal תִּשְׁבַּת (locked שָׁבַת H7673 ‘rest / keep Sabbath’). (Zero extant Qumran witnesses survive across 26:34–46.)
 - *Septuagint (Swete LXX):* `τότε εὐδοκήσει ἡ γῆ τὰ σάββατα αὐτῆς καὶ πάσας τὰς ἡμέρας τῆς ἐρημώσεως αὐτῆς, καὶ ὑμεῖς ἔσεσθε ἐν τῇ γῇ τῶν ἐχθρῶν ὑμῶν· τότε σαββατιεῖ ἡ γῆ, καὶ εὐδοκήσει ἡ γῆ τὰ σάββατα αὐτῆς.`
 
@@ -7608,7 +7608,7 @@
 
 - **Analytical (OAV):** All [the] days of its being desolate it shall rest, that which it did not rest in your Sabbaths when you dwelt upon it.
 - **Literary (OLV):** All the days that it lies desolate it shall have rest, the rest that it did not have on your Sabbaths when you were dwelling in it.
-- **Dynamic (ODV):** Throughout the entire time it lies desolate, the land will have the rest it did not receive during your Sabbath years while you lived in it.
+- **Dynamic (ODV):** All the time it lies desolate, it will get the rest it missed during your Sabbaths there.
 - *Exegetical Note:* OSHB OVERRIDE: עָלֶיהָ (עַל H5921, ‘upon / in it’) prints ‘forasmuch as.’ Dense Hebrew wordplay interlocks three tokens of the Sabbath root שׁבת (תִּשְׁבֹּת ‘it shall rest,’ לֹא־שָׁבְתָה ‘it did not rest,’ בְּשַׁבְּתֹתֵיכֶם ‘in your Sabbaths’; Swete LXX σαββατιεῖ ἃ οὐκ ἐσαββάτισεν ἐν τοῖς σαββάτοις ὑμῶν) with the phonetically adjacent verb יָשַׁב (H3427, infinitive construct בְּשִׁבְתְּכֶם ‘in your dwelling’): because Israel failed to let the land rest (šbt) while dwelling (yšb) on it, exile enforces the rest in their absence.
 - *Septuagint (Swete LXX):* `πάσας τὰς ἡμέρας τῆς ἐρημώσεως αὐτῆς, σαββατιεῖ ἃ οὐκ ἐσαββάτισεν ἐν τοῖς σαββάτοις ὑμῶν, ἡνίκα κατῳκεῖτε αὐτήν.`
 
@@ -7617,7 +7617,7 @@
 
 - **Analytical (OAV):** And as for those who remain among you, I will bring faintness into their heart in [the] lands of their enemies; and [the] sound of a driven leaf shall pursue them, and they shall flee [as] a flight of [the] sword, and they shall fall when there is no pursuer.
 - **Literary (OLV):** As for those who survive among you, I will put dread into their hearts in the lands of their enemies; the rustle of a windblown leaf shall chase them, and they shall flee as from a sword, falling when no one pursues.
-- **Dynamic (ODV):** As for those of you who survive, I will fill their hearts with cowardice in the lands of their enemies. The mere sound of a windblown leaf will send them fleeing; they will run as though fleeing from a sword, and they will fall even when no one is chasing them.
+- **Dynamic (ODV):** I will fill the hearts of the survivors with cowardice in enemy lands. A windblown leaf will send them fleeing as if from a sword, falling when no one pursues.
 - *Exegetical Note:* Casus pendens opening וְהַנִּשְׁאָרִים בָּכֶם (‘and as for the survivors among you,’ Niphal participle of שָׁאַר H7604) introduces the OT hapax noun מֹרֶךְ (H4816, from רָכַךְ ‘be soft/timid’ → ‘faintness / cowardice / dread’; paralleling Deut 28:65 לֵב רַגָּז ‘an anxious heart’). NOTABLE SWETE LXX DIVERGENCE: Swete LXX renders מֹרֶךְ as δουλίαν (‘slavery / servitude’), possibly misreading or interpreting the rare noun in light of exile bondage. Poignant auditory image קוֹל עָלֶה נִדָּף (‘sound of a wind-driven leaf,’ Niphal participle of נָדַף H5086) triggers panic-stricken מְנֻסַת־חֶרֶב (‘flight from the sword,’ H4499 + H2719), echoing and sharpening v. 17.
 - *Septuagint (Swete LXX):* `καὶ τοῖς καταλειφθεῖσιν ἐξ ὑμῶν ἐπάξω δουλίαν εἰς τὴν καρδίαν αὐτῶν ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν, καὶ διώξεται αὐτοὺς φωνὴ φύλλου φερομένου, καὶ φεύξονται ὡς φεύγοντες ἀπὸ πολέμου, καὶ πεσοῦνται οὐθενὸς διώκοντος·`
 
@@ -7626,7 +7626,7 @@
 
 - **Analytical (OAV):** And they shall stumble, each-man over his brother, as from before a sword, when a pursuer [is] not; and there shall not be to you a standing [power-to-stand] before your enemies.
 - **Literary (OLV):** They shall trip over one another as though fleeing a sword, though no one chases them; you shall have no strength to stand against your enemies.
-- **Dynamic (ODV):** They will stumble over one another as if fleeing from a sword, even though no one is pursuing them, and you will have no strength to stand against your enemies.
+- **Dynamic (ODV):** They will stumble over one another fleeing a phantom sword. You will have no strength to stand against your enemies.
 - *Exegetical Note:* Reciprocal idiom אִישׁ־בְּאָחִיו (‘each man over his brother,’ i.e., ‘over one another’) with Qal weqatal וְכָשְׁלוּ (כָּשַׁל H3782, ‘stumble / trip’) depicts frantic rout without an attacker. NOTABLE SWETE LXX DIVERGENCE: Swete LXX renders וְכָשְׁלוּ אִישׁ־בְּאָחִיו as ὑπερόψεται ὁ ἀδελφὸς τὸν ἀδελφόν (‘brother will despise/ignore brother’), depicting social collapse rather than physical stumbling. Final clause features the OT hapax noun תְּקוּמָה (H8617, from קוּם ‘stand’ → ‘ability to stand / resistance’; LXX οὐ δυνήσεσθε ἀντιστῆναι).
 - *Septuagint (Swete LXX):* `καὶ ὑπερόψεται ὁ ἀδελφὸς τὸν ἀδελφὸν ὡσεὶ ἐν πολέμῳ οὐθενὸς κατατρέχοντος, καὶ οὐ δυνήσεσθε ἀντιστῆναι τοῖς ἐχθροῖς ὑμῶν.`
 
@@ -7644,7 +7644,7 @@
 
 - **Analytical (OAV):** And those who remain among you shall rot-away [pine-away] in their iniquity in [the] lands of your enemies, and also in [the] iniquities of their fathers with them they shall rot-away.
 - **Literary (OLV):** Those who survive among you shall waste away in the lands of your enemies for their own iniquity, and for the iniquities of their fathers they shall waste away with them.
-- **Dynamic (ODV):** Those of you who survive in the lands of your enemies will waste away because of their own guilt, and because of the guilt of their ancestors as well they will waste away.
+- **Dynamic (ODV):** The survivors in enemy lands will waste away for their own guilt, and for the guilt of their ancestors too.
 - *Exegetical Note:* Nadir of the curse section: doubled Niphal yiqtol יִמַּקּוּ / יִמָּקּוּ (מָקַק H4743, ‘rot away / fester / waste away’—the exact verb echoed by exiles in Ezek 24:23; 33:10). Prepositional phrase אִתָּם (‘with them’) means either ‘along with their fathers’ or ‘because of ancestral guilt still lingering with them’ (cf. Exod 20:5; Lam 5:7, clarifying that the surviving generation shares in its own iniquity first, בַּעֲוֺנָם). NOTABLE SWETE LXX MINUS: Swete LXX omits the entire second clause referencing ancestral iniquities (וְאַף בַּעֲוֺנֹת אֲבֹתָם אִתָּם), reading simply ‘shall be consumed for your sins; in the land of their enemies they shall waste away (τακήσονται).’
 - *Septuagint (Swete LXX):* `καὶ οἱ καταλειφθέντες ἀφ᾽ ὑμῶν καταφθαρήσονται διὰ τὰς ἁμαρτίας ὑμῶν· ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν τακήσονται.`
 
@@ -7655,7 +7655,7 @@
 
 - **Analytical (OAV):** And they shall confess their iniquity and [the] iniquity of their fathers, in their treachery [unfaithfulness] with which they acted-treacherously against me, and also that they walked with me in hostility [contrariness],
 - **Literary (OLV):** Yet if they confess their iniquity and the iniquity of their fathers—the unfaithfulness they committed against me, and how they walked contrary to me—
-- **Dynamic (ODV):** Yet if they confess their guilt and the guilt of their ancestors—the unfaithfulness they committed against me and their stubborn hostility toward me,
+- **Dynamic (ODV):** Yet if they confess their guilt and the guilt of their ancestors, their treachery against me, and their hostility toward me,
 - *Exegetical Note:* OSHB OVERRIDE: Hithpael weqatal וְהִתְוַדּוּ (יָדָה H3034, ‘confess,’ matching the Day of Atonement confession in Lev 16:21; Swete LXX ἐξαγορεύσουσιν) erroneously prints ‘throw; cast; shoot.’ Dramatic redemptive turn opens vv. 40–45 with an unmarked conditional protasis (weqatal וְהִתְוַדּוּ ... apodosis in v. 42 וְזָכַרְתִּי ‘then I will remember,’ GKC §159g). Cognate pair בְּמַעֲלָם אֲשֶׁר מָעֲלוּ־בִי (מַעַל H4604 + מָעַל H4603, ‘treachery / covenant breach,’ cf. Lev 5:15) stands alongside the sixth of 7× קֶרִי (H7147, ‘in hostility / contrary’; LXX πλάγιοι). Directly echoed in exilic prayers of confession (1 Kgs 8:47; Neh 1:6; 9:2; Dan 9:4–16).
 - *Septuagint (Swete LXX):* `καὶ ἐξαγορεύσουσιν τὰς ἁμαρτίας αὐτῶν καὶ τὰς ἁμαρτίας τῶν πατέρων αὐτῶν, ὅτι παρέβησαν καὶ ὑπερεῖδόν με, καὶ ὅτι ἐπορεύθησαν ἐναντίον μου πλάγιοι,`
 
@@ -7664,7 +7664,7 @@
 
 - **Analytical (OAV):** so that I also walked with them in hostility [contrariness] and brought them into [the] land of their enemies—if then their uncircumcised heart is humbled, and then they make-amends-for [pay-off] their iniquity,
 - **Literary (OLV):** so that I walked contrary to them and brought them into the land of their enemies—if then their uncircumcised heart is humbled and they make amends for their iniquity,
-- **Dynamic (ODV):** which caused me in turn to oppose them and send them into the land of their enemies—if then their uncircumcised hearts are humbled and they pay for their guilt,
+- **Dynamic (ODV):** which made me oppose them and exile them, and if their uncircumcised hearts are humbled and they pay for their guilt,
 - *Exegetical Note:* TWO CRITICAL LEXICAL LOCKS & ONE OSHB OVERRIDE: (1) Conjunction אוֹ (H176, here rare conditional אוֹ־אָז ‘if then / or if then,’ BDB H176 §3; Swete LXX simplifies to τότε ‘then’) erroneously prints ‘desire.’ (2) Seventh and final occurrence of קֶרִי (H7147, completing the exact sevenfold pattern exclusive to Lev 26:21, 23, 24, 27, 28, 40, 41!). (3) Third of 5× רָצָה II (H7521, Qal yiqtol יִרְצוּ אֶת־עֲוֺנָם ‘pay off / make amends for / accept the penalty of their iniquity’—NOT ‘be accepted’; Swete LXX εὐδοκήσουσιν). Striking spiritual metaphor לְבָבָם הֶעָרֵל (‘their uncircumcised heart,’ עָרֵל H6189; LXX ἡ ἀπερίτμητος—a stubborn, closed heart requiring inward circumcision, cf. Deut 10:16; 30:6; Jer 4:4; 9:26; Rom 2:29) paired with Niphal יִכָּנַע (כָּנַע H3665, ‘be humbled / subdued’; cf. 2 Chr 7:14). Note Swete LXX renders וְהֵבֵאתִי (‘and I brought’) as ἀπολῶ (‘and I will destroy’).
 - *Septuagint (Swete LXX):* `καὶ ἐγὼ ἐπορεύθην μετ᾽ αὐτῶν ἐν θυμῷ πλαγίῳ· καὶ ἀπολῶ αὐτοὺς ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν· τότε ἐντραπήσεται ἡ καρδία αὐτῶν ἡ ἀπερίτμητος, καὶ τότε εὐδοκήσουσιν τὰς ἁμαρτίας αὐτῶν.`
 
@@ -7673,7 +7673,7 @@
 
 - **Analytical (OAV):** then I will remember my covenant [with] Jacob, and also my covenant [with] Isaac, and also my covenant [with] Abraham I will remember, and the land I will remember.
 - **Literary (OLV):** then I will remember my covenant with Jacob, and also my covenant with Isaac and my covenant with Abraham I will remember, and I will remember the land.
-- **Dynamic (ODV):** then I will remember my covenant with Jacob, and my covenant with Isaac, and my covenant with Abraham, and I will remember the land.
+- **Dynamic (ODV):** I will remember my covenant with Jacob, Isaac, and Abraham. I will remember the land.
 - *Exegetical Note:* Uniquely in the Hebrew Bible, Yahweh recalls the patriarchs in reverse chronological order—Jacob → Isaac → Abraham—stepping backward through history to the foundational promises of Genesis, and crowns the triad with a fourth pledge, וְהָאָרֶץ אֶזְכֹּר (‘and the land I will remember,’ using זָכַר H2142 three times, matching Exod 2:24). Grammatically remarkable syntax attaches the 1cs suffix directly to construct noun בְּרִיתִי followed immediately by each proper name in appositional specification (בְּרִיתִי יַעֲקוֹב, literally ‘my covenant—Jacob,’ i.e., ‘my covenant with Jacob,’ GKC §128d; Swete LXX omits the possessive suffix, reading τῆς διαθήκης Ἰακώβ). Note the defective-free full spelling יַעֲקוֹב (with vav) occurs only five times in the OT (here and Jer 30:18; 33:26; 46:27; 51:19).
 - *Septuagint (Swete LXX):* `καὶ μνησθήσομαι τῆς διαθήκης Ἰακώβ, καὶ τῆς διαθήκης Ἰσαὰκ καὶ τῆς διαθήκης Ἀβραὰμ μνησθήσομαι· καὶ τῆς γῆς μνησθήσομαι.`
 
@@ -7682,7 +7682,7 @@
 
 - **Analytical (OAV):** And the land shall be forsaken by them and shall make-up-for [pay-off] its Sabbaths in its being desolate without them, and they themselves shall make-amends-for [pay-off] their iniquity, because—yes, because—my judgments they rejected [spurned], and my statutes their soul abhorred.
 - **Literary (OLV):** For the land shall be abandoned by them and enjoy its Sabbaths while it lies desolate without them, and they shall make amends for their iniquity, because they spurned my judgments and their soul abhorred my statutes.
-- **Dynamic (ODV):** First the land will be abandoned by them and will make up for its Sabbaths while lying desolate without them, and they will pay for their guilt, because they rejected my decrees and despised my statutes.
+- **Dynamic (ODV):** First the land will lie abandoned and make up for its Sabbaths while desolate. They will pay for their guilt, because they rejected my decrees and despised my statutes.
 - *Exegetical Note:* FOUR CRITICAL LEXICAL NOTES: (1) OSHB OVERRIDE: Niphal yiqtol תֵּעָזֵב (עָזַב H5800a, ‘be forsaken / abandoned’; Swete LXX ἐνκαταλειφθήσεται) erroneously prints homograph H5800b ‘restore; repair.’ (2) OSHB OVERRIDE: Qal qatal מָאָסוּ (מָאַס H3988a, ‘rejected / spurned’) prints ‘flow; run.’ (3) Fourth and fifth occurrences of רָצָה II (H7521, וְתִרֶץ אֶת־שַׁבְּתֹתֶיהָ and יִרְצוּ אֶת־עֲוֺנָם—joining the land’s Sabbath restitution and Israel’s guilt restitution in a single balanced sentence; Swete LXX renders both with προσδέξεται/προσδέξονται). (4) Emphatic doubled conjunction יַעַן וּבְיַעַן (‘because, even because,’ H3282; cf. Ezek 13:10; 36:3) and fourth of 5× גָּעַל (H1602, ‘abhorred,’ echoing v. 15) summarize why exilic discipline must run its full judicial course before restoration.
 - *Septuagint (Swete LXX):* `καὶ ἡ γῆ ἐνκαταλειφθήσεται ὑπ᾽ αὐτῶν· τότε προσδέξεται ἡ γῆ τὰ σάββατα αὐτῆς ἐν τῷ ἐρημωθῆναι αὐτὴν δι᾽ αὐτούς, καὶ αὐτοὶ προσδέξονται τὰς αὐτῶν ἀνομίας ἀνθ᾽ ὧν τὰ κρίματά μου ὑπερεῖδον καὶ τοῖς προστάγμασίν μου προσώχθισαν τῇ ψυχῇ αὐτῶν.`
 
@@ -7691,7 +7691,7 @@
 
 - **Analytical (OAV):** And yet even for this, in their being in [the] land of their enemies, I will not reject [spurn] them, and I will not abhor them so as to finish [destroy] them completely, to break [annul] my covenant with them; for I [am] YHWH their God.
 - **Literary (OLV):** Even so, while they remain in the land of their enemies, I will not reject them or abhor them to the point of wiping them out and annulling my covenant with them; for I am Yahweh their God.
-- **Dynamic (ODV):** Yet in spite of everything, when they are in the land of their enemies, I will not reject them or turn away from them in disgust and wipe them out completely and break my covenant with them, for I am Yahweh their God.
+- **Dynamic (ODV):** Even in enemy lands, I will not reject them, abhor them, wipe them out, or break my covenant with them. I am Yahweh their God.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Qal qatal מְאַסְתִּים (מָאַס H3988a, ‘reject / spurn’) prints ‘flow; run,’ and Hiphil infinitive construct לְהָפֵר (פָּרַר H6565, ‘break / annul’) prints ‘split; divide.’ Tripled adversative opening וְאַף־גַּם־זֹאת (‘and yet even in spite of this’; Swete LXX καὶ οὐδ᾽ ὣς) announces Yahweh’s indestructible covenant faithfulness: though Israel spurned (מָאַס) and abhorred (גָּעַל) his laws and broke (פָּרַר) his covenant (vv. 15, 43), Yahweh pledges never to spurn (לֹא־מְאַסְתִּים) or abhor (וְלֹא־גְעַלְתִּים—fifth and final גָּעַל H1602, overturning v. 30!) them to total annihilation (לְכַלֹּתָם, Piel כָּלָה H3615) or covenant annulment. Note Hebrew prophetic/performative qatal rendered naturally as future pledge. Fourth of 6× H3068 tokens and fourth of 5× H430 tokens in ch. 26.
 - *Septuagint (Swete LXX):* `καὶ οὐδ᾽ ὣς ὄντων αὐτῶν ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν οὐχ ὑπερεῖδον αὐτούς, οὐδὲ προσώχθισα αὐτοῖς ὥστε ἐξαναλῶσαι αὐτούς, τοῦ διασκεδάσαι τὴν διαθήκην μου τὴν πρὸς αὐτούς· ὅτι ἐγώ εἰμι Κύριος ὁ θεὸς αὐτῶν.`
 
@@ -7700,7 +7700,7 @@
 
 - **Analytical (OAV):** And I will remember for them [the] covenant of [their] ancestors [former-ones], whom I brought out from [the] land of Egypt before [the] eyes of the nations, to be to them for God; I [am] YHWH.
 - **Literary (OLV):** But I will for their sake remember the covenant with their ancestors, whom I brought out of the land of Egypt in the sight of the nations, that I might be their God. I am Yahweh.
-- **Dynamic (ODV):** For their sake I will remember the covenant I made with their ancestors, whom I brought out of the land of Egypt in full view of the nations so that I would be their God. I am Yahweh.
+- **Dynamic (ODV):** For their sake, I will remember my covenant with their ancestors, whom I brought out of Egypt in view of the nations to be their God. I am Yahweh.
 - *Exegetical Note:* OSHB OVERRIDE: Dual construct לְעֵינֵי (עַיִן H5869, ‘before the eyes / in the sight of’) prints ‘spring; partridge-spring.’ Construct phrase בְּרִית רִאשֹׁנִים (‘covenant of the former ones / ancestors,’ רִאשׁוֹן H7223 masculine plural; referring to the Exodus–Sinai generation ‘whom I brought out of Egypt’) is rendered as singular feminine τῆς διαθήκης τῆς προτέρας (‘the former covenant’) by Swete LXX, which ALSO adds ἐξ οἴκου δουλίας (‘out of the house of slavery’) after ‘out of the land of Egypt.’ Seals Yahweh’s continuous Mount Sinai discourse (Lev 25:1–26:45) with the final אֲנִי יְהוָה refrain (fifth of 6× H3068 tokens and fifth of 5× H430 tokens in ch. 26).
 - *Septuagint (Swete LXX):* `καὶ μνησθήσομαι αὐτῶν τῆς διαθήκης τῆς προτέρας ὅτε ἐξήγαγον αὐτοὺς ἐκ γῆς Αἰγύπτου ἐξ οἴκου δουλίας ἔναντι τῶν ἐθνῶν, τοῦ εἶναι αὐτῶν θεός· ἐγώ εἰμι Κύριος.`
 
@@ -7709,7 +7709,7 @@
 
 - **Analytical (OAV):** These [are] the statutes and the judgments and the instructions [laws] which YHWH gave between himself and between [the] sons of Israel at Mount Sinai by [the] hand of Moses.
 - **Literary (OLV):** These are the statutes and judgments and laws that Yahweh established between himself and the people of Israel on Mount Sinai through Moses.
-- **Dynamic (ODV):** These are the statutes, decrees, and laws that Yahweh established between himself and the Israelites on Mount Sinai through Moses.
+- **Dynamic (ODV):** These are the statutes, decrees, and laws Yahweh gave between himself and the Israelites on Mount Sinai through Moses.
 - *Exegetical Note:* Formal Sinai covenant colophon closing the main legal corpus of Leviticus (chs. 1–26; echoed by the book-closing colophon at Lev 27:34). Pairs three locked legal nouns—הַחֻקִּים (חֹק H2706, ‘statutes’), הַמִּשְׁפָּטִים (מִשְׁפָּט H4941, ‘judgments / decrees’), and plural הַתּוֹרֹת (תּוֹרָה H8451, ‘instructions / laws,’ encompassing the individual ritual instructions across Leviticus; Swete LXX reorders the first two nouns and renders singular ὁ νόμος ‘the law’). Bilateral preposition בֵּינוֹ וּבֵין בְּנֵי יִשְׂרָאֵל (‘between himself and the people of Israel’) characterizes the Sinai corpus as a covenantal bond mediated בְּיַד־מֹשֶׁה (‘by the hand of / through Moses’). Sixth and final H3068 token in Leviticus 26.
 - *Septuagint (Swete LXX):* `Ταῦτα τὰ κρίματά μου καὶ τὰ προστάγματά μου, καὶ ὁ νόμος ὃν ἔδωκεν Κύριος ἀνὰ μέσον αὐτοῦ καὶ ἀνὰ μέσον τῶν υἱῶν Ἰσραὴλ ἐν τῷ ὄρει Σεινὰ ἐν χειρὶ Μωυσῆ.`
 
@@ -7731,7 +7731,7 @@
 
 - **Analytical (OAV):** “Speak to [the] sons of Israel, and you shall say to them, ‘When a man makes-an-extraordinary vow to YHWH by [the] valuation [your-assessment] of persons [lives],
 - **Literary (OLV):** “Speak to the people of Israel and say to them, ‘When anyone makes a special vow to Yahweh involving the valuation of persons,
-- **Dynamic (ODV):** “Speak to the Israelites and tell them, ‘If anyone makes a special vow to Yahweh by dedicating a person’s equivalent value,
+- **Dynamic (ODV):** “Tell the Israelites, ‘If anyone makes a special vow to Yahweh involving a person’s set value,
 - *Exegetical Note:* Opens Yahweh’s final Levitical speech (running through v. 33) with Hiphil yiqtol יַפְלִא נֶדֶר (פָּלָא H6381 + נֶדֶר H5088, literally ‘separates / makes an extraordinary vow,’ cf. Num 6:2; Swete LXX εὔξηται εὐχήν). Introduces the frozen technical term עֶרְכְּךָ (עֵרֶךְ H6187, occurring 21× across ch. 27: vv. 2, 3 [2×], 4, 5, 6 [2×], 7, 8, 12, 13, 15, 16, 17, 18, 19, 23 [2×], 25, 27 [2×]): though formally carrying a 2ms possessive suffix (‘your valuation,’ addressed to Moses or the officiating priest), it had ossified into an independent legal noun meaning ‘the fixed/assessed valuation’—proven unmistakably in v. 23 where Hebrew prefixes the definite article directly onto it (הָעֶרְכְּךָ)! Swete LXX confirms this by dropping the 2ms suffix throughout (ἡ τιμή ‘the value/price’). Plural נְפָשֹׁת (locked נֶפֶשׁ H5315, ‘persons / lives’) refers to individuals vowed to sanctuary service whose dedication is commuted into a monetary payment for temple upkeep. Second of 18× H3068 tokens in ch. 27. (Zero extant Qumran witnesses survive across 27:1–4.)
 - *Septuagint (Swete LXX):* `Λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἐρεῖς αὐτοῖς Ὃς ἂν εὔξηται εὐχὴν ὥστε τιμὴν τῆς ψυχῆς αὐτοῦ τῷ κυρίῳ,`
 
@@ -7740,7 +7740,7 @@
 
 - **Analytical (OAV):** then the valuation of the male from a son of twenty years and up-to a son of sixty years—the valuation shall be fifty shekels of silver, by [the] shekel of the sanctuary.
 - **Literary (OLV):** then the valuation of a male from twenty years old up to sixty years old shall be fifty shekels of silver, according to the shekel of the sanctuary.
-- **Dynamic (ODV):** then the set value for a male from twenty to sixty years old is fifty shekels of silver, measured by the sanctuary shekel.
+- **Dynamic (ODV):** the value for a male aged twenty to sixty is fifty shekels of silver, by the sanctuary shekel.
 - *Exegetical Note:* Opens the four-bracket age-and-sex tariff schedule (vv. 3–7), anchored on the prime working age bracket (20–60 years; Hebrew age idiom מִבֶּן ... שָׁנָה ‘from a son of ... years’). All payments are standardized בְּשֶׁקֶל הַקֹּדֶשׁ (‘by the shekel of the sanctuary,’ defined as 20 gerahs in v. 25; ~11.4 grams of silver per shekel; Swete LXX converts to Ptolemaic silver currency πεντήκοντα δίδραχμα ἀργυρίου τῷ σταθμῷ τῷ ἁγίῳ ‘fifty didrachmas of silver by the sacred weight’). Crucially, the tiered valuations reflect ancient agrarian economic labor capacity and average redemption-cost scales, NOT differences in spiritual or ontological human worth (contrast Gen 1:27).
 - *Septuagint (Swete LXX):* `ἔσται ἡ τιμὴ τοῦ ἄρσενος ἀπὸ εἰκοσαετοῦς ἕως ἑξηκονταετοῦς, ἔσται αὐτοῦ ἡ τιμὴ πεντήκοντα δίδραχμα ἀργυρίου τῷ σταθμῷ τῷ ἁγίῳ·`
 
@@ -7749,7 +7749,7 @@
 
 - **Analytical (OAV):** And if she [is] a female, then the valuation shall be thirty shekels.
 - **Literary (OLV):** If the person is a female, the valuation shall be thirty shekels.
-- **Dynamic (ODV):** If the person is a female, the set value is thirty shekels.
+- **Dynamic (ODV):** For a female, it is thirty shekels.
 - *Exegetical Note:* PENTATEUCHAL QERE PERPETUUM: Token 3 הִוא (consonantal הוא pointed as feminine singular הִוא, H1931) is the sole occurrence of the standard Torah feminine Qere Perpetuum in Leviticus 27 (the 27th in Lev 16–27). Sets the prime adult female (20–60 years) commutation fee at 30 sanctuary shekels of silver (Swete LXX τριάκοντα δίδραχμα, using συντίμησις for עֶרְכְּךָ). Notice the same 30-shekel figure appears as the standard compensation for a gored servant in Exod 21:32.
 - *Septuagint (Swete LXX):* `τῆς δὲ θηλείας ἔσται ἡ συντίμησις τριάκοντα δίδραχμα.`
 
@@ -7758,7 +7758,7 @@
 
 - **Analytical (OAV):** And if from a son of five years and up-to a son of twenty years, then the valuation of the male shall be twenty shekels, and for the female ten shekels.
 - **Literary (OLV):** If the person is from five years old up to twenty years old, the valuation shall be for a male twenty shekels and for a female ten shekels.
-- **Dynamic (ODV):** For a person from five to twenty years old, the set value is twenty shekels for a male and ten shekels for a female.
+- **Dynamic (ODV):** From five to twenty years old, it is twenty shekels for a male and ten for a female.
 - *Exegetical Note:* Second age bracket (5–20 years): 20 shekels for a male, 10 shekels for a female (1:2 ratio reflecting youth labor contribution). MAJOR SWETE LXX NUMERICAL DIVERGENCE: Whereas MT reads עֲשֶׂרֶת שְׁקָלִים (‘ten shekels’) for the female aged 5–20, Swete LXX (Codex Vaticanus) reads δέκα τέσσερα δίδραχμα (‘fourteen didrachmas’—an anomalous textual variant breaking the chapter’s otherwise consistent round-number pattern). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) begins its extant Leviticus 27 span (27:5–22) here.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἀπὸ πενταετοῦς ἕως εἴκοσι ἐτῶν, ἔσται ἡ τιμὴ τοῦ ἄρσενος εἴκοσι δίδραχμα, τῆς δὲ θηλείας δέκα τέσσερα δίδραχμα.`
 
@@ -7767,7 +7767,7 @@
 
 - **Analytical (OAV):** And if from a son of a month and up-to a son of five years, then the valuation of the male shall be five shekels of silver, and for the female the valuation [shall be] three shekels of silver.
 - **Literary (OLV):** If the person is from a month old up to five years old, the valuation shall be for a male five shekels of silver, and for a female the valuation shall be three shekels of silver.
-- **Dynamic (ODV):** For a child from one month to five years old, the set value is five shekels of silver for a boy and three shekels of silver for a girl.
+- **Dynamic (ODV):** From one month to five years old, it is five shekels of silver for a boy and three for a girl.
 - *Exegetical Note:* Third age bracket (1 month to 5 years): 5 shekels of silver for a boy (matching the firstborn-son redemption price of Num 3:47; 18:16, likewise starting at one month old) and 3 shekels of silver for a girl. Setting the lower threshold at one month (מִבֶּן־חֹדֶשׁ) mirrors ancient Israelite infant-viability reckoning (Num 3:15; 18:16). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22.
 - *Septuagint (Swete LXX):* `ἀπὸ δὲ μηνιαίου ἕως πενταετοῦς ἔσται ἡ τιμὴ τοῦ ἄρσενος πέντε δίδραχμα ἀργυρίου, τῆς δὲ θηλείας τρία δίδραχμα.`
 
@@ -7776,7 +7776,7 @@
 
 - **Analytical (OAV):** And if from a son of sixty years and upward, if a male, then the valuation shall be fifteen shekels, and for the female ten shekels.
 - **Literary (OLV):** And if the person is sixty years old or over, then the valuation for a male shall be fifteen shekels and for a female ten shekels.
-- **Dynamic (ODV):** For a person sixty years old or older, the set value is fifteen shekels for a man and ten shekels for a woman.
+- **Dynamic (ODV):** At sixty or older, it is fifteen shekels for a man and ten for a woman.
 - *Exegetical Note:* Fourth age bracket (60 years and upward, וָמַעְלָה H4605): 15 shekels for a man, 10 shekels for a woman—notice that the female valuation remains at 10 shekels (higher proportionally relative to the male’s drop from 50 to 15, reflecting women’s continuing domestic and household-management role in older age). Swete LXX aligns cleanly here (πέντε καὶ δέκα ... δέκα δίδραχμα). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἀπὸ ἑξηκονταετῶν καὶ ἐπάνω, ἐὰν μὲν ἄρσεν ᾖ, ἔσται ἡ τιμὴ πέντε καὶ δέκα δίδραχμα ἀργυρίου, ἐὰν δὲ θήλεια, δέκα δίδραχμα.`
 
@@ -7785,7 +7785,7 @@
 
 - **Analytical (OAV):** And if he [is] too poor for the valuation, then he shall cause him to stand before the priest, and the priest shall assess him; according to [the] mouth of what [the] hand of the one vowing can reach, the priest shall assess him.
 - **Literary (OLV):** And if someone is too poor to pay the valuation, then he shall present the person before the priest, and the priest shall value him; the priest shall value him according to what the vower can afford.
-- **Dynamic (ODV):** If the person who made the vow is too poor to pay the set amount, he must bring the vowed person before the priest, and the priest will set a lower amount based on what the person making the vow can afford.
+- **Dynamic (ODV):** If the vower is too poor for that amount, he must bring the person before the priest. The priest will set a value the vower can afford.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, in idiom עַל־פִּי ‘according to [the mouth/measure of]’) prints ‘forasmuch as.’ Humane poverty relief consistent with Lev 5:7, 11; 12:8; 14:21: Qal participle מָךְ (מוּךְ H4134, ‘grow poor / be too low in means,’ cf. Lev 25:25, 35, 39, 47) + comparative מֵעֶרְכֶּךָ (‘too poor for the valuation’) empowers the priest to set an individualized assessment (Hiphil עָרַךְ H6186, weqatal וְהֶעֱרִיךְ and yiqtol יַעֲרִיכֶנּוּ, cognate with noun עֵרֶךְ) proportional to ‘what the hand of the vower reaches’ (אֲשֶׁר תַּשִּׂיג יַד הַנֹּדֵר, Hiphil נָשַׂג H5381; Swete LXX καθάπερ ἰσχύει ἡ χεὶρ τοῦ εὐξαμένου), ensuring that poverty never bars full devotional participation. VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ταπεινὸς ᾖ τιμῇ, στήσεται ἐναντίον τοῦ ἱερέως, καὶ τιμήσεται αὐτὸν ὁ ἱερεύς· καθάπερ ἰσχύει ἡ χεὶρ τοῦ εὐξαμένου, τιμήσεται αὐτὸν ὁ ἱερεύς.`
 
@@ -7796,7 +7796,7 @@
 
 - **Analytical (OAV):** And if [it is] a domestic-animal of which they bring-near an offering to YHWH, all that one gives of it to YHWH shall be holy.
 - **Literary (OLV):** If the vow is an animal that may be brought as an offering to Yahweh, all of it that anyone gives to Yahweh shall be holy.
-- **Dynamic (ODV):** If the vow involves an animal of a kind that may be brought as an offering to Yahweh, any such animal given to Yahweh becomes holy.
+- **Dynamic (ODV):** If the vow involves an animal fit for Yahweh’s altar, any such animal given to Yahweh is holy.
 - *Exegetical Note:* WLC opens a major paragraph break turning from human vows to vows of livestock, houses, and land (vv. 9–25). CRITICAL OSHB MORPHOLOGICAL MIS-TAG (27:9#11): Token 11 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’); it is strictly 3ms (‘of it / from such an animal’—the homographic 3ms and 1cp forms of מִן look identical in Hebrew, here agreeing masculine ad sensum with preceding קָרְבָּן ‘offering’ or collective כֹּל, parallel to 3fs מִמֶּנָּה in token 5; Swete LXX confirms ἀπὸ τούτων ‘from these’). Because clean sacrificial livestock (cattle, sheep, goats; locked קָרְבָּן H7133 ‘offering’) are directly usable at the altar, once vowed they become irreversibly holy (קֹדֶשׁ H6944) and cannot be redeemed or swapped (v. 10). Double H3068 verse (third and fourth of 18× in ch. 27). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22.
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ ἀπὸ τῶν κτηνῶν τῶν προσφερομένων ἀπ᾽ αὐτῶν δῶρον τῷ κυρίῳ, ὃς ἂν δῷ ἀπὸ τούτων τῷ κυρίῳ, ἔσται ἅγιον.`
 
@@ -7805,7 +7805,7 @@
 
 - **Analytical (OAV):** He shall not replace it, and he shall not exchange it—a good [one] for a bad [one] or a bad [one] for a good [one]; and if exchanging he exchanges a domestic-animal for a domestic-animal, then it and its substitute shall be holy.
 - **Literary (OLV):** He shall not replace it or swap it—good for bad, or bad for good. If he does exchange one animal for another, then both the original and its replacement shall be holy.
-- **Dynamic (ODV):** The owner must not substitute or exchange it, whether good for bad or bad for good. If he does substitute one animal for another, both the original animal and the substitute become holy.
+- **Dynamic (ODV):** He must not substitute or exchange it, good for bad or bad for good. If he swaps it, both the original and its substitute become holy.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Hiphil yiqtol יַחֲלִיפֶנּוּ (חָלַף H2498, ‘substitute / replace’) prints Qal ‘pass on; away,’ and conjunction אוֹ (H176, ‘or’) prints ‘desire.’ Double prohibition pairs חָלַף with Hiphil מוּר (H4171, ‘exchange,’ occurring 6× across vv. 10 and 33), reinforced by infinitive absolute intensification הָמֵר יָמִיר (‘exchanging he exchanges / does indeed exchange’; Swete LXX ἀλλάσσων ἀλλάξῃ). Even upgrading ‘a bad for a good’ is barred to prevent arbitrary tampering with dedicated offerings; attempting a swap forfeits BOTH the original beast and its תְּמוּרָה (H8545, ‘substitute / exchange’; LXX τὸ ἄλλαγμα) to the sanctuary (a strict deterrent against vow-cheating; cf. Mal 1:14). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22.
 - *Septuagint (Swete LXX):* `οὐκ ἀλλάξει αὐτὸ καλὸν πονηρῷ οὐδὲ πονηρὸν καλῷ· ἐὰν δὲ ἀλλάσσων ἀλλάξῃ αὐτὸ κτῆνος κτήνει, ἔσται αὐτὸ καὶ τὸ ἄλλαγμα ἅγια.`
 
@@ -7814,7 +7814,7 @@
 
 - **Analytical (OAV):** And if [it is] any unclean domestic-animal from which they do not bring-near an offering to YHWH, then he shall cause the animal to stand before the priest.
 - **Literary (OLV):** And if it is any unclean animal that may not be brought as an offering to Yahweh, then he shall present the animal before the priest.
-- **Dynamic (ODV):** If the vowed animal is ceremonially unclean—the kind that cannot be brought as an offering to Yahweh—the owner must present the animal before the priest.
+- **Dynamic (ODV):** If the animal is ceremonially unclean and unfit for Yahweh’s altar, he must present it to the priest.
 - *Exegetical Note:* Addresses vows of ritually unclean work animals (locked טָמֵא H2931, such as donkeys, camels, or horses, per Lev 11), which cannot be sacrificed on the altar (לֹא־יַקְרִיבוּ מִמֶּנָּה קָרְבָּן לַיהוָה) and must therefore be presented (Hiphil וְהֶעֱמִיד, עָמַד H5975) to the priest for monetary appraisal (v. 12). Fifth of 18× H3068 tokens in ch. 27. VERIFIED QUMRAN DSS OVERLAP: Both 4QLev-Numᵃ (4Q23, extant 27:5–22) and 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, beginning its Leviticus 27 band 27:11–19 here) preserve text at v. 11.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ πᾶν κτῆνος ἀκάθαρτον, ἀφ᾽ ὧν οὐ προσφέρεται ἀπ᾽ αὐτῶν δῶρον τῷ κυρίῳ, στήσει τὸ κτῆνος ἔναντι τοῦ ἱερέως·`
 
@@ -7823,7 +7823,7 @@
 
 - **Analytical (OAV):** And the priest shall assess it, between good and between bad; according to [the] valuation of the priest, so it shall be.
 - **Literary (OLV):** And the priest shall value it as either good or bad; whatever valuation the priest sets, so shall it be.
-- **Dynamic (ODV):** The priest will assess its value, whether it is good or bad; whatever value the priest determines will stand.
+- **Dynamic (ODV):** The priest will assess it, good or bad. Whatever value he sets will stand.
 - *Exegetical Note:* OSHB OVERRIDE: Demonstrative adverb כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Idiomatic merism בֵּין טוֹב וּבֵין רָע (‘between good and between bad,’ i.e., evaluating its full quality spectrum from healthy and prime to inferior; Swete LXX ἀνὰ μέσον καλοῦ καὶ ἀνὰ μέσον πονηροῦ) makes the priest’s appraisal binding (כְּעֶרְכְּךָ הַכֹּהֵן כֵּן יִהְיֶה, another clear proof that עֶרְכְּךָ functions as a frozen construct noun governed here by ‘the priest’). VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `καὶ τιμήσεται αὐτὸ ὁ ἱερεὺς ἀνὰ μέσον καλοῦ καὶ ἀνὰ μέσον πονηροῦ· καὶ καθότι ἂν τιμηθήσεται ὁ ἱερεύς, οὕτως στήσεται.`
 
@@ -7832,7 +7832,7 @@
 
 - **Analytical (OAV):** And if redeeming he redeems it, then he shall add its fifth upon the valuation.
 - **Literary (OLV):** But if he wishes to redeem it, he shall add a fifth to the valuation.
-- **Dynamic (ODV):** If the owner chooses to buy it back, he must add one-fifth to the assessed value.
+- **Dynamic (ODV):** If the owner buys it back, he must add one-fifth to the set value.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Infinitive absolute + Qal yiqtol גָּאֹל יִגְאָלֶנָּה (locked verb גָּאַל H1350, ‘redeem / buy back,’ occurring 12× in ch. 27) erroneously prints noun ‘redemption,’ and preposition עַל (H5921, ‘upon / to’) prints ‘forasmuch as.’ Establishes the standard 20% redemption surcharge (חֲמִישִׁתוֹ ‘its fifth,’ H2549; Swete LXX τὸ ἐπίπεμπτον, repeated for houses [v. 15], ancestral fields [v. 19], unclean firstborn [v. 27], and produce tithes [v. 31]; matching the restitution penalty of Lev 5:16; 6:5; 22:14) so that vows are made thoughtfully rather than casually revoked. VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ λυτρούμενος λυτρώσηται αὐτόν, προσθήσει τὸ ἐπίπεμπτον πρὸς τὴν τιμὴν αὐτοῦ.`
 
@@ -7841,7 +7841,7 @@
 
 - **Analytical (OAV):** And when a man sets-apart [consecrates] his house [as] holy to YHWH, then the priest shall assess it, between good and between bad; just as the priest assesses it, so it shall stand.
 - **Literary (OLV):** When a man dedicates his house as holy to Yahweh, the priest shall assess it as either good or bad; the priest’s assessment shall stand.
-- **Dynamic (ODV):** If a person dedicates his house as sacred to Yahweh, the priest will assess its value, whether good or bad, and whatever value the priest sets will stand.
+- **Dynamic (ODV):** If someone dedicates his house as holy to Yahweh, the priest will assess it, good or bad. His value will stand.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Noun בֵּיתוֹ (בַּיִת H1004, ‘his house’) prints ‘between,’ adverb כֵּן (H3651, ‘so’) prints ‘forasmuch as,’ and Qal yiqtol יָקוּם (קוּם H6965, ‘it shall stand / hold firm’; Swete LXX σταθήσεται) prints ‘Leb Qamay.’ Applies the same priestly valuation mechanism from v. 12 to vowed residential property (Hiphil יַקְדִּשׁ, locked קָדַשׁ H6942 ‘consecrate / dedicate as holy’). Sixth of 18× H3068 tokens in ch. 27. VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `Καὶ ἄνθρωπος ὃς ἂν ἁγιάσῃ τὴν οἰκίαν αὐτοῦ ἁγίαν τῷ κυρίῳ, καὶ τιμήσεται αὐτὴν ὁ ἱερεὺς ἀνὰ μέσον καλῆς καὶ ἀνὰ μέσον πονηρᾶς· ὡς ἂν τιμήσεται αὐτὴν ὁ ἱερεύς, οὕτως σταθήσεται.`
 
@@ -7850,7 +7850,7 @@
 
 - **Analytical (OAV):** And if the one who set-it-apart redeems his house, then he shall add [a] fifth of [the] silver of the valuation upon it, and it shall be his.
 - **Literary (OLV):** And if the donor wishes to redeem his house, he shall add a fifth to the valuation price, and it shall be his.
-- **Dynamic (ODV):** If the person who dedicated the house wants to redeem it, he must add one-fifth to the assessed silver value, and the house will again belong to him.
+- **Dynamic (ODV):** If the donor redeems his house, he must add one-fifth to the set silver value. It will be his again.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Qal yiqtol יִגְאַל (locked גָּאַל H1350, ‘redeem’) prints ‘redemption,’ בֵּיתוֹ (בַּיִת H1004, ‘his house’) prints ‘between,’ and עָלָיו (עַל H5921, ‘upon / to it’) prints ‘forasmuch as.’ Hiphil participle הַמַּקְדִּישׁ (locked קָדַשׁ H6942, ‘the one who dedicated/consecrated’) may buy back his house by paying the assessed silver price plus the 20% surcharge (חֲמִישִׁית כֶּסֶף־עֶרְכְּךָ). VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ὁ ἁγιάσας αὐτὴν λυτρῶται τὴν οἰκίαν αὐτοῦ, προσθήσει ἐπ᾽ αὐτὸ τὸ ἐπίπεμπτον τοῦ ἀργυρίου τῆς τιμῆς, καὶ ἔσται αὐτῷ.`
 
@@ -7861,7 +7861,7 @@
 
 - **Analytical (OAV):** And if from [the] field of his ancestral-possession a man sets-apart [consecrates] to YHWH, then the valuation shall be according to [the] mouth of its seed: [the] sowing of a homer of barley at fifty shekels of silver.
 - **Literary (OLV):** If a man dedicates to Yahweh part of the land that is his ancestral possession, then the valuation shall be in proportion to its seed: a homer of barley seed shall be valued at fifty shekels of silver.
-- **Dynamic (ODV):** If a person dedicates to Yahweh part of the field that belongs to his ancestral property, its value will be calculated by the amount of seed required to sow it, at the rate of fifty shekels of silver for a homer of barley seed.
+- **Dynamic (ODV):** If someone dedicates part of his ancestral field to Yahweh, value it by the seed needed to sow it. One homer of barley seed equals fifty shekels of silver.
 - *Exegetical Note:* OSHB OVERRIDE: Dry measure חֹמֶר (H2563, ‘homer’—an ass-load dry measure equal to 10 ephahs, approximately 220 liters; Swete LXX κόρου ‘cor,’ the equivalent dry measure) erroneously prints ‘heap.’ Unlike houses (assessed qualitatively), ancestral farmland (שְׂדֵה אֲחֻזָּתוֹ, locked אֲחֻזָּה H272 ‘ancestral property/possession,’ linking directly to Lev 25:10–28) is assessed objectively by agricultural sowing capacity: 50 sanctuary shekels of silver per homer of barley seed (representing the maximum 49-year crop-lease value across an entire Jubilee cycle—roughly one shekel per harvest year!). Seventh of 18× H3068 tokens in ch. 27. VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `Ἐὰν δὲ ἀπὸ τοῦ ἀγροῦ τῆς κατασχέσεως αὐτοῦ ἁγιάσῃ ἄνθρωπος τῷ κυρίῳ, καὶ ἔσται ἡ τιμὴ κατὰ τὸν σπόρον αὐτοῦ, κόρου κριθῶν πεντήκοντα δίδραχμα ἀργυρίου.`
 
@@ -7870,7 +7870,7 @@
 
 - **Analytical (OAV):** If from [the] year of the Jubilee he sets-apart [consecrates] his field, according to the valuation it shall stand.
 - **Literary (OLV):** If he dedicates his field from the Year of Jubilee, the valuation shall stand.
-- **Dynamic (ODV):** If he dedicates his field starting from the Year of Jubilee, the full assessed value stands.
+- **Dynamic (ODV):** If he dedicates his field starting from the Jubilee year, the full value stands.
 - *Exegetical Note:* OSHB OVERRIDE: Qal yiqtol יָקוּם (קוּם H6965, ‘it shall stand’) prints ‘Leb Qamay.’ First of 6× occurrences of locked יוֹבֵל (H3104, ‘Jubilee’—vv. 17, 18 [2×], 21, 23, 24; harmonized 100% with Lev 25:10–54; Swete LXX τοῦ ἐνιαυτοῦ τῆς ἀφέσεως ‘the year of release’). Because a dedication beginning immediately in the Jubilee year transfers the full sequence of harvests remaining until the next Jubilee, the entire 50-shekel-per-homer valuation stands unreduced. VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἀπὸ τοῦ ἐνιαυτοῦ τῆς ἀφέσεως ἁγιάσῃ τὸν ἀγρὸν αὐτοῦ, κατὰ τὴν τιμὴν αὐτοῦ στήσεται.`
 
@@ -7879,7 +7879,7 @@
 
 - **Analytical (OAV):** But if after the Jubilee he sets-apart [consecrates] his field, then the priest shall reckon [calculate] for him the silver according to [the] mouth of the years that remain until [the] year of the Jubilee, and it shall be deducted from the valuation.
 - **Literary (OLV):** But if he dedicates his field after the Jubilee, then the priest shall calculate the silver for him according to the years that remain until the Year of Jubilee, and a deduction shall be made from the valuation.
-- **Dynamic (ODV):** However, if he dedicates his field after the Jubilee, the priest will calculate the price according to the number of years left until the next Year of Jubilee, and the set valuation will be reduced accordingly.
+- **Dynamic (ODV):** If he dedicates it after the Jubilee, the priest calculates the price by the years left until the next Jubilee. The valuation drops accordingly.
 - *Exegetical Note:* OSHB OVERRIDE: עַל (H5921, in עַל־פִּי ‘according to’) prints ‘forasmuch as.’ Directly parallels the prorated crop-lease arithmetic of Lev 25:15–16, 27, 50–52: Piel weqatal וְחִשַּׁב (locked חָשַׁב H2803, ‘reckon / calculate’; Swete LXX προσλογιεῖται) computes the remaining harvest years (הַשָּׁנִים הַנּוֹתָרֹת, Niphal participle of יָתַר H3498) until the next Jubilee (second and third of 6× יוֹבֵל H3104), and Niphal וְנִגְרַע (גָּרַע H1639, ‘be deducted / subtracted’) reduces the valuation proportionally. VERIFIED QUMRAN DSS: Both 4Q23 (27:5–22) and 11Q1 (27:11–19) are extant here.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἔσχατον μετὰ τὴν ἄφεσιν ἁγιάσῃ τὸν ἀγρὸν αὐτοῦ, προσλογιεῖται αὐτῷ ὁ ἱερεὺς τὸ ἀργύριον ἐπὶ τὰ ἔτη τὰ ἐπίλοιπα ἕως εἰς τὸν ἐνιαυτὸν τῆς ἀφέσεως, καὶ ἀνθυφαιρεθήσεται ἀπὸ τῆς συντιμήσεως αὐτοῦ.`
 
@@ -7888,7 +7888,7 @@
 
 - **Analytical (OAV):** And if redeeming he redeems the field—the one who set it apart—then he shall add [a] fifth of [the] silver of the valuation upon it, and it shall stand [belong] to him.
 - **Literary (OLV):** And if the one who dedicated the field wishes to redeem it, then he shall add a fifth to its valuation price, and it shall remain his.
-- **Dynamic (ODV):** If the person who dedicated the field wants to buy it back, he must add one-fifth to its assessed silver value, and the field will belong to him again.
+- **Dynamic (ODV):** If the donor buys back his field, he must add one-fifth to its set silver value. The field returns to him.
 - *Exegetical Note:* THREE OSHB OVERRIDES: Infinitive absolute + Qal yiqtol גָּאֹל יִגְאַל (locked גָּאַל H1350, ‘redeem’) prints ‘redemption,’ עָלָיו (עַל H5921, ‘upon / to it’) prints ‘forasmuch as,’ and Qal weqatal וְקָם (קוּם H6965, ‘stand / be confirmed to him,’ cf. Gen 23:17, 20; Lev 25:30) prints ‘Leb Qamay.’ NOTABLE SWETE LXX DIVERGENCE: Swete LXX renders MT’s הַמַּקְדִּישׁ אֹתוֹ (‘the one who consecrated it’) as ὁ ἀγοράσας αὐτόν (‘the one who bought it’), shifting the subject from the original owner-vower to a purchaser. VERIFIED QUMRAN DSS: Final extant verse of 11QpaleoLevᵃ (11Q1, extant 27:11–19—lacunose across 27:20–34!); 4QLev-Numᵃ (4Q23) remains extant through v. 22.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ λυτρῶται τὸν ἀγρὸν ὁ ἀγοράσας αὐτόν, προσθήσει τὸ ἐπίπεμπτον τοῦ ἀργυρίου πρὸς τὴν τιμὴν αὐτοῦ, καὶ ἔσται αὐτῷ.`
 
@@ -7897,7 +7897,7 @@
 
 - **Analytical (OAV):** But if he does not redeem the field, or if he has sold the field to another man, it shall not be redeemed any longer.
 - **Literary (OLV):** But if he does not redeem the field, or if he has sold the field to another man, it shall not be redeemed anymore.
-- **Dynamic (ODV):** If he does not redeem the field, or if the field has been sold to someone else, it can no longer be redeemed.
+- **Dynamic (ODV):** If he does not redeem it, or sells it to someone else, it can never be redeemed.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Both Qal יִגְאַל and Niphal יִגָּאֵל (locked גָּאַל H1350, ‘redeem / be redeemed’) print ‘redemption.’ Two circumstances forfeit the donor’s redemption right: letting the field remain unredeemed until Jubilee, or selling the already-vowed field (whether by the sanctuary treasurer or fraudulently by the donor; Hebrew Qal qatal וְאִם־מָכַר ‘or if [he/one] has sold’) to a third party (לְאִישׁ אַחֵר). In either case it passes permanently out of family reversion (v. 21). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22 (11Q1 is lacunose across 27:20–34).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ μὴ λυτρῶται τὸν ἀγρόν, καὶ ἀποδῶται τὸν ἀγρὸν ἀνθρώπῳ ἑτέρῳ, οὐκέτι μὴ λυτρώσηται αὐτόν·`
 
@@ -7906,7 +7906,7 @@
 
 - **Analytical (OAV):** And the field, when it goes-out in the Jubilee, shall be holy to YHWH, like a field of the devoted-thing [ban]; to the priest shall be its ancestral-possession.
 - **Literary (OLV):** Instead, the field, when it is released in the Jubilee, shall be holy to Yahweh, like a field that has been devoted; it shall become the priest’s possession.
-- **Dynamic (ODV):** When the field is released in the Year of Jubilee, it becomes holy to Yahweh like a field irrevocably devoted to him; it will become the permanent property of the priest.
+- **Dynamic (ODV):** When released in the Jubilee, it becomes holy to Yahweh like a field irrevocably devoted to him. It becomes the priest’s property.
 - *Exegetical Note:* First of 4× occurrences of locked חֵרֶם (H2764, vv. 21, 28 [2×], 29; OAV ‘devoted-thing [ban],’ OLV ‘field that has been devoted,’ ODV ‘field irrevocably devoted to him’; Swete LXX ἡ γῆ ἡ ἀφωρισμένη ‘the land set apart’), designating property permanently alienated from private commerce and assigned irrevocably to sanctuary/priestly tenure (cf. Num 18:14; Ezek 44:29). Legal verb בְּצֵאתוֹ בַיֹּבֵל (יָצָא H3318, ‘when it goes out / is released in the Jubilee,’ fourth of 6× יוֹבֵל H3104) mirrors the exact Jubilee release vocabulary of Lev 25:28, 30, 31, 33, 54. Eighth of 18× H3068 tokens in ch. 27. VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant across 27:5–22.
 - *Septuagint (Swete LXX):* `ἀλλ᾽ ἔσται ὁ ἀγρὸς ἐξεληλυθυίας τῆς ἀφέσεως ἅγιος τῷ κυρίῳ ὥσπερ ἡ γῆ ἡ ἀφωρισμένη· τῷ ἱερεῖ ἔσται κατάσχεσις.`
 
@@ -7915,7 +7915,7 @@
 
 - **Analytical (OAV):** And if [the] field of his purchase, which [is] not from [the] field of his ancestral-possession, he sets-apart [consecrates] to YHWH,
 - **Literary (OLV):** If he dedicates to Yahweh a field that he has bought, which is not a part of his ancestral possession,
-- **Dynamic (ODV):** If someone dedicates to Yahweh a field that he has bought—not part of his own ancestral property—
+- **Dynamic (ODV):** If someone dedicates to Yahweh a field he bought, not ancestral land,
 - *Exegetical Note:* Contrasts leased/acquired land (שְׂדֵה מִקְנָתוֹ, מִקְנָה H4736 ‘purchase / bought land’; Swete LXX οὗ κέκτηται) with inherited family estate (שְׂדֵה אֲחֻזָּתוֹ, locked אֲחֻזָּה H272). Because under Lev 25:13–28 a buyer holds only temporary usufruct until Jubilee, he cannot permanently alienate another family’s heritage via sanctuary vows (vv. 23–24). Ninth of 18× H3068 tokens in ch. 27. VERIFIED QUMRAN DSS: Final extant verse of 4QLev-Numᵃ (4Q23) in Leviticus 27; zero extant Qumran witnesses survive across 27:23–29.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἀπὸ τοῦ ἀγροῦ οὗ κέκτηται, ὃς οὐκ ἔστιν ἀπὸ τοῦ ἀγροῦ τῆς κατασχέσεως αὐτοῦ, ἁγιάσει τῷ κυρίῳ,`
 
@@ -7924,7 +7924,7 @@
 
 - **Analytical (OAV):** then the priest shall reckon [calculate] for him [the] amount of the valuation until [the] year of the Jubilee, and he shall give the valuation on that day [as] holy to YHWH.
 - **Literary (OLV):** then the priest shall calculate the amount of the valuation for him up to the Year of Jubilee, and he shall give the valuation on that day as a holy thing to Yahweh.
-- **Dynamic (ODV):** the priest will calculate its value up to the Year of Jubilee, and the person must pay that assessed amount on that very day as a sacred offering to Yahweh.
+- **Dynamic (ODV):** the priest calculates its value up to the Jubilee. He must pay that amount that day as holy to Yahweh.
 - *Exegetical Note:* GRAMMATICAL PROOF OF OSSIFIED עֶרְכְּךָ: Both tokens of הָעֶרְכְּךָ (tokens 6 and 12) prefix the definite article הָ directly onto the noun-plus-2ms-suffix form עֶרְכְּךָ—normally grammatically impossible in Classical Hebrew unless the entire word had frozen into an independent substantive meaning ‘the valuation’! Rare construct noun מִכְסַת (מִכְסָה H4373, occurring only here and Exod 12:4, ‘computation / prorated amount’; Swete LXX τὸ τέλος τῆς τιμῆς) is paid immediately ‘on that day’ (בַּיּוֹם הַהוּא) with no 20% surcharge, since the lessee is commuting remaining crop years rather than redeeming ancestral soil. Note Swete LXX renders עַד שְׁנַת הַיֹּבֵל (‘until the year of Jubilee,’ fifth of 6× יוֹבֵל H3104) as ἐκ τοῦ ἐνιαυτοῦ τῆς ἀφέσεως (‘from the year of release’). Tenth of 18× H3068 tokens in ch. 27. (Zero extant Qumran witnesses survive across 27:23–29.)
 - *Septuagint (Swete LXX):* `λογιεῖται πρὸς αὐτὸν ὁ ἱερεὺς τὸ τέλος τῆς τιμῆς ἐκ τοῦ ἐνιαυτοῦ τῆς ἀφέσεως, καὶ ἀποδώσει τὴν τιμὴν ἐν τῇ ἡμέρᾳ ἐκείνῃ ἅγιον τῷ κυρίῳ·`
 
@@ -7933,7 +7933,7 @@
 
 - **Analytical (OAV):** In [the] year of the Jubilee the field shall return to the one from whom he bought it, to the one to whom [belongs] [the] ancestral-possession of the land.
 - **Literary (OLV):** In the Year of Jubilee the field shall return to the one from whom it was bought, to the one whose ancestral possession the land is.
-- **Dynamic (ODV):** In the Year of Jubilee, the field will return to the person from whom it was bought—the original owner of the ancestral land.
+- **Dynamic (ODV):** In the Jubilee, the field returns to the one from whom it was bought, the owner of the ancestral land.
 - *Exegetical Note:* Protects the unalienable tribal land charter of Lev 25:10, 13, 23, 28: no pious vow made by a temporary buyer can override Jubilee reversion (sixth and final occurrence of locked יוֹבֵל H3104 in Leviticus 27—explicitly written plene הַיּוֹבֵל here, whereas vv. 17, 18, 21, 23 write defective הַיֹּבֵל). Notice double relative precision לַאֲשֶׁר קָנָהוּ מֵאִתּוֹ לַאֲשֶׁר־לוֹ אֲחֻזַּת הָאָרֶץ (‘to the one from whom he bought it, namely the one to whom the ancestral possession of the land belongs’), safeguarding original inheritance even across chained resales.
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ ἐνιαυτῷ τῆς ἀφέσεως ἀποδοθήσεται ὁ ἀγρὸς τῷ ἀνθρώπῳ παρ᾽ οὗ κέκτηται αὐτόν, οὗ ἦν ἡ κατάσχεσις τῆς γῆς.`
 
@@ -7942,7 +7942,7 @@
 
 - **Analytical (OAV):** And every valuation shall be by [the] shekel of the sanctuary: twenty gerahs shall be the shekel.
 - **Literary (OLV):** Every valuation shall be according to the shekel of the sanctuary: twenty gerahs shall make a shekel.
-- **Dynamic (ODV):** Every valuation must be measured by the sanctuary shekel, which weighs twenty gerahs.
+- **Dynamic (ODV):** Every valuation uses the sanctuary shekel, which equals twenty gerahs.
 - *Exegetical Note:* Official metrology clause governing the entire valuation code (vv. 2–24): one sanctuary shekel (שֶׁקֶל הַקֹּדֶשׁ) equals strictly twenty גֵּרָה (H1626, ‘gerah’—a small bean/grain-based weight unit of ~0.57 grams, identical across Exod 30:13; Num 3:47; 18:16; Ezek 45:12). Swete LXX adapts to Hellenistic coinage: εἴκοσι ὀβολοὶ ἔσται τὸ δίδραχμον (‘twenty obols shall be the didrachma’).
 - *Septuagint (Swete LXX):* `καὶ πᾶσα τιμὴ ἔσται σταθμίοις ἁγίοις· εἴκοσι ὀβολοὶ ἔσται τὸ δίδραχμον.`
 
@@ -7953,7 +7953,7 @@
 
 - **Analytical (OAV):** Only a firstborn which is designated-as-firstborn to YHWH among livestock—no man shall set it apart [consecrate it]; whether ox or sheep [or goat], to YHWH it [belongs].
 - **Literary (OLV):** But a firstborn of animals, which as a firstborn already belongs to Yahweh, no one may dedicate; whether ox or sheep, it is Yahweh’s.
-- **Dynamic (ODV):** However, no one may dedicate the firstborn of any livestock, because a firstborn already belongs to Yahweh; whether it is an ox or a sheep or goat, it already belongs to Yahweh.
+- **Dynamic (ODV):** No one may dedicate the firstborn of livestock, for it already belongs to Yahweh. Ox, sheep, or goat, it is Yahweh’s.
 - *Exegetical Note:* WLC opens the final paragraph break of Leviticus (vv. 26–34), setting out three categories exempt from ordinary valuation vows: firstborn livestock (vv. 26–27), irrevocably devoted things (vv. 28–29), and mandatory tithes (vv. 30–33). Restrictive particle אַךְ (H389, ‘only / however’) paired with locked בְּכוֹר (H1060, ‘firstborn’) and rare Pual yiqtol יְבֻכַּר (בָּכַר H1069, ‘is constituted / belongs as firstborn’) enforces Exod 13:2, 12; 22:29–30 and Num 18:15–17: one cannot earn pious credit by vowing what Yahweh already owns! Pair שׁוֹר (‘ox / head of cattle,’ H7794) and שֶׂה (‘sheep or goat / one of the flock,’ H7716) spans all clean sacrificial livestock. Double H3068 verse (eleventh and twelfth of 18× in ch. 27). (Zero extant Qumran witnesses survive across 27:23–29.)
 - *Septuagint (Swete LXX):* `Καὶ πᾶν πρωτότοκον ὃ ἂν γένηται ἐν τοῖς κτήνεσίν σου ἔσται τῷ κυρίῳ, καὶ οὐ καθαγιάσει οὐθεὶς αὐτό, ἐάν τε μόσχον ἐάν τε πρόβατον· τῷ κυρίῳ ἐστίν.`
 
@@ -7962,7 +7962,7 @@
 
 - **Analytical (OAV):** And if among the unclean domestic-animals, then he shall ransom [redeem] [it] by the valuation and shall add its fifth upon it; and if it is not redeemed, then it shall be sold by the valuation.
 - **Literary (OLV):** And if it is an unclean animal, then he shall buy it back at the valuation and add a fifth to it; or, if it is not redeemed, it shall be sold at the valuation.
-- **Dynamic (ODV):** If it is the firstborn of a ceremonially unclean animal, the owner may buy it back at its assessed value plus one-fifth; if it is not redeemed, it must be sold at its assessed value.
+- **Dynamic (ODV):** If it is an unclean animal’s firstborn, the owner may buy it back at its set value plus one-fifth. Otherwise, sell it at its set value.
 - *Exegetical Note:* TWO OSHB OVERRIDES & LEXICAL CONTRAST: Preposition עָלָיו (עַל H5921, ‘upon / to it’) prints ‘forasmuch as,’ and Niphal יִגָּאֵל (locked גָּאַל H1350, ‘be redeemed’) prints ‘redemption.’ Uniquely places BOTH Hebrew redemption verbs side by side in the same verse: Qal weqatal וּפָדָה (locked פָּדָה H6299, commercial ‘ransom / buy back,’ harmonizing with Exod 13:13 and Num 18:15 on redeeming firstborn donkeys and unclean beasts; Swete LXX ἀλλάξει ‘exchange/commute’ + plus καὶ ἔσται αὐτῷ ‘and it shall be his’) and Niphal יִגָּאֵל (גָּאַל H1350, ‘be redeemed’; LXX λυτρῶται). Whereas Exod 13:13 specifies lamb-substitution or neck-breaking for a donkey, Lev 27:27 institutes silver commutation (+20% surcharge) or public sale at assessed value for sanctuary revenue.
 - *Septuagint (Swete LXX):* `ἐὰν δὲ τῶν τετραπόδων τῶν ἀκαθάρτων, ἀλλάξει κατὰ τὴν τιμὴν αὐτοῦ καὶ προσθήσει τὸ ἐπίπεμπτον πρὸς αὐτό, καὶ ἔσται αὐτῷ· ἐὰν δὲ μὴ λυτρῶται, πραθήσεται κατὰ τὸ τίμημα αὐτοῦ.`
 
@@ -7971,7 +7971,7 @@
 
 - **Analytical (OAV):** Only every devoted-thing [ban] which a man devotes-irrevocably to YHWH from all that [belongs] to him—from human or domestic-animal or from [the] field of his ancestral-possession—shall not be sold and shall not be redeemed; every devoted-thing [is] holiness of holies [most-holy] to YHWH.
 - **Literary (OLV):** However, nothing that a person irrevocably devotes to Yahweh from all that he owns—whether human, animal, or field of his ancestral possession—may be sold or redeemed; every devoted thing is most holy to Yahweh.
-- **Dynamic (ODV):** However, nothing that a person irrevocably devotes to Yahweh from anything he owns—whether a person in his household, an animal, or part of his ancestral land—may ever be sold or redeemed. Everything devoted in this way is most holy to Yahweh.
+- **Dynamic (ODV):** Nothing a person irrevocably devotes to Yahweh from his own property may be sold or redeemed. Person, animal, or ancestral field, everything so devoted is most holy to Yahweh.
 - *Exegetical Note:* CRITICAL DISTINCTION (27:28 VOLUNTARY SANCTUARY חֵרֶם vs. 27:29 JUDICIAL CAPITAL חֵרֶם): OSHB OVERRIDE: Niphal יִגָּאֵל (locked גָּאַל H1350, ‘be redeemed’) prints ‘redemption.’ Here active Hiphil יַחֲרִם אִישׁ לַיהוָה מִכָּל־אֲשֶׁר־לוֹ (חָרַם I H2763a + locked חֵרֶם H2764 twice; Swete LXX ἀνάθεμα / ἀναθῇ) regulates voluntary, irrevocable consecration of one’s own property—household servants/dependents (מֵאָדָם), livestock (וּבְהֵמָה), or ancestral farmland (וּמִשְּׂדֵה אֲחֻזָּתוֹ)—to permanent sanctuary ownership (קֹדֶשׁ־קָדָשִׁים הוּא לַיהוָה ‘most holy to Yahweh,’ cf. Num 18:14 where devoted items go to the Aaronic priesthood for maintenance and sanctuary service, like Samuel’s lifelong sanctuary dedication in 1 Sam 1:11, 28). Unlike ordinary vows (vv. 2–25), a חֵרֶם gift can never be sold or bought back. Double H3068 verse (thirteenth and fourteenth of 18× in ch. 27). Note: 11Q1 and all other Qumran manuscripts are completely lacunose at vv. 28–29.
 - *Septuagint (Swete LXX):* `Πᾶν δὲ ἀνάθεμα ὃ ἐὰν ἀναθῇ ἄνθρωπος τῷ κυρίῳ ἀπὸ πάντων ὅσα αὐτῷ ἐστιν, ἀπὸ ἀνθρώπου ἕως κτήνους, καὶ ἀπὸ ἀγροῦ κατασχέσεως αὐτοῦ, οὐκ ἀποδώσεται οὐδὲ λυτρώσεται· πᾶν ἀνάθεμα ἅγιον ἁγίων ἔσται τῷ κυρίῳ.`
 
@@ -7980,7 +7980,7 @@
 
 - **Analytical (OAV):** Every devoted-one [under-the-ban] who is placed-under-the-ban from among humankind shall not be ransomed; dying he shall be put-to-death.
 - **Literary (OLV):** No person who has been devoted to destruction from among humankind may be ransomed; he shall surely be put to death.
-- **Dynamic (ODV):** No human being who has been placed under a judicial sentence of destruction may be ransomed; that person must surely be put to death.
+- **Dynamic (ODV):** No human being placed under a judicial sentence of destruction may be ransomed. That person must surely be put to death.
 - *Exegetical Note:* CRITICAL GRAMMATICAL & THEOLOGICAL SHIFT FROM v. 28: Notice four decisive contrasts separating v. 29 from voluntary sanctuary devotion in v. 28: (1) verb shifts from active Hiphil יַחֲרִם אִישׁ (‘a man devotes from what he owns’) to passive Hophal יָחֳרַם (חָרַם I H2763a, ‘is placed under the ban / sentenced to destruction’—i.e., by divine or communal judicial decree, NOT private vow!); (2) ‘to Yahweh’ and ‘most holy’ are completely ABSENT; (3) preposition shifts from מֵאָדָם (‘from his household persons’) to articular מִן־הָאָדָם (‘from among humankind’; Swete LXX ἀπὸ τῶν ἀνθρώπων); (4) redemption verb shifts from גָּאַל to locked פָּדָה (H6299, Niphal לֹא יִפָּדֶה ‘shall not be ransomed’—forbidding monetary buyout of a capital sentence, cf. Num 35:31), followed by emphatic infinitive absolute מוֹת יוּמָת (‘dying he shall be put to death / shall surely be put to death’). Refers strictly to capital idolaters or enemies placed under the judicial divine ban (Exod 22:20 [MT 22:19]; Num 21:2–3; Deut 7:2; 13:15–17; Josh 6:17; 7:15)—NEVER authorizing human sacrifice, which Lev 18:21 and 20:2–5 expressly punish with death! (Zero extant Qumran witnesses survive at vv. 28–29.)
 - *Septuagint (Swete LXX):* `καὶ πᾶν ὃ ἐὰν ἀνατεθῇ ἀπὸ τῶν ἀνθρώπων οὐ λυτρωθήσεται, ἀλλὰ θανάτῳ θανατωθήσεται.`
 
@@ -7991,7 +7991,7 @@
 
 - **Analytical (OAV):** And all [the] tithe of the land—from [the] seed of the land [or] from [the] fruit of the tree—to YHWH it [belongs]; holy [it is] to YHWH.
 - **Literary (OLV):** Every tithe of the land, whether of the seed of the land or of the fruit of the trees, is Yahweh’s; it is holy to Yahweh.
-- **Dynamic (ODV):** A tenth of all the produce of the land—whether grain from the soil or fruit from the trees—belongs to Yahweh; it is holy to Yahweh.
+- **Dynamic (ODV):** A tenth of the land’s produce, grain from the soil or fruit from the trees, belongs to Yahweh. It is holy to Yahweh.
 - *Exegetical Note:* Establishes the mandatory agricultural tithe (מַעֲשֵׂר H4643, ‘tenth part / tithe’; Swete LXX δεκάτη—first appearing in patriarchal narrative at Gen 14:20; 28:22 and allocated to the Levites in Num 18:21–24; Deut 14:22–29), spanning both field crops (מִזֶּרַע הָאָרֶץ) and orchard harvests (מִפְּרִי הָעֵץ). Like the firstborn (v. 26), the tithe already belongs by right to Yahweh (לַיהוָה הוּא קֹדֶשׁ לַיהוָה). Double H3068 verse (fifteenth and sixteenth of 18× in ch. 27). VERIFIED QUMRAN DSS: 1QpaleoLev-Num (1Q3, DJD I) is strictly extant in Leviticus 27 only at vv. 30–31.
 - *Septuagint (Swete LXX):* `Πᾶσα δεκάτη τῆς γῆς, ἀπὸ τοῦ σπέρματος τῆς γῆς καὶ τοῦ καρποῦ τοῦ ξυλίνου, τῷ κυρίῳ ἐστίν· ἅγιον τῷ κυρίῳ.`
 
@@ -8000,7 +8000,7 @@
 
 - **Analytical (OAV):** And if redeeming a man redeems [some] of his tithe, its fifth he shall add upon it.
 - **Literary (OLV):** If a man wishes to redeem any of his tithe, he shall add a fifth to it.
-- **Dynamic (ODV):** If a person wants to buy back any part of his tithe, he must add one-fifth to its value.
+- **Dynamic (ODV):** If someone buys back part of his tithe, he must add one-fifth.
 - *Exegetical Note:* TWO OSHB OVERRIDES: Infinitive absolute + Qal yiqtol גָּאֹל יִגְאַל (locked גָּאַל H1350, ‘redeem’) prints ‘redemption,’ and עָלָיו (עַל H5921, ‘upon / to it’) prints ‘forasmuch as.’ Practical accommodation allowing a farmer to keep agricultural produce (e.g., prime seed grain or bulky crops hard to transport) by paying its silver value plus the consistent 20% surcharge (חֲמִישִׁיתוֹ, matching vv. 13, 15, 19, 27; Swete LXX adds καὶ ἔσται αὐτῷ ‘and it shall be his’). Contrast livestock tithes (vv. 32–33), which are non-redeemable. VERIFIED QUMRAN DSS: 1QpaleoLev-Num (1Q3, DJD I) is extant at vv. 30–31 (zero extant Qumran witnesses survive across 27:32–34).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ λυτρῶται λύτρῳ ἄνθρωπος τὴν δεκάτην αὐτοῦ, τὸ ἐπίπεμπτον προσθήσει πρὸς αὐτό, καὶ ἔσται αὐτῷ.`
 
@@ -8009,7 +8009,7 @@
 
 - **Analytical (OAV):** And every tithe of herd and flock—all that passes under the rod—the tenth shall be holy to YHWH.
 - **Literary (OLV):** And every tithe of herd and flock, every tenth animal of all that pass under the shepherd’s rod, shall be holy to Yahweh.
-- **Dynamic (ODV):** As for the tithe of the herd and the flock, every tenth animal that passes under the shepherd’s counting rod will be holy to Yahweh.
+- **Dynamic (ODV):** For herd and flock tithes, every tenth animal passing under the shepherd’s rod is holy to Yahweh.
 - *Exegetical Note:* Vivid pastoral image תַּחַת הַשָּׁבֶט (‘under the [shepherd’s counting] rod,’ locked שֵׁבֶט H7626; cf. Jer 33:13; Ezek 20:37; Swete LXX clarifies with ἐν τῷ ἀριθμῷ ὑπὸ τὴν ῥάβδον ‘in the numbering under the rod’): as cattle (בָּקָר H1241) and sheep and goats (צֹאן H6629) file singly through a narrow pen gate, the herdsman taps and counts them with his staff, marking every tenth animal (הָעֲשִׂירִי H6224) impartially as holy to Yahweh. Seventeenth of 18× H3068 tokens in ch. 27. (Zero extant Qumran witnesses survive across 27:32–34.)
 - *Septuagint (Swete LXX):* `καὶ πᾶσα δεκάτη βοῶν καὶ προβάτων, καὶ πᾶν ὃ ἐὰν ἔλθῃ ἐν τῷ ἀριθμῷ ὑπὸ τὴν ῥάβδον, τὸ δέκατον ἔσται ἅγιον τῷ κυρίῳ.`
 
@@ -8018,7 +8018,7 @@
 
 - **Analytical (OAV):** He shall not inspect [inquire] between good and bad, and he shall not exchange it; and if exchanging he exchanges it, then it and its substitute shall be holy; it shall not be redeemed.’”
 - **Literary (OLV):** One shall not differentiate between good or bad, neither shall he make a substitute for it; and if he does exchange it, then both it and its substitute shall be holy; it shall not be redeemed.’”
-- **Dynamic (ODV):** The owner must not pick and choose between good and bad animals, and he must not make any substitution. If he does exchange it, both the original animal and the substitute become holy and cannot be redeemed.’”
+- **Dynamic (ODV):** He must not pick between good and bad or make any substitute. If he swaps it, both animals become holy and cannot be redeemed.’”
 - *Exegetical Note:* OSHB OVERRIDE: Niphal yiqtol יִגָּאֵל (locked גָּאַל H1350, ‘be redeemed’) prints ‘redemption.’ Piel yiqtol לֹא יְבַקֵּר (בָּקַר H1239, ‘inspect / examine / discriminate’) forbids cherry-picking inferior animals for the tenth count, and repeats the exact v. 10 anti-substitution rule (Hiphil מוּר H4171 twice, including infinitive absolute הָמֵר יְמִירֶנּוּ, forfeiting both animal and תְּמוּרָתוֹ ‘its substitute’) plus non-redeemability (לֹא יִגָּאֵל). NOTABLE SWETE LXX DIVERGENCE: Swete LXX omits the first verb לֹא יְבַקֵּר and shifts the 3ms laws into direct 2ms address (οὐκ ἀλλάξεις ... ἀλλάξῃς). Closes Yahweh’s direct Mount Sinai speech opened in 27:2 (closing both nested single quote and outer double quote).
 - *Septuagint (Swete LXX):* `οὐκ ἀλλάξεις καλὸν πονηρῷ· ἐὰν δὲ ἀλλάσσων ἀλλάξῃς αὐτό, καὶ τὸ ἄλλαγμα αὐτοῦ ἔσται ἅγιον· οὐ λυτρωθήσεται.`
 
@@ -8027,7 +8027,7 @@
 
 - **Analytical (OAV):** These [are] the commandments which YHWH commanded Moses for [the] sons of Israel at Mount Sinai.
 - **Literary (OLV):** These are the commandments that Yahweh commanded Moses for the people of Israel on Mount Sinai.
-- **Dynamic (ODV):** These are the commands that Yahweh gave Moses on Mount Sinai for the Israelites.
+- **Dynamic (ODV):** These are the commands Yahweh gave Moses for the Israelites on Mount Sinai.
 - *Exegetical Note:* Solemn Sinai colophon closing the entire book of Leviticus (echoing Lev 26:46 and framing Leviticus’s unified revelation at Mount Sinai between Exod 19:1 and Num 1:1 / 10:11). Cognate pair הַמִּצְוֺת אֲשֶׁר צִוָּה יְהוָה (locked מִצְוָה H4687 + Piel qatal צָוָה H6680; Swete LXX αἱ ἐντολαὶ ἃς ἐνετείλατο Κύριος) summarizes all priestly, holiness, festival, Jubilee, covenant, and vow ordinances delivered to Moses ‘for’ (אֶל, here benefactive/destinational ‘for / to be conveyed to’) the people of Israel at Mount Sinai (בְּהַר סִינַי). Eighteenth and final H3068 token in Leviticus 27—completing all 311× H3068 tokens across all 859 verses of the book of Leviticus.
 - *Septuagint (Swete LXX):* `Αὗταί εἰσιν αἱ ἐντολαὶ ἃς ἐνετείλατο Κύριος τῷ Μωυσῇ πρὸς τοὺς υἱοὺς Ἰσραὴλ ἐν τῷ ὄρει Σεινά.`
 

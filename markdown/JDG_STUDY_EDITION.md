@@ -18,8 +18,8 @@
 > **Hebrew (WLC):** וַיְהִי אַחֲרֵי מוֹת יְהוֹשֻׁעַ וַיִּשְׁאֲלוּ בְּנֵי יִשְׂרָאֵל בַּיהוָה לֵאמֹר מִי יַעֲלֶה־לָּנוּ אֶל־הַכְּנַעֲנִי בַּתְּחִלָּה לְהִלָּחֶם בּוֹ
 
 - **Analytical (OAV):** And it came-to-pass after [the] death of Joshua that [the] sons of Israel inquired of YHWH, saying, “Who shall go-up for us against the Canaanite in the beginning [first], to fight against him?”
-- **Literary (OLV):** Now it came to pass after the death of Joshua that the sons of Israel inquired of Yahweh, saying, “Who shall go up for us first against the Canaanites, to wage war against them?”
-- **Dynamic (ODV):** After Joshua died, the Israelites asked Yahweh, “Which of us should go up first to fight against the Canaanites?”
+- **Literary (OLV):** After the death of Joshua, the sons of Israel inquired of Yahweh, saying, “Who shall go up for us first against the Canaanites, to wage war against them?”
+- **Dynamic (ODV):** After Joshua died, the Israelites asked Yahweh, “Which of us should go up first to fight the Canaanites?”
 - *Exegetical Note:* WLC opens Book 7 (Judges) with the exact syntactic hinge used in Josh 1:1—וַיְהִי אַחֲרֵי מוֹת יְהוֹשֻׁעַ (‘And it came to pass after the death of Joshua’)—linking the era of the judges directly to Joshua’s passing (cf. Josh 24:29; revisited in Judg 2:6–9). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 1: 36 strictly prose verses (0 line breaks), 529 WLC tokens, strictly 5× H3068 (יְהוָה: vv. 1, 2, 4, 19, 22), 0× H3069/H136, 1× H430 (אֱלֹהִים capitalized ‘God’ at v. 7), 1 Ketiv/Qere pair (v. 27), 10 WLC paragraph starts (vv. 1, 8, 16, 22, 27, 29, 30, 31, 33, 34), 1 OSHB Sp1cp mis-tag for 3ms מִמֶּנּוּ (v. 13), and 36/36 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 1. Oracular inquiry idiom שָׁאַל בַּיהוָה (‘inquire by/of Yahweh,’ H7592 + בְּ, likely via Urim and Thummim, cf. Num 27:21; Judg 20:18) introduces the central leadership vacuum: no single successor replaces Joshua. Collective singular הַכְּנַעֲנִי (‘the Canaanite’) is rendered plural in OLV/ODV for natural English idiom, matching Swete LXX (B) τοὺς Χαναναίους (which renders בַּתְּחִלָּה as ἀφηγούμενος ‘leading the way’). Overrides automated OSHB glosses on יְהוֹשֻׁעַ (H3091, ‘is salvation; is opulence’) and Niphal infinitive לְהִלָּחֶם (לָחַם II, H3898, ‘fight / wage war,’ not homograph ‘use as food; eat’). Contains H3068 #1 of 5 in ch. 1.
 - *Septuagint (Swete LXX):* `ΚΑΙ ἐγένετο μετὰ τὴν τελευτὴν Ἰησοῦ καὶ ἐπηρώτων οἱ υἱοὶ Ἰσραὴλ διὰ τοῦ Κυρίου λέγοντες Τίς ἀναβήσεται ἡμῖν πρὸς τοὺς Χαναναίους ἀφηγούμενος τοῦ πολεμῆσαι πρὸς αὐτούς;`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** And YHWH said, “Judah shall go-up; behold, I have given the land into his hand.”
 - **Literary (OLV):** And Yahweh answered, “Judah shall go up; behold, I have delivered the land into his hand.”
-- **Dynamic (ODV):** Yahweh replied, “Judah is to go up. Look, I have already handed the land over to them.”
+- **Dynamic (ODV):** Yahweh replied, “Judah is to go up. I have handed the land over to them.”
 - *Exegetical Note:* Fronted subject יְהוּדָה יַעֲלֶה (‘Judah shall go up’) grants tribal preeminence to Judah (echoing Jacob’s blessing in Gen 49:8–10 and anticipating David’s house, cf. Judg 20:18). Presentative particle הִנֵּה (‘behold’) introduces Qal qatal נָתַתִּי (‘I have given,’ H5414; Swete LXX [B] perfect δέδωκα), a performative or prophetic perfect declaring victory legally assured before battle begins (cf. Josh 1:3; 6:2; 8:1). Uses locked אֶרֶץ (H776, ‘land’). Contains H3068 #2 of 5 in ch. 1.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος Ἰούδας ἀναβήσεται, ἰδοὺ δέδωκα τὴν γῆν ἐν τῇ χειρὶ αὐτοῦ.`
 
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** And Judah said to Simeon his brother, “Go-up with me into my lot [allotted-portion], and let us fight against the Canaanite, and I also will go with you [sg.] into your [sg.] lot [allotted-portion].” And Simeon went with him.
 - **Literary (OLV):** Then Judah said to his brother Simeon, “Come up with me into my allotted portion, and let us fight against the Canaanites; then I too will go with you into your allotted portion.” So Simeon went with him.
-- **Dynamic (ODV):** Judah then proposed to his brother tribe Simeon, “Come up with me into my allotted territory so we can fight the Canaanites together, and I will go with you into your territory in return.” So Simeon joined him.
+- **Dynamic (ODV):** Judah said to his brother tribe Simeon, “Come with me into my allotted territory, and let us fight the Canaanites. Then I will go with you into yours.” So Simeon joined him.
 - *Exegetical Note:* Tribes are personified as eponymous brothers (Judah and Simeon, full sons of Leah, Gen 29:33–35), reflecting the geopolitical reality that Simeon’s inheritance lay enclaved inside Judah’s southern territory (Josh 19:1–9). Cohortative Niphal וְנִלָּחֲמָה (‘let us fight,’ H3898, overriding automated gloss ‘use as food; eat’; Swete LXX [B] παραταξώμεθα ‘let us draw up in battle array’) pairs with reciprocal weqatal וְהָלַכְתִּי גַם־אֲנִי (‘and I also will go’). Uses locked historical-glossary term גּוֹרָל (H1486, OAV ‘lot [allotted-portion],’ OLV ‘allotted portion,’ ODV ‘allotted territory’; Swete LXX [B] κλῆρος).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰούδας τῷ Συμεὼν ἀδελφῷ αὐτοῦ Ἀνάβηθι μετ᾽ ἐμοῦ ἐν τῷ κλήρῳ μου, καὶ παραταξώμεθα πρὸς τοὺς Χαναναίους, καὶ πορεύσομαι κἀγὼ μετὰ σοῦ ἐν τῷ κλήρῳ σου. καὶ ἐπορεύθη μετ᾽ αὐτοῦ Συμεών.`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** And Judah went-up, and YHWH gave the Canaanite and the Perizzite into their hand; and they struck them down in Bezek—ten thousand men.
 - **Literary (OLV):** So Judah marched up; Yahweh delivered the Canaanites and the Perizzites into their grasp, and at Bezek they struck down ten thousand men.
-- **Dynamic (ODV):** When Judah marched up, Yahweh handed the Canaanites and Perizzites over to them, and they struck down ten thousand warriors at Bezek.
+- **Dynamic (ODV):** When Judah marched up, Yahweh handed the Canaanites and Perizzites over to them, and they killed ten thousand men at Bezek.
 - *Exegetical Note:* Singular verb וַיַּעַל יְהוּדָה (‘Judah went up’) shifts smoothly to plural possessive בְּיָדָם (‘into their hand’) and plural verb וַיַּכּוּם (‘and they struck them down,’ Hiphil of נָכָה H5221), acknowledging the joint Judah-Simeon force. The stock paired gentilics הַכְּנַעֲנִי וְהַפְּרִזִּי (‘the Canaanite and the Perizzite,’ cf. Gen 13:7; 34:30) represent urbanized valley dwellers and unwalled rural populations respectively. Bezek (בֶּזֶק, H966, distinct from or related to 1 Sam 11:8 near Tirzah/Khirbet Ibziq) serves as the opening battleground. Swete LXX (B) renders בְּיָדָם plural (εἰς τὰς χεῖρας αὐτῶν) and places preposition εἰς before the ten thousand. Contains H3068 #3 of 5 in ch. 1.
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη Ἰούδας· καὶ παρέδωκεν Κύριος τὸν Χαναναῖον καὶ τὸν Φερεζαῖον εἰς τὰς χεῖρας αὐτῶν, καὶ ἔκοψαν αὐτοὺς ἐν Βέζεκ, εἰς δέκα χιλιάδας ἀνδρῶν,`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** And they found Adoni-bezek in Bezek, and they fought against him, and they struck down the Canaanite and the Perizzite.
 - **Literary (OLV):** At Bezek they met Adoni-bezek, engaged him in battle, and routed the Canaanites and the Perizzites.
-- **Dynamic (ODV):** There at Bezek they encountered Adoni-bezek, engaged him in battle, and routed the Canaanites and Perizzites.
+- **Dynamic (ODV):** There at Bezek they encountered Adoni-bezek, fought him, and defeated the Canaanites and Perizzites.
 - *Exegetical Note:* Adoni-bezek (אֲדֹנִי בֶזֶק, H137) is a royal title-name meaning ‘Lord of Bezek’ (closely parallel in structure to Adoni-zedek, king of Jerusalem in Josh 10:1–3, though distinct in person and locale). Verb וַיִּמְצְאוּ (‘and they found / encountered,’ Qal wayyiqtol of מָצָא H4672; Swete LXX [B] κατέλαβον ‘overtook/seized’) resumes the narrative in closer focus on the victory summarized in v. 4. Overrides automated gloss ‘use as food; eat’ on Niphal וַיִּלָּחֲמוּ (H3898).
 - *Septuagint (Swete LXX):* `καὶ κατέλαβον τὸν Ἀδωνιβέζεκ ἐν τῇ Βέζεκ, καὶ παρετάξαντο πρὸς αὐτόν· καὶ ἔκοψαν τὸν Χαναναῖον καὶ Φερεζαῖον.`
 
@@ -64,7 +64,7 @@
 
 - **Analytical (OAV):** And Adoni-bezek fled, and they pursued after him, and seized him, and cut-off the thumbs of his hands and [the big toes] of his feet.
 - **Literary (OLV):** Adoni-bezek fled, but they pursued him, captured him, and cut off his thumbs and his big toes.
-- **Dynamic (ODV):** Adoni-bezek tried to escape, but they chased him down, captured him, and severed his thumbs and big toes.
+- **Dynamic (ODV):** Adoni-bezek fled, but they chased him down, caught him, and cut off his thumbs and big toes.
 - *Exegetical Note:* Hebrew בְּהֹנוֹת יָדָיו וְרַגְלָיו uses the single noun בֹּהֶן (H931, ‘thumb’ when paired with hands, ‘big toe’ when paired with feet; Swete LXX [B] τὰ ἄκρα τῶν χειρῶν ... καὶ τῶν ποδῶν ‘the extremities of his hands and feet’). Intensive Piel וַיְקַצְּצוּ (קָצַץ H7112, ‘hacked/cut off’) depicts an ancient Near Eastern mutilation that permanently incapacitated a captive king from gripping a sword or running in combat while leaving him alive for humiliation—yet notably a pagan practice never commanded in Israel’s Torah, subtly foreshadowing the Canaanization of Israel that unfolds through Judges.
 - *Septuagint (Swete LXX):* `καὶ ἔφυγεν Ἀδωνιβέζεκ· καὶ κατέδραμον ὀπίσω αὐτοῦ καὶ κατελάβοσαν αὐτόν, καὶ ἀπέκοψαν τὰ ἄκρα τῶν χειρῶν αὐτοῦ καὶ τὰ ἄκρα τῶν ποδῶν αὐτοῦ.`
 
@@ -73,7 +73,7 @@
 
 - **Analytical (OAV):** And Adoni-bezek said, “Seventy kings, [with] the thumbs of their hands and [the big toes] of their feet cut-off, were gleaning [scraps] beneath my table; just-as I did, so God has repaid to me.” And they brought him [to] Jerusalem, and he died there.
 - **Literary (OLV):** And Adoni-bezek said, “Seventy kings with their thumbs and big toes cut off used to gather scraps under my table. Just as I have done, so God has repaid me.” Then they brought him to Jerusalem, and there he died.
-- **Dynamic (ODV):** Adoni-bezek remarked, “Seventy kings with their thumbs and big toes cut off used to scavenge scraps beneath my table. God has paid me back in kind for what I did.” They brought him to Jerusalem, and he died there.
+- **Dynamic (ODV):** Adoni-bezek said, “Seventy kings with their thumbs and big toes cut off used to scavenge scraps under my table. God has repaid me for what I did.” They took him to Jerusalem, and he died there.
 - *Exegetical Note:* Periphrastic construction הָיוּ מְלַקְּטִים (Qal qatal of הָיָה + Piel participle of לָקַט H3950, ‘were continually picking up / gleaning’; Swete LXX [B] ἦσαν συλλέγοντες) depicts habitual degradation beneath a conqueror’s dining table. Adoni-bezek’s confession articulates classic measure-for-measure retribution (lex talionis): כַּאֲשֶׁר עָשִׂיתִי כֵּן שִׁלַּם־לִי אֱלֹהִים (Piel of שָׁלַם H7999, ‘repay / requite’; Swete LXX [B] ἀνταπέδωκέν μοι ὁ θεός). Overrides automated OSHB glosses on כֵּן (H3651, ‘so / thus,’ not ‘forasmuch as’) and אֱלֹהִים (H430, sole occurrence in ch. 1, properly rendered ‘God’ rather than ‘rulers; judges’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἀδωνιβέζεκ Ἑβδομήκοντα βασιλεῖς τὰ ἄκρα τῶν χειρῶν αὐτῶν καὶ τὰ ἄκρα τῶν ποδῶν αὐτῶν ἀποκεκομμένοι ἦσαν συλλέγοντες τὰ ὑποκάτω τῆς τραπέζης μου· καθὼς οὖν ἐποίησα, οὕτως ἀνταπέδωκέν μοι ὁ θεός. καὶ ἄγουσιν αὐτὸν εἰς Ἰερουσαλήμ, καὶ ἀπέθανεν ἐκεῖ.`
 
@@ -84,7 +84,7 @@
 
 - **Analytical (OAV):** And [the] sons of Judah fought against Jerusalem, and captured it, and struck it by [the] mouth [edge] of [the] sword; and the city they sent-forth [set] with fire.
 - **Literary (OLV):** Then the sons of Judah fought against Jerusalem and captured it; they put it to the edge of the sword and set the city ablaze.
-- **Dynamic (ODV):** The men of Judah also attacked Jerusalem, captured it, put its inhabitants to the sword, and burned the city down.
+- **Dynamic (ODV):** The men of Judah attacked Jerusalem, captured it, struck its people with the sword, and set the city on fire.
 - *Exegetical Note:* Second WLC paragraph start of ch. 1. Hebrew idiom הִכָּה לְפִי־חָרֶב (‘struck to the mouth/edge of the sword,’ Swete LXX [B] ἐν στόματι ῥομφαίας) denotes lethal conquest, followed by Piel וְאֶת־הָעִיר שִׁלְּחוּ בָאֵשׁ (lit. ‘and the city they sent/cast into fire,’ cf. 20:48; 2 Kgs 8:12; Ps 74:7). Scholars note the tension with v. 21 (and Josh 15:63), where Benjaminites/Judeans did not dispossess the Jebusites in Jerusalem—suggesting either an initial raid/partial burning of the lower city without permanent occupation, or an early conquest later reversed until David seized the Jebusite stronghold (2 Sam 5:6–9). Overrides automated gloss ‘use as food; eat’ on וַיִּלָּחֲמוּ (H3898).
 - *Septuagint (Swete LXX):* `Καὶ ἐπολέμουν οἱ υἱοὶ Ἰούδα τὴν Ἰερουσαλήμ, καὶ κατελάβοντο αὐτὴν καὶ ἐπάταξαν αὐτὴν ἐν στόματι ῥομφαίας, καὶ τὴν πόλιν ἐνέπρησαν ἐν πυρί.`
 
@@ -93,7 +93,7 @@
 
 - **Analytical (OAV):** And afterward [the] sons of Judah went-down to fight against the Canaanite dwelling-in the hill-country and the Negeb and the lowland [Shephelah].
 - **Literary (OLV):** Afterward the sons of Judah marched down to fight against the Canaanites who inhabited the hill country, the Negeb, and the Shephelah.
-- **Dynamic (ODV):** After that, the fighters of Judah marched down to battle the Canaanites living across the hill country, the arid Negeb southland, and the western foothills.
+- **Dynamic (ODV):** Afterward, Judah marched down to fight the Canaanites living in the hill country, the Negeb, and the western foothills.
 - *Exegetical Note:* Maps Judah’s three classic geographical zones from north/east to south/west (cf. Deut 1:7; Josh 9:1; 10:40): הָהָר (‘the hill country,’ Judean central ridge), הַנֶּגֶב (‘the Negeb,’ arid southern steppe), and הַשְּׁפֵלָה (‘the Shephelah / lowland,’ rolling foothills between the Judean ridge and the coastal plain; Swete LXX [B] τὴν ὀρεινὴν καὶ τὸν νότον καὶ τὴν πεδινήν). Overrides automated gloss ‘use as food; eat’ on Niphal infinitive לְהִלָּחֵם (H3898).
 - *Septuagint (Swete LXX):* `καὶ μετὰ ταῦτα κατέβησαν οἱ υἱοὶ Ἰούδα τοῦ πολεμῆσαι πρὸς τὸν Χαναναῖον τὸν κατοικοῦντα τὴν ὀρεινὴν καὶ τὸν νότον καὶ τὴν πεδινήν.`
 
@@ -102,7 +102,7 @@
 
 - **Analytical (OAV):** And Judah went against the Canaanite who-dwelt in Hebron—now [the] name of Hebron formerly [was] Kiriath-arba—and they struck down Sheshai and Ahiman and Talmai.
 - **Literary (OLV):** And Judah marched against the Canaanites who lived in Hebron (the name of Hebron formerly was Kiriath-arba), and they struck down Sheshai, Ahiman, and Talmai.
-- **Dynamic (ODV):** Judah advanced against the Canaanites occupying Hebron—whose former name was Kiriath-arba—and defeated Sheshai, Ahiman, and Talmai.
+- **Dynamic (ODV):** Judah advanced against the Canaanites living in Hebron (formerly called Kiriath-arba) and defeated Sheshai, Ahiman, and Talmai.
 - *Exegetical Note:* Parallels Josh 15:13–14 (and cf. v. 20 below, crediting Caleb specifically). Parenthetical antiquarian gloss וְשֵׁם־חֶבְרוֹן לְפָנִים קִרְיַת אַרְבַּע (‘and the name of Hebron formerly was Kiriath-arba,’ lit. ‘City of Four’ or ‘City of Arba,’ Josh 14:15; 15:13) precedes the defeat of the three Anakite clans—Sheshai, Ahiman, and Talmai (Num 13:22). SWETE LXX (B) VARIANT: Codex Vaticanus adds a clause (‘and Hebron came out to meet them’), conflates Kiriath-arba with Kiriath-sepher of v. 11 into the hybrid Καριαρβοξέφερ, and explicitly adds the gloss γεννήματα τοῦ Ἐνάκ (‘offspring of Anak,’ harmonizing with Josh 15:14).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη Ἰούδας πρὸς τὸν Χαναναῖον τὸν κατοικοῦντα ἐν Χεβρών, καὶ ἐξῆλθεν Χεβρὼν ἐξ ἐναντίας· καὶ τὸ ὄνομα ἦν Χεβρὼν τὸ πρότερον Καριαρβοξέφερ· καὶ ἐπάταξαν τὸν Σεσσεὶ καὶ Ἀχιναὰν καὶ Θολμείν, γεννήματα τοῦ Ἐνάκ.`
 
@@ -111,7 +111,7 @@
 
 - **Analytical (OAV):** And he went from there against [the] inhabitants of Debir; now [the] name of Debir formerly [was] Kiriath-sepher.
 - **Literary (OLV):** From there he marched against the inhabitants of Debir (the name of Debir formerly was Kiriath-sepher).
-- **Dynamic (ODV):** From there they advanced against the inhabitants of Debir, which was formerly called Kiriath-sepher.
+- **Dynamic (ODV):** From there they marched against the people of Debir, formerly called Kiriath-sepher.
 - *Exegetical Note:* Closely parallels Josh 15:15. MT’s singular וַיֵּלֶךְ (‘and he went,’ referring to tribe Judah or Caleb; Swete LXX [B] pluralizes to καὶ ἀνέβησαν ‘and they went up’) leads to Debir (דְּבִיר, H1688, southwestern Judean hill town often linked with Khirbet Rabud), formerly called קִרְיַת־סֵפֶר (Kiriath-sepher, lit. ‘City of the Scroll/Book’ or ‘Scribe-town’; note automated OSHB gloss wrongly gives ‘Kirjath-sannah,’ a variant name in Josh 15:49). Swete LXX (B) renders both transliteration and Greek gloss: Καριασσῶφαρ, πόλις γραμμάτων (‘Kariassophar, City of Letters’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν ἐκεῖθεν πρὸς τοὺς κατοικοῦντας Δαβείρ· τὸ δὲ ὄνομα τῆς Δαβεὶρ ἦν ἔμπροσθεν Καριασσῶφαρ, πόλις γραμμάτων.`
 
@@ -120,7 +120,7 @@
 
 - **Analytical (OAV):** And Caleb said, “He-who strikes Kiriath-sepher and captures it—I will give to him Achsah my daughter for a wife.”
 - **Literary (OLV):** And Caleb declared, “Whoever attacks Kiriath-sepher and captures it, to him I will give my daughter Achsah as wife.”
-- **Dynamic (ODV):** Caleb announced, “Whoever attacks and captures Kiriath-sepher will have my daughter Achsah as his wife.”
+- **Dynamic (ODV):** Caleb announced, “Whoever attacks and captures Kiriath-sepher will get my daughter Achsah as his wife.”
 - *Exegetical Note:* Verbatim parallel to Josh 15:16. Relative casus pendens אֲשֶׁר־יַכֶּה ... וּלְכָדָהּ (‘whoever strikes ... and captures it,’ imperfect + weqatal) introduces the apodosis with resumptive weqatal וְנָתַתִּי לוֹ (‘then I will give to him’). Swete LXX (B) translates Kiriath-sepher as τὴν πόλιν τῶν γραμμάτων (‘the City of Letters’) and transcribes Achsah (עַכְסָה, H5915, ‘anklet’) as Ἀζά (shifting to Ἀσχά in v. 15). Overrides automated OSHB gloss ‘Kirjath-sannah’ on H7158.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Χαλέβ Ὃς ἐὰν πατάξῃ τὴν πόλιν τῶν γραμμάτων καὶ προκαταλάβηται αὐτήν, δώσω αὐτῷ τὴν Ἀζὰ θυγατέρα μου εἰς γυναῖκα.`
 
@@ -129,7 +129,7 @@
 
 - **Analytical (OAV):** And Othniel son of Kenaz, [the] brother of Caleb—the younger than he—captured it; and he gave to him Achsah his daughter for a wife.
 - **Literary (OLV):** Othniel son of Kenaz, Caleb’s younger brother, captured it; so he gave him his daughter Achsah as wife.
-- **Dynamic (ODV):** Othniel son of Kenaz, Caleb’s younger brother, captured the city, so Caleb gave him his daughter Achsah in marriage.
+- **Dynamic (ODV):** Othniel son of Kenaz, Caleb’s younger brother, captured it, so Caleb gave him his daughter Achsah in marriage.
 - *Exegetical Note:* Parallels Josh 15:17 while adding the distinguishing phrase הַקָּטֹן מִמֶּנּוּ (‘younger than he,’ repeated verbatim when Othniel rises as Israel’s first deliverer-judge in Judg 3:9). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Token #8 מִמֶּנּוּ (‘than he,’ comparative מִן + 3ms suffix) is erroneously tagged HR/Sp1cp (‘from us’) in OSHB, whereas the exact same phrase in 3:9 is properly tagged HR/Sp3ms! Grammatically אֲחִי כָלֵב can modify either Othniel (‘Othniel, Caleb’s younger brother,’ following MT accents and Hebrew word order) or Kenaz (‘Kenaz, Caleb’s younger brother,’ making Othniel Caleb’s nephew, as reflected in Swete LXX [B] genitive ἀδελφοῦ Χαλὲβ ὁ νεώτερος, though ὁ νεώτερος is nominative and attaches to Othniel). Both readings are well attested; primary tiers preserve MT’s straightforward apposition.
 - *Septuagint (Swete LXX):* `καὶ προκατελάβετο αὐτὴν Γοθονιὴλ υἱὸς Κενὲζ ἀδελφοῦ Χαλὲβ ὁ νεώτερος· καὶ ἔδωκεν αὐτῷ Χαλὲβ τὴν Ἀζὰ θυγατέρα αὐτοῦ εἰς γυναῖκα.`
 
@@ -137,8 +137,8 @@
 > **Hebrew (WLC):** וַיְהִי בְּבוֹאָהּ וַתְּסִיתֵהוּ לִשְׁאוֹל מֵאֵת־אָבִיהָ הַשָּׂדֶה וַתִּצְנַח מֵעַל הַחֲמוֹר וַיֹּאמֶר־לָהּ כָּלֵב מַה־לָּךְ
 
 - **Analytical (OAV):** And it came-to-pass upon her coming [in] that she urged him to ask from her father the field; and she alighted [slid-down] from upon the donkey, and Caleb said to her, “What [is] to you [fem. sg.]?”
-- **Literary (OLV):** And it came to pass when she arrived that she urged him to ask her father for a field. Then she dismounted from her donkey, and Caleb said to her, “What troubles you?”
-- **Dynamic (ODV):** When she arrived, she urged Othniel to ask her father for a parcel of land. As she slid down off her donkey, Caleb asked her, “What is it you need?”
+- **Literary (OLV):** When she arrived, she urged him to ask her father for a field. Then she dismounted from her donkey, and Caleb said to her, “What troubles you?”
+- **Dynamic (ODV):** When she arrived, she urged Othniel to ask her father for a field. As she got down off her donkey, Caleb asked her, “What’s wrong?”
 - *Exegetical Note:* Parallels Josh 15:18 closely. Token #15 לָּךְ (‘to you,’ Sp2fs) is a GENUINE 2fs suffix addressed by Caleb to his daughter Achsah (contrasting sharply with the pausal 2ms Sp2fs mis-tags later in Judges, beginning at 4:9). Rare verb וַתִּצְנַח (צָנַח H6795, occurring only at Josh 15:18; Judg 1:14; and Judg 4:21 of Jael’s tent peg sinking into the ground) denotes sliding/alighting sharply from her mount as a respectful gesture to petition her father (Swete LXX [B] guesses ἐγόγγυζεν καὶ ἔκραξεν ‘she murmured and cried out,’ also reversing the subject of וַתְּסִיתֵהוּ to ‘Othniel urged her’ and anticipating Achsah’s v. 15 plea ‘Into a land of the south you have given me away’ already in v. 14). Overrides automated gloss ‘forasmuch as’ on מֵעַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῇ εἰσόδῳ αὐτῆς καὶ ἐπέσεισεν αὐτὴν Γοθονιὴλ τοῦ αἰτῆσαι παρὰ τοῦ πατρὸς αὐτῆς ἀγρόν· καὶ ἐγόγγυζεν καὶ ἔκραξεν ἀπὸ τοῦ ὑποζυγίου Εῖς γῆν νότου ἐκδέδοσαί με. καὶ εἶπεν αὐτῇ Χαλέβ Τί ἐστίν σοι;`
 
@@ -147,7 +147,7 @@
 
 - **Analytical (OAV):** And she said to him, “Give to me a blessing [parting-gift], for [the] land of the Negeb you [sg.] have given me; so give to me basins [springs] of water.” And Caleb gave to her the upper basins [springs] and the lower basins [springs].
 - **Literary (OLV):** She answered him, “Give me a parting blessing: since you have settled me in the land of the Negeb, give me springs of water as well.” So Caleb gave her the upper springs and the lower springs.
-- **Dynamic (ODV):** She replied, “Grant me a special gift: since you have placed me in the dry Negeb southland, give me springs of water too.” So Caleb granted her both the upper springs and the lower springs.
+- **Dynamic (ODV):** She replied, “Give me a blessing. Since you’ve settled me in the dry Negeb, give me springs of water too.” So Caleb gave her both the upper and lower springs.
 - *Exegetical Note:* Parallels Josh 15:19. Emphatic imperative הָבָה־לִּי בְרָכָה (‘Give me a blessing,’ where בְּרָכָה H1293 carries the concrete sense of a generous parting gift/dowry, cf. Gen 33:11; 1 Sam 25:27) appeals to the practical necessity of water in the parched Negeb (אֶרֶץ הַנֶּגֶב). Double accusative נְתַתָּנִי (‘you have given/set me [in]’) is followed by plural construct גֻּלֹּת מָיִם (‘basins/springs of water,’ H1543; note feminine singular adjectives עִלִּית / תַּחְתִּית in MT vs plural forms in Josh 15:19). Swete LXX (B) translates גֻּלֹּת oddly as λύτρωσιν (‘redemption/ransom,’ apparently reading גְּאֻלַּת from גָּאַל) and adds κατὰ τὴν καρδίαν αὐτῆς (‘according to her heart’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ Ἀσχά Δὸς δή μοι εὐλογίαν, ὅτι εἰς γῆν νότου ἐκδέδοσαί με, καὶ δώσεις μοι λύτρωσιν ὕδατος. καὶ ἔδωκεν αὐτῇ Χαλὲβ κατὰ τὴν καρδίαν αὐτῆς λύτρωσιν μετεώρων καὶ λύτρωσιν ταπεινῶν.`
 
@@ -156,7 +156,7 @@
 
 - **Analytical (OAV):** And [the] sons of [the] Kenite, [the] father-in-law of Moses, went-up from [the] City of Palms with [the] sons of Judah [to the] wilderness of Judah, which [is] in [the] Negeb of Arad; and he went and dwelt with the people.
 - **Literary (OLV):** Now the descendants of the Kenite, Moses’s father-in-law, went up from the City of Palms with the sons of Judah into the Judean wilderness stretching across the Negeb of Arad; and they went and settled among the people.
-- **Dynamic (ODV):** Meanwhile, the descendants of Moses’s Kenite father-in-law marched up from Jericho, the City of Palms, alongside the people of Judah into the Judean wilderness in the Negeb near Arad, and settled there among the people.
+- **Dynamic (ODV):** The descendants of Moses’s Kenite father-in-law went up from the City of Palms with Judah into the wilderness near Arad in the Negeb. There they settled among the people.
 - *Exegetical Note:* Third WLC paragraph start of ch. 1. Links back to Moses’s alliance with the Midianite-Kenite clan (Exod 18; Num 10:29–32) and sets up the later appearance of Heber the Kenite and Jael in 4:11, 17. City of Palms (עִיר הַתְּמָרִים) is the traditional epithet of Jericho (Deut 34:3; Judg 3:13). Hebrew חֹתֵן (H2859) denotes a wife’s male relative by marriage—‘father-in-law’ (Jethro/Reuel) or ‘brother-in-law’ (Hobab in 4:11; Num 10:29); Swete LXX (B) supplies the proper name Ἰοθόρ (‘Jethro’) and renders בְּנֶגֶב עֲרָד as ἐπὶ καταβάσεως Ἀράδ (‘at the descent of Arad’). MT shifts to collective singular verbs וַיֵּלֶךְ וַיֵּשֶׁב (‘and he went and dwelt,’ smoothed to plural κατῴκησαν in Swete LXX [B]). Note some scholars conjecture הָעֲמָלֵקִי (‘the Amalekite,’ cf. 1 Sam 15:6) behind MT הָעָם (‘the people’), which is rendered faithfully per MT and Swete B (τοῦ λαοῦ). Overrides automated OSHB glosses on מִדְבַּר (H4057, ‘wilderness,’ not ‘mouth’) and הָעָם (H5971, ‘the people,’ not ‘kinsman’).
 - *Septuagint (Swete LXX):* `Καὶ οἱ υἱοὶ Ἰοθὸρ τοῦ Κειναίου τοῦ γαμβροῦ Μωυσέως ἀνέβησαν ἐκ πόλεως τῶν φοινίκων μετὰ τῶν υἱῶν Ἰούδα εἰς τὴν ἔρημον τὴν οὖσαν ἐν τῷ νότῳ Ἰούδα, ἥ ἐστιν ἐπὶ καταβάσεως Ἀράδ. κατῴκησαν μετὰ τοῦ λαοῦ.`
 
@@ -165,7 +165,7 @@
 
 - **Analytical (OAV):** And Judah went with Simeon his brother, and they struck down the Canaanite dwelling-in Zephath, and devoted it to-destruction; and he called the name of the city Hormah.
 - **Literary (OLV):** Then Judah went with his brother Simeon, and they struck down the Canaanites who inhabited Zephath and devoted the city to destruction; therefore the city was named Hormah.
-- **Dynamic (ODV):** Then Judah marched with his brother tribe Simeon, defeated the Canaanites living in Zephath, and completely destroyed the town, renaming it Hormah.
+- **Dynamic (ODV):** Judah went with his brother tribe Simeon, defeated the Canaanites living in Zephath, and completely destroyed the town. They named it Hormah.
 - *Exegetical Note:* Fulfils Judah’s reciprocal pledge from v. 3 inside Simeon’s southern allotment (cf. Josh 19:4; Num 21:1–3). Uses locked historical-glossary Hiphil וַיַּחֲרִימוּ (חָרַם H2763, OAV ‘devoted to-destruction,’ OLV ‘devoted to destruction,’ ODV ‘completely destroyed’), generating the explicit etiological wordplay with city name חָרְמָה (Hormah, H2767, ‘Destruction / Devoted Place’; overriding erroneous automated OSHB gloss ‘asylum’; Swete LXX [B] translates directly as Ἀνάθεμα). Impersonal singular וַיִּקְרָא (‘and one called / he called’) is idiomatic for passive naming in OLV.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη Ἰούδας μετὰ Συμεὼν τοῦ ἀδελφοῦ αὐτοῦ καὶ ἔκοψεν τὸν Χαναναῖον τὸν κατοικοῦντα Σεφέκ, καὶ ἐξωλέθρευσαν αὐτούς· καὶ ἐκάλεσεν τὸ ὄνομα τῆς πόλεως Ἀνάθεμα.`
 
@@ -174,7 +174,7 @@
 
 - **Analytical (OAV):** And Judah captured Gaza and its territory, and Ashkelon and its territory, and Ekron and its territory.
 - **Literary (OLV):** Judah also captured Gaza with its territory, Ashkelon with its territory, and Ekron with its territory.
-- **Dynamic (ODV):** Judah also captured Gaza, Ashkelon, and Ekron, together with the territories surrounding each of them.
+- **Dynamic (ODV):** Judah also captured Gaza, Ashkelon, and Ekron, each along with its surrounding territory.
 - *Exegetical Note:* MAJOR SWETE LXX (B) TEXT-CRITICAL DIVERGENCE: MT states positively וַיִּלְכֹּד יְהוּדָה (‘and Judah captured’ three of the five Philistine pentapolis cities—Gaza, Ashkelon, Ekron, with their surrounding territories, גְּבוּלָהּ, H1366), whereas Swete LXX (B) negates the entire verse (καὶ οὐκ ἐκληρονόμησεν Ἰούδας ‘and Judah did NOT inherit/dispossess’) and adds a fourth city, Ashdod (Ἄζωτον), with its outskirts—harmonizing v. 18 with v. 19 (iron chariots in the plain) and 3:3 (five Philistine lords still remaining). Primary tiers translate MT faithfully while recording the striking opposite witness of Swete LXX (B).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐκληρονόμησεν Ἰούδας τὴν Γάζαν οὐδὲ τὰ ὅρια αὐτῆς, οὐδὲ τὴν Ἀσκάλωνα οὐδὲ τὰ ὅρια αὐτῆς, οὐδὲ τὴν Ἀκκαρὼν οὐδὲ τὰ ὅρια αὐτῆς, οὐδὲ τὴν Ἄζωτον οὐδὲ τὰ περισπόρια αὐτῆς.`
 
@@ -183,7 +183,7 @@
 
 - **Analytical (OAV):** And YHWH was with Judah, and he took-possession-of the hill-country; but [he was] not [able] to dispossess [the] inhabitants of the valley, because chariots of iron [belonged] to them.
 - **Literary (OLV):** And Yahweh was with Judah, so he took the hill country as his possession; yet he could not expel those who lived on the plain, for they possessed chariots of iron.
-- **Dynamic (ODV):** Yahweh was with Judah, so they took possession of the hill country, but they could not drive out the people living on the coastal plain because those inhabitants had iron-fitted chariots.
+- **Dynamic (ODV):** Yahweh was with Judah, and they took the hill country. Yet they could not drive out the people of the plain, because those people had iron-fitted chariots.
 - *Exegetical Note:* First ominous crack in Israel’s conquest momentum! MT opens with rare Leningrad pointing אֶתּ־יְהוּדָה (preposition אֵת H854 ‘with’ carrying dagesh forte) and pairs Qal/Hiphil וַיֹּרֶשׁ (‘took possession of / dispossessed,’ יָרַשׁ H3423) with the concise negative-modal idiom כִּי לֹא לְהוֹרִישׁ (adversative כִּי + לֹא + infinitive construct = ‘yet [it was] not [possible] to drive out,’ cf. Amos 6:10; Swete LXX [B] explicitly supplies the modal verb: ὅτι οὐκ ἠδυνάσθησαν ἐξολεθρεῦσαι ‘because they were not able to destroy’). Iron-rimmed or iron-fitted war chariots (רֶכֶב בַּרְזֶל, cf. Josh 17:16, 18; Judg 4:3, 13) dominated flat lowland terrain (הָעֵמֶק) while proving ineffective in Judah’s rugged hills. NOTABLE SWETE LXX (B) VARIANT: Codex Vaticanus misreads collective Hebrew רֶכֶב (‘chariotry’) as a proper name and renders the final clause ὅτι Ῥηχὰβ διεστείλατο αὐτοῖς (‘because Rechab gave them orders / forbade them’). Contains H3068 #4 of 5 in ch. 1.
 - *Septuagint (Swete LXX):* `καὶ ἦν Κύριος μετὰ Ἰούδα· καὶ ἐκληρονόμησεν τὸ ὄρος, ὅτι οὐκ ἠδυνάσθησαν ἐξολεθρεῦσαι τοὺς κατοικοῦντας τὴν κοιλάδα, ὅτι Ῥηχὰβ διεστείλατο αὐτοῖς.`
 
@@ -192,7 +192,7 @@
 
 - **Analytical (OAV):** And they gave to Caleb Hebron, just-as Moses had spoken; and he dispossessed from there the three sons of Anak.
 - **Literary (OLV):** And they gave Hebron to Caleb, just as Moses had promised, and he drove out from there the three sons of Anak.
-- **Dynamic (ODV):** As Moses had promised, they gave Hebron to Caleb, and he drove the three Anakite clans out of the city.
+- **Dynamic (ODV):** Just as Moses had promised, they gave Hebron to Caleb, and he drove out the three Anakite sons.
 - *Exegetical Note:* Recalls Moses’s solemn pledge to Caleb for his faithfulness as a scout (Num 14:24; Deut 1:36; Josh 14:9–14) and specifically assigns the expulsion of the three Anakite clans (named in v. 10: Sheshai, Ahiman, Talmai) to Caleb. Note Swete LXX (B) expands אֶת־שְׁלֹשָׁה בְּנֵי הָעֲנָק to τὰς τρεῖς πόλεις τῶν υἱῶν Ἐνάκ (‘the three cities of the sons of Anak’).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκαν τῷ Χαλὲβ τὴν Χεβρών, καθὼς ἐλάλησεν Μωσῆς· καὶ ἐκληρονόμησεν ἐκεῖθεν τὰς τρεῖς πόλεις τῶν υἱῶν Ἐνάκ.`
 
@@ -201,7 +201,7 @@
 
 - **Analytical (OAV):** But the Jebusite dwelling-in Jerusalem [the] sons of Benjamin did not dispossess; so the Jebusite has dwelt with [the] sons of Benjamin in Jerusalem until this day.
 - **Literary (OLV):** Yet the sons of Benjamin did not drive out the Jebusites who inhabited Jerusalem; so the Jebusites have lived alongside the sons of Benjamin in Jerusalem to this day.
-- **Dynamic (ODV):** The Benjaminites, however, failed to drive out the Jebusites living in Jerusalem, so the Jebusites have continued living there alongside the Benjaminites to this day.
+- **Dynamic (ODV):** The Benjaminites failed to drive out the Jebusites living in Jerusalem, so the Jebusites still live there with them today.
 - *Exegetical Note:* Marks the first explicit tribal failure in the ‘did not dispossess’ (לֹא הוֹרִישׁ) refrain that governs the second half of ch. 1 (vv. 21, 27–33). Fronted direct object וְאֶת־הַיְבוּסִי throws stark emphasis onto the unconquered Jebusite enclave sitting on the border between Judah and Benjamin (Josh 15:8; 18:16, 28; contrast Josh 15:63, which attributes the failure to Judah and notes ‘could not drive out,’ whereas Judg 1:21 names Benjamin and states simply ‘did not drive out’). Formula עַד הַיּוֹם הַזֶּה (‘until this day’) reflects a pre-Davidic perspective prior to 2 Sam 5:6–9. Swete LXX (B) renders הוֹרִישׁוּ as ἐκληρονόμησαν (‘inherited’).
 - *Septuagint (Swete LXX):* `καὶ τὸν Ἰεβουσαῖον τὸν κατοικοῦντα ἐν Ἰερουσαλὴμ οὐκ ἐκληρονόμησαν οἱ υἱοὶ Βενιαμείν· καὶ κατῴκησεν ὁ Ἰεβουσαῖος μετὰ τῶν υἱῶν Βενιαμεὶν ἐν Ἰερουσαλὴμ ἕως τῆς ἡμέρας ταύτης.`
 
@@ -212,7 +212,7 @@
 
 - **Analytical (OAV):** And [the] house of Joseph—they also—went-up [to] Bethel, and YHWH [was] with them.
 - **Literary (OLV):** Then the house of Joseph also marched up against Bethel, and Yahweh was with them.
-- **Dynamic (ODV):** Meanwhile, the tribes of Joseph also marched up to attack Bethel, and Yahweh was with them.
+- **Dynamic (ODV):** The tribes of Joseph also marched up against Bethel, and Yahweh was with them.
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 1, pivoting from southern Judah/Benjamin to the central Joseph tribes (Ephraim and Manasseh). Emphatic גַּם־הֵם (‘they also’) invites comparison with Judah’s campaign, and the nominal clause וַיהוָה עִמָּם (‘and Yahweh was with them’) echoes v. 19 (‘Yahweh was with Judah’)—making the subsequent slide into compromise in vv. 27–35 all the more striking. Swete LXX (B) renders בֵית־יוֹסֵף as οἱ υἱοὶ Ἰωσήφ (‘the sons of Joseph’). Overrides automated OSHB gloss ‘between’ on בֵית (H1004, ‘house’). Contains H3068 #5 of 5 in ch. 1.
 - *Septuagint (Swete LXX):* `Καὶ ἀνέβησαν οἱ υἱοὶ Ἰωσὴφ καί γε αὐτοὶ εἰς Βαιθήλ, καὶ Κύριος ἦν μετ᾽ αὐτῶν.`
 
@@ -221,7 +221,7 @@
 
 - **Analytical (OAV):** And [the] house of Joseph sent-spies-to [scouted] Bethel; now [the] name of the city formerly [was] Luz.
 - **Literary (OLV):** The house of Joseph sent scouts to reconnoiter Bethel (now the name of the city formerly was Luz).
-- **Dynamic (ODV):** They sent spies to scout out Bethel, a town formerly known as Luz.
+- **Dynamic (ODV):** They sent scouts to inspect Bethel, a town formerly called Luz.
 - *Exegetical Note:* Hiphil wayyiqtol וַיָּתִירוּ (תּוּר H8446, ‘spy out / reconnoiter,’ causative ‘sent scouts to explore’; Swete LXX [B] doubles the verb: παρενέβαλον καὶ κατεσκέψαντο ‘encamped and spied out’). The antiquarian parenthetical recalls Jacob’s renaming of Luz to Bethel (‘House of God,’ Gen 28:19; 35:6; Josh 18:13). Overrides automated gloss ‘between’ on בֵית (H1004).
 - *Septuagint (Swete LXX):* `καὶ παρενέβαλον καὶ κατεσκέψαντο Βαιθήλ· τὸ δὲ ὄνομα τῆς πόλεως αὐτῶν ἦν ἔμπροσθεν Λοῦζα.`
 
@@ -230,7 +230,7 @@
 
 - **Analytical (OAV):** And the watchers [scouts] saw a man going-out from the city, and they said to him, “Show us, pray, the entrance of the city, and we will do with you [sg.] steadfast-love [kindness].”
 - **Literary (OLV):** The scouts caught sight of a man leaving the city and said to him, “Please show us the way into the city, and we will treat you with kindness.”
-- **Dynamic (ODV):** The scouts spotted a man leaving the city and said to him, “Show us how to get into the city, and we will show you kindness.”
+- **Dynamic (ODV):** The scouts spotted a man leaving the city and said, “Show us how to get in, and we’ll treat you kindly.”
 - *Exegetical Note:* Participle הַשֹּׁמְרִים (locked שָׁמַר H8104, ‘those keeping watch / lookouts / scouts’) deliberately evokes the Rahab reconnaissance of Jericho (Josh 2:12–14)—yet with a subtle moral descent: Rahab confessed faith in Yahweh and joined Israel, whereas this unnamed informer takes his mercy and simply rebuilds a new Canaanite Luz in Hittite country (v. 26)! Uses locked חֶסֶד (H2617, ‘steadfast love / covenant loyalty / kindness’; overriding erroneous automated OSHB homograph gloss ‘shame; reproach’ from חֶסֶד II; Swete LXX [B] ἔλεος, which also adds καὶ ἔλαβον αὐτόν ‘and they seized him’).
 - *Septuagint (Swete LXX):* `καὶ εἶδον οἱ φυλάσσοντες, καὶ ἰδοὺ ἀνὴρ ἐξεπορεύετο ἐκ τῆς πόλεως· καὶ ἔλαβον αὐτόν, καὶ εἶπον αὐτῷ Δεῖξον ἡμῖν τῆς πόλεως τὴν εἴσοδον, καὶ ποιήσομεν μετὰ σοῦ ἔλεος.`
 
@@ -239,7 +239,7 @@
 
 - **Analytical (OAV):** And he showed them the entrance of the city, and they struck the city by [the] mouth [edge] of [the] sword; but the man and all his clan they let-go.
 - **Literary (OLV):** So he showed them the entrance to the city, and they put the city to the edge of the sword, but they let the man and his whole clan go free.
-- **Dynamic (ODV):** He showed them the way into the city, and they put its people to the sword, sparing only that man and his entire extended family.
+- **Dynamic (ODV):** He showed them the way in. They struck the city with the sword, sparing only that man and his whole clan.
 - *Exegetical Note:* Piel qatal שִׁלֵּחוּ (שָׁלַח H7971, ‘sent away / released safely’) contrasts sharply with Piel שִׁלְּחוּ בָאֵשׁ (‘set ablaze’) in v. 8. Uses מִשְׁפַּחְתּוֹ (‘his clan / extended family,’ H4940; Swete LXX [B] τὴν συγγενίαν αὐτοῦ). Notice that unlike Rahab’s household who dwelt ‘in the midst of Israel’ (Josh 6:25), this man departs completely out of Israel.
 - *Septuagint (Swete LXX):* `καὶ ἔδειξεν αὐτοῖς τὴν εἴσοδον τῆς πόλεως· καὶ ἐπάταξαν τὴν πόλιν ἐν στόματι ῥομφαίας, τὸν δὲ ἄνδρα καὶ τὴν συγγενίαν αὐτοῦ ἐξαπέστειλαν.`
 
@@ -248,7 +248,7 @@
 
 - **Analytical (OAV):** And the man went [to the] land of the Hittites, and built a city, and called its name Luz; that [is] its name until this day.
 - **Literary (OLV):** Then the man went into the land of the Hittites, built a city, and named it Luz—and that remains its name to this day.
-- **Dynamic (ODV):** The man traveled to the land of the Hittites, founded a new town, and named it Luz, which is still its name today.
+- **Dynamic (ODV):** The man traveled to the land of the Hittites, built a city, and named it Luz. That is still its name today.
 - *Exegetical Note:* Accusative of direction אֶרֶץ הַחִתִּים (‘to the land of the Hittites,’ i.e., northern Syria / Neo-Hittite territories, cf. Josh 1:4; 1 Kgs 10:29; Swete LXX [B] εἰς γῆν Χεττείν). Uses locked אֶרֶץ (H776) and בָּנָה (H1129, ‘build’). The preservation of the old Canaanite name Luz (‘Almond-tree’) underscores that Israel’s shortcut covenant merely transplanted Canaanite life elsewhere.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη ὁ ἀνὴρ εἰς γῆν Χεττείν, καὶ ᾠκοδόμησεν ἐκεῖ πόλιν καὶ ἐκάλεσεν τὸ ὄνομα αὐτῆς Λοῦζα. τοῦτο τὸ ὄνομα αὐτῆς ἕως τῆς ἡμέρας ταύτης.`
 
@@ -258,7 +258,7 @@
 - *Ketiv/Qere:* Ketiv `ישב` / Qere `יֹשְׁבֵי`
 - **Analytical (OAV):** And Manasseh did not dispossess Beth-shean and its daughters [dependent-towns], nor Taanach and its daughters [dependent-towns], nor [the] inhabitants of Dor and its daughters [dependent-towns], nor [the] inhabitants of Ibleam and its daughters [dependent-towns], nor [the] inhabitants of Megiddo and its daughters [dependent-towns]; and the Canaanite was-determined to dwell in this land.
 - **Literary (OLV):** Manasseh did not drive out Beth-shean and its surrounding towns, nor Taanach and its towns, nor the inhabitants of Dor and its towns, nor the inhabitants of Ibleam and its towns, nor the inhabitants of Megiddo and its towns; for the Canaanites were determined to remain in that land.
-- **Dynamic (ODV):** Manasseh failed to drive out the Canaanites from Beth-shean, Taanach, Dor, Ibleam, and Megiddo, along with all their surrounding villages, because the Canaanites were resolved to hold on to that region.
+- **Dynamic (ODV):** Manasseh failed to drive out the people of Beth-shean, Taanach, Dor, Ibleam, and Megiddo, or all their surrounding towns, because the Canaanites were determined to stay in that region.
 - *Exegetical Note:* Fifth WLC paragraph start of ch. 1, beginning the northern catalog of incomplete conquests (paralleling Josh 17:11–12). MASORETIC KETIV/QERE (1 of 1 in ch. 1): Token #14 before Dor reads Ketiv ישב (singular/collective yōšēb, ‘inhabitant of’) vs Qere יֹשְׁבֵי (plural construct yōšĕbê, ‘inhabitants of,’ matching יוֹשְׁבֵי before Ibleam and Megiddo). Primary tiers strictly follow Qere (‘inhabitants of Dor’); Swete LXX (B) reflects the exact same seam with a mixed singular-article/plural-participle τὸν κατοικοῦντας Δώρ! SWETE LXX (B) EXPANSIONS: Codex Vaticanus inserts the Hellenistic identification gloss ἥ ἐστιν Σκυθῶν πόλις (‘which is Scythopolis’) after Beth-shean, repeatedly doubles בְּנוֹתֶיהָ (lit. ‘her daughters,’ i.e. satellite villages) with τὰ περίοικα αὐτῆς (‘its surrounding settlements’), adds an extra site Βαλάκ, and renders Hiphil וַיּוֹאֶל (יָאַל H2974, ‘resolved / persisted / was determined’) as ἤρξατο (‘began’). These five fortress-cities commanded the strategic Jezreel Valley and coastal highway.
 - *Septuagint (Swete LXX):* `Καὶ οὐκ ἐξῆρεν Μανασσὴ τὴν Βαιθσάν, ἥ ἐστιν Σκυθῶν πόλις, οὐδὲ τὰς θυγατέρας αὐτῆς οὐδὲ τὰ περίοικα αὐτῆς, οὐδὲ τὴν Θανὰκ οὐδὲ τὰς θυγατέρας αὐτῆς, οὐδὲ τὸν κατοικοῦντας Δὼρ οὐδὲ τὰς θυγατέρας αὐτῆς, οὐδὲ τὸν κατοικοῦντα Βαλὰκ οὐδὲ τὰ περίοικα αὐτῆς οὐδὲ τὰς θυγατέρας αὐτῆς, οὐδὲ τοὺς κατοικοῦντας Μαγεδὼ οὐδὲ τὰ περίοικα αὐτῆς οὐδὲ τὰς θυγατέρας αὐτῆς, οὐδὲ τοὺς κατοικοῦντας Ἰεβλαὰμ οὐδὲ τὰ περίοικα αὐτῆς οὐδὲ τὰς θυγατἐρας αὐτῆς· καὶ ἤρξατο ὁ Χαναναῖος κατοικεῖν ἐν τῇ γῇ ταύτῃ.`
 
@@ -267,7 +267,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when Israel grew-strong, that he put the Canaanite to forced-labor; but dispossessing he did not dispossess him.
 - **Literary (OLV):** And when Israel grew strong, they subjected the Canaanites to forced labor, yet they never utterly drove them out.
-- **Dynamic (ODV):** Even after Israel grew strong enough, they put the Canaanites to forced labor rather than completely driving them out.
+- **Dynamic (ODV):** Even when Israel grew strong enough, they put the Canaanites to forced labor instead of driving them out.
 - *Exegetical Note:* Parallels Josh 17:13 closely. Hebrew מַס (H4522, ‘corvée / forced labor gang’; Swete LXX [B] εἰς φόρον ‘to tribute’) shows Israel trading obedience to Yahweh’s command (Deut 7:1–2; 20:16–18) for economic exploitation of surviving Canaanite enclaves. Emphatic Hiphil infinitive absolute + finite verb וְהוֹרֵישׁ לֹא הוֹרִישׁוֹ (‘dispossessing he did not dispossess him,’ note rare plene spelling הוֹרֵישׁ with tsere-yod in WLC; Swete LXX [B] ἐξαίρων οὐκ ἐξῆρεν αὐτόν) underscores total failure to finish the mandate.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὅτε ἐνίσχυσεν Ἰσραήλ, καὶ ἐποίησεν τὸν Χαναναῖον εἰς φόρον, καὶ ἐξαίρων οὐκ ἐξῆρεν αὐτόν.`
 
@@ -276,7 +276,7 @@
 
 - **Analytical (OAV):** And Ephraim did not dispossess the Canaanite who-dwelt in Gezer; so the Canaanite dwelt in his midst in Gezer.
 - **Literary (OLV):** Neither did Ephraim expel the Canaanites dwelling in Gezer; so the Canaanites remained among them in Gezer.
-- **Dynamic (ODV):** Ephraim likewise failed to drive out the Canaanites living in Gezer, so the Canaanites stayed right among them there.
+- **Dynamic (ODV):** Ephraim also failed to drive out the Canaanites living in Gezer, so the Canaanites stayed among them.
 - *Exegetical Note:* Sixth WLC paragraph start of ch. 1 (paralleling Josh 16:10). Gezer (גֶּזֶר, H1507, overriding automated gloss ‘portion’) guarded the key ascent from the coastal plain into the central hill country and remained outside Israelite hands until Pharaoh captured it and gave it as a dowry to Solomon (1 Kgs 9:16). Note Swete LXX (B) appends καὶ ἐγένετο εἰς φόρον (‘and they became subject to tribute,’ harmonizing directly with Josh 16:10).
 - *Septuagint (Swete LXX):* `Καὶ Ἐφράιμ οὐκ ἐξῆρεν τὸν Χαναναῖον τὸν κατοικοῦντα ἐν Γάζερ· καὶ κατῴκησεν ὁ Χαναναῖος ἐν μέσῳ αὐτοῦ ἐν Γάζερ, καὶ ἐγένετο εἰς φόρον.`
 
@@ -285,7 +285,7 @@
 
 - **Analytical (OAV):** Zebulun did not dispossess [the] inhabitants of Kitron nor [the] inhabitants of Nahalol; so the Canaanite dwelt in his midst, and they became [subject] to forced-labor.
 - **Literary (OLV):** Nor did Zebulun expel those who dwelt in Kitron or in Nahalol; so the Canaanites stayed among them, though subjected to forced labor.
-- **Dynamic (ODV):** Zebulun failed to drive out the residents of Kitron and Nahalol, so the Canaanites remained among them, though forced into labor.
+- **Dynamic (ODV):** Zebulun failed to drive out the people of Kitron and Nahalol. The Canaanites stayed among them, though under forced labor.
 - *Exegetical Note:* Seventh WLC paragraph start of ch. 1. Kitron (קִטְרוֹן, H7003; Swete LXX [B] Κεδρών, possibly Kattath in Josh 19:15) and Nahalol (נַהֲלֹל, H5096; Swete LXX [B] Δωμανά, cf. Nahalal in Josh 19:15; 21:35) lay on the northern rim of the Jezreel Valley. Plural verb וַיִּהְיוּ לָמַס (‘and they became forced labor’) follows collective singular הַכְּנַעֲנִי.
 - *Septuagint (Swete LXX):* `Καὶ Ζαβουλὼν οὐκ ἐξῆρεν τοὺς κατοικοῦντας Κεδρὼν οὐδὲ τοὺς κατοικοῦντας Δωμανά· καὶ κατῴκησεν ὁ Χαναναῖος ἐν μέσῳ αὐτῶν, καὶ ἐγένετο αὐτῷ εἰς φόρον.`
 
@@ -294,7 +294,7 @@
 
 - **Analytical (OAV):** Asher did not dispossess [the] inhabitants of Acco, nor [the] inhabitants of Sidon, nor Ahlab, nor Achzib, nor Helbah, nor Aphik, nor Rehob.
 - **Literary (OLV):** Asher did not drive out the inhabitants of Acco or the inhabitants of Sidon, nor of Ahlab, Achzib, Helbah, Aphik, or Rehob.
-- **Dynamic (ODV):** Asher failed to drive out the inhabitants of Acco or Sidon, nor the people of Ahlab, Achzib, Helbah, Aphik, and Rehob.
+- **Dynamic (ODV):** Asher failed to drive out the people of Acco or Sidon, nor those of Ahlab, Achzib, Helbah, Aphik, and Rehob.
 - *Exegetical Note:* Eighth WLC paragraph start of ch. 1, cataloging seven Phoenician-Canaanite coastal and northern valley cities along Asher’s territory (cf. Josh 19:24–30). Acco (עַכּוֹ, H5910, modern Acre) and Sidon (צִידוֹן, H6721) were major Mediterranean harbors. SWETE LXX (B) VARIANT: Codex Vaticanus inserts καὶ ἐγένετο αὐτῷ εἰς φόρον (‘and it became tributary to him’) after Acco, inserts an extra town Dor (Δώρ), and garbles several Hebrew place-names (e.g., Δαλάφ, Ἀσχαζεί, Χεβδά, Ναεί, Ἐρεώ).
 - *Septuagint (Swete LXX):* `Καὶ Ἀσὴρ οὐκ ἐξῆρεν τοὺς κατοικοῦντας Ἀκχώ, καὶ ἐγένετο αὐτῷ εἰς φόρον, καὶ τοὺς κατοικοῦντας Δὼρ καὶ τοὺς κατοικοῦντας Σιδῶνα καὶ τοὺς κατοικοῦντας Δαλάφ, τὸν Ἀσχαζεὶ καὶ τὸν Χεβδὰ καὶ τὸν Ναεὶ καὶ τὸν Ἐρεώ.`
 
@@ -303,7 +303,7 @@
 
 - **Analytical (OAV):** So the Asherite dwelt in [the] midst of the Canaanite, [the] inhabitants of the land, for he did not dispossess him.
 - **Literary (OLV):** Thus the Asherites lived in the midst of the Canaanites, the inhabitants of the land, because they did not drive them out.
-- **Dynamic (ODV):** As a result, the Asherites lived as a minority among the Canaanite inhabitants of the land because they did not drive them out.
+- **Dynamic (ODV):** As a result, the Asherites lived among the Canaanite inhabitants because they did not drive them out.
 - *Exegetical Note:* Crucial structural inversion marking the downward spiral of ch. 1! In vv. 29–30, ‘the Canaanite dwelt in the midst of’ Ephraim and Zebulun; here and in v. 33, the syntax flips: Israel’s tribe (הָאָשֵׁרִי, ‘the Asherite’) now dwells ‘in the midst of the Canaanites, the inhabitants of the land’—and Asher cannot even impose forced labor! Swete LXX (B) softens לֹא הוֹרִישׁוֹ (‘he did not dispossess him’) to οὐκ ἠδυνήθη ἐξᾶραι αὐτόν (‘was not able to remove him’).
 - *Septuagint (Swete LXX):* `καὶ κατῴκησεν ὁ Ἀσὴρ ἐν μέσῳ τοῦ Χαναναίου τοῦ κατοικοῦντος τὴν γῆν, ὅτι οὐκ ἠδυνήθη ἐξᾶραι αὐτόν.`
 
@@ -312,7 +312,7 @@
 
 - **Analytical (OAV):** Naphtali did not dispossess [the] inhabitants of Beth-shemesh nor [the] inhabitants of Beth-anath; so he dwelt in [the] midst of the Canaanite, [the] inhabitants of the land; yet [the] inhabitants of Beth-shemesh and Beth-anath became to them [subject] to forced-labor.
 - **Literary (OLV):** Naphtali did not drive out the inhabitants of Beth-shemesh or the inhabitants of Beth-anath, so they lived in the midst of the Canaanites, the inhabitants of the land; nevertheless, the inhabitants of Beth-shemesh and Beth-anath became subject to them for forced labor.
-- **Dynamic (ODV):** Naphtali likewise failed to drive out the people of Beth-shemesh and Beth-anath, so they lived among the Canaanite inhabitants of the land, though they did subject the residents of those two towns to forced labor.
+- **Dynamic (ODV):** Naphtali failed to drive out the people of Beth-shemesh and Beth-anath. They lived among the Canaanites, though they forced the people of those towns to work for them.
 - *Exegetical Note:* Ninth WLC paragraph start of ch. 1. Beth-shemesh (‘House of the Sun,’ a northern Galilean town distinct from Judean Beth-shemesh, Josh 19:38) and Beth-anath (‘House of [the goddess] Anath,’ cf. Shamgar ben Anath in 3:31) bear explicitly pagan theophoric names—highlighting the religious peril of Israel dwelling ‘in the midst of the Canaanites’ (continuing the ominous reversal of v. 32). Overrides automated OSHB gloss ‘sun-temple’ on H1053.
 - *Septuagint (Swete LXX):* `Καὶ Νεφθαλεὶ οὐκ ἐξῆρεν τοὺς κατοικοῦντας Βαιθσάμυς καὶ τοὺς κατοικοῦντας Βαιθανάχ· καὶ κατῴκησεν Νεφθαλεὶ ἐν μέσῳ τοῦ Χαναναίου τοῦ κατοικοῦντος τὴν γῆν, οἱ δὲ κατοικοῦντες Βαιθσάμυς καὶ τὴν Βαιθενὲθ ἐγένοντο αὐτοῖς εἰς φόρον.`
 
@@ -321,7 +321,7 @@
 
 - **Analytical (OAV):** And the Amorite pressed [the] sons of Dan into the hill-country, for he did not allow him to go-down to the valley.
 - **Literary (OLV):** The Amorites forced the sons of Dan back into the hill country, for they would not allow them to come down into the plain.
-- **Dynamic (ODV):** Worse still, the Amorites pushed the tribe of Dan back into the hill country and refused to let them come down into the valley.
+- **Dynamic (ODV):** The Amorites pushed Dan back into the hill country and refused to let them come down into the plain.
 - *Exegetical Note:* Tenth and final WLC paragraph start of ch. 1, bringing the descending progression of ch. 1 to its nadir: from Judah’s victories, to coexistence, to Israel living among Canaanites, and finally to Dan actively driven out of its own inheritance by the Amorites (foreshadowing Dan’s desperate northern migration in ch. 18)! Verb וַיִּלְחֲצוּ (לָחַץ H3905, ‘squeezed / pressed / oppressed’; plural verb with collective singular הָאֱמֹרִי; Swete LXX [B] singular ἐξέθλιψεν) anticipates the oppression language of 2:18; 4:3; 6:9. Singular suffix נְתָנוֹ (‘did not let him,’ referring collectively to Dan) is smoothed to plural in OLV/ODV.
 - *Septuagint (Swete LXX):* `Καὶ ἐξέθλιψεν ὁ Ἀμορραῖος τοὺς υἱοὺς Δὰν εἰς τὸ ὄρος, ὅτι οὐκ ἀφῆκαν αὐτὸν καταβῆναι εἰς τὴν κοιλάδα.`
 
@@ -330,7 +330,7 @@
 
 - **Analytical (OAV):** And the Amorite was-determined to dwell in Mount Heres, in Aijalon, and in Shaalbim; yet [the] hand of [the] house of Joseph grew-heavy, and they became [subject] to forced-labor.
 - **Literary (OLV):** The Amorites were determined to remain in Mount Heres, in Aijalon, and in Shaalbim, yet the hand of the house of Joseph pressed heavily upon them, and they became subject to forced labor.
-- **Dynamic (ODV):** The Amorites were determined to hold on to Mount Heres, Aijalon, and Shaalbim, though eventually the tribes of Joseph gained the upper hand over them and subjected them to forced labor.
+- **Dynamic (ODV):** The Amorites were determined to hold Mount Heres, Aijalon, and Shaalbim. Yet the tribes of Joseph gained the upper hand and put them to forced labor.
 - *Exegetical Note:* Mount Heres (הַר־חֶרֶס, ‘Mountain of the Sun,’ likely neighboring Beth-shemesh of Judah/Dan, Josh 19:41–42), Aijalon, and Shaalbim guarded the strategic western approaches to the central hill country. FAMOUS SWETE LXX (B) EXPANSION: Codex Vaticanus reads חֶרֶס as חֶרֶשׂ (‘potsherd’) and doubles Mount Heres with a folkloric gloss incorporating the animal meanings of nearby place-names (Aijalon/deer, Shaalbim/foxes): ἐν τῷ ὄρει τῷ ὀστρακώδει, ἐν ᾧ αἱ ἄρκοι καὶ ἐν ᾧ αἱ ἀλώπηκες (‘in the potsherd mountain, where the bears and where the foxes are’), also translating Aijalon as ἐν τῷ Μυρσινῶνι (‘in the myrtle-grove’). Idiom וַתִּכְבַּד יַד (‘the hand grew heavy,’ Qal of כָּבֵד H3513) denotes dominant military/political pressure (cf. 1 Sam 5:6). Overrides automated gloss ‘between’ on בֵית (H1004).
 - *Septuagint (Swete LXX):* `καὶ ἤρξατο ὁ Ἀμορραῖος κατοικεῖν ἐν τῷ ὄρει τῷ ὀστρακώδει, ἐν ᾧ αἱ ἄρκοι καὶ ἐν ᾧ αἱ ἀλώπηκες, ἐν τῷ Μυρσινῶνι καὶ ἐν Θαλαβείν· καὶ ἐβαρύνθη χεὶρ οἴκου Ἰωσὴφ ἐπὶ τὸν Ἀμορραῖον, καὶ ἐγενήθη αὐτοῖς εἰς φόρον.`
 
@@ -339,7 +339,7 @@
 
 - **Analytical (OAV):** And [the] border of the Amorite [ran] from [the] Ascent of Akrabbim, from the Crag [Sela], and upward.
 - **Literary (OLV):** The boundary of the Amorites stretched from the Ascent of Akrabbim, upward from Sela.
-- **Dynamic (ODV):** The Amorite boundary stretched from Scorpion Pass, running upward from Sela.
+- **Dynamic (ODV):** The Amorite border stretched upward from Scorpion Pass and Sela.
 - *Exegetical Note:* Closes ch. 1 with a terse geographic boundary note (only 6 WLC tokens). מַעֲלֵה עַקְרַבִּים (‘Ascent of Akrabbim,’ lit. ‘Scorpion Pass,’ H4610; cf. Num 34:4; Josh 15:3; Swete LXX [B] ἀναβάσεως Ἀκραβείν) marked the steep southern frontier rising from the Arabah toward the Negeb, near הַסֶּלַע (‘the Crag / Sela,’ H5553; Swete LXX [B] τῆς Πέτρας, ‘the Rock/Petra,’ cf. 2 Kgs 14:7). Many commentators note that ‘the Amorite’ (הָאֱמֹרִי) here may reflect an ancient orthographic overlap with ‘the Edomite’ (הָאֱדֹמִי, matching Edom’s southern border; cf. LXX-A’s doublet), though MT and Swete LXX (B) both read ‘the Amorite’ (τοῦ Ἀμορραίου), which all primary tiers faithfully preserve.
 - *Septuagint (Swete LXX):* `καὶ τὸ ὅριον τοῦ Ἀμορραίου ἀπὸ τῆς ἀναβάσεως Ἀκραβεὶν ἀπὸ τῆς Πέτρας καὶ ἐπάνω.`
 
@@ -352,7 +352,7 @@
 
 - **Analytical (OAV):** And [the] angel [messenger] of YHWH went-up from Gilgal to Bochim, and he said, “I brought you [pl.] up from Egypt and brought you [pl.] into the land which I swore to your [pl.] fathers; and I said, ‘I will not break my covenant with you [pl.] forever;
 - **Literary (OLV):** Now the angel of Yahweh went up from Gilgal to Bochim and said, “I brought you up out of Egypt and led you into the land that I swore to your fathers; and I declared, ‘I will not annul my covenant with you forever;
-- **Dynamic (ODV):** Then the angel of Yahweh went up from Gilgal to Bochim and spoke to Israel: “I brought you out of Egypt and led you into the land I promised on oath to your ancestors, pledging, ‘I will not break my covenant with you, ever.
+- **Dynamic (ODV):** The angel of Yahweh went up from Gilgal to Bochim and said, “I brought you out of Egypt and led you into the land I swore to your ancestors. I pledged, ‘I will never break my covenant with you.
 - *Exegetical Note:* Opens the theological indictment that interprets ch. 1’s incomplete conquests. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 2: 23 strictly prose verses (0 line breaks), 363 WLC tokens, strictly 23× H3068 (יְהוָה: vv. 1, 4, 5, 7 [2×], 8, 10, 11, 12 [2×], 13, 14, 15 [3×], 16, 17, 18 [3×], 20, 22, 23), 0× H3069/H136, 6× H430 (אֱלֹהִים: 1× ‘God’ at v. 12 and 5× ‘gods’ at vv. 3, 12 [2×], 17, 19), 0 Ketiv/Qere pairs, 4 WLC paragraph starts (vv. 1, 2, 6, 11), 2 OSHB HTa mis-tags for H639 אַף ‘anger’ (vv. 14, 20), and 23/23 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 2. CLASSIC OT ANGEL-THEOPHANY: מַלְאַךְ־יְהוָה (locked H4397 + H3068: OAV ‘angel [messenger] of YHWH,’ OLV/ODV ‘angel of Yahweh’) moves from Gilgal (headquarters of Joshua’s covenant renewal and conquest, Josh 4:19; 5:9–15) to Bochim (הַבֹּכִים, ‘the Weepers,’ anticipatory name explained in v. 5) and speaks seamlessly in Yahweh’s own first-person voice (‘I brought you up... my covenant’). Strikingly, Swete LXX (B) both expands the destination to ἐπὶ τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθὴλ καὶ ἐπὶ τὸν οἶκον Ἰσραήλ (‘to Weeping [Bochim] and to Bethel and to the house of Israel’) and inserts the prophetic messenger formula Τάδε λέγει Κύριος (‘Thus says the Lord’) to mediate the direct first-person speech. Note Hiphil yiqtol אַעֲלֶה functions as a retrospective past/preterite before wayyiqtol וָאָבִיא (Swete LXX [B] aorist Ἀνεβίβασα). Overrides automated OSHB gloss ‘split; divide’ on Hiphil אָפֵר (פָּרַר I, H6565, ‘break / annul’ a covenant; locked בְּרִית H1285). Contains H3068 #1 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `Καὶ ἀνέβη ἄγγελος Κυρίου ἀπὸ Γαλγὰλ ἐπὶ τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθὴλ καὶ ἐπὶ τὸν οἶκον Ἰσραήλ, καὶ εἶπεν πρὸς αὐτούς Τάδε λέγει Κύριος Ἀνεβίβασα ὑμᾶς ἐξ Αἰγύπτου, καὶ εἰσήγαγον ὑμᾶς εἰς τὴν γῆν ἣν ὤμοσα τοῖς πατράσιν ὑμῶν, καὶ εἶπα Οὐ διασκεδάσω τὴν διαθήκην μου τὴν μεθ᾽ ὑμῶν εἰς τὸν αἰῶνα.`
 
@@ -361,7 +361,7 @@
 
 - **Analytical (OAV):** and you [pl.] shall not cut [make] a covenant with [the] inhabitants of this land; their altars you [pl.] shall tear-down.’ Yet you [pl.] have not heard [obeyed] my voice! What [is] this you [pl.] have done?
 - **Literary (OLV):** and as for you, you shall enter into no covenant with those who live in this land; you shall pull down their altars.’ Yet you have refused to heed my voice. What deed is this you have done?
-- **Dynamic (ODV):** For your part, you must make no treaty with the people living in this land, and you must tear down their altars.’ Yet you have refused to listen to my voice! Look at what you have done!
+- **Dynamic (ODV):** As for you, make no treaty with the people living here, and tear down their altars.’ Yet you have not obeyed me. What have you done?
 - *Exegetical Note:* Second WLC paragraph start of ch. 2 (mid-speech setumah division emphasizing Israel’s broken stipulation). Directly recalls Sinai and Deuteronomic prohibitions (Exod 23:32; 34:12–13; Deut 7:2, 5), combining locked כָּרַת בְּרִית (H3772 + H1285, ‘cut/make a covenant’), locked מִזְבֵּחַ (H4196, ‘altar’), and archaic paragogic nun on תִּתֹּצוּן (Qal imperfect of נָתַץ H5422, ‘pull/tear down’). Idiomatic לֹא־שְׁמַעְתֶּם בְּקֹלִי (locked שָׁמַע H8085 + בְּ + קוֹל, ‘did not listen to / obey my voice’) climaxes in the stunned judicial question מַה־זֹּאת עֲשִׂיתֶם (‘What is this you have done?’—echoing Gen 3:13; 4:10). SWETE LXX (B) EXPANSION: Codex Vaticanus harmonizes with Exod 23:24 / Deut 7:5 by inserting οὐδὲ τοῖς θεοῖς αὐτῶν προσκυνήσετε, ἀλλὰ τὰ γλυπτὰ αὐτῶν συντρίψετε (‘nor shall you worship their gods, but you shall shatter their carved images’).
 - *Septuagint (Swete LXX):* `καὶ ὑμεῖς οὐ διαθήσεσθε διαθήκην τοῖς ἐνκαθημένοις εἰς τὴν γῆν ταύτην, οὐδὲ τοῖς θεοῖς αὐτῶν προσκυνήσετε, ἀλλὰ τὰ γλυπτὰ αὐτῶν συντρίψετε, τὰ θυσιαστήρια αὐτῶν καθελεῖτε· καὶ οὐκ εἰσηκούσατε τῆς φωνῆς μου, ὅτι ταῦτα ἐποιήσατε.`
 
@@ -370,7 +370,7 @@
 
 - **Analytical (OAV):** So I also have said, ‘I will not drive them out from before your [pl.] face, and they shall become for you [pl.] [thorns in your] sides, and their gods shall become for you [pl.] a snare.’”
 - **Literary (OLV):** Therefore I also declare, ‘I will not drive them out ahead of you; instead, they shall prove thorns at your sides, and their gods shall be a trap to you.’”
-- **Dynamic (ODV):** So now I declare to you, ‘I will not drive these peoples out ahead of you; instead, they will become adversaries at your sides, and their gods will become a trap for you.’”
+- **Dynamic (ODV):** So now I say, ‘I will not drive them out ahead of you. They will be thorns at your sides, and their gods will trap you.’”
 - *Exegetical Note:* Pronounces the covenant sanction corresponding to Josh 23:13 and Num 33:55. Hebrew לְצִדִּים (H6654, lit. ‘for sides’) is a famous concise crux: either an ellipsis of the Torah/Joshua curse ‘thorns/scourges in your sides’ (לִצְנִינִם בְּצִדֵּיכֶם, Num 33:55; Josh 23:13), or derived from a homonymous root צוד meaning ‘adversaries / hunters / snares’ (cf. Swete LXX [B] εἰς συνοχάς ‘into straits/distresses’). Parallel מוֹקֵשׁ (H4170, ‘baited snare / trap’; Swete LXX [B] σκάνδαλον) directly echoes Exod 23:33; 34:12; Deut 7:16. Contains H430 #1 of 6 in ch. 2 (plural ‘their gods,’ overriding automated gloss ‘rulers; judges’).
 - *Septuagint (Swete LXX):* `κἀγὼ εἶπον Οὐ μὴ ἐξαρῶ αὐτοὺς ἐκ προσώπου ὑμῶν, καὶ ἔσονται ὑμῖν εἰς συνοχάς, καὶ οἱ θεοὶ αὐτῶν ἔσονται ὑμῖν εἰς σκάνδαλον.`
 
@@ -379,7 +379,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when [the] angel [messenger] of YHWH spoke these words to all [the] sons of Israel, that the people lifted-up their voice and wept.
 - **Literary (OLV):** And when the angel of Yahweh spoke these words to all the sons of Israel, the people raised their voice aloud and wept.
-- **Dynamic (ODV):** When the angel of Yahweh finished speaking these words to all the Israelites, the people burst into loud weeping.
+- **Dynamic (ODV):** When the angel of Yahweh finished speaking to all the Israelites, the people broke into loud weeping.
 - *Exegetical Note:* Hebrew idiom וַיִּשְׂאוּ הָעָם אֶת־קוֹלָם וַיִּבְכּוּ (‘and the people lifted up their voice and wept,’ collective singular הָעָם with plural verbs; overriding automated gloss ‘kinsman’ on H5971) expresses intense communal lament—yet notably produces emotional weeping without lasting covenant reform (cf. vv. 11–13). Uses locked מַלְאַךְ יְהוָה (H4397 + H3068) and דָּבָר (H1697, ‘words’). Contains H3068 #2 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς ἐλάλησεν ὁ ἄγγελος Κυρίου τοὺς λόγους τούτους πρὸς πάντας υἱοὺς Ἰσραήλ, καὶ ἐπῆραν ὁ λαὸς τὴν φωνὴν αὐτῶν καὶ ἔκλαυσαν.`
 
@@ -388,7 +388,7 @@
 
 - **Analytical (OAV):** And they called [the] name of that place Bochim [Weepers]; and they sacrificed there to YHWH.
 - **Literary (OLV):** So they named that place Bochim, and there they offered sacrifices to Yahweh.
-- **Dynamic (ODV):** They named that place Bochim—meaning Weepers—and offered sacrifices there to Yahweh.
+- **Dynamic (ODV):** They named that place Bochim and offered sacrifices there to Yahweh.
 - *Exegetical Note:* Explicitly supplies the etiological pun linking וַיִּבְכּוּ (‘and they wept,’ v. 4) to the place-name בֹּכִים (Bochim, H1066, Qal masculine plural participle of בָּכָה ‘Weepers’; translated directly by Swete LXX [B] as Κλαυθμῶνες ‘Places of Weeping’). Uses locked זָבַח (H2076, ‘sacrifice / slaughter for sacrifice’). Contains H3068 #3 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἐπωνόμασαν τὸ ὄνομα τοῦ τόπου ἐκείνου Κλαυθμῶνες· καὶ ἐθυσίασαν ἐκεῖ τῷ κυρίῳ.`
 
@@ -399,7 +399,7 @@
 
 - **Analytical (OAV):** And Joshua sent-away the people, and [the] sons of Israel went, each-man to his inheritance, to possess the land.
 - **Literary (OLV):** Now when Joshua had dismissed the people, the sons of Israel went each to his own inheritance to take possession of the land.
-- **Dynamic (ODV):** Now earlier, when Joshua dismissed the people, the Israelites had each gone to their own allotted territories to take possession of the land.
+- **Dynamic (ODV):** Earlier, when Joshua dismissed the people, the Israelites had each gone to their inheritance to claim the land.
 - *Exegetical Note:* Third WLC paragraph start of ch. 2, introducing a deliberate chronological flashback (vv. 6–9) closely paralleling Josh 24:28–31! Having traced the political decline after Joshua’s death in 1:1–2:5, the narrator rewinds to Joshua’s final dismissal at Shechem in order to ground the cyclical theology of Judges (2:11–23) in generational apostasy. Piel וַיְשַׁלַּח (‘dismissed / sent away,’ H7971) functions pluperfectly in English context (OLV/ODV). Uses locked נַחֲלָה (H5159, ‘inheritance’) and אֶרֶץ (H776, ‘land’), overriding automated glosses on יְהוֹשֻׁעַ (H3091) and הָעָם (H5971). Swete LXX (B) trims וַיֵּלְכוּ בְנֵי־יִשְׂרָאֵל to singular καὶ ἦλθεν ἀνήρ (‘and each man went’).
 - *Septuagint (Swete LXX):* `Καὶ ἐξαπέστειλεν Ἰησοῦς τὸν λαόν, καὶ ἦλθεν ἀνὴρ εἰς τὴν κληρονομίαν αὐτοῦ κατακληρονομῆσαι τὴν γῆν.`
 
@@ -408,7 +408,7 @@
 
 - **Analytical (OAV):** And the people served YHWH all [the] days of Joshua and all [the] days of the elders who prolonged days after Joshua, who had seen all the great work of YHWH which he had done for Israel.
 - **Literary (OLV):** The people served Yahweh throughout Joshua’s lifetime and throughout the days of the elders who survived him—those who had beheld every great work Yahweh had accomplished for Israel.
-- **Dynamic (ODV):** The people remained faithful in serving Yahweh throughout Joshua’s lifetime and throughout the lifetimes of the elders who outlived Joshua—those who had seen with their own eyes every great deed Yahweh had performed for Israel.
+- **Dynamic (ODV):** The people served Yahweh throughout Joshua’s life and the lives of the elders who outlived him. They had seen every great deed Yahweh did for Israel.
 - *Exegetical Note:* Closely parallels Josh 24:31, with one poignant lexical shift: where Josh 24:31 has אֲשֶׁר יָדְעוּ (‘who knew’ all Yahweh’s deeds), MT Judg 2:7 reads אֲשֶׁר רָאוּ (‘who saw’—eyewitness experience! Contrast Swete LXX [B] ὅσοι ἔγνωσαν ‘who knew,’ harmonizing back to Josh 24:31). Hebrew idiom הֶאֱרִיכוּ יָמִים אַחֲרֵי (‘prolonged days after,’ i.e., outlived) and locked עָבַד (H5647, ‘serve’ in covenantal worship) contrast with the next generation’s idolatry in vv. 11–13. Overrides automated glosses on הָעָם (H5971) and יְהוֹשֻׁעַ (H3091). Contains H3068 #4–5 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἐδούλευσεν ὁ λαὸς τῷ κυρίῳ πάσας τὰς ἡμέρας Ἰησοῦ καὶ πάσας τὰς ἡμέρας τῶν πρεσβυτέρων, ὅσοι ἐμακροημέρευσαν μετὰ Ἰησοῦ, ὅσοι ἔγνωσαν πᾶν τὸ ἔργον Κυρίου τὸ μέγα, ὅσα ἐποίησεν ἐν τῷ Ἰσραήλ.`
 
@@ -417,7 +417,7 @@
 
 - **Analytical (OAV):** And Joshua son of Nun, [the] servant of YHWH, died, a son of a hundred and ten years.
 - **Literary (OLV):** Then Joshua son of Nun, the servant of Yahweh, died at the age of one hundred and ten years.
-- **Dynamic (ODV):** Then Joshua son of Nun, the servant of Yahweh, died at one hundred and ten years old.
+- **Dynamic (ODV):** Then Joshua son of Nun, Yahweh’s servant, died at the age of one hundred and ten.
 - *Exegetical Note:* Parallels Josh 24:29 verbatim (save Josh’s opening temporal phrase). Like Moses (Deut 34:5; Josh 1:1), Joshua receives the supreme covenant title עֶבֶד יְהוָה (‘servant of Yahweh,’ locked עֶבֶד H5650)—a title bestowed on no subsequent judge in the book! Hebrew age idiom בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים (‘son of a hundred and ten years’) matches Joseph’s ideal Egyptian lifespan (Gen 50:22, 26). Overrides automated OSHB glosses on יְהוֹשֻׁעַ (H3091) and נוּן (H5126, ‘Non’). Contains H3068 #6 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἐτελεύτησεν Ἰησοῦς υἱὸς Ναυὴ δοῦλος Κυρίου, υἱὸς ἑκατὸν δέκα ἐτῶν.`
 
@@ -426,7 +426,7 @@
 
 - **Analytical (OAV):** And they buried him within [the] border of his inheritance, in Timnath-heres, in [the] hill-country of Ephraim, on [the] north of Mount Gaash.
 - **Literary (OLV):** And they buried him within the territory of his inheritance at Timnath-heres, in the hill country of Ephraim, north of Mount Gaash.
-- **Dynamic (ODV):** They buried him in the territory of his inheritance at Timnath-heres in the hill country of Ephraim, just north of Mount Gaash.
+- **Dynamic (ODV):** They buried him on his inheritance at Timnath-heres in the hill country of Ephraim, north of Mount Gaash.
 - *Exegetical Note:* Parallels Josh 24:30, with a well-known toponymic metathesis: MT here (and Swete LXX [B] Θαμναθάρες) reads תִּמְנַת־חֶרֶס (Timnath-heres, ‘Portion of the Sun,’ H8556; cf. Mount Heres in 1:35), whereas Josh 19:50 and 24:30 read תִּמְנַת־סֶרַח (Timnath-serah, ‘Portion of Abundance’—transposing the consonants חרס / סרח, widely attributed either to local dialectical variation or early scribal euphemism distancing Joshua’s tomb from solar connotations). Uses locked נַחֲלָה (H5159, ‘inheritance’).
 - *Septuagint (Swete LXX):* `καὶ ἔθαψαν αὐτὸν ἐν ὁρίῳ τῆς κληρονομίας αὐτοῦ ἐν Θαμναθάρες ἐν ὄρει Ἐφράιμ, ἀπὸ βορρᾶ τοῦ ὄρους Γάας.`
 
@@ -435,7 +435,7 @@
 
 - **Analytical (OAV):** And also all that generation were gathered to their [lit. his] fathers; and another generation arose after them who did not know YHWH, nor even the work which he had done for Israel.
 - **Literary (OLV):** That whole generation too was gathered to its fathers; after them rose another generation that knew neither Yahweh nor the work he had accomplished for Israel.
-- **Dynamic (ODV):** After that entire generation had also passed away and joined their ancestors, another generation grew up who neither knew Yahweh nor remembered the deeds he had done for Israel.
+- **Dynamic (ODV):** That whole generation passed away and joined their ancestors. Then another generation arose that did not know Yahweh or what he had done for Israel.
 - *Exegetical Note:* Pivotal tragic verse explaining the entire spiritual crisis of Judges: a single generational break in covenant memory! Hebrew funerary idiom נֶאֶסְפוּ אֶל־אֲבוֹתָיו (‘were gathered to his/their fathers,’ Niphal of אָסַף H622, echoing Gen 25:8; 49:33; Deut 32:50; note plural verb with collective singular הַדּוֹר and 3ms suffix אֲבוֹתָיו, smoothed to plural αὐτῶν in Swete LXX [B]) marks the close of the exodus-conquest era. In covenantal Hebrew, לֹא־יָדְעוּ אֶת־יְהוָה (‘did not know Yahweh,’ יָדַע H3045) signifies not mere intellectual ignorance but lack of covenantal loyalty and lived acknowledgment (cf. Exod 5:2; Hos 4:1, 6). Overrides corrupted automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). Contains H3068 #7 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καί γε πᾶσα ἡ γενεὰ ἐκείνη προσετέθη πρὸς τοὺς πατέρας αὐτῶν· καὶ ἀνέστη γενεὰ ἑτέρα μετ᾽ αὐτούς, οἳ οὐκ ἔγνωσαν τὸν κύριον καί γε τὸ ἔργον ὃ ἐποίησεν ἐν τῷ Ἰσραήλ.`
 
@@ -446,7 +446,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel did the evil in [the] eyes of YHWH, and they served the Baals.
 - **Literary (OLV):** Then the sons of Israel did what was evil in the eyes of Yahweh and served the Baals.
-- **Dynamic (ODV):** Then the Israelites did what was evil in Yahweh’s eyes and worshiped the Baals.
+- **Dynamic (ODV):** The Israelites did evil in Yahweh’s sight and worshiped the Baals.
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 2, inaugurating the programmatic Deuteronomistic cycle refrain of Judges (2:11; 3:7, 12; 4:1; 6:1; 10:6; 13:1): וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל אֶת־הָרַע בְּעֵינֵי יְהוָה (‘and the sons of Israel did the evil in the eyes of Yahweh’; locked רַע H7451 and עָשָׂה H6213; overriding automated gloss ‘spring; partridge-spring’ on עַיִן H5869). Plural הַבְּעָלִים (locked H1168: ‘the Baals’; Swete LXX [B] τοῖς Βααλείμ) refers to the local Canaanite storm-and-fertility manifestations of Baal worshiped at regional sanctuaries across the land. Uses locked עָבַד (H5647, ‘serve / worship’). Contains H3068 #8 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `Καὶ ἐποίησαν οἱ υἱοὶ Ἰσραὴλ τὸ πονηρὸν ἐνώπιον Κυρίου, καὶ ἐλάτρευσαν τοῖς Βααλείμ.`
 
@@ -455,7 +455,7 @@
 
 - **Analytical (OAV):** And they forsook YHWH, [the] God of their fathers, who brought them out from [the] land of Egypt, and they went after other gods from [the] gods of the peoples who [were] around them, and they bowed-down to them; and they provoked YHWH to-anger.
 - **Literary (OLV):** They forsook Yahweh, their fathers’ God who brought them out of Egypt, and pursued other gods drawn from the surrounding peoples; they bowed low before them and provoked Yahweh to anger.
-- **Dynamic (ODV):** They deserted Yahweh, their ancestors’ God who led them out of Egypt, and followed other gods—the deities of the neighboring peoples—bowing down before them and stirring Yahweh to anger.
+- **Dynamic (ODV):** They abandoned Yahweh, the God of their ancestors who brought them from Egypt. They followed other gods from the neighboring peoples, bowing to them and angering Yahweh.
 - *Exegetical Note:* Echoes the Decalogue’s opening self-identification (Exod 20:2–5; Deut 5:6–9; 6:14) to sharpen Israel’s ingratitude: they abandoned (וַיַּעַזְבוּ, עָזַב H5800, overriding erroneous automated homograph gloss ‘restore; repair’) the redeeming God of the Exodus for ‘other gods’ (אֱלֹהִים אֲחֵרִים) of neighboring peoples (הָעַמִּים, overriding automated gloss ‘kinsman’). Hiphil וַיַּכְעִסוּ (כָּעַס H3707, ‘provoked to vexation/anger’; Swete LXX [B] παρώργισαν) introduces the Deuteronomic indignation motif (cf. Deut 4:25; 32:16, 21). Contains H3068 #9–10 of 23 and H430 #2–4 of 6 in ch. 2 (1× ‘God’ + 2× ‘gods,’ overriding automated gloss ‘rulers; judges’).
 - *Septuagint (Swete LXX):* `καὶ ἐνκατέλιπον τὸν κύριον τὸν θεὸν τῶν πατέρων αὐτῶν τὸν ἐξαγαγόντα αὐτοὺς ἐκ γῆς Αἰγύπτου, καὶ ἐπορεύθησαν ὀπίσω θεῶν ἑτέρων ἀπὸ τῶν θεῶν τῶν ἐθνῶν τῶν περικύκλῳ αὐτῶν, καὶ προσεκύνησαν αὐτοῖς· καὶ παρώργισαν τὸν κύριον`
 
@@ -464,7 +464,7 @@
 
 - **Analytical (OAV):** And they forsook YHWH and served Baal and the Ashtaroth.
 - **Literary (OLV):** So they forsook Yahweh and served Baal and the Ashtaroth.
-- **Dynamic (ODV):** They abandoned Yahweh to worship Baal and the Ashtaroth.
+- **Dynamic (ODV):** They deserted Yahweh to worship Baal and the Ashtaroth.
 - *Exegetical Note:* Concise 6-token summary pairing the male storm-deity הַבַּעַל (‘Baal,’ locked H1168) with the plural female fertility-and-war goddesses הָעַשְׁתָּרוֹת (‘the Ashtaroth,’ plural of Ashtoreth / Canaanite Astarte, H6252; Swete LXX [B] ταῖς Ἀστάρταις; overriding automated OSHB typo gloss ‘Asharoth’ and homograph gloss ‘restore; repair’ on וַיַּעַזְבוּ H5800). Note Swete LXX (B) replaces the divine name with pronoun αὐτόν (‘him’), while MT explicitly repeats אֶת־יְהוָה. Contains H3068 #11 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἐγκατέλιπον αὐτόν, καὶ ἐλάτρευσαν τῷ Βάαλ καὶ ταῖς Ἀστάρταις.`
 
@@ -473,7 +473,7 @@
 
 - **Analytical (OAV):** And [the] anger of YHWH burned against Israel, and he gave them into [the] hand of plunderers and they plundered them; and he sold them into [the] hand of their enemies round-about, and they were no longer able to stand before [the] face of their enemies.
 - **Literary (OLV):** Then Yahweh’s anger blazed against Israel. He gave them over to raiders who despoiled them, and sold them into the grasp of the enemies encircling them, so that they could no longer hold their ground against their foes.
-- **Dynamic (ODV):** Yahweh’s anger burned against Israel. He handed them over to raiders who plundered them, and he sold them into the power of their surrounding enemies, so they could no longer hold their ground against their foes.
+- **Dynamic (ODV):** Yahweh’s anger burned against Israel. He handed them over to raiders who plundered them. He sold them to their surrounding enemies, so they could no longer stand against their foes.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (1 of 4 HTa אַף mis-tags in Judges): Token #2 אַף (‘nostril / anger,’ H639) is mis-tagged morph ‘HTa’ (particle) in OSHB, whereas in the standard idiom וַיִּחַר־אַף יְהוָה (Qal חָרָה H2734 + noun אַף H639; Swete LXX [B] ὠργίσθη θυμῷ Κύριος) it is unmistakably the noun ‘anger’—translated ‘anger’ across all three tiers (same mis-tag recurs at 2:20; 3:8; 10:7). Pairing שֹׁסִים וַיָּשֹׁסּוּ (‘plunderers, and they plundered,’ שָׁסָה H8154 / שָׁסַס H8155) highlights relentless raiding, while וַיִּמְכְּרֵם (‘and he sold them,’ מָכַר H4376; Swete LXX [B] ἀπέδοτο) introduces a signature theological metaphor of Judges (cf. Deut 32:30; Judg 3:8; 4:2, 9; 10:7): Yahweh surrenders rebellious Israel like a debt-slave into foreign domination. Contains H3068 #12 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ὠργίσθη θυμῷ Κύριος ἐν τῷ Ἰσραήλ, καὶ παρέδωκεν αὐτοὺς εἰς χεῖρας προνομευόντων, καὶ κατεπρονόμευσαν αὐτούς· καί ἀπέδοτο αὐτοὺς ἐν χερσὶ τῶν ἐχθρῶν αὐτῶν κυκλόθεν, καὶ οὐκ ἠδυνήθησαν ἔτι ἀντιστῆναι κατὰ πρόσωπον τῶν ἐχθρῶν αὐτῶν`
 
@@ -482,7 +482,7 @@
 
 - **Analytical (OAV):** In all [where] they went-out, [the] hand of YHWH was against them for evil [calamity], just-as YHWH had spoken and just-as YHWH had sworn to them; and it was exceedingly distressing to them.
 - **Literary (OLV):** Wherever they marched out, the hand of Yahweh was against them for calamity, just as Yahweh had spoken and just as Yahweh had sworn to them; and they were in severe distress.
-- **Dynamic (ODV):** Every time they marched out to battle, Yahweh’s hand stood against them to bring disaster, just as Yahweh had spoken and just as Yahweh had sworn to them, and they were plunged into terrible distress.
+- **Dynamic (ODV):** Whenever they marched out, Yahweh’s hand worked against them to bring disaster, just as Yahweh had warned and Yahweh had sworn. They fell into terrible distress.
 - *Exegetical Note:* Inverts the holy-war promise of Deut 28:7 into the covenant curses of Lev 26:17, 37 and Deut 28:25: the same divine hand that once fought for Israel now stands ‘against them for calamity/harm’ (לְרָעָה, locked רַע H7451; Swete LXX [B] εἰς κακά). Emphatic threefold repetition of the Tetragrammaton יְהוָה (tokens #5, #11, #14; preserved 3× in all three tiers) insists that Israel’s defeats are not divine weakness but faithful execution of Yahweh’s sworn covenant warnings. Impersonal Qal wayyiqtol וַיֵּצֶר לָהֶם מְאֹד (צָרַר II, H3334, ‘it was cramped/distressing to them exceedingly’; Swete LXX [B] ἐξέθλιψεν αὐτοὺς σφόδρα ‘afflicted them severely’) depicts total straits. Contains H3068 #13–15 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `ἐν πᾶσιν οἷς ἐξεπορεύοντο. καὶ χεὶρ Κυρίου ἦν ἐπ᾽ αὐτοὺς εἰς κακά, καθὼς ἐλάλησεν Κύριος, καὶ καθὼς ὤμοσεν Κύριος αὐτοῖς, καὶ ἐξέθλιψεν αὐτοὺς σφόδρα.`
 
@@ -491,7 +491,7 @@
 
 - **Analytical (OAV):** Then YHWH raised-up judges, and they saved [delivered] them from [the] hand of their plunderers.
 - **Literary (OLV):** Then Yahweh raised up judges, who delivered them from the hand of their plunderers.
-- **Dynamic (ODV):** Then Yahweh raised up judges who rescued them from the grip of their raiders.
+- **Dynamic (ODV):** Then Yahweh raised up judges who rescued them from their raiders.
 - *Exegetical Note:* Introduces the book’s eponymous office: שֹׁפְטִים (Qal plural participle of locked שָׁפַט H8199, ‘judges’). In Judges, a שֹׁפֵט is far more than a courtroom magistrate: like Phoenician-Punic suffetes, the term embraces charismatic military deliverance, vindication of the oppressed, and tribal governance—explicitly defined here by the paired Hiphil verb וַיּוֹשִׁיעוּם (יָשַׁע H3467, ‘and they saved/delivered them’). Kept strictly as ‘judges’ across all three tiers per glossary lock. Note Swete LXX (B) alters the subject of the second verb from plural judges to singular Κύριος (καὶ ἔσωσεν αὐτοὺς Κύριος ‘and the Lord saved them’). Overrides corrupted automated Athbash gloss ‘Leb Qamay’ on Hiphil וַיָּקֶם (קוּם H6965, ‘raised up’). Contains H3068 #16 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἤγειρεν Κύριος κριτάς, καὶ ἔσωσεν αὐτοὺς Κύριος ἐκ χειρὸς τῶν προνομευόντων αὐτούς.`
 
@@ -500,7 +500,7 @@
 
 - **Analytical (OAV):** Yet even to their judges they did not listen, for they prostituted-themselves after other gods and bowed-down to them; they turned-aside quickly from the way in which their fathers had walked, to obey [the] commandments of YHWH—they did not do so.
 - **Literary (OLV):** Yet even their judges they refused to heed; instead, they prostituted themselves to other gods and bowed low before them. Swiftly they strayed from the path their fathers had walked in obeying Yahweh’s commandments; they would not follow it.
-- **Dynamic (ODV):** Yet they refused to listen even to their judges; instead, they prostituted themselves to other gods and bowed down to them. They quickly strayed from the path of obedience to Yahweh’s commands that their ancestors had walked—they would not live that way.
+- **Dynamic (ODV):** Yet they refused to listen even to their judges. They prostituted themselves to other gods and bowed down to them. They quickly strayed from their ancestors’ obedience to Yahweh’s commands.
 - *Exegetical Note:* Introduces the stark prophetic metaphor of covenant unfaithfulness as marital betrayal: זָנוּ אַחֲרֵי אֱלֹהִים אֲחֵרִים (Qal of זָנָה H2181, ‘prostituted themselves / played the harlot after other gods,’ echoing Exod 34:15–16; Deut 31:16; recurring at Judg 8:27, 33; Swete LXX [B] ἐξεπόρνευσαν). Infinitive absolute adverb מַהֵר (‘quickly,’ echoing Exod 32:8; Deut 9:12, 16) underscores how rapidly apostasy returned. Uses locked שָׁמַע (H8085), מִצְוָה (H4687, ‘commandments’; Swete LXX [B] τῶν λόγων ‘the words’), and overrides automated gloss ‘forasmuch as’ on כֵּן (H3651, ‘so / thus’). Contains H3068 #17 of 23 and H430 #5 of 6 (‘other gods’) in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ γε τῶν κριτῶν οὐχ ὑπήκουσαν, ὅτι ἐξεπόρνευσαν ὀπίσω θεῶν ἑτέρων καὶ προσεκύνησαν αὐτοῖς, καὶ ἐξέκλιναν ταχὺ ἐκ τῆς ὁδοῦ ἧς ἐπορεύθησαν οἱ πατέρες αὐτῶν τοῦ εἰσακούειν τῶν λόγων Κυρίου· οὐκ ἐποίησαν οὕτως.`
 
@@ -509,7 +509,7 @@
 
 - **Analytical (OAV):** And whenever YHWH raised-up judges for them, YHWH was with the judge and saved [delivered] them from [the] hand of their enemies all [the] days of the judge; for YHWH was moved-to-pity by their groaning from before their oppressors and their tormentors.
 - **Literary (OLV):** Every time Yahweh raised up judges for them, Yahweh stood with the judge and rescued them from their enemies’ grasp for all the judge’s days; for Yahweh took compassion on their groaning beneath those who oppressed and crushed them.
-- **Dynamic (ODV):** Whenever Yahweh raised up judges for them, Yahweh stayed with the judge and rescued them from the power of their enemies for as long as that judge lived, because Yahweh felt deep compassion at their groaning under those who oppressed and crushed them.
+- **Dynamic (ODV):** Whenever Yahweh raised up a judge for them, Yahweh stayed with that judge and saved them from their enemies as long as the judge lived. Yahweh took pity on their groaning under their oppressors.
 - *Exegetical Note:* Iteratively summarizes Yahweh’s enduring compassion throughout the book using frequentative weqatal clauses (וְהָיָה ... וְהוֹשִׁיעָם, ‘would be ... and would deliver’). Niphal yiqtol יִנָּחֵם (נָחַם H5162, ‘was moved to pity / relented / had compassion’; Swete LXX [B] παρεκλήθη ‘was moved/appeased’) grounds deliverance not in Israel’s merit but in Yahweh’s visceral response to their ‘groaning’ (נַאֲקָתָם, H5009, the exact exodus-cry noun of Exod 2:24; 6:5!) under ‘their oppressors and crushers/tormentors’ (לֹחֲצֵיהֶם וְדֹחֲקֵיהֶם, H3905 + H1766). Preserves all 3× H3068 tokens (#18–20 of 23 in ch. 2) identically across all three tiers and overrides automated Athbash gloss ‘Leb Qamay’ on Hiphil הֵקִים (קוּם H6965).
 - *Septuagint (Swete LXX):* `καὶ ὅτι ἤγειρεν Κύριος κριτὰς αὐτοῖς, καὶ ἦν Κύριος μετὰ τοῦ κριτοῦ, καὶ ἔσωσεν αὐτοὺς ἐκ χειρὸς ἐχθρῶν αὐτῶν πάσας τὰς ἡμέρας τοῦ κριτοῦ· ὅτι παρεκλήθη Κύριος ἀπὸ τοῦ στεναγμοῦ αὐτῶν ἀπὸ προσώπου τῶν πολιορκούντων αὐτοὺς καὶ ἐκθλιβόντων αὐτούς.`
 
@@ -518,7 +518,7 @@
 
 - **Analytical (OAV):** And it came-to-pass upon [the] death of the judge [that] they would turn-back and act-more-corruptly than their fathers, to go after other gods to serve them and to bow-down to them; they did not let-fall [drop] [anything] from their practices and from their stubborn [hard] way.
 - **Literary (OLV):** Yet whenever the judge died, they turned back and acted more corruptly than their fathers, pursuing other gods to serve them and bow low before them; they would not let go of a single one of their deeds or their stubborn path.
-- **Dynamic (ODV):** Yet as soon as the judge died, they relapsed and behaved even more corruptly than their ancestors, chasing after other gods to worship and bow down to them. They refused to give up a single one of their evil practices or their stubborn ways.
+- **Dynamic (ODV):** Yet when the judge died, they relapsed and grew worse than their ancestors, chasing and worshiping other gods. They refused to abandon their evil practices or stubborn ways.
 - *Exegetical Note:* Reveals that Judges is not a flat circle but a downward spiral: each relapse is worse than the previous generation—וְהִשְׁחִיתוּ מֵאֲבוֹתָם (comparative מִן + Hiphil of שָׁחַת H7843, ‘acted more corruptly than their fathers,’ echoing Gen 6:12; Deut 31:29). Striking idiom לֹא הִפִּילוּ מִמַּעַלְלֵיהֶם (Hiphil of נָפַל H5307, lit. ‘did not let fall [anything] from their deeds,’ i.e., ‘refused to drop/abandon any of their practices’; Swete LXX [B] οὐκ ἀπέριψαν ‘did not cast away’) pairs with דַּרְכָּם הַקָּשָׁה (‘their hard/stubborn way,’ H7186). Contains H430 #6 of 6 in ch. 2 (‘other gods’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς ἀπέθνησκεν ὁ κριτής, καὶ ἀπέστρεψαν καὶ πάλιν διέφθειραν ὑπέρ τοὺς πατέρας αὐτῶν πορεύεσθαι ὀπίσω θεῶν ἑτέρων, λατρεύειν αὐτοῖς καὶ προσκυνεῖν αὐτοῖς· οὐκ ἀπέριψαν τὰ ἐπιτηδεύματα αὐτῶν καὶ τὰς ὁδοὺς αὐτῶν τὰς σκληράς.`
 
@@ -527,7 +527,7 @@
 
 - **Analytical (OAV):** So [the] anger of YHWH burned against Israel, and he said, “Because this nation has transgressed [crossed-over] my covenant which I commanded their fathers, and they have not listened to my voice,
 - **Literary (OLV):** So Yahweh’s anger blazed against Israel, and he declared, “Because this nation has violated the covenant I enjoined upon their fathers and refused to heed my voice,
-- **Dynamic (ODV):** So Yahweh’s anger burned against Israel, and he declared, “Because this nation has violated the covenant I laid down for their ancestors and has refused to obey my voice,
+- **Dynamic (ODV):** So Yahweh’s anger burned against Israel. He declared, “This nation has broken the covenant I laid on their ancestors and refused to obey me.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (2 of 4 HTa אַף mis-tags in Judges): Token #2 אַף (‘anger,’ H639) is again mis-tagged ‘HTa’ in OSHB inside וַיִּחַר־אַף יְהוָה (cf. 2:14; 3:8; 10:7); rendered strictly ‘anger’ across all three tiers (Swete LXX [B] ὠργίσθη θυμῷ Κύριος). Notice the poignant covenantal distancing: Yahweh calls Israel not עַמִּי (‘my people’) but הַגּוֹי הַזֶּה (‘this nation,’ locked גּוֹי H1471, normally reserved for Gentile nations!). Verb עָבְרוּ אֶת־בְּרִיתִי (‘crossed over / transgressed my covenant,’ עָבַר H5674 + locked בְּרִית H1285; Swete LXX [B] ἐγκατέλιπον ‘forsook’) echoes Deut 17:2 and Josh 7:11; 23:16. Contains H3068 #21 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ὠργίσθη θυμῷ Κύριος ἐν τῷ Ἰσραὴλ καὶ εἶπεν Ἀνθ᾽ ὧν ὅσα ἐγκατέλιπον τὸ ἔθνος τοῦτο τὴν διαθήκην μου ἥν ἐνετειλάμην τοῖς πατράσιν αὐτῶν, καὶ οὐκ εἰσήκουσαν τῆς φωνῆς μου,`
 
@@ -536,7 +536,7 @@
 
 - **Analytical (OAV):** I also will not continue [add] to dispossess a single-man from before their face from among the nations which Joshua left when he died.”
 - **Literary (OLV):** I myself will no longer dispossess before them even one of the nations Joshua left when he died.”
-- **Dynamic (ODV):** I will no longer drive out ahead of them a single one of the nations that Joshua left behind when he died.”
+- **Dynamic (ODV):** So I will no longer drive out a single one of the nations Joshua left behind when he died.”
 - *Exegetical Note:* Mirrors Israel’s refusal in v. 20 with emphatic divine reciprocity: גַּם־אֲנִי לֹא אוֹסִיף לְהוֹרִישׁ (‘I also will not add/continue to dispossess,’ Hiphil of יָסַף H3254 + לְהוֹרִישׁ H3423; Swete LXX [B] οὐ προσθήσω τοῦ ἐξᾶραι). Overrides automated homograph gloss ‘restore; repair’ on עָזַב (H5800, ‘left behind’). Closing temporal coordination עָזַב יְהוֹשֻׁעַ וַיָּמֹת (‘which Joshua left and he died,’ i.e., ‘left when he died’) is altered in Swete LXX (B) to ὧν κατέλιπεν Ἰησοῦς υἱὸς Ναυὴ ἐν τῇ γῇ· καὶ ἀφῆκεν (‘which Joshua son of Nun left in the land; and he left [them]’), dropping וַיָּמֹת. Direct divine speech closes here prior to the third-person narrator purpose clause in v. 22.
 - *Septuagint (Swete LXX):* `καί γε ἐγὼ οὐ προσθήσω τοῦ ἐξᾶραι ἄνδρα ἐκ προσώπου αὐτῶν ἀπὸ τῶν ἐθνῶν ὧν κατέλιπεν Ἰησοῦς υἱὸς Ναυὴ ἐν τῇ γῇ· καὶ ἀφῆκεν`
 
@@ -545,7 +545,7 @@
 
 - **Analytical (OAV):** —in-order to test Israel by them, whether they [are] keeping [guarding] [the] way of YHWH to walk in them [it], just-as their fathers kept [it], or not.
 - **Literary (OLV):** This was to test Israel through them, to see whether they would keep the way of Yahweh by walking in it, just as their fathers kept it, or not.
-- **Dynamic (ODV):** He did this to test Israel through those nations—to see whether or not they would faithfully keep Yahweh’s way and walk in it, just as their ancestors had done.
+- **Dynamic (ODV):** He did this to test Israel through them, to see whether or not they would keep Yahweh’s way and walk in it, just as their ancestors did.
 - *Exegetical Note:* Connects grammatically to v. 21 as a narrator-voiced theological purpose clause (shifting to third-person דֶּרֶךְ יְהוָה, ‘the way of Yahweh’). Piel infinitive נַסּוֹת (נָסָה H5254, ‘test / prove,’ cf. Deut 8:2; 13:3; Swete LXX [B] πειράσαι) reframes the surviving Canaanites as an ongoing covenant loyalty test (resumed in 3:1, 4). Uses locked שָׁמַר (H8104, ‘keep / guard’) twice. Notice MT’s subtle collective plural suffix לָלֶכֶת בָּם (‘to walk in them,’ treating singular דֶּרֶךְ as ‘ways’; retained literally with bracket clarification in OAV and smoothed to singular ‘in it’ in OLV/ODV, matching Swete LXX [B] ἐν αὐτῇ). Contains H3068 #22 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `τοῦ πειράσαι ἐν αὐτοῖς τὸν Ἰσραήλ, εἰ φυλάσσονται τὴν ὁδὸν Κυρίου πορεύεσθαι ἐν αὐτῇ, ὅν τρόπον ἐφύλαξαν οἱ πατέρες αὐτῶν, ἢ οὔ.`
 
@@ -554,7 +554,7 @@
 
 - **Analytical (OAV):** So YHWH left these nations, so-as-not to dispossess them quickly, and he did not give them into [the] hand of Joshua.
 - **Literary (OLV):** Therefore Yahweh left those nations in place without driving them out hastily, and did not deliver them into Joshua’s hand.
-- **Dynamic (ODV):** That is why Yahweh left those nations there instead of driving them out all at once, and did not hand them over to Joshua.
+- **Dynamic (ODV):** That is why Yahweh left those nations there instead of driving them out quickly. He did not hand them over to Joshua.
 - *Exegetical Note:* Rounds off the theological prologue of ch. 2 by harmonizing Israel’s unfinished conquest under Joshua with Yahweh’s sovereign testing purpose (also recalling Exod 23:29–30 and Deut 7:22, where gradual conquest prevents the land from becoming desolate). Hiphil wayyiqtol וַיַּנַּח (נוּחַ II, H3240, ‘left / allowed to remain,’ overriding automated gloss ‘rest; repose’) is rendered as a future tense in Swete LXX (B) (καὶ ἀφήσει Κύριος ‘and the Lord will leave’), whereas MT narrates past providence leading into 3:1. Contains H3068 #23 of 23 in ch. 2.
 - *Septuagint (Swete LXX):* `καὶ ἀφήσει Κύριος τὰ ἔθνη ταῦτα τοῦ μὴ ἐξᾶραι αὐτὰ τὸ τάχος, καὶ οὐ παρέδωκεν αὐτὰ ἐν χειρὶ Ἰησοῦ.`
 
@@ -567,7 +567,7 @@
 
 - **Analytical (OAV):** Now these [are] the nations which YHWH left to test Israel by them—all those who had not known any of [the] wars of Canaan—
 - **Literary (OLV):** Now these are the nations that Yahweh left to test Israel by them—all those who had not experienced any of the wars of Canaan—
-- **Dynamic (ODV):** These are the nations Yahweh left in the land to test all the Israelites who had never experienced any of the wars for Canaan—
+- **Dynamic (ODV):** These are the nations Yahweh left to test all the Israelites who had never experienced the wars for Canaan.
 - *Exegetical Note:* Resumes the concluding theme of 2:22–23 with a concrete inventory of the remaining border nations. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 3: 31 strictly prose verses (0 line breaks), 481 WLC tokens, strictly 15× H3068 (יְהוָה: vv. 1, 4, 7 [2×], 8, 9 [2×], 10 [2×], 12 [3×], 15 [2×], 28), 0× H3069/H136, 3× H430 (אֱלֹהִים: 1× ‘gods’ at v. 6, 2× ‘God’ at vv. 7, 20), 0 Ketiv/Qere pairs, 5 WLC paragraph starts (vv. 1, 7, 12, 15, 31), 1 OSHB HTa mis-tag for H639 אַף ‘anger’ (v. 8), and 31/31 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 3. Hiphil הִנִּיחַ (נוּחַ II, H3240, ‘left / allowed to remain,’ overriding automated gloss ‘rest; repose’) pairs with Piel infinitive לְנַסּוֹת (‘to test,’ H5254; Swete LXX [B] πειράσαι). Overrides automated OSHB gloss ‘merchant; s’ on proper noun כְּנָעַן (H3667, ‘Canaan’). Contains H3068 #1 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `Καὶ ταῦτα τὰ ἔθνη ἃ ἀφῆκεν Κύριος αὐτὰ ὥστε πειράσαι ἐν αὐτοῖς τὸν Ἰσραήλ, πάντας τοὺς μὴ ἐγνωκότας τοὺς πολέμους Χανάαν,`
 
@@ -576,7 +576,7 @@
 
 - **Analytical (OAV):** only in-order-that [the] generations of [the] sons of Israel might know, to teach them war—only those who formerly had not known them:
 - **Literary (OLV):** only so that the generations of the sons of Israel might know warfare, to teach war to those who formerly had not known it:
-- **Dynamic (ODV):** solely so that the succeeding generations of Israelites who had not fought before would learn the realities of warfare:
+- **Dynamic (ODV):** He did this solely so new generations who had not fought before would learn warfare.
 - *Exegetical Note:* Famous parenthetical verse with compressed Hebrew syntax: double restrictive particle רַק (‘only / solely,’ H7535) frames infinitive construct דַּעַת (here functioning verbally with subject דֹּרוֹת בְּנֵי־יִשְׂרָאֵל, ‘that the generations of Israel’s sons might know’), clarified by epexegetical Piel infinitive לְלַמְּדָם מִלְחָמָה (‘to teach them warfare,’ לָמַד H3925). The closing 3mp suffix on יְדָעוּם (‘had not known them’) looks back to feminine plural מִלְחֲמוֹת (‘wars’) in v. 1 (Swete LXX [B] οὐκ ἔγνωσαν αὐτά ‘had not known them,’ omitting דַּעַת). Thematically, Israel’s ‘warfare’ was meant to teach covenant dependence on Yahweh as Divine Warrior.
 - *Septuagint (Swete LXX):* `πλὴν διὰ τὰς γενεὰς υἱῶν Ἰσρηὰλ τοῦ διδάξαι αὐτοὺς πόλεμον, πλὴν οἱ ἔμπροθεν αὐτῶν οὐκ ἔγνωσαν αὐτά·`
 
@@ -585,7 +585,7 @@
 
 - **Analytical (OAV):** [the] five lords [rulers] of [the] Philistines, and all the Canaanite, and the Sidonian, and the Hivite dwelling-in Mount Lebanon, from Mount Baal-hermon as-far-as Lebo-hamath.
 - **Literary (OLV):** the five lords of the Philistines, all the Canaanites, the Sidonians, and the Hivites who inhabited Mount Lebanon, from Mount Baal-hermon as far as Lebo-hamath.
-- **Dynamic (ODV):** the five rulers of the Philistines, all the Canaanites, the Sidonians, and the Hivites living in the Lebanon mountains from Mount Baal-hermon to Lebo-hamath.
+- **Dynamic (ODV):** He left the five rulers of the Philistines, all the Canaanites, the Sidonians, and the Hivites living in the Lebanon mountains from Mount Baal-hermon to Lebo-hamath.
 - *Exegetical Note:* Catalogs the unconquered perimeter from southwest to far north (cf. Josh 13:2–6). Uses locked historical-glossary term סֶרֶן (H5633, ‘lord / ruler [of the Philistines]’; OAV ‘five lords [rulers] of [the] Philistines,’ OLV ‘five lords of the Philistines,’ ODV ‘five rulers of the Philistines’)—a non-Semitic (likely Aegean/Philistine) royal title for the five pentapolis chiefs (Gaza, Ashkelon, Ashdod, Ekron, Gath), widely linked to Greek tyrannos and rendered by Swete LXX (B) as τὰς πέντε σατραπίας τῶν ἀλλοφύλων (‘the five satrapies of the foreigners/Philistines’—the first of two ἀλλόφυλοι occurrences in ch. 3, cf. v. 31). לְבוֹא חֲמָת (Lebo-hamath, ‘Entrance of Hamath,’ modern Labweh in the northern Beqa Valley; Swete LXX [B] Λαβὼ Ἑμάθ) marks Israel’s traditional northern boundary (Num 34:8). Note Swete LXX (B) omits בַּעַל before Hermon (τοῦ ὄρους τοῦ Ἁερμών). Overrides automated gloss ‘villagers’ on הַחִוִּי (H2340, ‘the Hivite’).
 - *Septuagint (Swete LXX):* `τὰς πέντε σατραπίας τῶν ἀλλοφύλων καὶ πάντα τὸν Χαναναῖον καὶ τὸν Σιδώνιον καὶ τὸν Εὑαῖον τὸν κατοικοῦντα τὸν Λίβανον ἀπὸ τοῦ ὄρους τοῦ Ἁερμὼν ἕως Λαβὼ Ἑμάθ.`
 
@@ -594,7 +594,7 @@
 
 - **Analytical (OAV):** And they were [there] to test Israel by them, to know whether they would hear [obey] [the] commandments of YHWH which he commanded their fathers by [the] hand of Moses.
 - **Literary (OLV):** They remained to test Israel by them, to discern whether they would obey Yahweh’s commandments, which he issued to their fathers through Moses’s hand.
-- **Dynamic (ODV):** These nations were left to test Israel, to see whether they would obey the commands Yahweh had given their ancestors through Moses.
+- **Dynamic (ODV):** They remained to test Israel, to see if they would obey the commands Yahweh gave their ancestors through Moses.
 - *Exegetical Note:* Resumes the theological testing motif of 2:22 and 3:1, anchoring Israel’s fidelity directly to Mosaic Torah: מִצְוֺת יְהוָה אֲשֶׁר־צִוָּה אֶת־אֲבוֹתָם בְּיַד־מֹשֶׁה (locked מִצְוָה H4687 + שָׁמַע H8085; Swete LXX [B] τὰς ἐντολὰς Κυρίου ... ἐν χειρὶ Μωυσῆ). Idiom בְּיַד־מֹשֶׁה (‘by the hand of Moses,’ i.e., through Moses’s agency) is standard Pentateuchal diction (Exod 9:35; Lev 8:36; Num 4:37). Contains H3068 #2 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὥστε πειράσαι ἐν αὐτοῖς τὸν Ἰσραήλ, γνῶναι εἰ ἀκούσονται τὰς ἐντολὰς Κυρίου ἃς ἐνετείλατο τοῖς πατράσιν αὐτῶν ἐν χειρὶ Μωυσῆ.`
 
@@ -603,7 +603,7 @@
 
 - **Analytical (OAV):** So [the] sons of Israel dwelt in [the] midst of the Canaanite, the Hittite, and the Amorite, and the Perizzite, and the Hivite, and the Jebusite.
 - **Literary (OLV):** So the sons of Israel lived among the Canaanites, the Hittites, the Amorites, the Perizzites, the Hivites, and the Jebusites.
-- **Dynamic (ODV):** So the Israelites settled right among the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites.
+- **Dynamic (ODV):** So the Israelites lived among the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites.
 - *Exegetical Note:* Recites the classic sixfold list of pre-Israelite nations (echoing Exod 3:8, 17; 23:23; Deut 20:17; Josh 9:1; 12:8)—except now Israel dwells passively ‘in their midst’ (בְּקֶרֶב, reprising the sobering reversal of 1:32–33) instead of dispossessing them. Collective singular gentilics are rendered plural in OLV/ODV for natural English.
 - *Septuagint (Swete LXX):* `καὶ οἱ υἱοὶ Ἰσραὴλ κατῴκησαν ἐν μέσῳ τοῦ Χαναναίου καὶ τοῦ Χετταίου καὶ τοῦ Ἀμορραίου καὶ τοῦ Φερεζαίου καὶ τοῦ Εὑαίου καὶ τοῦ Ἰεβουσαίου·`
 
@@ -612,7 +612,7 @@
 
 - **Analytical (OAV):** And they took their daughters to themselves for wives, and their [own] daughters they gave to their sons, and they served their gods.
 - **Literary (OLV):** They took their daughters as wives for themselves, gave their own daughters to their sons, and served their gods.
-- **Dynamic (ODV):** They married the daughters of those peoples, gave their own daughters in marriage to their sons, and worshiped their gods.
+- **Dynamic (ODV):** They married their daughters, gave their own daughters to their sons, and worshiped their gods.
 - *Exegetical Note:* Records the exact covenant failure Moses warned against in Exod 34:16 and Deut 7:3–4: intermarriage leading directly to syncretism and idolatry! Notice the terse Hebrew pronominal juxtaposition (בְּנוֹתֵיהֶם ... וְאֶת־בְּנוֹתֵיהֶם, literally ‘their daughters ... and their [own] daughters,’ clarified smoothly across tiers). Uses locked עָבַד (H5647, ‘serve / worship’). Contains H430 #1 of 3 in ch. 3 (‘their gods,’ overriding automated gloss ‘rulers; judges’).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβον τὰς θυγατέρας αὐτῶν ἑαυτοῖς εἰς γυναῖκας, καὶ τὰς θυγατέρας αὐτῶν ἔδωκαν τοῖς υἱοῖς αὐτῶν, καὶ ἐλάτρευσαν τοῖς θεοῖς αὐτῶν.`
 
@@ -623,7 +623,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel did the evil in [the] eyes of YHWH, and they forgot YHWH their God, and they served the Baals and the Asherahs [sacred-poles].
 - **Literary (OLV):** And the sons of Israel did what was evil in the eyes of Yahweh; they forgot Yahweh their God and served the Baals and the Asherahs.
-- **Dynamic (ODV):** The Israelites did what was evil in Yahweh’s eyes; they forgot Yahweh their God and worshiped the Baals and the Asherahs.
+- **Dynamic (ODV):** The Israelites did evil in Yahweh’s sight. They forgot Yahweh their God and worshiped the Baals and the Asherahs.
 - *Exegetical Note:* Second WLC paragraph start of ch. 3, launching the first full judge cycle—Othniel (vv. 7–11), the paradigmatic model judge of the book. Pairs the signature apostasy refrain (2:11) with covenant ‘forgetting’ (וַיִּשְׁכְּחוּ, שָׁכַח H7911, echoing Deut 6:12; 8:11, 14). Uses locked historical-glossary pair הַבְּעָלִים (H1168, ‘the Baals’) and הָאֲשֵׁרוֹת (H842, ‘the Asherahs [sacred poles]’—the Canaanite mother goddess Asherah and/or her wooden cultic poles; Swete LXX [B] renders τοῖς ἄλσεσιν ‘the sacred groves’). Overrides automated glosses on עַיִן (H5869, ‘spring’) and אֱלֹהִים (H430, #2 of 3 in ch. 3, here capitalized ‘God’). Contains H3068 #3–4 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `Καὶ ἐποίησαν οἱ υἱοὶ Ἰσραὴλ τὸ πονηρὸν ἐναντίον Κυρίου, καὶ ἐπελάθοντο Κυρίου τοῦ θεοῦ αὐτῶν, καὶ ἐλάτρευσαν τοῖς Βααλεὶμ καὶ τοῖς ἄλσεσιν.`
 
@@ -632,7 +632,7 @@
 
 - **Analytical (OAV):** So [the] anger of YHWH burned against Israel, and he sold them into [the] hand of Cushan-rishathaim king of Aram-naharaim; and [the] sons of Israel served Cushan-rishathaim eight years.
 - **Literary (OLV):** Therefore the anger of Yahweh blazed against Israel, and he sold them into the hand of Cushan-rishathaim king of Aram-naharaim; and the sons of Israel served Cushan-rishathaim eight years.
-- **Dynamic (ODV):** So Yahweh’s anger burned against Israel, and he sold them into the power of King Cushan-rishathaim of Aram-naharaim. The Israelites were subject to Cushan-rishathaim for eight years.
+- **Dynamic (ODV):** Yahweh’s anger burned against Israel, and he sold them to King Cushan-rishathaim of Aram-naharaim. The Israelites served him for eight years.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (3 of 4 HTa אַף mis-tags in Judges): Token #2 אַף (‘anger,’ H639) is mis-tagged ‘HTa’ (particle) in OSHB inside וַיִּחַר־אַף יְהוָה (cf. 2:14, 20; 10:7); rendered strictly ‘anger’ across all three tiers (Swete LXX [B] ὠργίσθη θυμῷ Κύριος). The oppressor’s name כּוּשַׁן רִשְׁעָתַיִם (Cushan-rishathaim, H3573) exhibits a classic Hebrew satirical vocalization meaning ‘Cushan of Double-Wickedness’ (from רֶשַׁע ‘wickedness’ with dual ending -tayim, rhyming with his homeland אֲרַם נַהֲרָיִם, Aram-naharaim, ‘Aram of the Two Rivers’ / upper Mesopotamia; Swete LXX [B] βασιλέως ποταμῶν Συρίας). Notice the ironic verb pun: because Israel ‘served’ (עָבַד, v. 7) foreign gods, they are forced to ‘serve’ (עָבַד, v. 8) a foreign king! Contains H3068 #5 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `καὶ ὠργίσθη θυμῷ Κύριος ἐν τῷ Ἰσραήλ, καὶ ἀπέδοτο αὐτοὺς ἐν χειρὶ Χουσαρσαθάιμ βασιλέως ποταμῶν Συρίας. καὶ ἐδούλευσαν οἱ υἱοὶ Ἰσραὴλ τῷ Χουσαρσαθάιμ ἔτη ὀκτώ.`
 
@@ -641,7 +641,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel cried-out to YHWH, and YHWH raised-up a deliverer [savior] for [the] sons of Israel, and he saved [delivered] them—Othniel son of Kenaz, [the] brother of Caleb, the younger than he.
 - **Literary (OLV):** Then the sons of Israel cried out to Yahweh, and Yahweh raised up a deliverer for the sons of Israel who saved them: Othniel son of Kenaz, Caleb’s younger brother.
-- **Dynamic (ODV):** When the Israelites cried out to Yahweh, Yahweh raised up a deliverer for them who rescued them—Othniel son of Kenaz, Caleb’s younger brother.
+- **Dynamic (ODV):** When the Israelites cried out to Yahweh, Yahweh raised up a deliverer to save them: Othniel son of Kenaz, Caleb’s younger brother.
 - *Exegetical Note:* Introduces the cry-and-deliverance arc: וַיִּזְעֲקוּ (זָעַק H2199, ‘cried out in distress’) prompts Yahweh to raise up a מוֹשִׁיעַ (Hiphil participle of locked יָשַׁע H3467, ‘savior / deliverer’; Swete LXX [B] σωτῆρα). Othniel son of Kenaz—the proven Judean hero of 1:13—steps forward as the textbook judge, embodying tribal unity and orthodoxy without a single moral flaw. Note that token #19 מִמֶּנּוּ (‘than he,’ comparative מִן + 3ms) IS properly tagged HR/Sp3ms here in OSHB (contrast the erroneous Sp1cp tag on the identical phrase in 1:13!). Overrides automated Athbash gloss ‘Leb Qamay’ on Hiphil וַיָּקֶם (קוּם H6965). Contains H3068 #6–7 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `καὶ ἐκέκραξαν οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον· καὶ ἤγειρεν Κύριος σωτῆρα τῷ Ἰσραήλ, καὶ ἔσωσεν αὐτούς, τὸν Γοθονιὴλ υἱὸν Κενὲζ ἀδελφοῦ Χαλὲβ τὸν νεώτερον ὑπὲρ αὐτόν.`
 
@@ -650,7 +650,7 @@
 
 - **Analytical (OAV):** And [the] Spirit of YHWH came upon him, and he judged Israel; and he went-out to war, and YHWH gave into his hand Cushan-rishathaim king of Aram, and his hand prevailed over Cushan-rishathaim.
 - **Literary (OLV):** The Spirit of Yahweh came upon him, and he judged Israel. He marched out to war, and Yahweh delivered Cushan-rishathaim king of Aram into his hand, so that his hand overpowered Cushan-rishathaim.
-- **Dynamic (ODV):** The Spirit of Yahweh came upon him, and he became Israel’s judge. When he marched out to war, Yahweh handed King Cushan-rishathaim of Aram over to him, and Othniel overpowered him.
+- **Dynamic (ODV):** The Spirit of Yahweh came on him, and he judged Israel. He marched to war, and Yahweh handed King Cushan-rishathaim of Aram over to him. Othniel defeated him.
 - *Exegetical Note:* First appearance in Judges of charismatic empowerment by רוּחַ־יְהוָה (locked H7307 + H3068: ‘Spirit of YHWH’ / ‘Spirit of Yahweh’; cf. 6:34; 11:29; 13:25; 14:6, 19; 15:14). Note the canonical sequence: Spirit empowerment precedes both judicial leadership (וַיִּשְׁפֹּט, locked שָׁפַט H8199, ‘judged’) and military campaign (וַיֵּצֵא לַמִּלְחָמָה). MT shortens Cushan’s title from ‘Aram-naharaim’ (v. 8) to ‘Aram’ (H758), whereas Swete LXX (B) harmonizes to βασιλέα Συρίας ποταμῶν. Overrides automated gloss ‘forasmuch as’ on עָלָיו / עַל (H5921). Contains H3068 #8–9 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐπ᾽ αὐτὸν πνεῦμα Κυρίου, καὶ ἔκρινεν τὸν Ἰσραήλ. καὶ ἐξῆλθεν εἰς πόλεμον πρὸς Χουσαρσαθάιμ· καὶ παρέδωκεν Κύριος ἐν χειρὶ αὐτοῦ τὸν Χουσαρσαθάιμ βασιλέα Συρίας ποταμῶν, καὶ ἐκραταιώθη χεὶρ αὐτοῦ ἐπὶ τὸν Χουσαρσαθάιμ.`
 
@@ -659,7 +659,7 @@
 
 - **Analytical (OAV):** And the land had-rest forty years; and Othniel son of Kenaz died.
 - **Literary (OLV):** So the land had rest for forty years. Then Othniel son of Kenaz died.
-- **Dynamic (ODV):** So the land enjoyed peace for forty years, until Othniel son of Kenaz died.
+- **Dynamic (ODV):** The land had peace for forty years, until Othniel son of Kenaz died.
 - *Exegetical Note:* Establishes the classic rest formula of Judges: וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה (Qal of שָׁקַט H8252, ‘was quiet / undisturbed / had rest,’ echoing Josh 11:23; 14:15; recurring at Judg 3:30; 5:31; 8:28; Swete LXX [B] ἡσύχασεν ἡ γῆ). Forty years represents a full biblical generation of shalom. Uses locked אֶרֶץ (H776, ‘land’).
 - *Septuagint (Swete LXX):* `καὶ ἡσύχασεν ἡ γῆ τεσσεράκοντα ἔτη· καὶ ἀπέθανεν Γοθονιὴν υἱὸς Κενέζ.`
 
@@ -670,7 +670,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel again [added to] did the evil in [the] eyes of YHWH; and YHWH strengthened Eglon king of Moab against Israel, because they had done the evil in [the] eyes of YHWH.
 - **Literary (OLV):** Again the sons of Israel did what was evil in the eyes of Yahweh; and Yahweh strengthened Eglon king of Moab against Israel, because they had done what was evil in the eyes of Yahweh.
-- **Dynamic (ODV):** Once again the Israelites did what was evil in Yahweh’s eyes, so Yahweh gave King Eglon of Moab power over Israel because they had done what was evil in Yahweh’s eyes.
+- **Dynamic (ODV):** Again the Israelites did evil in Yahweh’s sight. Because they did evil in Yahweh’s sight, Yahweh strengthened King Eglon of Moab against Israel.
 - *Exegetical Note:* Third WLC paragraph start of ch. 3, opening the vivid Ehud narrative (vv. 12–30). Hiphil וַיֹּסִפוּ (יָסַף H3254, ‘added / did again’) signals the recurring cycle (cf. 4:1; 10:6; 13:1). Piel וַיְחַזֵּק (חָזַק H2388, ‘strengthened / empowered’) emphasizes Yahweh’s sovereign agency even behind Moab’s dominance. The Moabite king’s name עֶגְלוֹן (Eglon, H5700) puns bitingly on Hebrew עֵגֶל (‘calf / fatted bullock’), setting up the grotesque satire of vv. 17, 22, 29! Preserves all 3× H3068 tokens (#10–12 of 15 in ch. 3) identically across all three tiers and overrides automated glosses on עַיִן (H5869) and עַל (H5921).
 - *Septuagint (Swete LXX):* `Καὶ προσέθεντο οἱ υἱοὶ Ἰσραὴλ ποιῆσαι τὸ πονηρὸν ἐνώπιον Κυρίου· καὶ ἐνίσχυσεν Κύριος τὸν Ἐγλὼν βασιλέα Μωὰβ ἐπὶ τὸν Ἰσραήλ, διὰ τὸ πεποιηκέναι αὐτοὺς τὸ πονηρὸν ἔναντι Κυρίου.`
 
@@ -679,7 +679,7 @@
 
 - **Analytical (OAV):** And he gathered to himself [the] sons of Ammon and Amalek, and he went and struck Israel, and they took-possession-of [the] City of Palms.
 - **Literary (OLV):** Eglon rallied to his side the Ammonites and the Amalekites, marched out and struck Israel down, and took possession of the City of Palms.
-- **Dynamic (ODV):** Eglon allied himself with the Ammonites and Amalekites, marched out to defeat Israel, and seized Jericho, the City of Palms.
+- **Dynamic (ODV):** Eglon allied with the Ammonites and Amalekites, marched out to defeat Israel, and seized the City of Palms.
 - *Exegetical Note:* Eglon forges a Transjordanian and steppe coalition—Moab, Ammon (traditional kinsmen east of the Jordan), and Amalek (Israel’s perennial wilderness foe, Exod 17:8–16)—crosses the Jordan, and seizes עִיר הַתְּמָרִים (‘the City of Palms,’ Jericho, cf. 1:16; Deut 34:3), establishing a humiliating Moabite foothold directly inside Benjaminite territory! MT switches to plural וַיִּירְשׁוּ (‘and they possessed,’ embracing the coalition; Swete LXX [B] keeps singular ἐκληρονόμησεν and adds πάντας ‘all’ before Ammon).
 - *Septuagint (Swete LXX):* `καὶ συνήγαγεν πρὸς ἑαυτὸν πάντας τοὺς υἱοὺς Ἀμμὼν καὶ Ἀμαλήκ, καὶ ἐπορεύθη καὶ ἐπάταξεν τὸν Ἰσραήλ, καὶ ἐκληρονόμησεν τὴν πόλιν τῶν φοινίκων.`
 
@@ -688,7 +688,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel served Eglon king of Moab eighteen years.
 - **Literary (OLV):** And the sons of Israel served Eglon king of Moab eighteen years.
-- **Dynamic (ODV):** The Israelites were subject to King Eglon of Moab for eighteen years.
+- **Dynamic (ODV):** The Israelites served King Eglon of Moab for eighteen years.
 - *Exegetical Note:* Eighteen years of servitude (more than double the eight years under Cushan-rishathaim in v. 8) marks the intensifying cost of each relapse. Uses locked עָבַד (H5647, ‘served’) and מֶלֶךְ (H4428, ‘king’). Swete LXX (B) writes Ἐγλώμ (varying from Ἐγλών in v. 12).
 - *Septuagint (Swete LXX):* `καὶ ἐδούλευσαν οἱ υἱοὶ Ἰσραὴλ τῷ Ἐγλὼμ βασιλεῖ Μωὰβ ἔτη δέκα ὀκτώ.`
 
@@ -697,7 +697,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel cried-out to YHWH, and YHWH raised-up for them a deliverer [savior]: Ehud son of Gera, a Benjaminite, a man restricted [bound] of his right hand; and [the] sons of Israel sent by his hand tribute [an offering] to Eglon king of Moab.
 - **Literary (OLV):** Then the sons of Israel cried out to Yahweh, and Yahweh raised up a deliverer for them: Ehud son of Gera, the Benjaminite, a left-handed man. By his hand the sons of Israel sent tribute to Eglon king of Moab.
-- **Dynamic (ODV):** Then the Israelites cried out to Yahweh, and Yahweh raised up a deliverer for them: Ehud son of Gera, a Benjaminite who was left-handed. The Israelites sent him to carry their tribute to King Eglon of Moab.
+- **Dynamic (ODV):** Then the Israelites cried out to Yahweh, and Yahweh raised up a deliverer: Ehud son of Gera, a left-handed Benjaminite. Israel sent him to deliver tribute to King Eglon of Moab.
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 3. FAMOUS HEBREW IRONY & WORDPLAY: Ehud is בֶּן־הַיְמִינִי (‘a Benjaminite,’ literally ‘son of the right hand,’ H1145), yet he is אִישׁ אִטֵּר יַד־יְמִינוֹ (literally ‘a man restricted/bound in his right hand,’ אִטֵּר H334 + יָד + יָמִין, cf. the elite left-handed Benjaminite slingers in 20:16)—an apparent disability or specialized left-handedness that turns into a decisive tactical advantage! SWETE LXX (B) VARIANT: Codex Vaticanus renders אִטֵּר יַד־יְמִינוֹ as ἄνδρα ἀμφοτεροδέξιον (‘an ambidextrous man’) and omits the second Κύριος before ‘raised up.’ Notice also the ominous double entendre on locked מִנְחָה (H4503, ‘tribute / offering,’ OAV ‘tribute [offering],’ OLV/ODV ‘tribute’)—the same word used for a sacrificial offering brought near (v. 17 הַקְרִיב) to the ‘fatted calf’ Eglon! Overrides automated Athbash gloss ‘Leb Qamay’ on וַיָּקֶם (H6965). Contains H3068 #13–14 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `καὶ ἐκέκραξαν οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον· καὶ ἤγειρεν αὐτοῖς σωτῆρα τὸν Ἀὼδ υἱὸν Γηρὰ υἱὸν τοῦ Ἰεμενεί, ἄνδρα ἀμφοτεροδέξιον. καὶ ἐξαπέστειλαν οἱ υἱοὶ Ἰσραὴλ δῶρα ἐν χειρὶ αὐτοῦ τῷ Ἐγλὼμ βασιλεῖ Μωάβ.`
 
@@ -706,7 +706,7 @@
 
 - **Analytical (OAV):** And Ehud made for himself a sword, and to it [were] two edges [lit. mouths], a short-cubit [gomed] its length; and he girded it beneath his garment upon his right thigh.
 - **Literary (OLV):** Now Ehud made for himself a two-edged dagger a short cubit long, and he strapped it under his garment on his right thigh.
-- **Dynamic (ODV):** Ehud forged for himself a double-edged dagger about eighteen inches long and strapped it underneath his clothing on his right thigh.
+- **Dynamic (ODV):** Ehud made a double-edged dagger about eighteen inches long and strapped it under his clothes on his right thigh.
 - *Exegetical Note:* Rich in precise weapon craft and a famous hapax legomenon: חֶרֶב וְלָהּ שְׁנֵי פֵיוֹת (lit. ‘a sword having two mouths/edges,’ i.e., a short double-edged thrusting dagger without a crossguard so it could disappear hilt and all, v. 22). Its length is גֹּמֶד (gōmed, H1574, hapax legomenon in MT), defined by BDB as a short cubit from elbow to clenched knuckles (roughly 15–18 inches; Swete LXX [B] σπιθαμῆς ‘a span,’ about 9 inches). Strapping the blade on his RIGHT thigh (יֶרֶךְ יְמִינוֹ) under his outer tunic/garment (מַדָּיו, H4055) bypassed guards accustomed to frisking right-handed visitors’ left hips! Overrides automated gloss ‘forasmuch as’ on עַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ἑαυτῷ Ἀὼδ μάχαιραν δίστομον, σπιθαμῆς τὸ μῆκος αὐτῆς, καὶ περιεζώσατο αὐτὴν ὑπὸ τὸν μανδύαν ἐπὶ τὸν μηρὸν τὸν δεξιὸν αὐτοῦ.`
 
@@ -715,7 +715,7 @@
 
 - **Analytical (OAV):** And he brought-near [presented] the tribute [offering] to Eglon king of Moab; now Eglon [was] a very fat man.
 - **Literary (OLV):** He brought the tribute near to Eglon king of Moab. Now Eglon was an exceedingly fat man.
-- **Dynamic (ODV):** He presented the tribute to King Eglon of Moab, who was an enormously fat man.
+- **Dynamic (ODV):** He presented the tribute to King Eglon of Moab. Now Eglon was an enormously fat man.
 - *Exegetical Note:* Deepens the biting sacrificial parody: Hiphil וַיַּקְרֵב אֶת־הַמִּנְחָה (‘brought near/presented the tribute/offering,’ קָרַב H7126 + locked מִנְחָה H4503) is standard Levitical terminology for bringing a sacrifice to the altar, while בָּרִיא (H1277, ‘fat / plump’) is the exact adjective used of fatted sacrificial cattle (Gen 41:2; Ezek 34:3)—ironically casting ‘Calf-king’ Eglon as the fatted victim fattened on Israel’s tribute! Remarkably, Swete LXX (B) replaces ‘fat’ with ἀστεῖος σφόδρα (‘a very urbane/refined/handsome man,’ either softening the satire or reflecting a very different lexical tradition).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη καὶ προσήνεγκεν τὰ δῶρα Ἐγλὼμ βασιλεῖ Μωάβ· καὶ Ἐγλὼμ ἀνὴρ ἀστεῖος σφόδρα.`
 
@@ -724,7 +724,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when he had finished presenting the tribute [offering], that he sent-away the people carrying the tribute [offering].
 - **Literary (OLV):** Once Ehud had finished delivering the tribute, he dismissed the bearers who had carried it.
-- **Dynamic (ODV):** As soon as he finished delivering the tribute, Ehud sent the Israelite porters who had carried it back home.
+- **Dynamic (ODV):** Once Ehud finished delivering the tribute, he dismissed the men who had carried it.
 - *Exegetical Note:* Demonstrates Ehud’s careful planning: he escorts the Israelite tribute-bearers (הָעָם נֹשְׂאֵי הַמִּנְחָה, overriding automated gloss ‘kinsman’ on הָעָם H5971) safely out of palace reach before returning alone for the assassination. Swete LXX (B) supplies Ehud’s name explicitly (Ἀώδ) and trims הָעָם to τοὺς φέροντας τὰ δῶρα (‘those carrying the gifts’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἡνίκα συνετέλεσεν Ἀὼδ προσφέρων τὰ δῶρα, καὶ ἐξαπέστειλεν τοὺς φέροντας τὰ δῶρα·`
 
@@ -733,7 +733,7 @@
 
 - **Analytical (OAV):** But he himself turned-back from the carved-images [sculpted-stones] which [were] beside Gilgal, and he said, “A secret word [matter] [is] to me for you [sg.], O king.” And he said, “Hush [Silence]!” And all those standing by him went-out from before him.
 - **Literary (OLV):** Yet he himself turned back at the carved stones beside Gilgal and declared, “I bear a secret word for you, O king.” “Silence!” the king ordered. So every attendant withdrew from his presence.
-- **Dynamic (ODV):** He himself, however, turned back at the carved stone idols near Gilgal and returned to the king, saying, “I have a secret word for you, Your Majesty.” Eglon commanded, “Silence!” and all his attendants left the room.
+- **Dynamic (ODV):** Yet he turned back at the carved stones near Gilgal and said, “I have a secret message for you, Your Majesty.” “Silence!” the king ordered. All his attendants stepped out.
 - *Exegetical Note:* הַפְּסִילִים (H6456, cognate with locked פֶּסֶל H6459, ‘carved images / sculpted stones’; Swete LXX [B] τῶν γλυπτῶν; cf. v. 26) marked a landmark near Gilgal—possibly Moabite boundary-idols erected near Israel’s sacred crossing site, or quarried stone pillars. Ehud’s lure exploits the classic Hebrew double meaning of דָּבָר (locked H1697, ‘word / message’ AND ‘thing / affair’): דְּבַר־סֵתֶר (‘a secret word/thing,’ H5643)! Eglon’s curt imperative הָס (‘Hush! Silence!,’ H2013; Swete LXX [B] Σιώπα) serves as a royal dismissal of courtiers (all ‘those standing over/by him,’ הָעֹמְדִים עָלָיו, overriding automated gloss ‘forasmuch as’ on עַל H5921).
 - *Septuagint (Swete LXX):* `καὶ αὐτὸς ὑπέστρεψεν ἀπὸ τῶν γλυπτῶν τῶν μετὰ τῆς Γαλγάλ, καὶ εἶπεν Ἀώδ Λόγος μοι κρύφιος πρὸς σέ, βασιλεῦ. καὶ εἶπεν Ἐγλὼμ πρὸς αὐτόν Σιώπα· καὶ ἐξαπέστειλεν ἀφ᾽ ἑαυτοῦ πάντας τοὺς ἐφεστῶτας ἐπ᾽ αὐτόν.`
 
@@ -742,7 +742,7 @@
 
 - **Analytical (OAV):** And Ehud came-in to him—now he [was] sitting in the upper-chamber of coolness which [belonged] to him alone. And Ehud said, “A word [matter] of God [is] to me for you [sg.].” And he arose from upon the throne [seat].
 - **Literary (OLV):** Ehud entered to him where he sat alone in his cool upper chamber and said, “I bear a word from God for you.” At that, the king rose from his throne.
-- **Dynamic (ODV):** Ehud approached him as he sat alone in his cool upper room and said, “God has a message for you.” As the king rose from his seat,
+- **Dynamic (ODV):** Ehud approached him as he sat alone in his cool upper room. “I have a message from God for you,” Ehud said. As the king rose from his seat,
 - *Exegetical Note:* עֲלִיַּת הַמְּקֵרָה (‘the roof-chamber of coolness,’ H5944 + H4747; Swete LXX [B] ἐν τῷ ὑπερῴῳ τῷ θερινῷ ‘in the summer upper room’) was a breezy rooftop reception chamber built to escape the scorching Jericho heat. Ehud escalates from ‘a secret word’ (v. 19) to דְּבַר־אֱלֹהִים (‘a word/thing from God,’ H430 #3 of 3 in ch. 3, using generic אֱלֹהִים so the pagan king rises reverently to receive an oracle!). Notice how Eglon rising from his כִּסֵּא (locked H3678, ‘throne / seat’; Swete LXX [B] adds ἐγγὺς αὐτοῦ ‘close to him’) brings his unprotected torso right into Ehud’s strike zone. Overrides automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (H6965) and ‘forasmuch as’ on מֵעַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ Ἀὼδ εἰσῆλθεν πρὸς αὐτόν· καὶ αὐτὸς ἐκάθητο ἐν τῷ ὑπερῴῳ τῷ θερινῷ τῷ ἑαυτοῦ μονώτατος. καὶ εἶπεν Ἀώδ Λόγος θεοῦ μοι πρὸς σέ, βασιλεῦ. καὶ ἐξανέστη ἀπὸ τοῦ θρόνου Ἐγλὼμ ἐγγὺς αὐτοῦ.`
 
@@ -751,7 +751,7 @@
 
 - **Analytical (OAV):** And Ehud stretched-out his left hand, and took the sword from upon his right thigh, and thrust it into his belly.
 - **Literary (OLV):** Ehud reached with his left hand, drew the dagger from his right thigh, and plunged it into his belly.
-- **Dynamic (ODV):** Ehud reached with his left hand, drew the dagger from his right thigh, and plunged it into Eglon’s belly.
+- **Dynamic (ODV):** Ehud reached with his left hand, pulled the dagger from his right thigh, and plunged it into Eglon’s belly.
 - *Exegetical Note:* Terse, cinematic three-verb sequence—וַיִּשְׁלַח ... וַיִּקַּח ... וַיִּתְקָעֶהָ (Qal wayyiqtols of שָׁלַח ‘stretched out,’ לָקַח ‘took,’ and תָּקַע H8628 ‘thrust/drove in’—the exact verb later used for Ehud’s shofar blast in v. 27 and Jael’s tent peg in 4:21!). Swete LXX (B) opens with a smoothing temporal transition: καὶ ἐγένετο ἅμα τῷ ἀναστῆναι αὐτόν (‘and it happened as soon as he stood up’). Overrides automated gloss ‘forasmuch as’ on מֵעַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἅμα τῷ ἀναστῆναι αὐτόν, καὶ ἐξέτεινεν Ἀὼδ τὴν χεῖρα τὴν ἀριστερὰν αὐτοῦ καὶ ἔλαβεν τὴν μάχαιραν ἐπάνωθεν τοῦ μηροῦ αὐτοῦ τοῦ δεξιοῦ καὶ ἐνέπηξεν αὐτὴν ἐν τῇ κοιλίᾳ αὐτοῦ,`
 
@@ -760,7 +760,7 @@
 
 - **Analytical (OAV):** And even the hilt went-in after the blade, and the fat closed behind [over] the blade, for he did not draw-out the sword from his belly; and the refuse [excrement] came-out.
 - **Literary (OLV):** The very hilt sank in after the blade, and the fat sealed around the blade, for Ehud did not withdraw the dagger from his belly; and the waste came out.
-- **Dynamic (ODV):** Even the handle sank in after the blade, and the fat closed over it because Ehud did not pull the dagger back out of his belly; and Eglon’s bowels emptied.
+- **Dynamic (ODV):** Even the handle sank in behind the blade. The fat closed over it because Ehud left the dagger inside, and Eglon’s bowels emptied.
 - *Exegetical Note:* Graphic yet controlled satirical climax featuring the famous hapax legomenon הַפַּרְשְׁדֹנָה (H6574, with directional/adverbial ending -â). Two primary scholarly interpretations exist: (1) anatomical/fecal sense (BDB H6574 ‘fœces,’ connected to Hebrew פֶּרֶשׁ ‘dung/intestinal contents’—‘and the refuse/excrement came out,’ explaining why the servants later think Eglon is relieving himself in v. 24; followed in primary tiers); (2) architectural/spatial sense cognate with Akkadian parašdinnu (‘opening / rear passage / vent’—either ‘and it [the blade] came out the back’ or ‘and he [Ehud] went out through the rear/vent’). TEXT-CRITICAL NOTE: Swete LXX (B) omits וַיֵּצֵא הַפַּרְשְׁדֹנָה completely, ending v. 22 at ἐκ τῆς κοιλίας αὐτοῦ (‘out of his belly’). Notice also הַלַּהַב (H3851, ‘the flashing blade,’ literally ‘flame’; Swete LXX [B] τῆς φλογός ‘the flame’).
 - *Septuagint (Swete LXX):* `καὶ ἐπεισήνεγκεν καί γε τὴν λαβὴν ὀπίσω τῆς φλογός· καὶ ἀπέκλεισεν τὸ στέαρ κατὰ τῆς φλογός, ὅτι οὐκ ἐξέσπασεν τὴν μάχαιραν ἐκ τῆς κοιλίας αὐτοῦ.`
 
@@ -769,7 +769,7 @@
 
 - **Analytical (OAV):** And Ehud went-out into the porch [colonnade], and shut [the] doors of the upper-chamber behind him, and bolted [locked] [them].
 - **Literary (OLV):** Then Ehud went out into the colonnade, shut the doors of the upper chamber behind him, and bolted them.
-- **Dynamic (ODV):** Then Ehud slipped out onto the porch, pulled the doors of the upper chamber shut behind him, and locked them.
+- **Dynamic (ODV):** Then Ehud slipped out onto the porch, shut the doors of the upper room behind him, and locked them.
 - *Exegetical Note:* Features a second consecutive architectural hapax legomenon: הַמִּסְדְּרוֹנָה (H4528, from סֵדֶר ‘row/order’ with directional -â, denoting a pillared porch, colonnade, or vestibule; Swete LXX [B] renders τὴν προστάδα ‘the porch’ and adds a doublet καὶ ἐξῆλθεν τοὺς διατεταγμένους ‘and went past the guards/attendants’). Closing weqatal/qatal וְנָעָל (נָעַל H5274, ‘bolted/locked,’ with silent resumptive object) shows Ehud trapping the scene behind a secured door—probably slipping the bolt shut from the outside or latching it before exiting via the porch.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν Ἀὼδ τὴν προστάδα, καὶ ἐξῆλθεν τοὺς διατεταγμένους, καὶ ἀπέκλεισεν τὰς θύρας τοῦ ὑπερῴου κατ᾽ αὐτοῦ, καὶ ἐσφήνωσεν.`
 
@@ -778,7 +778,7 @@
 
 - **Analytical (OAV):** And he went-out, and his servants came-in and saw, and behold, [the] doors of the upper-chamber [were] locked; and they said, “Surely he [is] covering his feet in [the] inner-room of the cool-chamber.”
 - **Literary (OLV):** After he had gone out, the king’s servants came and looked, and behold, the doors of the upper chamber stood locked; so they said, “Surely he is covering his feet in the inner room of the cool chamber.”
-- **Dynamic (ODV):** After Ehud had left, Eglon’s servants came back and saw that the doors to the upper room were locked. They said to one another, “He must be relieving himself in the inner room of his cool chamber.”
+- **Dynamic (ODV):** After he left, the king’s servants saw the locked doors and said, “He’s probably relieving himself in the inner room of his cool chamber.”
 - *Exegetical Note:* Masterpiece of dry narrative irony! The courtiers assume Eglon is inside the inner closet (חֲדַר הַמְּקֵרָה, H2315 + H4747) because of the locked doors (and possibly the odor from v. 22). Classic Hebrew euphemism מֵסִיךְ הוּא אֶת־רַגְלָיו (Hiphil participle of סָכַךְ H5526, literally ‘he is covering/screening his feet,’ i.e., squatting in a robe to relieve himself; cf. 1 Sam 24:3[4]; Swete LXX [B] ἀποκενοῖ τοὺς πόδας αὐτοῦ ‘emptying his feet’) is preserved transparently in OAV/OLV and rendered idiomatically in ODV.
 - *Septuagint (Swete LXX):* `καὶ αὐτὸς ἐξῆλθεν· καὶ οἱ παῖδες αὐτοῦ ἐπῆλθον καὶ εἶδον, καὶ ἰδοὺ αἱ θύραι τοῦ ὑπερῴου ἐσφηνωμέναι· καὶ εἶπαν Μή ποτε ἀποκενοῖ τοὺς πόδας αὐτοῦ ἐν τῷ ταμείῳ τῷ θερινῷ;`
 
@@ -787,7 +787,7 @@
 
 - **Analytical (OAV):** And they waited until embarrassment [shame], and behold, he [was] not opening [the] doors of the upper-chamber; so they took the key and opened [them], and behold, their lord [was] fallen to-the-ground, dead!
 - **Literary (OLV):** They waited until they grew embarrassed, and still he did not open the doors of the upper chamber; so they took the key and unlocked them, and behold, their lord lay fallen on the floor, dead!
-- **Dynamic (ODV):** They waited until they became utterly embarrassed, yet he still did not open the doors of the upper room. Finally they fetched the key and opened them—and there lay their master, sprawled dead on the floor!
+- **Dynamic (ODV):** They waited until they grew embarrassed, yet he still did not open the doors. Finally they took the key and unlocked them. There lay their master dead on the floor!
 - *Exegetical Note:* Idiomatic וַיָּחִילוּ עַד־בּוֹשׁ (‘and they waited anxiously to the point of embarrassment/bewilderment,’ Qal of חוּל/יָחַל ‘wait,’ overriding automated homograph gloss ‘whirl; dance; writhe’ on H2342; cf. 2 Kgs 2:17; 8:11; Swete LXX [B] ὑπέμειναν ἕως ᾐσχύνοντο) buys Ehud precious escape time. Double presentative וְהִנֵּה (‘and behold ... and behold,’ token #4 pointed unusually וְהְנֵּה with sheva in WLC) dramatizes the servants’ horrified discovery, ending on the blunt staccato participle triad נֹפֵל אַרְצָה מֵת (‘fallen to-the-ground, dead!’—echoed directly when Barak discovers Sisera in 4:22). First appearance of מַפְתֵּחַ (‘key,’ H4668, an ancient wooden bolt-lifting key; Swete LXX [B] τὴν κλεῖδα).
 - *Septuagint (Swete LXX):* `καὶ ὑπέμειναν ἕως ᾐσχύνοντο. καὶ ἰδοὺ οὐκ ἔστιν ὁ ἀνοίγων τὰς θύρας τοῦ ὑπερῴου· καὶ ἔλαβον τὴν κλεῖδα καὶ ἤνοιξαν, καὶ ἰδοὺ ὁ κύριος αὐτῶν πεπτωκὼς ἐπὶ τὴν γῆν τεθνηκώς.`
 
@@ -796,7 +796,7 @@
 
 - **Analytical (OAV):** Now Ehud had slipped-away while they tarried; and he himself passed-beyond the carved-images [sculpted-stones] and escaped to Seirah.
 - **Literary (OLV):** Meanwhile Ehud had escaped while they delayed; he passed beyond the carved stones and fled safely to Seirah.
-- **Dynamic (ODV):** While they had been hesitating, Ehud had already made his escape; he slipped past the carved stone idols and reached safety at Seirah.
+- **Dynamic (ODV):** While they hesitated, Ehud escaped. He passed the carved stones and reached safety at Seirah.
 - *Exegetical Note:* Subject-first disjunctive clause וְאֵהוּד נִמְלַט (‘Now Ehud had slipped away,’ Niphal of מָלַט H4422) functions pluperfectly during the servants’ delay (עַד הִתְמַהְמְהָם, Hithpalpel infinitive of מָהַהּ H4102, ‘while they lingered/hesitated’; Swete LXX [B] renders ἕως ἐθορυβοῦντο ‘while they were in commotion’ and adds καὶ οὐκ ἦν ὁ προσνοῶν αὐτῷ ‘and there was no one paying attention to him’). Ehud crosses back past הַפְּסִילִים (v. 19) into the Ephraimite hill country at הַשְּׂעִירָתָה (‘to Seirah,’ H8167 with directional -â; overriding automated gloss ‘goat’; Swete LXX [B] Σετειρῶθα).
 - *Septuagint (Swete LXX):* `καὶ Ἀὼδ διεσώθη ἕως ἐθορυβοῦντο, καὶ οὐκ ἦν ὁ προσνοῶν αὐτῷ· καὶ αὐτὸς παρῆλθεν τὰ γλυπτὰ καὶ διεσώθη εἰς Σετειρῶθα.`
 
@@ -805,7 +805,7 @@
 
 - **Analytical (OAV):** And it came-to-pass upon his coming [there] that he blew the ram’s-horn [shofar] in [the] hill-country of Ephraim; and [the] sons of Israel went-down with him from the hill-country, and he [was] before them.
 - **Literary (OLV):** When he arrived, he sounded the ram’s horn in the hill country of Ephraim; and the sons of Israel marched down with him from the hill country, with him at their head.
-- **Dynamic (ODV):** Once he arrived in the hill country of Ephraim, he blew the ram’s horn to summon the troops. The Israelites marched down from the hills behind him, with Ehud leading the way.
+- **Dynamic (ODV):** Once he reached the hill country of Ephraim, he blew the ram’s horn. The Israelites marched down from the hills behind him, with Ehud in the lead.
 - *Exegetical Note:* With the exact verb used for driving his blade (וַיִּתְקַע, תָּקַע H8628, cf. v. 21), Ehud now ‘blasts’ the locked שׁוֹפָר (H7782: OAV ‘ram’s-horn [shofar],’ OLV/ODV ‘ram’s horn’; Swete LXX [B] ἐν κερατίνῃ) to rally Israel’s highland militia (cf. Gideon in 6:34). Swete LXX (B) clarifies בְּבוֹאוֹ (‘upon his arrival’) with Ἀὼδ εἰς γῆν Ἰσραήλ (‘Ehud into the land of Israel’). Closing circumstantial clause וְהוּא לִפְנֵיהֶם (‘and he before their face’) marks Ehud’s transition from solitary assassin to battlefield commander.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἡνὶκα ἦλθεν Ἀὼδ εἰς γῆν Ἰσραήλ, καὶ ἐσάλπισεν ἐν κερατίνῃ ἐν τῷ ὄρει Ἐφράιμ· καὶ κατέβησαν σὺν αὐτῷ οἱ υἱοὶ Ἰσραὴλ ἀπὸ τοῦ ὄρους, καὶ αὐτὸς ἔμπροσθεν αὐτῶν.`
 
@@ -814,7 +814,7 @@
 
 - **Analytical (OAV):** And he said to them, “Pursue after me, for YHWH has given your [pl.] enemies, Moab, into your [pl.] hand.” So they went-down after him, and captured the fords of the Jordan toward Moab, and did not allow a man to cross-over.
 - **Literary (OLV):** He cried to them, “Follow closely after me, for Yahweh has delivered your enemies, the Moabites, into your hand!” They marched down behind him, seized the Jordan fords facing Moab, and allowed no one to cross.
-- **Dynamic (ODV):** He shouted to them, “Follow me! Yahweh has already handed your enemies, the Moabites, over to you!” So they rushed down behind him, seized the Jordan River fords leading toward Moab, and refused to let a single person cross.
+- **Dynamic (ODV):** He shouted, “Follow me! Yahweh has handed your enemies, the Moabites, over to you!” They rushed down, seized the Jordan fords facing Moab, and let no one cross.
 - *Exegetical Note:* Echoes the holy-war oracle formula of 1:2 (כִּי־נָתַן יְהוָה אֶת־אֹיְבֵיכֶם ... בְּיֶדְכֶם, Qal qatal of prophetic certainty; Swete LXX [B] expands to Κύριος ὁ θεός and shifts pronouns to first-person plural ἡμῶν). Strategically seizing מַעְבְּרוֹת הַיַּרְדֵּן (‘the fords of the Jordan,’ H4569, cf. 7:24; 12:5–6) cuts off the Moabite garrison west of the river from retreating home across the Jordan! Note Swete LXX (B) alters רִדְפוּ (‘pursue’) to Κατάβητε (‘go down’). Contains H3068 #15 of 15 in ch. 3.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτούς Κατάβητε ὀπίσω μου, ὅτι παρέδωκεν Κύριος ὁ θεὸς τοὺς ἐχθροὺς ἡμῶν, τὴν Μωάβ, ἐν χειρὶ ἡμῶν. καὶ κατέβησαν ὀπίσω αὐτοῦ, καὶ προκατελάβοντο τὰς διαβάσεις τοῦ Ἰσρδάνου τῆς Μωάβ, καὶ οὐκ ἀφῆκεν ἄνδρα διαβῆναι.`
 
@@ -823,7 +823,7 @@
 
 - **Analytical (OAV):** And they struck down Moab at that time, about ten thousand men, every stout [robust] [man] and every man of valor [strength]; and not a single-man escaped.
 - **Literary (OLV):** At that time they struck down about ten thousand Moabites, every one of them robust and a warrior of valor; not a single man escaped.
-- **Dynamic (ODV):** In that battle they struck down about ten thousand Moabites, all of them strong, battle-hardened warriors; not one escaped.
+- **Dynamic (ODV):** They struck down about ten thousand Moabites, all strong, capable warriors. Not one escaped.
 - *Exegetical Note:* Delivers a final satiric echo of King Eglon: כָּל־שָׁמֵן וְכָל־אִישׁ חָיִל (‘every stout/fat/robust man and every man of valor’; שָׁמֵן H8082 literally ‘fat/lusty/stout,’ Swete LXX [B] πᾶν λιπαρόν, wryly recalling ‘fat’ Eglon in v. 17 while pairing with locked historical-glossary term חַיִל H2428, ‘valor / strength’!). Closing clause וְלֹא נִמְלַט אִישׁ (‘and not a man slipped away,’ Niphal of מָלַט H4422) contrasts sharply with Ehud’s own clean escape (נִמְלַט, v. 26).
 - *Septuagint (Swete LXX):* `καὶ ἐπάταξαν τὴν Μωὰβ ἐν τῇ ἡμέρᾳ ἐκείνῃ ὡσεὶ δέκα χιλιάδας ἀνδρῶν, πᾶν λιπαρὸν καὶ πάντα ἄνδρα δυνάμεως, καὶ οὐ διεσώθη ὁ ἀνήρ.`
 
@@ -832,7 +832,7 @@
 
 - **Analytical (OAV):** So Moab was subdued in that day beneath [the] hand of Israel; and the land had-rest eighty years.
 - **Literary (OLV):** Thus Moab was subdued on that day beneath Israel’s hand, and the land had rest eighty years.
-- **Dynamic (ODV):** So Moab was brought to its knees under Israel’s control that day, and the land enjoyed peace for eighty years.
+- **Dynamic (ODV):** Moab was subdued under Israel’s control that day, and the land had peace for eighty years.
 - *Exegetical Note:* Niphal וַתִּכָּנַע (כָּנַע H3665, ‘was humbled / subdued’) introduces a recurring Judges victory summary (cf. 4:23; 8:28; 11:33), followed by the longest era of rest in the entire book: eighty years (שְׁמוֹנִים שָׁנָה—two full generations, doubling Othniel’s forty years in v. 11!). NOTABLE SWETE LXX (B) PLUS: Codex Vaticanus adds at the close of v. 30 the sentence καὶ ἔκρινεν αὐτοὺς Ἀὼδ ἕως οὗ ἀπέθανεν (‘and Ehud judged them until he died’), bridging directly to 4:1 (‘after Ehud died’) and explaining why Shamgar (v. 31) stands as an inserted notice.
 - *Septuagint (Swete LXX):* `καὶ ἐνετράπη Μωὰβ ἐν τῇ ἡμέρᾳ ἐκείνῃ ὑπὸ χεῖρα Ἰσραήλ, καὶ ἡσύχασεν ἡ γῆ ὀγδοήκοντα ἔτη· καὶ ἔκρινεν αὐτοὺς Ἀὼδ ἕως οὗ ἀπέθανεν.`
 
@@ -843,7 +843,7 @@
 
 - **Analytical (OAV):** And after him was Shamgar son of Anath, and he struck down [the] Philistines—six hundred men—with an oxgoad; and he also saved [delivered] Israel.
 - **Literary (OLV):** After him came Shamgar son of Anath, who struck down six hundred Philistines with an oxgoad; and he too delivered Israel.
-- **Dynamic (ODV):** After Ehud came Shamgar son of Anath, who killed six hundred Philistines with an oxgoad; he also rescued Israel.
+- **Dynamic (ODV):** After Ehud came Shamgar son of Anath. He killed six hundred Philistines with an oxgoad, and he also rescued Israel.
 - *Exegetical Note:* Fifth WLC paragraph start of ch. 3—a terse single-verse heroic notice (lacking the usual apostasy/cry/rest frame and resumed in Deborah’s song at 5:6). Shamgar (שַׁמְגַּר, H8044, a non-Israelite/Hurrian-type name) son of Anath (עֲנָת, H6067, either a Galilean town like Beth-anath [1:33] or a martial epithet invoking the warrior goddess Anath; Swete LXX [B] renders Σαμαγὰρ υἱὸς Δεινάχ) fights with מַלְמַד הַבָּקָר (hapax מַלְמֵד H4451, ‘oxgoad’—a long wooden staff tipped with an iron spike for prodding plow-oxen and a flat blade for scraping mud; Swete LXX [B] ἐν τῷ ἀροτρόποδι τῶν βοῶν ‘with the plowshare of the oxen’). Notice Swete LXX (B) again translates Philistines as τοὺς ἀλλοφύλους (second of two occurrences in ch. 3, cf. v. 3) and records the Greek numeral for six hundred men (χ᾽ ἄνδρας). Uses locked יָשַׁע (H3467, ‘saved / delivered / rescued’).
 - *Septuagint (Swete LXX):* `Καὶ μετ᾽ αὐτὸν ἀνέστη Σαμαγὰρ υἱὸς Δεινάχ, καὶ ἐπάταξεν τοὺς ἀλλοφύλους εἰς χ᾽ ἄυδρας ἐν τῷ ἀροτρόποδι τῶν βοῶν, καὶ ἔσωσεν καί γε αὐτὸς τὸν Ἰσραήλ.`
 
@@ -856,7 +856,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel again [added to] did the evil in [the] eyes of YHWH, now [that] Ehud [was] dead.
 - **Literary (OLV):** Again the sons of Israel did what was evil in the eyes of Yahweh after Ehud had died.
-- **Dynamic (ODV):** After Ehud died, the Israelites once again did what was evil in Yahweh’s eyes.
+- **Dynamic (ODV):** After Ehud died, the Israelites again did evil in Yahweh’s sight.
 - *Exegetical Note:* Resumes the cyclical pattern directly from Ehud’s death (bridging over the Shamgar notice in 3:31; recall the added line of Swete LXX [B] at 3:30). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 4: 24 strictly prose verses (0 line breaks), 422 WLC tokens, strictly 8× H3068 (יְהוָה: vv. 1, 2, 3, 6, 9, 14 [2×], 15), 0× H3069/H136, 2× H430 (אֱלֹהִים: both capitalized ‘God’ at vv. 6, 23), 1 Ketiv/Qere pair (v. 11), 3 WLC paragraph starts (vv. 1, 4, 13), 1 OSHB Sp2fs mis-tag for pausal 2ms עִמָּךְ (v. 9), 1 OSHB H5774 homograph mis-tag on וַיָּעַף (v. 21), and 24/24 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 4. Circumstantial clause וְאֵהוּד מֵת (‘now Ehud was dead’) illustrates the book’s rule stated in 2:19: relapse follows immediately upon a judge’s death. Overrides automated gloss ‘spring; partridge-spring’ on עַיִן (H5869). Contains H3068 #1 of 8 in ch. 4.
 - *Septuagint (Swete LXX):* `Καὶ προσέθεντο οἱ υἱοὶ Ἰσραὴλ ποιῆσαι τὸ πονηρὸν ἐνώπιον Κυρίου· καὶ Ἀὼδ ἀπέθανεν.`
 
@@ -865,7 +865,7 @@
 
 - **Analytical (OAV):** So YHWH sold them into [the] hand of Jabin king of Canaan, who reigned in Hazor; and [the] commander of his army [host] [was] Sisera, and he [was] dwelling in Harosheth-hagoyim.
 - **Literary (OLV):** So Yahweh sold them into the power of Jabin king of Canaan, who ruled in Hazor; Sisera, who dwelt in Harosheth-hagoyim, was the commander of his army.
-- **Dynamic (ODV):** So Yahweh sold them into the power of King Jabin of Canaan, who ruled from Hazor. The commander of his army was Sisera, who was based at Harosheth-hagoyim.
+- **Dynamic (ODV):** Yahweh sold them to King Jabin of Canaan, who ruled in Hazor. His army commander was Sisera, based at Harosheth-hagoyim.
 - *Exegetical Note:* Reprises the ‘sold into the hand’ metaphor (וַיִּמְכְּרֵם, 2:14; 3:8). Jabin (יָבִין, H2985, ‘He discerns’) appears to have been a dynastic royal title for kings of Hazor (חָצוֹר, H2674, northern Galilee’s preeminent Canaanite metropolis; cf. the earlier Jabin of Hazor defeated in Josh 11:1–11). Uses locked historical-glossary pair שַׂר־צְבָאוֹ (שַׂר H8269 + צָבָא H6635, ‘commander of his army/host’; Swete LXX [B] ὁ ἄρχων τῆς δυνάμεως αὐτοῦ). Sisera (סִיסְרָא, H5516, a non-Semitic name) held his garrison at חֲרֹשֶׁת הַגּוֹיִם (Harosheth-hagoyim, lit. ‘Harosheth of the Nations,’ H2800 + locked גּוֹי H1471; Swete LXX [B] Ἁρεισὼθ τῶν ἐθνῶν), located near the western Jezreel/Kishon corridor. Overrides automated gloss ‘merchant; s’ on כְּנָעַן (H3667). Contains H3068 #2 of 8 in ch. 4.
 - *Septuagint (Swete LXX):* `καὶ ἀπέδοτο τοὺς υἱοὺς Ἰσραὴλ Κύριος ἐν χειρὶ Ἰαβεὶν βασιλέως Χανάαν, ὃς ἐβασίλευσεν ἐν Ἁσώρ· καὶ ὁ ἂρχων τῆς δυνάμεως αὐτοῦ Σεισαρά, καὶ αὐτὸς κατῴκει ἐν Ἁρεισὼθ τῶν ἐθνῶν.`
 
@@ -874,7 +874,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel cried-out to YHWH, for nine hundred chariots of iron [belonged] to him, and he oppressed [the] sons of Israel with force [cruelly] twenty years.
 - **Literary (OLV):** Then the sons of Israel cried out to Yahweh, for he had nine hundred chariots of iron and had cruelly oppressed the sons of Israel for twenty years.
-- **Dynamic (ODV):** Then the Israelites cried out to Yahweh for help, because Sisera commanded nine hundred iron-fitted chariots and had brutally oppressed the Israelites for twenty years.
+- **Dynamic (ODV):** The Israelites cried out to Yahweh, because Sisera had nine hundred iron-fitted chariots and had brutally oppressed them for twenty years.
 - *Exegetical Note:* Escalating crisis: twenty years of brutal domination (בְּחָזְקָה, ‘with force/severity,’ H2394; Swete LXX [B] κατὰ κράτος) backed by nine hundred iron-fitted war chariots (רֶכֶב־בַּרְזֶל, recalling the lowland chariotry Judah could not dislodge in 1:19 and foreshadowing the Kishon mud-trap celebrated in ch. 5!). Verb וַיִּצְעֲקוּ (צָעַק H6817, by-form of זָעַק in 3:9, 15) and לָחַץ (H3905, ‘squeezed / oppressed,’ cf. 1:34; 2:18) emphasize Israel’s utter military helplessness. Hebrew לוֹ (‘to him’) and הוּא (‘he’) are grammatically ambiguous: Jabin is the sovereign ruler, while Sisera is the immediately preceding proper name and field commander (cf. vv. 7, 13; reflected in ODV). Contains H3068 #3 of 8 in ch. 4.
 - *Septuagint (Swete LXX):* `καὶ ἐκέκραξαν οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον, ὅτι ἐννακόσια ἅρματα σιδηρᾶ ἦν αὐτῷ, καὶ αὐτὸς ἔθλιψεν τὸν Ἰσραὴλ κατὰ κράτος εἴκοσι ἔτη.`
 
@@ -885,7 +885,7 @@
 
 - **Analytical (OAV):** Now Deborah, a woman, a prophetess, [the] wife of Lappidoth—she [was] judging Israel at that time.
 - **Literary (OLV):** At that time Deborah, a prophetess and wife of Lappidoth, was judging Israel.
-- **Dynamic (ODV):** At that time Deborah, a prophetess and the wife of Lappidoth, was serving as Israel’s judge.
+- **Dynamic (ODV):** At that time Deborah, a prophetess and wife of Lappidoth, was judging Israel.
 - *Exegetical Note:* Second WLC paragraph start of ch. 4, introducing the sole female judge and sole prophet-judge in the book of Judges. Deborah (דְּבוֹרָה, H1683, ‘Honeybee’) bears the double office אִשָּׁה נְבִיאָה (‘a prophetess,’ H5031, standing in the lineage of Miriam [Exod 15:20] and later Huldah [2 Kgs 22:14]; Swete LXX [B] γυνὴ προφῆτις) and active feminine participle הִיא שֹׁפְטָה (locked שָׁפַט H8199, ‘she was judging Israel’). Notably, אֵשֶׁת לַפִּידוֹת (‘wife of Lappidoth,’ H3941; Swete LXX [B] γυνὴ Λαφειδώθ) can also be read idiomatically as ‘a woman of torches / fiery woman’ (since לַפִּידוֹת is the feminine plural of לַפִּיד ‘torch/flame,’ creating an arresting pair with ‘Barak’ = ‘Lightning’ in v. 6!). Primary tiers retain the standard personal-name reading ‘wife of Lappidoth’ in continuity with 4:17 (‘wife of Heber’) and Swete LXX (B).
 - *Septuagint (Swete LXX):* `Καὶ Δεββωρὰ γυνὴ προφῆτις γυνὴ Λαφειδώθ, αὐτὴ ἔκρινεν τὸν Ἰσραὴλ ἐν τῷ καιρῷ ἐκείνῳ.`
 
@@ -894,7 +894,7 @@
 
 - **Analytical (OAV):** And she used-to-sit beneath [the] Palm of Deborah, between Ramah and Bethel, in [the] hill-country of Ephraim; and [the] sons of Israel went-up to her for justice [judgment].
 - **Literary (OLV):** She used to sit beneath the Palm of Deborah between Ramah and Bethel in the Ephraimite hill country, and the sons of Israel would go up to her for judgment.
-- **Dynamic (ODV):** She held court beneath the Palm of Deborah between Ramah and Bethel in the hill country of Ephraim, and the Israelites came up to her to have their disputes decided.
+- **Dynamic (ODV):** She held court under the Palm of Deborah between Ramah and Bethel in Ephraim’s hill country. The Israelites went up to her for decisions.
 - *Exegetical Note:* Gives the clearest portrait in Judges of the judicial (as opposed to purely martial) dimension of a judge’s office: Deborah sits beneath a renowned landmark tree, תֹּמֶר דְּבוֹרָה (‘the Palm of Deborah,’ H8560; cf. the Oak of Weeping near Bethel for Rebekah’s nurse Deborah in Gen 35:8), and Israelites ascend to her לַמִּשְׁפָּט (locked מִשְׁפָּט H4941, ‘for justice / judicial decision’; Swete LXX [B] εἰς κρίσιν). Note Swete LXX (B) misreads הָרָמָה (‘Ramah’) as τῆς Βαμά (‘Bamah’).
 - *Septuagint (Swete LXX):* `καὶ αὐτὴ ἐκάθητο ὑπὸ φοίνικα Δεββωρὰ ἀνὰ μέσον τῆς Βαμὰ καὶ ἀνὰ μέσον τῆς Βαιθὴλ ἐν τῷ ὄρει Ἐφράιμ, καὶ ἀνέβαινον πρὸς αὐτὴν οἱ υἱοὶ Ἰσραὴλ εἰς κρίσιν.`
 
@@ -903,7 +903,7 @@
 
 - **Analytical (OAV):** And she sent and summoned Barak son of Abinoam from Kedesh-naphtali, and she said to him, “Has not YHWH, [the] God of Israel, commanded, ‘Go and march [draw-along] to Mount Tabor, and take with you [sg.] ten thousand men from [the] sons of Naphtali and from [the] sons of Zebulun,
 - **Literary (OLV):** She sent and summoned Barak son of Abinoam from Kedesh-naphtali and said to him, “Has not Yahweh, the God of Israel, commanded you, ‘Go, deploy to Mount Tabor, and take with you ten thousand men from the sons of Naphtali and the sons of Zebulun,
-- **Dynamic (ODV):** She sent word and summoned Barak son of Abinoam from Kedesh in Naphtali, and told him, “Has not Yahweh, the God of Israel, commanded you, ‘Go and deploy your troops on Mount Tabor, taking ten thousand fighters from the tribes of Naphtali and Zebulun,
+- **Dynamic (ODV):** She summoned Barak son of Abinoam from Kedesh in Naphtali. “Has not Yahweh, the God of Israel, commanded you,” she asked, “‘Go, deploy to Mount Tabor with ten thousand fighters from Naphtali and Zebulun?
 - *Exegetical Note:* Deborah exercises prophetic and military authority, summoning Barak (בָּרָק, H1301, ‘Lightning-flash’) from Kedesh-naphtali (קֶדֶשׁ נַפְתָּלִי, H6943, northern Galilean city of refuge, Josh 20:7). Rhetorical prophetic question הֲלֹא צִוָּה יְהוָה אֱלֹהֵי־יִשְׂרָאֵל (‘Has not Yahweh, the God of Israel, commanded?’—Swete LXX [B] adds σοι ‘to you’) frames the divine oracle running across vv. 6–7. Notice the deliberate lexical hinge on Qal מָשַׁךְ (H4900): Barak is told וּמָשַׁכְתָּ (‘march / deploy / draw along’ to Mount Tabor, an isolated 1,800-foot dome overlooking the Jezreel plain where Canaanite chariots could not climb!), and in v. 7 Yahweh responds with the exact same root וּמָשַׁכְתִּי (‘and I will draw out’ Sisera to the Kishon!). Contains H3068 #4 of 8 and H430 #1 of 2 (‘God’) in ch. 4.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν Δεββωρὰ καὶ ἐκάλεσεν τὸν Βαρὰκ υἱὸν Ἀβεινέεμ ἐκ Κάδης Νεφθαλείμ, καὶ εἶπεν πρὸς αὐτόν Οὐχὶ ἐνετείλατο Κύριος ὁ θεὸς Ἰσραὴλ σοι καὶ ἀπελεύσῃ εἰς ὄρος Θαβώρ, καὶ λήμψῃ μετὰ σεαυτοῦ δέκα χιλιάδας ἀνδρῶν ἐκ τῶν υἱῶν Νεφθαλεὶ καὶ ἐκ τῶν υἱῶν Ζαβουλών,`
 
@@ -912,7 +912,7 @@
 
 - **Analytical (OAV):** and I will draw-out to you [sg.], to [the] wadi [torrent-valley] Kishon, Sisera, [the] commander of [the] army [host] of Jabin, and his chariotry and his multitude, and I will give him into your [sg.] hand’?”
 - **Literary (OLV):** and I will draw out Sisera, the commander of Jabin’s army, to meet you at the wadi Kishon with his chariots and his multitude, and I will deliver him into your hand’?”
-- **Dynamic (ODV):** and I will lure Sisera, the commander of Jabin’s army, along with his chariots and troops, down to the Kishon River to meet you, and I will hand him over to you’?”
+- **Dynamic (ODV):** I will lure Sisera, commander of Jabin’s army, with his chariots and troops to the Kishon River. There I will hand him over to you’?”
 - *Exegetical Note:* Completes Yahweh’s prophetic battle plan begun in v. 6. Repeats root מָשַׁךְ (H4900, וּמָשַׁכְתִּי ‘and I will draw out / lure’; Swete LXX [B] ἐπάξω ‘I will lead against’) to portray Yahweh personally baiting Sisera’s heavy iron chariotry onto the flood-prone flats of נַחַל קִישׁוֹן (‘wadi/torrent Kishon,’ H5158 + H7028; Swete LXX [B] χειμάρρουν Κεισών ‘winter-torrent Kishon’), setting up the cloudburst rout celebrated in 5:20–21! Uses locked שַׂר (H8269) + צָבָא (H6635) and הֲמוֹנוֹ (H1995, ‘his noisy host / multitude / troops’). Closes both inner and outer quotation marks cleanly.
 - *Septuagint (Swete LXX):* `καὶ ἐπάξω πρὸς σὲ εἰς τὸν χειμάρρουν Κεισὼν ἐπὶ τὸν Σεισαρὰ ἄρχοντα τῆς δυνάμεως Ἰαβείν, καὶ τὰ ἅρματα αὐτοῦ καὶ τὸ πλῆθος αὐτοῦ, καὶ παραδώσω αὐτὸν εἰς τὰς χεῖράς σου;`
 
@@ -921,7 +921,7 @@
 
 - **Analytical (OAV):** And Barak said to her, “If you [fem. sg.] will go with me, then I will go; but if you [fem. sg.] will not go with me, I will not go.”
 - **Literary (OLV):** Barak answered her, “If you go with me, I shall go; yet if you will not go with me, I shall not go.”
-- **Dynamic (ODV):** Barak replied to her, “If you come with me, I will go; but if you refuse to come with me, I will not go.”
+- **Dynamic (ODV):** Barak told her, “If you go with me, I’ll go. If you don’t, I won’t.”
 - *Exegetical Note:* Barak’s conditional reply (symmetric 2fs תֵּלְכִי עִמִּי ... לֹא תֵלְכִי עִמִּי) insists on Deborah’s prophetic presence in the field—perhaps reflecting genuine awe of Yahweh’s spokeswoman, yet betraying hesitation to act on Yahweh’s bare promise alone (compare Heb 11:32, which still honors Barak’s eventual faith). NOTABLE SWETE LXX (B) EXPANSION: Codex Vaticanus inserts a pious explanatory excuse at the end of Barak’s speech—ὅτι οὐκ οἶδα τὴν ἡμέραν ἐν ᾗ εὐοδοῖ τὸν ἄγγελον Κύριος μετ᾽ ἐμοῦ (‘for I do not know the day on which the Lord prospers his angel with me’)—to clarify why Barak wanted the prophetess beside him.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὴν Βαράκ Ἐὰν πορευθῇς μετ᾽ ἐμοῦ πορεύσομαι, καὶ ἐὰν μὴ πορευθῇς οὐ πορεύσομαι· ὅτι οὐκ οἶδα τὴν ἡμέραν ἐν ᾗ εὐοδοῖ τὸν ἄγγελον Κύριος μετ᾽ ἐμοῦ.`
 
@@ -930,7 +930,7 @@
 
 - **Analytical (OAV):** And she said, “Going I will surely go with you [sg.]; nevertheless, your [sg.] glory [honor] will not be upon the way on which you [sg.] [are] going, for into [the] hand of a woman YHWH will sell Sisera.” And Deborah arose and went with Barak to Kedesh.
 - **Literary (OLV):** “I shall certainly go with you,” she replied; “yet no glory shall be yours upon this road you are taking, for Yahweh will sell Sisera into a woman’s hand.” So Deborah rose and traveled with Barak to Kedesh.
-- **Dynamic (ODV):** “I will certainly go with you,” she answered. “However, the honor for this expedition will not belong to you, because Yahweh is going to sell Sisera into the hand of a woman.” So Deborah got up and went with Barak to Kedesh.
+- **Dynamic (ODV):** “I will certainly go with you,” she answered. “Yet you will win no glory on this journey, because Yahweh will sell Sisera into a woman’s hand.” So Deborah went with Barak to Kedesh.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (1 of 14 pausal 2ms Sp2fs mis-tags in Judges): Token #4 עִמָּךְ (‘with you,’ H5973) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Deborah is unmistakably speaking to BARAK (male)—it is a standard Masoretic PAUSAL 2ms suffix (with athnach/pause), confirmed immediately by 2ms תִּפְאַרְתְּךָ (‘your glory’) and 2ms אַתָּה (‘you’) in the very same sentence! Rendered strictly masculine singular (‘you [sg.]’ / ‘you’) across all three tiers. Emphatic infinitive absolute הָלֹךְ אֵלֵךְ (‘going I will surely go’) precedes strong adversative אֶפֶס כִּי (‘nevertheless / only that,’ H657 + H3588; Swete LXX [B] πλὴν γίνωσκε ὅτι ‘yet know that’). Prophetic irony peaks in בְיַד־אִשָּׁה יִמְכֹּר יְהוָה אֶת־סִיסְרָא (‘into the hand of a woman Yahweh will sell Sisera’—reversing Yahweh’s ‘selling’ of Israel in v. 2! Barak naturally imagines Deborah, yet the prophecy lands on Jael in v. 21!). Notice Swete LXX (B) reads ἐκ Κάδης (‘from Kedesh’) against MT directional קֶדְשָׁה (‘to Kedesh’). Overrides automated Athbash gloss ‘Leb Qamay’ on וַתָּקָם (H6965) and ‘forasmuch as’ on עַל (H5921). Contains H3068 #5 of 8 in ch. 4.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Πορευομένη πορεύσομαι μετὰ σοῦ· πλὴν γίνωσκε ὅτι οὐκ ἔσται τὸ προτέρημά σου ἐπὶ τὴν ὁδὸν ἣν σὺ πορεύῃ, ὅτι ἐν χειρὶ γυναικὸς ἀποδώσεται Κύριος τὸν Σεισαρά. καὶ ἀνέστη Δεββωρὰ καὶ ἐπορεύθη μετὰ Βαράκ ἐκ Κάδης.`
 
@@ -939,7 +939,7 @@
 
 - **Analytical (OAV):** And Barak summoned Zebulun and Naphtali to Kedesh, and ten thousand men went-up at his feet; and Deborah went-up with him.
 - **Literary (OLV):** And Barak summoned Zebulun and Naphtali to Kedesh, and ten thousand men marched up at his heels; and Deborah went up with him.
-- **Dynamic (ODV):** There Barak mustered the troops of Zebulun and Naphtali to Kedesh; ten thousand men marched up behind him, and Deborah accompanied him.
+- **Dynamic (ODV):** Barak summoned Zebulun and Naphtali to Kedesh. Ten thousand men marched up behind him, and Deborah went with him.
 - *Exegetical Note:* Hiphil וַיַּזְעֵק (זָעַק H2199, ‘called out / mustered’ for war, contrasting with Israel’s distress cry in 3:9, 15 and echoed by Sisera’s muster in v. 13). Idiom וַיַּעַל בְּרַגְלָיו (‘went up at his feet,’ i.e., ‘followed closely on foot / at his heels,’ cf. Exod 11:8; Judg 5:15; 8:5; Swete LXX [B] ἀνέβησαν κατὰ πόδας αὐτοῦ) portrays an infantry force climbing Mount Tabor against Sisera’s wheeled chariots. Note Swete LXX (B) again reads ἐκ Κάδης (‘from Kedesh’) vs MT directional קֶדְשָׁה (‘to Kedesh’).
 - *Septuagint (Swete LXX):* `καὶ ἐβόησεν Βαρὰκ τὸν Ζαβουλὼν καὶ τὸν Νεφθαλεὶ ἐκ Κάδης, καὶ ἀνέβησαν κατὰ πόδας αὐτοῦ δέκα χιλιάδες ἀνδρῶν· καὶ ἀνέβη μετ᾽ αὐτοῦ Δεββωρά.`
 
@@ -949,7 +949,7 @@
 - *Ketiv/Qere:* Ketiv `בצענים` / Qere `בְּצַעֲנַנִּים`
 - **Analytical (OAV):** Now Heber the Kenite had separated himself from Kain, from [the] sons of Hobab, [the] father-in-law of Moses, and had pitched his tent as-far-as [the] oak [terebinth] in Zaanannim, which [is] beside Kedesh.
 - **Literary (OLV):** Now Heber the Kenite had parted company with the Kenites—the descendants of Hobab, Moses’s father-in-law—and stretched his tent as far as the oak at Zaanannim, beside Kedesh.
-- **Dynamic (ODV):** Now Heber the Kenite had split off from the rest of the Kenites—the descendants of Hobab, Moses’s brother-in-law—and had pitched his tent by the great oak in Zaanannim, near Kedesh.
+- **Dynamic (ODV):** Now Heber the Kenite had split from the other Kenites, descendants of Hobab, Moses’s brother-in-law. He had pitched his tent by the oak at Zaanannim near Kedesh.
 - *Exegetical Note:* Masterful narrative foreshadowing introducing the Kenite clan whose tent will become Sisera’s fatal trap (vv. 17–21), linking back to the Kenite migration of 1:16! MASORETIC KETIV/QERE (1 of 1 in ch. 4): Token #13 reads Ketiv בצענים (defective spelling) vs Qere בְּצַעֲנַנִּים (Bəṣaʿănannîm, ‘in Zaanannim,’ matching Josh 19:33 אֵלוֹן בְּצַעֲנַנִּים). Primary tiers strictly follow Qere (‘Zaanannim’); strikingly, Swete LXX (B) reads the consonants through the verb root בצע (‘covet / gain greedily’) and translates δρυὸς πλεονεκτούντων (‘oak of the greedy’)! Hebrew חֹתֵן (H2859) denotes a male relative by marriage—rendered ‘father-in-law’ in OAV/OLV (following MT’s uniform gloss with 1:16) and ‘brother-in-law’ in ODV (reflecting Num 10:29 where Hobab is son of Reuel/Jethro, Moses’s father-in-law). Note מִקַּיִן (‘from Kain,’ collective eponym of the Kenites, H7017) and אֵלוֹן (‘oak / terebinth,’ H436).
 - *Septuagint (Swete LXX):* `καὶ Χάβερ ὁ Κειναῖος ἐχωρίσθη ἀπὸ Καινὰ ἀπὸ τῶν υἱῶν Ἰωβὰβ γαμβροῦ Μωυσῆ, καὶ ἔπηξεν τὴν σκηνὴν αὐτοῦ ἕως δρυὸς πλεονεκτούντων, ἥ ἐστιν ἐχόμενα Κέδες.`
 
@@ -958,7 +958,7 @@
 
 - **Analytical (OAV):** And they told Sisera that Barak son of Abinoam had gone-up [to] Mount Tabor.
 - **Literary (OLV):** When it was reported to Sisera that Barak son of Abinoam had gone up to Mount Tabor,
-- **Dynamic (ODV):** When word reached Sisera that Barak son of Abinoam had marched up onto Mount Tabor,
+- **Dynamic (ODV):** When word reached Sisera that Barak son of Abinoam had climbed Mount Tabor,
 - *Exegetical Note:* Impersonal 3mp Hiphil וַיַּגִּדוּ (‘and they told,’ rendered passively in OLV/ODV and Swete LXX [B] ἀνηγγέλη ‘it was reported’) hints at intelligence reaching Sisera—possibly even via Heber’s treaty-linked household just introduced in v. 11 (cf. v. 17 ‘peace between Jabin and the house of Heber’!).
 - *Septuagint (Swete LXX):* `καὶ ἀνηγγέλη Σεισαρὰ ὅτι ἀνέβη Βαρὰκ υἱὸς Ἀβεινέεμ εἰς ὄρος Θαβώρ.`
 
@@ -967,7 +967,7 @@
 
 - **Analytical (OAV):** And Sisera summoned all his chariotry—nine hundred chariots of iron—and all the people [troops] who [were] with him, from Harosheth-hagoyim to [the] wadi [torrent-valley] Kishon.
 - **Literary (OLV):** Sisera summoned all his chariots—nine hundred chariots of iron—and all the troops who were with him, from Harosheth-hagoyim to the wadi Kishon.
-- **Dynamic (ODV):** Sisera called out his entire chariot force—all nine hundred iron-fitted chariots—along with all the troops under his command, marching them from Harosheth-hagoyim to the Kishon River.
+- **Dynamic (ODV):** Sisera called out all nine hundred iron-fitted chariots and all his troops. They marched from Harosheth-hagoyim to the Kishon River.
 - *Exegetical Note:* Third and final WLC paragraph start of ch. 4. Mirrors Barak’s muster (וַיַּזְעֵק, v. 10) with Sisera’s overwhelming counter-mobilization (וַיַּזְעֵק, v. 13), rolling nine hundred iron chariots directly into the Kishon valley—unwittingly marching straight into the trap Yahweh foretold in v. 7! Overrides automated gloss ‘kinsman’ on הָעָם (H5971, ‘the people / troops’).
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσεν Σεισαρὰ πάντα τὰ ἅρματα αὐτοῦ, ἐννακόσια ἅρματα σιδηρᾶ, καὶ πάντα τὸν λαὸν τὸν μετ᾽ αὐτοῦ ἀπὸ Ἀρείσωθ τῶν ἐθνῶν εἰς τὸν χειμάρρουν Κεισών.`
 
@@ -976,7 +976,7 @@
 
 - **Analytical (OAV):** And Deborah said to Barak, “Arise! For this [is] the day in which YHWH has given Sisera into your [sg.] hand. Has not YHWH gone-out before your [sg.] face?” So Barak went-down from Mount Tabor, and ten thousand men after him.
 - **Literary (OLV):** Then Deborah said to Barak, “Arise! For this is the day on which Yahweh has delivered Sisera into your hand. Has not Yahweh marched out before you?” So Barak charged down from Mount Tabor with ten thousand men behind him.
-- **Dynamic (ODV):** Then Deborah said to Barak, “Move out! This is the very day Yahweh has handed Sisera over to you! Has not Yahweh himself marched out ahead of you?” So Barak charged down Mount Tabor, with ten thousand fighters following right behind him.
+- **Dynamic (ODV):** Then Deborah said to Barak, “Move! Today Yahweh has handed Sisera over to you. Has not Yahweh marched out ahead of you?” So Barak charged down Mount Tabor with ten thousand men behind him.
 - *Exegetical Note:* Deborah gives the prophetic battle signal: imperative קוּם (‘Arise!,’ overriding automated Athbash gloss ‘Leb Qamay’ on H6965), prophetic perfect נָתַן יְהוָה (‘Yahweh has given’), and the classic Divine Warrior assurance הֲלֹא יְהוָה יָצָא לְפָנֶיךָ (‘Has not Yahweh gone out before you?,’ echoing Deut 9:3; 2 Sam 5:24; rendered assertively in Swete LXX [B] as future ὅτι Κύριος ἐξελεύσεται ἔμπροσθέν σου ‘for the Lord will go out before you’). Preserves both H3068 tokens (#6–7 of 8 in ch. 4) identically across all three tiers.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Δεββωρὰ πρὸς Βαράκ Ἀνάστηθι, ὅτι αὕτη ἡ ἡμέρα ἐν ᾗ παρέδωκεν Κύριος τὸν Σεισαρὰ ἐν τῇ χειρί σου, ὅτι Κύριος ἐξελεύσεται ἔμπροσθέν σου. καὶ κατέβη Βαρὰκ κατὰ τοῦ ὄρους Θαβώρ, καὶ δέκα χιλιάδες ἀνδρῶν ὀπίσω αὐτοῦ.`
 
@@ -985,7 +985,7 @@
 
 - **Analytical (OAV):** And YHWH threw-into-panic [routed] Sisera and all the chariotry and all the camp by [the] mouth [edge] of [the] sword before Barak; and Sisera got-down from upon the chariot and fled on his feet.
 - **Literary (OLV):** And Yahweh threw Sisera, all his chariots, and his entire army into panic before the edge of the sword ahead of Barak; and Sisera climbed down from his chariot and fled on foot.
-- **Dynamic (ODV):** Yahweh threw Sisera, all his chariots, and his entire army into panic before Barak’s advancing swords, so Sisera abandoned his chariot and fled on foot.
+- **Dynamic (ODV):** Yahweh threw Sisera, his chariots, and his entire army into panic before Barak’s swords. Sisera jumped from his chariot and fled on foot.
 - *Exegetical Note:* Pivotal holy-war verb וַיָּהָם יְהוָה (Qal wayyiqtol of הָמַם H2000, ‘threw into noisy confusion / panicked / routed’; Swete LXX [B] ἐξέστησεν ‘threw into terror/panic’) directly echoes Yahweh’s Red Sea rout of Pharaoh’s chariots (Exod 14:24) and the hailstorm rout at Beth-horon (Josh 10:10)—explained poetically in 5:20–21 as a sudden heavens-sent cloudburst flooding the Kishon and miring Sisera’s iron chariots! Uses locked מַחֲנֶה (H4264, ‘camp / army’). Ironic reversal: the mighty chariot-lord descends from his single war chariot (הַמֶּרְכָּבָה, H4818) to flee בְּרַגְלָיו (‘on his feet’) while Israel’s foot-soldiers triumph! Overrides automated gloss ‘forasmuch as’ on מֵעַל (H5921). Contains H3068 #8 of 8 in ch. 4.
 - *Septuagint (Swete LXX):* `καὶ ἐξέστησεν Κύριος τὸν Σεισαρὰ καὶ πάντα τὰ ἅρματα αὐτοῦ καὶ πάσαν τὴν παρεμβολήν αὐτοῦ ἐν στόματι ῥομφαίας ἐνώπιον Βαράκ· καὶ κατέβη Σεισαρὰ ἐπάνωθεν τοῦ ἅρματος αὐτοῦ καὶ ἔφυγεν τοῖς ποσὶν αὐτοῦ.`
 
@@ -994,7 +994,7 @@
 
 - **Analytical (OAV):** And Barak pursued after the chariotry and after the camp as-far-as Harosheth-hagoyim; and all [the] camp of Sisera fell by [the] mouth [edge] of [the] sword; not even one remained.
 - **Literary (OLV):** Barak pursued the chariots and the army as far as Harosheth-hagoyim, and all Sisera’s host fell beneath the edge of the sword; not even one remained.
-- **Dynamic (ODV):** Barak chased the chariots and army all the way back to Harosheth-hagoyim, and Sisera’s entire force fell by the sword; not one soldier survived.
+- **Dynamic (ODV):** Barak chased the chariots and army to Harosheth-hagoyim. Sisera’s whole force fell by the sword. Not one survived.
 - *Exegetical Note:* Total annihilation of Sisera’s host (כָּל־מַחֲנֵה סִיסְרָא, locked מַחֲנֶה H4264; Swete LXX [B] πᾶσα παρεμβολὴ Σεισαρά) ends with emphatic totality idiom לֹא נִשְׁאַר עַד־אֶחָד (‘not even unto one remained,’ echoing Exod 14:28 of Pharaoh’s drowned army!). Yet Sisera himself has vanished—turning the narrative spotlight directly toward Heber’s tent.
 - *Septuagint (Swete LXX):* `καὶ Βαρὰκ διώκων ὀπίσω τῶν ἁρμάτων καὶ ὀπίσω τῆς παρεμβολῆς ἕως Ἀρείσωθ τῶν ἐθνῶν· καὶ ἔπεσεν πᾶσα παρεμβολὴ Σεισαρὰ ἐν στόματι ῥομφαίας, οὐ κατελείφθη ἕως ἑνός.`
 
@@ -1005,7 +1005,7 @@
 
 - **Analytical (OAV):** Now Sisera had fled on his feet to [the] tent of Jael, [the] wife of Heber the Kenite, for [there was] peace between Jabin king of Hazor and [the] house of Heber the Kenite.
 - **Literary (OLV):** Meanwhile Sisera had fled on foot to the tent of Jael, wife of Heber the Kenite, for peace held between Jabin king of Hazor and Heber the Kenite’s house.
-- **Dynamic (ODV):** Meanwhile, Sisera had fled on foot to the tent of Jael, the wife of Heber the Kenite, because King Jabin of Hazor and the clan of Heber the Kenite were on peaceful terms.
+- **Dynamic (ODV):** Meanwhile, Sisera fled on foot to the tent of Jael, wife of Heber the Kenite. King Jabin of Hazor and Heber’s clan were at peace.
 - *Exegetical Note:* Disjunctive subject-first clause וְסִיסְרָא נָס (‘Meanwhile Sisera had fled’) synchronizes Sisera’s flight with Barak’s pursuit in v. 16. Introduces Jael (יָעֵל, H3278, ‘Mountain Goat / Ibex’) and explains why the desperate Canaanite general trusted her tent: there was locked שָׁלוֹם (H7965, ‘peace / treaty-amity’) between Jabin and Heber’s house (recalling the setup in v. 11). Note Swete LXX (B) translates Heber’s name twice (transliteration + Greek gloss: Χάβερ ἑταίρου ‘Heber, companion,’ playing on Hebrew חָבֵר ‘associate/ally’). Overrides automated gloss ‘between’ on בֵּית (H1004, ‘house’).
 - *Septuagint (Swete LXX):* `καὶ Σεισαρὰ ἔφυγεν τοῖς ποσὶν αὐτοῦ εἰς σκηνὴν Ἰαὴλ γυναικὸς Χάβερ ἑταίρου τοῦ Κειναίου, ὅτι εἰρήνη ἦν ἀνὰ μέσον Ἰαβεὶν βασιλέως Ἁσὼρ καὶ ἀνὰ μέσον οἴκου Χάβερ τοῦ Κειναίου.`
 
@@ -1014,7 +1014,7 @@
 
 - **Analytical (OAV):** And Jael went-out to meet Sisera, and she said to him, “Turn-aside, my lord, turn-aside to me; do not be-afraid.” So he turned-aside to her into the tent, and she covered him with the rug [thick-coverlet].
 - **Literary (OLV):** Jael stepped out to greet Sisera and urged him, “Turn in, my lord, turn in to me; fear nothing.” So he turned in to her inside the tent, and she threw a heavy coverlet over him.
-- **Dynamic (ODV):** Jael stepped out to meet Sisera and called to him, “Come in, my lord, come right in here! Do not be afraid.” So he went into her tent, and she covered him with a heavy blanket.
+- **Dynamic (ODV):** Jael went out to meet Sisera and urged him, “Come in, my lord, come in! Don’t be afraid.” So he entered her tent, and she covered him with a heavy blanket.
 - *Exegetical Note:* Jael’s insistent hospitality—doubled cohortative-style imperative סוּרָה אֲדֹנִי סוּרָה אֵלַי (‘Turn aside, my lord, turn aside to me!’) plus reassuring אַל־תִּירָא (locked יָרֵא H3372, ‘do not fear’)—disarms the exhausted general completely. Features the hapax legomenon בַּשְּׂמִיכָה (H8063, BDB ‘rug / thick coverlet’; Swete LXX [B] ἐπιβολαίῳ ‘covering/mantle’), hiding Sisera from view while lulling him into warm drowsiness.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν Ἰαὴλ εἰς συνάντησιν Σεισαρὰ καὶ εἶπεν αὐτῷ Ἔκκλινον, κύριέ μου, ἔκκλινον πρὸς μέ, μὴ φοβοῦ. καὶ ἐξέκλινεν πρὸς αὐτὴν εἰς τὴν σκηνήν· καὶ περιέβαλεν αὐτὸν ἐπιβολαίῳ.`
 
@@ -1023,7 +1023,7 @@
 
 - **Analytical (OAV):** And he said to her, “Give me to drink, pray, a little water, for I am thirsty.” So she opened the skin-bottle of milk and gave him to drink, and she covered him.
 - **Literary (OLV):** “Pray give me a sip of water,” he asked her, “for I am parched with thirst.” So she untied a milk-skin, let him drink, and covered him over once more.
-- **Dynamic (ODV):** “Please, let me have a little water to drink,” he told her. “I am parched.” So she opened a goatskin of milk, gave him a drink, and covered him back up.
+- **Dynamic (ODV):** “Please give me a little water,” he told her. “I’m thirsty.” She opened a skin of milk, gave him a drink, and covered him again.
 - *Exegetical Note:* Classic dramatic enrichment (celebrated poetically in 5:25, ‘Water he asked, milk she gave; in a bowl fit for nobles she brought curds’): Sisera begs for a sip of water (Hiphil 2fs imperative הַשְׁקִינִי־נָא, שָׁקָה H8248), and Jael exceeds his request with rich, sleep-inducing milk from a skin-bottle (נֹאוד הֶחָלָב, H4997, plene WLC orthography; Swete LXX [B] τὸν ἀσκὸν τοῦ γάλακτος) before tucking him securely back beneath the heavy rug.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Σεισαρὰ πρὸς αὐτήν Πότισόν με δὴ μικρὸν ὕδωρ, ὅτι ἐδίψησα. καὶ ἤνοιξεν τὸν ἀσκὸν τοῦ γάλακτος καὶ ἐπότισεν αὐτόν, καὶ περιέβαλεν αὐτόν.`
 
@@ -1032,7 +1032,7 @@
 
 - **Analytical (OAV):** And he said to her, “Stand [at the] entrance of the tent, and it shall come-to-pass, if a man comes and asks you [fem. sg.] and says, ‘Is there a man here?’ then you [fem. sg.] shall say, ‘No.’”
 - **Literary (OLV):** “Stand watch at the tent opening,” he told her. “Should anyone come and question you, ‘Is any man here?’ answer, ‘No.’”
-- **Dynamic (ODV):** Then he instructed her, “Stand guard at the entrance of the tent. If anyone comes by and asks you, ‘Is there anyone in there?’ tell them, ‘No.’”
+- **Dynamic (ODV):** He told her, “Stand guard at the tent entrance. If anyone comes and asks, ‘Is anyone here?’ say, ‘No.’”
 - *Exegetical Note:* Subtle grammatical nuance in WLC: token #3 עֲמֹד (‘Stand!’) is morphologically 2ms imperative (HVqv2ms, or infinitive absolute serving as blunt imperative) addressed by Sisera to a woman (Jael), immediately followed by unambiguously feminine singular forms וּשְׁאֵלֵךְ (‘and asks you [fem. sg.]’) and וְאָמַרְתְּ (‘and you [fem. sg.] shall say’)—a recognized classical Hebrew phenomenon conveying curt, urgent command (GKC §110k, §113bb). Ironic foreshadowing: Sisera instructs Jael to declare אָיִן (‘Nobody / Nothing!’), and moments later her tent really will hold no living man!
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὴν Σεισαρά Στῆθι δὴ ἐπὶ τὴν θύραν τῆς σκηνῆς, καὶ ἔσται ἐὰν ἀνὴρ ἔλθῃ πρὸς σὲ καὶ ἐρωτήσῃ σε καὶ εἴπῃ Εἰ ἔστιν ὧδε ἀνήρ; καὶ ἐρεῖς Οὐκ ἔστιν.`
 
@@ -1041,7 +1041,7 @@
 
 - **Analytical (OAV):** Then Jael, [the] wife of Heber, took a tent peg and put the hammer in her hand, and she came to him stealthily [softly], and drove [thrust] the peg into his temple, and it sank-down into the ground; now he [was] fast-asleep and grew-faint [exhausted], and he died.
 - **Literary (OLV):** Then Jael, Heber’s wife, reached for a tent peg and took a mallet in her hand; stealing quietly over to him, she drove the peg straight through his temple until it sank deep into the earth—for he lay fast asleep and spent. So he died.
-- **Dynamic (ODV):** But Jael, the wife of Heber, picked up a tent peg and a mallet, crept quietly over to him while he lay fast asleep from exhaustion, and drove the peg right through his temple and down into the ground; and he died.
+- **Dynamic (ODV):** Then Jael, Heber’s wife, took a tent peg and a mallet. She crept over while he slept in exhaustion and drove the peg through his temple into the ground. So he died.
 - *Exegetical Note:* Unflinching prose climax matching the domestic tools a Kenite tent-woman knew by heart (putting up and staking down the nomadic tent: יְתַד הָאֹהֶל ‘tent peg,’ H3489, and הַמַּקֶּבֶת ‘mallet/hammer,’ H4718). Rich lexical echoes tie chs. 1–4 together: וַתִּתְקַע (‘and drove/thrust,’ תָּקַע H8628, same verb as Ehud’s dagger in 3:21 and shofar in 3:27!) and rare וַתִּצְנַח (‘and it sank down / penetrated’ into the ground, צָנַח H6795, same rare verb used of Achsah sliding from her donkey in 1:14; Swete LXX [B] διεξῆλθεν ‘passed right through’). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #23 וַיָּעַף is tagged H5774 (עוּף ‘fly; hover’) in OSHB, whereas in context after נִרְדָּם (‘fast asleep,’ Niphal of רָדַם H7290) it is unambiguously from עָיֵף / עוּף (‘grow faint / exhausted / swoon,’ BDB H5888, confirmed by Swete LXX [B] ἐξεστὼς ἐσκοτώθη ‘stunned, he grew dark / blacked out’—zero avian meaning!).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Ἰαὴλ γυνὴ Χάβερ τὸν πάσσαλον τῆς σκηνῆς καὶ ἔθηκεν τὴν σφῦραν ἐν τῇ χειρὶ αὐτῆς, καὶ εἰσῆλθεν πρὸς αὐτὸν ἐν κρυφῇ καὶ ἔπηξεν τὸν πάσσαλον ἐν τῷ κροτάφῳ αὐτοῦ, καὶ διεξῆλθεν ἐν τῇ γῇ· καὶ αὐτὸς ἐξεστὼς ἐσκοτώθη καὶ ἀπέθανεν.`
 
@@ -1050,7 +1050,7 @@
 
 - **Analytical (OAV):** And behold, Barak [was] pursuing Sisera! And Jael went-out to meet him, and she said to him, “Come, and I will show you [sg.] the man whom you [sg.] [are] seeking.” So he came-in to her, and behold, Sisera [was] fallen, dead, and the peg [was] in his temple!
 - **Literary (OLV):** And behold, Barak came up in pursuit of Sisera! Jael stepped out to greet him and called, “Come; let me show you the man you seek.” He followed her inside, and there lay Sisera—fallen dead, the tent peg driven through his temple!
-- **Dynamic (ODV):** Just then Barak arrived in pursuit of Sisera. Jael stepped out to meet him and said, “Come inside—let me show you the man you are chasing.” When he went in with her, there lay Sisera, fallen dead, with the tent peg driven through his temple!
+- **Dynamic (ODV):** Just then Barak arrived, chasing Sisera. Jael stepped out and called, “Come, I’ll show you the man you’re looking for.” He went inside. There lay Sisera, dead, with the tent peg through his temple!
 - *Exegetical Note:* Fulfils Deborah’s prophecy of v. 9 down to the final detail! Double וְהִנֵּה (‘and behold ... and behold’) frames Barak’s breathless arrival and stunned discovery, deliberately mirroring Jael’s earlier exit to meet Sisera (וַתֵּצֵא יָעֵל לִקְרָאתוֹ, cf. v. 18) and echoing the discovery of slain Eglon in 3:25 (סִיסְרָא נֹפֵל מֵת ‘Sisera fallen dead,’ Swete LXX [B] Σεισαρὰ ῥεριμμένος νεκρός ‘Sisera flung down dead’).
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ Βαρὰκ διώκων τὸν Σεισαρά, καὶ ἐξῆλθεν Ἰαὴλ εἰς συνάντησιν αὐτῷ καὶ εἶπεν αὐτῷ Δεῦρο καὶ δείξω σοι τὸν ἄνδρα ὃν σὺ ζητεῖς. καὶ εἰσῆλθεν πρὸς αὐτήν, καὶ ἰδοὺ Σεισαρὰ ῥεριμμένος νεκρός, καὶ ὁ πάσσαλος ἐν τῷ κροτάφῳ αὐτοῦ.`
 
@@ -1059,7 +1059,7 @@
 
 - **Analytical (OAV):** So God subdued on that day Jabin king of Canaan before [the] sons of Israel.
 - **Literary (OLV):** Thus on that day God subdued Jabin king of Canaan before the sons of Israel.
-- **Dynamic (ODV):** On that day God subdued King Jabin of Canaan before the Israelites.
+- **Dynamic (ODV):** That day God subdued King Jabin of Canaan before Israel.
 - *Exegetical Note:* Attributes ultimate credit neither to Barak nor even to Deborah or Jael alone, but directly to אֱלֹהִים (‘God,’ H430 #2 of 2 in ch. 4; overriding automated gloss ‘rulers; judges’). Causative Hiphil וַיַּכְנַע (כָּנַע H3665, ‘humbled / subdued’; Swete LXX [B] ἐτρόπωσεν ‘put to flight/routed’) elevates the passive Niphal of 3:30 (‘Moab was subdued’) into active divine victory. Overrides automated gloss ‘merchant; s’ on כְּנָעַן (H3667).
 - *Septuagint (Swete LXX):* `καὶ ἐτρόπωσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ ἐκείνῃ τὸν Ἰαβεὶν βασιλέα Χανάαν ἔμπροσθεν τῶν υἱῶν Ἰσραήλ.`
 
@@ -1068,7 +1068,7 @@
 
 - **Analytical (OAV):** And [the] hand of [the] sons of Israel went going and growing-hard against Jabin king of Canaan, until they cut-off [destroyed] Jabin king of Canaan.
 - **Literary (OLV):** And the hand of the sons of Israel grew steadily heavier against Jabin king of Canaan, until they completely cut off Jabin king of Canaan.
-- **Dynamic (ODV):** And the power of the Israelites pressed ever harder against King Jabin of Canaan until they destroyed King Jabin of Canaan completely.
+- **Dynamic (ODV):** Israel’s power pressed ever harder against King Jabin of Canaan until they destroyed King Jabin of Canaan.
 - *Exegetical Note:* Closes the prose Deborah-Barak narrative (before the celebratory Song of Deborah opens in ch. 5) with a classic Hebrew progressive idiom: וַתֵּלֶךְ ... הָלוֹךְ וְקָשָׁה (finite הָלַךְ + infinitive absolute הָלוֹךְ + feminine adjective קָשָׁה H7186 ‘hard/severe,’ literally ‘went going and hard,’ i.e., ‘grew continually harder/heavier’; Swete LXX [B] ἐπορεύετο ... πορευομένη καὶ σκληρυνομένη; cf. Gen 8:3; 26:13; 2 Sam 3:1). Concludes with locked Hiphil הִכְרִיתוּ (כָּרַת H3772, ‘cut off / exterminated’; Swete LXX [B] ἐξωλέθρευσαν) and the solemn full-title repetition ‘Jabin king of Canaan’ twice in one verse. Overrides automated glosses on עַל (H5921) and כְּנָעַן (H3667).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύετο χεὶρ τῶν υἱῶν Ἰσραὴλ πορευομένη καὶ σκληρυνομένη ἐπὶ Ἰαβεὶν βασιλέα Χανάαν, ἕως οὗ ἐξωλέθρευσαν τὸν Ἰαβεὶν βασιλέα Χανάαν.`
 
@@ -1081,7 +1081,7 @@
 
 - **Analytical (OAV):** And Deborah sang—and Barak son of Abinoam—on that day, saying:
 - **Literary (OLV):** On that day Deborah sang, along with Barak son of Abinoam, declaring:
-- **Dynamic (ODV):** That day Deborah and Barak son of Abinoam lifted their voices in this song:
+- **Dynamic (ODV):** That day Deborah and Barak son of Abinoam sang this song:
 - *Exegetical Note:* WLC paragraph start (sole petuchah/setumah start in chapter 5) introducing the Song of Deborah, widely recognized among the oldest archaic Hebrew poems in the Bible (alongside Exod 15; Gen 49; Deut 33). CHAPTER 5 AUDIT & VERIFIED QUMRAN BOUNDS: 31 verses (prose introduction at 5:1 + strictly 30 poetic verses at 5:2–31 totaling 101 locked cola, with 5:31 line 3 forming the closing prose colophon), 364 WLC tokens, strictly 14× H3068 (יְהוָה at vv. 2, 3 [2×], 4, 5 [2×], 9, 11 [2×], 13, 23 [3×], 31), 0× H3069/H136, 3× H430 (אֱלֹהִים: capitalized ‘God’ at vv. 3, 5; lowercase ‘gods’ at v. 8), 0 Masoretic Ketiv/Qere pairs, and 31/31 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. STRICT DSS BOUNDS: Zero extant Qumran Judges fragments survive for Judges 5 (1Q6 [1QJudg], 4Q49 [4QJudgᵃ], and 4Q50 [4QJudgᵇ] survive strictly in chapters 6, 8 [8:1 frag./disputed], 9, 19, and 21). GRAMMATICAL NOTE: The opening verb וַתָּשַׁר (שִׁיר H7891, Qal wayyiqtol) is 3fs singular, agreeing directly with the foremost named singer, Deborah, while joining Barak son of Abinoam as co-singer (compare Num 12:1; Exod 15:1); Swete LXX (B) harmonizes to plural Καὶ ᾖσαν … λέγοντες (‘And they sang … saying’). Overrides automated OSHB etymological glosses on דְּבוֹרָה (H1683, ‘bee’), בָּרָק (H1301, ‘lightning-flash’), and אֲבִינֹעַם (H42, ‘my father is delight’).
 - *Septuagint (Swete LXX):* `Καὶ ᾖσαν Δεββωρὰ καὶ Βαρὰκ υἱὸς Ἀβεινέεμ ἐν τῇ ἡμέρᾳ ἐκείνῃ λέγοντες`
 
@@ -1090,7 +1090,7 @@
 
 - **Analytical (OAV):** “When locks hung-loose [or: leaders took-command] in Israel, / when [the] people volunteered-freely, / bless YHWH!
 - **Literary (OLV):** “When warrior locks hung loose in Israel, / when the people offered themselves freely— / bless Yahweh!
-- **Dynamic (ODV):** “When Israel’s warriors loosed their hair for battle, / when the people stepped forward willingly— / bless Yahweh!
+- **Dynamic (ODV):** “When Israel’s warriors loosed their hair for battle, / when the people stepped forward freely, / bless Yahweh!
 - *Exegetical Note:* Opens the Song of Deborah with a dramatic 3-colon summons containing the 1st of 14× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and locked Piel imperative בָּרֲכוּ (בָּרַךְ H1288, ‘bless,’ returning as strophic refrain at v. 9). FAMOUS LEXICAL CRUX (בִּפְרֹעַ פְּרָעוֹת): This archaic cognate-accusative infinitive construction (פָּרַע H6544 + פַּרְעָה H6546) sustains two major philological interpretations: (1) from Hebrew פָּרַע I (‘let hair hang loose / unbind locks,’ cf. Num 6:5; Lev 10:6; Deut 32:42 מֵרֹאשׁ פַּרְעוֹת אוֹיֵב ‘unshorn heads of the foe’), evoking consecrated warriors letting their hair stream unbound under a holy-war vow (followed in primary tiers for its concrete archaic imagery); or (2) from cognate Arabic faraʿa (‘rise above / take the lead,’ reflected in OSHB glosses ‘act as leader; lead’ and supported by the strophic echo in v. 9 pairing Israel’s commanders with the people who volunteered freely). Hithpael infinitive בְּהִתְנַדֵּב (נָדַב H5068, ‘offer oneself freely / volunteer’) celebrates willing tribal enlistment (overriding OSHB ‘kinsman’ on עָם H5971 and etymology on יִשְׂרָאֵל H3478). SWETE LXX (B): Renders Ἀπεκαλύφθη ἀποκάλυμμα ἐν Ἰσραήλ (‘A revelation was uncovered in Israel,’ taking פָּרַע as ‘uncover’) and prints the notorious Codex B slip ἀκουσιασθῆναι (instead of ἑκουσιασθῆναι ‘volunteered,’ correctly preserved as ἑκουσιαζόμενοι at v. 9).
 - *Septuagint (Swete LXX):* `Ἀπεκαλύφθη ἀποκάλυμμα ἐν Ἰσραήλ· ἐν τῷ ἀκουσιασθῆναι λαὸν εὐλογεῖτε Κύριον.`
 
@@ -1099,7 +1099,7 @@
 
 - **Analytical (OAV):** Hear, [O] kings; / give-ear, [O] rulers! / I—to YHWH—I will sing; / I will make-music to YHWH, [the] God of Israel.
 - **Literary (OLV):** Hear, O kings; / give ear, O sovereigns! / I myself—to Yahweh—I will sing; / I will sing psalms to Yahweh, the God of Israel.
-- **Dynamic (ODV):** Listen, you kings! / Pay close attention, you rulers! / I myself will sing to Yahweh; / I will raise music to Yahweh, the God of Israel.
+- **Dynamic (ODV):** Hear, you kings! / Listen, you rulers! / I will sing to Yahweh. / I will make music to Yahweh, the God of Israel.
 - *Exegetical Note:* Tetracolon royal summons addressing the monarchs of the surrounding nations (locked שָׁמַע H8085 ‘hear/listen’ + locked מֶלֶךְ H4428 ‘king,’ paired with Hiphil imperative הַאֲזִינוּ ‘give ear,’ אָזַן H238, and poetic Qal participle רֹזְנִים ‘rulers / potentates,’ רָזַן H7336, rendered σατράπαι ‘satraps’ in Swete LXX [B]). Contains 2× H3068 (#2–3 of 14 in ch. 5) and 1st of 3× H430 (אֱלֹהִים, here capitalized ‘God’ in construct אֱלֹהֵי יִשְׂרָאֵל, overriding automated OSHB gloss ‘rulers; judges; divine ones’). Colon 3 displays classic archaic Northwest Semitic staircase emphasis, doubling the long independent pronoun אָנֹכִי … אָנֹכִי (‘I—to Yahweh—I will sing,’ Qal cohortative אָשִׁירָה, שִׁיר H7891, paralleled by Piel אֲזַמֵּר, זָמַר H2167, ‘make music / melody’). SWETE LXX (B) KAIGE MARKER: Codex Vaticanus renders both bare pronouns אָנֹכִי literally as ἐγώ εἰμι (ἐγώ εἰμι τῷ κυρίῳ, ἐγώ εἰμι ᾄσομαι)—a hallmark of the kaige-leaning Judges B Greek text.
 - *Septuagint (Swete LXX):* `ἀκούσατε βασιλεῖς, καὶ ἐνωτίσασθε σατράπαι· ἐγώ εἰμι τῷ κυρίῳ, ἐγώ εἰμι ᾄσομαι, ψαλῶ τῷ κυρίῳ τῷ θεῷ Ἰσραήλ.`
 
@@ -1108,7 +1108,7 @@
 
 - **Analytical (OAV):** YHWH, at your going-forth from Seir, / at your marching from [the] field of Edom, / [the] earth quaked, / also [the] heavens dripped, / also [the] clouds dripped waters.
 - **Literary (OLV):** Yahweh, as you went forth from Seir, / as you strode out from the open country of Edom, / the earth shook, / even the heavens streamed, / even the dark clouds poured down rain.
-- **Dynamic (ODV):** Yahweh, when you marched out from Seir, / when you strode across the plains of Edom, / the earth trembled beneath you, / the heavens themselves poured down, / the storm clouds unleashed their rain.
+- **Dynamic (ODV):** Yahweh, when you marched from Seir, / when you strode across Edom’s plains, / the earth shook, / the heavens poured down, / the clouds unleashed rain.
 - *Exegetical Note:* Majestic 5-colon storm-warrior theophany (#4 of 14× H3068) portraying Yahweh marching north from his southern wilderness Sinai/Seir/Edom domain (matching Deut 33:2; Hab 3:3; directly echoed in Ps 68:8–9 [Eng. 68:7–8]) to intervene in the Jezreel Valley. Infinitives construct בְּצֵאתְךָ (יָצָא H3318, ‘at your going forth’) and בְּצַעְדְּךָ (צָעַד H6805, ‘at your striding/marching’) introduce three climactic cosmic responses: locked אֶרֶץ (H776, ‘earth’) quaked (רָעָשָׁה, H7493), locked שָׁמַיִם (H8064, ‘heavens’) dripped (נָטָפוּ, H5197), and עָבִים (‘dark storm clouds,’ H5645) poured down מָיִם (‘waters / rain’)—foreshadowing the torrential flash flood of the Kishon in v. 21. SWETE LXX (B): Reads ἐν Σηείρ (‘in Seir’) rather than MT מִשֵּׂעִיר (‘from Seir’) and expands colon 4 by adding δρόσους (‘the heaven dripped dews’).
 - *Septuagint (Swete LXX):* `Κύριε, ἐν τῇ ἐξόδῳ σου ἐν Σηείρ, ἐν τῷ ἀπαίρειν σε ἐξ ἀγροῦ Ἐδώμ, γῆ ἐσείσθη καὶ ὁ οὐρανὸς ἔσταξεν δρόσους, καὶ αἱ νεφέλαι ἔσταξαν ὕδωρ.`
 
@@ -1117,7 +1117,7 @@
 
 - **Analytical (OAV):** Mountains flowed [or: quaked] before YHWH— / this [One of] Sinai—before YHWH, [the] God of Israel.
 - **Literary (OLV):** The mountains melted down before Yahweh, / the One of Sinai—before Yahweh, Israel’s God.
-- **Dynamic (ODV):** The mountains trembled before Yahweh, / the One of Sinai—before Yahweh, the God of Israel.
+- **Dynamic (ODV):** The mountains shook before Yahweh, / the One of Sinai, before Yahweh, Israel’s God.
 - *Exegetical Note:* Climactic theophany bicolon containing 2× H3068 (#5–6 of 14) and 2nd of 3× H430 (capitalized ‘God,’ overriding OSHB ‘rulers; judges’). TWO ARCHAIC HEBREW CRUCES: (1) MT vocalizes נָזְלוּ as Qal qatal of נָזַל (H5140, ‘flowed / streamed / melted,’ evoking mountains dissolving or streaming with stormwaters before Yahweh, cf. Mic 1:4; Ps 97:5; reflected in OAV/OLV), whereas the identical consonants can be read as Niphal of זָלַל (‘quaked / shook,’ matching Isa 63:19; 64:2 and Swete LXX [B] ἐσαλεύθησαν ‘were shaken,’ echoed in ODV); (2) archaic divine epithet זֶה סִינַי (literally ‘this Sinai,’ echoed verbatim in Ps 68:9 [Eng. 68:8]), widely analyzed in Northwest Semitic philology as the archaic determinative pronoun zeh (cognate with Arabic ḏū / Ugaritic d, ‘the One of Sinai’—followed across primary tiers), though traditional exegesis also construes it appositionally as ‘even Sinai [quaked]’ (Swete LXX [B] τοῦτο Σεινά). TEXTUAL NOTE: Swete LXX (B) prints the curious conflation Κυρίου Ἐλωεί (‘Lord Eloei’) at the end of colon 1.
 - *Septuagint (Swete LXX):* `ὄρη ἐσαλεύθησαν ἀπὸ προσώπου Κυρίου Ἐλωεί, τοῦτο Σεινὰ ἀπὸ προσώπου Κυρίου θεοῦ Ἰσραήλ.`
 
@@ -1126,7 +1126,7 @@
 
 - **Analytical (OAV):** In [the] days of Shamgar son of Anath, in [the] days of Jael, / highways [or: caravans] ceased, / and walkers of pathways / walked crooked ways.
 - **Literary (OLV):** In the days of Shamgar son of Anath, in the days of Jael, / the main roads lay deserted, / and those who walked the footpaths / kept to winding byways.
-- **Dynamic (ODV):** In the days of Shamgar son of Anath, and in the days of Jael, / the open highways stood empty, / and travelers who used to walk the main paths / slipped along crooked backroads.
+- **Dynamic (ODV):** In the days of Shamgar son of Anath, in the days of Jael, / the highways lay empty. / Travelers who kept the main roads / slipped along crooked backroads.
 - *Exegetical Note:* Pivots from Sinai’s cosmic majesty to the bleak historical crisis prior to Deborah’s rise. Names Shamgar son of Anath (briefly introduced as Philistine-slaying deliverer at 3:31) alongside Jael (locating the oppression right up to the era of Jael’s decisive deed in vv. 24–27). Noun אֳרָחוֹת (plural of אֹרַח H734) carries a vivid double resonance in colon 2: ‘highways / main roads’ (matching אֳרָחוֹת עֲקַלְקַלּוֹת ‘crooked/winding ways’ in colon 4, reduplicated adjective H6128) or ‘caravans / companies of travelers’ (cf. Job 6:19; Isa 21:13), paired with Qal qatal חָדְלוּ (חָדַל H2308, ‘ceased / lay deserted’). Insecurity under Canaanite chariot domination drove wayfarers off public thoroughfares onto furtive hill-country tracks. Swete LXX (B) renders חָדְלוּ transitively (ἐξέλιπον ὁδούς ‘they abandoned roads’) and turns the participle הֹלְכֵי in colon 3 into a finite verb (καὶ ἐπορεύθησαν ἀτραπούς ‘and went on footpaths’).
 - *Septuagint (Swete LXX):* `ἐν ἡμέραις Σαμεγὰρ υἱοῦ Ἀνάθ, ἐν ἡμέραις Ἰαήλ, ἐξέλιπον ὁδοὺς καὶ ἐπορεύθησαν ἀτραπούς, ἐπορεύθησαν ὁδοὺς διεστραμμένας.`
 
@@ -1135,7 +1135,7 @@
 
 - **Analytical (OAV):** Villagers [peasantry] ceased in Israel—they ceased— / until I arose, Deborah, / until I arose, a mother in Israel.
 - **Literary (OLV):** Village life ceased in Israel, utterly ceased, / until I, Deborah, arose— / until I rose up, a mother in Israel.
-- **Dynamic (ODV):** The rural villages of Israel stood deserted—completely emptied— / until I, Deborah, rose up, / until I stepped forward as a mother in Israel.
+- **Dynamic (ODV):** Israel’s villages stood abandoned, deserted, / until I, Deborah, rose up, / until I arose as a mother in Israel.
 - *Exegetical Note:* Emphatic tricolon framing colon 1 with repeated Qal qatal חָדְלוּ … חָדֵלּוּ (pausal geminated lengthening for poetic pathos, echoing v. 6). LEXICAL CRUX (פְּרָזוֹן): Rare collective noun פְּרָזוֹן (H6520, occurring ONLY here and v. 11 פִּרְזֹנוֹ) denotes ‘rural population / villagers / unwalled-village life’ (linked to פְּרָזִי ‘villager’ in Deut 3:5; 1 Sam 6:18; פְּרָזוֹת ‘open villages’ in Ezek 38:11; Zech 2:8), depicting the abandonment of unfortified farmsteads before Canaanite raids; an alternative tradition reflected in Swete LXX (B) δυνατοί (‘mighty ones / leaders’) understands the root as ‘warriors / chieftains.’ TWO ARCHAIC MORPHOLOGICAL FEATURES IN שַׁקַּמְתִּי: (1) Northern/archaic relative prefix שַׁ- (instead of standard אֲשֶׁר), and (2) Qal qatal קַמְתִּי (קוּם H6965, strictly overriding the corrupted automated OSHB Athbash gloss ‘Leb Qamay’!) with -tî ending—standard 1cs (‘until I, Deborah, arose,’ harmonizing with Deborah’s 1cs voice in vv. 3, 9), though some grammarians parse -tî as an archaic 2fs suffix (‘until you arose, Deborah,’ anticipating the 2fs call in v. 12; Swete LXX [B] shifts to 3fs ἕως οὗ ἀναστῇ Δεββωρά ‘until Deborah should arise’). Honorific אֵם בְּיִשְׂרָאֵל (‘a mother in Israel’) signifies protective civic-prophetic guardianship (compare 2 Sam 20:19).
 - *Septuagint (Swete LXX):* `ἐξέλιπον δυνατοὶ ἐν Ἰσραήλ, ἐξέλιπον, ἕως οὗ ἀναστῇ Δεββωρά, ἕως οὗ ἀναστῇ μήτηρ ἐν Ἰσραήλ.`
 
@@ -1144,7 +1144,7 @@
 
 - **Analytical (OAV):** [Israel] chose new gods; / then war [was at the] gates. / Was a shield seen, or a spear, / among forty thousand in Israel?
 - **Literary (OLV):** They chose new gods; / then war struck the city gates. / Not a shield was seen, nor a spear, / among forty thousand in Israel.
-- **Dynamic (ODV):** When Israel turned to new gods, / war broke out right at the town gates. / Was even one shield or spear to be found / among forty thousand fighting men in Israel?
+- **Dynamic (ODV):** They chose new gods, / then war struck the gates. / Was even one shield or spear seen / among forty thousand in Israel?
 - *Exegetical Note:* Terse, notoriously compact tetracolon diagnosing the spiritual root and military extremity of Israel’s crisis. Marks the 3rd and final H430 in ch. 5 (אֱלֹהִים, here strictly lowercase ‘gods’ in אֱלֹהִים חֲדָשִׁים ‘new gods,’ directly echoing Deut 32:17; overriding OSHB ‘rulers; judges’). Singular Qal yiqtol יִבְחַר (בָּחַר H977) takes collective Israel as subject (pluralized in Swete LXX [B] ἐξελέξαντο θεοὺς καινούς ‘they chose new gods’); a minority reading treats אֱלֹהִים as subject (‘God chose new things/leaders’). CRUX IN COLON 2 (אָז לָחֶם שְׁעָרִים): Hapax noun לָחֶם (H3901, ‘war / fighting,’ vs. bread לֶחֶם) paired asyndetically with שְׁעָרִים (‘gates’) expresses abrupt consequence—‘then war was at the gates!’ (Swete LXX [B] paraphrases ὅτε ἐπολέμησαν πόλεις ἀρχόντων ‘when they fought the cities of rulers’). In colon 3, oath-interrogative particle אִם before Niphal יֵרָאֶה (רָאָה H7200) serves as an emphatic rhetorical negation: virtually no shield (מָגֵן H4043) or spear (רֹמַח H7420) existed among Israel’s forty thousand (אַרְבָּעִים אֶלֶף, or forty clan-units) prior to Yahweh’s intervention (compare Israel’s later disarmament under the Philistines in 1 Sam 13:19–22).
 - *Septuagint (Swete LXX):* `ἐξελέξαντο θεοὺς καινούς, ὅτε ἐπολέμησαν πόλεις ἀρχόντων· θυρεὸς ἐὰν ὀφθῇ καὶ λόγχη ἐν τεσσεράκοντα χιλιάσιν ἐν Ἰσραήλ.`
 
@@ -1153,7 +1153,7 @@
 
 - **Analytical (OAV):** My heart [is] toward [the] commanders of Israel, / those volunteering-freely among the people; / bless YHWH!
 - **Literary (OLV):** My heart is with Israel’s commanders, / with those among the people who volunteered freely— / bless Yahweh!
-- **Dynamic (ODV):** My heart beats with gratitude for Israel’s commanders, / for all among the people who offered themselves freely— / bless Yahweh!
+- **Dynamic (ODV):** My heart goes out to Israel’s commanders, / to the people who volunteered freely. / Bless Yahweh!
 - *Exegetical Note:* Strophic refrain closing the poem’s first movement by echoing the exact twin cadence of v. 2—Hithpael participle הַמִּתְנַדְּבִים (נָדַב H5068, ‘volunteering freely,’ overriding OSHB ‘kinsman’ on עָם H5971) and locked Piel imperative בָּרֲכוּ יְהוָה (‘bless Yahweh,’ #7 of 14× H3068; locked H1288). Qal active participle לְחוֹקְקֵי (חָקַק H2710, literally ‘decree-inscribers / lawgivers / military commanders,’ parallel to Poel מְחֹקְקִים in v. 14) is rendered abstractly in Swete LXX (B) as εἰς τὰ διατεταγμένα τῷ Ἰσραήλ (‘toward the ordinances for Israel’), whereas B here correctly translates הַמִּתְנַדְּבִים as οἱ ἑκουσιαζόμενοι (‘those volunteering willingly,’ contrast v. 2).
 - *Septuagint (Swete LXX):* `ἡ καρδία μου εἰς τὰ διατεταγμένα τῷ Ἰσραήλ· οἱ ἑκουσιαζόμενοι ἐν λαῷ, εὐλογεῖτε Κύριον.`
 
@@ -1162,7 +1162,7 @@
 
 - **Analytical (OAV):** Riders of tawny female-donkeys, / those sitting upon woven-carpets, / and walkers upon [the] road—tell-of [or: ponder] [it]!
 - **Literary (OLV):** You who ride on pale-tawny donkeys, / you who sit upon rich woven rugs, / and you who walk along the highway—tell the tale!
-- **Dynamic (ODV):** Listen, you nobles riding on prized pale donkeys, / you elites seated on fine woven rugs, / and you ordinary travelers walking along the road—spread the word!
+- **Dynamic (ODV):** You who ride pale donkeys, / you who sit on fine rugs, / you who walk the road, tell the tale!
 - *Exegetical Note:* Summons every stratum of Israelite society—now free once more to travel the reopened highways of v. 6—to broadcast Yahweh’s victory via the closing 2mp Qal imperative שִׂיחוּ (שִׂיחַ H7878, ‘muse / tell / sing aloud’). Overrides erroneous automated OSHB gloss ‘forasmuch as’ on both occurrences of preposition עַל (H5921). In colon 1, אֲתֹנוֹת צְחֹרוֹת (אָתוֹן H860 + hapax adjective צָחֹר H6715, ‘tawny / reddish-white / pale-coated she-donkeys’) designates prized prestige mounts of Israelite elites (compare 10:4; 12:14); Swete LXX (B) misreads צְחֹרוֹת via צָהֳרַיִם as μεσημβρίας (‘at midday’). In colon 2, מִדִּין (מַד H4055 with archaic/northern plural ending -în instead of -îm) denotes rich woven rugs or saddle-carpets, whereas Swete LXX (B) reads מִן + דִּין (‘from judgment’) as ἐπὶ κριτηρίου (‘upon a judgment seat’) and transfers the closing verb שִׂיחוּ to the start of v. 11 as διηγεῖσθε (‘recount!’).
 - *Septuagint (Swete LXX):* `ἐπιβεβηκότες ἐπὶ ὄνου θηλείας μεσημβρίας, καθήμενοι ἐπὶ κριτηρίου καὶ πορευόμενοι ἐπὶ ὁδοὺς συνέδρων ἐφ᾽ ὁδῷ.`
 
@@ -1171,7 +1171,7 @@
 
 - **Analytical (OAV):** To [the] sound of musicians [or: archers / water-dividers] between [the] watering-places, / there they recount [the] righteous-deeds of YHWH, / [the] righteous-deeds of his villagers in Israel; / then [the] people of YHWH went-down to the gates.
 - **Literary (OLV):** To the voices of singers among the watering places, / there they rehearse the righteous deeds of Yahweh, / the righteous deeds of his villagers in Israel. / Then Yahweh’s people marched down to the gates.
-- **Dynamic (ODV):** Where singers raise their voices beside the watering troughs, / there people recount the righteous victories of Yahweh, / the righteous deeds won for his rural folk in Israel. / Then Yahweh’s own people marched down to the city gates.
+- **Dynamic (ODV):** Where singers gather beside the watering troughs, / they recount Yahweh’s righteous deeds, / his victories for Israel’s villagers. / Then Yahweh’s people marched down to the gates.
 - *Exegetical Note:* Contains 2× H3068 (#8–9 of 14) and locked plural צִדְקוֹת (צְדָקָה H6666, 2×, ‘righteous deeds / saving acts of covenant vindication,’ compare 1 Sam 12:7; Mic 6:5). FAMOUS LEXICAL CRUX (מִקּוֹל מְחַצְצִים בֵּין מַשְׁאַבִּים): Hapax Piel participle מְחַצְצִים (חָצַץ H2686) amid hapax מַשְׁאַבִּים (H4857, ‘watering places / troughs’) bears three major scholarly explanations: (1) ‘musicians / singers’ striking up victory songs at the village wells (directly attested by Swete LXX [B] ἀπὸ φωνῆς ἀνακρουομένων ‘from the voice of those striking up music,’ harmonizing naturally with Piel יְתַנּוּ ‘they recount/celebrate,’ תָּנָה II H8567, occurring only here and 11:40; followed in primary tiers); (2) ‘archers’ (denominative from חֵץ ‘arrow,’ printed in OSHB gloss), taking מִן privatively as ‘far from the noise of enemy archers’; or (3) ‘water-dividers / distributors’ (from חָצָה ‘divide’). Reprises rare פִּרְזֹנוֹ (פְּרָזוֹן H6520, ‘his villagers/peasantry,’ cf. v. 7; Swete LXX [B] misreads as imperative αὔξησον ‘increase!’). Colon 4 triumphantly reverses v. 8 (‘war was at the gates’): now עַם־יְהוָה (‘the people of Yahweh,’ overriding OSHB ‘kinsman’ on H5971; Swete LXX [B] shifts ‘gates’ to τὰς πόλεις ‘the cities’) march boldly down to the gates.
 - *Septuagint (Swete LXX):* `διηγεῖσθε ἀπὸ φωνῆς ἀνακρουομένων, ἀνὰ μέσον ὑδρευομένων· ἐκεῖ δώσουσιν δικαιοσύνας. Κύριε, δικαιοσύνας αὔξησον ἐν Ἰσραήλ· τότε κατέβη εἰς τὰς πόλεις λαὸς Κυρίου.`
 
@@ -1182,7 +1182,7 @@
 
 - **Analytical (OAV):** Awake, awake, Deborah! / Awake, awake, utter a song! / Arise, Barak, / and take-captive your captives, son of Abinoam!
 - **Literary (OLV):** Awake, awake, Deborah! / Awake, awake, lift up a song! / Rise up, Barak, / and lead off your captives, son of Abinoam!
-- **Dynamic (ODV):** Rouse yourself, rouse yourself, Deborah! / Rouse yourself and pour out a song! / Stand up, Barak! / Lead your prisoners away, son of Abinoam!
+- **Dynamic (ODV):** Awake, awake, Deborah! / Awake, awake, lift a song! / Rise, Barak! / Lead away your captives, son of Abinoam!
 - *Exegetical Note:* Electrifying 4-colon battle-call opening the second movement of the ode (Pericope 2, vv. 12–23). Fourfold 2fs Qal imperative עוּרִי (עוּר H5782, ‘awake / rouse yourself’) summons Deborah to unleash a victory anthem with striking paronomasia between her own name דְּבוֹרָה and Piel imperative דַּבְּרִי־שִׁיר (‘utter a song,’ דָּבַר H1696 + שִׁיר H7892). Colon 3 addresses Barak with 2ms Qal imperative קוּם (H6965, strictly overriding corrupted automated OSHB Athbash gloss ‘Leb Qamay’ and ‘lightning-flash’ on בָּרָק H1301), followed by the cognate-accusative command וּשֲׁבֵה שֶׁבְיְךָ (‘take captive your captives,’ שָׁבָה H7617 + שְׁבִי H7628, notable for Masoretic chataf patah vocalization under shin—an idiom later echoed in Ps 68:19 [Eng. 68:18] and Eph 4:8). Swete LXX (B) mirrors MT closely (ἐξεγείρου … λάλησον ᾠδήν … αἰχμαλώτισον αἰχμαλωσίαν σου).
 - *Septuagint (Swete LXX):* `ἐξεγείρου ἐξεγείρου, Δεββωρά, ἐξεγείρου ἐξεγείρου, λάλησον ᾠδήν· ἀνάστα, Βαράκ, καὶ αἰχμαλώτισον αἰχμαλωσίαν σου, υἱὸς Ἀβεινέεμ.`
 
@@ -1191,7 +1191,7 @@
 
 - **Analytical (OAV):** Then a remnant marched-down [or: had-dominion] to [the] nobles, [the] people; / YHWH marched-down [or: had-dominion] for me against the mighty-warriors.
 - **Literary (OLV):** Then down marched the remnant to the nobles—the people; / Yahweh marched down for me against the mighty warriors.
-- **Dynamic (ODV):** Then the remnant of the people marched down with the nobles; / Yahweh himself marched down for me against the mighty warriors.
+- **Dynamic (ODV):** Then down marched the remnant with the nobles. / Yahweh marched down for me against the mighty.
 - *Exegetical Note:* Contains #10 of 14× H3068 (יְהוָה) and locked גִּבּוֹר (H1368, ‘mighty warriors,’ plural בַּגִּבּוֹרִים). MAJOR MORPHOLOGICAL CRUX & CRITICAL OSHB HOMOGRAPH OVERRIDE: Both occurrences of יְרַד (tokens #2 and #7) are tagged in OSHB under רָדָה (H7287) with the absurd automated homograph gloss ‘scrape out’ (H7287b)! Two major philological parses account for Masoretic יְרַד: (1) Qal יָרַד (‘marched down / descended,’ archaic or irregular vocalization directly matching יָרְדוּ in vv. 11 and 14 and unambiguously attested twice by Swete LXX [B] κατέβη ‘went down’—followed in primary tiers); or (2) apocopated/anomalous form of locked רָדָה I (H7287a, ‘had dominion / ruled over,’ explaining Masoretic pointing: ‘the remnant ruled over the nobles; Yahweh ruled for me over the mighty warriors,’ reflected in OAV bracketed gloss). Also note the clause division across MT’s atnah under עָם (‘people,’ overriding OSHB ‘kinsman’): whereas WLC places עָם at the close of colon 1 and begins colon 2 with יְהוָה, Swete LXX (B) joins them as λαὸς Κυρίου κατέβη αὐτῷ (‘the people of the Lord went down to him,’ echoing עַם־יְהוָה in v. 11 and reading לוֹ for MT לִי before appending ἐξ ἐμοῦ).
 - *Septuagint (Swete LXX):* `τότε κατέβη κατάλημμα τοῖς ἰσχυροῖς· λαὸς Κυρίου κατέβη αὐτῷ ἐν τοῖς κραταιοῖς ἐξ ἐμοῦ.`
 
@@ -1200,7 +1200,7 @@
 
 - **Analytical (OAV):** From Ephraim [came] those-whose root [is] in Amalek, / after you, Benjamin, among your peoples [clans]; / from Machir commanders marched-down, / and from Zebulun those-wielding [the] rod [staff] of a scribe [muster-officer].
 - **Literary (OLV):** Out of Ephraim came those rooted in Amalek, / behind you, Benjamin, with your clans; / out of Machir marched down the commanders, / and out of Zebulun those who bear the marshal’s rod.
-- **Dynamic (ODV):** From Ephraim came warriors rooted in Amalek’s hills, / and right behind you marched Benjamin with your clans. / From Machir the field commanders came down, / and from Zebulun came officers carrying the marshal’s rod.
+- **Dynamic (ODV):** From Ephraim came warriors rooted in Amalek, / behind you, Benjamin, with your clans. / From Machir marched the commanders, / and from Zebulun those bearing the marshal’s rod.
 - *Exegetical Note:* Launches the famous ten-tribe roll call of vv. 14–18 (notably omitting southern Judah and Simeon—and Levi—reflecting the northern-central coalition of the early judges period). Features twice the archaic poetic preposition מִנִּי (‘from,’ H4480; Swete LXX [B] misreads the second מִנִּי before Machir as ἐν ἐμοί ‘in me’!). THREE LEXICAL HIGHLIGHTS: (1) In colon 1, terse שָׁרְשָׁם בַּעֲמָלֵק (‘whose root is in Amalek’) recalls the Ephraimite upland region linked with Amalek (cf. 12:15, ‘the hill country of the Amalekites’ in Ephraim); Swete LXX (B) reads verbal ἐξερίζωσεν αὐτοὺς ἐν τῷ Ἀμαλήκ (‘uprooted them in Amalek’), while some critics conjecture בָּעֵמֶק (‘into the valley,’ cf. v. 15); (2) colon 2 employs the rare archaic plural בַּעֲמָמֶיךָ (‘among your clans/peoples,’ עַם H5971, overriding OSHB ‘kinsman’ and ‘son of the right hand’ on בִנְיָמִין); (3) Machir represents western Manasseh (contributing Poel מְחֹקְקִים ‘commanders,’ חָקַק H2710, rendered ἐξερευνῶντες ‘scouts’ in Swete LXX [B]), while Zebulun supplies muster-officers carrying locked שֵׁבֶט (H7626, ‘rod / staff’) of a סֹפֵר (‘scribe / military muster-officer’ who tallied troops, cf. 2 Kgs 25:19; Swete LXX [B] conflates two readings in ῥάβδῳ διηγήσεως γραμματέως ‘rod of the narrative of a scribe’).
 - *Septuagint (Swete LXX):* `Ἐφράιμ ἐξερίζωσεν αὐτοὺς ἐν τῷ Ἀμαλήκ· ὀπίσω σου, Βενιαμείν, ἐν τοῖς λαοῖς σου· ἐν ἐμοὶ Μαχεὶρ κατέβησαν ἐξερευνῶντες, καὶ ἀπὸ Ζαβουλὼν ἕλκοντες ἐν ῥάβδῳ διηγήσεως γραμματέως.`
 
@@ -1209,7 +1209,7 @@
 
 - **Analytical (OAV):** And my commanders [or: the commanders] in Issachar [were] with Deborah, / and Issachar—so [with] Barak; / into the valley he was sent-forth at his heels. / Among [the] divisions of Reuben, / great [were the] resolves of heart.
 - **Literary (OLV):** The princes of Issachar stood with Deborah, / and Issachar likewise with Barak; / down into the valley he sped at his heels. / Among the divisions of Reuben, / great were the resolves of heart.
-- **Dynamic (ODV):** The leaders of Issachar rallied beside Deborah, / and Issachar proved loyal to Barak, / charging down into the valley right at his heels. / Yet among the divisions of Reuben, / there were grand deliberations of heart.
+- **Dynamic (ODV):** Issachar’s leaders stood with Deborah, / and Issachar stood loyal to Barak, / rushing into the valley at his heels. / Among Reuben’s divisions, / great were the debates of heart.
 - *Exegetical Note:* Five-colon strophe praising Issachar’s headlong charge into the Jezreel Valley (הָעֵמֶק H6010) before pivoting sharply to sarcastic rebuke of Transjordan Reuben. In colon 1, locked שָׂרַי (שַׂר H8269, ‘commanders / princes / leaders’) is pointed as 1cs ‘my commanders’ or represents an archaic construct plural ‘princes of’ (Swete LXX [B] ἀρχηγοί ‘leaders’). In colon 2, כֵּן (H3651, strictly overriding erroneous automated OSHB gloss ‘forasmuch as’) means ‘so / likewise / true to’ (Swete LXX [B] shifts καὶ Βαράκ to colon 1 and begins colon 2 with οὕτως Βράκ). Pual qatal שֻׁלַּח (שָׁלַח H7971, ‘was sent forth / rushed out’) + בְּרַגְלָיו (‘at his heels / close behind him,’ matching 4:10) vividly evokes infantry pouring down Tabor’s slopes. Cola 4–5 introduce Reuben’s פְּלַגּוֹת (H6391, ‘divisions / clans,’ punning on ‘watercourses/streams’; Swete LXX [B] μερίδας) with biting irony: גְּדֹלִים חִקְקֵי־לֵב (‘great resolves of heart,’ חֵקֶק H2711)—all noble intention, zero mobilization, setting up the acoustic pun with חִקְרֵי־לֵב (‘searchings of heart’) in v. 16.
 - *Septuagint (Swete LXX):* `καὶ ἀρχηγοὶ ἐν Ἰσσαχὰρ μετὰ Δεββώρας καὶ Βαράκ. οὕτως Βρὰκ ἐν κοιλάσιν ἀπέστειλεν ἐν ποσὶν αὐτοῦ. εἰς τὰς μερίδας Ῥουβὴν μεγάλοι ἐξικνούμενοι καρδίαν.`
 
@@ -1218,7 +1218,7 @@
 
 - **Analytical (OAV):** Why did you sit between the sheepfolds [or: saddlebags], / to hear [the] whistlings for [the] flocks? / For [the] divisions of Reuben, / great [were the] searchings of heart.
 - **Literary (OLV):** Why did you stay among the sheepfolds, / listening to the piping for the flocks? / Among the divisions of Reuben, / great were the searchings of heart.
-- **Dynamic (ODV):** Why did you sit idle among the sheepfolds, / listening to shepherds whistle for their flocks? / Yes, among the divisions of Reuben, / there was endless soul-searching.
+- **Dynamic (ODV):** Why did you stay among the sheepfolds, / listening to piping for the flocks? / Among Reuben’s divisions, / great was the searching of heart.
 - *Exegetical Note:* Directs mocking 2ms apostrophe at pastoral Reuben east of the Jordan. LEXICAL CRUX (הַמִּשְׁפְּתַיִם): Dual noun מִשְׁפָּת (H4942, occurring ONLY here and in Jacob’s blessing of Issachar at Gen 49:14) carries three classic interpretations—‘sheepfolds’ (double stone pens, fitting flocks immediately in colon 2; followed in primary tiers), ‘saddlebags / double panniers’ (attested in Swete LXX [B] ἀνὰ μέσον τῆς διγομίας ‘between the double pack’), or ‘campfires / hearthstones’ (OSHB gloss ‘fire-places; ash-heaps’). Colon 2 pairs locked שָׁמַע (H8085, ‘hear/listen’) with שְׁרִקוֹת עֲדָרִים (‘whistling/piping for the flocks,’ H8292 + H5739; Swete LXX [B] oddly reads συρισμοῦ ἀγγέλων ‘piping of messengers/angels’). Cola 3–4 reprise v. 15d–e with a single-consonant poetic twist from חִקְקֵי־לֵב (‘resolves of heart’) to חִקְרֵי־לֵב (‘searchings of heart,’ חֵקֶר H2714; Swete LXX [B] ἐξετασμοὶ καρδίας), skewering Reuben’s endless debate in place of battle courage.
 - *Septuagint (Swete LXX):* `εἰς τί ἐκάθισαν ἀνὰ μέσον τῆς διγομίας τοῦ ἀκοῦσαι συρισμοῦ ἀγγέλων; εἰς διαιρέσεις Ῥουβὴν μεγάλοι ἐξετασμοὶ καρδίας.`
 
@@ -1227,7 +1227,7 @@
 
 - **Analytical (OAV):** Gilead beyond the Jordan dwelled [stayed]; / and Dan—why did he sojourn [by] ships? / Asher sat at [the] shore of [the] seas, / and by his landings [coves] he dwelled.
 - **Literary (OLV):** Gilead stayed settled beyond the Jordan; / and Dan, why did he linger by the ships? / Asher sat still along the seacoast, / and dwelt beside his sheltered coves.
-- **Dynamic (ODV):** Gilead stayed home across the Jordan. / And Dan—why did he linger beside the ships? / Asher sat comfortably along the seashore, / settling quietly beside its harbors.
+- **Dynamic (ODV):** Gilead stayed home across the Jordan. / And Dan, why did he linger by the ships? / Asher sat idle along the seacoast, / quiet beside its coves.
 - *Exegetical Note:* Continues the reproach of the four abstaining tribal regions—Gilead (representing Gad and eastern Manasseh in Transjordan), Dan, and Asher—framed by locked שָׁכַן (H7931, 2×, ‘dwell / settle / stay’). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #7 יָגוּר (Qal yiqtol 3ms of גּוּר I H1481a, ‘sojourn / linger / stay as a client,’ accurately rendered παροικεῖ in Swete LXX [B]) prints the erroneous automated homograph gloss H1481c (‘dread; be afraid; stand in awe’)! Also overrides ‘forasmuch as’ on עַל (H5921) and etymological glosses on דָּן (‘judge’) and אָשֵׁר (‘happy one; Felix’). Dan’s maritime proximity (‘by the ships,’ אֳנִיּוֹת H591) points to Dan’s original coastal allotment near Joppa/Philistia prior to or alongside the migration of ch. 18. Colon 4 features OT hapax מִפְרָצָיו (מִפְרָץ H4664, from פָּרַץ ‘break through,’ denoting indented ‘coves / inlets / landing places’ along the Phoenician-Asherite coast; Swete LXX [B] ἐπὶ διεξόδοις αὐτοῦ ‘upon his outlets’).
 - *Septuagint (Swete LXX):* `Γαλαὰδ ἐν τῷ πέραν τοῦ Ἰορδάνου ἐσκήνωσεν· καὶ Δὰν εἰς τί παροικεῖ πλοίοις; Ἀσὴρ ἐκάθισεν παραλίαν θαλασσῶν, καὶ ἐπὶ διεξόδοις αὐτοῦ σκηνώσει.`
 
@@ -1236,7 +1236,7 @@
 
 - **Analytical (OAV):** Zebulun [is] a people [that] scorned [risked] its life [soul] to die, / and Naphtali on [the] heights of [the] field.
 - **Literary (OLV):** Zebulun is a people that scorned life even to death, / with Naphtali upon the heights of the open field.
-- **Dynamic (ODV):** But Zebulun risked their very lives to the point of death, / and Naphtali stood just as bold on the high battleground.
+- **Dynamic (ODV):** Zebulun risked life even to death, / with Naphtali on the heights of the battlefield.
 - *Exegetical Note:* Heroic bicolon crowning the tribal roll call by honoring the two northern Galilee vanguard tribes—Zebulun and Naphtali—who furnished Barak’s ten thousand troops on Mount Tabor (4:6, 10). Overrides erroneous automated OSHB glosses ‘kinsman’ on עַם (H5971, ‘people’) and ‘forasmuch as’ on עַל (H5921, ‘on/upon’). Colon 1 employs the fiery martial idiom חֵרֵף נַפְשׁוֹ לָמוּת (Piel qatal חָרַף H2778 ‘scorn / expose to reproach / risk recklessly’ + locked נֶפֶשׁ H5315 ‘life / soul’ + Qal infinitive לָמוּת ‘to die’; literally mirrored in Swete LXX [B] ὠνείδισεν ψυχὴν αὐτοῦ εἰς θάνατον ‘reproached his soul unto death’). In colon 2, מְרוֹמֵי שָׂדֶה (‘heights of the open field / high plateau,’ H4791 + H7704) evokes the exposed highland battlefront overlooking the Jezreel Valley.
 - *Septuagint (Swete LXX):* `Ζαβουλὼν λαὸς ὠνείδισεν ψυχὴν αὐτοῦ εἰς θάνατον, καὶ Νεφθαλεὶ ἐπὶ ὕψη ἀγροῦ.`
 
@@ -1245,7 +1245,7 @@
 
 - **Analytical (OAV):** Kings came, they fought; / then [the] kings of Canaan fought / at Taanach, by [the] waters of Megiddo; / gain [spoil] of silver they did not take.
 - **Literary (OLV):** Kings came and joined battle; / then fought the kings of Canaan / at Taanach, beside the waters of Megiddo— / yet no spoil of silver did they carry away.
-- **Dynamic (ODV):** Kings marched out and joined the fight; / there the kings of Canaan waged war / at Taanach, beside Megiddo’s waters, / but they carried off no plunder of silver.
+- **Dynamic (ODV):** Kings came and joined battle. / There the kings of Canaan fought / at Taanach, by Megiddo’s waters, / yet carried away no spoil of silver.
 - *Exegetical Note:* CRITICAL DOUBLE OSHB HOMOGRAPH OVERRIDE: Both Niphal qatal verbs נִלְחָמוּ (#3) and נִלְחֲמוּ (#5) belong to לָחַם II (H3898b, ‘fight / wage war’; Swete LXX [B] παρετάξαντο … ἐπολέμησαν), strictly overriding the absurd automated OSHB homograph gloss ‘use as food; eat’ (לָחַם I)! Also overrides OSHB ‘merchant’ on כְנַעַן (H3667, proper name ‘Canaan’) and ‘forasmuch as’ on עַל (H5921, ‘by/beside’). Contains 2× locked מֶלֶךְ (H4428, ‘king’), portraying a coalition of Canaanite city-state rulers arrayed along the southern Jezreel rim between fortified Taanach and the Kishon tributaries near Megiddo (‘the waters of Megiddo,’ compare Josh 12:21; 17:11; Judg 1:27). Colon 4 delivers dry martial understatement: בֶּצַע כֶּסֶף לֹא לָקָחוּ (‘gain/spoil of silver they did not take,’ H1215 + H3701; Swete LXX [B] δῶρον ἀργυρίου ‘gift of silver’, and adds αὐτῶν in colon 1)—the invaders reaped not silver plunder, only watery ruin.
 - *Septuagint (Swete LXX):* `ἦλθον αὐτῶν βασιλεῖς, παρετάξαντο· τότε ἐπολέμησαν βασιλεῖς Χανάαν, ἐν Θαναὰχ ἐπὶ ὕδατι Μεγεδδώ· δῶρον ἀργυρίου οὐκ ἔλαβον.`
 
@@ -1254,7 +1254,7 @@
 
 - **Analytical (OAV):** From [the] heavens they fought— / the stars from their highways [courses] fought against Sisera.
 - **Literary (OLV):** From heaven they waged war; / the stars from their courses battled against Sisera.
-- **Dynamic (ODV):** From the sky above they joined the fight; / the stars themselves battled Sisera from their heavenly paths.
+- **Dynamic (ODV):** From heaven they fought. / The stars from their paths battled Sisera.
 - *Exegetical Note:* Cosmic-warfare bicolon pairing locked שָׁמַיִם (H8064, ‘heavens / sky’) with a second CRITICAL DOUBLE OSHB HOMOGRAPH OVERRIDE on נִלְחָמוּ (#3) and נִלְחֲמוּ (#6) (לָחַם II H3898b, ‘fought,’ overriding ‘use as food; eat’). Preserves WLC’s dramatic Masoretic colon division (atnah after נִלְחָמוּ), suspending the subject הַכּוֹכָבִים (‘the stars,’ H3556) until the opening of colon 2 (whereas Swete LXX [B] pulls οἱ ἀστέρες back into colon 1). Concrete noun מְסִלּוֹתָם (מְסִלָּה H4546, ‘graded highways / orbital tracks’) depicts the stars—the heavenly host of Yahweh (cf. Josh 10:12–14)—marching along celestial roadways to unleash the tempest that overwhelmed Sisera’s iron chariots (linking directly to the cloudburst of v. 4 and the Kishon flash flood of v. 21). Preposition עִם with Niphal לָחַם idiomatically means ‘fight against’ (cf. Exod 17:8; Swete LXX [B] renders literally μετὰ Σεισαρά).
 - *Septuagint (Swete LXX):* `ἐξ οὐρανοῦ παρετάξαντο οἱ ἀστέρες, ἐκ τρίβων αὐτῶν παρετάξαντο μετὰ Σεισαρά.`
 
@@ -1263,7 +1263,7 @@
 
 - **Analytical (OAV):** [The] torrent Kishon swept-them-away, / [the] ancient torrent [or: onrushing torrent], [the] torrent Kishon! / March-on, O my soul [being], [with] strength!
 - **Literary (OLV):** The surging Kishon swept them away— / the ancient stream, the torrent Kishon. / March on, my soul, in strength!
-- **Dynamic (ODV):** The raging Kishon Wadi swept them away— / that ancient torrent, the torrent Kishon! / March forward, my soul, with strength!
+- **Dynamic (ODV):** The surging Kishon swept them away, / that ancient torrent, the torrent Kishon. / March on, my soul, in strength!
 - *Exegetical Note:* Triumphant tricolon naming the earthly instrument of Sisera’s rout: נַחַל קִישׁוֹן (‘the torrent/wadi Kishon,’ H5158 + H7028), normally a modest seasonal watercourse draining the Jezreel plain that turns into a violent flash-flood trap for heavy iron chariots during sudden rainstorms, sweeping the enemy away via OT hapax Qal qatal גְּרָפָם (גָּרַף H1640, ‘swept them away’; Swete LXX [B] ἐξέσυρεν αὐτούς). LEXICAL CRUX (נַחַל קְדוּמִים): OT hapax plural קְדוּמִים (H6917) admits two compelling derivations—(1) ‘ancient torrent / torrent of antiquity’ (from קֶדֶם ‘of old,’ directly reflected in Swete LXX [B] χειμάρρους ἀρχαίων ‘torrent of ancient ones/days’; followed in primary tiers), or (2) ‘onrushing / confronting torrent’ (from קָדַם ‘meet head-on / surge forward’). Colon 3 erupts in ecstatic 2fs self-address: תִּדְרְכִי נַפְשִׁי עֹז (‘March on, my soul, with strength!’—דָּרַךְ H1869 + locked feminine נֶפֶשׁ H5315 + adverbial accusative עֹז H5797; Swete LXX [B] reads indicative καταπατήσει αὐτὸν ψυχή μου δυνατή ‘my mighty soul will trample him’).
 - *Septuagint (Swete LXX):* `χειμάρρους Κεισὼν ἐξέσυρεν αὐτούς, χειμάρρους ἀρχαίων, χειμάρρους Κεισών· καταπατήσει αὐτὸν ψυχή μου δυνατή.`
 
@@ -1272,7 +1272,7 @@
 
 - **Analytical (OAV):** Then [the] heels [hooves] of horse[s] hammered / from [the] gallopings, [the] gallopings of his mighty-steeds.
 - **Literary (OLV):** Then thundered the hooves of the horses— / from the galloping, the headlong galloping of his stallions.
-- **Dynamic (ODV):** Then the hooves of the horses pounded the earth / in the frantic, headlong gallop of his warhorses.
+- **Dynamic (ODV):** Then thundered the hooves of the horses / in the headlong gallop of his stallions.
 - *Exegetical Note:* Onomatopoeic bicolon evoking the panic-stricken flight of Sisera’s chariot horses. Opening Qal qatal הָלְמוּ (הָלַם H1986, ‘hammered / pounded’—a deliberate acoustic foreshadowing of Jael’s mallet blow הַלְמוּת / וְהָלְמָה in v. 26!) takes עִקְּבֵי־סוּס (‘heels [hooves] of horse[s],’ collective singular סוּס H5483) as subject. In colon 2, acoustic reduplication מִדַּהֲרוֹת דַּהֲרוֹת (OT hapax noun דַּהֲרָה H1726, ‘gallopings / dashings’—middahărôt dahărôt) mimics rhythmic hoofbeats pounding the valley floor beneath אַבִּירָיו (‘his mighty ones / war-stallions,’ H47, cf. Jer 8:16; 47:3). SWETE LXX (B): Renders verb הָלְמוּ strikingly as ἐνεποδίσθησαν (‘the heels of the horse were hobbled/entangled,’ highlighting the mud-locked chariot collapse) and paraphrases colon 2 as σπουδῇ ἔσπευσαν ἰσχυροὶ αὐτοῦ (‘in haste his strong ones sped’).
 - *Septuagint (Swete LXX):* `τότε ἐνεποδίσθησαν πτέρναι ἵππου, σπουδῇ ἔσπευσαν ἰσχυροὶ αὐτοῦ.`
 
@@ -1281,7 +1281,7 @@
 
 - **Analytical (OAV):** ‘Curse Meroz,’ said [the] messenger [angel] of YHWH, / ‘cursing, curse her inhabitants, / for they did not come to [the] help of YHWH, / to [the] help of YHWH among the mighty-warriors.’
 - **Literary (OLV):** ‘Curse Meroz,’ declared the angel of Yahweh, / ‘curse bitterly all who dwell within her, / for they failed to come to Yahweh’s aid, / to Yahweh’s aid beside the mighty warriors.’
-- **Dynamic (ODV):** ‘Curse Meroz,’ the angel of Yahweh declared, / ‘place a bitter curse on its people, / because they refused to come to Yahweh’s help, / to Yahweh’s help alongside the mighty warriors.’
+- **Dynamic (ODV):** ‘Curse Meroz,’ said the angel of Yahweh, / ‘curse bitterly all who live there, / because they refused to come to Yahweh’s aid, / to Yahweh’s aid beside the mighty.’
 - *Exegetical Note:* Searing 4-colon covenant imprecation closing Pericope 2, containing 3× H3068 (#11–13 of 14 in ch. 5—note Swete LXX [B] omits the third Κύριος in colon 4: εἰς βοήθειαν ἐν δυνατοῖς), 3× locked אָרַר (H779, ‘curse’: two Qal imperatives אוֹרוּ / אֹרוּ + emphatic infinitive absolute אָרוֹר ‘cursing, curse / curse bitterly’), locked מַלְאַךְ יְהוָה (H4397 + H3068, ‘messenger/angel of Yahweh,’ echoing 2:1, 4 and anticipating 6:11–22; 13:3–21), and locked גִּבּוֹר (H1368, ‘mighty warriors,’ echoing v. 13). Unlike the tribes merely mocked for apathy (vv. 15–17), Meroz (H4789)—apparently an Israelite town positioned directly along the battle corridor—is laid under solemn ban for active desertion during holy war; tellingly, the town vanished so completely from history that its exact location remains unknown. Feminine suffix on יֹשְׁבֶיהָ (‘her inhabitants,’ expanded in Swete LXX [B] to πᾶς ὁ κατοικῶν αὐτήν ‘everyone dwelling in her’) reflects grammatical feminine gender of Hebrew cities. Enclosed in nested single curly quotes inside the song.
 - *Septuagint (Swete LXX):* `Καταρᾶσθε Μηρώζ, εἶπεν ἄγγελος Κυρίου, καταρᾶσθε· ἐπικατάρατος πᾶς ὁ κατοικῶν αὐτήν· ὅτι οὐκ ἤλθοσαν εἰς βοήθειαν Κυρίου, εἰς βοήθειαν ἐν δυνατοῖς.`
 
@@ -1292,7 +1292,7 @@
 
 - **Analytical (OAV):** Blessed above women be Jael, / wife of Heber the Kenite; / above women in the tent may she be blessed.
 - **Literary (OLV):** Most blessed among women be Jael, / wife of Heber the Kenite; / among tent-dwelling women, most blessed be she.
-- **Dynamic (ODV):** May Jael be blessed above all other women— / Heber the Kenite’s wife— / blessed above every woman who dwells in tents.
+- **Dynamic (ODV):** Most blessed among women be Jael, / wife of Heber the Kenite. / Among tent-dwelling women, most blessed be she.
 - *Exegetical Note:* Opens Pericope 3 (vv. 24–31) with an unmistakable theological contrast to Meroz’s curse (v. 23): while an Israelite town refused to aid Yahweh, a non-Israelite nomadic woman acted decisively and earns a chiastic double benediction framed by locked בָּרַךְ (H1288, Pual yiqtol/jussive 3fs תְּבֹרַךְ … תְּבֹרָךְ ‘be blessed’). Comparative preposition מִן in מִנָּשִׁים (‘above/most blessed of women,’ rendered ἐν γυναιξίν in Swete LXX [B] and echoed in Elizabeth’s greeting to Mary in Luke 1:42) elevates Jael, wife of Heber the Kenite (cf. 4:11, 17), above all women who live in tents (collective singular בָּאֹהֶל; Swete LXX [B] plural ἐν σκηναῖς).
 - *Septuagint (Swete LXX):* `εὐλογηθείη ἐν γυναιξὶν Ἰαήλ, γυνὴ Χάβερ τοῦ Κειναίου· ἀπὸ γυναικῶν ἐν σκηναῖς εὐλογηθείη.`
 
@@ -1301,7 +1301,7 @@
 
 - **Analytical (OAV):** Water he asked, milk she gave; / in a bowl of nobles she brought-near curds.
 - **Literary (OLV):** Water he asked for; milk she gave; / in a lordly bowl she presented rich curds.
-- **Dynamic (ODV):** He asked for water, and she offered him milk; / in a handsome bowl for nobles, she brought him creamy curds.
+- **Dynamic (ODV):** Water he asked for, milk she gave. / In a lordly bowl she brought rich curds.
 - *Exegetical Note:* Exquisitely compressed bicolon depicting Jael’s disarming Bedouin hospitality. Colon 1 consists of four taut words in balanced parallel order—מַיִם שָׁאַל חָלָב נָתָנָה (‘water he asked, milk she gave,’ displaying archaic/pausal 3fs Qal qatal נָתָנָה). Colon 2 intensifies her deference with rare noun סֵפֶל (H5602, ‘bowl,’ recurring only in Gideon’s fleece account at 6:38) in construct with אַדִּירִים (H117, ‘nobles / majestic ones,’ echoing v. 13), courtly/cultic Hiphil verb הִקְרִיבָה (קָרַב H7126, ‘brought near / presented’), and חֶמְאָה (H2529, ‘curds / thick curdled milk,’ Swete LXX [B] βούτυρον ‘butter’—a rich, sleep-inducing delicacy).
 - *Septuagint (Swete LXX):* `ὕδωρ ᾔτησεν, γάλα ἔδωκεν, ἐν λεκάνῃ ὑπερεχόντων προσήνεγκεν βούτυρον.`
 
@@ -1310,7 +1310,7 @@
 
 - **Analytical (OAV):** Her hand to the tent-peg she stretched-out, / and her right-hand to [the] mallet of workmen; / and she hammered Sisera, she crushed his head, / and she shattered and pierced-through his temple.
 - **Literary (OLV):** She reached her hand for the tent peg, / and her right hand for the workmen’s mallet. / She hammered Sisera, she crushed his head; / she shattered and drove right through his temple.
-- **Dynamic (ODV):** With one hand she grasped the tent peg, / with her right hand, the heavy workman’s hammer. / She struck Sisera and crushed his skull; / she shattered and pierced straight through his temple.
+- **Dynamic (ODV):** She reached for the tent peg, / her right hand for the worker’s mallet. / She struck Sisera and crushed his head. / She shattered and pierced through his temple.
 - *Exegetical Note:* Percussive 4-colon climax unleashing Jael’s lethal blow. ARCHAIC GRAMMATICAL GEM (תִּשְׁלַחְנָה): Token #3 is morphologically tagged 3fp in OSHB, yet governs singular feminine subject יָדָהּ (‘her [left] hand,’ explicitly glossed ἀριστεράν in Swete LXX [B] in contrast to יְמִינָהּ ‘her right hand’ in colon 2)—preserving an archaic Northwest Semitic 3fs energic -nâ form (compare Exod 1:10; Job 17:16). Colon 2 pairs יָתֵד (‘tent peg,’ H3489) with OT hapax הַלְמוּת עֲמֵלִים (‘workmen’s mallet,’ H1989 + H6001), immediately reverberating into the first of four rapid Qal qatal verbs in colon 3: וְהָלְמָה (הָלַם H1986, ‘she hammered,’ echoing the pounding hooves of v. 22!), OT hapax מָחֲקָה (מָחַק H4277, ‘she crushed/smashed,’ poetic twin of מָחַץ), וּמָחֲצָה (מָחַץ H4272, ‘and shattered’), and וְחָלְפָה (חָלַף H2498, ‘and pierced right through’) his רַקָּתוֹ (‘temple,’ H7541, cf. 4:21–22; Swete LXX [B] renders both מָחֲקָה and חָלְפָה as διήλωσεν ‘drove a nail through’). CRITICAL OSHB OVERRIDE: Token #10 רֹאשׁוֹ (‘his head,’ H7218) strictly overrides erroneous proper-name gloss ‘Rôsh.’
 - *Septuagint (Swete LXX):* `χεῖρα αὐτῆς ἀριστερὰν εἰς πάσσαλον ἐξέτεινεν καὶ δεξιὰν αὐτῆς εἰς σφῦραν κοπιώντων, καὶ ἐσφυροκόπησεν Σεισαρά, διήλωσεν κεφαλὴν αὐτοῦ καὶ ἐπάταξεν, διήλωσεν κρόταφον αὐτοῦ.`
 
@@ -1319,7 +1319,7 @@
 
 - **Analytical (OAV):** Between her feet he sank-down, he fell, he lay-still; / between her feet he sank-down, he fell; / where he sank-down, there he fell, ruined [destroyed].
 - **Literary (OLV):** Between her feet he crumpled, he fell, he lay still; / between her feet he crumpled, he fell; / right where he crumpled, there he fell—undone.
-- **Dynamic (ODV):** Between her feet he collapsed, fell down, and lay motionless; / between her feet he slumped and fell. / Right where he collapsed, there he fell dead.
+- **Dynamic (ODV):** Between her feet he crumpled, fell, and lay still. / Between her feet he crumpled and fell. / Right where he crumpled, he fell dead.
 - *Exegetical Note:* Arresting slow-motion tricolon depicting Sisera’s collapse through hypnotic incremental repetition: בֵּין רַגְלֶיהָ (‘between her feet’) repeats twice before the bare, relentless Qal qatal sequence כָּרַע (‘sank down / crumpled,’ H3766, 3×), נָפַל (‘fell,’ H5307, 3×), and שָׁכָב (‘lay still,’ H7901), culminating in the devastating final Qal passive participle שָׁדוּד (שָׁדַד H7703, ‘ruined / despoiled / undone’; Swete LXX [B] ἐξοδευθείς ‘dispatched’). Whereas the prose narrative of 4:21 depicts Sisera struck while fast asleep on the tent floor, the archaic poem vividly portrays him collapsing between Jael’s feet—whether struck down while standing/drinking or convulsing fatally at her feet—a classic complementary poetic-vs.-prose perspective preserved without artificial harmonization.
 - *Septuagint (Swete LXX):* `ἀνὰ μέσον τῶν ποδῶν αὐτῆς κατεκυλίσθη, ἔπεσεν καὶ ἐκοιμήθη ἀνὰ μέσον τῶν ποδῶν αὐτῆς· κατακλιθεὶς ἔπεσεν· καθὼς κατεκλίθη, ἐκεῖ ἔπεσεν ἐξοδευθείς.`
 
@@ -1328,7 +1328,7 @@
 
 - **Analytical (OAV):** Through the window she peered-out and cried-shrilly, / [the] mother of Sisera, through the lattice: / ‘Why has his chariot delayed to come? / Why have [the] hoofbeats of his chariots tarried?’
 - **Literary (OLV):** Through the window she peered and cried shrilly, / Sisera’s mother, out through the lattice: / ‘Why is his chariot so slow to return? / Why do the hoofbeats of his chariots linger?’
-- **Dynamic (ODV):** Out through the window she leaned and cried aloud, / Sisera’s mother, gazing through the wooden lattice: / ‘Why is his chariot taking so long to return? / Why has the clatter of his chariots been delayed?’
+- **Dynamic (ODV):** Through the window she peered and cried aloud, / Sisera’s mother, out through the lattice: / ‘Why is his chariot so slow to return? / Why do the hoofbeats of his chariots linger?’
 - *Exegetical Note:* Masterstroke of dramatic irony cutting abruptly from Sisera’s motionless corpse (v. 27) to his mother watching anxiously from the palace upper chamber—a classic ancient Near Eastern ‘woman at the window’ motif (compare 2 Kgs 9:30; 2 Sam 6:16). Niphal נִשְׁקְפָה (שָׁקַף H8259, ‘peered/leaned out’) pairs with OT hapax Piel wayyiqtol וַתְּיַבֵּב (יָבַב H2980, ‘cried shrilly / wailed,’ omitted in Swete LXX [B]) through both הַחַלּוֹן (‘the window,’ H2474) and rare הָאֶשְׁנָב (‘the lattice,’ H822, occurring only here and Prov 7:6; rendered ἐκτὸς τοῦ τοξικοῦ ‘outside the arrow-slit’ in Swete LXX [B]). CRITICAL OSHB OVERRIDE: Polel qatal בֹּשֵׁשׁ (בּוּשׁ H954, ‘delayed / tarried,’ matching Exod 32:1) strictly overrides automated gloss ‘be ashamed’ (note Swete LXX [B] similarly renders literal ᾐσχύνθη ‘was put to shame’). Parallel Piel אֶחֱרוּ (אָחַר H309, ‘lingered’) governs פַּעֲמֵי מַרְכְּבוֹתָיו (‘hoofbeats/beats of his chariots,’ H6471 + H4818; Swete LXX [B] πόδες ἁρμάτων αὐτοῦ ‘feet of his chariots’). Enclosed in nested single curly quotes.
 - *Septuagint (Swete LXX):* `διὰ τῆς θυρίδος παρέκυψεν μήτηρ Σεισαρὰ ἐκτὸς τοῦ τοξικοῦ Διότι ᾐσχύνθη ἅρμα αὐτοῦ; διότι ἐχρόνισαν πόδες ἁρμάτων αὐτοῦ;`
 
@@ -1337,7 +1337,7 @@
 
 - **Analytical (OAV):** [The] wisest of her noble-ladies answer her; / indeed, she herself returns [repeats] her utterances to herself:
 - **Literary (OLV):** The wisest of her noble ladies answer her; / indeed, she herself repeats her own words to herself:
-- **Dynamic (ODV):** The sharpest of her royal attendants answer her, / and indeed she keeps repeating the same reassurance to herself:
+- **Dynamic (ODV):** Her wisest ladies answer her. / Indeed, she repeats these words to herself:
 - *Exegetical Note:* Bitingly ironic bicolon introducing the hollow consolation of Canaan’s court elite. Superlative construct חַכְמוֹת שָׂרוֹתֶיהָ (‘the wisest of her noble ladies/princesses,’ H2450 + H8282) mocks their blind misreading of Sisera’s delay. CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #3 תַּעֲנֶינָּה (Qal yiqtol 3fp + 3fs suffix of עָנָה I H6030a, ‘answer her’; Swete LXX [B] ἀπεκρίθησαν πρὸς αὐτήν) strictly overrides the absurd automated homograph gloss ‘dwell’! GENUINE HTa PARTICLE NOTE: Unlike the four verses in Judges where noun אַף (‘anger,’ H639) is mis-tagged HTa (2:14, 20; 3:8; 10:7), token #4 אַף־הִיא here IS genuinely the emphatic affirmative particle אַף (H637, ‘indeed / even she herself’), introducing Hiphil תָּשִׁיב אֲמָרֶיהָ לָהּ (‘she returns/repeats her own words to herself,’ שׁוּב H7725 + אֵמֶר H561).
 - *Septuagint (Swete LXX):* `αἱ σοφαὶ ἄρχουσαι αὐτῆς ἀπεκρίθησαν πρὸς αὐτήν, καὶ αὐτὴ ἀπέστρεψεν λόγους αὐτῆς ἑαυτῇ·`
 
@@ -1346,7 +1346,7 @@
 
 - **Analytical (OAV):** ‘Are they not finding, dividing spoil— / a womb, two wombs for [the] head of [each] warrior, / spoil of dyed-garments for Sisera, / spoil of dyed-garments [of] embroidery, / a dyed-garment [of] double-embroidery for [the] necks of [the] spoil?’
 - **Literary (OLV):** ‘Are they not finding and dividing the spoil— / a womb, two wombs for every warrior’s head, / spoil of dyed robes for Sisera, / spoil of dyed robes richly embroidered, / dyed cloth of double embroidery for the necks of the spoil?’
-- **Dynamic (ODV):** ‘Surely they are busy gathering and dividing the plunder— / a captive woman or two for every fighting man, / brightly dyed robes as plunder for Sisera, / plunder of dyed and embroidered garments, / a finely dyed, doubly embroidered scarf for the necks of the captives?’
+- **Dynamic (ODV):** ‘Are they not finding and dividing the spoil? / A captive woman or two for every warrior, / dyed robes of plunder for Sisera, / dyed robes richly embroidered, / doubly embroidered cloth for the necks of the captives?’
 - *Exegetical Note:* Chilling 5-colon indictment exposing the callous predatory mindset of Sisera’s court—and morally framing Israel’s deliverance. DOUBLE OSHB OVERRIDES: (1) Token #3 Piel יְחַלְּקוּ (חָלַק II H2505b, ‘divide / apportion’; Swete LXX [B] διαμερίζοντα) strictly overrides erroneous homograph gloss ‘be smooth; slippery’ (H2505a); (2) token #7 לְרֹאשׁ (‘for the head of [each],’ H7218) overrides proper-name gloss ‘Rôsh.’ CANDID WORDING ON רַחַם רַחֲמָתַיִם: Literally ‘a womb, two wombs’ (רַחַם H7356 + dual רַחֲמָתַיִם H7361) ‘for the head of each warrior’ (גֶּבֶר H1397)—raw, dehumanizing martial synecdoche reducing Israelite women to captive sexual spoils (preserved candidly in OAV/OLV and clarified idiomatically in ODV; Swete LXX [B] famously misreads/euphemizes the root as οἰκτείρμων οἰκτειρήσει ‘compassionate, he will show mercy’!). Cola 3–5 stack luxury textile plunder—צְבָעִים (‘dyed garments,’ H6648) and רִקְמָה / dual רִקְמָתַיִם (‘embroidery / double-sided embroidery,’ H7553)—ending on the textual crux לְצַוְּארֵי שָׁלָל (‘for the necks of the spoil,’ retained from MT in OAV/OLV and clarified as captive spoil in ODV; compare Swete LXX [B] τῷ τραχήλῳ αὐτοῦ σκῦλα ‘spoil for his neck,’ reading singular suffix, and modern conjectures שֹׁלֵל ‘plunderer’ or שֵׁגָל ‘queen’). Closes the nested single curly quote.
 - *Septuagint (Swete LXX):* `Οὐχ εὑρήσουσιν αὐτὸν διαμερίζοντα σκῦλα; οἰκτείρμων οἰκτειρήσει εἰς κεφαλὴν ἀνδρός· σκῦλα βαμμάτων τῷ Σεισαρά, σκῦλα βαμμάτων ποικιλίας, βάμματα ποικιλτῶν αὐτά, τῷ τραχήλῳ αὐτοῦ σκῦλα.`
 
@@ -1355,7 +1355,7 @@
 
 - **Analytical (OAV):** So may all your enemies perish, [O] YHWH; / and [may] those-loving him [be] like [the] going-forth of the sun in its might!” / And the land had-rest forty years.
 - **Literary (OLV):** So may all your foes perish, Yahweh; / but let those who love him be like the sun rising in its strength!” / And the land was quiet for forty years.
-- **Dynamic (ODV):** May every one of your enemies perish like this, Yahweh, / while those who love him blaze forth like the sun rising in all its power!” / Then the land enjoyed peace for forty years.
+- **Dynamic (ODV):** So may all your foes perish, Yahweh! / May those who love him shine like the rising sun in strength!” / Then the land had peace for forty years.
 - *Exegetical Note:* Radiant closing bicolon (#14 of 14× H3068 יְהוָה) sealing the Song of Deborah (closing the outer double quotation opened at v. 2), followed on line 3 by the narrator’s prose colophon. Overrides erroneous automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘So / Thus’). In colon 1, jussive יֹאבְדוּ (אָבַד H6, ‘may they perish’) directly turns the grim scene of Sisera’s fallen body and waiting mother into a universal covenant prayer against Yahweh’s foes. Colon 2 shifts smoothly from 2ms address (‘your enemies’) to 3ms (‘those who love him,’ locked אָהַב H157, Qal active participle וְאֹהֲבָיו; Swete LXX [B] οἱ ἀγαπῶντες αὐτόν), likening faithful covenant-keepers to the invincible brilliance of כְּצֵאת הַשֶּׁמֶשׁ בִּגְבֻרָתוֹ (‘the going forth [rising] of the sun in its might,’ יָצָא H3318 + שֶׁמֶשׁ H8121 + גְּבוּרָה H1369; compare Ps 19:5–6; Matt 13:43). On line 3, the attached prose colophon וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה (‘And the land had rest forty years,’ שָׁקַט H8252 + locked אֶרֶץ H776; Swete LXX [B] Καὶ ἡσύχασεν ἡ γῆ τεσσεράκοντα ἔτη) returns to the book’s structural refrain (matching 3:11, 30; 8:28).
 - *Septuagint (Swete LXX):* `οὕτως ἀπόλοιντο πάντες οἱ ἐχθροί σου, Κύριε· καὶ οἱ ἀγαπῶντες αὐτὸν ὡς ἔξοδος ἡλίου ἐν δυνάμει αὐτοῦ. Καὶ ἡσύχασεν ἡ γῆ τεσσεράκοντα ἔτη.`
 
@@ -1368,7 +1368,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel did the evil in [the] eyes of YHWH, and YHWH gave them into [the] hand of Midian seven years.
 - **Literary (OLV):** Then the sons of Israel did evil in Yahweh’s eyes, and Yahweh gave them over into the hand of Midian for seven years.
-- **Dynamic (ODV):** The Israelites did evil in Yahweh’s sight, so Yahweh turned them over to Midian for seven years.
+- **Dynamic (ODV):** The Israelites did evil in Yahweh’s sight, so Yahweh handed them over to Midian for seven years.
 - *Exegetical Note:* Opens the Gideon cycle (chs. 6–8) immediately after the forty years of rest concluding the Song of Deborah (5:31). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 6: 40 strictly prose verses (0 line breaks), 679 WLC tokens, strictly 26× H3068 (יְהוָה: vv. 1 [2×], 6, 7, 8 [2×], 10, 11, 12 [2×], 13 [3×], 14, 16, 21 [2×], 22 [2×], 23, 24 [2×], 25, 26, 27, 34) + 1× H3069 (יְהוִה at v. 22) = 27 total Tetragrammaton occurrences, 2× H136 (אֲדֹנָי: v. 15 standalone, v. 22 compound), 9× H430 (אֱלֹהִים: 7× ‘God’ at vv. 8, 10a, 20, 26, 36, 39, 40; 1× ‘gods’ at v. 10b; 1× ‘a god’ at v. 31), 1 Ketiv/Qere pair (v. 5), 7 WLC paragraph starts (vv. 1, 7, 11, 20, 23, 25, 33), 1 OSHB Sp2fs mis-tag for pausal 2ms עִמָּךְ (v. 16), and 40/40 Swete LXX (B) alignment. VERIFIED QUMRAN BOUNDS (DJD I, DJD XIV): 4QJudgᵃ (4Q49) is extant ONLY for 6:2–6 and 6:11–13 (famously omitting 6:7–10), and 1QJudg (1Q6) is extant ONLY for 6:20–22; no Qumran fragments survive for any other verses of ch. 6. Unlike 3:12, 4:1, and 13:1, MT omits וַיֹּסִפוּ (‘again’) and uses וַיִּתְּנֵם (‘gave them,’ cf. 2:14; 13:1) rather than מָכַר (‘sold,’ cf. 3:8; 4:2; 10:7). Overrides automated OSHB gloss ‘spring; partridge-spring’ on עַיִן (H5869). Contains H3068 #1–2 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `Καὶ ἐποίησαν οἱ υἱοὶ Ἰσραήλ τὸ πονηρὸν ἐνώπιον Κυρίου, καὶ ἔδωκεν αὐτοὺς Κύριος ἐν χειρὶ Μαδιὰμ ἑπτὰ ἔτη.`
 
@@ -1377,7 +1377,7 @@
 
 - **Analytical (OAV):** And [the] hand of Midian grew-strong over Israel; from before [the] face of Midian, [the] sons of Israel made for themselves the dens [clefts] which [are] in the mountains, and the caves, and the strongholds.
 - **Literary (OLV):** Midian’s hand grew dominant over Israel; because of Midian, the sons of Israel made themselves mountain dens, caves, and strongholds.
-- **Dynamic (ODV):** Midian’s grip over Israel grew so oppressive that, to escape the Midianites, the Israelites prepared hiding places in the mountains—dens, caves, and fortified shelters.
+- **Dynamic (ODV):** Midian’s grip grew so fierce that the Israelites hid in the mountains, making dens, caves, and strongholds.
 - *Exegetical Note:* Extant in 4QJudgᵃ (4Q49, DJD XIV: 6:2–6, 11–13). Qal וַתָּעָז (עָזַז H5810, ‘grew strong / prevailed,’ cf. 3:10) portrays relentless domination forcing settled highland farmers underground. Hapax legomenon הַמִּנְהָרוֹת (מִנְהָרָה H4492, glossed ‘channel’ in OSHB; BDB ‘mountain-clefts, hollows, dens’; Swete LXX [B] τὰς τρυμαλιάς ‘holes/clefts’) stands alongside מְעָרוֹת (‘caves,’ H4631) and מְצָדוֹת (‘strongholds / mountain fastnesses,’ H4679; Swete LXX [B] τὰ κρεμαστά ‘precipitous retreats’). Overrides automated gloss ‘forasmuch as’ on preposition עַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ ἴσχυσεν χεὶρ Μαδιὰμ ἐπὶ Ἰσραήλ· καὶ ἐποίησαν ἑαυτοῖς οἱ υἱοὶ Ἰσραὴλ ἀπὸ προσώπου Μαδιὰμ τὰς τρυμαλιὰς τὰς ἐν τοῖς ὄρεσιν καὶ τὰ σπήλαια καὶ τὰ κρεμαστά.`
 
@@ -1386,7 +1386,7 @@
 
 - **Analytical (OAV):** And it would come-to-pass, whenever [if] Israel had sown, that Midian would come-up, and Amalek, and [the] sons of [the] East—yes, they would come-up against him.
 - **Literary (OLV):** Whenever Israel had sown their seed, Midian, Amalek, and the sons of the East would come up against them.
-- **Dynamic (ODV):** Every time the Israelites planted their crops, the Midianites, the Amalekites, and the eastern desert peoples would invade them.
+- **Dynamic (ODV):** Whenever Israel planted crops, the Midianites, Amalekites, and eastern desert peoples invaded.
 - *Exegetical Note:* Extant in 4QJudgᵃ (4Q49, DJD XIV: 6:2–6). Iterative weqatal chain וְהָיָה אִם־זָרַע ... וְעָלָה ... וְעָלוּ expresses annual seasonal raiding at harvest time. The eastern coalition unites Midian (מִדְיָן), Israel’s perennial wilderness foe Amalek (עֲמָלֵק, cf. Exod 17:8–16; Judg 3:13), and בְנֵי־קֶדֶם (‘sons of the East,’ nomadic tribes of the Syro-Arabian steppe). The repeated verb וְעָלוּ עָלָיו (‘and they would come up against him [Israel]’) adds emphatic cumulative weight (condensed smoothly in OLV/ODV). Note Swete LXX (B) attaches MT 6:4a (καὶ παρενέβαλον εἰς αὐτούς, ‘and they encamped against them’) to the end of 6:3.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐὰν ἔσπειραν οἱ υἱοὶ Ἰσραήλ, καὶ ἀνέβαιναν Μαδιὰμ καὶ Ἀμαλήκ, καὶ οἱ υἱοὶ ἀνατολῶν συνανέβαινον αὐτοῖς· καὶ παρενέβαλον εἰς αὐτούς,`
 
@@ -1395,7 +1395,7 @@
 
 - **Analytical (OAV):** And they would encamp against them and ruin [destroy] the produce of the land as-far-as your [sg.] coming to Gaza; and they would not leave sustenance in Israel, nor sheep, nor ox, nor donkey.
 - **Literary (OLV):** They would pitch camp against them and devastate the crops of the land all the way to Gaza, leaving no sustenance in Israel—neither sheep, nor ox, nor donkey.
-- **Dynamic (ODV):** They would set up camp in their territory and devastate the crops all the way to the outskirts of Gaza, leaving Israel nothing to live on—not a sheep, an ox, or a donkey.
+- **Dynamic (ODV):** They camped there and ruined the crops as far as Gaza, leaving Israel nothing to live on, not a sheep, ox, or donkey.
 - *Exegetical Note:* Extant in 4QJudgᵃ (4Q49, DJD XIV: 6:2–6). Sweeping raids crossed the entire width of Canaan from the Jordan Rift all the way to the southwestern coastal plain: עַד־בּוֹאֲךָ עַזָּה (lit. ‘until your coming to Gaza,’ standard Hebrew geographical idiom with 2ms infinitive construct, cf. Gen 10:19; Swete LXX [B] ἕως ἐλθεῖν εἰς Γάζαν). Hiphil וַיַּשְׁחִיתוּ (שָׁחַת H7843, ‘ruined / destroyed’) and habitual imperfect וְלֹא־יַשְׁאִירוּ מִחְיָה (‘they would leave no sustenance / means of livelihood,’ H4241) depict economic devastation, stripping Israel of flocks (שֶׂה H7716), plow cattle (שׁוֹר H7794), and pack animals (חֲמוֹר H2543).
 - *Septuagint (Swete LXX):* `καὶ κατέφθειραν τοὺς καρποὺς αὐτῶν ἕως ἐλθεῖν εἰς Γάζαν, καὶ οὐ κατέλιπον ὑπόστασιν ζωῆς ἐν τῇ γῇ Ἰσραὴλ οὐδὲ ἐν τοῖς ποιμνίοις ταῦρον καὶ ὄνον.`
 
@@ -1405,7 +1405,7 @@
 - *Ketiv/Qere:* Ketiv `יבאו` / Qere `וּבָאוּ`
 - **Analytical (OAV):** For they and their livestock would come-up, and their tents—and they came like [the] abundance of locusts for multitude; and to them and to their camels there [was] no number; and they came into the land to ruin it.
 - **Literary (OLV):** For up they came, bringing their livestock and their tents—they came in like locusts for multitude; both they and their camels were past counting, and they swept into the land to lay it waste.
-- **Dynamic (ODV):** They swarmed in with their livestock and their tents, pouring over the country like a plague of locusts; both raiders and camels were too numerous to count, and they overran the land to strip it bare.
+- **Dynamic (ODV):** They poured in with their livestock and tents like a swarm of locusts. Both raiders and camels were past counting as they laid waste to the land.
 - *Exegetical Note:* MASORETIC KETIV/QERE PAIR (#1 of 3 in JDG 6–8; 3 of 20 in Judges): Token #6 reads Ketiv יבאו (Qal imperfect yābōʾû, ‘they would come’) vs Qere וּבָאוּ (Qal weqatal ûbāʾû, ‘and they came / would come’). Primary tiers follow Masoretic Qere (in harmony with Swete LXX [B] παρεγίνοντο). Extant in 4QJudgᵃ (4Q49, DJD XIV: 6:2–6). Highlights one of the earliest biblical depictions of massed camel-borne desert raiding (גְּמַלֵּיהֶם, H1581), comparing the invaders to swarming locusts (כְדֵי־אַרְבֶּה לָרֹב, H1767 + H697 + H7230; cf. Exod 10:12–15; Judg 7:12). Piel infinitive לְשַׁחֲתָהּ (‘to ruin/devastate it,’ H7843) echoes v. 4.
 - *Septuagint (Swete LXX):* `ὅτι αὐτοὶ καὶ αἱ κτήσεις αὐτῶν ἀνέβαινον, καὶ αἱ σκηναὶ αὐτῶν παρεγίνοντο, καθὼς ἀκρὶς εἰς πλῆθος, καὶ αὐτοῖς καὶ τοῖς καμήλοις αὐτῶν οὐκ ἦν ἀριθμός· καὶ ἤρχοντο εἰς τὴν γῆν Ἰσραὴλ καὶ διέφθειρον αὐτήν,`
 
@@ -1414,7 +1414,7 @@
 
 - **Analytical (OAV):** And Israel was brought-very-low from before [the] face of Midian; and [the] sons of Israel cried-out to YHWH.
 - **Literary (OLV):** So Israel was reduced very low before Midian, and the sons of Israel cried out to Yahweh.
-- **Dynamic (ODV):** Israel was reduced to utter poverty by Midian, so the Israelites cried out to Yahweh for help.
+- **Dynamic (ODV):** Midian reduced Israel to desperate poverty, so the Israelites cried out to Yahweh.
 - *Exegetical Note:* Final verse of the first extant block of 4QJudgᵃ (4Q49, DJD XIV: 6:2–6, 11–13), where the Qumran scroll jumps straight from 6:6 to 6:11 without 6:7–10! Qal וַיִּדַּל (דָּלַל H1809, ‘was brought low / impoverished’) anticipates Gideon’s confession in 6:15 that his clan is הַדַּל (‘the weakest/poorest’) in Manasseh. Notice Swete LXX (B) ends 6:6 at ἀπὸ προσώπου Μαδιάμ, omitting MT’s closing clause וַיִּזְעֲקוּ בְנֵי־יִשְׂרָאֵל אֶל־יְהוָה (‘and the sons of Israel cried out to Yahweh’) to avoid the repetition with 6:7. Contains H3068 #3 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ἐπτώχευσεν Ἰσραὴλ σφόδρα ἀπὸ προσώπου Μαδιάμ.`
 
@@ -1425,7 +1425,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when [the] sons of Israel cried-out to YHWH on account of Midian,
 - **Literary (OLV):** When the sons of Israel cried out to Yahweh on account of Midian,
-- **Dynamic (ODV):** When the Israelites cried out to Yahweh because of Midian,
+- **Dynamic (ODV):** When they cried out to Yahweh because of Midian,
 - *Exegetical Note:* Second WLC paragraph start of ch. 6, introducing the unnamed prophet’s rebuke (6:7–10). MAJOR QUMRAN TEXT-CRITICAL WITNESS: 4QJudgᵃ (4Q49, DJD XIV, Trebolle Barrera 1995)—extant for 6:2–6 and 6:11–13—famously OMITS 6:7–10 completely, moving directly from 6:6 (וַיִּדַּל יִשְׂרָאֵל...) into 6:11 (וַיָּבֹא מַלְאַךְ יְהוָה...); thus 6:7–10 is absent from (not extant in) 4Q49, providing crucial manuscript evidence for the literary expansion history of Judges (whereas MT and Swete LXX [B] both preserve 6:7–10). Compound preposition עַל אֹדוֹת (‘on account of / concerning,’ H5921 + H182; Swete LXX [B] ἀπὸ προσώπου) overrides automated gloss ‘forasmuch as’ on עַל. Contains H3068 #4 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `Καὶ ἐβόησαν οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον ἀπὸ προσώπου Μαδιάμ.`
 
@@ -1434,7 +1434,7 @@
 
 - **Analytical (OAV):** that YHWH sent a man, a prophet, to [the] sons of Israel, and he said to them, “Thus has said YHWH, [the] God of Israel: ‘I myself brought you [pl.] up from Egypt, and I brought you [pl.] out from [the] house of slaves;
 - **Literary (OLV):** Yahweh sent a prophet to the sons of Israel, and he said to them, “Thus says Yahweh, the God of Israel: ‘I myself brought you up from Egypt and led you out from the house of slaves.
-- **Dynamic (ODV):** Yahweh sent a prophet to the Israelites with this message: “This is what Yahweh, the God of Israel, says: ‘I myself brought you up out of Egypt and led you out of the land of slavery.
+- **Dynamic (ODV):** Yahweh sent a prophet with this message: “This is what Yahweh, the God of Israel, says: ‘I brought you up from Egypt and out of slavery.
 - *Exegetical Note:* Instead of immediately raising up a military deliverer (as in 3:9, 15), Yahweh first dispatches אִישׁ נָבִיא (‘a man, a prophet,’ H376 + H5030; Swete LXX [B] ἄνδρα προφήτην) to diagnose the covenant root of Israel’s suffering. Opens with the classic prophetic messenger formula כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל (‘Thus says Yahweh, the God of Israel’) and emphatic pronoun אָנֹכִי (‘I myself’) recounting the Exodus prologue of the Decalogue (Exod 20:2; Deut 5:6), including מִבֵּית עֲבָדִים (‘from the house of slaves/slavery,’ locked עֶבֶד H5650; overriding automated gloss ‘between’ on בַּיִת H1004). Contains H3068 #5–6 of 26 and H430 #1 of 9 (‘God’) in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ἐξαπέστειλεν Κύριος ἄνδρα προφήτην πρὸς τοὺς υἱοὺς Ἰσραήλ, καὶ εἶπεν αὐτοῖς Τάδε λέγει Κύριος ὁ θεὸς Ἰσραήλ Ἐγώ εἰμι ὃς ἀνήγαγον ὑμᾶς ἐκ γῆς Αἰγύπτου, καὶ ἐξήγαγον ὑμᾶς ἐξ οἴκου δουλίας ὑμῶν,`
 
@@ -1443,7 +1443,7 @@
 
 - **Analytical (OAV):** and I delivered you [pl.] from [the] hand of [the] Egyptians and from [the] hand of all your [pl.] oppressors, and I drove them out from before your [pl.] face, and I gave to you [pl.] their land.
 - **Literary (OLV):** I rescued you from Egypt’s hand and from the grip of all your oppressors; I drove them out before your face and gave their land to you.
-- **Dynamic (ODV):** I rescued you from the power of Egypt and from all who oppressed you; I drove your enemies out ahead of you and gave their land to you.
+- **Dynamic (ODV):** I rescued you from Egypt and from all who oppressed you. I drove them out before you and gave you their land.
 - *Exegetical Note:* Continues Yahweh’s covenant indictment through three parallel saving verbs: Hiphil וָאַצִּל (נָצַל H5337, ‘I delivered/rescued,’ overriding automated gloss ‘strip; plunder’), Piel וָאֲגָרֵשׁ (גָּרַשׁ H1644, ‘I drove out,’ cf. Exod 23:28–31; Josh 24:12), and cohortative-form wayyiqtol וָאֶתְּנָה (‘and I gave’). Participle לֹחֲצֵיכֶם (‘your oppressors,’ לָחַץ H3905; Swete LXX [B] τῶν θλιβόντων ὑμᾶς) echoes the oppression refrain of 2:18 and 4:3.
 - *Septuagint (Swete LXX):* `καὶ ἐρρυσάμην ὑμᾶς ἐκ χειρὸς Αἰγύπτου καὶ ἐκ χειρὸς πάντων τῶν θλιβόντων ὑμᾶς, καὶ ἐξέβαλον αὐτοὺς ἐκ προσώπου ὑμῶν, καὶ ἔδωκα ὑμῖν τὴν γῆν αὐτῶν·`
 
@@ -1452,7 +1452,7 @@
 
 - **Analytical (OAV):** And I said to you [pl.], “I [am] YHWH your [pl.] God; you [pl.] shall not fear [revere] the gods of the Amorite, in whose land you [pl.] [are] dwelling.” Yet you [pl.] have not heard [obeyed] my voice.’”
 - **Literary (OLV):** And I said to you, “I am Yahweh your God; do not fear the gods of the Amorites, whose land you inhabit.” Yet you have not heeded my voice.’”
-- **Dynamic (ODV):** And I told you, “I am Yahweh your God; do not revere the gods of the Amorites, in whose land you live.” Yet you have refused to obey me.’”
+- **Dynamic (ODV):** I told you, “I am Yahweh your God. Do not fear the gods of the Amorites, whose land you inhabit.” Yet you have not obeyed me.’”
 - *Exegetical Note:* Closes the unnamed prophet’s truncated oracle abruptly with the bare accusation וְלֹא שְׁמַעְתֶּם בְּקוֹלִי (‘yet you have not listened to / obeyed my voice,’ locked שָׁמַע H8085; echoing 2:2 verbatim)—offering no word of promised rescue, heightening the sheer unmerited grace of Yahweh’s arrival in v. 11. Pairs two occurrences of H430 (אֱלֹהִים) in stark covenant contrast: אֱלֹהֵיכֶם (‘your God,’ capitalized) vs אֱלֹהֵי הָאֱמֹרִי (‘the gods of the Amorites,’ lowercase plural; generic term for Canaan’s prior inhabitants, cf. Josh 24:15, 18). Locked יָרֵא (H3372) carries its covenant-worship sense (‘fear / revere’). Contains H3068 #7 of 26 and H430 #2–3 of 9 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ εἶπα ὑμῖν Ἐγὼ Κύριος ὁ θεὸς ὑμῶν, οὐ φοβηθήσεσθε τοὺς θεοὺς τοῦ Ἀμορραίου, ἐν οἷς ὑμεῖς καθήσεσθε ἐν τῇ γῇ αὐτῶν· καὶ οὐκ εἰσηκούσατε τῆς φωνῆς μου.`
 
@@ -1463,7 +1463,7 @@
 
 - **Analytical (OAV):** Then [the] angel [messenger] of YHWH came and sat beneath the terebinth which [was] in Ophrah, which [belonged] to Joash the Abiezrite, while Gideon his son [was] beating-out wheat in the winepress to hide [cause-to-flee] [it] from before [the] face of Midian.
 - **Literary (OLV):** Then the angel of Yahweh arrived and sat beneath the terebinth tree in Ophrah belonging to Joash the Abiezrite, while Gideon his son beat out wheat inside the winepress to keep it out of Midian’s sight.
-- **Dynamic (ODV):** Then the angel of Yahweh came and sat down under the terebinth tree at Ophrah, which belonged to Joash of the Abiezrite clan. His son Gideon was beating out wheat inside a winepress to keep it hidden from the Midianites.
+- **Dynamic (ODV):** Then the angel of Yahweh sat under the terebinth tree at Ophrah belonging to Joash the Abiezrite. His son Gideon was threshing wheat inside a winepress, hiding it from Midian.
 - *Exegetical Note:* Third WLC paragraph start of ch. 6; here 4QJudgᵃ (4Q49, DJD XIV: 6:11–13) resumes immediately after 6:6! Introduces מַלְאַךְ יְהוָה (‘the angel of Yahweh,’ cf. 2:1; 13:3) seated beneath הָאֵלָה (‘the terebinth,’ H424; Swete LXX [B] τὴν τερέμινθον) at Ophrah (עָפְרָה, H6084, in western Manasseh; Swete LXX [B] Ἐφραθά), estate of Joash the Abiezrite (אֲבִי הָעֶזְרִי, clan of Manasseh, Josh 17:2). Circumstantial clause paints vivid pathos: Gideon (גִּדְעוֹן, H1439, ‘Hewer / Feller,’ foreshadowing v. 25!) is beating small stalks of wheat with a stick (חֹבֵט, חָבַט H2251) inside a sunken rock-cut winepress (בַּגַּת, H1660) instead of threshing on an exposed hilltop floor, לְהָנִיס מִפְּנֵי מִדְיָן (Hiphil infinitive of נוּס H5127, lit. ‘to cause [it] to flee / rush it out of sight from Midian’). Contains H3068 #8 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `Καὶ ἦλθεν ἄγγελος Κυρίου καὶ ἐκάθισεν ὑπὸ τὴν τερέμινθον τὴν ἐν Ἐφραθὰ ἐν τῇ Ἰωὰς πατρὸς τοῦ Ἐσδρεί· καὶ Γεδεὼν υἱὸς αὐτοῦ ῥαβδίζων σῖτον ἐν ληνῷ εἰς ἐκφυγεῖν ἀπὸ προσώπου τοῦ Μαδιάμ.`
 
@@ -1481,7 +1481,7 @@
 
 - **Analytical (OAV):** And Gideon said to him, “Pardon-me, my lord, yet [if] YHWH exists [is] with us, then why has all this found [befallen] us? And where [are] all his wondrous-deeds which our fathers recounted to us, saying, ‘Did not YHWH bring us up from Egypt?’ But now YHWH has forsaken us and given us into [the] palm [grip] of Midian.”
 - **Literary (OLV):** Gideon answered him, “Pardon me, my lord—if Yahweh is truly with us, why has all this overtaken us? Where are all his wondrous works that our fathers told us about, asking, ‘Did Yahweh not bring us up from Egypt?’ Instead, Yahweh has cast us aside and given us over to Midian’s grasp.”
-- **Dynamic (ODV):** Gideon replied to him, “Excuse me, sir, if Yahweh is truly with us, why has all this happened to us? Where are all the wonderful deeds our ancestors told us about when they said, ‘Did Yahweh not bring us up out of Egypt?’ Instead, Yahweh has now abandoned us and handed us over to the grip of Midian.”
+- **Dynamic (ODV):** Gideon replied, “Excuse me, sir. If Yahweh is really with us, why has all this happened? Where are the wonders our ancestors described, saying, ‘Didn’t Yahweh bring us out of Egypt?’ Now Yahweh has abandoned us to Midian.”
 - *Exegetical Note:* Final extant verse of 4QJudgᵃ (4Q49, DJD XIV: 6:2–6, 11–13). Notice carefully that token #5 is אֲדֹנִי (H113, pointed with hireq, ‘my lord / sir,’ courteous human address—contrast divine H136 אֲדֹנָי in v. 15 and v. 22!), showing Gideon does not yet recognize his visitor’s identity. Deferential particle בִּי (H994, ‘pardon me / please’; Swete LXX [B] literally Ἐν ἐμοί ‘in me’) introduces a raw lament echoing the Exodus tradition recounted in v. 8: נִפְלְאֹתָיו (‘his wondrous deeds,’ Niphal participle of פָּלָא H6381, cf. Exod 3:20) vs נְטָשָׁנוּ (‘has forsaken/abandoned us,’ נָטַשׁ H5203) and בְּכַף־מִדְיָן (‘into the palm/grasp of Midian,’ H3709). Note Swete LXX (B) omits the third Κύριος before ‘forsaken us.’ Contains H3068 #11–13 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν Γεδεών Ἐν ἐμοί, κύριέ μου, καὶ εἰ ἔστιν Κύριος μεθ᾽ ἡμῶν, εἰς τί εὗρεν ἡμᾶς τὰ κακὰ ταῦτα; καὶ ποῦ ἐστιν πάντα τὰ θαυμάσια αὐτοῦ ἃ διηγήσαντο ἡμῖν οἱ πατέρες ἡμῶν λέγοντες Μὴ οὐχὶ ἐξ Αἰγύπτου ἀνήγαγεν ἡμᾶς Κύριος; καὶ νῦν ἐξέρριψεν ἡμᾶς καὶ ἔδωκεν ἡμᾶς ἐν χειρὶ Μαδιάμ.`
 
@@ -1490,7 +1490,7 @@
 
 - **Analytical (OAV):** And YHWH turned toward him and said, “Go in this strength of yours [sg.] and save Israel from [the] palm [grip] of Midian. Have I not sent you [sg.]?”
 - **Literary (OLV):** Then Yahweh turned toward him and said, “Go in the strength you possess and deliver Israel from Midian’s grasp. Have I not sent you?”
-- **Dynamic (ODV):** Then Yahweh turned to him and said, “Go with the strength you have and rescue Israel from the grip of Midian. Am I not the one sending you?”
+- **Dynamic (ODV):** Yahweh turned to him and said, “Go in the strength you have and rescue Israel from Midian. Am I not sending you?”
 - *Exegetical Note:* Striking theophanic identity shift: MT shifts seamlessly from מַלְאַךְ יְהוָה (‘angel of Yahweh,’ vv. 11–12) directly to יְהוָה (‘Yahweh,’ vv. 14, 16; whereas Swete LXX [B] harmonizes both verses back to ὁ ἄγγελος Κυρίου ‘the angel of the Lord’!). Commission formula הֲלֹא שְׁלַחְתִּיךָ (‘Have I not sent you?’—Swete LXX [B] ἰδοὺ ἐξαπέστειλά σε ‘behold, I have sent you’) consciously parallels the call of Moses at the burning bush (Exod 3:10–12). Overrides glaring automated OSHB homograph gloss ‘chameleon’ (H3581b) on כֹּחַ (H3581a, ‘strength / might’). Contains H3068 #14 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν πρὸς αὐτὸν ὁ ἄγγελος Κυρίου καὶ εἶπεν Πορεύου ἐν ἰσχύι σου ταύτῃ, καὶ σώσεις τὸν Ἰσραὴλ ἐκ χειρὸς Μαδιάμ· ἰδοὺ ἐξαπέστειλά σε.`
 
@@ -1499,7 +1499,7 @@
 
 - **Analytical (OAV):** And he said to him, “Pardon-me, Lord, by what shall I save Israel? Behold, my clan [thousand] [is] the weakest in Manasseh, and I myself [am] the youngest [least] in [the] house of my father.”
 - **Literary (OLV):** He answered him, “Pardon me, Lord—by what means can I deliver Israel? Look, my clan is the poorest in Manasseh, and I myself am the least in my father’s household.”
-- **Dynamic (ODV):** Gideon answered him, “Pardon me, Lord, how could I possibly rescue Israel? Look, my clan is the weakest in all Manasseh, and I am the least important person in my father’s household.”
+- **Dynamic (ODV):** Gideon answered, “Pardon me, Lord, how can I rescue Israel? My clan is the weakest in Manasseh, and I am the least in my father’s house.”
 - *Exegetical Note:* Contains standalone H136 אֲדֹנָי (#1 of 2 in ch. 6, #1 of 4 in Judges—distinct from H113 אֲדֹנִי in v. 13!), locked as ‘Lord’ across all three tiers. Gideon’s objection mirrors Moses’s protest in Exod 3:11 and foreshadows Saul’s in 1 Sam 9:21: אַלְפִּי (אֶלֶף H504/H505, ‘my clan / thousand,’ a tribal-military subdivision—overriding automated OSHB gloss ‘cattle’!) is הַדַּל (‘the weakest/poorest,’ echoing וַיִּדַּל in v. 6), and he is הַצָּעִיר (‘the youngest / least significant,’ H6810) in his father’s house (overriding automated gloss ‘between’ on בַּיִת H1004). Swete LXX (B) explicitly supplies subject Γεδεών and reads ἡ χιλιάς μου ἠσθένησεν (‘my thousand has grown weak’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν Γεδεών Ἐν ἐμοί, κύριέ μου, ἐν τίνι σώσω τὸν Ἰσραήλ; ἰδοὺ ἡ χιλιάς μου ἠσθένησεν ἐν Μανασσή, καὶ ἐγώ εἰμι ὁ μικρότερος ἐν οἴκῳ πατρός μου.`
 
@@ -1508,7 +1508,7 @@
 
 - **Analytical (OAV):** And YHWH said to him, “Surely [For] I will be with you [sg.], and you [sg.] shall strike-down Midian as one man.”
 - **Literary (OLV):** Yahweh answered him, “Surely I myself will be with you, and you will strike down Midian as a single man.”
-- **Dynamic (ODV):** Yahweh answered him, “I will certainly be with you, and you will strike down Midian as easily as a single man.”
+- **Dynamic (ODV):** Yahweh told him, “I will be with you. You will strike down Midian as easily as one man.”
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (1 of 5 pausal 2ms Sp2fs mis-tags in JDG 6–8; 2 of 14 in Judges): Token #6 עִמָּךְ (‘with you,’ H5973) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Yahweh is unmistakably speaking to GIDEON (male)—it is a standard Masoretic PAUSAL 2ms suffix (with athnach), confirmed immediately by 2ms verb וְהִכִּיתָ (‘and you will strike down’) in the very same clause! Rendered strictly masculine singular across all three tiers. Divine assurance כִּי אֶהְיֶה עִמָּךְ (‘Surely/For I will be with you’) echoes verbatim Yahweh’s covenant promise to Moses in Exod 3:12 (again Swete LXX [B] softens MT יְהוָה to ὁ ἄγγελος Κυρίου ... Κύριος ἔσται μετὰ σοῦ). Idiom כְּאִישׁ אֶחָד (‘as one man’) promises total, effortless defeat of the vast host. Contains H3068 #15 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν ὁ ἄγγελος Κυρίου Κύριος ἔσται μετὰ σοῦ, καὶ πατάξεις τὴν Μαδιὰμ ὡσεὶ ἄνδρα ἕνα.`
 
@@ -1517,7 +1517,7 @@
 
 - **Analytical (OAV):** And he said to him, “If now I have found favor [grace] in your [sg.] eyes, then make [do] for me a sign that it [is] you [sg.] speaking with me.
 - **Literary (OLV):** Then he replied, “If I have truly found favor in your eyes, perform a sign for me showing that it is you speaking with me.
-- **Dynamic (ODV):** Gideon said to him, “If I have truly found favor with you, please give me a sign to prove that it is really you speaking with me.
+- **Dynamic (ODV):** Gideon said, “If I have found favor with you, give me a sign that it is really you speaking with me.
 - *Exegetical Note:* First of Gideon’s repeated requests for confirmation signs (cf. vv. 36–40; 7:9–15). Uses locked חֵן (H2580, ‘favor / grace’) and אוֹת (H226, ‘sign’). Token #11 שָׁאַתָּה displays the northern/colloquial relative prefix שֶׁ־ (here pointed with qamets before aleph, cf. 5:7; 7:12; 8:26). Notice Swete LXX (B) diverges sharply here, reading καὶ ποιήσεις μοι σήμερον πᾶν ὅ τι ἐλάλησας μετ᾽ ἐμοῦ (‘and you will perform for me today all that you have spoken with me,’ apparently misreading אוֹת as עַתָּה / σήμερον or smoothing the sign request). Overrides automated gloss ‘spring; partridge-spring’ on עַיִן (H5869).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν Γεδεών Εἰ δὲ εὗρον ἔλεος ἐν ὀφθαλμοῖς σου καὶ ποιήσεις μοι σήμερον πᾶν ὅ τι ἐλάλησας μετ᾽ ἐμοῦ,`
 
@@ -1526,7 +1526,7 @@
 
 - **Analytical (OAV):** Do not, I pray, depart from here until my coming to you [sg.], and I will bring-out my offering [gift] and set [it] before your [sg.] face.” And he said, “I myself will stay [sit] until your [sg.] returning.”
 - **Literary (OLV):** Please do not leave this spot until I come back, bring out my offering, and place it before you.” He answered, “I myself will stay here until you return.”
-- **Dynamic (ODV):** Please do not leave this place until I come back, bring out my offering, and set it before you.” And he replied, “I will wait here until you return.”
+- **Dynamic (ODV):** Please do not leave until I return, bring out my offering, and set it before you.” He replied, “I will wait until you return.”
 - *Exegetical Note:* Uses locked מִנְחָה (H4503, ‘offering / gift / tribute’)—deliberately bridging courteous hospitality toward an honored guest (cf. Abraham in Gen 18:1–8) and sacred presentation to a divine messenger (Swete LXX [B] renders τὴν θυσίαν ‘the sacrifice’). Emphatic pronoun אָנֹכִי אֵשֵׁב (‘I myself will sit/stay’) underscores Yahweh’s astonishing patience with Gideon’s cautious faith.
 - *Septuagint (Swete LXX):* `μὴ χωρισθῇς ἐντεῦθεν ἕως τοῦ ἐλθεῖν με πρὸς σέ· καὶ ἐξοίσω τὴν θυσίαν καὶ θήσω ἐνώπιόν σου. καὶ εἶπεν Ἐγώ εἰμι καθίσομαι ἕως τοῦ ἐπιστρέψαι σε.`
 
@@ -1535,7 +1535,7 @@
 
 - **Analytical (OAV):** So Gideon went-in and prepared [made] a young-goat of [the] goats and an ephah of flour [as] unleavened-bread; the flesh [meat] he put in the basket, and the broth he put in the pot, and he brought [them] out to him beneath the terebinth and presented [them].
 - **Literary (OLV):** So Gideon went inside and made ready a young goat along with an ephah of flour baked into unleavened bread; the meat he placed in a basket and the broth he poured into a pot, then carried them out to him beneath the terebinth and presented them.
-- **Dynamic (ODV):** Gideon hurried inside and prepared a young goat and unleavened bread made from an ephah of flour. He packed the meat into a basket, ladled the broth into a pot, and carried them out under the terebinth tree to serve his guest.
+- **Dynamic (ODV):** Gideon went inside and prepared a young goat and unleavened bread from an ephah of flour. He put the meat in a basket, poured the broth in a pot, and brought them out under the terebinth.
 - *Exegetical Note:* In a time of Midianite famine (vv. 4–6), preparing a young goat (גְּדִי־עִזִּים) and an entire ephah (~22 liters / ~20 quarts) of flour baked into locked מַצּוֹת (H4682, ‘unleavened bread’) represents lavish, sacrificial hospitality (compare Manoah’s offering of a young goat in 13:15, 19). Locked בָּשָׂר (H1320, ‘flesh / meat’) is served alongside מָרָק (‘broth,’ H4839, elsewhere only v. 20 and Isa 65:4) in a cooking pot (פָּרוּר, H6517; Swete LXX [B] χύτρᾳ). Hiphil וַיַּגַּשׁ (נָגַשׁ H5066, ‘brought near / presented’) doubles as both meal service and sacrificial presentation.
 - *Septuagint (Swete LXX):* `καὶ Γεδεὼν εἰσῆλθεν καὶ ἐποίησεν ἔριφον αἰγῶν καὶ οἰφὶ ἀλεύρου, ἄζυμα, καὶ τὰ κρέα ἔθηκεν ἐν τῷ κοφίνῳ, καὶ τὸν ζωμὸν ἔβαλεν ἐν τῇ χύτρᾳ, καὶ ἐξήνεγκεν αὐτὰ πρὸς αὐτὸν ὑπὸ τὴν τερέμινθον· καὶ προσήγγισεν.`
 
@@ -1544,7 +1544,7 @@
 
 - **Analytical (OAV):** And [the] angel [messenger] of God said to him, “Take the flesh [meat] and the unleavened-bread and lay [them] on this crag [rock], and pour-out the broth.” And he did so.
 - **Literary (OLV):** The angel of God told him, “Take the meat and the unleavened bread, lay them upon this crag, and pour the broth out.” And so he did.
-- **Dynamic (ODV):** The angel of God instructed him, “Take that meat and unleavened bread, set them on top of this rock, and pour the broth over them.” Gideon did as he was told.
+- **Dynamic (ODV):** The angel of God told him, “Take the meat and unleavened bread, lay them on this rock, and pour out the broth.” Gideon did so.
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 6 AND opening extant verse of 1QJudg (1Q6, DJD I: extant ONLY for 6:20–22 in ch. 6). Shifts title to מַלְאַךְ הָאֱלֹהִים (‘the angel of God,’ H430 #4 of 9; cf. 13:6, 9). Transforming a hospitality meal into an altar sacrifice, the angel directs Gideon to lay the meat and unleavened bread upon הַסֶּלַע הַלָּז (‘this crag/rock,’ rare demonstrative הַלָּז H1975) and pour the broth over them like a libation. Note Swete LXX (B) omits ‘and’ before unleavened bread (τὰ κρέα τὰ ἄζυμα) and adds ἐχόμενα (‘nearby’) before pouring the broth. Overrides automated gloss ‘forasmuch as’ on כֵּן (H3651).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν ὁ ἄγγελος τοῦ θεοῦ Λάβε τὰ κρέα τὰ ἄζυμα καὶ θὲς πρὸς τὴν πέτραν ἐκείνην, καὶ τὸν ζωμὸν ἐχόμενα ἔκχεε. καὶ ἐποίησεν οὕτως.`
 
@@ -1553,7 +1553,7 @@
 
 - **Analytical (OAV):** Then [the] angel [messenger] of YHWH stretched-out [the] tip of the staff which [was] in his hand and touched the flesh [meat] and the unleavened-bread; and the fire went-up from the rock and consumed [ate] the flesh [meat] and the unleavened-bread, and [the] angel [messenger] of YHWH went [vanished] from his eyes.
 - **Literary (OLV):** Then the angel of Yahweh reached out with the end of the staff in his hand and touched the meat and the unleavened bread. Fire burst up from the rock and devoured the meat and the unleavened bread, and the angel of Yahweh vanished from his eyes.
-- **Dynamic (ODV):** Then the angel of Yahweh extended the tip of his walking staff and touched the meat and unleavened bread. Instantly flames flared out of the rock and burned up the meat and the bread, and the angel of Yahweh disappeared from his sight.
+- **Dynamic (ODV):** The angel of Yahweh touched the meat and bread with the tip of his staff. Fire flared from the rock and consumed them, and the angel of Yahweh vanished from sight.
 - *Exegetical Note:* Extant in 1QJudg (1Q6, DJD I: 6:20–22). Parallels the fire-from-God attestations of Lev 9:24, Judg 13:20, and 1 Kgs 18:38, here springing dramatically from the rock itself (הַצּוּר H6697, varying הַסֶּלַע of v. 20; Swete LXX [B] uses πέτρας in both). The angel’s הַמִּשְׁעֶנֶת (‘staff / walking stick,’ H4938; Swete LXX [B] ῥάβδου) disguises him as a weary traveler until the sudden flame and abrupt disappearance (הָלַךְ מֵעֵינָיו, lit. ‘went from his eyes,’ overriding automated gloss ‘spring; partridge-spring’ on עַיִן H5869). Contains H3068 #16–17 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ἐξέτεινεν ὁ ἄγγελος Κυρίου τὸ ἄκρον τῆς ῥάβδου τῆς ἐν χειρὶ αὐτοῦ καὶ ἥψατο τῶν κρεῶν καὶ τῶν ἀξύμων, καὶ ἀνέβη πῦρ ἐκ τῆς πέτρας καὶ κατέφαγεν τὰ κρέα καὶ τοὺς ἀζύμους· καὶ ὁ ἄγγελος Κυρίου ἐπορεύθη ἀπὸ ὀφθαλμῶν αὐτοῦ.`
 
@@ -1562,7 +1562,7 @@
 
 - **Analytical (OAV):** Then Gideon saw [perceived] that [the] angel [messenger] of YHWH [was] he, and Gideon said, “Alas, Lord YHWH! For on-account-of this [indeed] I have seen [the] angel [messenger] of YHWH face to face!”
 - **Literary (OLV):** Then Gideon realized that it was the angel of Yahweh, and he cried out, “Alas, Lord Yahweh! For indeed I have looked upon the angel of Yahweh face to face!”
-- **Dynamic (ODV):** When Gideon realized that it was the angel of Yahweh, he cried out, “Oh no, Sovereign Yahweh! I have seen the angel of Yahweh face to face!”
+- **Dynamic (ODV):** Realizing it was the angel of Yahweh, Gideon cried, “Alas, Sovereign Yahweh! I have seen the angel of Yahweh face to face!”
 - *Exegetical Note:* FINAL EXTANT VERSE of 1QJudg (1Q6, DJD I: 6:20–22) and CRITICAL COMPOUND DIVINE TITLE LOCK (1 of 2 H3069 in Judges, cf. 16:28): אֲדֹנָי יְהוִה (H136 #2 of 2 + H3069 #1 of 1 in ch. 6, vocalized with sheva under yod and the vowels of אֱלֹהִים as Masoretic Qere Perpetuum to prevent reciting ʾădōnāy twice; Swete LXX [B] κύριέ μου Κύριε) is strictly locked as ‘Lord YHWH’ (OAV), ‘Lord Yahweh’ (OLV), and ‘Sovereign Yahweh’ (ODV). Gideon’s terror at seeing the divine messenger פָּנִים אֶל־פָּנִים (‘face to face’) reflects the Pentateuchal conviction that no mortal can see God’s face and live (Gen 32:30; Exod 33:20; cf. Manoah in Judg 13:22). Causal idiom כִּי־עַל־כֵּן (‘for indeed / because,’ cf. Gen 18:5; Num 10:31) overrides automated glosses ‘forasmuch as’ on עַל and כֵּן. Contains H3068 #18–19 of 26 + H3069 #1 of 1 (total 3 Tetragrammaton tokens in v. 22).
 - *Septuagint (Swete LXX):* `καὶ εἶδεν Γεδεὼν ὅτι ἄγγελος Κυρίου οὗτός ἐστιν· καὶ εἶπεν Γεδεών Ἆ ἆ, κύριέ μου Κύριε, ὅτι εἶδον ἄγγελον Κυρίου πρόσωπον πρόσωπον.`
 
@@ -1571,7 +1571,7 @@
 
 - **Analytical (OAV):** And YHWH said to him, “Peace [be] to you [sg.]; do not fear; you [sg.] shall not die.”
 - **Literary (OLV):** But Yahweh spoke to him, “Peace be with you; have no fear—you will not die.”
-- **Dynamic (ODV):** But Yahweh reassured him, “Peace be with you! Do not be afraid—you are not going to die.”
+- **Dynamic (ODV):** Yahweh reassured him, “Peace be with you. Do not be afraid. You will not die.”
 - *Exegetical Note:* Fifth WLC paragraph start of ch. 6. Though the visible angel has vanished (v. 21), Yahweh’s reassuring voice speaks directly to Gideon with locked שָׁלוֹם (H7965, ‘peace / wholeness / well-being’; Swete LXX [B] Εἰρήνη σοι) and the classic salvation oracle אַל־תִּירָא (‘Do not fear,’ locked יָרֵא H3372; cf. Gen 15:1; 26:24). Contains H3068 #20 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ Κύριος Εἰρήνη σοι, μὴ φοβοῦ, οὐ μὴ ἀποθάνῃς.`
 
@@ -1580,7 +1580,7 @@
 
 - **Analytical (OAV):** And Gideon built there an altar to YHWH, and he called it “YHWH [Is] Peace.” Until this day it [is] still in Ophrah of [the] Abiezrite.
 - **Literary (OLV):** Then Gideon built an altar there for Yahweh and called it “Yahweh Is Peace.” It remains to this day in Ophrah of the Abiezrites.
-- **Dynamic (ODV):** So Gideon built an altar to Yahweh there and named it “Yahweh Is Peace.” To this day it still stands in Ophrah, which belongs to the clan of Abiezer.
+- **Dynamic (ODV):** Gideon built an altar to Yahweh there and named it “Yahweh Is Peace.” It still stands today at Ophrah of the Abiezrites.
 - *Exegetical Note:* Commemorative altar-naming echoing Moses’s ‘Yahweh Is My Banner’ (Exod 17:15) and patriarchal altars (Gen 33:20). Crucially, WLC/OSHB tags יְהוָה שָׁלוֹם (‘YHWH [Is] Peace’ / ‘Yahweh Is Peace,’ lit. YHWH Shalom) as separate tokens H3068 (יְהוָה) + H7965 (שָׁלוֹם)—NOT compound Strong’s H3073—so rendering ‘YHWH [Is] Peace’ (OAV) and ‘Yahweh Is Peace’ (OLV/ODV) preserves both the theological meaning and the exact H3068 count (Swete LXX [B] renders genitivally Εἰρήνη Κυρίου ‘Peace of the Lord’). The etiological marker עַד הַיּוֹם הַזֶּה (‘until this day’) testifies to the enduring memory of the Ophrah shrine (before its darker sequel in 8:27). Contains H3068 #21–22 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ᾠκοδόμησεν ἐκεῖ Γεδεὼν θυσιαστήριον τῷ κυρίῳ, καὶ ἐπεκάλεσεν αὐτῷ Εἰρήνη Κυρίου, ἕως τῆς ἡμέρας ταύτης ἔτι αὐτοῦ ὄντος ἐν Ἐφραθὰ πατρὸς τοῦ Ἐσδρεί.`
 
@@ -1591,7 +1591,7 @@
 
 - **Analytical (OAV):** And it came-to-pass in that night that YHWH said to him, “Take your [sg.] father’s young-bull of the herd [ox], and [the] second young-bull [of] seven years, and tear-down the altar of Baal which [belongs] to your [sg.] father, and cut-down the Asherah [sacred-pole] which [is] beside it;
 - **Literary (OLV):** That very night Yahweh spoke to him: “Take your father’s young bull and the second bull, seven years old; tear down your father’s altar to Baal, and cut down the Asherah pole beside it.
-- **Dynamic (ODV):** That same night Yahweh said to him, “Take your father’s bull—that is, the second bull, seven years old—demolish your father’s Baal altar, and chop down the Asherah pole next to it.
+- **Dynamic (ODV):** That night Yahweh told him, “Take your father’s bull, that is, the second bull, seven years old. Tear down your father’s Baal altar, and chop down the Asherah pole beside it.
 - *Exegetical Note:* Sixth WLC paragraph start of ch. 6. Before Gideon can liberate Israel from Midian outside, he must purge Canaanite syncretism inside his own father’s house! FAMOUS SYNTACTIC CRUX: MT reads פַּר־הַשּׁוֹר אֲשֶׁר לְאָבִיךָ וּפַר הַשֵּׁנִי שֶׁבַע שָׁנִים (lit. ‘the young bull of the ox [herd] that belongs to your father and the second bull, seven years [old]’; Swete LXX [B] τὸν μόσχον τὸν ταῦρον ... καὶ μόσχον δεύτερον ἑπταετῆ). Because vv. 26 and 28 mention sacrificing only ‘the second bull’ (הַפָּר הַשֵּׁנִי), scholars divide between (1) two bulls (one used to pull down Baal’s altar and haul wood, the second sacrificed) and (2) an epexegetical waw identifying a single seven-year-old bull (matching the seven years of Midianite oppression in v. 1!). OAV/OLV retain the literal conjunction while ODV reflects the widely held single-bull epexegetical reading. Uses locked historical-glossary terms הַבַּעַל (‘Baal,’ H1168) and הָאֲשֵׁרָה (‘Asherah [sacred-pole] / Asherah pole,’ H842, wooden cult symbol of the Canaanite goddess, cf. Deut 16:21). Preposition עָלָיו (‘beside it’) overrides automated gloss ‘forasmuch as’ on עַל (H5921). Contains H3068 #23 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο ἐν τῇ νυκτὶ ἐκείνῃ καὶ εἶπεν αὐτῷ Κύριος Λάβε τὸν μόσχον τὸν ταῦρον ὅς ἐστιν τῷ πατρί σου καὶ μόσχον δεύτερον ἑπταετῆ, καὶ καθελεῖς τὸ θυσιαστήριον τοῦ Βάαλ ὅ ἐστιν τῷ πατρί σου, καὶ τὸ ἄλσος τὸ ἐπ᾽ αὐτὸ ὀλεθρεύσεις·`
 
@@ -1600,7 +1600,7 @@
 
 - **Analytical (OAV):** and build an altar to YHWH your [sg.] God upon [the] top of this stronghold in the orderly-arrangement, and take the second young-bull and offer-up a burnt-offering with [the] wood of the Asherah [sacred-pole] which you [sg.] shall cut-down.”
 - **Literary (OLV):** Then build an altar for Yahweh your God atop this stronghold in proper arrangement; take that second bull, and sacrifice it as a burnt offering with wood from the Asherah pole you cut down.”
-- **Dynamic (ODV):** Then build a properly arranged altar to Yahweh your God on top of this rocky stronghold. Take that second bull and sacrifice it as a burnt offering, using the wood of the Asherah pole you cut down for fuel.”
+- **Dynamic (ODV):** Then build a proper altar to Yahweh your God on top of this stronghold. Sacrifice that second bull as a burnt offering, using the Asherah wood for fuel.”
 - *Exegetical Note:* Stark cultic polemic: the chopped-up timber of the forbidden Asherah pole (עֲצֵי הָאֲשֵׁרָה, locked H842) becomes firewood for a locked burnt offering (עוֹלָה, H5930; Swete LXX [B] ὁλοκαύτωμα) on Yahweh’s newly built altar! Architectural phrase עַל רֹאשׁ הַמָּעוֹז הַזֶּה בַּמַּעֲרָכָה combines הַמָּעוֹז (‘the stronghold / fortified height,’ H4581; Swete LXX [B] transliterates as a place-name τοῦ Μαουέκ ‘Maouek’) and בַּמַּעֲרָכָה (‘in orderly arrangement / proper tier of stones and wood,’ H4634; Swete LXX [B] ἐν τῇ παρατάξει ‘in battle-order’). Overrides automated gloss ‘Rôsh’ on רֹאשׁ (H7218) and ‘forasmuch as’ on עַל (H5921). Contains H3068 #24 of 26 and H430 #5 of 9 (‘God’) in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ οἰκοδομήσεις θυσιαστήριον τῷ κυρίῳ τῷ θεῷ σου ἐπὶ κορυφὴν τοῦ Μαουὲκ τούτου ἐν τῇ παρατάξει, καὶ λήμψῃ τὸν μόσχον τὸν δεύτερον καὶ ἀνοίσεις ὁλοκαύτωμα ἐν τοῖς ξύλοις τοῦ ἄλσους οὗ ἐξολεθρεύσεις.`
 
@@ -1609,7 +1609,7 @@
 
 - **Analytical (OAV):** So Gideon took ten men from his servants and did according-to what YHWH had spoken to him; and it came-to-pass, because he feared [the] house of his father and [the] men of the city too-much to do [it] by-day, that he did [it] by-night.
 - **Literary (OLV):** So Gideon gathered ten of his servants and carried out Yahweh’s command. Yet fearing his father’s household and the townsmen too much to act in daylight, he performed it by night.
-- **Dynamic (ODV):** So Gideon took ten of his servants and carried out everything Yahweh had commanded him. Because he was afraid of his father’s family and the townspeople, he did it under cover of darkness instead of during the day.
+- **Dynamic (ODV):** So Gideon took ten servants and carried out Yahweh’s command. Too afraid of his father’s family and the townspeople to act by day, he did it at night.
 - *Exegetical Note:* Quietly undermines Gideon’s earlier modesty in v. 15: a man who can summon ten household servants (עֲשָׂרָה אֲנָשִׁים מֵעֲבָדָיו, locked עֶבֶד H5650) belongs to a substantial family, yet he still trembles before his clan and neighbors (יָרֵא, locked H3372)—obeying Yahweh fully, though under cover of darkness (לָיְלָה). Overrides automated gloss ‘between’ on בֵּית (H1004). Contains H3068 #25 of 26 in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Γεδεὼν δέκα ἄνδρας ἀπὸ τῶν δούλων ἑαυτοῦ, καὶ ἐποίησεν ὃν τρόπον ἐλάλησεν πρὸς αὐτὸν Κύριος· καὶ ἐγενήθη ὡς ἐφοβήθη τὸν οἶκον τοῦ πατρὸς αὐτοῦ καὶ τοὺς ἄνδρας τῆς πόλεως τοῦ ποιῆσαι ἡμέρας, καὶ ἐποίησεν νυκτός.`
 
@@ -1618,7 +1618,7 @@
 
 - **Analytical (OAV):** And [the] men of the city rose-early in the morning, and behold, [the] altar of Baal had been torn-down, and the Asherah [sacred-pole] which [was] beside it had been cut-down, and the second young-bull had been offered-up upon the altar which-had-been-built.
 - **Literary (OLV):** At daybreak, when the townsmen got up early, they found Baal’s altar demolished, the Asherah pole beside it cut down, and the second bull offered up on the newly built altar.
-- **Dynamic (ODV):** Early the next morning, when the townspeople got up, they saw that Baal’s altar had been demolished, the Asherah pole beside it had been chopped down, and the second bull had been sacrificed on the newly constructed altar.
+- **Dynamic (ODV):** Early next morning, the townspeople found Baal’s altar demolished, the Asherah pole chopped down, and the second bull sacrificed on the new altar.
 - *Exegetical Note:* Three rapid passive verbs dramatize the townspeople’s shock through וְהִנֵּה (‘and behold!’): Pual נֻתַּץ (‘had been torn down,’ נָתַץ H5422), Pual כֹּרָתָה (‘had been cut down,’ locked כָּרַת H3772), and Hophal הֹעֲלָה (‘had been offered up,’ עָלָה H5927)—where object marker וְאֵת idiomatically introduces the passive subject הַפָּר הַשֵּׁנִי (‘the second bull’; Swete LXX [B] smooths this by adding καὶ εἶδαν ‘and they saw the second calf which he had offered’). Passive participle הַבָּנוּי (‘that had been built,’ locked בָּנָה H1129) highlights the fresh stone structure.
 - *Septuagint (Swete LXX):* `καὶ ὤρθρισαν οἱ ἄνδρες τῆς πόλεως τὸ πρωί, καὶ ἰδοὺ καθῄρητο τὸ θυσιαστήριον τοῦ Βάαλ, καὶ τὸ ἄλσος τὸ ἐπ᾽ αὐτῷ ὠλέθρευτο· καὶ εἶδαν τὸν μόσχον τὸν δεύτερον, ὃν ἀνήνεγκεν ἐπὶ τὸ θυσιαστήριον τὸ ᾠκοδομημένον.`
 
@@ -1627,7 +1627,7 @@
 
 - **Analytical (OAV):** And they said, each-man to his companion, “Who has done this thing?” And they inquired and searched, and they said, “Gideon son of Joash has done this thing.”
 - **Literary (OLV):** One man asked another, “Who did this?” When they had inquired and searched closely, they declared, “Gideon son of Joash has done this thing.”
-- **Dynamic (ODV):** They asked one another, “Who did this?” After questioning people and investigating carefully, they learned, “Gideon son of Joash is the one who did it.”
+- **Dynamic (ODV):** They asked one another, “Who did this?” After investigating closely, they said, “Gideon son of Joash did it.”
 - *Exegetical Note:* Paired verbs וַיִּדְרְשׁוּ וַיְבַקְשׁוּ (‘they inquired and searched / investigated,’ דָּרַשׁ H1875 + בָּקַשׁ H1245; Swete LXX [B] ἐπεζήτησαν καὶ ἠρεύνησαν) mirror legal investigation (cf. Deut 13:15 [14]; 17:4). Note Swete LXX (B) renders the second וַיֹּאמְרוּ (‘and they said’) interpretively as καὶ ἔγνωσαν (‘and they discovered/knew’). Uses locked דָּבָר (H1697, ‘thing / matter’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ἀνὴρ πρὸς τὸν πλησίον αὐτοῦ Τίς ἐποίησεν τὸ ῥῆμα τοῦτο; καὶ ἐπεζήτησαν καὶ ἠρεύνησαν, καὶ ἔγνωσαν ὅτι Γεδεὼν υἱὸς Ἰωὰς ἐποίησεν τὸ ῥῆμα τοῦτο.`
 
@@ -1636,7 +1636,7 @@
 
 - **Analytical (OAV):** Then [the] men of the city said to Joash, “Bring-out your [sg.] son, so-that he may die, because he has torn-down [the] altar of Baal, and because he has cut-down the Asherah [sacred-pole] which [was] beside it.”
 - **Literary (OLV):** So the townsmen confronted Joash: “Bring your son out—he must die, because he has torn down Baal’s altar and cut down the Asherah pole beside it.”
-- **Dynamic (ODV):** Then the townspeople demanded of Joash, “Bring your son out here so he can be put to death! He has demolished Baal’s altar and chopped down the Asherah pole beside it.”
+- **Dynamic (ODV):** So they demanded of Joash, “Bring your son out! He must die. He tore down Baal’s altar and chopped down the Asherah pole beside it.”
 - *Exegetical Note:* Bitter covenant inversion: Torah commands Israel to tear down Canaanite altars and cut down Asherah poles (Deut 7:5; 12:3) and execute idolaters (Deut 13:6–11), yet here Israelite townsmen demand the death of the one man who obeyed! Jussive וְיָמֹת (‘that he may die,’ מוּת H4191) voices mob fury. Uses locked בַּעַל (H1168) and אֲשֵׁרָה (H842); preposition עָלָיו (‘beside it’) overrides automated gloss ‘forasmuch as’ on עַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ εἶπον οἱ ἄνδρες τῆς πόλεως πρὸς Ἰωάς Ἐξένεγκε τὸν υἱόν σου καὶ ἀποθανέτω, ὅτι καθεῖλεν τὸ θυσιαστήριον τοῦ Βάαλ, καὶ ὅτι ὠλέθρευσεν τὸ ἄλσος τὸ ἐπ᾽ αὐτῷ.`
 
@@ -1645,7 +1645,7 @@
 
 - **Analytical (OAV):** And Joash said to all who stood against him, “Will you [pl.] yourselves contend for Baal, or will you [pl.] yourselves save him? Whoever contends for him shall be put-to-death by morning! If he [is] a god, let him contend for himself, because [someone] has torn-down his altar.”
 - **Literary (OLV):** Joash replied to all who stood against him, “Will you yourselves contend for Baal? Will you be the ones to save him? Anyone who contends for him will be put to death before morning! If he truly is a god, let him contend for himself, since someone tore down his altar.”
-- **Dynamic (ODV):** But Joash stood up to the whole crowd confronting him and said, “Are you going to plead Baal’s case? Are you going to come to his rescue? Anyone who argues for him will be put to death before morning! If Baal really is a god, let him defend himself because someone tore down his altar.”
+- **Dynamic (ODV):** Joash faced the crowd and said, “Are you going to defend Baal? Are you going to rescue him? Anyone who defends him dies before morning! If he’s really a god, let him fight his own battle because someone tore down his altar.”
 - *Exegetical Note:* Joash—the very owner of Baal’s altar (v. 25)—turns the tables with razor-sharp irony: a deity who needs human vigilantes to save him (תּוֹשִׁיעוּן, יָשַׁע H3467, contrasting with Yahweh who saves Israel!) is no god at all! Three occurrences of forensic root רִיב (H7378, ‘contend / plead a legal case,’ overriding automated OSHB gloss ‘displaying contention against him’) build to the naming pun of v. 32. Emphatic pronouns הַאַתֶּם ... אִם־אַתֶּם (‘Will YOU contend ... or will YOU save him?’) carry paragogic nun verbs (תְּרִיבוּן, תּוֹשִׁיעוּן). Notice NOTABLE SWETE LXX (B) ERROR: Codex Vaticanus wrongly inserts Γεδεὼν υἱός before Joash (εἶπεν Γεδεὼν υἱὸς Ἰωάς, ‘Gideon son of Joash said’!), spoiling the father’s defense of his son! H430 אֱלֹהִים (#6 of 9 in ch. 6) is strictly lowercase singular ‘a god’ (Baal). Impersonal active נָתַץ (‘[someone] has torn down’) is preserved clearly with ‘someone’ in both OLV and ODV.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεὼν υἱὸς Ἰωὰς τοῖς ἀνδράσιν πᾶσιν οἳ ἐπανέστησαν αὐτῷ Μὴ ὑμεῖς νῦν δικάζεσθε ὑπὲρ τοῦ Βάαλ; ἢ ὑμεῖς σώσετε αὐτόν; ὃς ἐὰν δικάσηται αὐτῷ, θανατωθήτω ἕως πρωί· εἰ θεός ἐστιν, δικαζέσθω αὐτῷ, ὅτι καθεῖλεν τὸ θυσιαστήριον αὐτοῦ.`
 
@@ -1654,7 +1654,7 @@
 
 - **Analytical (OAV):** Therefore on that day he called him Jerubbaal, saying, “Let Baal contend against him, because he has torn-down his altar.”
 - **Literary (OLV):** Therefore on that day Gideon was called Jerubbaal—that is, “Let Baal contend against him”—because he had torn down his altar.
-- **Dynamic (ODV):** So from that day on, people called Gideon Jerubbaal—which means, “Let Baal contend against him”—because he had demolished Baal’s altar.
+- **Dynamic (ODV):** From that day on, Gideon was called Jerubbaal, meaning “Let Baal contend against him,” because he had torn down Baal’s altar.
 - *Exegetical Note:* Etiology of Gideon’s throne/honorific name יְרֻבַּעַל (Jerubbaal, H3378; Swete LXX [B] Ἀρβάαλ), linking the name paronomastically with jussive יָרֶב בּוֹ הַבַּעַל (‘Let Baal contend against him,’ רִיב H7378; note later scribal anti-Baal substitution ‘Jerubbesheth,’ lit. ‘Let Shame contend,’ in 2 Sam 11:21). Impersonal 3ms וַיִּקְרָא־לוֹ (‘he [Joash, or indefinite “one”] called him’) is rendered actively in OAV and idiomatically passive/impersonal in OLV/ODV.
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσεν αὐτὸ ἐν τῇ ἡμέρᾳ ἐκείνῃ Ἀρβάαλ, λέγων Δικασάσθω ἐν αὐτῷ ὁ Βάαλ, ὅτι καθῃρέθη τὸ θυσιαστήριον αὐτοῦ.`
 
@@ -1665,7 +1665,7 @@
 
 - **Analytical (OAV):** Now all Midian and Amalek and [the] sons of [the] East gathered together, and they crossed-over and encamped in [the] Valley of Jezreel.
 - **Literary (OLV):** Now all Midian, Amalek, and the sons of the East united their forces, crossed over, and pitched camp in the Valley of Jezreel.
-- **Dynamic (ODV):** Meanwhile, all the Midianites, the Amalekites, and the eastern desert peoples joined forces, crossed the Jordan, and pitched camp in the Valley of Jezreel.
+- **Dynamic (ODV):** Meanwhile, Midian, Amalek, and the eastern desert peoples joined forces, crossed the Jordan, and camped in the Jezreel Valley.
 - *Exegetical Note:* Seventh and final WLC paragraph start of ch. 6. Reprises the exact three-part coalition of v. 3, now crossing the Jordan (וַיַּעַבְרוּ, omitted by Swete LXX [B]) into the fertile central breadbasket of עֵמֶק יִזְרְעֶאל (‘the Valley of Jezreel,’ H6010 + H3157), directly threatening Manasseh and the northern tribes.
 - *Septuagint (Swete LXX):* `Καὶ πᾶσα Μαδιὰμ καὶ Ἀμαλὴκ καὶ υἱοὶ ἀνατολῶν συνήχθησαν ἐπὶ τὸ αὐτό, καὶ παρενέβαλον ἐν κοιλάδι Ἐζερεέλ.`
 
@@ -1674,7 +1674,7 @@
 
 - **Analytical (OAV):** And [the] Spirit of YHWH clothed-itself-with [put-on] Gideon, and he blew the ram’s-horn [shofar], and Abiezer was summoned behind [after] him.
 - **Literary (OLV):** Then the Spirit of Yahweh clothed itself with Gideon; he blew the ram’s horn, and the Abiezrites rallied behind him.
-- **Dynamic (ODV):** Then the Spirit of Yahweh clothed Gideon with power. He sounded the ram’s horn, and the clan of Abiezer rallied behind him.
+- **Dynamic (ODV):** Then the Spirit of Yahweh clothed Gideon. He blew the ram’s horn, and the Abiezrites rallied behind him.
 - *Exegetical Note:* Striking, concrete biblical metaphor: Qal וְרוּחַ יְהוָה לָבְשָׁה אֶת־גִּדְעוֹן (locked רוּחַ H7307 + לָבַשׁ H3847, lit. ‘the Spirit of Yahweh put on / clothed itself with Gideon,’ cf. 1 Chr 12:18; 2 Chr 24:20; Swete LXX [B] paraphrases ἐνεδυνάμωσεν ‘empowered’)—portraying Gideon as the living garment through which Yahweh’s Spirit acts! Locked שׁוֹפָר (H7782, ‘ram’s-horn [shofar]’ / ‘ram’s horn,’ cf. 3:27) sounds the muster. Remarkably, Abiezer—the very clan that wanted him dead in v. 30—now rallies to his banner (Niphal וַיִזָּעֵק, זָעַק H2199 ‘was called out / rallied’; note Swete LXX [B] misreads the root as יָרֵא and renders ἐφοβήθη ‘feared’!). Contains H3068 #26 of 26 (final H3068) in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ πνεῦμα Κυρίου ἐνεδυνάμωσεν τὸν Γεδεών, καὶ ἐσάλπισεν ἐν κερατίνῃ, καὶ ἐφοβήθη Ἀβιέζερ ὀπίσω αὐτοῦ.`
 
@@ -1683,7 +1683,7 @@
 
 - **Analytical (OAV):** And he sent messengers throughout all Manasseh, and it also was summoned behind [after] him; and he sent messengers throughout Asher and throughout Zebulun and throughout Naphtali, and they came-up to meet them.
 - **Literary (OLV):** He dispatched messengers through all Manasseh, and they too answered the call behind him; messengers went out as well to Asher, Zebulun, and Naphtali, who marched up to meet them.
-- **Dynamic (ODV):** He sent messengers throughout all Manasseh, and they too answered his call to arms. He also sent messengers to Asher, Zebulun, and Naphtali, and their troops marched out to join them.
+- **Dynamic (ODV):** He sent messengers across Manasseh, and they rallied to him. He also sent word to Asher, Zebulun, and Naphtali, and they marched to meet them.
 - *Exegetical Note:* Note the lexical shift of מַלְאָכִים (H4397, ‘messengers’—same noun used for ‘angel’ in vv. 11–22, here unequivocally human couriers). Four northern tribes answer the muster (Manasseh, Asher, Zebulun, Naphtali—conspicuously omitting Ephraim, which will spark Ephraim’s bitter complaint in 8:1!). Note Swete LXX (B) omits the middle clause וַיִּזָּעֵק גַּם־הוּא אַחֲרָיו וּמַלְאָכִים שָׁלַח by homoioteleuton across the repeated מַלְאָכִים שָׁלַח.
 - *Septuagint (Swete LXX):* `καὶ ἀγγέλους ἀπέστειλεν εἰς πάντα Μανασσὴ καὶ ἐν Ἀσὴρ καὶ ἐν Ζαβουλὼν καὶ Νεφθαλεί, καὶ ἀνέβη εἰς συνάντησιν αὐτῶν.`
 
@@ -1692,7 +1692,7 @@
 
 - **Analytical (OAV):** And Gideon said to God, “If you [sg.] are indeed saving Israel by my hand, according-to what you [sg.] have spoken—
 - **Literary (OLV):** Then Gideon said to God, “If you are truly going to deliver Israel by my hand, as you have said—
-- **Dynamic (ODV):** Then Gideon said to God, “If you really intend to rescue Israel through me, just as you promised—
+- **Dynamic (ODV):** Then Gideon said to God, “If you will truly rescue Israel through me, as you promised,
 - *Exegetical Note:* Begins the famous double fleece test (vv. 36–40), where the narrative uses exclusively הָאֱלֹהִים / אֱלֹהִים (‘God,’ H430 #7–9 of 9 in ch. 6) with zero occurrences of H3068. Syntactic particle + suffix + participle אִם־יֶשְׁךָ מוֹשִׁיעַ (‘if you are truly going to save/deliver,’ יֵשׁ H3426 + Hiphil participle יָשַׁע H3467) introduces the protasis that continues into v. 37.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεὼν πρὸς τὸν θεόν Εἰ σὺ σώζεις ἐν χειρί μου τὸν Ἰσραὴλ καθὼς ἐλάλησας,`
 
@@ -1701,7 +1701,7 @@
 
 - **Analytical (OAV):** behold, I myself [am] setting [the] fleece of wool on the threshing-floor; if dew shall be on the fleece alone, and on all the ground [earth] dryness, then I shall know that you [sg.] will save Israel by my hand, according-to what you [sg.] have spoken.”
 - **Literary (OLV):** see, I am setting a fleece of wool out on the threshing floor. If dew gathers on the fleece alone while the ground all around remains dry, then I will know that you will deliver Israel by my hand, just as you said.”
-- **Dynamic (ODV):** look, I am placing a wool fleece on the threshing floor. If there is dew only on the fleece while all the ground around it stays dry, then I will know for sure that you will rescue Israel through me, just as you promised.”
+- **Dynamic (ODV):** I am placing a wool fleece on the threshing floor. If dew falls on the fleece alone while the ground stays dry, then I will know you will rescue Israel through me, as you promised.”
 - *Exegetical Note:* Poetic justice in setting: Gideon, first discovered hiding in a sunken winepress (v. 11), now stands boldly in the open air of the threshing floor (בַּגֹּרֶן, H1637; Swete LXX [B] ἐν τῇ ἅλωνι) with a sheared wool fleece (גִּזַּת הַצֶּמֶר, H1492 + H6785). Uses locked אֶרֶץ (H776, here ‘ground / earth’) and contrasting pair טַל (‘dew,’ H2919) vs חֹרֶב (‘dryness,’ H2721). Overrides automated gloss ‘forasmuch as’ on עַל (H5921).
 - *Septuagint (Swete LXX):* `ἰδοὺ ἐγὼ τίθημι τὸν πόκον τοῦ ἐρίου ἐν τῇ ἅλωνι· ἐὰν δρόσος γένηται ἐπὶ τὸν πόκον μόνον καὶ ἐπὶ πᾶσαν τὴν γῆν ξηρασία, γνώσομαι ὅτι σώσεις ἐν χειρί μου τὸν Ἰσραὴλ καθὼς ἐλάλησας.`
 
@@ -1710,7 +1710,7 @@
 
 - **Analytical (OAV):** And it was so. And he rose-early on the morrow and squeezed the fleece, and he wrung-out dew from the fleece, a bowlful of water.
 - **Literary (OLV):** And so it happened. Rising early the next morning, he squeezed the fleece and wrung out dew from it—a bowlful of water.
-- **Dynamic (ODV):** And that is exactly what happened. Gideon got up early the next morning, squeezed the fleece, and wrung out enough dew to fill a whole bowl with water.
+- **Dynamic (ODV):** And so it happened. Early next morning, Gideon squeezed the fleece and wrung out a full bowl of water.
 - *Exegetical Note:* Combines two vivid pressing verbs: Qal וַיָּזַר (זוּר II, H2115, ‘pressed/squeezed,’ cf. Isa 1:6) and Qal וַיִּמֶץ (מָצָה H4680, ‘drained/wrung out’; Swete LXX [B] ἐξεπίασεν ... καὶ ἔσταξεν ‘squeezed out ... and dew dripped’). Notably, הַסֵּפֶל (‘the bowl,’ H5602; Swete LXX [B] λεκάνη) appears in the entire Hebrew Bible only here and in 5:25 (Jael’s ‘bowl of nobles’). Overrides automated gloss ‘forasmuch as’ on כֵּן (H3651).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο οὕτως· καὶ ὤρθρισεν τῇ ἐπαύριον καὶ ἐξεπίασεν τὸν πόκον, καὶ ἔσταξεν δρόσος ἀπὸ τοῦ πόκου, πλήρης λεκάνη ὕδατος.`
 
@@ -1719,7 +1719,7 @@
 
 - **Analytical (OAV):** Then Gideon said to God, “Let not your [sg.] anger [nostril] burn against me, and let me speak just this once; let me test, I pray, only this once with the fleece: let there be, I pray, dryness on the fleece alone, and upon all the ground [earth] let there be dew.”
 - **Literary (OLV):** Then Gideon said to God, “Do not let your anger blaze against me—permit me to speak one final time. Allow me just this one more test with the fleece: let the fleece alone be dry, and let dew cover all the ground.”
-- **Dynamic (ODV):** Then Gideon said to God, “Please do not be angry with me if I speak just one more time. Allow me to run one final test with the fleece: this time let the fleece alone stay dry while all the ground around it is covered with dew.”
+- **Dynamic (ODV):** Then Gideon said to God, “Please do not be angry with me if I speak one last time. Let me test the fleece once more. Let only the fleece stay dry, and cover all the ground with dew.”
 - *Exegetical Note:* Gideon’s humble apology אַל־יִחַר אַפְּךָ בִּי (‘Let not your anger burn against me,’ H639—properly tagged HNcmsc/Sp2ms here, unlike the HTa mis-tags of 2:14, 20; 3:8) closely echoes Abraham’s intercession for Sodom (Gen 18:30, 32). Because sheared wool naturally retains moisture longer than bare earth, reversing the sign demands an unmistakably miraculous reversal of nature—exposing both Gideon’s lingering anxiety (contrast Deut 6:16 on testing God, נָסָה H5254) and God’s extraordinary forbearance. Notice preposition אֶל־הַגִּזָּה (‘on/upon the fleece,’ interchangeable with עַל in vv. 39–40). Contains H430 #8 of 9 (‘God’) in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεὼν πρὸς τὸν θεόν Μὴ δὴ ὀργισθήτω ὁ θυμός σου ἐν ἐμοί, καὶ λαλήσω ἔτι ἅπαξ· πειράσω δὲ καί γε ἔτι ἅπαξ ἐν τῷ πόκῳ, καὶ γενέσθω ἡ ξηρασία ἐπὶ τὸν πόκον μόνον, καὶ ἐπὶ πᾶσαν τὴν γῆν γενηθήτω δρόσος.`
 
@@ -1728,7 +1728,7 @@
 
 - **Analytical (OAV):** And God did so in that night: and there was dryness on the fleece alone, and upon all the ground [earth] there was dew.
 - **Literary (OLV):** And that night God carried it out: dryness remained on the fleece alone, while dew lay across all the ground.
-- **Dynamic (ODV):** And God did just that during the night: the fleece alone remained completely dry, while all the ground was covered with dew.
+- **Dynamic (ODV):** That night God did so. The fleece alone stayed dry, while dew covered all the ground.
 - *Exegetical Note:* Concludes ch. 6 with serene divine condescension: God grants the inverted sign without rebuke (וַיַּעַשׂ אֱלֹהִים כֵּן, overriding automated gloss ‘forasmuch as’ on כֵּן H3651 and עַל H5921), leaving Gideon without excuse as Yahweh now turns to test and pare down Israel’s army in ch. 7. Contains H430 #9 of 9 (‘God’) in ch. 6.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν οὕτως ὁ θεὸς ἐν τῇ νυκτὶ ἐκείνῃ· καὶ ἐγένετο ξηρασία ἐπὶ τὸν πόκον μόνον, καὶ ἐπὶ πᾶσαν τὴν γῆν ἐγενήθη δρόσος.`
 
@@ -1741,7 +1741,7 @@
 
 - **Analytical (OAV):** Then Jerubbaal—that [is], Gideon—and all the people who [were] with him rose-early and encamped beside [the] Spring of Harod; and [the] camp of Midian was to the north of him, from [the] Hill of Moreh, in the valley.
 - **Literary (OLV):** Then Jerubbaal—that is, Gideon—and all the people with him got up early and pitched camp beside the Spring of Harod. Midian’s camp stretched north of them in the valley, by the Hill of Moreh.
-- **Dynamic (ODV):** Early the next morning, Jerubbaal (that is, Gideon) and all his troops pitched camp beside the Spring of Harod. The Midianite camp lay to the north of them in the valley near the Hill of Moreh.
+- **Dynamic (ODV):** Early next morning, Jerubbaal (that is, Gideon) and his troops camped beside the Spring of Harod. Midian’s camp lay north of them in the valley near the Hill of Moreh.
 - *Exegetical Note:* Links directly back to the Baal-altar episode by opening with Gideon’s honorific name יְרֻבַּעַל הוּא גִדְעוֹן (‘Jerubbaal, that is, Gideon,’ cf. 6:32). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 7: 25 strictly prose verses (0 line breaks), 504 WLC tokens, strictly 9× H3068 (יְהוָה: vv. 2, 4, 5, 7, 9, 15, 18, 20, 22), 0× H3069/H136, 1× H430 (אֱלֹהִים: ‘God’ at v. 14), 2 Ketiv/Qere pairs (vv. 13, 21), 7 WLC paragraph starts (vv. 1, 4, 6, 7, 9, 15, 19), 4 OSHB Sp2fs mis-tags for pausal 2ms (v. 2; v. 4 [3×]), and 25/25 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 7. Topographic wordplay: עֵין חֲרֹד (‘Spring of Harod,’ H5878, at the foot of Mount Gilboa; Swete LXX [B] πηγὴν Ἀράδ) means ‘Spring of Trembling,’ directly anticipating v. 3 (חָרֵד ‘trembling’) and 8:12 (הֶחֱרִיד ‘threw into panic’)! Uses locked מַחֲנֶה (H4264, ‘camp’) and overrides automated gloss ‘kinsman’ on עַם (H5971) and ‘forasmuch as’ on עַל (H5921).
 - *Septuagint (Swete LXX):* `Καὶ ὤρθρισεν Ἰαρβάλ, αὐτός ἐστιν Γεδεών, καὶ πᾶς ὁ λαὸς μετ᾽ αὐτοῦ, καὶ παρενέβαλον ἐπὶ πηγὴν Ἀράδ· καὶ παρεμβολὴ Μαδιὰμ ἦν αὐτῷ ἀπὸ βορρᾶ ἀπὸ Γαβααθαμωρὰ ἐν κοιλάδι.`
 
@@ -1750,7 +1750,7 @@
 
 - **Analytical (OAV):** And YHWH said to Gideon, “[Too] many [are] the people who [are] with you [sg.] for my giving Midian into their hand, lest Israel boast [vaunt-itself] against me, saying, ‘My own hand has saved me.’
 - **Literary (OLV):** Yahweh said to Gideon, “You have too many people with you for me to hand Midian over to them, or else Israel would vaunt itself against me and say, ‘My own hand saved me.’
-- **Dynamic (ODV):** Yahweh said to Gideon, “You have too many troops with you for me to hand Midian over to them. Otherwise Israel would boast against me and claim, ‘My own strength rescued me!’
+- **Dynamic (ODV):** Yahweh told Gideon, “You have too many troops for me to hand Midian over to them. Israel would boast against me and say, ‘My own strength saved me.’
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (2 of 5 pausal 2ms Sp2fs mis-tags in JDG 6–8; 3 of 14 in Judges): Token #8 אִתָּךְ (‘with you,’ H854) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Yahweh is unmistakably speaking to GIDEON (male)—it is a standard Masoretic PAUSAL 2ms suffix (at zaqeph qaton)! Rendered strictly masculine singular across all three tiers. Theologically programmatic verse for the entire Gideon cycle: Israel’s 32,000 fighters (cf. v. 3) are too many (רַב, H7227, overriding automated gloss ‘chief’), lest Israel vaunt itself (Hithpael יִתְפָּאֵר, פָּאַר H6286, overriding automated gloss ‘go over the boughs’!) with self-sufficient pride (cf. Deut 8:17)—ironically foreshadowing Israel’s credit-giving to Gideon in 8:22! Contains H3068 #1 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς Γεδεών Πολὺς ὁ λαὸς ὁ μετὰ σοῦ ὥστε μὴ παραδοῦναί με τὴν Μαδιὰμ ἐν χειρὶ αὐτῶν, μή ποτε καυχήσηται Ἰσραὴλ ἐπ᾽ ἐμὲ λέγων Ἡ χείρ μου ἔσωσέν με.`
 
@@ -1759,7 +1759,7 @@
 
 - **Analytical (OAV):** So now, proclaim, I pray, in [the] ears of the people, saying, ‘Whoever [is] fearful and trembling, let him turn-back and depart from Mount Gilead.’” And twenty-two thousand of the people turned-back, and ten thousand remained.
 - **Literary (OLV):** So now announce aloud to the people: ‘Anyone who is fearful and trembling may turn back and depart from Mount Gilead.’” At that, twenty-two thousand of the people turned back, and ten thousand remained.
-- **Dynamic (ODV):** So now announce to the troops, ‘Anyone who is afraid and trembling may turn back and leave Mount Gilead.’” Twenty-two thousand of the men turned back, leaving ten thousand.
+- **Dynamic (ODV):** Now announce to the army, ‘Anyone who is afraid and trembling may turn back and leave Mount Gilead.’” Twenty-two thousand turned back, leaving ten thousand.
 - *Exegetical Note:* Applies the Mosaic holy-war exemption law of Deut 20:8 directly in the field: מִי־יָרֵא וְחָרֵד (‘Whoever is fearful and trembling,’ locked יָרֵא H3373 + חָרֵד H2730, punning on ‘Spring of Harod’ in v. 1!). Rare verb וְיִצְפֹּר (צָפַר H6852, biblical hapax, ‘depart / hurry away / slip off’; Swete LXX [B] ἐκχωρείτω) pairs with יָשֹׁב (‘let him turn back’). GEOGRAPHIC CRUX: MT reads מֵהַר הַגִּלְעָד (‘from Mount Gilead’; Swete LXX [B] agrees, ἀπὸ ὄρους Γαλαάδ), even though Gilead normally lies east of the Jordan while the Spring of Harod stands beneath Mount Gilboa west of the Jordan. Primary tiers faithfully preserve MT ‘Mount Gilead’ (scholars suggest either a western Manassite ridge sharing the ancestral name ‘Gilead,’ an archaic scribal slip for ‘Gilboa,’ or a reference to Transjordanian volunteers returning home).
 - *Septuagint (Swete LXX):* `καὶ νῦν λάλησον δὴ ἐν ὠσὶν τοῦ λαοῦ λέγων Τίς ὁ φοβούμενος καὶ δειλός; ἐπιστρεφέτω καὶ ἐκχωρείτω ἀπὸ ὄρους Γαλαάδ. καὶ ἐπέστρεψεν ἀπὸ τοῦ λαοῦ εἴκοσι καὶ δύο χιλιάδες, καὶ δέκα χιλιάδες ὑπελείφθησαν.`
 
@@ -1768,7 +1768,7 @@
 
 - **Analytical (OAV):** And YHWH said to Gideon, “Still the people [are] too many; bring them down to the water, and I will refine [test] them for you [sg.] there. And it shall be [that] the one of whom I say to you [sg.], ‘This one shall go with you [sg.],’ he shall go with you [sg.]; and everyone of whom I say to you [sg.], ‘This one shall not go with you [sg.],’ he shall not go.”
 - **Literary (OLV):** Still Yahweh told Gideon, “The people are still too numerous. Lead them down to the water, and there I will refine them for you. Whenever I tell you of someone, ‘This man goes with you,’ he will go with you; whenever I tell you, ‘This man does not go with you,’ he will not go.”
-- **Dynamic (ODV):** Yet Yahweh told Gideon, “There are still too many troops. Take them down to the water, and I will sift them for you there. Anyone I point out and say, ‘This man will go with you,’ will go with you; anyone I say, ‘This man will not go with you,’ will not go.”
+- **Dynamic (ODV):** Yahweh said to Gideon, “There are still too many. Take them down to the water, and I will sift them for you. Whoever I say goes with you will go. Whoever I say does not will stay.”
 - *Exegetical Note:* Second WLC paragraph start of ch. 7 AND CRITICAL TRIPLE OSHB MORPHOLOGICAL OVERRIDE (3, 4, and 5 of 5 pausal 2ms Sp2fs mis-tags in JDG 6–8; 4–6 of 14 in Judges): Tokens #21 אִתָּךְ, #24 אִתָּךְ (‘with you,’ H854), and #32 עִמָּךְ (‘with you,’ H5973) are ALL mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Yahweh is unmistakably speaking to GIDEON (male)—all three are standard Masoretic PAUSAL 2ms suffixes, confirmed right beside them by three non-pausal 2ms tokens לְךָ (#13) and אֵלֶיךָ (#18, #28)! Rendered strictly masculine singular across all three tiers. Metaphorical verb וְאֶצְרְפֶנּוּ (צָרַף H6884, ‘I will smelt / refine / sift him [collective singular for the army]’; Swete LXX [B] ἐκκαθαρῶ ‘I will purify’) borrows the silversmith’s crucible image to describe Yahweh’s pruning. Overrides automated gloss ‘chief’ on רָב (H7227). Contains H3068 #2 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς Γεδεών Ἔτι ὁ λαὸς πολύς· κατένεγκον αὐτοὺς πρὸς τὸ ὕδωρ, καὶ ἐκκαθαρῶ σοι αὐτὸν ἐκεῖ· καὶ ἔσται ὃν ἐὰν εἴπω πρὸς σέ Οὗτος πορεύσεται σὺν σοί, αὐτὸς πορεύσεται σὺν σοί· καὶ πᾶς ὃν ἐὰν εἴπω πρὸς σέ Οὗτος οὐ πορεύσεται μετὰ σοῦ, αὐτὸς οὐ πορεύσεται μετὰ σοῦ.`
 
@@ -1777,7 +1777,7 @@
 
 - **Analytical (OAV):** So he brought the people down to the water; and YHWH said to Gideon, “Everyone who laps with his tongue from the water as the dog laps, you [sg.] shall set him apart by-himself, and also everyone who kneels upon his knees to drink.”
 - **Literary (OLV):** So Gideon led the people down to the water, and Yahweh instructed him, “Set aside by himself every man who laps water with his tongue the way a dog laps, and likewise every man who kneels on his knees to drink.”
-- **Dynamic (ODV):** So Gideon led the troops down to the water, and Yahweh told him, “Separate into one group everyone who laps up the water with his tongue like a dog, and into another group everyone who drops to his knees to drink.”
+- **Dynamic (ODV):** Gideon led the troops to the water. Yahweh instructed him, “Separate everyone who laps water with his tongue like a dog from everyone who kneels down to drink.”
 - *Exegetical Note:* Note MT’s crisp elliptical conclusion: וְכֹל אֲשֶׁר־יִכְרַע עַל־בִּרְכָּיו לִשְׁתּוֹת (‘and everyone who kneels upon his knees to drink’) leaves the parallel predicate (‘set him apart by himself’) understood (cf. Swete LXX [B] which follows MT’s exact ellipsis). Qal יָלֹק (לָקַק H3952, ‘lap/lick up’; Swete LXX [B] λάψῃ) sets up the startling selection of the smaller group in vv. 6–7. Overrides automated gloss ‘forasmuch as’ on עַל (H5921). Contains H3068 #3 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ κατήνεγκεν τὸν λαὸν πρὸς τὸ ὕδωρ· καὶ εἶπεν Κύριος πρὸς Γεδεών Πᾶς ὃς ἂν λάψῃ τῇ γλώσσῃ αὐτοῦ ἀπὸ τοῦ ὕδατος ὡς ἐὰν λάψῃ ὁ κύων, στήσεις αὐτὸν κατὰ μόνας, καὶ πᾶς ὃς ἐὰν κλίνῃ ἐπὶ τὰ γόνατα αὐτοῦ πιεῖν.`
 
@@ -1786,7 +1786,7 @@
 
 - **Analytical (OAV):** And [the] number of those-lapping with their hand to their mouth was three hundred men, while all [the] rest of the people knelt upon their knees to drink water.
 - **Literary (OLV):** Three hundred men was the count of those who lapped water from hand to mouth, while the remainder of the people got down on their knees to drink.
-- **Dynamic (ODV):** The number of men who lapped from cupped hands brought to their mouths was three hundred; all the rest of the troops got down on their knees to drink.
+- **Dynamic (ODV):** Three hundred men lapped from cupped hands brought to their mouths. All the rest knelt down to drink.
 - *Exegetical Note:* Third WLC paragraph start of ch. 7. Classic exegetical detail: Piel participle הַמֲלַקְקִים בְּיָדָם אֶל־פִּיהֶם (‘those lapping with their hand to their mouth,’ H3952; Swete LXX [B] τῶν λαψάντων ἐν χειρὶ αὐτῶν πρὸς τὸ στόμα αὐτῶν) clarifies that the 300 scooped water up to their mouths with one hand—traditional interpreters note either tactical alertness (staying upright with weapon in hand, vs putting faces down into the stream) or, more fundamentally in light of v. 2, an arbitrary divine sorting test whose sole purpose is shrinking Israel to an impossibly small band of 300 so Yahweh alone receives the glory.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὁ ἀριθμὸς τῶν λαψάντων ἐν χειρὶ αὐτῶν πρὸς τὸ στόμα αὐτῶν τριακόσιοι ἄνδρες, καὶ πᾶν τὸ κατάλοιπον τοῦ λαοῦ ἔκλιναν ἐπὶ τὰ γόνατα αὐτῶν πιεῖν ὕδωρ.`
 
@@ -1795,7 +1795,7 @@
 
 - **Analytical (OAV):** And YHWH said to Gideon, “By the three hundred men who-lapped I will save you [pl.] and give Midian into your [sg.] hand; so let all the [other] people go, each-man to his place.”
 - **Literary (OLV):** Yahweh declared to Gideon, “By means of these three hundred who lapped I will deliver you and place Midian in your hand. Send all the rest of the people away, each man to his own place.”
-- **Dynamic (ODV):** Then Yahweh said to Gideon, “With these three hundred men who lapped I will rescue you and hand Midian over to you. Send all the other troops back to their own homes.”
+- **Dynamic (ODV):** Yahweh told Gideon, “With these three hundred who lapped I will rescue you and hand Midian over to you. Send everyone else home.”
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 7. Note the careful number shift in Hebrew pronouns: ‘I will save you [pl., אֶתְכֶם — all Israel] and give Midian into your [sg., בְּיָדֶךָ — Gideon’s] hand.’ From 32,000 down to 300 (less than 1% of the original muster!), Yahweh guarantees victory against a coalition of 135,000 (cf. 8:10). Idiomatic אִישׁ לִמְקֹמוֹ (‘each man to his place/home,’ H4725) dismisses the 9,700. Contains H3068 #4 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς Γεδεών Ἐν τοῖς τριακοσίοις ἀνδράσιν τοῖς λάψασιν σώσω ὑμᾶς καὶ δώσω τὴν Μαδιὰμ ἐν χειρί σου, καὶ πᾶς ὁ λαὸς πορεύσονται ἀνὴρ εἰς τὸν τόπον αὐτοῦ.`
 
@@ -1804,7 +1804,7 @@
 
 - **Analytical (OAV):** So they took [the] provisions of the people in their hand, and their ram’s-horns [shofars]; and every man of Israel he sent-away, each-man to his tents, while he held-onto the three hundred men. Now [the] camp of Midian was below him in the valley.
 - **Literary (OLV):** So the three hundred took the people’s provisions and their ram’s horns in hand. Gideon dismissed all the other men of Israel, each to his tent, while holding fast to the three hundred. Below him in the valley lay Midian’s camp.
-- **Dynamic (ODV):** So the three hundred took the provisions and the ram’s horns from the rest of the troops, and Gideon sent all the other Israelite men home to their tents, keeping only the three hundred with him. Meanwhile, the Midianite camp lay below him in the valley.
+- **Dynamic (ODV):** The three hundred took the troops’ provisions and ram’s horns. Gideon sent all the other Israelites home to their tents, keeping only the three hundred. Below him in the valley lay Midian’s camp.
 - *Exegetical Note:* Syntactic note on opening clause וַיִּקְחוּ אֶת־צֵדָה הָעָם בְּיָדָם וְאֵת שׁוֹפְרֹתֵיהֶם: MT places absolute feminine noun צֵדָה (‘provisions,’ H6720) directly before הָעָם (‘the people’—a rare construct-like apposition; Swete LXX [B] clarifies genitivally τὸν ἐπισιτισμὸν τοῦ λαοῦ ‘the provisions of the people’). Taking the departing army’s supplies and locked ram’s horns (שׁוֹפָרוֹת, H7782; Swete LXX [B] κερατίνας) explains how every one of the 300 men possessed both a clay jar (provisions vessel!) and a shofar in v. 16! Hiphil הֶחֱזִיק (חָזַק H2388 with בְּ, ‘held onto / retained’) contrasts with Piel שִׁלַּח (‘sent away’).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβον τὸν ἐπισιτισμὸν τοῦ λαοῦ ἐν χειρὶ αὐτῶν καὶ τὰς κερατίνας αὐτῶν· καὶ τὸν πάντα ἄνδρα Ἰσραὴλ ἐξαπέστειλεν ἄνδρα εἰς σκηνὴν αὐτοῦ, καὶ τοὺς τριακοσίους ἄνδρας κατίσχυσεν. καὶ ἡ παρεμβολὴ Μαδιὰμ ἦσαν αὐτοῦ ὑποκάτω ἐν τῇ κοιλάδι.`
 
@@ -1815,7 +1815,7 @@
 
 - **Analytical (OAV):** And it came-to-pass in that night that YHWH said to him, “Arise, go-down against the camp, for I have given it into your [sg.] hand.
 - **Literary (OLV):** During that night Yahweh spoke to him: “Rise up and descend against the camp, for I have already given it into your hand.
-- **Dynamic (ODV):** That night Yahweh said to Gideon, “Get up and go down against the camp, for I have already handed it over to you.
+- **Dynamic (ODV):** That night Yahweh told him, “Get up and go down against the camp, for I have handed it over to you.
 - *Exegetical Note:* Fifth WLC paragraph start of ch. 7. Prophetic perfect נְתַתִּיו (‘I have given it [into your hand],’ נָתַן H5414; Swete LXX [B] παρέδωκα) speaks of the impending victory as an accomplished certainty. Preposition בַּמַּחֲנֶה (‘against / into the camp’) carries hostile military force here (contrast directional אֶל־הַמַּחֲנֶה in v. 10 for the scouting trip). Overrides automated Athbash gloss ‘Leb Qamay’ on קוּם (H6965). Contains H3068 #5 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `Καὶ ἐγενήθη ἐν τῇ νυκτὶ ἐκείνῃ καὶ εἶπεν πρὸς αὐτὸν Κύριος Ἀνάστας κατάβηθι ἐν τῇ παρεμβολῇ, ὅτι παρέδωκα αὐτὴν ἐν τῇ χειρί σου.`
 
@@ -1824,7 +1824,7 @@
 
 - **Analytical (OAV):** Yet if you [sg.] [are] afraid to go-down, go-down—you [sg.] and Purah your [sg.] attendant [lad]—to the camp;
 - **Literary (OLV):** Yet if you hesitate out of fear to go down, take your attendant Purah with you to the camp
-- **Dynamic (ODV):** However, if you are afraid to attack right away, slip down to the camp with your servant Purah
+- **Dynamic (ODV):** If you are afraid to attack yet, go down to the camp with your servant Purah
 - *Exegetical Note:* Tender divine condescension: before Gideon even asks for another sign, Yahweh anticipates his fear (יָרֵא, locked H3372) and invites him on a nighttime reconnaissance with his personal armor-bearer/attendant Purah (פֻּרָה נַעַרְךָ, H6513 + H5288; Swete LXX [B] Φαρὰ τὸ παιδάριόν σου, cf. Jonathan and his armor-bearer in 1 Sam 14:1–15).
 - *Septuagint (Swete LXX):* `καὶ εἰ φοβῇ σὺ καταβῆναι, κατάβηθι σὺ καὶ Φαρὰ τὸ παιδάριόν σου εἰς τὴν παρεμβολήν,`
 
@@ -1833,7 +1833,7 @@
 
 - **Analytical (OAV):** and you [sg.] shall hear what they [are] speaking, and afterward your [sg.] hands will be strengthened, and you [sg.] will go-down against the camp.” So he went-down—he and Purah his attendant [lad]—to [the] edge of the armed-men who [were] in the camp.
 - **Literary (OLV):** and listen to what they are saying. Afterward your hands will take on new strength to descend against the camp.” So down he went with his attendant Purah to the outer edge of the armed pickets stationed in the camp.
-- **Dynamic (ODV):** and listen to what they are saying. After that, you will be filled with courage to attack the camp.” So Gideon and his servant Purah crept down to the edge of the armed sentries guarding the camp.
+- **Dynamic (ODV):** and listen to what they say. Afterward you will have courage to attack.” So Gideon and Purah slipped down to the edge of the camp’s armed sentries.
 - *Exegetical Note:* Hebrew idiom תֶּחֱזַקְנָה יָדֶיךָ (‘your hands will be strengthened,’ חָזַק H2388, cf. 2 Sam 2:7; Zech 8:9) conveys renewed nerve and resolve. Passive participle הַחֲמֻשִׁים (‘the armed men / battle-arrayed guards,’ חָמֻשׁ H2571, cf. Exod 13:18; Josh 1:14; 4:12) refers to the perimeter military pickets—notice Swete LXX (B) translates τῶν πεντήκοντα (‘of the fifty’), reading consonantal חמשים as ‘fifty’ (חֲמִשִּׁים) rather than ‘armed men’!
 - *Septuagint (Swete LXX):* `καὶ ἀκούσῃ τί λαλήσουσιν· καὶ μετὰ τοῦτο ἰσχύσουσιν αἱ χεῖρές σου καὶ καταβήσῃ ἐν τῇ παρεμβολῇ. καὶ κατέβη αὐτὸς καὶ Φαρὰ τὸ παιδάριον αὐτοῦ πρὸς ἀρχὴν τῶν πεντήκοντα οἳ ἦσαν ἐν τῇ παρεμβολῇ.`
 
@@ -1842,7 +1842,7 @@
 
 - **Analytical (OAV):** Now Midian and Amalek and all [the] sons of [the] East [were] lying [spread-out] in the valley like the locusts for multitude, and to their camels there [was] no number—like the sand which [is] upon [the] lip [shore] of the sea for multitude.
 - **Literary (OLV):** Meanwhile Midian, Amalek, and all the sons of the East lay sprawled across the valley thick as locusts, and their camels could not be counted—like the sand lining the seashore.
-- **Dynamic (ODV):** The Midianites, the Amalekites, and all the eastern desert peoples were spread out across the valley as thick as locusts, and their camels were as countless as the grains of sand along the seashore.
+- **Dynamic (ODV):** Midian, Amalek, and the eastern peoples covered the valley like locusts. Their camels were as countless as sand along the seashore.
 - *Exegetical Note:* Cinematic wide-angle contrast right as two lone scouts peer over the ridge: Qal participle נֹפְלִים (נָפַל H5307, lit. ‘falling/settled/sprawled,’ cf. Gen 25:18) paints the vast eastern host blanketing the Jezreel floor, reprising the locust imagery of 6:5 and adding the patriarchal vastness simile ‘like the sand on the seashore’ (כַּחוֹל שֶׁעַל־שְׂפַת הַיָּם, featuring northern relative prefix שֶׁ־, cf. 6:17; 8:26, and overriding automated gloss ‘forasmuch as’ on עַל H5921).
 - *Septuagint (Swete LXX):* `καὶ Μαδιὰμ καὶ Ἀμαλὴκ καὶ πάντες υἱοὶ ἀνατολῶν βεβλημένοι ἐν τῇ κοιλάδι ὡσεὶ ἀκρὶς εἰς πλῆθος, καὶ ταῖς καμήλοις αὐτῶν οὐκ ἦν ἀριθμός, ἀλλὰ ἦσαν ὡς ἡ ἄμμος ἡ ἐπὶ χείλους τῆς θαλάσσης εἰς πλῆθος.`
 
@@ -1852,7 +1852,7 @@
 - *Ketiv/Qere:* Ketiv `צלול` / Qere `צְלִיל`
 - **Analytical (OAV):** And Gideon came, and behold, a man [was] recounting a dream to his companion; and he said, “Behold, I dreamed a dream, and behold, a round-loaf [cake] of barley bread [was] tumbling into [the] camp of Midian; and it came up-to the tent and struck it so-that it fell, and turned it upside-down [upward], and the tent fell [flat].”
 - **Literary (OLV):** Just as Gideon arrived, there was a man recounting a dream to his companion: “Listen—I had a dream! A round loaf of barley bread came tumbling down into Midian’s camp. It struck the tent and knocked it down, turning it upside down until the tent lay flat.”
-- **Dynamic (ODV):** Just as Gideon arrived, a man was telling his friend a dream. “Listen,” he said, “I had a dream: a round loaf of barley bread came rolling down into the Midianite camp! It slammed into the tent, knocked it over, and flipped it completely upside down so that the tent collapsed flat!”
+- **Dynamic (ODV):** Just as Gideon arrived, a man was telling his friend a dream. “Listen, I dreamed a loaf of barley bread rolled into Midian’s camp. It hit a tent, knocked it over, and flipped it flat!”
 - *Exegetical Note:* MASORETIC KETIV/QERE PAIR (#2 of 3 in JDG 6–8; 4 of 20 in Judges): Token #13 reads Ketiv צלול (hapax ṣĕlûl) vs Qere צְלִיל (ṣĕlîl, H6742, ‘round loaf / cake’ of barley bread; Swete LXX [B] μαγὶς ἄρτου κριθίνου). Primary tiers follow Masoretic Qere. Rich cultural symbolism: coarse barley bread (לֶחֶם שְׂעֹרִים, staple of poor settled highland farmers) rolling down the hillside to flatten the black nomadic tent (הָאֹהֶל, emblem of Midianite raiders, cf. 6:5)! Hithpael participle מִתְהַפֵּךְ (‘tumbling / rolling over and over,’ הָפַךְ H2015) and directional phrase וַיַּהַפְכֵהוּ לְמַעְלָה (‘turned it upward / upside down’) dramatize total reversal. Overrides automated OSHB homograph gloss ‘be healthy; strong’ (חָלַם I) on חָלַמְתִּי (locked חָלַם II, H2492, ‘dream’).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν Γεδεών, καὶ ἰδοὺ ἀνὴρ ἐξηγούμενος τῷ πλησίον αὐτοῦ ἐνύπνιον, καὶ εἶπεν Ἐνύπνιον ἰδοὺ ἐνυπνιασάμην, καὶ ἰδοὺ μαγὶς ἄρτου κριθίνου στρεφομένη ἐν τῇ παρεμβολῇ Μαδιάμ, καὶ ἦλθεν ἕως τῆς σκηνῆς καὶ ἐπάταξεν αὐτήν, καὶ ἔπεσεν, καὶ ἀνέστρεψεν αὐτὴν ἄνω, καὶ ἔπεσεν ἡ σκηνή.`
 
@@ -1861,7 +1861,7 @@
 
 - **Analytical (OAV):** And his companion answered and said, “This [is] nothing except [the] sword of Gideon son of Joash, a man of Israel! God has given into his hand Midian and all the camp.”
 - **Literary (OLV):** His companion answered, “That can mean nothing else than the sword of Gideon son of Joash, an Israelite! God has placed Midian and this entire camp into his hand.”
-- **Dynamic (ODV):** His friend immediately replied, “That can only be the sword of Gideon son of Joash, the Israelite! God has handed Midian and this entire camp over to him!”
+- **Dynamic (ODV):** His friend answered, “That can only be the sword of Gideon son of Joash, the Israelite! God has handed Midian and this whole camp over to him.”
 - *Exegetical Note:* Astonishing providential confirmation from an enemy soldier’s lips—anticipating the battle cry of v. 20 (‘A sword for Yahweh and for Gideon!’). Contains the sole occurrence of H430 (הָאֱלֹהִים, ‘God’) in ch. 7: the Midianite speaks naturally of ‘God’ (rather than Israel’s covenant name Yahweh), echoing Rahab’s confession of dread in Josh 2:9–11. Overrides automated OSHB homograph gloss ‘dwell’ on וַיַּעַן (עָנָה H6030, ‘answered’).
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη ὁ πλησίον αὐτοῦ καὶ εἶπεν Οὐκ ἔστιν αὕτη εἰ μὴ ῥομφαία Γεδεὼν υἱοῦ Ἰωὰς ἀνδρὸς Ἰσραήλ· παρέδωκεν ὁ θεὸς ἐν χειρὶ αὐτοῦ τὴν Μαδιὰμ καὶ πᾶσαν τὴν παρεμβολήν.`
 
@@ -1870,7 +1870,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when Gideon heard [the] recounting of the dream and its interpretation [breaking], that he bowed-down [worshiped]; and he returned to [the] camp of Israel and said, “Arise, for YHWH has given into your [pl.] hand [the] camp of Midian!”
 - **Literary (OLV):** The moment Gideon heard the dream recounted and its meaning unveiled, he bowed low in worship. Then he went back to Israel’s camp and called out, “Rise up! Yahweh has given Midian’s camp into your hand!”
-- **Dynamic (ODV):** As soon as Gideon heard the dream and its interpretation, he bowed down in worship. Then he hurried back to the Israelite camp and shouted, “Get up! Yahweh has handed the Midianite camp over to you!”
+- **Dynamic (ODV):** When Gideon heard the dream and its meaning, he bowed in worship. He hurried back to Israel’s camp and shouted, “Get up! Yahweh has handed Midian’s camp over to you!”
 - *Exegetical Note:* Sixth WLC paragraph start of ch. 7. Gideon’s doubts finally vanish into silent worship (Hishtaphel וַיִּשְׁתָּחוּ, שָׁחָה H7812, ‘bowed down / worshiped’; Swete LXX [B] adds Κυρίῳ ‘the Lord’). Two notable Hebrew lexical nuances: מִסְפַּר הַחֲלוֹם (H4557, verbal noun from Piel סִפֵּר ‘recounting/telling,’ NOT ‘number’; Swete LXX [B] τὴν ἐξήγησιν) and שִׁבְרוֹ (שֶׁבֶר H7667, lit. ‘its breaking/cracking open,’ hence ‘interpretation/solution’; Swete LXX [B] τὴν σύνκρισιν). Overrides automated Athbash gloss ‘Leb Qamay’ on קוּמוּ (H6965). Contains H3068 #6 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς ἤκουσεν Γεδεὼν τὴν ἐξήγησιν τοῦ ἐνυπνίου καὶ τὴν σύνκρισιν αὐτοῦ, καὶ προσεκύνησεν Κυρίῳ, καὶ ὑπέστρεψεν εἰς τὴν παρεμβολὴν Ἰσραὴλ καὶ εἶπεν Ἀνάστητε, ὅτι παρέδωκεν Κύριος ἐν χειρὶ ἡμῶν τὴν παρεμβολὴν Μαδιάμ.`
 
@@ -1879,7 +1879,7 @@
 
 - **Analytical (OAV):** And he divided the three hundred men [into] three companies [heads], and he put ram’s-horns [shofars] in [the] hand of all of them, and empty jars, with torches inside the jars.
 - **Literary (OLV):** Splitting the three hundred into three companies, he placed a ram’s horn and an empty jar into every man’s hands, with torches inside the jars.
-- **Dynamic (ODV):** He divided the three hundred men into three companies and equipped every man with a ram’s horn and an empty clay jar holding a torch inside.
+- **Dynamic (ODV):** He split the three hundred into three companies, giving each man a ram’s horn and an empty jar with a torch inside.
 - *Exegetical Note:* Masterpiece of psychological warfare: Qal וַיַּחַץ (חָצָה H2673, ‘divided,’ originally ‘halved,’ here dividing 300 into three flanking columns of 100, שְׁלֹשָׁה רָאשִׁים, lit. ‘three heads,’ overriding automated gloss ‘Rôsh’ on רֹאשׁ H7218; cf. 9:43; 1 Sam 11:11). Concealing burning torches (לַפִּדִים H3940) inside empty clay jars (כַּדִּים רֵקִים H3537 + H7386) alongside locked ram’s horns (שׁוֹפָרוֹת H7782) would trick the awakened Midianites into thinking 300 torch-bearing, horn-blowing officers were leading a massive encircling army!
 - *Septuagint (Swete LXX):* `καὶ διεῖλεν τοὺς τριακοσίους ἄνδρας εἰς τρεῖς ἀρχάς, καὶ ἔδωκεν κερατίνας ἐν χειρὶ πάντων καὶ ὑδρείας κενὰς καὶ λαμπάδας ἐν ταῖς ὑδρείαις,`
 
@@ -1888,7 +1888,7 @@
 
 - **Analytical (OAV):** And he said to them, “Look at me [from me] and do likewise; behold, I myself [am] coming to [the] edge of the camp, and it shall be [that] just-as I do, so you [pl.] shall do.
 - **Literary (OLV):** Then he told them, “Keep your eyes on me and mirror what I do. When I reach the edge of the camp, do exactly as I do.
-- **Dynamic (ODV):** He instructed them, “Watch me closely and follow my lead. When I reach the edge of the camp, do exactly what you see me do.
+- **Dynamic (ODV):** He told them, “Watch me and do what I do. When I reach the camp’s edge, follow my lead.
 - *Exegetical Note:* Crisp command syntax: מִמֶּנִּי תִרְאוּ וְכֵן תַּעֲשׂוּ (lit. ‘from me you shall see and thus you shall do’) closes with emphatic paragogic nun תַּעֲשׂוּן (‘you shall certainly do’). Overrides automated gloss ‘forasmuch as’ on כֵּן (H3651, 2×).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτούς Ἀπ᾽ ἐμοῦ ὄψεσθε καὶ οὕτως ποιήσετε· καὶ ἰδοὺ ἐγὼ εἰσπορεύομαι ἐν ἀρχῇ τῆς παρεμβολῆς, καὶ ἔσται καθὼς ἂν ποιήσω οὕτως ποιήσετε·`
 
@@ -1897,7 +1897,7 @@
 
 - **Analytical (OAV):** When I blow the ram’s-horn [shofar], I and all who [are] with me, then you [pl.] also shall blow the ram’s-horns [shofars] all-around the entire camp and say, ‘For YHWH and for Gideon!’”
 - **Literary (OLV):** When I and all those with me sound the ram’s horn, sound your own ram’s horns all around the camp and cry out, ‘For Yahweh and for Gideon!’”
-- **Dynamic (ODV):** When I and everyone with me blow our ram’s horns, all of you surrounding the camp blow your ram’s horns too and shout, ‘For Yahweh and for Gideon!’”
+- **Dynamic (ODV):** When I and my company blow our horns, all of you blow yours around the camp and shout, ‘For Yahweh and for Gideon!’”
 - *Exegetical Note:* Notice the subtle progression in the battle cry: in v. 18 Gideon commands simply לַיהוָה וּלְגִדְעוֹן (‘For Yahweh and for Gideon!’—matching Swete LXX [B] Τῷ κυρίῳ καὶ τῷ Γεδεών), whereas in v. 20 the troops spontaneously prefix חֶרֶב (‘A sword for Yahweh and for Gideon!’), echoing the Midianite’s dream in v. 14—and ominously pairing Gideon’s own name right beside Yahweh’s! Uses locked שׁוֹפָר (H7782, 2×) and מַחֲנֶה (H4264). Contains H3068 #7 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ σαλπιῶ ἐν τῇ κερατίνῃ ἐγώ, καὶ πάντες μετ᾽ ἐμοῦ σαλπιεῖτε ἐν ταῖς κερατίναις κύκλῳ ὅλης τῆς παρεμβολῆς, καὶ ἐρεῖτε Τῷ κυρίῳ καὶ τῷ Γεδεών.`
 
@@ -1908,7 +1908,7 @@
 
 - **Analytical (OAV):** So Gideon and [the] hundred men who [were] with him came to [the] edge of the camp [at the] beginning of the middle watch—they had only just posted the guards [watchmen]—and they blew the ram’s-horns [shofars] and shattered the jars which [were] in their hand.
 - **Literary (OLV):** So Gideon and the hundred men with him reached the camp’s outskirts as the middle watch began, right after the sentries had been stationed. They sounded the ram’s horns and shattered the jars in their hands.
-- **Dynamic (ODV):** Gideon and the hundred men with him arrived at the edge of the camp at the start of the middle watch, just after the sentries had changed shifts. They blew their ram’s horns and smashed the clay jars they were carrying.
+- **Dynamic (ODV):** Gideon and his hundred men reached the camp’s edge as the middle watch began, just after the sentries changed shifts. They blew their horns and smashed their jars.
 - *Exegetical Note:* Seventh and final WLC paragraph start of ch. 7. Ancient Israel divided the night into three four-hour watches, so רֹאשׁ הָאַשְׁמֹרֶת הַתִּיכוֹנָה (‘the head/beginning of the middle watch,’ H7218 + H821 + H8484; Swete LXX [B] ἐν ἀρχῇ τῆς φυλακῆς μέσης) was roughly 10:00 p.m., timed precisely for maximum disorientation right after the guard change: אַךְ הָקֵם הֵקִימוּ אֶת־הַשֹּׁמְרִים (restrictive אַךְ + Hiphil infinitive absolute + perfect of קוּם H6965, ‘they had only just stationed the watchmen,’ locked שָׁמַר H8104; overriding automated Athbash gloss ‘Leb Qamay’ on קוּם and ‘Rôsh’ on רֹאשׁ!). Infinitive absolute וְנָפוֹץ (נָפַץ H5310, ‘and shattering’) vividly continues finite wayyiqtol וַיִּתְקְעוּ (‘and they blew’).
 - *Septuagint (Swete LXX):* `Καὶ εἰσῆλθεν Γεδεὼν καὶ οἱ ἑκατὸν ἄνδρες οἱ μετ᾽ αὐτοῦ ἐν ἀρχῇ τῆς παρεμβολῆς ἐν ἀρχῇ τῆς φυλακῆς μέσης· καὶ ἐγείροντες ἤγειραν τοὺς φυλάσσοντας, καὶ ἐσάλπισαν ἐν ταῖς κερατίναις, καὶ ἐξετίναξαν τὰς ὑδρείας τὰς ἐν ταῖς χερσὶν αὐτῶν.`
 
@@ -1917,7 +1917,7 @@
 
 - **Analytical (OAV):** And the three companies [heads] blew the ram’s-horns [shofars] and broke the jars; and they grasped the torches in their left hand and the ram’s-horns [shofars] in their right hand to blow, and they cried-out, “A sword for YHWH and for Gideon!”
 - **Literary (OLV):** Then all three companies sounded their ram’s horns and broke their jars. With torch gripped in the left hand and ram’s horn in the right to blow, they thundered out, “A sword for Yahweh and for Gideon!”
-- **Dynamic (ODV):** All three companies blew their ram’s horns and smashed their jars. Grasping the blazing torches in their left hands and the ram’s horns in their right hands to blow, they shouted, “A sword for Yahweh and for Gideon!”
+- **Dynamic (ODV):** All three companies blew their horns and smashed their jars. Holding torches in their left hands and horns in their right, they shouted, “A sword for Yahweh and for Gideon!”
 - *Exegetical Note:* Magnificent martial irony: every Israelite has BOTH hands completely full—a blazing torch in his left hand (בְיַד־שְׂמאוֹלָם) and a ram’s horn in his right hand (וּבְיַד־יְמִינָם)—not a single man is even holding a sword, yet they thunder חֶרֶב לַיהוָה וּלְגִדְעוֹן (‘A sword for Yahweh and for Gideon!’; Swete LXX [B] Ῥομφαία τῷ κυρίῳ καὶ τῷ Γεδεών), leaving the sword work entirely to Yahweh in v. 22! Overrides automated gloss ‘Rôsh’ on הָרָאשִׁים (H7218). Contains H3068 #8 of 9 in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ ἐσάλπισαν αἱ τρεῖς ἀρχαὶ ἐν ταῖς κερατίναις, καὶ συνέτριψαν τὰς ὑδρείας, καὶ ἐκράτησαν ἐν χερσὶν ἀριστεραῖς αὐτῶν τὰς λαμπάδας καὶ ἐν χερσὶν δεξιαῖς αὐτῶν τὰς κερατίνας τοῦ σαλπίζειν, καὶ ἀνέκραξαν Ῥομφαία τῷ κυρίῳ καὶ τῷ Γεδεών.`
 
@@ -1927,7 +1927,7 @@
 - *Ketiv/Qere:* Ketiv `ויניסו` / Qere `וַיָּנוּסוּ`
 - **Analytical (OAV):** And each-man stood in his place around the camp; and all the camp ran and cried-out and fled.
 - **Literary (OLV):** Each man held his post around the camp’s edge, while the entire camp ran, screamed in alarm, and fled.
-- **Dynamic (ODV):** Each Israelite stood his ground around the perimeter of the camp, while the entire Midianite army ran wild, shouting in panic as they fled.
+- **Dynamic (ODV):** Every man held his post around the camp. Inside, the whole army ran wild, screaming as they fled.
 - *Exegetical Note:* MASORETIC KETIV/QERE PAIR (#3 of 3 in JDG 6–8; 5 of 20 in Judges): Token #10 reads Ketiv ויניסו (Hiphil wayyānîsû, ‘they drove off / caused [their belongings/animals] to flee,’ or orthographic yod/waw interchange) vs Qere וַיָּנוּסוּ (Qal wayyānûsû, ‘and they fled,’ נוּס H5127; supported by Swete LXX [B] καὶ ἔφυγαν). Primary tiers follow Masoretic Qere. Stark stillness vs pandemonium: Gideon’s 300 simply hold their ring on the ridge (אִישׁ תַּחְתָּיו, ‘each man in his place’) while the vast camp erupts in chaos (וַיָּרָץ ... וַיָּרִיעוּ ... וַיָּנוּסוּ).
 - *Septuagint (Swete LXX):* `καὶ ἔστησαν ἀνὴρ ἐφ᾽ ἑαυτῷ κύκλῳ τῆς παρεμβολῆς, καὶ ἔδραμεν πᾶσα ἡ παρεμβολή, καὶ ἐσήμαναν καὶ ἔφυγαν.`
 
@@ -1936,7 +1936,7 @@
 
 - **Analytical (OAV):** When they blew the three hundred ram’s-horns [shofars], YHWH set each-man’s sword against his companion and throughout all the camp; and the camp fled as-far-as Beth-shittah toward Zererah, as-far-as [the] border [lip] of Abel-meholah beside Tabbath.
 - **Literary (OLV):** As the three hundred ram’s horns rang out, Yahweh turned each man’s sword against his neighbor across the whole camp. The camp broke and fled all the way to Beth-shittah toward Zererah, down to the border of Abel-meholah near Tabbath.
-- **Dynamic (ODV):** As the three hundred ram’s horns sounded, Yahweh threw the entire camp into such confusion that the men turned their swords on one another. The Midianite army fled toward Zererah as far as Beth-shittah, and all the way to the edge of Abel-meholah near Tabbath.
+- **Dynamic (ODV):** As the three hundred horns sounded, Yahweh made the soldiers turn their swords on each other. They fled toward Zererah to Beth-shittah and down to Abel-meholah near Tabbath.
 - *Exegetical Note:* Classic holy-war motif of divinely induced mutual panic (וַיָּשֶׂם יְהוָה אֵת חֶרֶב אִישׁ בְּרֵעֵהוּ, cf. 1 Sam 14:20; 2 Chr 20:23): Yahweh himself wields the ‘sword’ announced in v. 20 by turning the multilingual eastern coalition against one another in the dark! Traces their headlong southeastern flight down the Harod Valley toward the Jordan Rift: Beth-shittah (בֵּית הַשִּׁטָּה, ‘House of the Acacia,’ H1029), Zererah (צְרֵרָתָה with directional -āh, H6888, often linked with Zarethan), Abel-meholah (אָבֵל מְחוֹלָה, H65, Elisha’s future hometown in the Jordan valley, 1 Kgs 19:16), and Tabbath (טַבָּת, H2888). Overrides automated gloss ‘forasmuch as’ on עַל (H5921). Contains H3068 #9 of 9 (final H3068) in ch. 7.
 - *Septuagint (Swete LXX):* `καὶ ἐσάλπισαν ἐν ταῖς τριακοσίαις κερατίναις, καὶ ἔθηκεν Κύριος τὴν ῥομφαίαν ἀνδρὸς ἐν τῷ πλησίον αὐτοῦ ἐν πάσῃ τῇ παρεμβολῇ· καὶ ἔφυγεν ἡ παρεμβολὴ ἕως Βηθσεεδτὰ Γαραγάθα, ἕως χεὶλους Ἀβωμεουλὰ ἐπὶ Ταβάθ.`
 
@@ -1945,7 +1945,7 @@
 
 - **Analytical (OAV):** And [the] men of Israel were summoned from Naphtali and from Asher and from all Manasseh, and they pursued after Midian.
 - **Literary (OLV):** The men of Israel were mustered from Naphtali, Asher, and all Manasseh, and they gave chase after Midian.
-- **Dynamic (ODV):** Then the men of Israel from Naphtali, Asher, and all Manasseh were rallied to arms, and they pursued the fleeing Midianites.
+- **Dynamic (ODV):** Israelites from Naphtali, Asher, and all Manasseh rallied and chased Midian.
 - *Exegetical Note:* Now that Yahweh has unmistakably won the victory with 300 men alone (v. 2), the previously dismissed northern tribes (6:35; 7:3, 8)—Naphtali, Asher, and Manasseh (Zebulun is not named here)—are summoned (Niphal וַיִּצָּעֵק, צָעַק H6817) to join the mopping-up pursuit.
 - *Septuagint (Swete LXX):* `καὶ ἐβόησαν ἀνὴρ Ἰσραὴλ ἀπὸ Νεφθαλεὶ καὶ ἀπὸ Ἀσὴρ καὶ ἀπὸ παντὸς Μανασσή, καὶ ἐδίωξαν ὀπίσω Μαδιάμ.`
 
@@ -1954,7 +1954,7 @@
 
 - **Analytical (OAV):** And Gideon sent messengers throughout all [the] hill-country of Ephraim, saying, “Come-down to meet Midian and seize against them the waters as-far-as Beth-barah, and the Jordan.” So every man of Ephraim was summoned, and they seized the waters as-far-as Beth-barah, and the Jordan.
 - **Literary (OLV):** Gideon sent couriers through all the hill country of Ephraim with the call, “Descend against Midian and hold the waterways ahead of them all the way to Beth-barah, together with the Jordan!” So Ephraim’s men rallied in full force and secured those waters down to Beth-barah and the Jordan.
-- **Dynamic (ODV):** Gideon also sent messengers throughout the hill country of Ephraim with this call: “Come down to intercept the Midianites and capture the streams and river crossings ahead of them as far as Beth-barah, along with the Jordan itself.” So all the men of Ephraim mobilized and captured the waterways as far as Beth-barah, together with the Jordan crossings.
+- **Dynamic (ODV):** Gideon sent messengers through Ephraim’s hill country: “Come down and intercept Midian. Seize the waterways ahead of them to Beth-barah and the Jordan!” So Ephraim mobilized and captured those crossings.
 - *Exegetical Note:* Tactical masterstroke cutting off Midian’s southern escape route across the Jordan: Ephraim—located south of Jezreel—descends from the central highlands to block הַמַּיִם (‘the waters,’ i.e., the western wadi tributaries and fords) as far as Beth-barah (בֵּית בָּרָה, H1012; Swete LXX [B] Βαιθηρά) and the Jordan itself. Preposition לָהֶם functions as dativus incommodi (‘against them / cutting them off from the waters,’ whereas Swete LXX [B] reads ἑαυτοῖς ‘for yourselves’). Calling Ephraim only for the pursuit sets up their furious tribal grievance in 8:1!
 - *Septuagint (Swete LXX):* `Καὶ ἀγγέλους ἀπέστειλεν Γεδεὼν ἐν παντὶ ὄρει Ἐφράιμ λέγων Κατάβητε εἰς συνάντησιν Μαδιάμ, καὶ καταλάβετε ἑαυτοῖς τὸ ὕδωρ ἕως Βαιθηρὰ καὶ τὸν Ἱορδάνην· καὶ ἐβόησεν πᾶς ἀνὴρ Ἐφράιμ, καὶ προκατελάβοντο τὸ ὕδωρ ἕως Βαιθηρὰ καὶ τὸν Ἰορδάνην.`
 
@@ -1963,7 +1963,7 @@
 
 - **Analytical (OAV):** And they captured [the] two commanders [princes] of Midian, Oreb and Zeeb; and they killed Oreb at [the] Rock of Oreb, and Zeeb they killed at [the] Winepress of Zeeb, and they pursued toward Midian; and [the] heads of Oreb and Zeeb they brought to Gideon from beyond the Jordan.
 - **Literary (OLV):** They seized Midian’s two commanders, Oreb and Zeeb. They struck Oreb down at the Rock of Oreb, and Zeeb at the Winepress of Zeeb, while pressing after Midian; and they delivered the heads of Oreb and Zeeb to Gideon on the far side of the Jordan.
-- **Dynamic (ODV):** They captured the two Midianite commanders, Oreb and Zeeb. They executed Oreb at the Rock of Oreb and Zeeb at the Winepress of Zeeb as they kept chasing Midian, and they brought the severed heads of Oreb and Zeeb to Gideon across the Jordan.
+- **Dynamic (ODV):** They caught two Midianite commanders, Oreb and Zeeb. They killed Oreb at Oreb’s Rock and Zeeb at Zeeb’s Winepress as they pursued Midian. They brought their heads to Gideon across the Jordan.
 - *Exegetical Note:* Ephraim achieves a major prize, seizing locked שָׂרֵי מִדְיָן (‘commanders/princes of Midian,’ שַׂר H8269) bearing fierce desert totem names—Oreb (עֹרֵב, ‘Raven,’ H6159) and Zeeb (זְאֵב, ‘Wolf,’ H2062)—whose places of execution became enduring Israelite landmarks (Rock of Oreb and Winepress of Zeeb; remembered centuries later in Isa 10:26 and Ps 83:12 [11]!). Collective singular רֹאשׁ־עֹרֵב וּזְאֵב (‘the head[s] of Oreb and Zeeb,’ overriding automated gloss ‘Rôsh’ on רֹאשׁ H7218) is presented as war proof to Gideon across the Jordan (מֵעֵבֶר לַיַּרְדֵּן, bridging directly into the dispute of 8:1–3 and the Transjordanian pursuit of 8:4!).
 - *Septuagint (Swete LXX):* `καὶ συνέλαβον τοὺς ἄρχοντας Μαδιάμ, καὶ τὸν Ὠρὴβ καὶ τὸν Ζήβ, καὶ ἀπέκτειναν τὸν Ὠρὴβ ἐν Σούρ, καὶ τὸν Ζὴβ ἀπέκτειναν ἐν Ἰακεφζήφ· καὶ κατεδίωξαν Μαδιάμ, καὶ τὴν κεφαλὴν Ὠρὴβ καὶ Ζὴβ ἤνεγκαν πρὸς Γεδεὼν ἀπὸ πέραν τοῦ Ἰορδάνου.`
 
@@ -1976,7 +1976,7 @@
 
 - **Analytical (OAV):** Then [the] men of Ephraim said to him, “What [is] this thing you [sg.] have done to us, not to call us when you [sg.] went to fight against Midian?” And they contended with him forcefully [vehemently].
 - **Literary (OLV):** Then Ephraim’s men demanded of him, “What is this you have done to us, leaving us uncalled when you marched out to fight Midian?” And they contended with him heatedly.
-- **Dynamic (ODV):** Then the men of Ephraim confronted Gideon: “Why have you treated us like this? Why did you not summon us when you went out to fight Midian?” And they argued fiercely with him.
+- **Dynamic (ODV):** The men of Ephraim confronted Gideon. “Why have you treated us like this? Why didn’t you call us when you went to fight Midian?” They argued fiercely with him.
 - *Exegetical Note:* Opens the darkening second half of Gideon’s career, where external victory over Midian gives way to intertribal friction, personal vendetta, and cultic compromise. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 8: 35 strictly prose verses (0 line breaks), 527 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 7, 19, 23, 34), 0× H3069/H136, 3× H430 (אֱלֹהִים: 2× ‘God’ at vv. 3, 34; 1× ‘god’ at v. 33), 0 Ketiv/Qere pairs, 4 WLC paragraph starts (vv. 1, 10, 29, 33), 0 OSHB Sp2fs mis-tags, and 35/35 Swete LXX (B) alignment. VERIFIED QUMRAN BOUNDS (DJD I): ONLY 1QJudg (1Q6) has a tiny, fragmentary and disputed attribution to 8:1 (cannot be cited as certain); zero confirmed Qumran Judges fragments survive for 8:2–35. Overrides two glaring OSHB automated glosses right in v. 1: לְהִלָּחֵם (לָחַם II H3898, Niphal ‘to fight,’ NOT ‘use as food; eat’!) and וַיְרִיבוּן (רִיב H7378 with paragogic nun, ‘they contended/argued,’ NOT ‘displaying contention against him’). Ephraim’s touchy pride (cf. their later fatal clash with Jephthah in 12:1–6) erupts בְּחָזְקָה (‘vehemently / forcefully,’ H2394; Swete LXX [B] ἰσχυρῶς).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν πρὸς Γεδεὼν ἀνὴρ Ἐφράιμ Τί τὸ ῥῆμα τοῦτο ἐποίησας ἡμῖν τοῦ μὴ καλέσαι ἡμᾶς ὅτε ἐπορεύθης παρατάξασθαι ἐν Μαδιάμ; καὶ διελέξαντο πρὸς αὐτὸν ἰσχυρῶς.`
 
@@ -1985,7 +1985,7 @@
 
 - **Analytical (OAV):** And he said to them, “What have I done now compared-with you [pl.]? [Are] not [the] gleanings of Ephraim better than [the] grape-harvest [vintage] of Abiezer?
 - **Literary (OLV):** He replied, “What does my deed amount to beside yours? Are not Ephraim’s gleanings finer than Abiezer’s entire vintage?
-- **Dynamic (ODV):** Gideon replied to them, “What have I accomplished compared to you? Are not the leftover gleanings of Ephraim better than the entire grape harvest of Abiezer?
+- **Dynamic (ODV):** Gideon replied, “What have I done compared to you? Aren’t Ephraim’s leftover grapes better than Abiezer’s whole harvest?
 - *Exegetical Note:* Masterful diplomatic proverb (contrast Jephthah’s lethal response to Ephraim in 12:2–6): Gideon flatters Israel’s proud central tribe by comparing their late cleanup role (עֹלְלוֹת, ‘gleanings,’ H5955; Swete LXX [B] ἐπιφυλλίς) favorably against the entire vintage (בָּצִיר, H1210; Swete LXX [B] τρυγητός) of his own clan Abiezer (אֲבִיעֶזֶר, H44)—yet noticeably calls the victory Abiezer’s rather than Yahweh’s until v. 3.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτούς Τί ἐποίησα νῦν καθὼς ὑμεῖς; ἢ οὐχὶ κρεῖσσον ἐπιφυλλὶς Ἐφράιμ ἢ τρυγητὸς Ἀβιέζερ;`
 
@@ -1994,7 +1994,7 @@
 
 - **Analytical (OAV):** Into your [pl.] hand God has given [the] commanders [princes] of Midian, Oreb and Zeeb; and what have I been-able to do compared-with you [pl.]?” Then their spirit [anger] subsided from upon him when he spoke this word.
 - **Literary (OLV):** Into your own hand God placed Midian’s commanders, Oreb and Zeeb; what have I managed to match against you?” When he spoke that word, their anger toward him subsided.
-- **Dynamic (ODV):** God handed the Midianite commanders Oreb and Zeeb over to you! What could I possibly do to match what you have done?” When he spoke those words, their anger toward him cooled down.
+- **Dynamic (ODV):** God handed Midian’s commanders, Oreb and Zeeb, over to you! What could I do to match that?” His words calmed their anger.
 - *Exegetical Note:* Gideon deftly credits God (אֱלֹהִים, H430 #1 of 3 in ch. 8; note Swete LXX [B] renders Κύριος ‘the Lord’) for delivering Midian’s locked commanders (שָׂרֵי, שַׂר H8269) into Ephraim’s grasp. Concrete Hebrew idiom אָז רָפְתָה רוּחָם מֵעָלָיו (רָפָה H7503 ‘sank/relaxed’ + locked רוּחַ H7307 ‘spirit/temper/anger’; Swete LXX [B] ἀνέθη τὸ πνεῦμα αὐτῶν) vividly illustrates the wisdom principle that a gentle answer turns away wrath (Prov 15:1).
 - *Septuagint (Swete LXX):* `ἐν χειρὶ ὑμῶν παρέδωκεν Κύριος τοὺς ἄρχοντας Μαδιάμ, τὸν Ὠρὴβ καὶ τὸν Ζήβ· καὶ τί ἠδυνήθην ποιῆσαι ὡς ὑμεῖς; τότε ἀνέθη τὸ πνεῦμα αὐτῶν ἀπ᾽ αὐτοῦ ἐν τῷ λαλῆσαι αὐτὸν τὸν λόγον τοῦτον.`
 
@@ -2005,7 +2005,7 @@
 
 - **Analytical (OAV):** And Gideon came to the Jordan, crossing-over—he and the three hundred men who [were] with him—faint [weary] and pursuing.
 - **Literary (OLV):** Then Gideon reached the Jordan and crossed to the other side with his three hundred men—weary, yet still in pursuit.
-- **Dynamic (ODV):** Then Gideon and his three hundred men reached the Jordan and crossed it—exhausted, yet still pressing the pursuit.
+- **Dynamic (ODV):** Gideon and his three hundred men reached the Jordan and crossed, exhausted yet still chasing the enemy.
 - *Exegetical Note:* Renowned terse participial characterization of Gideon’s relentless three hundred: עֲיֵפִים וְרֹדְפִים (‘weary/faint and pursuing,’ H5889 + H7291; note Swete LXX [B] reads πεινῶντες καὶ διώκοντες ‘hungry and pursuing,’ anticipating their request for bread in v. 5). Directional הַיַּרְדֵּנָה (‘to the Jordan’) moves the narrative eastward into Transjordanian Gad.
 - *Septuagint (Swete LXX):* `Καὶ ἦλθεν Γεδεὼν ἐπὶ τὸν Ἰορδάνην, καὶ διέβη αὐτὸς καὶ οἱ τριακόσιοι ἄνδρες οἱ μετ᾽ αὐτοῦ πεινῶντες καὶ διώκοντες.`
 
@@ -2014,7 +2014,7 @@
 
 - **Analytical (OAV):** And he said to [the] men of Succoth, “Give, I pray, loaves of bread to the people who [are] at my feet, for they [are] faint [weary], and I myself [am] pursuing after Zebah and Zalmunna, kings of Midian.”
 - **Literary (OLV):** He said to Succoth’s townsmen, “Please give loaves of bread to the men marching behind me; they are spent, and I am chasing Zebah and Zalmunna, kings of Midian.”
-- **Dynamic (ODV):** He appealed to the men of Succoth, “Please give some loaves of bread to the troops following me. They are worn out, and I am chasing Zebah and Zalmunna, the kings of Midian.”
+- **Dynamic (ODV):** He asked the men of Succoth, “Please give loaves of bread to my men. They’re worn out, and I’m chasing Zebah and Zalmunna, Midian’s kings.”
 - *Exegetical Note:* Arriving at Succoth (סֻכּוֹת, H5523, in the eastern Jordan Valley near the mouth of the Jabbok, Josh 13:27), Gideon requests round loaves of bread (כִּכְּרוֹת לֶחֶם, H3603 + H3899) for the troops ‘at my feet’ (בְּרַגְלָי, idiomatic for ‘following closely behind me,’ cf. 4:10; 5:15). Introduces Midian’s two paramount monarchs (מַלְכֵי מִדְיָן, locked מֶלֶךְ H4428): Zebah (זֶבַח, H2078) and Zalmunna (צַלְמֻנָּע, H6759; Swete LXX [B] Ζέβεε καὶ Σελμανά).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τοῖς ἀνδράσιν Σοκχώθ Δότε δὴ ἄρτους εἰς τροφὴν τῷ λαῷ τούτῳ τῷ ἐν ποσίν μου, ὅτι ἐκλείπουσιν· καὶ ἰδοὺ ἐγώ εἰμι διώκων ὀπίσω τοῦ Ζέβεε καὶ Σελμανὰ βασιλέων Μαδιάμ.`
 
@@ -2023,7 +2023,7 @@
 
 - **Analytical (OAV):** And [the] officials [commanders] of Succoth said, “[Are the] palms [hands] of Zebah and Zalmunna already [now] in your [sg.] hand, that we should give bread to your [sg.] army [host]?”
 - **Literary (OLV):** But Succoth’s officials jeered back, “Do you already hold the hands of Zebah and Zalmunna in your grip, that we ought to hand out bread to your army?”
-- **Dynamic (ODV):** But the leaders of Succoth retorted, “Do you already have Zebah and Zalmunna in your grasp, that we should feed your army?”
+- **Dynamic (ODV):** Succoth’s leaders sneered, “Are Zebah and Zalmunna already in your hands, that we should feed your army?”
 - *Exegetical Note:* Fearful of Midianite reprisals should Gideon fail, the locked city officials (שָׂרֵי סֻכּוֹת, שַׂר H8269; governed by singular verb-initial וַיֹּאמֶר, standard Hebrew syntax) mock his small, bedraggled force (calling his 300 men לִצְבָאֲךָ, locked צָבָא H6635 ‘your host/army’). Sarcastic question הֲכַף זֶבַח וְצַלְמֻנָּע עַתָּה בְּיָדֶךָ (‘Are the palms/hands of Zebah and Zalmunna already in your hand?’—H3709 + H3027) alludes either to the ancient Near Eastern battlefield practice of severing slain enemies’ hands as proof of victory or idiomatically to holding them captive.
 - *Septuagint (Swete LXX):* `καὶ εἶπον οἱ ἄρχοντες Σοκχώθ Μὴ χεὶρ Ζέβεε καὶ Σελμανὰ νῦν ἐν χειρί σου; οὐ δώσομεν τῇ δυνάμει σου ἄρτους.`
 
@@ -2032,7 +2032,7 @@
 
 - **Analytical (OAV):** And Gideon said, “Therefore, when YHWH gives Zebah and Zalmunna into my hand, then I will thresh your [pl.] flesh with [the] thorns of the wilderness and with the briers!”
 - **Literary (OLV):** Gideon answered, “Therefore, once Yahweh delivers Zebah and Zalmunna into my hand, I will thresh your flesh with wilderness thorns and briers!”
-- **Dynamic (ODV):** Gideon replied, “Very well! When Yahweh hands Zebah and Zalmunna over to me, I will tear your flesh to shreds with desert thorns and briers!”
+- **Dynamic (ODV):** Gideon answered, “When Yahweh hands Zebah and Zalmunna over to me, I’ll tear your flesh with desert thorns and briers!”
 - *Exegetical Note:* Startling reversal from Gideon’s soft diplomacy with Ephraim (vv. 2–3): now he speaks with fierce vengeance, yet still invokes Yahweh’s name (בְּתֵת יְהוָה, ‘when Yahweh gives,’ H3068 #1 of 4 in ch. 8!). Grim agricultural irony: the man first seen beating wheat in a winepress (6:11) threatens וְדַשְׁתִּי אֶת־בְּשַׂרְכֶם (‘I will thresh your flesh,’ דּוּשׁ H1758 + locked בָּשָׂר H1320) with desert thorns (קוֹצֵי הַמִּדְבָּר, H6975 + H4057a, overriding automated OSHB homograph gloss ‘mouth’ on מִדְבָּר!) and בַּרְקֳנִים (H1303, occurring only here and v. 16: ‘briers / thorny thistles,’ or possibly flint-studded threshing boards; Swete LXX [B] transliterates ἁβαρκηνείν). Note tokens #14 and #17 אֶת are preposition H854 (‘with’), NOT object markers.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεών Διὰ τοῦτο ἐν τῷ δοῦναι Κύριον τὸν Ζέβεε καὶ Σελμανὰ ἐν χειρί μου, καὶ ἐγὼ ἀλοήσω τὰς σάρκας ὑμῶν ἐν ταῖς ἀκάνθαις τῆς ἐρήμου καὶ ἐν ταῖς ἁβαρκηνείν.`
 
@@ -2041,7 +2041,7 @@
 
 - **Analytical (OAV):** And he went-up from there to Penuel and spoke to them like this; and [the] men of Penuel answered him just-as [the] men of Succoth had answered.
 - **Literary (OLV):** Climbing on from there to Penuel, he made the same plea; and Penuel’s men gave him the very answer Succoth’s men had given.
-- **Dynamic (ODV):** From there he marched up to Penuel and made the same request, and the men of Penuel gave him the same refusal that the men of Succoth had given.
+- **Dynamic (ODV):** From there he climbed to Penuel and asked the same. Penuel’s men gave him the same refusal as Succoth.
 - *Exegetical Note:* Penuel (פְּנוּאֵל, H6439, ‘Face of God,’ where Jacob wrestled God beside the Jabbok in Gen 32:30–31) lies higher up the Jabbok gorge east of Succoth (hence וַיַּעַל ‘he went up’). Overrides automated OSHB homograph gloss ‘dwell’ on both occurrences of עָנָה (H6030, ‘answered’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη ἐκεῖθεν εἰς Φανουήλ, καὶ ἐλάλησεν πρὸς αὐτοὺς ὡσαύτως· καὶ ἀπεκρίθησαν αὐτῷ οἱ ἄνδρες Φανουὴλ ὃν τρόπον ἀπεκρίθησαν ἄνδρες Σοκχώθ.`
 
@@ -2050,7 +2050,7 @@
 
 - **Analytical (OAV):** And he spoke also to [the] men of Penuel, saying, “When I return in peace, I will tear-down this tower.”
 - **Literary (OLV):** So he spoke to Penuel’s men as well, “When I come back in peace, I will tear down this tower.”
-- **Dynamic (ODV):** So he warned the men of Penuel as well, “When I come back safely in victory, I will tear down this tower!”
+- **Dynamic (ODV):** He warned them, “When I come back in victory, I’ll tear down this tower.”
 - *Exegetical Note:* Echoes verb נָתַץ (H5422, ‘tear down,’ used in 6:28–32 for demolishing Baal’s altar), now directed against an Israelite town’s defensive citadel (הַמִּגְדָּל הַזֶּה, H4026; Swete LXX [B] τὸν πύργον τοῦτον). Uses locked שָׁלוֹם (H7965, ‘peace / safety / safe victory’). Notably, Gideon threatens only the tower here, yet will slaughter the town’s men as well in v. 17.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεὼν πρὸς ἄνδρας Φανουήλ Ἐν ἐπιστροφῇ μου μετ᾽ εἰρήνης τὸν πύργον τοῦτον κατασκάψω.`
 
@@ -2059,7 +2059,7 @@
 
 - **Analytical (OAV):** Now Zebah and Zalmunna [were] in Karkor, and their camps [armies] with them—about fifteen thousand, all those remaining from [the] entire camp of [the] sons of [the] East; for those-who-had-fallen [were] one hundred and twenty thousand men drawing [a] sword.
 - **Literary (OLV):** Now Zebah and Zalmunna were camped at Karkor with their force of some fifteen thousand—the sole remnant of the entire army of the sons of the East, for one hundred and twenty thousand men who drew the sword had fallen.
-- **Dynamic (ODV):** Meanwhile, Zebah and Zalmunna were camped at Karkor with their remaining force of about fifteen thousand men—all that was left of the entire eastern desert army, since one hundred and twenty thousand swordsmen had already fallen.
+- **Dynamic (ODV):** Zebah and Zalmunna camped at Karkor with fifteen thousand men, all that remained of the eastern army. One hundred and twenty thousand swordsmen had already fallen.
 - *Exegetical Note:* Second WLC paragraph start of ch. 8. Gives the staggering scale of Yahweh’s earlier rout (120,000 armed warriors—אִישׁ שֹׁלֵף חָרֶב, ‘men drawing a sword’—already slain out of 135,000, leaving 15,000 rallied far out in the eastern steppe at Karkor [קַרְקֹר, H7174, often linked with Qarqar in Wadi Sirhan]). Note Swete LXX (B) surprisingly translates בְנֵי־קֶדֶם (‘sons of the East’) as ἀλλοφύλων (‘foreigners/Philistines’).
 - *Septuagint (Swete LXX):* `Καὶ Ζέβεε καὶ Σελμανὰ ἐν Καρκάρ, καὶ ἡ παρεμβολὴ αὐτῶν μετ᾽ αὐτῶν ὡσεὶ δέκα πέντε χιλιάδες, πάντες οἱ καταλελιμμένοι ἀπὸ πάσης παρεμβολῆς ἀλλοφύλων· καὶ οἱ πεπτωκότες ἑκατὸν εἴκοσι χιλιάδες ἀνδρῶν σπωμένων ῥομφαίαν.`
 
@@ -2068,7 +2068,7 @@
 
 - **Analytical (OAV):** And Gideon went-up by [the] way of the tent-dwellers [those-dwelling in tents], east of Nobah and Jogbehah, and he struck the camp while the camp was secure [unsuspecting].
 - **Literary (OLV):** Gideon climbed by way of the tent-dwellers’ trail east of Nobah and Jogbehah and struck the camp while it rested unsuspecting.
-- **Dynamic (ODV):** Gideon circled up along the caravan route of the tent-dwellers east of Nobah and Jogbehah and struck the camp when it was completely off guard.
+- **Dynamic (ODV):** Gideon took the tent-dwellers’ trail east of Nobah and Jogbehah and hit the camp off guard.
 - *Exegetical Note:* Brilliant flanking maneuver: instead of approaching directly from the west, Gideon takes the remote desert caravan trail (דֶּרֶךְ הַשְּׁכוּנֵי בָאֳהָלִים, locked שָׁכַן H7931 with rare prefixed article on a construct passive participle; Swete LXX [B] ὁδὸν τῶν σκηνούντων ἐν σκηναῖς) east of Nobah (נֹבַח, H5025) and Jogbehah (יָגְבֳּהָה, H3011, modern Jubeiha northwest of Amman, cf. Num 32:35), surprising the camp while it was בֶטַח (‘secure / unsuspecting / off guard,’ H983; cf. 18:7).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη Γεδεὼν ὁδὸν τῶν σκηνούντων ἐν σκηναῖς ἀπὸ ἀνατολῶν τῆς Νάβαι καὶ Ἰεγεβάλ· καὶ ἐπάταξεν τὴν παρεμβολήν, καὶ ἡ παρεμβολὴ ἦν πεποιθυῖα.`
 
@@ -2077,7 +2077,7 @@
 
 - **Analytical (OAV):** And Zebah and Zalmunna fled, and he pursued after them and captured [the] two kings of Midian, Zebah and Zalmunna, and he threw the entire camp into panic [terror].
 - **Literary (OLV):** Zebah and Zalmunna took flight, yet Gideon chased them down, seized Midian’s two kings, Zebah and Zalmunna, and sent panic surging through the entire camp.
-- **Dynamic (ODV):** Zebah and Zalmunna fled, but Gideon chased them down, captured both Midianite kings, Zebah and Zalmunna, and threw their entire army into panic.
+- **Dynamic (ODV):** Zebah and Zalmunna fled, but Gideon chased them down, captured both kings, and threw their whole army into panic.
 - *Exegetical Note:* Hiphil הֶחֱרִיד (חָרַד H2729, ‘made tremble / threw into panic’; Swete LXX [B] ἐξέστησεν) completes the thematic reversal of the ‘trembling’ motif from the Spring of Harod (7:1, 3): now Israel’s terror is poured out upon Midian’s remaining host! Uses locked מֶלֶךְ (H4428) and מַחֲנֶה (H4264).
 - *Septuagint (Swete LXX):* `καὶ ἔφυγον Ζέβεε καὶ Σελμανά· καὶ ἐδίωξεν ὀπίσω αὐτῶν, καὶ ἐκράτησεν τοὺς δύο βασιλεῖς Μαδιάμ, τὸν Ζέβεε καὶ τὸν Σελμανά, καὶ πᾶσαν τὴν παρεμβολὴν ἐξέστησεν.`
 
@@ -2086,7 +2086,7 @@
 
 - **Analytical (OAV):** Then Gideon son of Joash returned from the battle by [the] Ascent of Heres.
 - **Literary (OLV):** Then Gideon son of Joash came back from battle by the Ascent of Heres.
-- **Dynamic (ODV):** Then Gideon son of Joash returned from the battle by way of the Ascent of Heres.
+- **Dynamic (ODV):** Then Gideon son of Joash returned from battle by the Ascent of Heres.
 - *Exegetical Note:* Geographic crux מִלְמַעֲלֵה הֶחָרֶס (‘from/by the Ascent of Heres,’ H4608 + H2775; Swete LXX [B] ἀπὸ ἐπάνωθεν τῆς παρατάξεως Ἅρες). Overrides glaring automated OSHB homograph gloss ‘an eruptive disease; itch’ (חֶרֶס II) on proper noun הֶחָרֶס (‘Heres’—note also the alternate ancient interpretation taking חֶרֶס as poetic ‘sun’ [cf. 14:18], yielding ‘before sunrise’; primary tiers preserve the Transjordanian pass toponym ‘Ascent of Heres’ in alignment with MT vocalization and Swete LXX [B]).
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν Γεδεὼν υἱὸς Ἰωὰς ἀπὸ τῆς παρατάξεως ἀπὸ ἐπάνωθεν τῆς παρατάξεως Ἅρες.`
 
@@ -2095,7 +2095,7 @@
 
 - **Analytical (OAV):** And he captured a youth [lad] from [the] men of Succoth and questioned him; and he wrote-down for him [the] officials [commanders] of Succoth and its elders—seventy-seven men.
 - **Literary (OLV):** He seized a young man of Succoth and questioned him; the youth wrote out for him Succoth’s officials and elders—seventy-seven men.
-- **Dynamic (ODV):** There he captured a young man from Succoth and interrogated him, and the youth wrote down for him the names of Succoth’s officials and elders—seventy-seven men in all.
+- **Dynamic (ODV):** He caught a young man from Succoth and questioned him. The youth wrote down seventy-seven names of Succoth’s officials and elders.
 - *Exegetical Note:* Valuable historical witness to early Iron Age alphabetic literacy outside royal courts: an ordinary captured youth (נַעַר, H5288) of a Transjordanian town writes down (וַיִּכְתֹּב, כָּתַב H3789; Swete LXX [B] adds τὰ ὀνόματα ‘the names’) the roster of Succoth’s seventy-seven locked officials (שָׂרֵי, H8269) and elders (זְקֵנֶיהָ, H2205).
 - *Septuagint (Swete LXX):* `καὶ συνέλαβεν παιδάριον ἀπὸ τῶν ἀνδρῶν Σοκχώθ, καὶ ἐπηρώτησεν αὐτόν· καὶ ἔγραψεν πρὸς αὐτὸν τὰ ὀνόματα τῶν ἀρχόντων Σοκχὼθ καὶ τῶν πρεσβυτέρων αὐτῶν, ἑβδομήκοντα καὶ ἑπτὰ ἄνδρας.`
 
@@ -2104,7 +2104,7 @@
 
 - **Analytical (OAV):** And he came to [the] men of Succoth and said, “Behold Zebah and Zalmunna, concerning whom you [pl.] taunted me, saying, ‘[Are the] palms [hands] of Zebah and Zalmunna already [now] in your [sg.] hand, that we should give bread to your [sg.] weary men?’”
 - **Literary (OLV):** Then he approached the men of Succoth and declared, “Here stand Zebah and Zalmunna—the very pair you mocked me over when you said, ‘Do you already hold the hands of Zebah and Zalmunna in your grip, that we ought to hand out bread to your weary men?’”
-- **Dynamic (ODV):** Then Gideon arrived at Succoth and confronted the men of the city: “Here are Zebah and Zalmunna—the very ones you mocked me about when you said, ‘Do you already have Zebah and Zalmunna in your grasp, that we should feed your exhausted men?’”
+- **Dynamic (ODV):** Gideon went to the men of Succoth and said, “Here are Zebah and Zalmunna. You mocked me over them, asking, ‘Are they already in your hands, that we should feed your exhausted men?’”
 - *Exegetical Note:* Gideon throws Succoth’s exact taunt from v. 6 back in their faces (Piel חֵרַפְתֶּם, חָרַף H2778, ‘taunted/reproached,’ cf. Goliath in 1 Sam 17:10), replacing their mocking ‘your army’ (לִצְבָאֲךָ, v. 6) with the poignant reality ‘your weary men’ (לַאֲנָשֶׁיךָ הַיְּעֵפִים, H3286). Note Swete LXX (B) reads τοὺς ἄρχοντας (‘the rulers’) for MT אַנְשֵׁי (‘men’).
 - *Septuagint (Swete LXX):* `καὶ παρεγένετο Γεδεὼν πρὸς τοὺς ἄρχοντας Σοκχὼθ καὶ εἶπεν Ἰδοὺ Ζέβεε καὶ Σελμανά, ἐν οἷς ὠνειδίσατέ με λέγοντες Μὴ χεὶρ Ζέβεε καὶ Σελμανὰ νῦν ἐν χειρί σου, ὅτι δώσομεν τοῖς ἀνδράσιν τοῖς ἐκλιποῦσιν ἄρτους;`
 
@@ -2113,7 +2113,7 @@
 
 - **Analytical (OAV):** And he took [the] elders of the city, and [the] thorns of the wilderness and the briers, and with them he taught [made-known-to] the men of Succoth.
 - **Literary (OLV):** Taking the city’s elders, together with wilderness thorns and briers, he taught Succoth’s men a lesson.
-- **Dynamic (ODV):** Then he seized the elders of the city and used desert thorns and briers to teach the men of Succoth a brutal lesson.
+- **Dynamic (ODV):** He seized the city’s elders and used desert thorns and briers to teach Succoth’s men a harsh lesson.
 - *Exegetical Note:* FAMOUS MT vs LXX TEXTUAL CRUX: MT reads Hiphil וַיֹּדַע (יָדַע H3045, lit. ‘and he caused [the men of Succoth] to know’—i.e., ‘taught them a harsh lesson / disciplined them’ with desert thorns and briers), whereas Swete LXX (B) reads καὶ ἠλόησεν (‘and he threshed,’ presupposing Hebrew וַיָּדָשׁ from דּוּשׁ, harmonizing with Gideon’s threat וְדַשְׁתִּי in v. 7!). Primary tiers faithfully render MT וַיֹּדַע (‘taught / taught a lesson’), whose ironic euphemism sharpens the severity of the punishment. Again overrides automated OSHB homograph gloss ‘mouth’ on הַמִּדְבָּר (H4057a, ‘wilderness’).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν τοὺς πρεσβυτέρους τῆς πόλεως ἐν ταῖς ἀκάνθαις τῆς ἐρήμου καὶ ταῖς βαρακηνείμ, καὶ ἠλόησεν ἐν αὐτοῖς τοὺς ἄνδρας τῆς πόλεως·`
 
@@ -2121,8 +2121,8 @@
 > **Hebrew (WLC):** וְאֶת־מִגְדַּל פְּנוּאֵל נָתָץ וַיַּהֲרֹג אֶת־אַנְשֵׁי הָעִיר
 
 - **Analytical (OAV):** And [the] tower of Penuel he tore-down, and he killed [the] men of the city.
-- **Literary (OLV):** Then he tore down Penuel’s tower and slew the city’s men.
-- **Dynamic (ODV):** He also demolished the tower of Penuel and executed the men of the town.
+- **Literary (OLV):** Then he tore down Penuel’s tower and killed the city’s men.
+- **Dynamic (ODV):** He also tore down Penuel’s tower and killed the town’s men.
 - *Exegetical Note:* Chilling escalation of Gideon’s retaliation: whereas v. 9 threatened only to pull down Penuel’s tower (נָתָץ, H5422), Gideon now kills the fellow Israelites of the city as well (וַיַּהֲרֹג אֶת־אַנְשֵׁי הָעִיר, הָרַג H2026)—the first Israelite-on-Israelite bloodshed in the book of Judges, ominously foreshadowing Abimelech’s atrocities in ch. 9 and the civil wars of chs. 12 and 20.
 - *Septuagint (Swete LXX):* `καὶ τὸν πύργον Φανουὴλ κατέστρεψεν, καὶ ἀπέκτεινεν τοὺς ἄνδρας τῆς πόλεως.`
 
@@ -2131,7 +2131,7 @@
 
 - **Analytical (OAV):** Then he said to Zebah and to Zalmunna, “What-kind [Where] [were] the men whom you [pl.] killed at Tabor?” And they said, “Like you [sg.], so [were] they—each-one like [the] form [appearance] of [the] sons of the king!”
 - **Literary (OLV):** Then he questioned Zebah and Zalmunna: “What manner of men were they whom you killed at Tabor?” They answered, “Like you, so were they—each one carried the likeness of a king’s son.”
-- **Dynamic (ODV):** Then Gideon asked Zebah and Zalmunna, “What did the men you killed at Tabor look like?” They answered, “They looked just like you—every single one of them had the bearing of a king’s son!”
+- **Dynamic (ODV):** Then he asked Zebah and Zalmunna, “What did the men you killed at Tabor look like?” They answered, “Just like you. Every one had the bearing of a king’s son.”
 - *Exegetical Note:* Sudden narrative revelation explaining why Gideon drove his exhausted men deep across the Jordan after Midian was already routed: personal blood vengeance for his own murdered brothers at Mount Tabor (בְּתָבוֹר, H8396)! Interrogative אֵיפֹה (H375) carries its qualitative sense ‘of what sort / what were they like?’ (though Swete LXX [B] translates mechanically Ποῦ ‘Where?’). Their proud, defiant reply—כָּמוֹךָ כְמוֹהֶם אֶחָד כְּתֹאַר בְּנֵי הַמֶּלֶךְ (‘like you, like them—each like the form of the king’s sons,’ locked מֶלֶךְ H4428)—subtly plants the royal motif that erupts in v. 22!
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς Ζέβεε καὶ Σελμανά Ποῦ οἱ ἄνδρες οὓς ἀπεκτείνατε ἐν Θαβώρ; καὶ εἶπαν Ὡς σὺ ὣς αὐτοί, εἰς ὁμοίωμα υἱοῦ βασιλέως.`
 
@@ -2140,7 +2140,7 @@
 
 - **Analytical (OAV):** And he said, “My brothers, [the] sons of my mother, [were] they! [As] YHWH lives, if-only you [pl.] had kept them alive, I would not kill you [pl.]!”
 - **Literary (OLV):** He declared, “They were my brothers, born of my own mother! As Yahweh lives, had you kept them alive, I would not take your lives.”
-- **Dynamic (ODV):** Gideon declared, “They were my own brothers, my mother’s sons! As surely as Yahweh lives, if you had spared their lives, I would not be putting you to death.”
+- **Dynamic (ODV):** Gideon said, “They were my brothers, my mother’s sons. As Yahweh lives, if you had spared them, I would not kill you now.”
 - *Exegetical Note:* Invokes the ancient blood-avenger obligation (גֹּאֵל הַדָּם, Num 35:19) for full uterine brothers (אַחַי בְּנֵי־אִמִּי, ‘my brothers, the sons of my mother’—critical in a polygamous household, cf. v. 30). Solemn oath formula חַי־יְהוָה (‘As Yahweh lives,’ locked חַי H2416, overriding automated OSHB homograph gloss ‘kinsfolk’!) introduces contrafactual conditional לוּ הַחֲיִתֶם ... לֹא הָרַגְתִּי (‘if you had kept them alive, I would not kill you’). Contains H3068 #2 of 4 in ch. 8.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεών Ἀδελφοί μου καὶ υἱοὶ τῆς μητρός μου ἦσαν· ζῇ Κύριος, εἰ ἐζωογονήκειτε αὐτούς, οὐκ ἂν ἀπέκτεινα ὑμᾶς.`
 
@@ -2149,7 +2149,7 @@
 
 - **Analytical (OAV):** So he said to Jether his firstborn, “Arise, kill them!” But the youth [lad] did not draw his sword, for he was afraid, because he [was] still a youth [lad].
 - **Literary (OLV):** So he commanded Jether, his firstborn, “Rise, strike them down!” Yet the youth did not unsheathe his sword; fear held him back, for he was still young.
-- **Dynamic (ODV):** Then he turned to Jether, his oldest son, and commanded, “Get up and kill them!” But the boy did not draw his sword; he was afraid because he was still only a youth.
+- **Dynamic (ODV):** He ordered Jether, his oldest son, “Stand up and kill them.” Yet the boy did not draw his sword. He was afraid because he was still young.
 - *Exegetical Note:* Ordering his locked firstborn son (יֶתֶר בְּכוֹרוֹ, בְּכוֹר H1060) to execute two defeated monarchs was meant both as a rite of warrior initiation and a deliberate humiliation for the captive kings. Overrides automated Athbash gloss ‘Leb Qamay’ on קוּם (H6965). Jether’s hesitation (יָרֵא, locked H3372) spares him the bloodstain—though tragically he will later be among the sons slain by Abimelech (9:5).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰέθερ τῷ πρωτοτόκῳ αὐτοῦ Ἀναστὰς ἀπόκτεινον αὐτούς· καὶ οὐκ ἔσπασεν τὸ παιδάριον τὴν ῥομφαίαν αὐτοῦ· ὅτι ἐφοβήθη, ὅτι ἔτι νεώτερος ἦν.`
 
@@ -2157,8 +2157,8 @@
 > **Hebrew (WLC):** וַיֹּאמֶר זֶבַח וְצַלְמֻנָּע קוּם אַתָּה וּפְגַע־בָּנוּ כִּי כָאִישׁ גְּבוּרָתוֹ וַיָּקָם גִּדְעוֹן וַיַּהֲרֹג אֶת־זֶבַח וְאֶת־צַלְמֻנָּע וַיִּקַּח אֶת־הַשַּׂהֲרֹנִים אֲשֶׁר בְּצַוְּארֵי גְמַלֵּיהֶם
 
 - **Analytical (OAV):** Then Zebah and Zalmunna said, “Arise you [sg.] yourself and strike [fall-upon] us, for as the man [is], [so is] his strength [might]!” So Gideon arose and killed Zebah and Zalmunna, and he took the crescent-ornaments which [were] on [the] necks of their camels.
-- **Literary (OLV):** Zebah and Zalmunna spoke up: “Rise yourself and strike us down; a man’s strength is measured by the man.” So Gideon stepped forward, slew Zebah and Zalmunna, and claimed the crescent ornaments from their camels’ necks.
-- **Dynamic (ODV):** Zebah and Zalmunna taunted him, “Get up and strike us down yourself—a man’s strength matches his stature!” So Gideon stood up, executed Zebah and Zalmunna, and stripped the crescent ornaments from the necks of their camels.
+- **Literary (OLV):** Zebah and Zalmunna spoke up: “Rise yourself and strike us down; a man’s strength is measured by the man.” So Gideon stepped forward, killed Zebah and Zalmunna, and claimed the crescent ornaments from their camels’ necks.
+- **Dynamic (ODV):** Zebah and Zalmunna taunted him, “Do it yourself! A man’s strength matches his stature.” So Gideon killed Zebah and Zalmunna and took the crescent ornaments from their camels’ necks.
 - *Exegetical Note:* The two desert kings die with grim warrior dignity, invoking the proverb כָאִישׁ גְּבוּרָתוֹ (‘as a man is, so is his might/strength,’ H1369; Swete LXX [B] ὡς ἀνδρὸς ἡ δύναμίς σου ‘as a man’s is your strength’) to demand a swift death from a proven warrior rather than a trembling boy (פָּגַע בְּ, H6293, ‘fall upon / strike down,’ cf. 1 Sam 22:17; 2 Sam 1:15). Gideon claims royal trophies: הַשַּׂהֲרֹנִים (‘the crescent ornaments,’ H7720, moon-shaped metallic amulets/pendants, elsewhere only v. 26 and Isa 3:18; Swete LXX [B] τοὺς μηνίσκους). Overrides automated Athbash gloss ‘Leb Qamay’ on קוּם (H6965, 2×).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ζέβεε καὶ Σελμανά Ἀνάστα σὺ καὶ συνάντησον ἡμῖν, ὅτι ὡς ἀνδρὸς ἡ δύναμίς σου. καὶ ἀνέστη Γεδεὼν καὶ ἀπέκτεινεν τὸν Ζέβεε καὶ τὸν Σαλμανά, καὶ ἔλαβεν τοὺς μηνίσκους τοὺς ἐν τοῖς τραχήλοις τῶν καμήλων αὐτῶν.`
 
@@ -2169,7 +2169,7 @@
 
 - **Analytical (OAV):** Then [the] men of Israel said to Gideon, “Rule over us—both you [sg.], and your [sg.] son, and your [sg.] son’s son—for you [sg.] have saved us from [the] hand of Midian.”
 - **Literary (OLV):** Then the men of Israel urged Gideon, “Rule over us—you, your son, and your son’s son after you—since it was you who delivered us from Midian’s hand.”
-- **Dynamic (ODV):** Then the Israelites said to Gideon, “Rule over us—you, your son, and your grandson after you—because you have rescued us from the power of Midian!”
+- **Dynamic (ODV):** Then the Israelites urged Gideon, “Rule over us, you, your son, and your grandson! You rescued us from Midian.”
 - *Exegetical Note:* Pivotal political and theological turning point of the book of Judges: Israel’s very first offer of hereditary dynastic rule (locked מָשַׁל H4910, ‘rule,’ rather than מֶלֶךְ ‘king’—yet explicitly spanning three generations: you, your son, and your grandson!). Painful theological irony: despite Yahweh’s drastic pruning of the army from 32,000 to 300 in 7:2 precisely to prevent human credit, Israel still tells Gideon כִּי הוֹשַׁעְתָּנוּ (‘for YOU have saved us’!). Notice Swete LXX (B) inserts vocative Κύριε (‘Lord’) and omits the third generation (‘and your son’s son’).
 - *Septuagint (Swete LXX):* `Καὶ εἶπον ἀνὴρ Ἰσραὴλ πρὸς Γεδεών Κύριε, ἄρξον ἡμῶν καὶ σὺ καὶ ὁ υἱός σου· ὅτι σὺ ἔσωσας ἡμᾶς ἐκ χειρὸς Μαδιάμ.`
 
@@ -2178,7 +2178,7 @@
 
 - **Analytical (OAV):** And Gideon said to them, “I myself will not rule over you [pl.], and my son will not rule over you [pl.]; YHWH will rule over you [pl.].”
 - **Literary (OLV):** Gideon answered them, “I myself will not rule over you, and my son will not rule over you—Yahweh will rule over you.”
-- **Dynamic (ODV):** But Gideon answered them, “I will not rule over you, and neither will my son; Yahweh will rule over you.”
+- **Dynamic (ODV):** Gideon replied, “I will not rule over you, and neither will my son. Yahweh will rule over you.”
 - *Exegetical Note:* The high-water mark of Gideon’s theological confession—triply repeating locked מָשַׁל (H4910, ‘rule’) in crisp rhythmic cadence to affirm Israel’s radical theocracy: יְהוָה יִמְשֹׁל בָּכֶם (‘Yahweh will rule over you,’ cf. Exod 15:18; 1 Sam 8:7; 12:12). Yet the remainder of the chapter (vv. 24–31) exposes the tragic gap between Gideon’s orthodox words and his royal-like deeds—collecting royal gold, crafting an ephod, amassing a harem, and naming his Shechemite son ‘Abimelech’ (‘My father is king’)! Contains H3068 #3 of 4 in ch. 8.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτοὺς Γεδεών Οὐκ ἄρξω ἐγώ, καὶ οὐκ ἄρξει ὁ υἱός μου ἐν ὑμῖν· Κύριος ἄρξει ὑμῶν.`
 
@@ -2187,7 +2187,7 @@
 
 - **Analytical (OAV):** Then Gideon said to them, “Let me ask of you [pl.] a request: that you [pl.] give to me, each-man, [the] ring of his plunder.” (For they had rings of gold, because they [were] Ishmaelites.)
 - **Literary (OLV):** Then Gideon said to them, “Allow me one request of you: let each man hand over the ring from his plunder.” (For they wore rings of gold, being Ishmaelites.)
-- **Dynamic (ODV):** Then Gideon added, “I do have one request to make of you: each of you give me an earring from your share of the plunder.” (The defeated foes wore gold earrings because they were Ishmaelites.)
+- **Dynamic (ODV):** Then he added, “I have one request. Each of you give me an earring from your plunder.” (They wore gold earrings because they were Ishmaelites.)
 - *Exegetical Note:* Immediate moral pivot: refusing a royal crown in v. 23, Gideon instantly levies royal-style tribute using cognate cohortative אֶשְׁאֲלָה מִכֶּם שְׁאֵלָה (‘let me ask a request of you,’ H7592 + H7596). Noun נֶזֶם (H5141, ‘ring,’ either earring or nose-ring; Swete LXX [B] ἐνώτιον ‘earring’) evokes ominous echoes of Aaron collecting gold rings to cast the golden calf in Exod 32:2–4! Parenthetical gloss כִּי יִשְׁמְעֵאלִים הֵם (‘because they were Ishmaelites,’ H3459) uses ‘Ishmaelites’ as a broad umbrella designation for desert nomadic tribes overlapping with Midianites (exactly as in Gen 37:25–28).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γεδεὼν πρὸς αὐτούς Αἰτήσομαι παρ᾽ ὑμῶν αἴτημα, καὶ δότε μοι ἀνὴρ ἐνώτιον ἐκ σκύλων αὐτοῦ· ὅτι ἐνώτια χρυσᾶ αὐτοῖς, ὅτι Ἰσμαηλεῖται ἦσαν.`
 
@@ -2196,7 +2196,7 @@
 
 - **Analytical (OAV):** And they said, “Giving we will surely give!” So they spread-out the cloak [mantle], and each-man cast there [the] ring of his plunder.
 - **Literary (OLV):** “Gladly we will give them,” they replied. So they laid out a cloak, and each man tossed the ring from his plunder onto it.
-- **Dynamic (ODV):** “We will gladly give them!” they replied. So they spread out a cloak on the ground, and every man tossed an earring from his plunder onto it.
+- **Dynamic (ODV):** “Gladly!” they answered. They spread out a cloak, and each man tossed an earring from his plunder onto it.
 - *Exegetical Note:* Emphatic infinitive absolute + imperfect נָתוֹן נִתֵּן (‘Giving we will surely give,’ נָתַן H5414; Swete LXX [B] Διδόντες δώσομεν) shows Israel’s eager compliance. Singular collective הַשִּׂמְלָה (‘the cloak/mantle,’ H8071; Swete LXX [B] τὸ ἱμάτιον αὐτοῦ ‘his cloak,’ singular subject) serves as a makeshift treasury cloth.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν Διδόντες δώσομεν· καὶ ἀνέπτυξεν τὸ ἱμάτιον αὐτοῦ, καὶ ἔβαλεν ἐκεῖ ἀνὴρ ἐνώτιον σκύλων αὐτοῦ.`
 
@@ -2205,7 +2205,7 @@
 
 - **Analytical (OAV):** And [the] weight of the rings of gold which he requested was one thousand and seven hundred [shekels] of gold, apart from the crescent-ornaments and the pendants and [the] garments of purple which [were] upon [the] kings of Midian, and apart from the chains [collars] which [were] on [the] necks of their camels.
 - **Literary (OLV):** Those gold rings he asked for weighed seventeen hundred shekels of gold—apart from the crescent ornaments, the pendants, the purple garments of Midian’s kings, and the collars from their camels’ necks.
-- **Dynamic (ODV):** The gold earrings he requested weighed seventeen hundred shekels—not counting the crescent ornaments, the pendants, the purple robes worn by the Midianite kings, or the chains around their camels’ necks.
+- **Dynamic (ODV):** The gold earrings he requested weighed seventeen hundred shekels of gold, apart from the crescent ornaments, the pendants, the purple robes of Midian’s kings, and the chains from their camels’ necks.
 - *Exegetical Note:* Elliptical weight formula אֶלֶף וּשְׁבַע־מֵאוֹת זָהָב (‘1,700 [shekels] of gold,’ roughly 19.5 kg / 43 lbs—a king’s fortune! Note Swete LXX [B] reads χίλιοι καὶ πεντακόσιοι ‘1,500’). Beyond the gold rings, Gideon retains royal purple robes (בִּגְדֵי הָאַרְגָּמָן, H899 + H713, the unmistakable badge of ancient Near Eastern royalty!), crescent ornaments (שַׂהֲרֹנִים, H7720), teardrop pendants (נְטִפוֹת, H5188), and camel neck-chains (עֲנָקוֹת, H6060). Northern relative prefix שֶׁעַל (‘which were upon’) recalls 6:17 and 7:12.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὁ σταθμὸς τῶν ἐνωτίων τῶν χρυσῶν ὧν ᾔτησεν χίλιοι καὶ πεντακόσιοι χρυσοῖ, παρὲξ τῶν μηνίσκων καὶ τῶν στραγγαλίδων καὶ τῶν ἱματίων καὶ πορφυρίδων τῶν ἐπὶ βασιλεῦσι Μαδιάμ, καὶ ἐκτὸς τῶν περιθεμάτων ἃ ἦν ἐν τοῖς τραχήλοις τῶν καμήλων αὐτῶν.`
 
@@ -2214,7 +2214,7 @@
 
 - **Analytical (OAV):** And Gideon made it into an ephod and set it up in his city, in Ophrah; and all Israel prostituted-themselves after it there, and it became to Gideon and to his house a snare.
 - **Literary (OLV):** Out of it Gideon made an ephod and set it up in Ophrah, his own town. There all Israel prostituted themselves after it, and it became a snare to Gideon and his house.
-- **Dynamic (ODV):** Gideon fashioned the gold into an ephod and set it up in his hometown of Ophrah. There all Israel prostituted themselves by worshiping it, and it became a trap for Gideon and his entire family.
+- **Dynamic (ODV):** Gideon made the gold into an ephod and set it up in Ophrah, his town. All Israel prostituted themselves after it, and it trapped Gideon and his family.
 - *Exegetical Note:* Tragic climax of Gideon’s fall, anchored by locked אֵפוֹד (H646, strictly ‘ephod’ across all three tiers; Swete LXX [B] ἐφώθ). Whereas the Sinaitic ephod was a woven high-priestly vestment worn at the Tabernacle (Exod 28:4–14), Gideon uses 43 pounds of gold to fashion an ephod and ‘set it up’ (Hiphil וַיַּצֵּג, יָצַג H3322—implying either a freestanding gold-sheathed cultic/divinatory image or a heavily plated priestly garment mounted on a stand) at an unauthorized shrine in Ophrah (עָפְרָה), drawing worship away from Shiloh! Even if Gideon intended a victory memorial or Yahweh-oracle, Deuteronomistic verdict וַיִּזְנוּ כָל־יִשְׂרָאֵל אַחֲרָיו (‘all Israel prostituted themselves after it,’ זָנָה H2181, cf. 2:17; 8:33) pronounces it catastrophic idolatry—turning it into לְמוֹקֵשׁ (‘a snare / trap,’ H4170, fulfilling the warning of 2:3; Exod 23:33!). Overrides automated gloss ‘between’ on בֵּיתוֹ (H1004).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν αὐτὸ Γεδεὼν εἰς ἐφώθ, καὶ ἔστησεν αὐτὸ ἐν πόλει αὐτοῦ Ἐφραθά· καὶ ἐξεπόρνευσεν πᾶς Ἰσραὴλ ὀπίσω αὐτοῦ ἐκεῖ, καὶ ἐγένετο τῷ Γεδεὼν καὶ τῷ οἴκῳ αὐτοῦ εἰς σκῶλον.`
 
@@ -2223,7 +2223,7 @@
 
 - **Analytical (OAV):** So Midian was subdued before [the] face of [the] sons of Israel, and they did not add [again] to lift-up their head; and the land had-rest forty years in [the] days of Gideon.
 - **Literary (OLV):** So Midian was subdued before the sons of Israel, never again lifting their heads; and the land had rest forty years during Gideon’s days.
-- **Dynamic (ODV):** So Midian was subdued before the Israelites and never threatened them again. During Gideon’s lifetime, the land enjoyed peace for forty years.
+- **Dynamic (ODV):** So Midian was subdued before Israel and never threatened them again. During Gideon’s lifetime, the land had peace for forty years.
 - *Exegetical Note:* Standard cycle-closing formula (Niphal וַיִּכָּנַע ‘was subdued,’ כָּנַע H3665, cf. 3:30; 4:23; plus idiom וְלֹא יָסְפוּ לָשֵׂאת רֹאשָׁם ‘they did not again lift up their head,’ overriding automated gloss ‘Rôsh’ on רֹאשׁ H7218). Crucially, וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה (‘and the land had rest forty years,’ cf. 3:11, 30; 5:31) is the VERY LAST occurrence of the ‘land had rest’ refrain in the entire book of Judges—signaling Israel’s accelerating downward spiral from ch. 9 onward!
 - *Septuagint (Swete LXX):* `καὶ συνεστάλη Μαδιὰμ ἐνώπιον υἱῶν Ἰσραήλ, καὶ οὐ προσέθηκαν ἆραι κεφαλὴν αὐτῶν. καὶ ἡσύχασεν ἡ γῆ τεσσεράκοντα ἔτη ἐν ἡμέραις Γεδεών.`
 
@@ -2234,7 +2234,7 @@
 
 - **Analytical (OAV):** And Jerubbaal son of Joash went and dwelt in his own house.
 - **Literary (OLV):** Then Jerubbaal son of Joash went and lived in his own house.
-- **Dynamic (ODV):** Then Jerubbaal son of Joash returned home and lived in his own house.
+- **Dynamic (ODV):** Then Jerubbaal son of Joash went home to live in his own house.
 - *Exegetical Note:* Third WLC paragraph start of ch. 8. Deliberately reverts to Gideon’s anti-Baal name יְרֻבַּעַל (‘Jerubbaal,’ cf. 6:32; 7:1; 8:35), preparing the bridge directly into ch. 9 where his sons are consistently called ‘the seventy sons of Jerubbaal’ (9:2, 5, 16, 19, 24, 28, 57). Overrides automated gloss ‘between’ on בְּבֵיתוֹ (H1004).
 - *Septuagint (Swete LXX):* `Καὶ ἐπορεύθη Ἰεαροβάαλ υἱὸς Ἰωὰς καὶ ἐκάθισεν ἐν οἴκῳ αὐτοῦ.`
 
@@ -2243,7 +2243,7 @@
 
 - **Analytical (OAV):** Now Gideon had seventy sons proceeding-from his thigh [loins], for he had many wives.
 - **Literary (OLV):** Gideon fathered seventy sons sprung from his own loins, because he had many wives.
-- **Dynamic (ODV):** Gideon fathered seventy sons of his own, because he had many wives.
+- **Dynamic (ODV):** Gideon fathered seventy sons of his own, for he had many wives.
 - *Exegetical Note:* Subtle royal indictment: despite declining the throne in v. 23, Gideon keeps a royal-sized harem (נָשִׁים רַבּוֹת, ‘many wives,’ overriding automated gloss ‘chief’ on רַב H7227; recall the explicit warning of Deut 17:17 against kings multiplying wives and gold!) and sires seventy sons (the exact symbolic number of royal sons in 2 Kgs 10:1 and of Jacob’s household in Exod 1:5). Idiom יֹצְאֵי יְרֵכוֹ (‘those going out from his thigh/loins,’ H3318 + H3409; cf. Gen 46:26; Exod 1:5) emphasizes biological paternity.
 - *Septuagint (Swete LXX):* `καὶ τῷ Γεδεὼν ἦσαν ἑβδομήκοντα υἱοὶ ἐκπεπορευμένοι ἐκ μηρῶν αὐτοῦ, ὅτι γυναῖκες πολλαὶ ἦσαν αὐτῷ.`
 
@@ -2252,7 +2252,7 @@
 
 - **Analytical (OAV):** And his concubine who [was] in Shechem—she also bore to him a son, and he set [named] his name Abimelech.
 - **Literary (OLV):** His concubine in Shechem also bore him a son, and Gideon gave him the name Abimelech.
-- **Dynamic (ODV):** His concubine living in Shechem also bore him a son, and he named him Abimelech.
+- **Dynamic (ODV):** His concubine in Shechem also bore him a son, whom he named Abimelech.
 - *Exegetical Note:* Devastating final irony of Gideon’s life: maintaining a secondary wife/concubine (פִּילֶגֶשׁ, H6370, resident in her father’s clan at Shechem, cf. 9:1–3), Gideon personally names (וַיָּשֶׂם אֶת־שְׁמוֹ) their boy אֲבִימֶלֶךְ (Abimelech, H40)—which literally means ‘My father is king’! Whether intended piously (‘My [divine] Father is king’) or ambitiously, the name stands in glaring tension with 8:23 and launches the bloody fratricide of Judges 9.
 - *Septuagint (Swete LXX):* `καὶ παλλακὴ αὐτοῦ ἦν ἐν Συχέμ· καὶ ἔτεκεν αὐτῷ καί γε αὐτὴ υἱόν, καὶ ἔθηκεν τὸ ὄνομα αὐτοῦ Ἀβειμέλεχ.`
 
@@ -2261,7 +2261,7 @@
 
 - **Analytical (OAV):** And Gideon son of Joash died in a good gray-hair [old-age], and he was buried in [the] tomb of Joash his father, in Ophrah of [the] Abiezrite.
 - **Literary (OLV):** So Gideon son of Joash died in good old age and was laid in the tomb of his father Joash, at Ophrah of the Abiezrites.
-- **Dynamic (ODV):** Gideon son of Joash died at a ripe old age and was buried in the tomb of his father Joash at Ophrah, in the territory of the Abiezrites.
+- **Dynamic (ODV):** Gideon son of Joash died at a good old age and was buried in his father Joash’s tomb at Ophrah of the Abiezrites.
 - *Exegetical Note:* Patriarchal blessing formula בְּשֵׂיבָה טוֹבָה (‘in good gray hair / at a good old age,’ H7872 + locked טוֹב H2896, echoing Abraham in Gen 15:15; 25:8 and later David in 1 Chr 29:28)—showing that despite his late failures, Scripture still grants Gideon an honorable burial in his ancestral tomb. NOTABLE SWETE LXX (B) VARIANT: Codex Vaticanus reads ἐν πόλει αὐτοῦ (‘in his city’), apparently misreading בְּשֵׂיבָה טוֹבָה or translating a different Vorlage.
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανεν Γεδεὼν υἱὸς Ἰωὰς ἐν πόλει αὐτοῦ, καὶ ἐτάφη ἐν τῷ τάφῳ Ἰωὰς τοῦ πατρὸς αὐτοῦ ἐν Ἐφραθὰ Ἀβιεσδρί.`
 
@@ -2270,7 +2270,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, as-soon-as Gideon died, that [the] sons of Israel turned-back and prostituted-themselves after the Baals, and they set for themselves Baal-berith as god.
 - **Literary (OLV):** Once Gideon was dead, the sons of Israel turned back and prostituted themselves after the Baals, installing Baal-berith as their god.
-- **Dynamic (ODV):** As soon as Gideon died, the Israelites once again prostituted themselves by worshiping the Baals, and they made Baal-berith their god.
+- **Dynamic (ODV):** As soon as Gideon died, the Israelites again prostituted themselves to the Baals and made Baal-berith their god.
 - *Exegetical Note:* Fourth and final WLC paragraph start of ch. 8. Instantaneous relapse echoing 2:19: the moment Gideon dies, Israel turns back (וַיָּשׁוּבוּ) to spiritual harlotry (וַיִּזְנוּ, cf. 2:17; 8:27) after locked הַבְּעָלִים (‘the Baals,’ H1168) and installs בַּעַל בְּרִית (Baal-berith, H1170, lit. ‘Baal/Lord of the Covenant,’ the patron Canaanite deity of Shechem’s temple—called El-berith in 9:46; Swete LXX [B] paraphrases τῷ Βάαλ διαθήκην ‘a covenant with Baal’) as their god (לֵאלֹהִים, H430 #2 of 3 in ch. 8, strictly lowercase ‘god’). How tragic that the very ‘Covenant’ (בְּרִית) belonging uniquely to Yahweh is transferred to Baal!
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο καθὼς ἀπέθανεν Γεδεών, καὶ ἐπέστρεψαν οἱ υἱοὶ Ἰσραὴλ καὶ ἐξεπόρνευσαν ὀπίσω τῶν Βααλείμ, καὶ ἔθηκαν ἑαυτοῖς τῷ Βάαλ διαθήκην τοῦ εἶναι αὐτοῖς αὐτὸν εἰς θεόν.`
 
@@ -2279,7 +2279,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel did not remember YHWH their God, the one delivering them from [the] hand of all their enemies from all-around;
 - **Literary (OLV):** And the sons of Israel did not remember Yahweh their God, the one who had delivered them from the grasp of every surrounding enemy;
-- **Dynamic (ODV):** The Israelites failed to remember Yahweh their God, who had rescued them from the power of all the enemies surrounding them.
+- **Dynamic (ODV):** They forgot Yahweh their God, who had rescued them from all their surrounding enemies.
 - *Exegetical Note:* Deuteronomistic indictment of covenant amnesia (וְלֹא זָכְרוּ, זָכַר H2142, cf. Deut 8:11–18; Ps 78:42): forgetting Yahweh their God (H3068 #4 of 4 + H430 #3 of 3 in ch. 8), the Deliverer (Hiphil participle הַמַּצִּיל, נָצַל H5337, overriding automated gloss ‘strip; plunder’) who had rescued them from enemies on every side (מִסָּבִיב, cf. 2:14). Note Swete LXX (B) renders אֹיְבֵיהֶם (‘their enemies’) as τῶν θλιβόντων αὐτούς (‘those oppressing them’).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐμνήσθησαν οἱ υἱοὶ Ἰσραὴλ Κυρίου τοῦ θεοῦ τοῦ ῥυσαμένου αὐτοὺς ἐκ χειρὸς πάντων τῶν θλιβόντων αὐτοὺς κυκλόθεν.`
 
@@ -2288,7 +2288,7 @@
 
 - **Analytical (OAV):** and they did not do steadfast-love [loyal-kindness] with [the] house of Jerubbaal—Gideon—according-to all the good which he had done with Israel.
 - **Literary (OLV):** nor did they act with loyal kindness toward the household of Jerubbaal—that is, Gideon—according to all the good he had done for Israel.
-- **Dynamic (ODV):** Nor did they show loyal kindness to the family of Jerubbaal (that is, Gideon) in return for all the good he had done for Israel.
+- **Dynamic (ODV):** They showed no loyal kindness to the family of Jerubbaal (Gideon) for all the good he had done for Israel.
 - *Exegetical Note:* Double betrayal—forgetting Yahweh (v. 34) immediately breeds ingratitude toward Gideon’s household (v. 35), setting the moral stage for Abimelech’s massacre of Jerubbaal’s seventy sons in 9:1–6! Uses locked חֶסֶד (H2617a, ‘steadfast love / loyal kindness / covenant loyalty’—explicitly overriding the glaring automated OSHB homograph gloss ‘shame; reproach’ from H2617b!), paired with locked טוֹב (H2896c, הַטּוֹבָה ‘the good’) and overriding automated gloss ‘between’ on בֵּית (H1004). Double appositional name יְרֻבַּעַל גִּדְעוֹן (‘Jerubbaal [that is,] Gideon’; Swete LXX [B] clarifies Ἰεροβάαλ, αὐτός ἐστιν Γεδεών) seals the Gideon cycle and hands the baton directly into ch. 9.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐποίησαν ἔλεος μετὰ τοῦ οἴκου Ἰεροβάαλ, αὐτός ἐστιν Γεδεών, κατὰ πάντα τὰ ἀγαθὰ ἃ ἐποίησεν μετὰ Ἰσραήλ.`
 
@@ -2301,7 +2301,7 @@
 
 - **Analytical (OAV):** And Abimelech son of Jerubbaal went to Shechem, to [the] brothers of his mother, and he spoke to them and to all [the] clan of [the] house of [the] father of his mother, saying,
 - **Literary (OLV):** Now Abimelech son of Jerubbaal went to Shechem to his mother’s brothers and spoke to them and to the whole clan of his mother’s father’s house, saying,
-- **Dynamic (ODV):** Abimelech son of Jerubbaal went to Shechem to visit his mother’s brothers, and he spoke to them and to the entire clan of his mother’s family, saying,
+- **Dynamic (ODV):** Abimelech son of Jerubbaal went to his mother’s brothers in Shechem. He spoke to them and his mother’s whole clan:
 - *Exegetical Note:* CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 9: 57 strictly prose verses (0 line breaks across all 57 verses, including Jotham’s parabolic prose fable in vv. 8–20), 875 WLC tokens, strictly 0× H3068 / 0× H3069 / 0× H136 (a striking theological silence in the Abimelech usurpation narrative—only H430 אֱלֹהִים appears, 7× at vv. 7, 9, 13, 23, 27, 56, 57), 2 Ketiv/Qere pairs (vv. 8, 12), 9 WLC paragraph starts (vv. 1, 6, 22, 26, 34, 37, 39, 46, 50), 1 OSHB Sp2fs mis-tag for pausal 2ms אִתָּךְ (v. 32), and 57/57 Swete LXX (B) alignment. Verified Qumran DSS bounds (DJD I): 1QJudg (1Q6) survives ONLY for 9:2–6, 28–31, 40–43, and 48–49. Abimelech (אֲבִימֶלֶךְ, H40, ‘My father is king’)—born to Gideon’s Shechemite concubine (8:31)—exploits maternal kinship in Shechem (directional שְׁכֶמָה, H7927; Swete LXX [B] εἰς Συχέμ) immediately after his father’s refusal of monarchy (8:22–23). Note that the narrator calls Gideon by his Baal-linked name Jerubbaal (יְרֻבַּעַל, H3378) throughout ch. 9.
 - *Septuagint (Swete LXX):* `Καὶ ἐπορεύθη Ἀβειμέλεχ υἱὸς Ἰεροβάαλ εἰς Συχὲμ πρὸς ἀδελφοὺς μητρὸς αὐτοῦ, καὶ ἐλάλησεν πρὸς αὐτοὺς καὶ πρὸς πᾶσαν συγγενίαν οἴκου πατρὸς μητρὸς αὐτοῦ λέγων`
 
@@ -2310,7 +2310,7 @@
 
 - **Analytical (OAV):** “Speak, please, in [the] ears of all [the] lords [citizens] of Shechem: ‘What [is] good for you [pl.]—[the] ruling over you [pl.] of seventy men, all [the] sons of Jerubbaal, or [the] ruling over you [pl.] of one man?’ And remember that your [pl.] bone and your [pl.] flesh [am] I.”
 - **Literary (OLV):** “Please speak openly to all the lords of Shechem: ‘Which serves you better—to have all seventy sons of Jerubbaal rule over you, or to have a single man rule over you?’ And remember: I am your own bone and flesh.”
-- **Dynamic (ODV):** “Please ask all the leaders of Shechem this question: ‘Which is better for you—to have all seventy sons of Jerubbaal rule over you, or to have just one man rule over you?’ And remind them that I am their own flesh and blood.”
+- **Dynamic (ODV):** “Please ask all the leaders of Shechem, ‘What’s better for you: to have seventy sons of Jerubbaal rule you, or just one man?’ Remind them I’m their own flesh and blood.”
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I, covering 9:2–6). Abimelech appeals to כָל־בַּעֲלֵי שְׁכֶם (‘all the lords/citizens of Shechem,’ H1167, distinct from deity name H1168 yet creating an ironic resonance with Jerubbaal and Baal-berith in v. 4; Swete LXX [B] πάντων τῶν ἀνδρῶν Συχέμ). Rhetorical alternative הַמְשֹׁל ... אִם־מְשֹׁל employs locked מָשַׁל (H4910, ‘rule,’ echoing Gideon’s own verb in 8:22–23) alongside locked טוֹב (H2896, ‘good’) and בָּשָׂר (H1320, ‘flesh’). Kinship formula עַצְמֵכֶם וּבְשַׂרְכֶם (‘your bone and your flesh,’ cf. Gen 2:23; 29:14; 2 Sam 5:1) binds Shechem to Abimelech through his mother.
 - *Septuagint (Swete LXX):* `Λαλήσατε δὴ ἐν τοῖς ὠσὶν πάντων τῶν ἀνδρῶν Συχέμ Τί τὸ ἀγαθὸν ὑμῖν, κυριεῦσαι ὑμῶν ἑβδομήκοντα ἄνδρας, πάντας υἱοὺς Ἰεροβάαλ, ἢ κυριεύειν ὑμῶν ἄνδρα ἕνα; καὶ μνήσθητε ὅτι ὀστοῦν ὑμῶν καὶ σὰρξ ὑμῶν εἰμι.`
 
@@ -2319,7 +2319,7 @@
 
 - **Analytical (OAV):** And [the] brothers of his mother spoke concerning him in [the] ears of all [the] lords [citizens] of Shechem all these words; and their heart inclined after Abimelech, for they said, “Our brother [is] he.”
 - **Literary (OLV):** So his mother’s brothers spoke all these words on his behalf in the ears of all the lords of Shechem, and their hearts inclined to follow Abimelech, for they said, “He is our brother.”
-- **Dynamic (ODV):** His mother’s brothers repeated all of this to the leaders of Shechem on his behalf, and their loyalties swung to Abimelech, for they said, “He is our own kinsman.”
+- **Dynamic (ODV):** His mother’s brothers passed this on to Shechem’s leaders. Their loyalties swung to Abimelech because they said, “He’s our kinsman.”
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). Idiom וַיֵּט לִבָּם אַחֲרֵי (‘and their heart inclined after,’ Qal wayyiqtol of נָטָה H5186 + singular collective לֵב H3820; Swete LXX [B] ἔκλινεν ἡ καρδία αὐτῶν ὀπίσω) portrays fickle political allegiance driven purely by tribal favoritism (אָחִינוּ הוּא, ‘He is our brother’) rather than covenant loyalty. Uses locked דָּבָר (H1697, ‘words’). Overrides automated gloss ‘forasmuch as’ on עָלָיו (H5921).
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησαν περὶ αὐτοῦ οἱ ἀδελφοὶ τῆς μητρὸς αὐτοῦ ἐν τοῖς ὠσὶν πάντων τῶν ἀνδρῶν Συχὲμ πάντας τοὺς λόγους τούτους· καὶ ἔκλινεν ἡ καρδία αὐτῶν ὀπίσω Ἀβειμέλεχ, ὅτι εἶπαν Ἀδελφὸς ἡμῶν ἐστιν,`
 
@@ -2328,7 +2328,7 @@
 
 - **Analytical (OAV):** And they gave to him seventy [pieces of] silver from [the] house of Baal-berith, and with them Abimelech hired empty [worthless] and reckless men, and they went after him.
 - **Literary (OLV):** They gave him seventy pieces of silver from the temple of Baal-berith, with which Abimelech hired worthless and reckless men, who followed him.
-- **Dynamic (ODV):** They gave him seventy pieces of silver from the temple of Baal-berith, and Abimelech used the money to hire worthless, reckless mercenaries who followed him.
+- **Dynamic (ODV):** They gave him seventy silver pieces from Baal-berith’s temple. With it, Abimelech hired worthless, reckless men who followed him.
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). The Shechemites fund Abimelech’s coup from the treasury of בֵּית בַּעַל בְּרִית (‘house/temple of Baal-berith,’ lit. ‘Lord of the Covenant,’ H1170; cf. 8:33 and ‘house of El-berith’ in 9:46; Swete LXX [B] οἴκου Βααλβερίθ)—seventy shekels of silver (שִׁבְעִים כֶּסֶף, H7657 + H3701), chillingly matching one piece of silver for each of his seventy brothers! Hired thugs are אֲנָשִׁים רֵיקִים וּפֹחֲזִים (‘empty/worthless and reckless men,’ H7386 + Qal participle of פָּחַז H6348 ‘be wanton/unstable,’ cf. 11:3; Zeph 3:4; Swete LXX [B] ἄνδρας κενοὺς καὶ δειλούς ‘empty and cowardly/wretched men’).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκαν αὐτῷ ἑβδομήκοντα ἀργυρίου ἐξ οἴκου Βααλβερίθ· καὶ ἐμισθώσατο ἑαυτῷ Ἀβειμέλεχ ἄνδρας κενοὺς καὶ δειλούς, καὶ ἐπορεύθησαν ὀπίσω αὐτοῦ.`
 
@@ -2337,7 +2337,7 @@
 
 - **Analytical (OAV):** And he came [to the] house of his father at Ophrah, and he killed his brothers, [the] sons of Jerubbaal, seventy men, upon one stone; but Jotham, [the] youngest son of Jerubbaal, remained-over, for he had hidden-himself.
 - **Literary (OLV):** He went to his father’s house at Ophrah and murdered his brothers, the sons of Jerubbaal, seventy men, upon one stone. Yet Jotham, the youngest son of Jerubbaal, was left alive, because he had hidden himself.
-- **Dynamic (ODV):** He went to his father’s home in Ophrah and slaughtered his seventy brothers, the sons of Jerubbaal, on a single stone. Only Jotham, the youngest son of Jerubbaal, escaped, because he had gone into hiding.
+- **Dynamic (ODV):** He went to his father’s home in Ophrah and slaughtered his seventy brothers, Jerubbaal’s sons, on one stone. Only Jotham, the youngest, survived by hiding.
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). Fratricide is executed עַל־אֶבֶן אֶחָת (‘upon one stone,’ H68 + H259; Swete LXX [B] ἐπὶ λίθον ἕνα), depicting systematic, altar-like slaughter—a grim parody of Gideon’s rock-altar at Ophrah (6:20–21) and foreshadowing the single millstone that will crush Abimelech’s own skull (9:53). Seventy is a round dynastic figure (v. 2; 8:30; 9:18, 24, 56). Only יוֹתָם (Jotham, H3147, ‘Yahweh is perfect/blameless’—ironically the sole hidden trace of the divine name in ch. 9!) survives via Niphal נֶחְבָּא (H2244, ‘hid himself’).
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθεν εἰς τὸν οἶκον τοῦ πατρὸς αὐτοῦ εἰς Ἐφράθα καὶ ἀπέκτεινεν τοὺς ἀδελφοὺς αὐτοῦ υἱοὺς Ἰεροβάαλ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα· καὶ κατελείφθη Ἰωαθὰν υἱὸς Ἰεροβάαλ ὁ νεώτερος, ὅτι ἐκρύβη.`
 
@@ -2346,7 +2346,7 @@
 
 - **Analytical (OAV):** And all [the] lords [citizens] of Shechem and all Beth-millo gathered-together, and they went and made Abimelech king beside [the] terebinth [oak] of [the] pillar which [was] in Shechem.
 - **Literary (OLV):** Then all the lords of Shechem and all Beth-millo assembled, and they went and made Abimelech king beside the oak of the pillar that was at Shechem.
-- **Dynamic (ODV):** Then all the leaders of Shechem and all the people of Beth-millo gathered together and went to the oak beside the standing pillar at Shechem, where they crowned Abimelech king.
+- **Dynamic (ODV):** Then all Shechem’s leaders and Beth-millo gathered at the oak by the standing pillar in Shechem and crowned Abimelech king.
 - *Exegetical Note:* Second WLC paragraph start of ch. 9; final verse of 1QJudg (1Q6, DJD I) first extant block (9:2–6). Pairs כָּל־בַּעֲלֵי שְׁכֶם with כָּל־בֵּית מִלּוֹא (‘all Beth-millo,’ lit. ‘house of the earthen fill/citadel,’ H1004 + H4407, likely the fortified acropolis linked to the Tower of Shechem in vv. 46–49; Swete LXX [B] οἶκος Βηθμααλών). Uses locked מָלַךְ (H4427, Hiphil וַיַּמְלִיכוּ) + מֶלֶךְ (H4428, ‘made king’). Coronation occurs עִם־אֵלוֹן מֻצָּב (‘beside the terebinth/oak of the pillar,’ H436 + Hophal ptc. of נָצַב H5324; Swete LXX [B] πρὸς τῇ βαλάνῳ τῇ εὑρετῇ τῆς στάσεως), evoking the sacred tree and witness stone of Joshua’s covenant renewal at Shechem (Josh 24:26)—now profaned by a fratricide’s coronation.
 - *Septuagint (Swete LXX):* `Καὶ συνήχθησαν πάντες ἄνδρες Σικίμων καὶ πᾶς οἶκος Βηθμααλών, καὶ ἐπορεύθησαν καὶ ἐβασίλευσαν τὸν Ἀβειμέλεχ πρὸς τῇ βαλάνῳ τῇ εὑρετῇ τῆς στάσεως τῆς ἐν Σικίμοις.`
 
@@ -2357,7 +2357,7 @@
 
 - **Analytical (OAV):** And they told to Jotham, and he went and stood on [the] top of Mount Gerizim, and he lifted-up his voice and called-out, and he said to them, “Hear [listen to] me, lords [citizens] of Shechem, so that God may hear [listen to] you [pl.].
 - **Literary (OLV):** When this was told to Jotham, he went and stood on the top of Mount Gerizim, lifted up his voice, and cried out to them, “Listen to me, you lords of Shechem, that God may listen to you.
-- **Dynamic (ODV):** When Jotham heard about this, he went and stood at the top of Mount Gerizim, raised his voice, and shouted to them, “Listen to me, leaders of Shechem, so that God may listen to you.
+- **Dynamic (ODV):** When Jotham heard, he stood atop Mount Gerizim and shouted, “Listen to me, leaders of Shechem, so God will listen to you!
 - *Exegetical Note:* Jotham climbs הַר־גְּרִזִים (Mount Gerizim, H1630, the towering southern ridge overlooking the natural amphitheater of Shechem—historically the mountain of covenant blessing in Deut 11:29; 27:12; Josh 8:33, from which he paradoxically delivers an ironic curse!). Contains H430 #1 of 7 in ch. 9 (אֱלֹהִים, ‘God’). Jotham’s opening appeal uses locked שָׁמַע (H8085) twice in talionic reciprocity: ‘listen to me ... so that God may listen to you’ (imperfect/jussive וְיִשְׁמַע). Note Swete LXX (B) renders MT וַיִּקְרָא (‘and called out’) as καὶ ἔκλαυσεν (‘and wept’), probably an inner-Greek corruption of ἔκραξεν (‘cried out’). Outer double quotation opens here and continues through Jotham’s fable and curse until v. 20.
 - *Septuagint (Swete LXX):* `καὶ ἀνηγγέλη τῷ Ἰωαθάν· καὶ ἐπορεύθη καὶ ἔστη ἐπὶ κορυφὴν ὄρους Γαρειζείν, καὶ ἐπῆρεν τὴν φωνὴν αὐτοῦ καὶ ἔκλαυσεν, καὶ εἶπεν αὐτοῖς Ἀκούσατέ μου, ἄνδρες Σικίμων, καὶ ἀκούσεται ὑμῶν ὁ θεός.`
 
@@ -2367,7 +2367,7 @@
 - *Ketiv/Qere:* Ketiv `מלוכה` / Qere `מָלְכָה`
 - **Analytical (OAV):** Going, the trees once went to anoint over themselves a king; and they said to the olive-tree, ‘Reign over us.’
 - **Literary (OLV):** Once the trees traveled out to anoint a king for themselves; to the olive tree they said, ‘Reign over us.’
-- **Dynamic (ODV):** Once the trees set out to anoint a king to govern them. To the olive tree they said, ‘Rule over us as king.’
+- **Dynamic (ODV):** Once the trees went out to anoint a king. They said to the olive tree, ‘Rule over us.’
 - *Exegetical Note:* Opening of Jotham’s Fable (vv. 8–15, applied in vv. 16–20; strictly prose narrative framed by wayyiqtol verbs). Emphatic infinitive absolute + Qatal הָלוֹךְ הָלְכוּ (‘going, they went,’ i.e., ‘once upon a time ... truly went out’; Swete LXX [B] πορευόμενα ἐπορεύθη) launches the oldest political fable in Scripture (cf. 2 Kgs 14:9). MASORETIC KETIV/QERE (#1 of 2 in ch. 9): Ketiv מלוכה (plene orthography) vs Qere מָלְכָה (mŏlkâ, emphatic 2ms Qal imperative of locked מָלַךְ H4427 with paragogic -â, addressed to masculine זַיִת ‘olive tree’; Swete LXX [B] Βασίλευσον). Primary tiers strictly follow the Qere. Uses מָשַׁח (H4886, ‘anoint’) and locked מֶלֶךְ (H4428, ‘king’).
 - *Septuagint (Swete LXX):* `πορευόμενα ἐπορεύθη τὰ ξύλα τοῦ χρίσαι ἐφ᾽ ἑαυτὰ βασιλέα, καὶ εἶπον τῇ ἐλαίᾳ Βασίλευσον ἐφ᾽ ἡμῶν.`
 
@@ -2376,7 +2376,7 @@
 
 - **Analytical (OAV):** And the olive-tree said to them, ‘Have I ceased [should I leave] my richness [oil], by which they honor God and men, and go to sway over the trees?’
 - **Literary (OLV):** The olive tree answered them, ‘Should I abandon my rich oil, with which they honor God and men, and go to wave over the trees?’
-- **Dynamic (ODV):** The olive tree answered, ‘Why would I part with my rich oil, used to honor both God and people, just to wave back and forth above the trees?’
+- **Dynamic (ODV):** The olive tree answered, ‘Why give up my rich oil, honoring both God and people, just to sway above the trees?’
 - *Exegetical Note:* Contains H430 #2 of 7 in ch. 9 (אֱלֹהִים). Rhetorical interrogative Qatal הֶחֳדַלְתִּי (חָדַל H2308, ‘have I ceased / should I abandon?’) followed by weqatal וְהָלַכְתִּי (‘and go’) establishes the threefold refusal pattern (vv. 9, 11, 13). Olive oil (דִּשְׁנִי, lit. ‘my fatness/richness,’ H1880) honored both God (in grain offerings, sanctuary lamps, and sacred anointings) and humanity (in hospitality, festal joy, and royal/priestly installation). Note grammatical ambiguity of אֱלֹהִים וַאֲנָשִׁים: plural-form אֱלֹהִים can render either ‘God and men/humans’ (matching Israelite theology and Swete LXX [B] ἐν ᾗ δοξάσουσι τὸν θεὸν ἄνδρες ‘by which men glorify God’) or ‘gods and mortals’ (reflecting the Canaanite-flavored fable idiom addressed to Baal-worshiping Shechem). Satirical infinitive לָנוּעַ (נוּעַ H5128, ‘to sway/wave/totter,’ Swete LXX [B] κινεῖσθαι) mocks monarchy as unproductive, empty motion.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς ἡ ἐλαία Μὴ ἀπολείψασα τὴν πιότητά μου, ἐν ᾗ δοξάσουσι τὸν θεὸν ἄνδρες, πορεύσομαι κινεῖσθαι ἐπὶ τῶν ξύλων;`
 
@@ -2385,7 +2385,7 @@
 
 - **Analytical (OAV):** And the trees said to the fig-tree, ‘Come, you [fem. sg.], reign over us.’
 - **Literary (OLV):** Next the trees turned to the fig tree: ‘Come now, reign over us.’
-- **Dynamic (ODV):** Next the trees appealed to the fig tree: ‘Come, rule over us as king.’
+- **Dynamic (ODV):** Next they told the fig tree, ‘Come, rule over us.’
 - *Exegetical Note:* Second noble fruit tree of the promised land (cf. Deut 8:8). Because תְּאֵנָה (‘fig tree,’ H8384) is grammatically feminine, the trees address it with emphatic feminine singular imperatives and pronoun: לְכִי־אַתְּ מָלְכִי (‘come, you [fem.], reign!’, locked מָלַךְ H4427; Swete LXX [B] Δεῦρο βασίλευσον). Overrides automated gloss ‘thou’ on אַתְּ (H859) and ‘forasmuch as’ on עָלֵינוּ (H5921).
 - *Septuagint (Swete LXX):* `καὶ εἶπον τὰ ξύλα τῇ συκῇ Δεῦρο βασίλευσον ἐφ᾽ ἡμῶν.`
 
@@ -2394,7 +2394,7 @@
 
 - **Analytical (OAV):** And the fig-tree said to them, ‘Have I ceased [should I leave] my sweetness and my good produce, and go to sway over the trees?’
 - **Literary (OLV):** The fig tree answered them, ‘Should I abandon my sweetness and my good harvest, and go to wave over the trees?’
-- **Dynamic (ODV):** The fig tree replied, ‘Why would I part with my sweetness and my good fruit just to wave back and forth above the trees?’
+- **Dynamic (ODV):** The fig tree answered, ‘Why give up my sweetness and good fruit just to sway above the trees?’
 - *Exegetical Note:* Parallel refusal by the fig tree, highlighting מָתְקִי (‘my sweetness,’ H4987, only here and Prov 16:21; 27:9) and תְּנוּבָתִי הַטּוֹבָה (‘my good produce/fruit,’ H8570 + locked טוֹב H2896; Swete LXX [B] τὰ γενήματά μου τὰ ἀγαθά). Like the olive tree, the productive fig refuses to trade tangible blessing for fruitless swaying (לָנוּעַ) over the forest.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς ἡ συκῆ Μὴ ἀπολείψασα ἐγὼ τὴν γλυκύτητά μου καὶ τὰ γενήματά μου τὰ ἀγαθὰ πορεύσομαι κινεῖσθαι ἐπὶ τῶν ξύλων;`
 
@@ -2404,7 +2404,7 @@
 - *Ketiv/Qere:* Ketiv `מלוכי` / Qere `מָלְכִי`
 - **Analytical (OAV):** And the trees said to the vine, ‘Come, you [fem. sg.], reign over us.’
 - **Literary (OLV):** So the trees turned to the vine: ‘Come now, reign over us.’
-- **Dynamic (ODV):** Then the trees appealed to the grapevine: ‘Come, rule over us as king.’
+- **Dynamic (ODV):** Then they told the grapevine, ‘Come, rule over us.’
 - *Exegetical Note:* Third productive staple of Israel’s land (olive, fig, vine). MASORETIC KETIV/QERE (#2 of 2 in ch. 9): Ketiv מלוכי (plene orthography) vs Qere מָלְכִי (mŏlkî, 2fs Qal imperative of locked מָלַךְ H4427, matching feminine גֶּפֶן ‘vine,’ H1612, and 2fs לְכִי־אַתְּ; Swete LXX [B] Δεῦρο σὺ βασίλευσον). Primary tiers strictly follow the Qere. Overrides automated gloss ‘thou’ on אַתְּ (H859).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν τὰ ξύλα πρὸς τὴν ἄμπελον Δεῦρο σὺ βασίλευσον ἐφ᾽ ἡμῶν.`
 
@@ -2413,7 +2413,7 @@
 
 - **Analytical (OAV):** And the vine said to them, ‘Have I ceased [should I leave] my new-wine, the [one] gladdening God and men, and go to sway over the trees?’
 - **Literary (OLV):** The vine answered them, ‘Should I abandon my new wine, which gladdens God and men, and go to wave over the trees?’
-- **Dynamic (ODV):** The grapevine replied, ‘Why would I part with my wine, which delights both God and people, just to wave back and forth above the trees?’
+- **Dynamic (ODV):** The grapevine answered, ‘Why give up my wine, delighting both God and people, just to sway above the trees?’
 - *Exegetical Note:* Contains H430 #3 of 7 in ch. 9 (אֱלֹהִים). Celebrates תִּירוֹשִׁי (‘my new wine / fresh must,’ H8492; Swete LXX [B] τὸν οἶνόν μου) with Piel participle הַמְשַׂמֵּחַ (שָׂמַח H8055, ‘which gladdens/cheers,’ cf. Ps 104:15). As in v. 9, אֱלֹהִים וַאֲנָשִׁים carries deliberate ambiguity between ‘God and humans’ (Swete LXX [B] θεὸν καὶ ἀνθρώπους, matching Israelite drink-offering liturgy in Num 15:5–10 and Deut 14:26) and polytheistic-fable idiom ‘gods and mortals’ appropriate to the Shechemite audience. Primary tiers keep ‘God and men / people’ while flagging the semantic range transparently.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς ἡ ἄμπελος Μὴ ἀπολείψασα τὸν οἶνόν μου τὸν εὐφραίνοντα θεὸν καὶ ἀνθρώπους πορεύσομαι κινεῖσθαι ἐπὶ τῶν ξύλων;`
 
@@ -2422,7 +2422,7 @@
 
 - **Analytical (OAV):** And all the trees said to the bramble, ‘Come, you [sg.], reign over us.’
 - **Literary (OLV):** At last all the trees spoke to the bramble: ‘Come now, reign over us.’
-- **Dynamic (ODV):** Finally, all the trees appealed to the thornbush: ‘Come, rule over us as king.’
+- **Dynamic (ODV):** Finally all the trees told the thornbush, ‘Come, rule over us.’
 - *Exegetical Note:* Climax of the fable’s descending scale: having been spurned by every fruitful tree, ‘all the trees’ (כָל־הָעֵצִים) desperately turn to הָאָטָד (‘the bramble / buckthorn / thornbush,’ H329, only here and Ps 58:10; Swete LXX [B] τῇ ῥάμνῳ)—a low, prickly desert scrub yielding neither oil, fruit, nor shade, yet infamous as summer tinder. Masculine noun אָטָד receives 2ms imperatives לֵךְ אַתָּה מְלָךְ־עָלֵינוּ (locked מָלַךְ H4427).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν πάντα τὰ ξύλα τῇ ῥάμνῳ Δεῦρο σὺ βασίλευσον ἐφ᾽ ἡμῶν.`
 
@@ -2431,7 +2431,7 @@
 
 - **Analytical (OAV):** And the bramble said to the trees, ‘If in truth [good-faith] you [pl.] [are] anointing me as king over you [pl.], come, seek-refuge in my shadow [shade]; and if not, let fire go-out from the bramble and devour [the] cedars of Lebanon.’
 - **Literary (OLV):** The bramble answered the trees, ‘If you genuinely anoint me as king over you, come seek shelter under my shade. If not, let fire blaze forth from the bramble and consume the cedars of Lebanon.’
-- **Dynamic (ODV):** The thornbush answered the trees, ‘If you are genuinely anointing me as your king, come shelter beneath my shadow. If not, may fire roar out from the thornbush and burn up Lebanon’s cedars!’
+- **Dynamic (ODV):** The thornbush answered, ‘If you truly anoint me as king, shelter beneath my shade. If not, may fire burst from the thornbush and burn Lebanon’s cedars!’
 - *Exegetical Note:* Devastating political satire: the thorny shrub accepts instantly with pompous royal rhetoric—בֹּאוּ חֲסוּ בְצִלִּי (‘come, seek refuge in my shade,’ חָסָה H2620 + צֵל H6738, standard ANE metaphor for royal/divine protection, cf. Isa 30:2; Ps 17:8), absurd on the lips of a prickly ground bush that cannot shade towering trees! Yet its threat is deadly real: summer brushfires ignite in dry thornbushes and consume even אַרְזֵי הַלְּבָנוֹן (‘the cedars of Lebanon,’ H730 + H3844). Imperfects תֵּצֵא ... וְתֹאכַל carry jussive/conditional force (‘let fire go out and devour’). Note Swete LXX (B) reads ἀπ᾽ ἐμοῦ (‘from me’) for MT מִן־הָאָטָד (‘from the bramble’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ἡ ῥάμνος πρὸς τὰ ξύλα Εἰ ἐν ἀληθείᾳ χρίετέ με ὑμεῖς τοῦ βασιλεύειν ἐφ᾽ ὑμᾶς, δεῦτε ὑπόστητε ἐν τῇ σκιᾷ μου· καὶ εἰ μή, ἐξέλθῃ πῦρ ἀπ᾽ ἐμοῦ καὶ καταφάγῃ τὰς κέδρους τοῦ Λιβάνου.`
 
@@ -2440,7 +2440,7 @@
 
 - **Analytical (OAV):** And now, if in truth [good-faith] and in blamelessness [integrity] you [pl.] have acted, and have made Abimelech king, and if good you [pl.] have done with Jerubbaal and with his house, and if according-to [the] deserving [dealing] of his hands you [pl.] have done to him—
 - **Literary (OLV):** So then, if you have acted in truth and blameless honor by making Abimelech king, if you have acted well toward Jerubbaal and his household, and if you have repaid him as the work of his hands deserved—
-- **Dynamic (ODV):** Now consider: if you have acted honorably and in good faith by making Abimelech king, if you have treated Jerubbaal and his family well, and if you have repaid him as his actions deserved—
+- **Dynamic (ODV):** Now consider whether you have acted honestly and honorably in making Abimelech king, whether you have treated Jerubbaal and his family fairly, and whether you repaid what he earned.
 - *Exegetical Note:* Jotham pivots from fable to direct moral indictment (וְעַתָּה, ‘and now,’ H6258). Pairs אֱמֶת (H571, ‘truth / good faith,’ echoing v. 15) with locked תָּמִים (H8549, ‘blamelessness / integrity’; Swete LXX [B] ἐν ἀληθείᾳ καὶ τελειότητι), repeating locked עָשָׂה (H6213) three times alongside locked טוֹבָה (H2896, ‘good’) and כִּגְמוּל יָדָיו (‘according to the dealing/recompense of his hands,’ H1576 + H3027). The long threefold ‘if’ protasis suspends its apodosis across the parenthetical flashback of vv. 17–18 before resuming in v. 19.
 - *Septuagint (Swete LXX):* `καὶ νῦν εἰ ἐν ἀληθείᾳ καὶ τελειότητι ἐποιήσατε καὶ ἐβασιλεύσατε τὸν Ἀβειμέλεχ, καὶ εἰ ἀγαθωσύνην ἐποιήσατε μετὰ Ἰεροβάαλ καὶ μετὰ τοῦ οἴκου αὐτοῦ, καὶ εἰ ὡς ἀνταπόδοσις χειρὸς αὐτοῦ ἐποιήσατε αὐτῷ·`
 
@@ -2449,7 +2449,7 @@
 
 - **Analytical (OAV):** for my father fought for you [pl.] and threw his life [soul] from-in-front [risked his life] and delivered you [pl.] from [the] hand of Midian,
 - **Literary (OLV):** seeing that my father battled on your behalf, flung his own life into peril, and tore you free from Midian’s hand,
-- **Dynamic (ODV):** for my father fought for you, put his own life on the line, and rescued you from the grip of Midian,
+- **Dynamic (ODV):** My father fought for you, risked his life, and rescued you from Midian.
 - *Exegetical Note:* Parenthetical reminder of Gideon’s heroic deliverance (chs. 6–8). Niphal נִלְחַם (H3898, ‘fought’—overrides automated gloss ‘use as food; eat’!). Vivid Hebrew idiom וַיַּשְׁלֵךְ אֶת־נַפְשׁוֹ מִנֶּגֶד (lit. ‘and threw his life [locked נֶפֶשׁ H5315] from in front/aside,’ i.e., ‘flung his life away / risked his life without reserve’; Swete LXX [B] ἐξέρριψεν τὴν ψυχὴν αὐτοῦ ἐξ ἐναντίας) underscores how shamelessly Shechem has repaid Gideon’s self-sacrifice.
 - *Septuagint (Swete LXX):* `ὡς παρετάξατο ὁ πατήρ μου ὑπὲρ ὑμῶν καὶ ἐξέρριψεν τὴν ψυχὴν αὐτοῦ ἐξ ἐναντίας καὶ ἐρύσατο ὑμᾶς ἐκ χειρὸς Μαδιάμ,`
 
@@ -2458,7 +2458,7 @@
 
 - **Analytical (OAV):** yet you [pl.] have risen-up against [the] house of my father today and have killed his sons, seventy men, upon one stone, and have made Abimelech, [the] son of his maidservant, king over [the] lords [citizens] of Shechem, because your [pl.] brother [is] he—
 - **Literary (OLV):** yet today you have turned against my father’s household, slaughtered his seventy sons on a single stone, and crowned Abimelech, the son of his maidservant, as king over the lords of Shechem merely because he is your brother—
-- **Dynamic (ODV):** yet today you have turned against my father’s family, slaughtered his seventy sons on a single stone, and made Abimelech, the son of his slave woman, king over the leaders of Shechem simply because he is your relative—
+- **Dynamic (ODV):** Yet today you turned against his house, slaughtered his seventy sons on one stone, and crowned Abimelech, his slave woman’s son, as king of Shechem just because he is your relative.
 - *Exegetical Note:* Jotham directly implicates the Shechemites as co-conspirators in the Ophrah massacre (‘you have killed his sons ... upon one stone,’ echoing v. 5 verbatim). Pointedly lowers Abimelech’s lineage to בֶּן־אֲמָתוֹ (‘son of his maidservant / female slave,’ H519; Swete LXX [B] υἱὸν παιδίσκης αὐτοῦ), sharper than the narrator’s ‘concubine’ in 8:31, and throws their own tribal slogan (כִּי אֲחִיכֶם הוּא, ‘because he is your brother,’ v. 3) back in their faces. Overrides automated Athbash gloss ‘Leb Qamay’ on קַמְתֶּם (H6965).
 - *Septuagint (Swete LXX):* `καὶ ὑμεῖς ἐπανέστητε ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα, καὶ ἐβασιλεύσατε τὸν Ἀβειμέλεχ υἱὸν παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικίμων, ὅτι ἀδελφὸς ὑμῶν ἐστιν·`
 
@@ -2467,7 +2467,7 @@
 
 - **Analytical (OAV):** if then in truth [good-faith] and in blamelessness [integrity] you [pl.] have acted with Jerubbaal and with his house this day, rejoice in Abimelech, and let him also rejoice in you [pl.]!
 - **Literary (OLV):** if you have indeed acted in truth and blameless honor toward Jerubbaal and his household today, find your joy in Abimelech, and may he find his joy in you!
-- **Dynamic (ODV):** if you truly have acted honorably and in good faith toward Jerubbaal and his family today, then celebrate Abimelech, and may he celebrate you too!
+- **Dynamic (ODV):** If you have acted honestly and honorably toward Jerubbaal and his family today, celebrate Abimelech, and may he celebrate you!
 - *Exegetical Note:* Resumes the suspended conditional clause of v. 16 (וְאִם־בֶּאֱמֶת וּבְתָמִים, locked H8549) and delivers its drippingly ironic blessing: שִׂמְחוּ בַּאֲבִימֶלֶךְ וְיִשְׂמַח גַּם־הוּא בָּכֶם (‘rejoice in Abimelech, and let him also rejoice in you!’, H8055—matching the vine’s verb ‘cheers’ in v. 13; Swete LXX [B] uses optatives εὐφρανθείητε ... εὐφρανθείη). Note particle גַּם (H1571) is genuinely tagged HTa here.
 - *Septuagint (Swete LXX):* `καὶ εἰ ἐν ἀληθείᾳ καὶ τελειότητι ἐποιήσατε μετὰ Ἰεροβάαλ καὶ μετὰ τοῦ οἴκου αὐτοῦ ἐν τῇ ἡμέρᾳ ταύτῃ, εὐφρανθείητε ἐν Ἀβειμέλεχ, καὶ εὐφρανθείη καί γε αὐτὸς ἐφ᾽ ὑμῖν.`
 
@@ -2476,7 +2476,7 @@
 
 - **Analytical (OAV):** But if not, let fire go-out from Abimelech and devour [the] lords [citizens] of Shechem and Beth-millo; and let fire go-out from [the] lords [citizens] of Shechem and from Beth-millo and devour Abimelech!”
 - **Literary (OLV):** Otherwise, let fire blaze forth from Abimelech and consume the lords of Shechem and Beth-millo; and let fire blaze forth from the lords of Shechem and from Beth-millo and consume Abimelech!”
-- **Dynamic (ODV):** But if not, may fire burst out from Abimelech and consume the leaders of Shechem and Beth-millo, and may fire burst out from the leaders of Shechem and Beth-millo and consume Abimelech!”
+- **Dynamic (ODV):** If not, may fire burst from Abimelech and consume Shechem’s leaders and Beth-millo. And may fire burst from Shechem and Beth-millo and consume Abimelech!”
 - *Exegetical Note:* Climactic reciprocal curse closing Jotham’s Gerizim speech (outer double quote opened in v. 7 closes here). Directly applies the bramble’s fire threat (v. 15) in stark chiastic prose symmetry: Abimelech will literally burn the stronghold of Shechem’s citadel (v. 49), and the fire of Shechem’s revolt will drive him to his fiery attempt and fatal head-wound at Thebez (vv. 52–57). Swete LXX (B) again uses optatives (ἐξέλθοι ... φάγοι / καταφάγοι) for MT jussive-force imperfects תֵּצֵא ... וְתֹאכַל.
 - *Septuagint (Swete LXX):* `εἰ δὲ οὐ, ἐξέλθοι πῦρ ἀπὸ Ἀβειμέλεχ καὶ φάγοι τοὺς ἄνδρας Σικίμων καὶ τὸν οἶκον Βηθμααλλών, καὶ ἐξέλθοι πῦρ ἀπὸ ἀνδρῶν Σικίμων καὶ ἐκ τοῦ οἴκου Βηθμααλλὼν καὶ καταφάγοι τὸν Ἀβειμέλεχ.`
 
@@ -2485,7 +2485,7 @@
 
 - **Analytical (OAV):** And Jotham fled and ran-away, and he went to Beer, and he dwelt there from [the] face [presence] of Abimelech his brother.
 - **Literary (OLV):** Then Jotham ran away and fled, going to Beer, and he lived there for fear of his brother Abimelech.
-- **Dynamic (ODV):** Then Jotham ran for his life and escaped to Beer, where he stayed out of reach of his brother Abimelech.
+- **Dynamic (ODV):** Then Jotham ran for his life to Beer and lived there, fearing his brother Abimelech.
 - *Exegetical Note:* Jotham vanishes permanently from the narrative once his curse is spoken—the word itself now drives the plot (v. 57). Stacked flight verbs וַיָּנָס ... וַיִּבְרַח (‘fled and ran away,’ H5127 + H1272; Swete LXX [B] ἔφυγεν ... ἀπέδρα) emphasize his immediate peril. Directional בְּאֵרָה (‘to Beer,’ H876, lit. ‘Well’; Swete LXX [B] Βαιήρ) is an unidentified refuge town, possibly el-Bireh north of Jerusalem or a site in the Jezreel/Jordan periphery.
 - *Septuagint (Swete LXX):* `καὶ ἔφυγεν Ἰωαθὰν καὶ ἀπέδρα, καὶ ἐπορεύθη ἕως Βαιὴρ καὶ ᾤκησεν ἐκεῖ ἀπὸ προσώπου Ἀβειμέλεχ ἀδελφοῦ αὐτοῦ.`
 
@@ -2496,7 +2496,7 @@
 
 - **Analytical (OAV):** And Abimelech ruled-as-prince over Israel three years.
 - **Literary (OLV):** Abimelech ruled over Israel for three years.
-- **Dynamic (ODV):** Abimelech held power over Israel for three years.
+- **Dynamic (ODV):** Abimelech ruled over Israel for three years.
 - *Exegetical Note:* Third WLC paragraph start of ch. 9. Remarkably, the narrator refuses both the legitimate deliverer verb שָׁפַט (‘judged’) and the dynastic verb מָלַךְ (‘reigned as king’), choosing instead rare Qal וַיָּשַׂר (שָׂרַר H7786, ‘acted as prince / held sway / dominated,’ cognate with locked שַׂר H8269; Swete LXX [B] ἦρξεν)—marking Abimelech as a self-made warlord whose brief three-year dominion brings no ‘rest’ to the land.
 - *Septuagint (Swete LXX):* `Καὶ ἦρξεν Ἀβειμέλεχ ἐπὶ Ἰσραὴλ τρία ἔτη.`
 
@@ -2505,7 +2505,7 @@
 
 - **Analytical (OAV):** And God sent an evil [harmful] spirit between Abimelech and [the] lords [citizens] of Shechem; and [the] lords [citizens] of Shechem dealt-treacherously with Abimelech,
 - **Literary (OLV):** God then sent an evil spirit between Abimelech and the lords of Shechem, so that the lords of Shechem broke faith with Abimelech,
-- **Dynamic (ODV):** Then God sent an evil spirit between Abimelech and the leaders of Shechem, and the leaders of Shechem turned treacherous against Abimelech.
+- **Dynamic (ODV):** Then God sent an evil spirit between Abimelech and Shechem’s leaders, and the leaders turned treacherous against him.
 - *Exegetical Note:* Theological turning point of the chapter, containing H430 #4 of 7 in ch. 9 (אֱלֹהִים, ‘God’—still zero H3068). Uses locked רוּחַ (H7307, ‘spirit’) + locked רָעָה (H7451, ‘evil / harmful’; Swete LXX [B] πνεῦμα πονηρόν): God sovereignly dispatches a spirit of hostility, suspicion, and discord (cf. 1 Sam 16:14; 1 Kgs 22:20–23) to execute retributive justice. Verb וַיִּבְגְּדוּ (בָּגַד H898, ‘acted treacherously / broke faith’) shows that a throne built on betrayal soon dissolves in betrayal. Note Swete LXX (B) expands בַּאֲבִימֶלֶךְ to ἐν τῷ οἴκῳ Ἀβειμέλεχ (‘against the house of Abimelech’).
 - *Septuagint (Swete LXX):* `καὶ ἐξαπέστειλεν ὁ θεὸς πνεῦμα πονηρὸν ἀνὰ μέσον Ἀβειμέλεχ καὶ ἀνὰ μέσον τῶν ἀνδρῶν Σικίμων, καὶ ἠθέτησαν ἄνδρες Σικίμων ἐν τῷ οἴκῳ Ἀβειμέλεχ·`
 
@@ -2514,7 +2514,7 @@
 
 - **Analytical (OAV):** in-order-for [the] violence [done to the] seventy sons of Jerubbaal to come, and to place their blood upon Abimelech their brother who killed them, and upon [the] lords [citizens] of Shechem who strengthened his hands to kill his brothers.
 - **Literary (OLV):** so that the violence inflicted on Jerubbaal’s seventy sons would recoil, and their bloodguilt would fall on their brother Abimelech, who killed them, and on the lords of Shechem, who emboldened his hands to kill his brothers.
-- **Dynamic (ODV):** God did this so that the crime committed against the seventy sons of Jerubbaal would be avenged, and the guilt for their bloodshed would fall on their brother Abimelech, who murdered them, and on the leaders of Shechem, who backed him in killing his brothers.
+- **Dynamic (ODV):** God did this to avenge the crime against Jerubbaal’s seventy sons. Their bloodguilt fell on Abimelech, who murdered them, and on Shechem’s leaders, who backed him.
 - *Exegetical Note:* Explicit moral purpose clause governed by twin infinitives לָבוֹא ... וְדָמָם לָשׂוּם (‘that the violence might come ... and to lay their blood upon,’ Swete LXX [B] τοῦ ἐπαγαγεῖν ... τοῦ θεῖναι). Employs locked חָמָס (H2555, ‘violence / outrage’) paired with דָּם (‘blood / bloodguilt,’ H1818). Idiom חִזְּקוּ אֶת־יָדָיו (‘strengthened his hands,’ Piel of חָזַק H2388 + יָד H3027) denotes active financial and political abetting of murder (v. 4), establishing shared guilt between tyrant and patrons.
 - *Septuagint (Swete LXX):* `τοῦ ἐπαγαγεῖν τὴν ἀδικίαν τῶν ἑβδομήκοντα υἱῶν Ἰεροβάαλ καὶ τὰ αἵματα αὐτῶν, τοῦ θεῖναι ἐπὶ Ἀβειμέλεχ τὸν ἀδελφὸν αὐτῶν ὃς ἀπέκτεινεν αὐτούς, καὶ ἐπὶ ἄνδρας Σικίμων, ὅτι ἐνίσχυσαν τὰς χεῖρας αὐτοῦ ἀποκτεῖναι τοὺς ἀδελφούς.`
 
@@ -2523,7 +2523,7 @@
 
 - **Analytical (OAV):** And [the] lords [citizens] of Shechem set for [against] him ambushers on [the] tops of the mountains, and they robbed everyone who passed by them on the road; and it was told to Abimelech.
 - **Literary (OLV):** So the lords of Shechem set men in ambush against him on the mountaintops, and they robbed everyone who passed by them along the road; and this was reported to Abimelech.
-- **Dynamic (ODV):** The leaders of Shechem stationed men in ambush against him on the hilltops, and they robbed everyone who traveled past them on the road. Word of this reached Abimelech.
+- **Dynamic (ODV):** Shechem’s leaders set ambushes on the hilltops and robbed everyone passing on the road. Word reached Abimelech.
 - *Exegetical Note:* Piel participle מְאָרְבִים (אָרַב H693, ‘ambushers / liers-in-wait’; Swete LXX [B] ἐνεδρεύοντας) posted along the hill passes (רָאשֵׁי הֶהָרִים) surrounding Shechem’s strategic trade crossroads undermined Abimelech’s protection tolls and authority—either raiding caravans (וַיִּגְזְלוּ, גָּזַל H1497, ‘robbed/plundered’) or lying in wait for Abimelech himself while he resided outside the city at Arumah (v. 41). Note Swete LXX (B) adds τῷ βασιλεῖ (‘to King Abimelech’) at the close of the verse.
 - *Septuagint (Swete LXX):* `καὶ ἔθηκαν αὐτῷ οἱ ἄνδρες Σικίμων ἐνεδρεύοντας ἐπὶ τὰς κεφαλὰς τῶν ὀρέων, καὶ διήρπαζον πάντα ὃς παρεπορεύετο ἐπ᾽ αὐτοὺς ἐν τῇ ὁδῷ· καὶ ἀπηγγέλη τῷ βασιλεῖ Ἀβειμέλεχ.`
 
@@ -2532,7 +2532,7 @@
 
 - **Analytical (OAV):** And Gaal son of Ebed and his brothers came and crossed-over into Shechem, and [the] lords [citizens] of Shechem trusted in him.
 - **Literary (OLV):** Now Gaal son of Ebed moved into Shechem with his brothers, and the lords of Shechem put their confidence in him.
-- **Dynamic (ODV):** Meanwhile, Gaal son of Ebed moved into Shechem with his kinsmen, and the leaders of Shechem placed their trust in him.
+- **Dynamic (ODV):** Meanwhile, Gaal son of Ebed moved into Shechem with his kinsmen, and the leaders trusted him.
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 9, introducing a rival opportunist: גַּעַל בֶּן־עֶבֶד (‘Gaal son of Ebed,’ H1603 + H5651—names literally suggesting ‘Loathing son of a Slave,’ perhaps preserving a satirical nickname; Swete LXX [B] renders Γάλααδ υἱὸς Ἰώβηλ [‘Galaad son of Jobel’] here and across vv. 30–41, reading Γάαδ in v. 28). Verb וַיַּעַבְרוּ (עָבַר H5674) indicates moving/crossing into the city with his armed clan (‘his brothers,’ אֶחָיו).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν Γάλααδ υἱὸς Ἰώβηλ καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ παρῆλθον ἐν Σικίμοις, καὶ ἤλπισαν ἐν αὐτῷ οἱ ἄνδρες Σικίμων.`
 
@@ -2541,7 +2541,7 @@
 
 - **Analytical (OAV):** And they went-out [into] the field and gathered [harvested] their vineyards and trod [the grapes] and made praise-festivals, and they came [into the] house of their god, and they ate and drank and cursed Abimelech.
 - **Literary (OLV):** They went out into the countryside, harvested their vineyards, trod the grapes, and held a festival of praise; then they entered the temple of their god, where they ate and drank and cursed Abimelech.
-- **Dynamic (ODV):** They went out into the fields, harvested their vineyards, pressed the grapes, and celebrated with a festival. Then they went into the temple of their god, where they ate, drank, and cursed Abimelech.
+- **Dynamic (ODV):** They harvested their vineyards, trod the grapes, and held a festival. Then they entered their god’s temple to eat, drink, and curse Abimelech.
 - *Exegetical Note:* Contains H430 #5 of 7 in ch. 9 (אֱלֹהֵיהֶם, lowercase ‘their god’—referring to Baal-berith / El-berith of vv. 4 and 46; Swete LXX [B] singular θεοῦ αὐτῶν). Vintage verb chain—בָּצַר (H1219, ‘harvest grapes’), דָּרַךְ (H1869, ‘tread’ in the winepress), and עָשׂוּ הִלּוּלִים (‘celebrated praise-festivals,’ H1974, elsewhere only Lev 19:24; Swete LXX [B] transliterates ἑλλουλείμ!)—culminates in drunken bravado and Piel וַיְקַלְלוּ (קָלַל H7043, ‘cursed,’ overriding automated gloss ‘be slight’). Note Swete LXX (B) shows an inner-Greek typo καὶ εἶπον (‘and spoke’) for καὶ ἔπιον (‘and drank,’ MT וַיִּשְׁתּוּ).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθον εἰς ἀγρὸν καὶ ἐτρύγησαν τοὺς ἀμπελῶνας αὐτῶν καὶ ἐπάτησαν, καὶ ἐποίησαν ἑλλουλείμ, καὶ εἰσήνεγκαν εἰς οἶκον θεοῦ αὐτῶν καὶ ἔφαγον καὶ εἶπον καὶ κατηράσαντο τὸν Ἀβειμέλεχ.`
 
@@ -2550,7 +2550,7 @@
 
 - **Analytical (OAV):** And Gaal son of Ebed said, “Who [is] Abimelech, and who [is] Shechem, that we should serve him? [Is he] not [the] son of Jerubbaal, and Zebul [is] his deputy? Serve the men of Hamor, father of Shechem! And why should we serve him, we?
 - **Literary (OLV):** And Gaal son of Ebed said, “Who is Abimelech, and who is Shechem, that we should serve him? Is he not the son of Jerubbaal, and is not Zebul his deputy? Serve the men of Hamor, the father of Shechem! Why indeed should we serve him?
-- **Dynamic (ODV):** Gaal son of Ebed declared, “Who is Abimelech, and who is Shechem that we should serve him? Is he not just the son of Jerubbaal, with Zebul acting as his deputy? You should be loyal to the descendants of Hamor, the founder of Shechem! Why should we serve Abimelech?
+- **Dynamic (ODV):** Gaal son of Ebed scoffed, “Who’s Abimelech, and who’s Shechem, that we should serve him? Isn’t he just Jerubbaal’s son, with Zebul as his deputy? Serve Hamor’s descendants, Shechem’s founders! Why serve Abimelech?
 - *Exegetical Note:* Opening verse of 1QJudg (1Q6, DJD I) second extant block (9:28–31). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Both occurrences of נַעַבְדֶנּוּ (tokens #10 and #23, locked עָבַד H5647) are mis-tagged HVqi1cp/Sp1cp (‘us’!) in OSHB, whereas -ennû is the standard 3ms energic suffix (‘that we should serve HIM,’ confirmed by Swete LXX [B] δουλεύσομεν αὐτῷ). Rhetorical taunt מִי־אֲבִימֶלֶךְ וּמִי־שְׁכֶם contrasts the upstart ‘son of Jerubbaal’ (and his local deputy פְּקִידוֹ Zebul, H6496) with the ancient Canaanite aristocracy of חֲמוֹר אֲבִי שְׁכֶם (‘Hamor, father of Shechem,’ Gen 33:19; 34:2), mocking Shechem’s humiliation. Note Swete LXX (B) reads υἱὸς Συχέμ (‘son of Shechem’) and renders imperative עִבְדוּ (‘Serve!’) as noun δοῦλος αὐτοῦ (‘his slave’) from vocalizing עֶבֶד. Speech continues into v. 29a.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Γάαδ υἱὸς Ἰώβηλ Τίς ἐστιν Ἀβειμέλεχ καὶ τίς ἐστιν υἱὸς Συχὲμ ὅτι δουλεύσομεν αὐτῷ; οὐχ υἱὸς Ἰεροβάαλ, καὶ Ζεβούλ, ἐπίσκοπος αὐτοῦ, δοῦλος αὐτοῦ σὺν τοῖς ἀνδράσιν Ἐμμὼρ πατρὸς Συχέμ; καὶ τί ὅτι δουλεύσομεν αὐτῷ ἡμεῖς;`
 
@@ -2559,7 +2559,7 @@
 
 - **Analytical (OAV):** And who would give [oh that someone would put] this people into my hand! Then I would remove Abimelech.” And he said to Abimelech, “Increase your [sg.] army [host] and come-out!”
 - **Literary (OLV):** Would that this people were under my command! Then I would get rid of Abimelech.” And he said to Abimelech, “Muster a larger army and come out!”
-- **Dynamic (ODV):** If only this people were under my command, I would get rid of Abimelech!” Then he boasted against Abimelech, “Build up your army and come out to fight!”
+- **Dynamic (ODV):** If only these people were under my command, I’d get rid of Abimelech!” Then he challenged him, “Raise a bigger army and come out!”
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). Optative idiom וּמִי יִתֵּן (‘and who will give,’ i.e., ‘would that / if only!’) pairs with cohortative Hiphil וְאָסִירָה (סוּר H5493, ‘then I would remove/depose’). MT shifts to 3ms narrative wayyiqtol וַיֹּאמֶר לַאֲבִימֶלֶךְ (‘and he said to Abimelech’—either drunkenly apostrophizing the absent ruler or hurling a public challenge), whereas Swete LXX (B) reads future 1cs καὶ ἐρῶ πρὸς αὐτόν (‘and I will say to him,’ reflecting Hebrew וְאָמַר / וְאֹמַר as continuation of Gaal’s wish). Primary tiers faithfully preserve MT’s 3ms verb alongside locked צָבָא (H6635, ‘army/host’) and emphatic paragogic imperative וָצֵאָה (‘and come out!’).
 - *Septuagint (Swete LXX):* `καὶ τίς δῴη τὸν λαὸν τοῦτον ἐν χειρί μου; καὶ μεταστήσω τὸν Ἀβειμέλεχ καὶ ἐρῶ πρὸς αὐτόν Πλήθυνον τὴν δύναμίν σου καὶ ἔξελθε.`
 
@@ -2568,7 +2568,7 @@
 
 - **Analytical (OAV):** And Zebul, commander [official] of the city, heard the words of Gaal son of Ebed, and his anger burned.
 - **Literary (OLV):** When Zebul, the governor of the city, heard the words of Gaal son of Ebed, his anger burned.
-- **Dynamic (ODV):** When Zebul, the governor of the city, heard what Gaal son of Ebed had said, he was furious.
+- **Dynamic (ODV):** When Zebul, the city governor, heard Gaal’s words, he burned with anger.
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). Zebul bears the administrative title שַׂר־הָעִיר (locked שַׂר H8269, ‘official/governor of the city’; Swete LXX [B] ἄρχων τῆς πόλεως), corresponding to פְּקִידוֹ (‘his deputy’) in v. 28. Uses locked שָׁמַע (H8085) and דָּבָר (H1697), closing with idiom וַיִּחַר אַפּוֹ (חָרָה H2734 + אַף H639, lit. ‘his nostril/anger burned,’ Swete LXX [B] ὠργίσθη θυμῷ).
 - *Septuagint (Swete LXX):* `καὶ ἤκουσεν Ζεβοὺλ ἄρχων τῆς πόλεως τοὺς λόγους Γάλααδ υἱοῦ Ἰώβηλ, καὶ ὠργίσθη θυμῷ αὐτός.`
 
@@ -2577,7 +2577,7 @@
 
 - **Analytical (OAV):** And he sent messengers to Abimelech in secrecy [or: at Tormah], saying, “Behold, Gaal son of Ebed and his brothers [are] coming to Shechem, and behold, they [are] besieging [stirring-up] the city against you [sg.].
 - **Literary (OLV):** He secretly sent messengers to Abimelech, saying, “Look, Gaal son of Ebed and his brothers have come to Shechem, and they are stirring up the city against you.
-- **Dynamic (ODV):** He secretly sent messengers to Abimelech with this warning: “Look, Gaal son of Ebed and his relatives have come into Shechem, and they are turning the city against you.
+- **Dynamic (ODV):** He sent secret messengers to Abimelech: “Gaal son of Ebed and his kin are in Shechem, turning the city against you.
 - *Exegetical Note:* Final verse of 1QJudg (1Q6, DJD I) second extant block (9:28–31). Two lexical cruces: (1) בְּתָרְמָה (H8649)—either adverbial ‘secretly / craftily’ (from רָמָה ‘deceive,’ matching Swete LXX [B] ἐν κρυφῇ ‘in secret’) or a place-name ‘at Tormah’ (often connected with Arumah in v. 41 via letter interchange); primary tiers follow the adverbial sense while documenting the toponym option. (2) Participle צָרִים (צוּר I H6696, ‘besieging / fortifying / pressing / stirring up against,’ Swete LXX [B] περικάθηνται ‘are besieging’—overrides automated homograph gloss ‘fashion; delineate’!). Zebul’s dispatch opens here and closes at the end of v. 33.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν ἀγγέλους πρὸς Ἀβειμέλεχ ἐν κρυφῇ λέγων Ἰδοὺ Γάλααδ υἱὸς Ἰώβηλ καὶ οἱ ἀδελφοὶ αὐτοῦ ἔρχονται εἰς Συχέμ, καὶ ἰδοὺ αὐτοὶ περικάθηνται τὴν πόλιν ἐπὶ σέ.`
 
@@ -2586,7 +2586,7 @@
 
 - **Analytical (OAV):** And now, rise-up [by] night, you [sg.] and the people who [are] with you [sg.], and lie-in-wait in the field.
 - **Literary (OLV):** So set out under cover of night—you and the men with you—and lay an ambush in the open fields.
-- **Dynamic (ODV):** So tonight, you and the troops with you should move out and lie in ambush in the countryside.
+- **Dynamic (ODV):** Tonight, move out with your men and set an ambush in the fields.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (pausal 2ms Sp2fs mis-tag in ch. 9): Token #7 אִתָּךְ (‘with you,’ H854) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Zebul is unmistakably addressing ABIMELECH (male), as confirmed by 2ms imperative קוּם (‘rise up’), 2ms pronoun אַתָּה (‘you’), and 2ms imperative וֶאֱרֹב (‘lie in wait’; Swete LXX [B] ὁ μετὰ σοῦ). It is a standard Masoretic pausal 2ms suffix (here with athnach) and is translated strictly masculine singular across all three tiers. Overrides automated gloss ‘Leb Qamay’ on קוּם (H6965) and ‘thou’ on אַתָּה (H859).
 - *Septuagint (Swete LXX):* `καὶ νῦν ἀναστὰς νυκτὸς σὺ καὶ ὁ λαὸς ὁ μετὰ σοῦ, καὶ ἐνέδρευσον ἐν τῷ ἀγρῷ·`
 
@@ -2595,7 +2595,7 @@
 
 - **Analytical (OAV):** And it will be in the morning, at [the] rising of the sun, you [sg.] will rise-early and make-a-dash against the city; and behold, he and the people who [are] with him [will be] going-out to you [sg.], and you [sg.] shall do to him according-to what your [sg.] hand finds.”
 - **Literary (OLV):** At daybreak, once the sun climbs above the horizon, strike swiftly against the city. When he and the men with him march out to meet you, handle him as your hand finds opportunity.”
-- **Dynamic (ODV):** In the morning, as soon as the sun rises, launch a sudden attack on the city. When Gaal and the men with him come out to meet you, deal with him however the opportunity allows.”
+- **Dynamic (ODV):** At sunrise, raid the city. When Gaal and his men march out against you, deal with him as the moment allows.”
 - *Exegetical Note:* Completes Zebul’s tactical dispatch (closing outer double quotation opened in v. 31). Military verb וּפָשַׁטְתָּ (פָּשַׁט H6584, ‘raid / dash / deploy suddenly,’ cf. vv. 44 [2×]; 1 Sam 23:27; Swete LXX [B] ἐκτενεῖς ‘deploy/extend’) pairs with idiom כַּאֲשֶׁר תִּמְצָא יָדֶךָ (lit. ‘as your hand finds,’ i.e., ‘as opportunity presents itself,’ cf. 1 Sam 10:7; Eccl 9:10; Swete LXX [B] ὅσα εὕρῃ ἡ χείρ σου). Uses locked עָשָׂה (H6213).
 - *Septuagint (Swete LXX):* `καὶ ἔσται τὸ πρωὶ ἅμα τῷ ἀνατεῖλαι τὸν ἥλιον ὀρθριεῖς καὶ ἐκτενεῖς ἐπὶ τὴν πόλιν, καὶ ἰδοὺ αὐτὸς καὶ ὁ λαὸς ὁ μετ᾽ αὐτοῦ ἐκπορεύονται πρὸς σέ, καὶ ποιήσεις αὐτῷ ὅσα εὕρῃ ἡ χείρ σου.`
 
@@ -2604,7 +2604,7 @@
 
 - **Analytical (OAV):** So Abimelech and all the people who [were] with him rose-up [by] night, and they lay-in-wait against Shechem [in] four heads [companies].
 - **Literary (OLV):** So Abimelech and all the troops who were with him rose up by night and lay in ambush against Shechem in four companies.
-- **Dynamic (ODV):** So Abimelech and all his troops moved out under cover of night and set up ambushes against Shechem in four divisions.
+- **Dynamic (ODV):** Abimelech and his troops moved out by night and set ambushes around Shechem in four divisions.
 - *Exegetical Note:* Fifth WLC paragraph start of ch. 9. Tactical noun אַרְבָּעָה רָאשִׁים (lit. ‘four heads,’ i.e., ‘four military companies/divisions,’ H7218—overrides automated gloss ‘Rôsh’; Swete LXX [B] τέτρασιν ἀρχαῖς) echoes Gideon’s three-company night maneuver in 7:16 (and recurs in vv. 37, 43–44). Overrides automated gloss ‘Leb Qamay’ on וַיָּקָם (H6965).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη Ἀβειμέλεχ καὶ πᾶς ὁ λαὸς μετ᾽ αὐτοῦ νυκτός, καὶ ἐνήδρευσαν ἐπὶ Συχὲμ τέτρασιν ἀρχαῖς.`
 
@@ -2613,7 +2613,7 @@
 
 - **Analytical (OAV):** And Gaal son of Ebed went-out and stood [at the] entrance of [the] gate of the city; and Abimelech and the people who [were] with him rose-up from the ambush.
 - **Literary (OLV):** When Gaal son of Ebed went out and stood at the entrance of the city gate, Abimelech and the troops with him rose up from their ambush.
-- **Dynamic (ODV):** When Gaal son of Ebed walked out and stood at the entrance of the city gate, Abimelech and his men emerged from their hiding places.
+- **Dynamic (ODV):** When Gaal son of Ebed stood at the city gate entrance, Abimelech’s men emerged from hiding.
 - *Exegetical Note:* Dramatic dawn confrontation at פֶּתַח שַׁעַר הָעִיר (‘the entrance of the city gate,’ H6607 + H8179), the civic hub of Shechem where Zebul stands beside Gaal (v. 36). Noun הַמַּאְרָב (H3993, ‘the ambush / place of ambush’; Swete LXX [B] τοῦ ἐνέδρου) corresponds to verbal אָרַב in vv. 32, 34.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν Γάλααδ υἱὸς Ἰώβηλ καὶ ἔστη πρὸς τῇ θύρᾳ τῆς πύλης τῆς πόλεως, καὶ ἀνέστη Ἀβειμέλεχ καὶ ὁ λαὸς ὁ μετ᾽ αὐτοῦ ἀπὸ τοῦ ἐνέδρου.`
 
@@ -2622,7 +2622,7 @@
 
 - **Analytical (OAV):** And Gaal saw the people, and he said to Zebul, “Behold, people [are] coming-down from [the] tops of the mountains!” And Zebul said to him, “The shadow of the mountains you [sg.] [are] seeing as men.”
 - **Literary (OLV):** When Gaal saw the troops, he said to Zebul, “Look, people are coming down from the mountaintops!” Zebul answered, “It is the shadow of the mountains you see and mistake for men.”
-- **Dynamic (ODV):** When Gaal spotted the men, he said to Zebul, “Look! Troops are coming down from the mountaintops!” Zebul replied, “You are only seeing the shadows of the mountains and thinking they are men.”
+- **Dynamic (ODV):** Spotting them, Gaal told Zebul, “Look! Men are coming down the mountaintops!” Zebul answered, “You’re just seeing mountain shadows and mistaking them for men.”
 - *Exegetical Note:* Masterpiece of dry narrative irony: Zebul stalls Gaal to prevent an organized defense by dismissing the advancing columns as אֵת צֵל הֶהָרִים (‘the shadow of the mountains,’ H6738; Swete LXX [B] Τὴν σκιὰν τῶν ὀρέων)—a subtle lexical echo of the bramble’s deceitful ‘shade’ (בְצִלִּי, same noun צֵל) in v. 15! Fronted direct object אֵת צֵל הֶהָרִים heightens Zebul’s dismissive tone.
 - *Septuagint (Swete LXX):* `καὶ εἶδεν Γάλααδ υἱὸς Ἰώβηλ τὸν λαόν, καὶ εἶπεν πρὸς Ζεβούλ Ἰδοὺ λαὸς καταβαίνει ἀπὸ κεφαλῶν τῶν ὀρέων· καὶ εἶπεν πρὸς αὐτὸν Ζεβούλ Τὴν σκιὰν τῶν ὀρέων σὺ βλέπεις ὡς ἄνδρας.`
 
@@ -2631,7 +2631,7 @@
 
 - **Analytical (OAV):** And Gaal added again to speak and said, “Behold, people [are] coming-down from beside [the] navel [center] of the land, and one head [company] [is] coming by [the] way of [the] Terebinth [Oak] of Diviners!”
 - **Literary (OLV):** Gaal spoke again and said, “Look, people are coming down from the center of the land, and one company is coming from the direction of the Diviners’ Oak!”
-- **Dynamic (ODV):** Gaal spoke up again: “Look! Troops are coming down from the Center of the Land, and another column is marching along the road from the Diviners’ Oak!”
+- **Dynamic (ODV):** Gaal insisted, “Look! Troops are coming down from the Center of the Land, and another column is marching from the Diviners’ Oak!”
 - *Exegetical Note:* Sixth WLC paragraph start of ch. 9. Two celebrated Shechemite landmarks appear: (1) טַבּוּר הָאָרֶץ (‘the navel/center/height of the land,’ H2872 + locked אֶרֶץ H776; elsewhere only Ezek 38:12; Swete LXX [B] ὀμφαλοῦ τῆς γῆς, also adding κατὰ θάλασσαν ‘toward the sea/west’); (2) אֵלוֹן מְעוֹנְנִים (‘the Oak/Terebinth of the Diviners,’ H436 + Poel ptc. of עָנַן H6049 ‘practice soothsaying/divination,’ cf. Deut 18:10, 14; Swete LXX [B] transliterates Ἠλωνμαωνεμείν). Collective עָם shifts from singular participle יוֹרֵד (v. 36) to plural יוֹרְדִים here as the enemy figures come into focus.
 - *Septuagint (Swete LXX):* `καὶ προσέθετο ἔτι Γάλααδ τοῦ λαλῆσαι καὶ εἶπεν Ἰδοὺ λαὸς καταβαίνων κατὰ θάλασσαν ἀπὸ τοῦ ἐχόμενα ὀμφαλοῦ τῆς γῆς, καὶ ἀρχὴ ἑτέρα ἔρχεται διὰ ὁδοῦ Ἠλωνμαωνεμείν.`
 
@@ -2640,7 +2640,7 @@
 
 - **Analytical (OAV):** Then Zebul said to him, “Where now [is] your [sg.] mouth, [with] which you [sg.] said, ‘Who [is] Abimelech, that we should serve him?’ [Is] not this the people whom you [sg.] despised? Go-out, please, now, and fight against him!”
 - **Literary (OLV):** Zebul replied, “Where is that boasting mouth of yours now—you who said, ‘Who is Abimelech, that we should serve him?’ Are these not the very men you scorned? Go out now and fight them!”
-- **Dynamic (ODV):** Then Zebul turned on him and said, “Where is all your boasting now? You were the one who said, ‘Who is Abimelech that we should serve him?’ Are these not the very men you ridiculed? Go out now and fight them!”
+- **Dynamic (ODV):** Zebul snapped back, “Where’s your big mouth now? You’re the one who said, ‘Who’s Abimelech that we should serve him?’ Aren’t these the men you scorned? Go fight them!”
 - *Exegetical Note:* Zebul drops his mask once Abimelech’s columns are within striking distance! Idiom אַיֵּה אֵפוֹא פִיךָ (lit. ‘Where then is your mouth?,’ H346 + H645 + H6310; Swete LXX [B] ποῦ ἐστιν τὸ στόμα σου) mocks Gaal’s drunken boasts (v. 28). TWO CRITICAL OSHB OVERRIDES: (1) Token #12 נַעַבְדֶנּוּ (locked עָבַד H5647) is again mis-tagged HVqi1cp/Sp1cp in OSHB, whereas -ennû is 3ms energic (‘serve HIM,’ Swete LXX [B] δουλεύσομεν αὐτῷ); (2) Token #17 מָאַסְתָּה (H3988, full 2ms spelling) is glossed ‘flow; run’ (homograph מָאַס II), whereas context demands מָאַס I (‘despised/scorned,’ Swete LXX [B] ἐξουδένωσας). Also overrides automated gloss ‘use as food’ on Niphal imperative וְהִלָּחֶם (H3898, ‘fight’). Note singular suffix בּוֹ refers to collective הָעָם (‘the people/troops’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν Ζεβούλ Καὶ ποῦ ἐστιν τὸ στόμα σου ὡς ἐλάλησας Τίς ἐστιν Ἀβειμέλεχ ὅτι δουλεύσομεν αὐτῷ; μὴ οὐχὶ οὗτος ὁ λαὸς ὃν ἐξουδένωσας; ἔξελθε δὴ νῦν καὶ παράταξαι αὐτῷ.`
 
@@ -2649,7 +2649,7 @@
 
 - **Analytical (OAV):** And Gaal went-out before [the] lords [citizens] of Shechem, and he fought against Abimelech.
 - **Literary (OLV):** So Gaal marched out at the head of the lords of Shechem and fought against Abimelech.
-- **Dynamic (ODV):** So Gaal led the leaders of Shechem out of the city and fought against Abimelech.
+- **Dynamic (ODV):** So Gaal led Shechem’s leaders out to fight Abimelech.
 - *Exegetical Note:* Seventh WLC paragraph start of ch. 9. Prepositional phrase לִפְנֵי בַּעֲלֵי שְׁכֶם (‘before / at the head of the lords of Shechem,’ H6440; Swete LXX [B] ἐνώπιον ἀνδρῶν Συχέμ) denotes military leadership out of the gate (cf. 4:14). Overrides automated gloss ‘use as food; eat’ on Niphal וַיִּלָּחֶם (H3898, ‘fought’).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν Γάλααδ ἐνώπιον ἀνδρῶν Συχὲμ καὶ παρετάξατο πρὸς Ἀβειμέλεχ.`
 
@@ -2658,7 +2658,7 @@
 
 - **Analytical (OAV):** And Abimelech pursued him, and he fled from his face [presence]; and many slain fell up-to [the] entrance of the gate.
 - **Literary (OLV):** Abimelech chased him, and he fled before him; and many fell wounded all the way to the entrance of the gate.
-- **Dynamic (ODV):** Abimelech chased him back, and Gaal fled before him, leaving many casualties strewn all the way to the entrance of the city gate.
+- **Dynamic (ODV):** Abimelech chased him back. Gaal fled, leaving many wounded strewn all the way to the city gate.
 - *Exegetical Note:* Opening verse of 1QJudg (1Q6, DJD I) third extant block (9:40–43). Adjective/noun חֲלָלִים (חָלָל H2491, ‘slain / fatally wounded’; Swete LXX [B] τραυματίαι ‘wounded’) overrides automated homograph gloss ‘profaned,’ and רַבִּים (H7227, ‘many’) overrides automated gloss ‘chief.’ Gaal’s rout reaches the very city gate where he had boasted moments earlier.
 - *Septuagint (Swete LXX):* `καὶ ἐδίωξεν αὐτὸν Ἀβειμέλεχ καὶ ἔφυγεν ἀπὸ προσώπου αὐτοῦ, καὶ ἔπεσαν τραυματίαι πολλοὶ ἕως τῆς θύρας τῆς πύλης.`
 
@@ -2667,7 +2667,7 @@
 
 - **Analytical (OAV):** And Abimelech dwelt in Arumah; and Zebul drove-out Gaal and his brothers from dwelling in Shechem.
 - **Literary (OLV):** Then Abimelech stayed at Arumah, and Zebul drove out Gaal and his brothers so that they could not live in Shechem.
-- **Dynamic (ODV):** Abimelech withdrew to Arumah, while Zebul expelled Gaal and his kinsmen from Shechem so they could no longer stay there.
+- **Dynamic (ODV):** Abimelech withdrew to Arumah, while Zebul drove Gaal and his kinsmen out of Shechem.
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). Abimelech pulls back to אֲרוּמָה (Arumah, H725, usually identified with Khirbet el-Ormah, roughly five miles southeast of Shechem; Swete LXX [B] Ἀρημά, also reading εἰσῆλθεν ‘entered’ for MT וַיֵּשֶׁב ‘remained/dwelt’), while Zebul cleanly purges the defeated rebel faction (Piel וַיְגָרֶשׁ, H1644, ‘drove out’).
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθεν Ἀβειμέλεχ ἐν Ἀρημά· καὶ ἐξέβαλεν Ζεβοὺλ τὸν Γάλααδ καὶ τοὺς ἀδελφοὺς αὐτοῦ μὴ οἰκεῖν ἐν Συχέμ.`
 
@@ -2676,7 +2676,7 @@
 
 - **Analytical (OAV):** And it came-to-pass on the next-day that the people went-out [into] the field, and they told [it] to Abimelech.
 - **Literary (OLV):** On the next day the people went out into the countryside, and it was reported to Abimelech.
-- **Dynamic (ODV):** The next day, the people of Shechem went back out into the fields, and word of it was sent to Abimelech.
+- **Dynamic (ODV):** Next day, Shechem’s people went out to the fields, and word reached Abimelech.
 - *Exegetical Note:* Extant in fragmentary form in 1QJudg (1Q6, DJD I). With Gaal expelled, the Shechemites mistakenly assume peace has returned and venture out into the fields (הַשָּׂדֶה, H7704, either for harvest labor or to resume resistance), unaware that informants (impersonal plural וַיַּגִּדוּ, Swete LXX [B] singular ἀνήγγειλεν) immediately tip off Abimelech.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο τῇ ἐπαύριον καὶ ἐξῆλθεν ὁ λαὸς εἰς ἀγρὸν καὶ ἀνήγγειλεν τῷ Ἀβειμέλεχ.`
 
@@ -2685,7 +2685,7 @@
 
 - **Analytical (OAV):** So he took the people [troops] and divided them into three heads [companies] and lay-in-wait in the field; and he saw, and behold, the people [were] going-out from the city, and he rose-up against them and struck them.
 - **Literary (OLV):** So he took his troops, divided them into three companies, and lay in ambush in the field. When he looked and saw the people coming out of the city, he rose against them and struck them down.
-- **Dynamic (ODV):** He divided his troops into three units and set an ambush in the countryside. As soon as he saw the people coming out of the city, he sprang out and attacked them.
+- **Dynamic (ODV):** He split his troops into three units and set an ambush. Seeing the people leave the city, he sprang out and attacked.
 - *Exegetical Note:* Final verse of 1QJudg (1Q6, DJD I) third extant block (9:40–43). Repeats the three-company ambush pattern (שְׁלֹשָׁה רָאשִׁים, cf. Gideon’s strategy in 7:16; Swete LXX [B] τρεῖς ἀρχάς). Verb וַיֶּחֱצֵם (חָצָה H2673, ‘divided/split’) followed by rapid wayyiqtol verbs וַיֶּאֱרֹב ... וַיַּרְא ... וַיָּקָם ... וַיַּכֵּם captures the ruthless suddenness of Abimelech’s vengeance.
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν τὸν λαὸν καὶ διεῖλεν αὐτοὺς εἰς τρεῖς ἀρχάς, καὶ ἐνήδρευσεν ἐν ἀγρῷ καὶ εἶδεν καὶ ἰδοὺ ὁ λαὸς ἐξῆλθεν ἐκ τῆς πόλεως, καὶ ἀνέστη ἐπ᾽ αὐτοὺς καὶ ἐπάταξεν αὐτούς.`
 
@@ -2694,7 +2694,7 @@
 
 - **Analytical (OAV):** And Abimelech and the heads [companies] that [were] with him dashed-forward and stood [at the] entrance of [the] gate of the city; and the two heads [companies] dashed-forward upon all who [were] in the field and struck them.
 - **Literary (OLV):** Abimelech and the companies that were with him rushed forward and took their stand at the entrance of the city gate, while the two other companies rushed upon all who were in the field and struck them down.
-- **Dynamic (ODV):** Abimelech and the detachment with him charged forward and seized the entrance to the city gate, while the other two divisions swept down on everyone in the fields and cut them down.
+- **Dynamic (ODV):** Abimelech and his unit seized the city gate, while the other two swept down on everyone in the fields and cut them down.
 - *Exegetical Note:* Tactical pincer movement: Abimelech’s force blocks retreat at פֶּתַח שַׁעַר הָעִיר (‘the entrance of the city gate’) while the other two companies (שְׁנֵי הָרָאשִׁים) massacre the exposed townsfolk in the fields. Note MT reads plural וְהָרָאשִׁים (‘and the companies [that were with him]’) even though v. 43 mentioned three companies total (1 + 2 = 3); Swete LXX (B) smooths this by rendering οἱ ἀρχηγοί (‘the commanders/captains’) for the first phrase and αἱ δύο ἀρχαί (‘the two companies’) for the second. OAV and OLV faithfully preserve MT’s plural ‘companies.’ Verb פָּשְׁטוּ (פָּשַׁט H6584, ‘dashed/raided’) repeats Zebul’s command from v. 33.
 - *Septuagint (Swete LXX):* `καὶ Ἀβειμέλεχ καὶ οἱ ἀρχηγοὶ οἱ μετ᾽ αὐτοῦ ἐξέτειναν καὶ ἔστησαν παρὰ τὴν θύραν τῆς πύλης τῆς πόλεως, καὶ αἱ δύο ἀρχαὶ ἐξέτειναν ἐπὶ πάντας τοὺς ἐν τῷ ἀγρῷ καὶ ἐπάταξαν αὐτούς.`
 
@@ -2703,7 +2703,7 @@
 
 - **Analytical (OAV):** And Abimelech fought against the city all that day, and he captured the city, and the people who [were] in it he killed; and he tore-down the city and sowed it [with] salt.
 - **Literary (OLV):** Abimelech fought against the city all that day; he captured the city and slaughtered the people who were in it, then he tore down the city and sowed it with salt.
-- **Dynamic (ODV):** Abimelech fought against the city all that day until he captured it and slaughtered its inhabitants. Then he demolished the city and scattered salt over its ruins.
+- **Dynamic (ODV):** He fought all day, took the city, and slaughtered its people. Then he tore it down and scattered salt over it.
 - *Exegetical Note:* Total razing of Shechem: Niphal participle נִלְחָם (H3898, ‘was fighting’—overrides automated gloss ‘use as food’), followed by rapid destruction verbs וַיִּלְכֹּד (‘captured,’ H3920), הָרָג (‘killed,’ H2026), וַיִּתֹּץ (‘tore down,’ H5422), and וַיִּזְרָעֶהָ מֶלַח (‘sowed it with salt,’ זָרַע H2232 + מֶלַח H4417; Swete LXX [B] ἔσπειρεν εἰς ἅλας). Sowing a conquered site with salt was an ancient Near Eastern symbolic ritual invoking permanent barrenness and curse upon the ruins (cf. Deut 29:23; Ps 107:34).
 - *Septuagint (Swete LXX):* `καὶ Ἀβειμέλεχ παρετάσσετο ἐν τῇ πόλει ὅλην τὴν ἡμέραν ἐκείνην, καὶ κατελάβετο τὴν πόλιν καὶ τὸν λαὸν τὸν ἐν αὐτῇ ἀπέκτεινεν, καὶ καθεῖλεν τὴν πόλιν καὶ ἔσπειρεν εἰς ἅλας.`
 
@@ -2712,7 +2712,7 @@
 
 - **Analytical (OAV):** And all [the] lords [citizens] of [the] Tower of Shechem heard [it], and they came into [the] stronghold [vault] of [the] house of El-berith.
 - **Literary (OLV):** When all the lords of the Tower of Shechem heard of it, they entered the stronghold of the temple of El-berith.
-- **Dynamic (ODV):** When all the leaders of the Tower of Shechem heard what had happened, they took shelter in the fortified chamber of the temple of El-berith.
+- **Dynamic (ODV):** When the leaders of the Tower of Shechem heard, they sheltered in the stronghold of El-berith’s temple.
 - *Exegetical Note:* Eighth WLC paragraph start of ch. 9. Survivors at מִגְדַּל־שְׁכֶם (‘the Tower of Shechem,’ H4026, either an outlying fortified citadel or the acropolis linked with Beth-millo; Swete LXX [B] plural πύργων Συχέμ) retreat into צְרִיחַ בֵּית אֵל בְּרִית (‘the stronghold/inner vault of the house of El-berith,’ H6877 [elsewhere only 1 Sam 13:6] + H410 + H1286; Swete LXX [B] συνέλευσιν Βαιθηρβερίθ). Note the deity title alternates between Baal-berith (v. 4) and El-berith (‘God of the Covenant’) here, illustrating Canaanite syncretism at Shechem.
 - *Septuagint (Swete LXX):* `καὶ ἤκουσαν πάντες οἱ ἄνδρες πύργων Συχέμ, καὶ ἦλθον εἰς συνέλευσιν Βαιθηρβερίθ.`
 
@@ -2721,7 +2721,7 @@
 
 - **Analytical (OAV):** And it was told to Abimelech that all [the] lords [citizens] of [the] Tower of Shechem had gathered-themselves-together.
 - **Literary (OLV):** And it was reported to Abimelech that all the lords of the Tower of Shechem were gathered together.
-- **Dynamic (ODV):** Abimelech was informed that all the leaders of the Tower of Shechem had crowded together there.
+- **Dynamic (ODV):** Abimelech was told they had all gathered there.
 - *Exegetical Note:* Hophal וַיֻּגַּד (נָגַד H5046, ‘was reported,’ matching vv. 25, 42) + Hithpael הִתְקַבְּצוּ (קָבַץ H6908, ‘had gathered themselves together’; Swete LXX [B] συνήχθησαν) sets up the literal fulfillment of Jotham’s fire-curse from vv. 15 and 20.
 - *Septuagint (Swete LXX):* `καὶ ἀνηγγέλη τῷ Ἀβειμέλεχ ὅτι συνήχθησαν πάντες οἱ ἄνδρες πύργων Συχέμ.`
 
@@ -2730,7 +2730,7 @@
 
 - **Analytical (OAV):** And Abimelech went-up Mount Zalmon, he and all the people who [were] with him; and Abimelech took the axes in his hand and cut-off a bough of trees and lifted it and put [it] upon his shoulder, and he said to the people who [were] with him, “What you [pl.] have seen I have done—hurry, do like me!”
 - **Literary (OLV):** So Abimelech climbed Mount Zalmon with all the troops accompanying him. Taking an axe in hand, he lopped off a tree bough, hoisted it onto his shoulder, and called to the men with him, “What you saw me do, be swift and do likewise!”
-- **Dynamic (ODV):** So Abimelech led all his troops up Mount Zalmon. Taking an axe in his hand, he cut down a branch from the trees, hoisted it onto his shoulder, and shouted to the men with him, “You saw what I just did—hurry up and do the exact same thing!”
+- **Dynamic (ODV):** So Abimelech climbed Mount Zalmon with all his troops. Taking an axe, he cut a branch, hoisted it on his shoulder, and shouted, “You saw what I did. Hurry and do the same!”
 - *Exegetical Note:* Opening verse of 1QJudg (1Q6, DJD I) fourth and final extant block in Judges 9 (9:48–49). הַר־צַלְמוֹן (‘Mount Zalmon,’ H6756, wooded ridge near Shechem, cf. Ps 68:15; Swete LXX [B] misreads ὄρος Ἐρμών ‘Mount Hermon’!). Plural הַקַּרְדֻּמּוֹת (‘the axes,’ H7134; Swete LXX [B] τὰς ἀξίνας) is idiomatic/distributive (‘axes’—rendered literally in OAV and idiomatically ‘an axe’ in OLV/ODV). Savagely ironic Hebrew wordplay: Abimelech hoists the kindling עַל־שִׁכְמוֹ (‘upon his shoulder,’ שְׁכֶם H7926)—homonymous with the doomed city שְׁכֶם (Shechem, H7927)! Uses locked כָּרַת (H3772, ‘cut off’) and עָשָׂה (H6213, 2×).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη Ἀβειμέλεχ εἰς ὄρος Ἐρμών, καὶ πᾶς ὁ λαὸς ὁ μετ᾽ αὐτοῦ· καὶ ἔλαβεν Ἀβειμέλεχ τὰς ἀξίνας ἐν τῇ χειρὶ αὐτοῦ, καὶ ἔκοψεν κλάδον ξύλου καὶ ἦρεν καὶ ἔθηκεν ἐπ᾽ ὤμων αὐτοῦ, καὶ εἶπεν τῷ λαῷ τῷ μετ᾽ αὐτοῦ Ὃ εἴδετέ με ποιοῦντα, ταχέως ποιήσατε ὡς ἐγώ.`
 
@@ -2739,7 +2739,7 @@
 
 - **Analytical (OAV):** So all the people also cut-off, each man his bough, and they went after Abimelech and put [them] against the stronghold [vault] and set the stronghold [vault] on fire over them; and all [the] men of [the] Tower of Shechem also died, about a thousand men and women.
 - **Literary (OLV):** Every man among the troops followed suit—cutting down a branch, trailing Abimelech, stacking the wood against the stronghold, and putting the stronghold to the torch over those inside. All who sheltered in the Tower of Shechem perished as well, roughly a thousand men and women.
-- **Dynamic (ODV):** So every soldier cut down a branch, followed Abimelech, piled the wood against the fortified chamber, and set it ablaze over the people trapped inside. All the inhabitants of the Tower of Shechem died there—about a thousand men and women.
+- **Dynamic (ODV):** Every soldier cut a branch, followed Abimelech, piled the wood against the stronghold, and burned it over them. About a thousand men and women in the Tower of Shechem died.
 - *Exegetical Note:* Final verse of 1QJudg (1Q6, DJD I) extant bounds in Judges (9:48–49). Horrific literal fulfillment of the first half of Jotham’s curse (v. 20: ‘let fire come out from Abimelech and devour the lords of Shechem’): Hiphil וַיַּצִּיתוּ (יָצַת H3341, ‘set ablaze’) consumes the stronghold (הַצְּרִיחַ, H6877; Swete LXX [B] τὴν συνέλευσιν) and kills כְּאֶלֶף אִישׁ וְאִשָּׁה (‘about a thousand men and women,’ lit. ‘man and woman’). Note masculine form שׂוֹכֹה (H7754 + 3ms suffix ‘his bough,’ matching feminine construct שׂוֹכַת in v. 48) and particle גַּם (H1571) tagged HTa on token #19.
 - *Septuagint (Swete LXX):* `καὶ ἔκοψαν καί γε ἀνὴρ κλάδον πᾶς ἀνὴρ καὶ ἐπορεύθησαν ὀπίσω Ἀβειμέλεχ, καὶ ἐπέθηκαν ἐπὶ τὴν συνέλευσιν, καὶ ἐνεπύρισαν ἐπ᾽ αὐτοὺς τὴν συνέλευσιν ἐν πυρί· καὶ ἀπέθανον καί γε πάντες οἱ ἄνδρες πύργου Σικίμων ὡς χίλιοι ἄνδρες καὶ γυναῖκες.`
 
@@ -2750,7 +2750,7 @@
 
 - **Analytical (OAV):** Then Abimelech went to Thebez, and he encamped against Thebez and captured it.
 - **Literary (OLV):** Then Abimelech went to Thebez, encamped against Thebez, and captured it.
-- **Dynamic (ODV):** Next Abimelech marched to Thebez, laid siege to it, and captured the town.
+- **Dynamic (ODV):** Next Abimelech marched to Thebez, laid siege to it, and captured it.
 - *Exegetical Note:* Ninth and final WLC paragraph start of ch. 9. תֵּבֵץ (Thebez, H8405; Swete LXX [B] Θηβής, also reading ἐκ Βαιθηρβερίθ ‘from Beth-el-berith’ instead of MT אֶל־תֵּבֵץ ‘to Thebez’) is traditionally identified with modern Tubas, roughly ten miles northeast of Shechem—likely a neighboring town aligned with Shechem’s revolt.
 - *Septuagint (Swete LXX):* `Καὶ ἐπορεύθη Ἀβειμέλεχ ἐκ Βαιθηρβερὶθ καὶ παρενέβαλεν ἐν Θηβής, καὶ κατέλαβεν αὐτήν.`
 
@@ -2759,7 +2759,7 @@
 
 - **Analytical (OAV):** Now a tower of strength [strong tower] was in [the] midst of the city, and all the men and the women and all [the] lords [citizens] of the city fled there, and they shut [it] behind themselves and went-up upon [the] roof of the tower.
 - **Literary (OLV):** Yet a fortified tower stood within the city; every man and woman there, along with all the city’s lords, bolted inside, barred the doors behind them, and climbed to the tower’s roof.
-- **Dynamic (ODV):** Inside the town, however, stood a heavily fortified tower. All the men and women, along with all the town’s leaders, fled into it, barricaded the doors behind them, and climbed up onto the roof.
+- **Dynamic (ODV):** Inside stood a strong tower. Every man, woman, and city leader fled inside, barred the doors, and climbed to the roof.
 - *Exegetical Note:* Construct phrase מִגְדַּל־עֹז (‘a tower of strength / strong tower,’ H4026 + H5797; cf. Ps 61:4; Prov 18:10; Swete LXX [B] πύργος ἰσχυρός) sets the stage for Abimelech’s downfall. Notice MT pairs כָּל־הָאֲנָשִׁים וְהַנָּשִׁים (‘all the men and the women’) with וְכֹל בַּעֲלֵי הָעִיר (‘and all the lords/citizens of the city’), clarifying the civic leadership sense of בַּעֲלֵי (Swete LXX [B] omits the second phrase).
 - *Septuagint (Swete LXX):* `καὶ πύργος ἰσχυρὸς ἦν ἐν μέσῳ τῆς πόλεως, καὶ ἔφυγον ἐκεῖ πάντες οἱ ἄνδρες καὶ αἱ γυναῖκες τῆς πόλεως, καὶ ἔκλεισαν ἔξωθεν αὐτῶν καὶ ἀνέβησαν ἐπὶ τὸ δῶμα τοῦ πύργου.`
 
@@ -2768,7 +2768,7 @@
 
 - **Analytical (OAV):** And Abimelech came up-to the tower and fought against it, and he drew-near up-to [the] entrance of the tower to burn it with fire.
 - **Literary (OLV):** Abimelech pressed forward against the tower, assaulting it and moving right up to the doorway to set it ablaze.
-- **Dynamic (ODV):** Abimelech came up to the tower, attacked it, and pressed right up to its entrance to set it on fire.
+- **Dynamic (ODV):** Abimelech attacked the tower and pressed up to the door to set it ablaze.
 - *Exegetical Note:* Emboldened by his fiery slaughter at Shechem (v. 49), Abimelech attempts the exact same tactic at Thebez (לְשָׂרְפוֹ בָאֵשׁ, ‘to burn it with fire,’ H8313 + H784; Swete LXX [B] τοῦ ἐμπρῆσαι αὐτὸν ἐν πυρί). Overrides automated gloss ‘use as food’ on Niphal וַיִּלָּחֶם (H3898). Note Swete LXX (B) renders the verb plural παρετάξαντο αὐτῷ (‘they arrayed themselves against him’).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν Ἀβειμέλεχ ἕως τοῦ πύργου, καὶ παρετάξαντο αὐτῷ· καὶ ἤγγισεν Ἀβειμέλεχ ἕως τῆς θύρας τοῦ πύργου τοῦ ἐμπρῆσαι αὐτὸν ἐν πυρί.`
 
@@ -2777,7 +2777,7 @@
 
 - **Analytical (OAV):** And one [a certain] woman threw a slice [stone] of an upper-millstone upon [the] head of Abimelech, and she crushed his skull.
 - **Literary (OLV):** Then a single woman hurled an upper millstone down onto Abimelech’s head, shattering his skull.
-- **Dynamic (ODV):** Just then, a woman dropped an upper millstone right onto Abimelech’s head and cracked his skull.
+- **Dynamic (ODV):** Just then, a woman dropped an upper millstone on his head and cracked his skull.
 - *Exegetical Note:* Poetic justice in devastating miniature: the tyrant who murdered seventy brothers upon ‘one stone’ (אֶבֶן אֶחָת, vv. 5, 18) is felled by ‘one woman’ (אִשָּׁה אַחַת) wielding a single stone—פֶּלַח רֶכֶב (lit. ‘a slice/fragment of the rider,’ H6400 + H7393, i.e., the heavy, portable basalt upper grinding stone that ‘rides’ atop the lower quern, cf. Deut 24:6; 2 Sam 11:21; Swete LXX [B] κλάσμα ἐπιμυλίου ‘a piece of an upper millstone’). Hiphil וַתָּרִץ (רָצַץ H7533, ‘crushed/fractured’) shatters גֻּלְגָּלְתּוֹ (‘his skull,’ H1538; Swete LXX [B] τὸ κρανίον αὐτοῦ), recalling Jael’s shattering of Sisera’s temple (4:21; 5:26).
 - *Septuagint (Swete LXX):* `καὶ ἔρριψεν γυνὴ μία κλάσμα ἐπιμυλίου ἐπὶ κεφαλὴν Ἀβειμέλεχ, καὶ ἔκλασεν τὸ κρανίον αὐτοῦ.`
 
@@ -2785,8 +2785,8 @@
 > **Hebrew (WLC):** וַיִּקְרָא מְהֵרָה אֶל־הַנַּעַר נֹשֵׂא כֵלָיו וַיֹּאמֶר לוֹ שְׁלֹף חַרְבְּךָ וּמוֹתְתֵנִי פֶּן־יֹאמְרוּ לִי אִשָּׁה הֲרָגָתְהוּ וַיִּדְקְרֵהוּ נַעֲרוֹ וַיָּמֹת
 
 - **Analytical (OAV):** And he called quickly to the young-man carrying his weapons, and he said to him, “Draw your [sg.] sword and put-me-to-death, lest they say of me, ‘A woman killed him.’” So his young-man pierced him through, and he died.
-- **Literary (OLV):** Urgently he called the young man bearing his weapons and ordered him, “Unsheathe your sword and finish me off, so that no one will say of me, ‘A woman slew him.’” So his attendant pierced him through, and he died.
-- **Dynamic (ODV):** He immediately called out to his armor-bearer, “Draw your sword and finish me off, so no one can say about me, ‘A woman killed him.’” So his armor-bearer ran him through, and he died.
+- **Literary (OLV):** Urgently he called the young man bearing his weapons and ordered him, “Unsheathe your sword and finish me off, so that no one will say of me, ‘A woman killed him.’” So his attendant pierced him through, and he died.
+- **Dynamic (ODV):** Urgently he called his armor-bearer, “Draw your sword and finish me off, so no one says, ‘A woman killed him.’” His armor-bearer ran him through, and he died.
 - *Exegetical Note:* Supreme final irony: Abimelech’s desperate attempt to salvage his warrior pride (Polel imperative וּמוֹתְתֵנִי, מוּת H4191, ‘dispatch / finish me off,’ cf. Saul in 1 Sam 31:4; 2 Sam 1:9–10) fails utterly—generations later, Joab cites Abimelech’s exact humiliation by a woman’s millstone as a cautionary military proverb (2 Sam 11:21)! Notice Swete LXX (B) reads τὴν ῥομφαίαν μου (‘my sword’) against MT חַרְבְּךָ (‘your sword’). Verb וַיִּדְקְרֵהוּ (דָּקַר H1856, ‘pierced him through,’ Swete LXX [B] ἐξεκέντησεν) closes Abimelech’s violent career.
 - *Septuagint (Swete LXX):* `καὶ ἐβόησεν ταχὺ πρὸς τὸ παιδάριον τὸ αἶρον τὰ σκεύη αὐτοῦ καὶ εἶπεν αὐτῷ Σπάσον τὴν ῥομφαίαν μου καὶ θανάτωσόν με, μή ποτε εἴπωσιν Γυνὴ ἀπέκτεινεν αὐτόν. καὶ ἐξεκέντησεν αὐτὸν τὸ παιδάριον αὐτοῦ, καὶ ἀπέθανεν.`
 
@@ -2795,7 +2795,7 @@
 
 - **Analytical (OAV):** And [the] men [lit. man] of Israel saw that Abimelech [was] dead, and they went each-man to his place.
 - **Literary (OLV):** Once the men of Israel saw Abimelech lying dead, each one turned back to his own home.
-- **Dynamic (ODV):** When the Israelite soldiers saw that Abimelech was dead, every man went back to his own home.
+- **Dynamic (ODV):** When the Israelites saw Abimelech dead, every man went home.
 - *Exegetical Note:* Collective אִישׁ־יִשְׂרָאֵל (‘men of Israel,’ lit. ‘man of Israel,’ taking plural verb וַיִּרְאוּ; Swete LXX [B] singular εἶδεν ἀνὴρ Ἰσραήλ) instantly dissolves (אִישׁ לִמְקֹמוֹ, ‘each man to his place/home,’ H4725), showing that Abimelech’s three-year usurpation left no dynasty, no loyalty, and no lasting order.
 - *Septuagint (Swete LXX):* `καὶ εἶδεν ἀνὴρ Ἰσραὴλ ὅτι ἀπέθανεν Ἀβειμέλεχ· καὶ ἐπορεύθησαν ἀνὴρ εἰς τὸν τόπον αὐτοῦ.`
 
@@ -2804,7 +2804,7 @@
 
 - **Analytical (OAV):** Thus God returned [repaid] the evil of Abimelech, which he had done to his father in killing his seventy brothers;
 - **Literary (OLV):** In this way God turned back upon Abimelech the evil he had done against his father by killing his seventy brothers;
-- **Dynamic (ODV):** In this way God repaid Abimelech for the evil he had committed against his father by murdering his seventy brothers.
+- **Dynamic (ODV):** So God repaid Abimelech for the evil done to his father in murdering his seventy brothers.
 - *Exegetical Note:* Contains H430 #6 of 7 in ch. 9 (אֱלֹהִים, ‘God’). Theological verdict closing the chapter (vv. 56–57): Hiphil וַיָּשֶׁב (שׁוּב H7725, ‘turned back / repaid’; Swete LXX [B] ἐπέστρεψεν) brings Abimelech’s own רָעָה (locked H7451, ‘evil/wickedness’) crashing back upon him, answering the purpose clause of v. 24 with exact talionic symmetry.
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν ὁ θεὸς τὴν πονηρίαν Ἀβειμέλεχ, ἣν ἐποίησεν τῷ πατρὶ αὐτοῦ ἀποκτεῖναι τοὺς ἑβδομήκοντα ἀδελφοὺς αὐτοῦ.`
 
@@ -2813,7 +2813,7 @@
 
 - **Analytical (OAV):** and all [the] evil of [the] men of Shechem God returned upon their head; and [the] curse of Jotham son of Jerubbaal came upon them.
 - **Literary (OLV):** and every evil deed of the men of Shechem God brought crashing back upon their heads—so the curse of Jotham son of Jerubbaal overtook them.
-- **Dynamic (ODV):** God also brought all the evil of the men of Shechem back upon their own heads, and the curse of Jotham son of Jerubbaal came true against them.
+- **Dynamic (ODV):** God also brought Shechem’s evil back on their own heads. The curse of Jotham son of Jerubbaal came true.
 - *Exegetical Note:* Contains H430 #7 of 7 in ch. 9 (אֱלֹהִים, ‘God’—completing the entire 57-verse chapter with strictly 0× H3068!). Fronted direct object וְאֵת כָּל־רָעַת אַנְשֵׁי שְׁכֶם (locked רָעָה H7451) + Hiphil הֵשִׁיב (שׁוּב H7725) + בְּרֹאשָׁם (‘upon their head,’ H7218—grim wordplay echoing Abimelech’s crushed skull in v. 53; Swete LXX [B] εἰς κεφαλὴν αὐτῶν) seals the divine retribution, confirming that קִלֲלַת יוֹתָם (‘the curse of Jotham,’ H7045; vv. 15, 20) was vindicated by God himself.
 - *Septuagint (Swete LXX):* `καὶ τὴν πᾶσαν πονηρίαν ἀνδρῶν Συχὲμ ἐπέστρεψεν ὁ θεὸς εἰς κεφαλὴν αὐτῶν· καὶ ἐπῆλθεν ἐπ᾽ αὐτοὺς ἡ κατάρα Ἰωαθὰν υἱοῦ Ἰεροβάαλ.`
 
@@ -2826,7 +2826,7 @@
 
 - **Analytical (OAV):** And after Abimelech there arose to save Israel Tola son of Puah, son of Dodo, a man of Issachar; and he [was] dwelling in Shamir in [the] hill-country of Ephraim.
 - **Literary (OLV):** After Abimelech, Tola son of Puah, son of Dodo, a man of Issachar, arose to deliver Israel. He lived at Shamir in the hill country of Ephraim.
-- **Dynamic (ODV):** After Abimelech died, Tola son of Puah, the son of Dodo, a man from the tribe of Issachar, rose up to rescue Israel. He lived in Shamir in the hill country of Ephraim.
+- **Dynamic (ODV):** After Abimelech, Tola son of Puah, son of Dodo, from Issachar, arose to rescue Israel. He lived at Shamir in Ephraim’s hill country.
 - *Exegetical Note:* CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 10: 18 strictly prose verses (0 line breaks), 260 WLC tokens, strictly 7× H3068 (יְהוָה: vv. 6 [2×], 7, 10, 11, 15, 16), 0× H3069 / 0× H136, 9× H430 (אֱלֹהִים: 1× capitalized ‘God’ at v. 10; 8× lowercase foreign ‘gods’ at vv. 6 [5×], 13, 14, 16), 0 Ketiv/Qere pairs, 5 WLC paragraph starts (vv. 1, 3, 6, 11, 17), 1 OSHB HTa mis-tag on אַף (‘anger,’ H639 at v. 7), 1 OSHB Sp2fs mis-tag on pausal 2ms לָךְ (v. 10), and 18/18 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 10. Opens the brief ‘minor judge’ sequence (vv. 1–5) bridging Abimelech and Jephthah. Notably, Tola arises לְהוֹשִׁיעַ אֶת־יִשְׂרָאֵל (‘to save/deliver Israel,’ H3467)—the very saving deliverance Abimelech never brought! Both תּוֹלָע (Tola, ‘crimson/worm,’ H8439) and פּוּאָה (Puah, ‘madder dye,’ H6312) are ancestral Issacharite clan names (Gen 46:13; Num 26:23), while בֶּן־דּוֹדוֹ (‘son of Dodo,’ H1734, cf. 2 Sam 23:9) is rendered as a common kinship noun by Swete LXX (B) υἱὸς πατραδέλφου αὐτοῦ (‘son of his paternal uncle’). Overrides automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (H6965).
 - *Septuagint (Swete LXX):* `Καὶ ἀνέστη μετὰ Ἀβειμέλεχ τοῦ σῶσαι τὸν Ἰσραὴλ Θωλὰ υἱὸς Φουά, υἱὸς πατραδέλφου αὐτοῦ, ἀνὴρ Ἰσσαχάρ· καὶ αὐτὸς ᾤκει ἐν Σαμεὶρ ἐν ὄρει Ἐφράιμ.`
 
@@ -2835,7 +2835,7 @@
 
 - **Analytical (OAV):** And he judged Israel twenty and three years, and he died and was buried in Shamir.
 - **Literary (OLV):** He judged Israel twenty-three years; then he died and was buried at Shamir.
-- **Dynamic (ODV):** He led Israel as judge for twenty-three years. When he died, he was buried in Shamir.
+- **Dynamic (ODV):** He judged Israel twenty-three years. When he died, he was buried at Shamir.
 - *Exegetical Note:* Standard minor-judge notice using locked שָׁפַט (H8199, ‘judged’; Swete LXX [B] ἔκρινεν). Unlike the major deliverer narratives, no enemy is named and no ‘land had rest’ refrain closes Tola’s twenty-three-year tenure—simply steady governance ending in honorable burial at Shamir (שָׁמִיר, H8069).
 - *Septuagint (Swete LXX):* `καὶ ἔκρινεν τὸν Ἰσραὴλ εἴκοσι τρία ἔτη, καὶ ἀπέθανεν καὶ ἐτάφη ἐν Σαμείρ.`
 
@@ -2844,7 +2844,7 @@
 
 - **Analytical (OAV):** And after him arose Jair the Gileadite, and he judged Israel twenty and two years.
 - **Literary (OLV):** After him arose Jair the Gileadite, and he judged Israel twenty-two years.
-- **Dynamic (ODV):** After Tola, Jair from Gilead arose and judged Israel for twenty-two years.
+- **Dynamic (ODV):** Next arose Jair the Gileadite, who judged Israel twenty-two years.
 - *Exegetical Note:* Second WLC paragraph start of ch. 10. Introduces Transjordanian judge יָאִיר הַגִּלְעָדִי (‘Jair the Gileadite,’ H2971 + H1569; Swete LXX [B] Ἰαεὶρ ὁ Γαλαάδ), bearing the ancestral name of the Manassite clan-founder who earlier settled northern Gilead (Num 32:41; Deut 3:14). Uses locked שָׁפַט (H8199) and overrides automated gloss ‘Leb Qamay’ on וַיָּקָם (H6965).
 - *Septuagint (Swete LXX):* `Καὶ ἀνέστη μετ᾽ αὐτὸν Ἰαεὶρ ὁ Γαλαάδ, καὶ ἔκρινεν τὸν Ἰσραὴλ εἴκοσι δύο ἔτη.`
 
@@ -2853,7 +2853,7 @@
 
 - **Analytical (OAV):** And he had thirty sons riding upon thirty donkey-colts, and thirty towns [punning on colts] [belonged] to them—to them they call Havvoth-jair until this day—which [are] in [the] land of Gilead.
 - **Literary (OLV):** He had thirty sons who rode on thirty donkey colts, and they had thirty towns in the land of Gilead, which are called Havvoth-jair to this day.
-- **Dynamic (ODV):** He had thirty sons who rode on thirty donkeys, and they controlled thirty towns in the land of Gilead, which are still called Havvoth-jair today.
+- **Dynamic (ODV):** He had thirty sons who rode thirty donkeys and held thirty towns in Gilead, still called Havvoth-jair today.
 - *Exegetical Note:* Famous Hebrew paronomasia and OSHB lexical trap: token #8 עֲיָרִים (‘male donkey colts,’ H5895, elite mounts of chieftains, cf. 5:10; 12:14) is echoed immediately by token #10 עֲיָרִים—which MT deliberately vocalizes identically to ‘colts’ (causing OSHB to tag BOTH tokens H5895 ‘male ass’!) as a witty pun on עָרִים (‘towns/cities,’ confirmed immediately by חַוֺּת יָאִיר ‘tent-villages of Jair,’ H2334, and by Swete LXX [B] distinguishing πώλους ‘colts’ from πόλεις ‘cities’!). Notice Swete LXX (B) also reads ‘thirty-two’ (τριάκοντα δύο) across all three numbers instead of MT’s thirty. Uses locked אֶרֶץ (H776, ‘land’).
 - *Septuagint (Swete LXX):* `καὶ ἦσαν αὐτῷ τριάκοντα καὶ δύο υἱοὶ ἐπιβαίνοντες ἐπὶ τριάκοντα δύο πώλους, καὶ τριάκοντα δύο πόλεις αὐτοῖς· καὶ ἐκάλουν αὐτὰς Ἐπαύλεις Ἰαεὶρ ἕως τῆς ἡμέρας ταύτης, ἐν γῇ Γαλαάδ.`
 
@@ -2862,7 +2862,7 @@
 
 - **Analytical (OAV):** And Jair died and was buried in Kamon.
 - **Literary (OLV):** And Jair died and was buried at Kamon.
-- **Dynamic (ODV):** When Jair died, he was buried in Kamon.
+- **Dynamic (ODV):** When Jair died, he was buried at Kamon.
 - *Exegetical Note:* Terse closing burial notice at קָמוֹן (Kamon, H7056, usually identified with Qamm in northern Gilead, east of the Jordan; Swete LXX [B] reads Ῥαμνών via daleth/resh or qoph/resh graphic shift).
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανεν Ἰαείρ, καὶ ἐτάφη ἐν Ῥαμνών.`
 
@@ -2873,7 +2873,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel again [added to] did the evil in [the] eyes of YHWH, and they served the Baals and the Ashtaroth, and [the] gods of Aram, and [the] gods of Sidon, and [the] gods of Moab, and [the] gods of [the] sons of Ammon, and [the] gods of [the] Philistines; and they forsook YHWH and did not serve him.
 - **Literary (OLV):** Again the sons of Israel did what was evil in the sight of Yahweh and served the Baals and the Ashtaroth, the gods of Aram, the gods of Sidon, the gods of Moab, the gods of the sons of Ammon, and the gods of the Philistines. They forsook Yahweh and did not serve him.
-- **Dynamic (ODV):** Once again the Israelites did what was evil in Yahweh’s sight. They worshiped the Baals and the Ashtoreths, along with the gods of Aram, Sidon, Moab, the Ammonites, and the Philistines. They abandoned Yahweh and stopped serving him.
+- **Dynamic (ODV):** Again the Israelites did evil in Yahweh’s sight. They worshiped the Baals and the Ashtaroth, and the gods of Aram, Sidon, Moab, Ammon, and the Philistines. They abandoned Yahweh and stopped serving him.
 - *Exegetical Note:* Third WLC paragraph start of ch. 10, launching the book’s most sweeping catalog of apostasy—seven foreign pantheons (Baals, Ashtaroth, Aram, Sidon, Moab, Ammon, Philistines), structurally balanced against Yahweh’s seven past deliverances in vv. 11–12! Contains H3068 #1 and #2 of 7 (יְהוָה) and H430 #1–5 of 9 (all five lowercase ‘gods’ in construct with foreign nations). Uses locked עָשָׂה (H6213), רַע (H7451), עָבַד (H5647, 2×), and בַּעַל (H1168, ‘the Baals’). CRITICAL OSHB GLOSS OVERRIDE: Token #29 וַיַּעַזְבוּ (עָזַב I H5800, ‘forsook/abandoned’; Swete LXX [B] ἐνκατέλιπον) carries automated homograph gloss ‘restore; repair’ (עָזַב II)—also overridden at vv. 10 and 13! Also overrides ‘spring; partridge-spring’ on עֵינֵי (H5869). Note Swete LXX (B) reads Ἀράδ (‘Arad’) for MT אֲרָם (‘Aram’) and renders Philistines as Φυλιστιείμ throughout ch. 10 (vv. 6, 7, 11).
 - *Septuagint (Swete LXX):* `Καὶ προσέθεντο οἱ υἱοὶ Ἰσραὴλ ποιῆσαι τὸ πονηρὸν ἐνώπιον Κυρίου, καὶ ἐδούλευσαν τοῖς Βααλεὶμ καὶ ταῖς Ἀσταρὼθ καὶ τοῖς θεοῖς Ἀρὰδ καὶ τοῖς θεοῖς Σιδῶνος καὶ τοῖς θεοῖς Μωὰβ καὶ τοῖς θεοῖς υἱῶν Ἀμμὼν καὶ τοῖς θεοῖς Φυλιστιείμ· καὶ ἐνκατέλιπον τὸν κύριον καὶ οὐκ ἐδούλευσαν αὐτῷ.`
 
@@ -2882,7 +2882,7 @@
 
 - **Analytical (OAV):** And [the] anger of YHWH burned against Israel, and he sold them into [the] hand of [the] Philistines and into [the] hand of [the] sons of Ammon.
 - **Literary (OLV):** So the anger of Yahweh burned against Israel, and he sold them into the hand of the Philistines and into the hand of the sons of Ammon.
-- **Dynamic (ODV):** Yahweh’s anger burned against Israel, and he handed them over to the Philistines and the Ammonites.
+- **Dynamic (ODV):** Yahweh’s anger burned against Israel, and he sold them to the Philistines and the Ammonites.
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (4th of 4 HTa אַף mis-tags in Judges, alongside 2:14, 2:20, 3:8): Token #2 אַף (H639, ‘nostril / anger’) is mis-tagged HTa (particle tag) in OSHB, whereas it is the regular noun subject of idiom וַיִּחַר־אַף יְהוָה (‘and the anger of Yahweh burned,’ Swete LXX [B] ὠργίσθη θυμῷ Κύριος). Translated strictly as ‘anger’ across all three tiers. Contains H3068 #3 of 7 in ch. 10. Dual oppression sets up both remaining major judge cycles: the Ammonites immediately under Jephthah (chs. 10–12) and the Philistines next under Samson (chs. 13–16).
 - *Septuagint (Swete LXX):* `καὶ ὠργίσθη θυμῷ Κύριος ἐν Ἰσραήλ, καὶ ἀπέδοτο αὐτοὺς ἐν χειρὶ Φυλιστιεὶμ καὶ ἐν χειρὶ υἱῶν Ἀμμών.`
 
@@ -2891,7 +2891,7 @@
 
 - **Analytical (OAV):** And they shattered and crushed [the] sons of Israel in that year—eighteen years—all [the] sons of Israel who [were] beyond the Jordan in [the] land of the Amorite, which [is] in Gilead.
 - **Literary (OLV):** In that year they shattered and crushed the sons of Israel—for eighteen years they oppressed all the sons of Israel who were beyond the Jordan in the land of the Amorites, which is in Gilead.
-- **Dynamic (ODV):** Starting that very year, they shattered and crushed the Israelites for eighteen years—afflicting all the Israelites living east of the Jordan in Gilead, the former land of the Amorites.
+- **Dynamic (ODV):** Starting that year, they shattered and crushed Israel for eighteen years, afflicting all Israelites east of the Jordan in Gilead, formerly Amorite land.
 - *Exegetical Note:* Striking rhyming verb pair וַיִּרְעֲצוּ וַיְרֹצְצוּ (Qal of רָעַץ H7492 ‘shatter,’ elsewhere only Exod 15:6, paired with Poel of רָצַץ H7533 ‘crush’—a vivid alliteration brilliantly mirrored in Swete LXX [B] ἔθλιψαν καὶ ἔθλασαν!). Temporal phrase בַּשָּׁנָה הַהִיא שְׁמֹנֶה עֶשְׂרֵה שָׁנָה (‘in that year, eighteen years’) marks the onset of an eighteen-year subjugation across Transjordanian Gilead (‘land of the Amorite,’ anticipating Jephthah’s legal brief in 11:19–22). Uses locked אֶרֶץ (H776).
 - *Septuagint (Swete LXX):* `καὶ ἔθλιψαν καὶ ἔθλασαν τοὺς υἱοὺς Ἰσραὴλ ἐν τῷ καιρῷ ἐκείνῳ δέκα ὀκτὼ ἔτη, τοὺς πάντας υἱοὺς Ἰσραὴλ τοὺς ἐν τῷ πέραν τοῦ Ἰορδάνου ἐν γῇ τοῦ Ἀμορρεὶ τοῦ ἐν Γαλαάδ.`
 
@@ -2900,7 +2900,7 @@
 
 - **Analytical (OAV):** And [the] sons of Ammon crossed-over the Jordan to fight also against Judah and against Benjamin and against [the] house of Ephraim; and it was greatly distressed for Israel.
 - **Literary (OLV):** The sons of Ammon also crossed the Jordan to fight against Judah, against Benjamin, and against the house of Ephraim, so that Israel was severely distressed.
-- **Dynamic (ODV):** The Ammonites even crossed the Jordan to attack Judah, Benjamin, and the tribe of Ephraim, leaving Israel in severe distress.
+- **Dynamic (ODV):** The Ammonites also crossed the Jordan to fight Judah, Benjamin, and Ephraim. Israel was severely distressed.
 - *Exegetical Note:* Ammonite raids spill westward across the Jordan into central Cisjordan (Judah, Benjamin, Ephraim), explaining why Ephraim later feels entitled to challenge Jephthah (12:1). Impersonal 3fs idiom וַתֵּצֶר לְיִשְׂרָאֵל מְאֹד (צָרַר II H3334, lit. ‘it became very narrow/straitened for Israel,’ cf. 2:15; Swete LXX [B] ἐθλίβη Ἰσραὴλ σφόδρα) conveys acute anguish. Overrides automated gloss ‘use as food’ on Niphal לְהִלָּחֵם (H3898, ‘to fight’). Particle גַּם (H1571) is genuinely tagged HTa here.
 - *Septuagint (Swete LXX):* `καὶ διέβησαν οἱ υἱοὶ Ἀμμὼν τὸν Ἰορδάνην παρατάξασθαι πρὸς Ἰούδαν καὶ Βενιαμεὶν καὶ πρὸς Ἐφράιμ· καὶ ἐθλίβη Ἰσραὴλ σφόδρα.`
 
@@ -2909,7 +2909,7 @@
 
 - **Analytical (OAV):** Then [the] sons of Israel cried-out to YHWH, saying, “We have sinned against you [sg.], both because we have forsaken our God and we have served the Baals.”
 - **Literary (OLV):** Then the sons of Israel cried out to Yahweh, saying, “We have sinned against you, because we have forsaken our God and have served the Baals.”
-- **Dynamic (ODV):** Then the Israelites cried out to Yahweh, “We have sinned against you! We have abandoned our God and worshiped the Baals.”
+- **Dynamic (ODV):** The Israelites cried to Yahweh, “We have sinned against you! We abandoned our God and worshiped the Baals.”
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL OVERRIDE (pausal 2ms Sp2fs mis-tag in ch. 10): Token #8 לָךְ (‘against you,’ Israel addressing YAHWEH!) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas it is a standard Masoretic pausal 2ms suffix (Swete LXX [B] σοι). Translated strictly masculine singular across all three tiers. Contains H3068 #4 of 7 (יְהוָה) and H430 #6 of 9 (אֱלֹהֵינוּ, the sole capitalized ‘God’ occurrence of H430 in ch. 10). Overrides automated gloss ‘restore; repair’ on עָזַבְנוּ (H5800, ‘we have forsaken’) and uses locked עָבַד (H5647) and בַּעַל (H1168). Uniquely in Judges, Israel explicitly confesses its sin—yet Yahweh tests whether their words reflect genuine repentance (vv. 11–16)!
 - *Septuagint (Swete LXX):* `καὶ ἐβόησαν οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον λέγοντες Ἡμάρτομέν σοι, ὅτι ἐνκατελίπομεν τὸν θεὸν καὶ ἐδουλεύσαμεν τῷ Βααλείμ.`
 
@@ -2918,7 +2918,7 @@
 
 - **Analytical (OAV):** And YHWH said to [the] sons of Israel, “[Did I] not [save you] from Egypt, and from the Amorite, and from [the] sons of Ammon, and from [the] Philistines?
 - **Literary (OLV):** And Yahweh said to the sons of Israel, “Did I not deliver you from the Egyptians, from the Amorites, from the sons of Ammon, and from the Philistines?
-- **Dynamic (ODV):** Yahweh answered the Israelites, “Did I not rescue you from the Egyptians, the Amorites, the Ammonites, and the Philistines?
+- **Dynamic (ODV):** Yahweh answered, “Did I not rescue you from the Egyptians, Amorites, Ammonites, and Philistines?
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 10, containing H3068 #5 of 7 (יְהוָה). Direct divine speech opens here and closes at v. 14—note that unlike 6:8, no human prophet intermediary is named (either Yahweh speaks directly, via oracle, or through an unnamed prophetic messenger). Syntactically, v. 11 begins an impassioned rhetorical anacoluthon: הֲלֹא מִמִּצְרַיִם ... leaves the main verb ‘did I not save you’ elliptically understood until וָאוֹשִׁיעָה אֶתְכֶם (‘and I saved you’) in v. 12! Together vv. 11–12 list seven historical oppressors matching the seven idols of v. 6.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς τοὺς υἱοὺς Ἰσραήλ Μὴ οὐχὶ ἐξ Αἰγύπτου καὶ ἀπὸ τοῦ Ἀμορραίου καὶ ἀπὸ υἱῶν Ἀμμὼν καὶ ἀπὸ Φυλιστιεὶμ`
 
@@ -2927,7 +2927,7 @@
 
 - **Analytical (OAV):** And [the] Sidonians and Amalek and Maon oppressed you [pl.], and you [pl.] cried-out to me, and I saved you [pl.] from their hand.
 - **Literary (OLV):** The Sidonians also, and the Amalekites and the Maonites, oppressed you, and you cried out to me, and I delivered you from their hand.
-- **Dynamic (ODV):** When the Sidonians, the Amalekites, and the Maonites oppressed you and you cried out to me, I rescued you from their grip.
+- **Dynamic (ODV):** When the Sidonians, Amalekites, and Maonites oppressed you and you cried out, I rescued you from their grip.
 - *Exegetical Note:* Completes the sevenfold list of past oppressors (vv. 11–12). While Egypt (Exodus), Amorites (Num 21), Ammon (Judg 3:13), Philistines (3:31), and Amalek (Exod 17; Judg 3:13; 6:3) are familiar, Sidonians (צִידוֹנִים, H6722) and Maon (מָעוֹן, H4584, Meunites of Transjordan/Arabia, cf. 1 Chr 4:41; 2 Chr 26:7) recall unrecorded or regional conflicts—notably, Swete LXX (B) reads Μαδιάμ (‘Midian’) for MT מָעוֹן (‘Maon’), a classic textual variant linking back to Gideon’s Midianite deliverance! Employs cohortative-form wayyiqtol וָאוֹשִׁיעָה (יָשַׁע H3467, ‘and I saved/delivered’).
 - *Septuagint (Swete LXX):* `καὶ Σιδωνίων καὶ Ἀμαλὴκ καὶ Μαδιάμ, οἳ ἔθλιψαν ὑμᾶς, καὶ ἐβοήσατε πρὸς μέ, καὶ ἔσωσα ὑμᾶς ἐκ χειρὸς αὐτῶν;`
 
@@ -2936,7 +2936,7 @@
 
 - **Analytical (OAV):** Yet you [pl.] have forsaken me and have served other gods; therefore I will not add [again] to save you [pl.].
 - **Literary (OLV):** Yet you abandoned me to serve other gods—so I will not deliver you again.
-- **Dynamic (ODV):** Yet you have abandoned me and worshiped other gods, so I will not rescue you anymore.
+- **Dynamic (ODV):** Yet you abandoned me to serve other gods. So I will not rescue you again.
 - *Exegetical Note:* Contains H430 #7 of 9 in ch. 10 (אֱלֹהִים אֲחֵרִים, lowercase ‘other gods’). Fronted pronoun וְאַתֶּם (‘yet YOU!’) sharpens the indictment, overriding automated glosses ‘thou’ (H859), ‘restore; repair’ on עֲזַבְתֶּם (H5800, ‘have forsaken’), and ‘forasmuch as’ on לָכֵן (H3651, ‘therefore’). Yahweh’s seeming refusal (לֹא־אוֹסִיף לְהוֹשִׁיעַ, ‘I will not continue/again save’; Swete LXX [B] οὐ προσθήσω τοῦ σῶσαι) exposes Israel’s habit of treating him as a convenient emergency rescuer while keeping their idols.
 - *Septuagint (Swete LXX):* `καὶ ὑμεῖς ἐγκατελίπετέ με καὶ ἐδουλεύσατε θεοῖς ἑτέροις· διὰ τοῦτο οὐ προσθήσω τοῦ σῶσαι ὑμᾶς.`
 
@@ -2945,7 +2945,7 @@
 
 - **Analytical (OAV):** Go and cry-out to the gods whom you [pl.] have chosen; let them save you [pl.] in [the] time of your [pl.] distress!”
 - **Literary (OLV):** Go cry for help to the gods you chose for yourselves; let them save you in the hour of your distress!”
-- **Dynamic (ODV):** Go cry out to the gods you have chosen! Let them rescue you in your time of trouble!”
+- **Dynamic (ODV):** Go cry to the gods you chose! Let them save you in your time of trouble!”
 - *Exegetical Note:* Contains H430 #8 of 9 in ch. 10 (הָאֱלֹהִים, lowercase ‘the gods’). Biting covenant irony echoing Deut 32:37–38 (and Josh 24:15, 22 ‘choose this day’): Yahweh tells Israel to test the powerlessness of the idols they chose (בְּחַרְתֶּם בָּם, H977). Overrides automated gloss ‘dearth; destitution’ on צָרַתְכֶם (‘your distress/trouble,’ H6869; Swete LXX [B] θλίψεως ὑμῶν). Closes Yahweh’s speech opened in v. 11.
 - *Septuagint (Swete LXX):* `πορεύεσθε καὶ βοήσατε πρὸς τοὺς θεοὺς οὓς ἐξελέξασθε ἑαυτοῖς, καὶ αὐτοὶ σωσάτωσαν ὑμᾶς ἐν καιρῷ θλίψεως ὑμῶν.`
 
@@ -2954,7 +2954,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel said to YHWH, “We have sinned! Do, you [sg.], to us according-to all the good in your [sg.] eyes; only deliver us, please, this day.”
 - **Literary (OLV):** The sons of Israel answered Yahweh, “We have sinned. Treat us according to whatever looks good in your eyes—only rescue us today, we plead.”
-- **Dynamic (ODV):** The Israelites answered Yahweh, “We have sinned. Deal with us however you consider good—just rescue us today!”
+- **Dynamic (ODV):** The Israelites answered Yahweh, “We have sinned. Deal with us however you see fit. Only rescue us today!”
 - *Exegetical Note:* Contains H3068 #6 of 7 in ch. 10 (יְהוָה). Israel’s second response drops all excuses and casts itself unconditionally upon Yahweh’s sovereign mercy: עֲשֵׂה־אַתָּה לָנוּ כְּכָל־הַטּוֹב בְּעֵינֶיךָ (locked עָשָׂה H6213 + locked טוֹב H2896, ‘do to us according to all that is good in your eyes’; cf. 1 Sam 3:18; 2 Sam 15:26; Swete LXX [B] κατὰ πᾶν τὸ ἀγαθὸν ἐν ὀφθαλμοῖς σου). Overrides automated gloss ‘spring’ on בְּעֵינֶיךָ (H5869) and ‘thou’ on אַתָּה (H859). Restrictive particle אַךְ (‘only,’ H389) is genuinely tagged HTa here.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον Ἡμάρτομεν, ποίησον σὺ ἡμῖν κατὰ πᾶν τὸ ἀγαθὸν ἐν ὀφθαλμοῖς σου· πλὴν ἐξελοῦ ἡμᾶς ἐν τῇ ἡμέρᾳ ταύτῃ.`
 
@@ -2963,7 +2963,7 @@
 
 - **Analytical (OAV):** And they put-away the gods of foreignness [foreign gods] from their midst and served YHWH; and his soul [being] grew-short [impatient] over [the] misery [trouble] of Israel.
 - **Literary (OLV):** Then they cast out the foreign gods from their midst and served Yahweh, and his soul grew impatient at Israel’s suffering.
-- **Dynamic (ODV):** So they banished the foreign gods from their community and worshiped Yahweh, and he could no longer endure watching Israel suffer.
+- **Dynamic (ODV):** So they put away the foreign gods and served Yahweh, and he could no longer bear to see Israel suffer.
 - *Exegetical Note:* Contains H3068 #7 of 7 (יְהוָה) and H430 #9 of 9 (אֱלֹהֵי הַנֵּכָר, lowercase ‘foreign gods,’ cf. Gen 35:2, 4; Josh 24:23). Genuine repentance in action (removing idols and serving Yahweh—note Swete LXX [B] adds μόνῳ ‘served the Lord alone’) meets one of the most poignant anthropopathisms in the Old Testament: וַתִּקְצַר נַפְשׁוֹ בַּעֲמַל יִשְׂרָאֵל (Qal of קָצַר H7114 ‘be short/impatient’ + locked נֶפֶשׁ H5315 ‘soul/being’ + עָמָל H5999 ‘misery/toil/trouble’; Swete LXX [B] ὠλιγώθη ἡ ψυχὴ αὐτοῦ ἐν κόπῳ Ἰσραήλ). The idiom ‘one’s soul grows short’ expresses intense emotional strain—either exasperated impatience (cf. Num 21:4; Judg 16:16; Zech 11:8) or anguished compassion that can no longer endure seeing the sufferer’s plight. OAV and OLV preserve the concrete Hebrew idiom while ODV brings out the compassionate inability to watch Israel suffer further.
 - *Septuagint (Swete LXX):* `καὶ ἐξέκλιναν τοὺς θεοὺς τοὺς ἀλλοτρίους ἐκ μέσου αὐτῶν, καὶ ἐδούλευσαν τῷ κυρίῳ μόνῳ· καὶ ὠλιγώθη ἡ ψυχὴ αὐτοῦ ἐν κόπῳ Ἰσραήλ.`
 
@@ -2972,7 +2972,7 @@
 
 - **Analytical (OAV):** Then [the] sons of Ammon were summoned-to-arms and encamped in Gilead; and [the] sons of Israel gathered-together and encamped at Mizpah.
 - **Literary (OLV):** Then the sons of Ammon were called to arms and encamped in Gilead, and the sons of Israel assembled and encamped at Mizpah.
-- **Dynamic (ODV):** Meanwhile, the Ammonites mobilized for war and set up camp in Gilead, while the Israelites assembled and camped at Mizpah.
+- **Dynamic (ODV):** Meanwhile, the Ammonites mobilized and camped in Gilead, while Israel assembled and camped at Mizpah.
 - *Exegetical Note:* Fifth and final WLC paragraph start of ch. 10, shifting directly from the covenant assembly to the Transjordanian battlefield. Niphal וַיִּצָּעֲקוּ (צָעַק H6817, ‘were mustered / called to arms,’ cf. 7:23–24; 12:1; Swete LXX [B] ἀνέβησαν ‘went up’) pits the Ammonite host in Gilead against Israel’s militia at הַמִּצְפָּה (‘Mizpah,’ lit. ‘Watchtower / Outlook-point,’ H4709, i.e., Mizpeh of Gilead in 11:11, 29, 34; Swete LXX [B] translates ἐν τῇ σκοπιᾷ ‘at the watchtower’).
 - *Septuagint (Swete LXX):* `Καὶ ἀνέβησαν οἱ υἱοὶ Ἀμμὼν καὶ παρενέβαλον ἐν Γαλαάδ, καὶ συνήχθησαν οἱ υἱοὶ Ἰσραὴλ καὶ παρενέβαλον ἐν τῇ σκοπιᾷ.`
 
@@ -2981,7 +2981,7 @@
 
 - **Analytical (OAV):** And the people, [the] commanders [officials] of Gilead, said each-man to his fellow, “Who [is] the man who will begin to fight against [the] sons of Ammon? He shall become head over all [the] inhabitants of Gilead.”
 - **Literary (OLV):** So the people—the commanders of Gilead—asked one another, “Who is the man who will first move to fight the sons of Ammon? He will be made head over all who dwell in Gilead.”
-- **Dynamic (ODV):** The people—that is, the commanders of Gilead—asked one another, “Who will take the lead in fighting the Ammonites? Whoever does will become the ruler over everyone living in Gilead.”
+- **Dynamic (ODV):** The people, Gilead’s commanders, asked one another, “Who will lead the fight against Ammon? Whoever does will rule over everyone in Gilead.”
 - *Exegetical Note:* Sets up the desperate recruitment of the outcast Jephthah in ch. 11! Appositional subject הָעָם שָׂרֵי גִלְעָד (lit. ‘the people, the commanders [locked שַׂר H8269] of Gilead’; Swete LXX [B] ὁ λαὸς οἱ ἄρχοντες Γαλαάδ) underscores the leadership vacuum: Israel has an army camped at Mizpah, yet no deliverer raised up! Overrides three OSHB automated gloss traps: Hiphil יָחֵל (locked חָלַל H2490, ‘begin,’ glossed ‘pollute; defile; profane’), Niphal לְהִלָּחֵם (H3898, ‘to fight,’ glossed ‘use as food’), and לְרֹאשׁ (H7218, ‘head / chieftain,’ glossed ‘Rôsh’).
 - *Septuagint (Swete LXX):* `καὶ εἶπον ὁ λαὸς οἱ ἄρχοντες Γαλαάδ, ἀνὴρ πρὸς τὸν πλησίον αὐτοῦ Τίς ὁ ἀνὴρ ὅστις ἂν ἄρξηται παρατάξασθαι πρὸς υἱοὺς Ἀμμών, καὶ ἔσται εἰς ἄρχοντα πᾶσιν τοῖς κατοικοῦσιν Γαλαάδ;`
 
@@ -2994,7 +2994,7 @@
 
 - **Analytical (OAV):** Now Jephthah the Gileadite was a mighty-man of valor [strength], and he [was the] son of a prostitute woman; and Gilead fathered Jephthah.
 - **Literary (OLV):** Jephthah the Gileadite was a mighty warrior, though he was the son of a prostitute; Gilead himself had fathered Jephthah.
-- **Dynamic (ODV):** Now Jephthah the Gileadite was a formidable warrior. His mother was a prostitute, and his father was a man named Gilead.
+- **Dynamic (ODV):** Jephthah the Gileadite was a formidable warrior. His mother was a prostitute, and his father was Gilead.
 - *Exegetical Note:* CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 11: 40 strictly prose verses (0 line breaks), 663 WLC tokens, strictly 14× H3068 (יְהוָה: vv. 9, 10, 11, 21, 23, 24, 27, 29, 30, 31, 32, 35, 36 [2×]), 0× H3069 / 0× H136, 4× H430 (אֱלֹהִים: 3× capitalized ‘God’ at vv. 21, 23, 24b; 1× lowercase ‘your god’ for Chemosh at v. 24a), 1 Ketiv/Qere pair (v. 37), 6 WLC paragraph starts (vv. 1, 4, 12, 29, 32, 34), 2 OSHB Sp2fs mis-tags for pausal 2ms (vv. 12, 27), 1 OSHB Sp1cp mis-tag on 3ms מִמֶּנּוּ (v. 34), and 40/40 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 11. Opens Jephthah’s dramatic biography by contrasting his martial stature—locked גִּבּוֹר חַיִל (H1368 + H2428, ‘mighty warrior,’ identical to Gideon’s greeting in 6:12; Swete LXX [B] ἐπηρμένος δυνάμει)—with his social stigma as בֶּן־אִשָּׁה זוֹנָה (‘son of a prostitute,’ H2181). Notice his father bears the eponymous regional name גִּלְעָד (Gilead, H1568), while יִפְתָּח (Jephthah, H3316) means ‘He [God] opens’ (ironically foreshadowing his rash ‘opening’ of his mouth in vv. 35–36!).
 - *Septuagint (Swete LXX):* `Καὶ Ἰεφθάε ὁ Γαλααδείτης ἐπηρμένος δυνάμει· καὶ αὐτὸς υἱὸς γυναικὸς πόρνης, ἣ ἐγέννησεν τῷ Γαλαὰδ τὸν Ἰεφθάε.`
 
@@ -3003,7 +3003,7 @@
 
 - **Analytical (OAV):** And [the] wife of Gilead bore sons to him; and [the] sons of the wife grew-up and drove-out Jephthah, and they said to him, “You [sg.] shall not inherit in [the] house of our father, for [the] son of another woman [are] you [sg.].”
 - **Literary (OLV):** Gilead’s wife also bore him sons. When those sons came of age, they forced Jephthah away and declared, “You will inherit nothing from our father’s household, since you were born to another woman.”
-- **Dynamic (ODV):** Gilead’s wife also bore him sons, and when they grew up, they drove Jephthah away, telling him, “You will not receive any inheritance in our father’s estate, because you are the son of another woman.”
+- **Dynamic (ODV):** Gilead’s wife also bore him sons. When they grew up, they drove Jephthah away and told him, “You won’t receive any inheritance in our father’s estate, because you’re the son of another woman.”
 - *Exegetical Note:* Like Abimelech (9:18), Jephthah is marginalized by half-brothers on maternal grounds—Piel וַיְגָרְשׁוּ (גָּרַשׁ H1644, ‘drove out/expelled’) denies him tribal inheritance (לֹא־תִנְחַל, נָחַל H5157) as בֶּן־אִשָּׁה אַחֶרֶת (‘son of another woman,’ H312; Swete LXX [B] sharper γυναικὸς ἑταίρας ‘a courtesan/harlot woman’). Overrides automated gloss ‘thou’ on אָתָּה (H859).
 - *Septuagint (Swete LXX):* `καὶ ἔτεκεν ἡ γυνὴ Γαλαὰδ αὐτῷ υἱούς· καὶ ἡδρύνθησαν οἱ υἱοὶ τῆς γυναικός, καὶ ἐξέβαλον τὸν Ἰεφθάε καὶ εἶπαν αὐτῷ Οὐ κληρονομήσεις ἐν τῷ οἴκῳ τοῦ πατρὸς ἡμῶν, ὅτι υἱὸς γυναικὸς ἑταίρας σύ.`
 
@@ -3012,7 +3012,7 @@
 
 - **Analytical (OAV):** So Jephthah fled from [the] face [presence] of his brothers and dwelt in [the] land of Tob; and empty [worthless] men gathered-themselves to Jephthah and went-out with him.
 - **Literary (OLV):** So Jephthah fled from his brothers and settled in the land of Tob; worthless men rallied to him and went out on raids at his side.
-- **Dynamic (ODV):** So Jephthah fled from his half-brothers and settled in the land of Tob. There a band of reckless outlaws gathered around him and went out on raids with him.
+- **Dynamic (ODV):** So Jephthah fled from his half-brothers and settled in the land of Tob. Reckless outlaws gathered around him and went on raids with him.
 - *Exegetical Note:* Jephthah becomes a frontier freebooter in אֶרֶץ טוֹב (‘the land of Tob,’ locked אֶרֶץ H776 + H2897, north of Gilead near southern Aram, cf. 2 Sam 10:6, 8; Swete LXX [B] ἐν γῇ Τώβ). Strikingly, his followers are אֲנָשִׁים רֵיקִים (‘empty/worthless men,’ H7386; Swete LXX [B] ἄνδρες κενοί)—the exact phrase used for Abimelech’s hired mercenaries in 9:4! Verb וַיֵּצְאוּ עִמּוֹ (‘went out with him’) carries the military sense of launching armed raids (cf. David’s outlaw band in 1 Sam 22:2).
 - *Septuagint (Swete LXX):* `καὶ ἔφυγεν Ἰεφθάε ἀπὸ προσώπου ἀδελφῶν αὐτοῦ, καὶ ᾤκησεν ἐν γῇ Τώβ· καὶ συνεστράφησαν πρὸς Ἰεφθάε ἄνδρες κενοί, καὶ ἐξῆλθον μετ᾽ αὐτοῦ.`
 
@@ -3048,7 +3048,7 @@
 
 - **Analytical (OAV):** And Jephthah said to [the] elders of Gilead, “Did you [pl.] not hate me and drive me out from [the] house of my father? And why have you [pl.] come to me now, when [there is] distress to you [pl.]?”
 - **Literary (OLV):** Jephthah answered the elders of Gilead, “Were you not the ones who hated me and expelled me from my father’s household? Why turn to me now, in the hour of your distress?”
-- **Dynamic (ODV):** Jephthah replied to the elders of Gilead, “Did you not hate me and throw me out of my father’s house? Why are you coming to me now just because you are in trouble?”
+- **Dynamic (ODV):** Jephthah replied to the elders of Gilead, “Didn’t you hate me and throw me out of my father’s house? Why are you coming to me now just because you’re in trouble?”
 - *Exegetical Note:* Jephthah exposes their opportunism, recalling his expulsion (וַתְּגָרְשׁוּנִי, echoing v. 2) and confronting them with כַּאֲשֶׁר צַר לָכֶם (‘when you are in distress,’ verb צָרַר II / adj. צַר ‘be straitened/in distress,’ H6862—CRITICAL OSHB GLOSS OVERRIDE: automated gloss falsely says ‘pebble; flint’ from homograph צֹר!). Notice Swete LXX (B) adds a third verb καὶ ἐξαπεστείλατέ με ἀφ᾽ ὑμῶν (‘and sent me away from you’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰεφθάε τοῖς πρεσβυτέροις Γαλαάδ Οὐχὶ ὑμεῖς ἐμισήσατέ με, καὶ ἐξεβάλετέ με ἐκ τοῦ οἴκου τοῦ πατρός μου, καὶ ἐξαπεστείλατέ με ἀφ᾽ ὑμῶν; καὶ διὰ τί ἤλθατε πρὸς μὲ νῦν ἡνίκα χρῄζετε;`
 
@@ -3057,7 +3057,7 @@
 
 - **Analytical (OAV):** And [the] elders of Gilead said to Jephthah, “Therefore now we have turned-back to you [sg.], so that you [sg.] may go with us and fight against [the] sons of Ammon, and you [sg.] shall become to us for a head, for all [the] inhabitants of Gilead.”
 - **Literary (OLV):** The elders of Gilead said to Jephthah, “That is why we have turned to you now, that you may go with us and fight against the sons of Ammon, and become head over us, over all the inhabitants of Gilead.”
-- **Dynamic (ODV):** The elders of Gilead answered Jephthah, “That is precisely why we have come back to you now. Come with us and fight the Ammonites, and you will become the ruler over all of us who live in Gilead.”
+- **Dynamic (ODV):** The elders of Gilead answered, “That’s why we’ve come back to you now. Come with us and fight the Ammonites, and you’ll be ruler over everyone who lives in Gilead.”
 - *Exegetical Note:* Confronted by Jephthah, the elders sweeten their bid to the full 10:18 offer: permanent civil sovereignty as לְרֹאשׁ לְכֹל יֹשְׁבֵי גִלְעָד (‘head over all the inhabitants of Gilead,’ H7218—overrides automated gloss ‘Rôsh’; Swete LXX [B] εἰς ἄρχοντα). Also overrides ‘forasmuch as’ on לָכֵן (H3651, ‘therefore / that is why’) and ‘use as food’ on וְנִלְחַמְתָּ (H3898, ‘and fight’).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν οἱ πρεσβύτεροι Γαλαὰδ πρὸς Ἰεφθάε Διὰ τοῦτο νῦν ἐπεστρέψαμεν πρὸς σέ, καὶ πορεύσῃ μεθ᾽ ἡμῶν καὶ παρατάξῃ πρὸς υἱοὺς Ἀμμών· καὶ ἔσῃ ἡμῖν εἰς ἄρχοντα, πᾶσιν τοῖς οἰκοῦσιν Γαλαάδ.`
 
@@ -3066,7 +3066,7 @@
 
 - **Analytical (OAV):** And Jephthah said to [the] elders of Gilead, “If you [pl.] [are] bringing me back to fight against [the] sons of Ammon, and YHWH gives them before me, [shall] I myself become to you [pl.] for a head?”
 - **Literary (OLV):** Jephthah said to the elders of Gilead, “If you bring me back to fight against the sons of Ammon and Yahweh delivers them before me, will I indeed become your head?”
-- **Dynamic (ODV):** Jephthah asked the elders of Gilead, “If you bring me back to fight the Ammonites and Yahweh hands them over to me, will I truly become your ruler?”
+- **Dynamic (ODV):** Jephthah asked the elders of Gilead, “If you bring me back to fight the Ammonites and Yahweh hands them over to me, will I really become your ruler?”
 - *Exegetical Note:* Contains H3068 #1 of 14 in ch. 11 (יְהוָה, ‘YHWH/Yahweh’). Shrewdly, Jephthah frames his bargain in theological terms (וְנָתַן יְהוָה אוֹתָם לְפָנָי, ‘and Yahweh gives them before me’) while locking down his personal ambition with emphatic 1cs pronoun אָנֹכִי (‘I myself—will I become your head?’; Swete LXX [B] reads as an interrogative confirmation, matching MT’s conditional negotiation). Overrides automated glosses ‘thou’ (H859), ‘use as food’ (H3898), and ‘Rôsh’ (H7218).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰεφθάε πρὸς τοὺς πρεσβυτέρους Γαλαάδ Εἰ ἐπιστρέφετέ με ὑμεῖς παρατάξασθαι ἐν υἱοῖς Ἀμμὼν καὶ παραδῷ Κύριος αὐτοὺς ἐνώπιον ἐμοῦ, καὶ ἐγὼ ἔσομαι ὑμῖν εἰς ἄρχοντα;`
 
@@ -3075,7 +3075,7 @@
 
 - **Analytical (OAV):** And [the] elders of Gilead said to Jephthah, “YHWH shall be [a] hearer [witness] between us, if not according-to your [sg.] word so we will do!”
 - **Literary (OLV):** The elders of Gilead answered Jephthah, “Yahweh himself hears and stands witness between us: we will surely carry out your word.”
-- **Dynamic (ODV):** The elders of Gilead replied to Jephthah, “Yahweh himself is our witness—we will certainly do just as you have said.”
+- **Dynamic (ODV):** The elders of Gilead replied, “Yahweh himself is our witness. We’ll do just as you’ve said.”
 - *Exegetical Note:* Contains H3068 #2 of 14 in ch. 11 (יְהוָה). Solemn covenant oath formula: יְהוָה יִהְיֶה שֹׁמֵעַ בֵּינוֹתֵינוּ (lit. ‘Yahweh shall be hearing/a witness between us,’ locked שָׁמַע H8085; Swete LXX [B] jussive Κύριος ἔστω ἀκούων), followed by Hebrew self-imprecatory oath syntax אִם־לֹא כִדְבָרְךָ כֵּן נַעֲשֶׂה (‘if we do not act according to your word [locked דָּבָר H1697 + עָשָׂה H6213], [may Yahweh punish us!]’—i.e., ‘we will surely do so!’). Overrides automated gloss ‘forasmuch as’ on כֵּן (H3651).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν οἱ πρεσβύτεροι Γαλαὰδ πρὸς Ἰεφθάε Κύριος ἔστω ἀκούων ἀνὰ μέσον ἡμῶν εἰ μὴ κατὰ τὸ ῥῆμά σου οὕτως ποιήσομεν.`
 
@@ -3095,7 +3095,7 @@
 
 - **Analytical (OAV):** And Jephthah sent messengers to [the] king of [the] sons of Ammon, saying, “What [is there] to me and to you [sg.], that you [sg.] have come to me to fight against my land?”
 - **Literary (OLV):** Then Jephthah sent messengers to the king of the sons of Ammon, saying, “What have you against me, that you have come against me to fight in my land?”
-- **Dynamic (ODV):** Then Jephthah sent messengers to the king of the Ammonites to ask, “What quarrel do you have with me that you have invaded my land to wage war?”
+- **Dynamic (ODV):** Then Jephthah sent messengers to the king of the Ammonites to ask, “What quarrel do you have with me that you’ve invaded my land to wage war?”
 - *Exegetical Note:* Third WLC paragraph start of ch. 11, opening an extraordinary piece of ancient Near Eastern diplomatic jurisprudence (vv. 12–28). CRITICAL OSHB MORPHOLOGICAL OVERRIDE (#1 of 2 pausal 2ms Sp2fs mis-tags in ch. 11): Token #11 וָלָךְ (‘and to you,’ in idiom מַה־לִּי וָלָךְ ‘what is between me and you?,’ cf. 2 Sam 16:10; 1 Kgs 17:18; John 2:4) is mis-tagged HC/R/Sp2fs (2nd feminine singular!) in OSHB, whereas Jephthah is addressing the KING of Ammon (male, confirmed by 2ms בָאתָ; Swete LXX [B] Τί ἐμοὶ καὶ σοί). It is a standard Masoretic pausal 2ms suffix and is rendered masculine singular across all three tiers. Uses locked מֶלֶךְ (H4428) and אֶרֶץ (H776), and overrides ‘use as food’ on לְהִלָּחֵם (H3898).
 - *Septuagint (Swete LXX):* `Καὶ ἀπέστειλεν Ἰεφθάε ἀγγέλους πρὸς βασιλέα υἱῶν Ἀμμὼν λέγων Τί ἐμοὶ καὶ σοί, ὅτι ἦλθες πρὸς μὲ τοῦ παρατάξασθαι ἐν τῇ γῇ μου;`
 
@@ -3104,7 +3104,7 @@
 
 - **Analytical (OAV):** And [the] king of [the] sons of Ammon said to [the] messengers of Jephthah, “Because Israel took my land when he came-up from Egypt, from Arnon even to the Jabbok and to the Jordan; and now restore them in peace!”
 - **Literary (OLV):** The king of the sons of Ammon replied to Jephthah’s messengers, “Because Israel seized my land upon coming up from Egypt, from the Arnon as far as the Jabbok and on to the Jordan—so restore those territories in peace.”
-- **Dynamic (ODV):** The king of the Ammonites replied to Jephthah’s messengers, “Because when Israel came up out of Egypt, they seized my territory from the Arnon River to the Jabbok River and all the way to the Jordan. Now give those lands back peacefully.”
+- **Dynamic (ODV):** The Ammonite king replied to Jephthah’s messengers, “When Israel came up from Egypt, they seized my land from the Arnon to the Jabbok and to the Jordan. Now return those lands peacefully.”
 - *Exegetical Note:* The Ammonite king stakes an expansive territorial claim over the entire Transjordanian plateau between the Arnon gorge (south, H769), the Jabbok river (north, H2999), and the Jordan valley (west, H3383)—land Israel had actually conquered from Amorite King Sihon (Num 21:21–31), not Ammon! Feminine plural suffix אֶתְהֶן (‘them [fem.],’ referring to the disputed territories/cities) pairs with locked שָׁלוֹם (H7965, ‘in peace’). Note Swete LXX (B) appends καὶ πορεύσομαι (‘and I will depart’) at the close of the king’s demand.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν βασιλεὺς υἱῶν Ἀμμὼν πρὸς τοὺς ἀγγέλους Ἰεφθάε Ὅτι ἔλαβεν Ἰσραὴλ τὴν γῆν μου ἐν τῷ ἀναβαίνειν αὐτὸν ἐξ Αἰγύπτου ἀπὸ Ἀρνὼν καὶ ἕως Ἰαβὸκ καὶ ἕως τοῦ Ἰορδάνου· καὶ νῦν ἐπίστρεψον αὐτὰς ἐν εἰρήνῃ, καὶ πορεύσομαι.`
 
@@ -3113,7 +3113,7 @@
 
 - **Analytical (OAV):** And Jephthah added again and sent messengers to [the] king of [the] sons of Ammon,
 - **Literary (OLV):** Jephthah sent messengers once again to the king of the sons of Ammon,
-- **Dynamic (ODV):** Jephthah sent messengers back to the king of the Ammonites a second time,
+- **Dynamic (ODV):** Jephthah sent messengers to the king of the Ammonites a second time,
 - *Exegetical Note:* Hiphil idiom וַיּוֹסֶף עוֹד ... וַיִּשְׁלַח (‘added again and sent,’ i.e., ‘sent a second time,’ H3254 + H5750; Swete LXX [B] προσέθηκεν ἔτι καὶ ἀπέστειλεν) introduces Jephthah’s sweeping four-part legal rebuttal (historical, theological, comparative, and prescriptive) across vv. 15–27.
 - *Septuagint (Swete LXX):* `καὶ προσέθηκεν ἔτι Ἰεφθάε καὶ ἀπέστειλεν ἀγγέλους πρὸς βασιλέα υἱῶν Ἀμμών,`
 
@@ -3122,7 +3122,7 @@
 
 - **Analytical (OAV):** and he said to him, “Thus says Jephthah: Israel did not take [the] land of Moab or [the] land of [the] sons of Ammon.
 - **Literary (OLV):** and said to him, “Thus says Jephthah: Israel did not take the land of Moab or the land of the sons of Ammon.
-- **Dynamic (ODV):** with this reply: “This is what Jephthah says: Israel did not seize the land of Moab or the land of the Ammonites.
+- **Dynamic (ODV):** with this reply: “Thus says Jephthah: Israel did not seize the land of Moab or the land of the Ammonites.
 - *Exegetical Note:* Formal royal/diplomatic messenger formula כֹּה אָמַר יִפְתָּח (‘Thus says Jephthah,’ H3541 + H559; Swete LXX [B] Οὕτω λέγει Ἰεφθάε) opens Jephthah’s lengthy address running continuously through v. 27. Strikingly, Jephthah immediately links Moab alongside Ammon (אֶרֶץ מוֹאָב וְאֶת־אֶרֶץ בְּנֵי עַמּוֹן, locked אֶרֶץ H776)—anticipating his reference to Moab’s history, Balak, and Chemosh in vv. 17–18, 24–25, since the disputed plateau north of the Arnon had once belonged to Moab before Sihon conquered it (Num 21:26)!
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ Οὕτω λέγει Ἰεφθάε Οὐκ ἔλαβεν Ἰσραὴλ τὴν γῆν Μωὰβ καὶ τὴν γῆν υἱῶν Ἀμμών.`
 
@@ -3140,7 +3140,7 @@
 
 - **Analytical (OAV):** And Israel sent messengers to [the] king of Edom, saying, ‘Let me cross-over, please, through your [sg.] land’; but [the] king of Edom did not listen. And also to [the] king of Moab he sent, but he was not willing; so Israel stayed in Kadesh.
 - **Literary (OLV):** Then Israel sent messengers to the king of Edom, saying, ‘Please let us pass through your land,’ but the king of Edom would not listen. They also sent to the king of Moab, but he would not consent. So Israel remained at Kadesh.
-- **Dynamic (ODV):** From there Israel sent messengers to the king of Edom, saying, ‘Please let us pass through your land,’ but the king of Edom refused to listen. They sent the same request to the king of Moab, and he also refused. So Israel stayed at Kadesh.
+- **Dynamic (ODV):** From there Israel sent messengers to the king of Edom, saying, ‘Please let us pass through your land,’ but the king of Edom refused to listen. They sent the same request to the king of Moab, and he refused too. So Israel stayed at Kadesh.
 - *Exegetical Note:* Recalls Israel’s peaceful diplomacy toward Edom (Num 20:14–21) and adds an unrecorded parallel embassy to the king of Moab (whose territory Israel was likewise forbidden by Yahweh to seize, Deut 2:9). Uses cohortative 1cs אֶעְבְּרָה־נָּא (lit. ‘let me pass through,’ speaking for collective Israel) alongside locked מֶלֶךְ (H4428), שָׁמַע (H8085), and אֶרֶץ (H776).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν Ἰσραὴλ ἀγγέλους πρός βασιλέα Ἐδὼμ λέγων Παρελεύσομαι δὴ ἐν τῇ γῇ σου· καὶ οὐκ ἤκουσεν βασιλεύς Ἐδώμ· καὶ πρὸς βασιλέα Μωὰβ ἀπέστειλεν, καὶ οὐκ εὐδόκησεν. καὶ ἐκάθισεν Ἰσραὴλ ἐν Καδής,`
 
@@ -3149,7 +3149,7 @@
 
 - **Analytical (OAV):** Then he went through the wilderness and skirted [the] land of Edom and [the] land of Moab, and came from [the] sunrise [east] to [the] land of Moab, and they encamped beyond Arnon; and they did not enter within [the] border of Moab, for Arnon [was the] border of Moab.
 - **Literary (OLV):** Then they journeyed through the wilderness, skirted the land of Edom and the land of Moab, arrived on the east side of the land of Moab, and camped beyond the Arnon; they did not enter the territory of Moab, for the Arnon was the border of Moab.
-- **Dynamic (ODV):** Next they marched through the wilderness, going all the way around Edom and Moab until they came to the east side of Moab. They camped on the other side of the Arnon River without ever crossing into Moab’s territory, because the Arnon formed Moab’s border.
+- **Dynamic (ODV):** Next they marched through the wilderness, going around Edom and Moab, until they reached the east side of Moab. They camped beyond the Arnon without crossing into Moab’s territory, because the Arnon formed Moab’s border.
 - *Exegetical Note:* Closely parallels Num 21:11–13 and Deut 2:8–9, proving Israel scrupulously respected Moab’s boundary at the Arnon gorge (גְּבוּל מוֹאָב, H1366). Note archaic paragogic nun on wayyiqtol וַיַּחֲנוּן (‘and they encamped,’ חָנָה H2583 + Sn) and directional phrase מִמִּזְרַח־שֶׁמֶשׁ (‘from the rising of the sun / east side,’ H4217 + H8121; Swete LXX [B] ἀπὸ ἀνατολῶν ἡλίου). Overrides automated gloss ‘mouth’ on בַּמִּדְבָּר (H4057).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη ἐν τῇ ἐρήμῳ, καὶ ἐκύκλωσεν τὴν γῆν Ἐδὼμ καὶ τὴν Μωάβ· καὶ ἦλθεν ἀπὸ ἀνατολῶν ἡλίου τῇ γῇ Μωὰβ καὶ παρενέβαλον ἐν πέραν Ἀρνών, καὶ οὐκ εἰσῆλθεν ἐν ὁρίοις Μωάβ, ὅτι Ἀρνὼν ὅριον Μωάβ.`
 
@@ -3167,7 +3167,7 @@
 
 - **Analytical (OAV):** But Sihon did not trust Israel to cross-over through his border [territory]; so Sihon gathered all his people, and they encamped at Jahaz, and he fought with Israel.
 - **Literary (OLV):** But Sihon did not trust Israel to pass through his territory; so Sihon gathered all his people, encamped at Jahaz, and fought against Israel.
-- **Dynamic (ODV):** Sihon, however, did not trust Israel to pass through his territory. He mobilized his entire army, camped at Jahaz, and attacked Israel.
+- **Dynamic (ODV):** Sihon did not trust Israel to pass through his territory. He mobilized his army, camped at Jahaz, and attacked Israel.
 - *Exegetical Note:* Follows Num 21:23 verbatim in substance: Sihon was the aggressor! Uses locked Hiphil הֶאֱמִין (אָמַן H539, ‘did not trust,’ overriding automated OSHB gloss ‘confirm; support; foster-father’; Swete LXX [B] οὐκ ἐνεπίστευσεν) and overrides ‘use as food’ on וַיִּלָּחֶם (H3898, ‘fought’). Directional בְּיָהְצָה (‘at Jahaz,’ H3096; Swete LXX [B] εἰς Ἰάσα) locates the decisive battle on the eastern plateau.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐνεπίστευσεν Σηὼν τῷ Ἰσραὴλ παρελθεῖν ἐν ὁρίῳ αὐτοῦ· καὶ συνῆξεν Σηὼν τὸν πάντα λαὸν αὐτοῦ, καὶ παρενέβαλον εἰς Ἰάσα, καὶ παρετάξατο πρὸς Ἰσραήλ.`
 
@@ -3176,7 +3176,7 @@
 
 - **Analytical (OAV):** And YHWH, [the] God of Israel, gave Sihon and all his people into [the] hand of Israel, and they struck them; so Israel possessed all [the] land of the Amorite, [the] inhabitant of that land.
 - **Literary (OLV):** And Yahweh, the God of Israel, delivered Sihon and all his people into the hand of Israel, and they defeated them; so Israel took possession of all the land of the Amorites, the inhabitants of that land.
-- **Dynamic (ODV):** Then Yahweh, the God of Israel, handed Sihon and his entire army over to Israel, and Israel defeated them and took possession of all the territory of the Amorites who lived there.
+- **Dynamic (ODV):** Then Yahweh, the God of Israel, handed Sihon and his army over to Israel. Israel defeated them and took possession of all the territory of the Amorites who lived there.
 - *Exegetical Note:* Contains H3068 #4 of 14 (יְהוָה) and H430 #1 of 4 (אֱלֹהֵי־יִשְׂרָאֵל, ‘God of Israel’). Pivots from historical narrative to theological title-deed: Yahweh personally granted Amorite territory to Israel (וַיִּירַשׁ, יָרַשׁ H3423, ‘took possession of / inherited,’ the key root repeated six times across vv. 21–24!). Uses locked אֶרֶץ (H776, 2×).
 - *Septuagint (Swete LXX):* `καὶ παρέδωκεν Κύριος ὁ θεὸς Ἰσραὴλ τὸν Σηὼν καὶ πάντα τὸν λαὸν αὐτοῦ ἐν χειρὶ Ἰσραήλ, καὶ ἐπάταξεν αὐτόν· καὶ ἐκληρονόμησεν Ἰσραὴλ τὴν πᾶσαν γῆν τοῦ Ἀμορραίου τοῦ κατοικοῦντος τὴν γῆν ἐκείνην,`
 
@@ -3185,7 +3185,7 @@
 
 - **Analytical (OAV):** And they possessed all [the] territory [border] of the Amorite, from Arnon even to the Jabbok, and from the wilderness even to the Jordan.
 - **Literary (OLV):** They possessed all the territory of the Amorites, from the Arnon to the Jabbok and from the wilderness to the Jordan.
-- **Dynamic (ODV):** They took over the entire Amorite territory, stretching from the Arnon River to the Jabbok River and from the eastern wilderness to the Jordan.
+- **Dynamic (ODV):** They took over the Amorite territory from the Arnon to the Jabbok and from the eastern wilderness to the Jordan.
 - *Exegetical Note:* Echoes the Ammonite king’s exact boundary coordinates from v. 13 (Arnon, Jabbok, Jordan, plus the eastern desert הַמִּדְבָּר, H4057—overriding automated gloss ‘mouth’) to prove that the entire zone was legally conquered Amorite land, not Ammonite land! Note Swete LXX (B) omits the opening verb וַיִּירְשׁוּ אֵת כָּל־גְּבוּל הָאֱמֹרִי, folding the boundary list directly into v. 21.
 - *Septuagint (Swete LXX):* `ἀπὸ Ἀρνὼν καὶ ἕως τοῦ Ἰαβὸκ καὶ ἀπὸ τῆς ἐρήμου ἕως τοῦ Ἰορδάνου.`
 
@@ -3194,7 +3194,7 @@
 
 - **Analytical (OAV):** And now YHWH, [the] God of Israel, has dispossessed the Amorite from before his people Israel, and [should] you [sg.] possess it [lit. him]?
 - **Literary (OLV):** Now that Yahweh, the God of Israel, has dispossessed the Amorites before his people Israel, do you claim the right to possess it?
-- **Dynamic (ODV):** So it was Yahweh, the God of Israel, who drove out the Amorites ahead of his people Israel—and now do you expect to take it away from us?
+- **Dynamic (ODV):** It was Yahweh, the God of Israel, who drove out the Amorites ahead of his people Israel. Do you now expect to take it away from us?
 - *Exegetical Note:* Contains H3068 #5 of 14 (יְהוָה) and H430 #2 of 4 (אֱלֹהֵי יִשְׂרָאֵל, ‘God of Israel’). Crisp wordplay on Hiphil vs Qal of יָרַשׁ (H3423): Yahweh ‘dispossessed’ (הוֹרִישׁ) the Amorite, so how dare Ammon ‘possess’ (תִּירָשֶׁנּוּ, lit. ‘possess him/it’—3ms suffix referring either to the Amorite’s territory or Israel) what Yahweh awarded? Overrides automated gloss ‘thou’ on וְאַתָּה (H859).
 - *Septuagint (Swete LXX):* `καὶ νῦν Κύριος ὁ θεὸς Ἰσραὴλ ἐξῆρεν τὸν Ἀμορραῖον ἀπὸ προσώπου λαοῦ αὐτοῦ Ἰσραήλ, καὶ σὺ κληρονομήσεις αὐτόν;`
 
@@ -3212,7 +3212,7 @@
 
 - **Analytical (OAV):** And now, [are] you [sg.] any better than Balak son of Zippor, king of Moab? Contending did he ever contend with Israel, or fighting did he ever fight against them,
 - **Literary (OLV):** Moreover, are you superior to Balak son of Zippor, king of Moab? Did he ever truly contend with Israel, or ever raise war against them?
-- **Dynamic (ODV):** Besides, are you any better than King Balak son of Zippor of Moab? Did he ever dispute this land with Israel or go to war against them over it?
+- **Dynamic (ODV):** Besides, are you any better than Balak son of Zippor, king of Moab? Did he ever dispute this land with Israel or go to war over it?
 - *Exegetical Note:* Third argument (historical precedent): triple emphatic doubling—הֲטוֹב טוֹב (locked טוֹב H2896, ‘any better’), הֲרוֹב רָב (inf. abs. + Qatal of רִיב H7378, ‘did he ever contend/dispute,’ overriding automated gloss ‘displaying contention against him’), and אִם־נִלְחֹם נִלְחַם (inf. abs. + Qatal of לָחַם H3898, ‘or ever fight,’ overriding ‘use as food’). Recalls Balak of Moab (Num 22–24; Josh 24:9), who hired Balaam to curse Israel yet never actually waged war or reclaimed the Arnon–Jabbok plateau!
 - *Septuagint (Swete LXX):* `καὶ νῦν μὴ ἐν ἀγαθῷ ἀγαθώτερος σὺ ὑπὲρ Βαλὰκ υἱὸν Σεπφὼρ βασιλέα Μωάβ; μὴ μαχόμενος ἐμαχέσατο μετὰ Ἰσραὴλ ἢ πολεμῶν ἐπολέμησεν αὐτόν`
 
@@ -3221,7 +3221,7 @@
 
 - **Analytical (OAV):** while Israel dwelt in Heshbon and in its daughters [villages], and in Aroer and in its daughters [villages], and in all the cities which [are] upon [the] banks [lit. hands] of Arnon, three hundred years? So why did you [pl.] not recover [deliver] [them] in that time?
 - **Literary (OLV):** For three hundred years Israel has dwelt in Heshbon and its outlying villages, in Aroer and its villages, and in every city flanking the Arnon—why did you never reclaim them across all those years?
-- **Dynamic (ODV):** For three hundred years Israel has lived in Heshbon and its surrounding villages, in Aroer and its villages, and in all the towns along the banks of the Arnon. Why did you never try to take them back during all that time?
+- **Dynamic (ODV):** For three hundred years Israel has lived in Heshbon and its villages, in Aroer and its villages, and in all the towns along the Arnon. Why did you never reclaim them during all that time?
 - *Exegetical Note:* Fourth argument (statute of limitations / three centuries of uncontested possession): Israel has continuously occupied Heshbon (חֶשְׁבּוֹן), Aroer (עַרְעוֹר, H6177, rim of the Arnon), their dependent ‘daughters’ (בְנוֹתֶיהָ, satellite villages, cf. 1:27), and the towns עַל־יְדֵי אַרְנוֹן (‘along the banks [lit. hands] of the Arnon’—note Swete LXX [B] reads παρὰ τὸν Ἰορδάνην ‘along the Jordan’) for שְׁלֹשׁ מֵאוֹת שָׁנָה (‘three hundred years,’ a pivotal round chronological benchmark spanning the Exodus-conquest through the late Judges period, cf. 1 Kgs 6:1). Hiphil הִצַּלְתֶּם (נָצַל H5337, ‘recover/rescue’) demands why Ammon waited three centuries to raise a claim.
 - *Septuagint (Swete LXX):* `ἐν τῷ οἰκῆσαι ἐν Ἑσεβὼν καὶ ἐν τοῖς ὁρίοις αὐτῆς καὶ ἐν γῇ Ἀροὴρ καὶ ἐν τοῖς ὁρίοις αὐτῆς καὶ ἐν πάσαις ταῖς πόλεσιν ταῖς παρὰ τὸν Ἰορδάνην τριακόσια ἔτη; καὶ διὰ τί οὐκ ἐρρύσω αὐτοὺς ἐν καιρῷ ἐκείνῳ;`
 
@@ -3230,7 +3230,7 @@
 
 - **Analytical (OAV):** Therefore I myself have not sinned against you [sg.], yet you [sg.] [are] doing evil with me to fight against me. Let YHWH, the Judge, judge today between [the] sons of Israel and [the] sons of Ammon!”
 - **Literary (OLV):** I have committed no sin against you; rather, you wrong me by waging war against me. Let Yahweh, the Judge, render judgment today between the sons of Israel and the sons of Ammon!”
-- **Dynamic (ODV):** I have done you no wrong, yet you are wronging me by waging war against me. May Yahweh, the Judge, decide today between the Israelites and the Ammonites!”
+- **Dynamic (ODV):** I have done you no wrong, yet you wrong me by waging war against me. May Yahweh, the Judge, decide today between the Israelites and the Ammonites!”
 - *Exegetical Note:* Closes Jephthah’s diplomatic address (opened in v. 15) and contains H3068 #7 of 14 (יְהוָה). CRITICAL OSHB MORPHOLOGICAL OVERRIDE (#2 of 2 pausal 2ms Sp2fs mis-tags in ch. 11): Token #4 לָךְ (‘against you’) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Jephthah is addressing the KING of Ammon (male, confirmed immediately by 2ms וְאַתָּה; Swete LXX [B] σοι). Standard Masoretic pausal 2ms suffix, translated strictly masculine singular across all three tiers. Climactic theological appeal יִשְׁפֹּט יְהוָה הַשֹּׁפֵט (locked שָׁפַט H8199 twice: jussive ‘let Yahweh, the Judge, judge today’; Swete LXX [B] optative κρίναι Κύριος κρίνων) explicitly titles Yahweh the supreme Judge of the book of Judges! Uses locked עָשָׂה (H6213) and רָעָה (H7451), overriding ‘use as food’ on לְהִלָּחֶם (H3898).
 - *Septuagint (Swete LXX):* `καὶ νῦν ἐγώ εἰμι οὐχ ἥμαρτόν σοι, καὶ σὺ ποιεῖς μετ᾽ ἐμοῦ πονηρίαν τοῦ παρατάξασθαι ἐν ἐμοί· κρίναι Κύριος κρίνων σήμερον ἀνὰ μέσον υἱῶν Ἰσραὴλ καὶ ἀνὰ μέσον υἱῶν Ἀμμών.`
 
@@ -3239,7 +3239,7 @@
 
 - **Analytical (OAV):** But [the] king of [the] sons of Ammon did not listen to [the] words of Jephthah which he sent to him.
 - **Literary (OLV):** But the king of the sons of Ammon did not listen to the message that Jephthah sent to him.
-- **Dynamic (ODV):** The king of the Ammonites, however, ignored the message Jephthah sent him.
+- **Dynamic (ODV):** The king of the Ammonites ignored the message Jephthah sent him.
 - *Exegetical Note:* Diplomacy fails: locked שָׁמַע (H8085, ‘did not listen/heed’) + locked מֶלֶךְ (H4428) + locked דָּבָר (H1697, ‘words/message’; Swete LXX [B] οὐκ ἤκουσεν ... τῶν λόγων Ἰεφθάε), shifting the dispute from words to the battlefield.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἤκουσεν βασιλεὺς υἱῶν Ἀμμὼν τῶν λόγων Ἰεφθάε ὧν ἀπέστειλεν πρὸς αὐτόν.`
 
@@ -3259,7 +3259,7 @@
 
 - **Analytical (OAV):** And Jephthah vowed a vow to YHWH and said, “If giving you [sg.] truly give [the] sons of Ammon into my hand,
 - **Literary (OLV):** Then Jephthah bound himself with a vow to Yahweh, saying, “If you truly deliver the sons of Ammon into my hands,
-- **Dynamic (ODV):** And Jephthah made a vow to Yahweh, saying, “If you truly hand the Ammonites over to me,
+- **Dynamic (ODV):** And Jephthah made a vow to Yahweh: “If you hand the Ammonites over to me,
 - *Exegetical Note:* Contains H3068 #9 of 14 (יְהוָה). Cognate accusative וַיִּדַּר יִפְתָּח נֶדֶר (‘vowed a vow,’ H5087 + H5088; Swete LXX [B] ηὔξατο Ἰεφθάε εὐχήν) + emphatic infinitive absolute אִם־נָתוֹן תִּתֵּן (‘if giving you truly give’). Despite already receiving the Spirit of Yahweh (v. 29), Jephthah resorts to a bargaining vow reminiscent of his earlier transactional negotiation with Gilead’s elders (v. 9). Vow continues and closes in v. 31.
 - *Septuagint (Swete LXX):* `καὶ ηὔξατο Ἰεφθάε εὐχὴν τῷ Κυρίῳ καὶ εἶπεν Ἐὰν διδοὺς δῷς τοὺς υἱοὺς Ἁμμὼν ἐν τῇ χειρί μου,`
 
@@ -3268,7 +3268,7 @@
 
 - **Analytical (OAV):** then it shall be [that] the [one] coming-out who comes-out from [the] doors of my house to meet me upon my returning in peace from [the] sons of Ammon—he [or: it] shall belong to YHWH, and I will offer him [or: it] up [as] a burnt-offering.”
 - **Literary (OLV):** then whoever walks out through the doors of my house to greet me when I return in peace from the sons of Ammon will belong to Yahweh, and I will offer him up as a burnt offering.”
-- **Dynamic (ODV):** then whoever comes out of the doors of my house to welcome me when I return safely from the Ammonites will belong to Yahweh, and I will offer that one up as a burnt offering.”
+- **Dynamic (ODV):** then whoever comes out through the doors of my house to greet me when I return safely from the Ammonites will belong to Yahweh. I will offer that one up as a burnt offering.”
 - *Exegetical Note:* Contains H3068 #10 of 14 (יְהוָה) and locked עוֹלָה (H5930, ‘burnt offering’) + locked שָׁלוֹם (H7965, ‘in peace’). One of the most debated verses in the Old Testament—translated with strict literal fidelity without softening or over-harmonizing: (1) Masculine participle הַיּוֹצֵא אֲשֶׁר יֵצֵא (‘the one coming out who comes out,’ Swete LXX [B] ὁ ἐκπορευόμενος ... αὐτόν) is grammatically generic (‘whoever / whatever’), yet the idiom ‘coming out from the doors of my house to meet me’ (מִדַּלְתֵי בֵיתִי לִקְרָאתִי) overwhelmingly evokes a human household greeter (cf. v. 34; 1 Sam 18:6), even though Iron Age four-room houses also sheltered domestic livestock on the ground floor. (2) The conjunction וְ in וְהָיָה לַיהוָה וְהַעֲלִיתִהוּ עוֹלָה is standard conjunctive ‘and’ (‘shall belong to Yahweh, and I will offer him/it up as a burnt offering’); a historic interpretive stream (e.g., medieval exegete David Kimchi and several modern defenders) argued for a disjunctive ‘or’ (‘shall belong to Yahweh [dedicated to sanctuary service], or [if an animal] I will offer it up as a burnt offering’), whereas the plain grammar of v. 31, the father’s shattered grief in v. 35, and the stark report of v. 39 strongly support the literal conjunctive reading. Note that Swete LXX (B) even omits the second καί (καὶ ἔσται τῷ κυρίῳ· ἀνοίσω αὐτὸν ὁλοκαύτωμα).
 - *Septuagint (Swete LXX):* `καὶ ἔσται ὁ ἐκπορευόμενος ὃς ἐὰν ἐξέλθῃ ἀπὸ τῆς θύρας τοῦ οἴκου μου εἰς συνάντησίν μου ἐν τῷ ἐπιστρέφειν με ἐν εἰρήνῃ ἀπὸ υἱῶν Ἀμμών, καὶ ἔσται τῷ κυρίῳ· ἀνοίσω αὐτὸν ὁλοκαύτωμα.`
 
@@ -3286,7 +3286,7 @@
 
 - **Analytical (OAV):** And he struck them from Aroer even until your [sg.] coming [to] Minnith—twenty cities—and as-far-as Abel-keramim, [with] an exceedingly great blow [slaughter]; so [the] sons of Ammon were subdued from before [the] sons of Israel.
 - **Literary (OLV):** He cut them down from Aroer as far as the approaches of Minnith—twenty cities in all—and onward to Abel-keramim, inflicting a crushing blow. So the sons of Ammon were subdued before the sons of Israel.
-- **Dynamic (ODV):** He routed them from Aroer all the way to Minnith—across twenty towns—and on to Abel-keramim, inflicting a devastating defeat. So the Ammonites were subdued before the Israelites.
+- **Dynamic (ODV):** He routed them from Aroer all the way to Minnith, twenty towns in all, and on to Abel-keramim, inflicting a crushing defeat. The Ammonites were subdued before the Israelites.
 - *Exegetical Note:* Traces Jephthah’s sweeping Transjordanian rout from Aroer (עֲרוֹעֵר, H6177) to Minnith (מִנִּית, H4511, famed for wheat in Ezek 27:17; note Swete LXX [B] reads Ἀρνών ‘Arnon’ instead of Minnith) and Abel-keramim (אָבֵל כְּרָמִים, lit. ‘Meadow of Vineyards,’ H64; Swete LXX [B] Ἐβελχαρμείν). Standard Judges deliverance cadence וַיִּכָּנְעוּ (‘were subdued,’ Niphal of כָּנַע H3665, cf. 3:30; 4:23; 8:28)—yet conspicuously lacking any ‘and the land had rest’ refrain, because tragedy awaits at Jephthah’s doorstep!
 - *Septuagint (Swete LXX):* `καὶ ἐπάταξεν αὐτοὺς ἀπὸ Ἀροὴρ ἕως ἐλθεῖν ἄχρις Ἀρνών, ἐν ἀριθμῷ εἴκοσι πόλεις, καὶ ἕως Ἐβελχαρμείν, πληγὴν μεγάλην σφόδρα· καὶ συνεστάλησαν οἱ υἱοὶ Ἀμμὼν ἀπὸ προσώπου υἱῶν Ἰσραήλ.`
 
@@ -3295,7 +3295,7 @@
 
 - **Analytical (OAV):** And Jephthah came [to] Mizpah, to his house; and behold, his daughter [was] coming-out to meet him with timbrels and with dances! And she [was] strictly an only-child; there was not to him besides her [lit. from him] son or daughter.
 - **Literary (OLV):** When Jephthah returned to his house in Mizpah, there was his daughter coming out to greet him with tambourines and dancing! She was his only child; apart from her he had no son or daughter.
-- **Dynamic (ODV):** When Jephthah returned home to Mizpah, his daughter came out to meet him, playing tambourines and dancing! She was his one and only child; apart from her he had no other son or daughter.
+- **Dynamic (ODV):** When Jephthah returned home to Mizpah, his daughter came out to meet him, playing tambourines and dancing! She was his only child. Apart from her he had no other son or daughter.
 - *Exegetical Note:* Sixth and final WLC paragraph start of ch. 11—the devastating climax of the chapter. Jephthah’s unnamed daughter emerges celebrating victory in the classic Israelite triumph tradition of Miriam (Exod 15:20) and later Israel’s women (1 Sam 18:6) with timbrels/tambourines (בְתֻפִּים, H8596) and dances (וּבִמְחֹלוֹת, H4246). Emphatic יְחִידָה (‘only child,’ H3173; Swete LXX [B] μονογενής) directly recalls Abraham’s ‘only son’ Isaac (יְחִידְךָ, Gen 22:2)—yet here no angel intervenes! TWO OSHB OVERRIDES: (1) Token #17 מִמֶּנּוּ (‘besides him/her,’ H4480) is mis-tagged HR/Sp1cp (‘from us’!) in OSHB, whereas it is 3ms מִמֶּנּוּ (meaning ‘besides her’ via scribal/gender attraction to preceding לוֹ ‘to him,’ confirmed by Swete LXX [B] ἕτερος ‘another’); (2) Token #19 אוֹ (‘or,’ H176) carries automated homograph gloss ‘desire.’
 - *Septuagint (Swete LXX):* `Καὶ ἦλθεν Ἰεφθάε εἰς Μασσηφὰ εἰς τὸν οἶκον αὐτοῦ, καὶ ἰδοὺ ἡ θυγάτηρ αὐτοῦ ἐξεπορεύετο εἰς ὑπάντησιν ἐν τυμπάνοις καὶ χοροῖς· καὶ ἦν αὕτη μονογενής, οὐκ ἦν αὐτῷ ἕτερος υἱὸς ἢ θυγάτηρ.`
 
@@ -3304,7 +3304,7 @@
 
 - **Analytical (OAV):** And it came-to-pass when he saw her, that he tore his garments and said, “Alas, my daughter! Bringing-low you [fem. sg.] have brought me low, and you [fem. sg.] have become among my troublers! For I myself have opened my mouth to YHWH, and I am not able to turn-back.”
 - **Literary (OLV):** The moment he laid eyes on her, he tore his garments and cried, “Oh, my daughter! You have brought me utterly low; you have become one of those who trouble me! For I opened my mouth to Yahweh, and I cannot draw back.”
-- **Dynamic (ODV):** The moment he saw her, he tore his clothes and cried out, “Oh no, my daughter! You have completely crushed me, and you have become the source of my deepest anguish! I have given my word to Yahweh, and I cannot take it back.”
+- **Dynamic (ODV):** The moment he saw her, he tore his clothes and cried out, “Oh no, my daughter! You have crushed me and become the source of my anguish! I have given my word to Yahweh, and I cannot take it back.”
 - *Exegetical Note:* Contains H3068 #12 of 14 (יְהוָה). Jephthah tears his garments (וַיִּקְרַע אֶת־בְּגָדָיו, classic sign of bereavement/horror) and bursts out with emphatic Hiphil infinitive absolute הַכְרֵעַ הִכְרַעְתִּנִי (כָּרַע H3766, ‘bringing low you have brought me to my knees’) and haunting בְּעֹכְרָי (‘among those who trouble/bring calamity on me,’ עָכַר H5916, the exact verb of Achan’s doom in Josh 6:18; 7:25; Swete LXX [B] ἐν τῷ ταράχῳ μου)—painfully deflecting blame onto his innocent daughter! Idiom פָּצִיתִי־פִי אֶל־יְהוָה (‘I opened wide my mouth to Yahweh,’ פָּצָה H6475, cf. Num 30:2; Deut 23:21–23; note Swete LXX [B] adds κατὰ σοῦ ‘against you’) reveals his tragic ignorance or disregard of Torah’s vow-redemption provision (Lev 27:2–8) and absolute ban on human sacrifice (Lev 18:21; Deut 12:31).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς εἶδεν αὐτὴν αὐτός, διέρρηξεν τὰ ἱμάτια αὐτοῦ καὶ εἶπεν Ἆ ἆ θυγάτηρ μου, ταραχῇ ἐτάραξάς με, καὶ σὺ ἦς ἐν τῷ ταράχῳ μου· καὶ ἐγώ εἰμι ἤνοιξα κατὰ σοῦ τὸ στόμα μου πρὸς Κύριον, καὶ οὐ δυνήσομαι ἐπιστρέψαι.`
 
@@ -3313,7 +3313,7 @@
 
 - **Analytical (OAV):** And she said to him, “My father, you [sg.] have opened your [sg.] mouth to YHWH; do to me according-to what went-out from your [sg.] mouth, after YHWH has done for you [sg.] acts-of-vengeance from your [sg.] enemies, from [the] sons of Ammon.”
 - **Literary (OLV):** She answered him, “My father, you have opened your mouth to Yahweh; deal with me according to the word that left your mouth, since Yahweh has won vengeance for you against your enemies, the sons of Ammon.”
-- **Dynamic (ODV):** She answered him, “My father, you have made a solemn promise to Yahweh. Do to me whatever came out of your mouth, since Yahweh has granted you full vengeance over your enemies, the Ammonites.”
+- **Dynamic (ODV):** She answered him, “My father, you made a solemn promise to Yahweh. Do to me whatever came out of your mouth, since Yahweh has granted you vengeance over your enemies, the Ammonites.”
 - *Exegetical Note:* Contains H3068 #13 and #14 of 14 (יְהוָה, 2×—completing all 14 Tetragrammaton tokens in ch. 11). The nameless daughter’s extraordinary dignity and piety stand in searing contrast to her father’s self-pitying rashness: echoing his exact verb פָּצִיתָה אֶת־פִּיךָ (‘you opened your mouth’) and using locked עָשָׂה (H6213, 2×), she honors Yahweh’s deliverance (נְקָמוֹת, intensive plural ‘acts of vengeance/vindication,’ H5360; Swete LXX [B] ἐκδίκησιν) without a single word of bitterness.
 - *Septuagint (Swete LXX):* `ἡ δὲ εἶπεν πρὸς αὐτόν Πάτερ, ἤνοιξας τὸ στόμα σου πρὸς Κύριον· ποίησόν μοι ὃν τρόπον ἐξῆλθεν ἐκ στόματός σου, ἐν τῷ ποιῆσαί σοι Κύριον ἐκδίκησιν ἀπὸ τῶν ἐχθρῶν σου, ἀπὸ υἱῶν Ἀμμών.`
 
@@ -3323,7 +3323,7 @@
 - *Ketiv/Qere:* Ketiv `ורעיתי` / Qere `וְרֵעוֹתָי`
 - **Analytical (OAV):** And she said to her father, “Let this word [thing] be done for me: let-go of me two months, that I may go and go-down upon the mountains and weep over my virginity, I and my companions.”
 - **Literary (OLV):** Then she spoke again to her father: “Grant me this one request. Let me be for two months, so that I and my companions may roam the mountains and weep over my virginity.”
-- **Dynamic (ODV):** Then she made one request of her father: “Grant me just this one thing—let me go free for two months so that I and my friends may roam the hills and grieve over never knowing marriage.”
+- **Dynamic (ODV):** Then she made one request of her father: “Grant me this one thing. Let me go free for two months so my friends and I can roam the hills and grieve over never knowing marriage.”
 - *Exegetical Note:* MASORETIC KETIV/QERE (sole K/Q pair in ch. 11): Token #20 Ketiv ורעיתי (defective/variant orthography) vs Qere וְרֵעוֹתָי (wĕrēʿôtāy, clear feminine plural ‘and my female companions,’ H7464; Swete LXX [B] αἱ συνεταιρίδες μου). Primary tiers strictly follow the Qere. Uses locked עָשָׂה (H6213, Niphal יֵעָשֶׂה) and דָּבָר (H1697). Verb וְיָרַדְתִּי עַל־הֶהָרִים (lit. ‘go down upon the mountains,’ i.e., ‘roam/wander across the hill-slopes’) pairs with בְּתוּלַי (‘my virginity / maidenhood,’ H1331)—grieving not merely an untimely death, but dying childless with no lineage to carry her name (cf. v. 34).
 - *Septuagint (Swete LXX):* `καὶ ἥδε εἶπεν πρὸς τὸν πατέρα αὐτῆς Ποιησάτω δὴ ὁ πατήρ μου τὸν λόγον τοῦτον· ἔασόν με δύο μῆνας καὶ πορεύσομαι καὶ καταβήσομαι ἐπὶ τὰ ὄρη, καὶ κλαύσομαι ἐπὶ τὰ παρθένιά μου, ἐγώ εἰμι καὶ αἱ συνεταιρίδες μου.`
 
@@ -3332,7 +3332,7 @@
 
 - **Analytical (OAV):** And he said, “Go.” And he sent her away [for] two months; and she went, she and her companions, and she wept over her virginity upon the mountains.
 - **Literary (OLV):** “Go,” he replied, and he released her for two months. She went with her companions and wept over her virginity across the mountains.
-- **Dynamic (ODV):** “Go,” he told her. So he let her go for two months, and she went with her friends and grieved in the hills over never knowing marriage.
+- **Dynamic (ODV):** “Go,” he told her. He let her go for two months, and she went with her friends and grieved in the hills over never knowing marriage.
 - *Exegetical Note:* Jephthah’s one-word consent לֵכִי (‘Go,’ 2fs imperative; Swete LXX [B] Πορεύου) sends her off for sixty days of grief with her companions (רֵעוֹתֶיהָ, matching the Qere of v. 37).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Πορεύου· καὶ ἀπέστειλεν αὐτὴν δύο μῆνας. καὶ ἐπορεύθη αὐτὴ καὶ αἱ συνεταιρίδες αὐτῆς, καὶ ἔκλαυσεν ἐπὶ τὰ παρθένια αὐτῆς ἐπὶ τὰ ὄρη.`
 
@@ -3341,7 +3341,7 @@
 
 - **Analytical (OAV):** And it came-to-pass at [the] end of two months that she returned to her father, and he did to her his vow which he had vowed; and she had not known a man. And it became a statute [custom] in Israel:
 - **Literary (OLV):** When the two months had passed, she came back to her father, and he carried out upon her the vow he had sworn. She had never known a man. Thus arose a standing custom in Israel
-- **Dynamic (ODV):** At the end of the two months, she returned to her father, and he carried out on her the vow he had made. She had never been intimate with a man. From this came the Israelite custom
+- **Dynamic (ODV):** After two months she returned to her father, and he carried out on her the vow he had made. She had never been intimate with a man. From this came the Israelite custom
 - *Exegetical Note:* The narrator draws a reverent veil of stark understatement over the act itself: וַיַּעַשׂ לָהּ אֶת־נִדְרוֹ אֲשֶׁר נָדָר (‘and he did to her his vow which he had vowed,’ locked עָשָׂה H6213; Swete LXX [B] ἐποίησεν ἐν αὐτῇ τὴν εὐχὴν αὐτοῦ ἣν ηὔξατο), refusing either to dramatize the horror or to praise Jephthah. Interpretive summary (presented neutrally): (1) The plain-sense majority reading across antiquity (Josephus, Targum Jonathan, rabbinic literature, church fathers) and modern scholarship holds that Jephthah literally offered his daughter as a burnt offering (v. 31)—an appalling violation of Torah (Lev 18:21; 20:2–5; Deut 12:31; 18:10) exposing how deeply Canaanite practice had infected Israel in the Judges era. (2) A minority tradition (since medieval exegete David Kimchi) points to the trailing clause וְהִיא לֹא־יָדְעָה אִישׁ (‘and she had never known a man’) and her weeping over her virginity (vv. 37–38) to propose lifelong celibate dedication to sanctuary service—though in ancient Israel no order of celibate temple virgins is attested, and the clause naturally underscores the pathos that she died unmarried and childless, extinguishing Jephthah’s line. Uses locked חֹק (H2706, ‘statute / standing custom’; Swete LXX [B] πρόσταγμα), introducing v. 40.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τέλει τῶν δύο μηνῶν καὶ ἐπέστρεψεν πρὸς τὸν πατέρα αὐτῆς, καὶ ἐποίησεν ἐν αὐτῇ τὴν εὐχὴν αὐτοῦ ἣν ηὔξατο· καὶ αὕτη οὐκ ἔγνω ἄνδρα. καὶ ἐγένετο εἰς πρόσταγμα ἐν Ἰσραήλ·`
 
@@ -3363,7 +3363,7 @@
 
 - **Analytical (OAV):** And [the] men [lit. man] of Ephraim were summoned-to-arms and crossed-over to Zaphon [or: northward], and they said to Jephthah, “Why did you [sg.] cross-over to fight against [the] sons of Ammon, and us you [sg.] did not call to go with you [sg.]? Your [sg.] house we will burn over you [sg.] with fire!”
 - **Literary (OLV):** The Ephraimites mustered for war, crossed over to Zaphon, and confronted Jephthah: “Why did you march across to fight the sons of Ammon and never summon us to accompany you? We will set your house ablaze over you with fire!”
-- **Dynamic (ODV):** Then the men of Ephraim mobilized for battle, crossed the Jordan to Zaphon, and confronted Jephthah: “Why did you go to fight the Ammonites without calling us to march with you? We are going to burn your house down over your head!”
+- **Dynamic (ODV):** The men of Ephraim mobilized for battle, crossed the Jordan to Zaphon, and confronted Jephthah: “Why did you fight the Ammonites without calling us to march with you? We’ll burn your house down over your head!”
 - *Exegetical Note:* CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 12: 15 strictly prose verses (0 line breaks), 223 WLC tokens, strictly 1× H3068 (יְהוָה: v. 3 only), 0× H3069 / 0× H136 / 0× H430, 0 Ketiv/Qere pairs, 4 WLC paragraph starts (vv. 1, 8, 11, 13), 1 OSHB Sp2fs mis-tag on pausal 2ms עִמָּךְ (v. 1), and 15/15 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 12. CRITICAL OSHB MORPHOLOGICAL OVERRIDE (pausal 2ms Sp2fs mis-tag in ch. 12): Token #17 עִמָּךְ (‘with you,’ H5973) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas the Ephraimites are unmistakably addressing JEPHTHAH (male), confirmed by 2ms עָבַרְתָּ, קָרָאתָ, בֵּיתְךָ, and עָלֶיךָ (Swete LXX [B] μετὰ σοῦ). Translated strictly masculine singular across all three tiers. Directional צָפוֹנָה (H6828) may denote the Gadite town Zaphon east of the Jordan (Josh 13:27) or the compass direction ‘northward’ (Swete LXX [B] εἰς βορρᾶν). Ephraim’s jealous fury repeats their grievance against Gideon (8:1–3), yet escalates into a deadly arson threat (בֵּיתְךָ נִשְׂרֹף עָלֶיךָ בָּאֵשׁ, recalling Abimelech in 9:49 and foreshadowing Timnah in 14:15)—and Jephthah has none of Gideon’s diplomatic restraint. Overrides automated gloss ‘use as food’ on לְהִלָּחֵם (H3898).
 - *Septuagint (Swete LXX):* `Καὶ ἐβόησεν ἀνὴρ Ἐφράιμ, καὶ παρῆλθαν εἰς βορρᾶν καὶ εἶπαν πρὸς Ἰεφθάε Διὰ τί παρῆλθες παρατάξασθαι ἐν υἱοῖς Ἀμμὼν καὶ ἡμᾶς οὐ κέκληκας πορευθῆναι μετὰ σοῦ; τὸν οἶκόν σου ἐμπρήσομεν ἐπὶ σὲ ἐν πυρί.`
 
@@ -3372,7 +3372,7 @@
 
 - **Analytical (OAV):** And Jephthah said to them, “A man of strife [dispute] I was—I and my people—with [lit. and] [the] sons of Ammon greatly; and I cried-out to [summoned] you [pl.], but you [pl.] did not save me from their hand.
 - **Literary (OLV):** Jephthah replied to them, “My people and I were locked in fierce strife with the sons of Ammon; I summoned you, yet you failed to rescue me from their grasp.
-- **Dynamic (ODV):** Jephthah replied, “My people and I were locked in a bitter struggle with the Ammonites. When I called to you for help, you did not rescue me from them.
+- **Dynamic (ODV):** Jephthah replied, “My people and I were locked in a bitter struggle with the Ammonites. When I called to you for help, you didn’t rescue me from them.
 - *Exegetical Note:* Jephthah’s legalistic rebuttal opens here and closes in v. 3. Idiom אִישׁ רִיב (‘a man of strife/dispute,’ H376 + H7379, cf. Jer 15:10; Swete LXX [B] Ἀνὴρ μαχητής ‘a fighting man’) followed by coordinate וּבְנֵי־עַמּוֹן (‘with the sons of Ammon’) states that he and Gilead were embroiled in mortal conflict—and claims he had summoned Ephraim (וָאֶזְעַק אֶתְכֶם, H2199, though the narrator of ch. 11 recorded no such appeal!), leaving them no excuse.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰεφθάε πρὸς αὐτούς Ἀνὴρ μαχητὴς ἤμην ἐγὼ καὶ ὁ λαός μου καὶ οἱ υἱοὶ Ἀμμὼν σφόδρα· καὶ ἐβόησα ὑμᾶς, καὶ οὐκ ἐσώσατέ με ἐκ χειρὸς αὐτῶν.`
 
@@ -3381,7 +3381,7 @@
 
 - **Analytical (OAV):** And when I saw that you [sg.] [were] not saving, I put my life [soul] in my palm, and I crossed-over against [the] sons of Ammon, and YHWH gave them into my hand. So why have you [pl.] come-up to me this day to fight against me?”
 - **Literary (OLV):** Seeing that you refused to intervene, I placed my own life in my palm and marched out against the sons of Ammon, and Yahweh handed them over to me. Why, then, have you marched up today to make war on me?”
-- **Dynamic (ODV):** When I saw that you were not going to help, I took my life in my own hands and marched against the Ammonites, and Yahweh handed them over to me. So why have you come up here today to fight me?”
+- **Dynamic (ODV):** When I saw you weren’t going to help, I took my life in my own hands and marched against the Ammonites, and Yahweh handed them over to me. So why have you come up today to fight me?”
 - *Exegetical Note:* Contains the sole H3068 occurrence (#1 of 1) in Judges 12 (יְהוָה, ‘YHWH/Yahweh’). Memorable Hebrew idiom of mortal risk וָאָשִׂימָה נַפְשִׁי בְכַפִּי (lit. ‘I placed my life [locked נֶפֶשׁ H5315] in the hollow of my palm,’ H3709, cf. 1 Sam 19:5; 28:21; Job 13:14; Ps 119:109; Swete LXX [B] ἔθηκα τὴν ψυχήν μου ἐν χειρί μου) pairs with two paragogic-he 1cs wayyiqtol verbs (וָאָשִׂימָה ... וָאֶעְבְּרָה). Notice collective 2ms אֵינְךָ מוֹשִׁיעַ (‘you [sg.] are not a savior/deliverer,’ Swete LXX [B] οὐκ εἶ σωτήρ) addressing Ephraim as a single body before shifting back to 2mp עֲלִיתֶם (‘you [pl.] have come up’). Overrides automated gloss ‘use as food’ on לְהִלָּחֶם (H3898).
 - *Septuagint (Swete LXX):* `καὶ εἶδον ὅτι οὐκ εἶ σωτήρ, καὶ ἔθηκα τὴν ψυχήν μου ἐν χειρί μου καὶ παρῆλθον πρὸς υἱοὺς Ἀμμών, καὶ ἔδωκεν αὐτοὺς Κύριος ἐν χειρί μου· καὶ εἰς τί ἀνέβητε ἐπ᾽ ἐμὲ ἐν τῇ ἡμέρᾳ ταύτῃ παρατάξασθαι ἐν ἐμοί;`
 
@@ -3390,7 +3390,7 @@
 
 - **Analytical (OAV):** Then Jephthah gathered all [the] men of Gilead and fought with Ephraim; and [the] men of Gilead struck Ephraim, because they had said, “Fugitives of Ephraim [are] you [pl.], O Gilead, in [the] midst of Ephraim, in [the] midst of Manasseh.”
 - **Literary (OLV):** Then Jephthah gathered all the men of Gilead and fought with Ephraim; and the men of Gilead struck down Ephraim, because the Ephraimites had said, “You Gileadites are fugitives from Ephraim, dwelling in the midst of Ephraim and Manasseh.”
-- **Dynamic (ODV):** Then Jephthah rallied all the men of Gilead and fought against Ephraim. The Gileadites defeated Ephraim because the Ephraimites had taunted them, saying, “You Gileadites are nothing but renegades from Ephraim, living right among Ephraim and Manasseh!”
+- **Dynamic (ODV):** Then Jephthah rallied the men of Gilead and fought Ephraim. The Gileadites defeated Ephraim because the Ephraimites had taunted them, “You Gileadites are renegades from Ephraim, living among Ephraim and Manasseh!”
 - *Exegetical Note:* Civil war erupts between tribes of Israel! The causal clause explaining Gilead’s ferocity is a celebrated syntactic crux: כִּי אָמְרוּ פְּלִיטֵי אֶפְרַיִם אַתֶּם גִּלְעָד בְּתוֹךְ אֶפְרַיִם בְּתוֹךְ מְנַשֶּׁה. In MT, Ephraim insults the Transjordanian Gileadites as פְּלִיטֵי אֶפְרַיִם (‘fugitives/runaways of Ephraim,’ H6412)—second-class castoffs living on the fringes of the house of Joseph—which grimly backfires when the Ephraimites themselves become ‘fugitives of Ephraim’ (פְּלִיטֵי אֶפְרַיִם, same exact phrase!) at the Jordan fords in v. 5! Notice Swete LXX (B) construes פְּלִיטֵי אֶפְרַיִם as the subject of אָמְרוּ (ὅτι εἶπαν οἱ διασωζόμενοι τοῦ Ἐφράιμ ‘for the survivors of Ephraim said’). Overrides automated glosses ‘use as food’ (H3898) and ‘thou’ (H859).
 - *Septuagint (Swete LXX):* `καὶ συνέστρεψεν Ἰεφθάε τοὺς πάντας ἄνδρας Γαλαὰδ καὶ παρετάξατο τῷ Ἐφράιμ· καὶ ἐπάταξαν ἄνδρες Γαλαὰδ τὸν Ἐφράιμ, ὅτι εἶπαν οἱ διασωζόμενοι τοῦ Ἐφράιμ Ὑμεῖς Γαλαὰδ ἐν μέσῳ τοῦ Ἐφράιμ καὶ ἐν μέσῳ τοῦ Μανασσή.`
 
@@ -3399,7 +3399,7 @@
 
 - **Analytical (OAV):** And Gilead captured [the] fords of the Jordan against Ephraim; and it happened when [the] fugitives of Ephraim said, “Let me cross-over,” that [the] men of Gilead said to him, “[Are] you [sg.] an Ephraimite?” And he said, “No.”
 - **Literary (OLV):** Gilead then captured the Jordan fords to block Ephraim. Whenever a fugitive of Ephraim pleaded, “Let me pass across,” Gilead’s men asked him, “Are you an Ephraimite?” Should he answer, “No,”
-- **Dynamic (ODV):** The Gileadites captured the fords of the Jordan leading back to Ephraim. Whenever an Ephraimite fugitive tried to cross and said, “Let me cross over,” the men of Gilead would ask him, “Are you an Ephraimite?” If he answered, “No,”
+- **Dynamic (ODV):** The Gileadites captured the Jordan fords leading back to Ephraim. Whenever an Ephraimite fugitive tried to cross and said, “Let me cross over,” the men of Gilead asked, “Are you an Ephraimite?” If he said, “No,”
 - *Exegetical Note:* Cutting off retreat at מַעְבְּרוֹת הַיַּרְדֵּן (‘the fords of the Jordan,’ H4569, echoing Ehud in 3:28 and Gideon in 7:24), the Gileadites turn Ephraim’s own sneer (פְּלִיטֵי אֶפְרַיִם, ‘fugitives of Ephraim,’ v. 4) into bitter reality! Gentilic הַאֶפְרָתִי (‘Ephraimite,’ H673, cf. 1 Sam 1:1; 1 Kgs 11:26, distinct from Judean Ephrathah) carries the interrogative prefix הֲ (note OSHB tags the prefix HTd [article] due to the full patah before aleph, whereas context and Swete LXX [B] Μὴ Ἐφραθείτης εἶ; confirm interrogative force). Notice Hebrew shifts seamlessly from plural ‘fugitives’ to individual singular dialogue (‘Let me cross over ... to him ... he said’).
 - *Septuagint (Swete LXX):* `καὶ προκατελάβετο Γαλαὰδ τὰς διαβάσεις τοῦ Ἰορδάνου τοῦ Ἐφράιμ· καὶ εἶπαν αὐτοῖς οἱ διασωζόμενοι Ἐφράιμ Διαβῶμεν· καὶ εἶπαν αὐτοῖς οἱ ἄνδρες Γαλαάδ Μὴ Ἐφραθείτης εἶ; καὶ εἶπεν Οὔ.`
 
@@ -3408,7 +3408,7 @@
 
 - **Analytical (OAV):** Then they said to him, “Say, please, ‘Shibboleth.’” And he said, “Sibboleth,” for he could not establish [frame his tongue] to speak [it] so; and they seized him and slaughtered him at [the] fords of the Jordan. And there fell at that time from Ephraim forty and two thousand.
 - **Literary (OLV):** they would command him, “Say ‘Shibboleth.’” And if he said “Sibboleth”—unable to shape the word properly—they grabbed him and slaughtered him right at the Jordan fords. In that hour forty-two thousand men of Ephraim fell.
-- **Dynamic (ODV):** they would tell him, “Then say ‘Shibboleth.’” If he said “Sibboleth”—unable to form the sound the right way—they grabbed him and killed him right there at the fords of the Jordan. Forty-two thousand Ephraimites died at that time.
+- **Dynamic (ODV):** they told him, “Then say ‘Shibboleth.’” If he said “Sibboleth,” unable to form the sound properly, they grabbed him and killed him at the Jordan fords. Forty-two thousand Ephraimites died at that time.
 - *Exegetical Note:* The famous dialectal test that gave the English language the word ‘shibboleth’! Gileadites east of the Jordan distinguished the sibilant שִׁבֹּלֶת (‘Shibboleth,’ H7641, meaning either ‘ear of grain’ or ‘flowing stream/flood,’ aptly chosen beside the Jordan waters) from the Ephraimite cisjordanian dialect pronunciation סִבֹּלֶת (‘Sibboleth,’ H5451—overrides automated OSHB gloss ‘ear of wheat’ to preserve the exact sibilant contrast sh vs s!). Idiom וְלֹא יָכִין לְדַבֵּר כֵּן (Hiphil of כּוּן H3559 ‘direct/frame/manage’ + כֵּן H3651 ‘so/rightly,’ overriding automated gloss ‘forasmuch as’) depicts his physical inability to articulate the Transjordanian sibilant. NOTABLE SWETE LXX (B) VARIANT: Codex Vaticanus translates the semantic meaning of the first word (Στάχυς, ‘ear of grain’) and omits the second word entirely, obscuring the Hebrew phonological pun. Verb וַיִּשְׁחָטוּהוּ (שָׁחַט H7819, ‘slaughtered him’—normally sacrificial slaughter, Swete LXX [B] ἔθυσαν) underscores the chilling brutality of the intertribal massacre. Number אַרְבָּעִים וּשְׁנַיִם אָלֶף (‘forty-two thousand’; scholars also note אֶלֶף can signify ‘clan/military unit’ alongside literal ‘thousand’).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτῷ Εἰπὸν δή Στάχυς. καὶ οὐ κατεύθυνεν τοῦ λαλῆσαι οὕτως, καὶ ἐπελάβοντο αὐτοῦ καὶ ἔθυσαν αὐτὸν πρὸς τὰς διαβάσεις τοῦ Ἰορδάνου· καὶ ἔπεσαν ἐν τῷ καιρῷ ἐκείνῳ ἀπὸ Ἐφράιμ τεσσεράκοντα δύο χιλιάδες.`
 
@@ -3437,7 +3437,7 @@
 
 - **Analytical (OAV):** And he had thirty sons; and thirty daughters he sent outside, and thirty daughters he brought-in for his sons from the outside; and he judged Israel seven years.
 - **Literary (OLV):** He had thirty sons, and thirty daughters he gave in marriage outside his clan, and thirty daughters he brought in from outside for his sons. He judged Israel seven years.
-- **Dynamic (ODV):** He had thirty sons and thirty daughters. He married his thirty daughters to men outside his clan, and he brought in thirty young women from outside to marry his sons. He led Israel as judge for seven years.
+- **Dynamic (ODV):** He had thirty sons and thirty daughters. He married his daughters to men outside his clan, and brought thirty young women from outside to marry his sons. He judged Israel seven years.
 - *Exegetical Note:* Stark narrative contrast to Jephthah’s lost single daughter (11:34–40): Ibzan’s sixty children and sixty exogamous marriage alliances (Piel שִׁלַּח הַחוּצָה ‘sent outside’ + Hiphil הֵבִיא ... מִן־הַחוּץ ‘brought in from outside,’ H2351; Swete LXX [B] ἐξαπέστειλεν ἔξω ... εἰσήνεγκεν ... ἔξωθεν) signify aristocratic wealth and wide inter-clan diplomacy across his seven-year judgeship (locked שָׁפַט H8199).
 - *Septuagint (Swete LXX):* `καὶ ἦσαν αὐτῷ τριάκοντα υἱοὶ καὶ τριάκοντα θυγατέρες, ἃς ἐξαπέστειλεν ἔξω, καὶ τριάκοντα θυγατέρας εἰσήνεγκεν τοῖς υἱοῖς αὐτοῦ ἔξωθεν· καὶ ἔκρινεν τὸν Ἰσραὴλ ἑπτὰ ἔτη.`
 
@@ -3455,7 +3455,7 @@
 
 - **Analytical (OAV):** And after him Elon the Zebulunite judged Israel; and he judged Israel ten years.
 - **Literary (OLV):** After him Elon the Zebulunite judged Israel, and he judged Israel ten years.
-- **Dynamic (ODV):** After Ibzan, Elon from the tribe of Zebulun judged Israel, serving as judge for ten years.
+- **Dynamic (ODV):** After Ibzan, Elon the Zebulunite judged Israel for ten years.
 - *Exegetical Note:* Third WLC paragraph start of ch. 12. Shortest minor-judge notice in the book: אֵילוֹן הַזְּבוּלֹנִי (‘Elon the Zebulunite,’ H356 + H2075; Swete LXX [B] Αἰλὼμ ὁ Ζαβουλωνείτης, which omits the repeated verb וַיִּשְׁפֹּט אֶת־יִשְׂרָאֵל). Uses locked שָׁפַט (H8199, 2×).
 - *Septuagint (Swete LXX):* `Καὶ ἔκρινεν μετ᾽ αὐτὸν τὸν Ἰσραὴλ Αἰλὼμ ὁ Ζαβουλωνείτης δέκα ἔτη.`
 
@@ -3464,7 +3464,7 @@
 
 - **Analytical (OAV):** And Elon the Zebulunite died and was buried in Aijalon in [the] land of Zebulun.
 - **Literary (OLV):** Then Elon the Zebulunite died and was buried at Aijalon in the land of Zebulun.
-- **Dynamic (ODV):** When Elon the Zebulunite died, he was buried in Aijalon in the territory of Zebulun.
+- **Dynamic (ODV):** When Elon died, he was buried at Aijalon in the territory of Zebulun.
 - *Exegetical Note:* Notable orthographic echo: Elon (here spelled defectively אֵלוֹן, H356) is buried in אַיָּלוֹן (Aijalon, H357, a northern Zebulunite town distinct from the Judean/Danite Aijalon of Josh 10:12; Judg 1:35)—the personal name and place-name share the exact same Hebrew consonants אילון, which Swete LXX (B) renders identically as Αἰλώμ in both positions! Uses locked אֶרֶץ (H776).
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανεν Αἰλὼμ ὁ Ζαβουλωνείτης, καὶ ἐτάφη ἐν Αἰλὼμ ἐν γῇ Ζαβουλών.`
 
@@ -3491,7 +3491,7 @@
 
 - **Analytical (OAV):** And Abdon son of Hillel the Pirathonite died and was buried in Pirathon in [the] land of Ephraim, in [the] hill-country of the Amalekite.
 - **Literary (OLV):** Then Abdon son of Hillel the Pirathonite died and was buried at Pirathon in the land of Ephraim, in the hill country of the Amalekites.
-- **Dynamic (ODV):** When Abdon son of Hillel the Pirathonite died, he was buried at Pirathon in the territory of Ephraim, in the hill country of the Amalekites.
+- **Dynamic (ODV):** When Abdon son of Hillel the Pirathonite died, he was buried at Pirathon in Ephraim, in the hill country of the Amalekites.
 - *Exegetical Note:* Closes the minor-judge sequence and prepares the transition to Samson (ch. 13). פִּרְעָתוֹן (Pirathon, H6552, modern Farata roughly six miles southwest of Shechem; Swete LXX [B] Φαραθώμ) lies in Ephraim’s territory בְּהַר הָעֲמָלֵקִי (‘in the hill country of the Amalekite[s],’ H6003; Swete LXX [B] ἐν ὄρει τοῦ Ἀμαλήκ)—a geographic designation preserving memory of an ancient Amalekite settlement within central Ephraim (compare the enigmatic phrase ‘from Ephraim their root in Amalek’ in 5:14!). Uses locked אֶרֶץ (H776).
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανεν Ἀβδὼν υἱὸς Ἑλλὴλ ὁ Φαραθωνείτης, καὶ ἐτάφη ἐν Φαραθὼμ ἐν γῇ Ἐφράιμ ἐν ὄρει τοῦ Ἀμαλήκ.`
 
@@ -3504,7 +3504,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel added [again] to do the evil in [the] eyes of YHWH, and YHWH gave them into [the] hand of [the] Philistines forty years.
 - **Literary (OLV):** And the people of Israel again did what was evil in the eyes of Yahweh, so Yahweh delivered them into the hand of the Philistines for forty years.
-- **Dynamic (ODV):** Once again the Israelites did what was evil before Yahweh, and for forty years Yahweh gave them over into the hands of the Philistines.
+- **Dynamic (ODV):** Again the Israelites did evil before Yahweh, and for forty years Yahweh handed them over to the Philistines.
 - *Exegetical Note:* WLC paragraph start opening the four-chapter Samson cycle (Judg 13–16) with the Deuteronomistic cycle formula וַיֹּסִפוּ ... לַעֲשׂוֹת הָרַע בְּעֵינֵי יְהוָה (Hiphil of יָסַף H3254 ‘add / do again’ + locked עָשָׂה H6213 + locked רַע H7451; compare 3:12; 4:1; 10:6). CHAPTER 13 AUDIT & VERIFIED QUMRAN BOUNDS: 25 strictly prose verses (0 line breaks), 394 WLC tokens, strictly 18× H3068 (יְהוָה: vv. 1 [2×], 3, 8, 13, 15, 16 [3×], 17, 18, 19, 20, 21 [2×], 23, 24, 25), 0× H3069, 1× standalone H136 (אֲדוֹנָי at v. 8), 8× H430 (אֱלֹהִים, all capitalized ‘God’ at vv. 5, 6 [2×], 7, 8, 9 [2×], 22), 1 Masoretic Ketiv/Qere pair (v. 17), 4 WLC paragraph starts (vv. 1, 2, 8, 19), 1 OSHB Sp2fs pausal 2ms mis-tag (אוֹתָךְ at v. 15), and 25/25 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. Zero confirmed Qumran Judges fragments survive for Judges 13. Strikingly, unlike prior cycles, Israel never cries out to Yahweh during this forty-year Philistine domination (the longest oppression in Judges), yet Yahweh sovereignly initiates deliverance. Overrides automated OSHB gloss ‘spring; partridge-spring’ on בְּעֵינֵי (עַיִן H5869, ‘eyes’). Note Swete LXX (B) renders פְּלִשְׁתִּים as Φυλιστιείμ throughout ch. 13 (vv. 1, 5), before shifting almost completely to ἀλλόφυλοι across chs. 14–16. Contains H3068 #1–2 of 18 in ch. 13.
 - *Septuagint (Swete LXX):* `Καὶ προσέθηκαν οἱ υἱοὶ Ἰσραὴλ ποιῆσαι τὸ πονηρὸν ἐνώπιον Κυρίου, καὶ παρέδωκεν αὐτοὺς Κύριος ἐν χειρὶ Φυλιστιεὶμ τεσσεράκοντα ἔτη.`
 
@@ -3513,7 +3513,7 @@
 
 - **Analytical (OAV):** And there was a certain [one] man from Zorah, from [the] clan of the Danite, and his name [was] Manoah; and his wife [was] barren and had not borne.
 - **Literary (OLV):** Now from Zorah came a man of the Danite clan named Manoah; his wife was barren and had borne no children.
-- **Dynamic (ODV):** In Zorah lived a man named Manoah, of the Danite clan. His wife was unable to conceive and had never given birth.
+- **Dynamic (ODV):** In Zorah lived a Danite named Manoah. His wife was barren and had never given birth.
 - *Exegetical Note:* WLC paragraph start introducing Samson’s family in Zorah (צָרְעָה H6881; Swete LXX [B] Σαρὰλ, a Shephelah town on the Judah-Dan border overlooking the Sorek Valley, Josh 15:33; 19:41; Judg 13:25; 16:31). Manoah (מָנוֹחַ H4495, from נוּחַ ‘rest / resting-place’) belongs to מִשְׁפַּחַת הַדָּנִי (‘the clan of the Danites,’ echoing Dan’s constrained territory prior to the northern migration in ch. 18). His unnamed wife stands in the classic biblical annunciation lineage of barren matriarchs whose sons are born by divine intervention: Sarah (Gen 11:30), Rebekah (Gen 25:21), Rachel (Gen 29:31), and Hannah (1 Sam 1:2)—emphasized by the paired clause עֲקָרָה וְלֹא יָלָדָה (‘barren and had not borne’).
 - *Septuagint (Swete LXX):* `Καὶ ἦν ἀνὴρ εἷς ἀπὸ Σαρὰλ ἀπὸ δήμου συγγενείας τοῦ Δανεὶ καὶ ὄνομα αὐτῷ Μανῶε, καὶ γυνὴ αὐτῷ στεῖρα καὶ οὐκ ἔτεκεν.`
 
@@ -3522,7 +3522,7 @@
 
 - **Analytical (OAV):** And [the] angel [messenger] of YHWH appeared to the woman, and he said to her, “Behold, please [now], you [are] barren and have not borne; yet you shall conceive and bear a son.
 - **Literary (OLV):** The angel of Yahweh appeared to the woman and spoke to her: “See now, you are barren and have borne no child; yet you shall conceive and give birth to a son.
-- **Dynamic (ODV):** The angel of Yahweh appeared to the woman and told her, “Look, you have been barren and have never given birth, but you are going to conceive and bear a son.
+- **Dynamic (ODV):** The angel of Yahweh appeared to her and said, “Look, you have been barren and have never given birth, but you will conceive and bear a son.
 - *Exegetical Note:* Niphal wayyiqtol וַיֵּרָא (רָאָה H7200, ‘appeared’; Swete LXX [B] ὤφθη) introduces locked מַלְאַךְ־יְהוָה (‘angel of Yahweh,’ H4397 + H3068 #3 of 18 in ch. 13; compare Judg 2:1; 6:11–12). Note independent pronoun אַתְּ (2fs, overriding automated OSHB gloss ‘thou’) paired with demonstrative הִנֵּה־נָא (‘behold now’). The sequential weqatal pair וְהָרִית וְיָלַדְתְּ (‘and you shall conceive and bear,’ הָרָה H2029 + יָלַד H3205) directly recalls the annunciation formula to Hagar (Gen 16:11) and anticipates Isa 7:14; Luke 1:31. Swete LXX (B) condenses the closing verbs to future συλλήμψῃ υἱόν (‘you shall conceive a son’), omitting ‘and bear’ here while preserving both verbs in v. 5.
 - *Septuagint (Swete LXX):* `καὶ ὤφθη ἄγγελος Κυρίου πρὸς τὴν γυναῖκα καὶ εἶπεν πρὸς αὐτήν Ἰδοὺ σὺ στεῖρα καὶ οὐ τέτοκας, καὶ συλλήμψῃ υἱόν.`
 
@@ -3531,7 +3531,7 @@
 
 - **Analytical (OAV):** And now, guard-yourself, please, and do not drink wine or strong-drink, and do not eat anything unclean.
 - **Literary (OLV):** Be on your guard now, therefore: neither wine nor strong drink shall you drink, nor shall you eat anything unclean.
-- **Dynamic (ODV):** So be very careful from now on: do not drink any wine or fermented drink, and do not eat anything ceremonially unclean.
+- **Dynamic (ODV):** So be careful from now on. Do not drink wine or fermented drink, and do not eat anything ceremonially unclean.
 - *Exegetical Note:* Niphal imperative 2fs הִשָּׁמְרִי נָא (locked שָׁמַר H8104, ‘guard yourself / be careful’; Swete LXX [B] φύλαξαι δή) places the mother herself under prenatal Nazirite discipline aligned directly with Num 6:3 (יַיִן וְשֵׁכָר, ‘wine and strong/fermented drink,’ H3196 + H7941; Swete LXX [B] οἶνον καὶ μέθυσμα). The prohibition against כָּל־טָמֵא (locked טָמֵא H2931, ‘anything [ceremonially] unclean,’ compare Lev 11; Deut 14) underscores that the child’s consecration begins even within the womb (v. 5).
 - *Septuagint (Swete LXX):* `καὶ νῦν φύλαξαι δὴ καὶ μὴ πίῃς οἶνον καὶ μέθυσμα, καὶ μὴ φάγῃς πᾶν ἀκάθαρτον·`
 
@@ -3540,7 +3540,7 @@
 
 - **Analytical (OAV):** For behold, you [fs.] [are] pregnant and about-to-bear a son; and a razor shall not go-up upon his head, for a Nazirite [consecrated-one] of God the boy shall be from the womb, and he himself shall begin to save Israel from [the] hand of [the] Philistines.”
 - **Literary (OLV):** For indeed, you shall conceive and bring forth a son; no razor shall ever touch his head, because from the womb this boy shall be a Nazirite to God, and he himself shall begin to rescue Israel from the Philistines’ hand.”
-- **Dynamic (ODV):** For you are going to become pregnant and give birth to a son. No razor may ever touch his head, because the boy is to be a Nazirite set apart to God from the womb; and he himself will begin to rescue Israel from the grip of the Philistines.”
+- **Dynamic (ODV):** You are going to conceive and give birth to a son. No razor may touch his head, because the boy is to be a Nazirite to God from the womb. He himself will begin to rescue Israel from the Philistines.”
 - *Exegetical Note:* Genuine 2fs suffix on הִנָּךְ (HTm/Sp2fs, addressing Manoah’s wife) precedes adjective הָרָה (‘pregnant,’ H2030) and archaic weqatal/participle form וְיֹלַדְתְּ (‘and bearing / about to bear,’ matching Gen 16:11; here functioning prospectively after v. 3’s ‘you shall conceive,’ which OLV/ODV express directly in the future tense). Locked נְזִיר אֱלֹהִים (H5139 + H430 #1 of 8, capitalized ‘God’) harmonizes directly with the Nazirite legislation of Num 6:2–8 (where מוֹרָה H4177 ‘razor’ here parallels תַּעַר in Num 6:5; compare 1 Sam 1:11; Swete LXX [B] renders σίδηρος ‘iron’ and transliterates ναζεὶρ θεοῦ, in contrast to ἅγιον θεοῦ at v. 7). Unlike the voluntary, temporary Nazirite vow of Num 6, Samson’s consecration is divinely imposed and lifelong (‘from the womb,’ מִן־הַבָּטֶן). CRITICAL OSHB OVERRIDES: (1) Token #19 Hiphil יָחֵל is חָלַל III (H2490, ‘begin’; Swete LXX [B] ἄρξεται), strictly overriding erroneous automated gloss ‘pollute; defile; profane’; (2) עַל (H5921) means ‘upon’ (not ‘forasmuch as’), and רֹאשׁוֹ (H7218) means ‘his head’ (not ‘Rôsh’). Emphatic pronoun וְהוּא (‘and he himself’) paired with יָחֵל לְהוֹשִׁיעַ (יָשַׁע H3467, ‘begin to save/deliver’) signals that Samson will only initiate Israel’s liberation from Philistine rule, a struggle completed later under Samuel and David.
 - *Septuagint (Swete LXX):* `ὅτι ἰδοὺ σὺ ἐν γαστρὶ ἔχεις καὶ τέξῃ υἱόν, καὶ σίδηρος οὐκ ἀναβήσεται ἐπὶ τὴν κεφαλὴν αὐτοῦ, ὅτι ναζεὶρ θεοῦ ἔσται τὸ παιδάριον ἀπὸ τῆς κοιλίας· καὶ αὐτὸς ἄρξεται τοῦ σῶσαι τὸν Ἰσραὴλ ἐκ χειρὸς Φυλιστιείμ.`
 
@@ -3549,7 +3549,7 @@
 
 - **Analytical (OAV):** And the woman came and said to her husband, saying, “A man of God came to me, and his appearance [was] like [the] appearance of [the] angel [messenger] of God, exceedingly awesome; and I did not ask him from where he [was], and his name he did not declare to me.
 - **Literary (OLV):** The woman went and reported to her husband, “A man of God came to me, whose appearance was like that of the angel of God—deeply awe-inspiring! I did not ask him from where he came, nor did he disclose his name to me.
-- **Dynamic (ODV):** Then the woman went and told her husband, “A man of God came to me! His appearance was like the angel of God, truly awe-inspiring. I did not ask him where he came from, and he did not tell me his name.
+- **Dynamic (ODV):** Then the woman went and told her husband, “A man of God came to me! His appearance was like the angel of God, awe-inspiring. I didn’t ask where he came from, and he didn’t tell me his name.
 - *Exegetical Note:* The woman identifies the visitor with the prophetic title אִישׁ הָאֱלֹהִים (‘a man of God,’ H376 + H430 #2 of 8; compare Deut 33:1; 1 Sam 9:6), yet intuitively discerns his heavenly majesty: כְּמַרְאֵה מַלְאַךְ הָאֱלֹהִים נוֹרָא מְאֹד (‘like the appearance of the angel of God, exceedingly awesome,’ H430 #3 of 8; Niphal participle נוֹרָא from locked יָרֵא H3372; Swete LXX [B] φοβερὸν σφόδρα). Her double report—neither questioning his origin (אֵי־מִזֶּה הוּא) nor learning his name—both highlights her reverent awe and foreshadows Manoah’s insistent interrogation in vv. 11–18.
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθεν ἡ γυνὴ καὶ εἶπεν τῷ ἀνδρὶ αὐτῆς λέγουσα Ἄνθρωπος θεοῦ ἦλθεν πρὸς μέ, καὶ εἶδος αὐτοῦ ὡς εἶδος ἀγγέλου θεοῦ φοβερὸν σφόδρα· καὶ οὐκ ἠρώτησα αὐτὸν πόθεν ἐστίν, καὶ τὸ ὄνομα αὐτοῦ οὐκ ἀπήγγειλέν μοι.`
 
@@ -3558,7 +3558,7 @@
 
 - **Analytical (OAV):** And he said to me, ‘Behold, you [fs.] [are] pregnant and about-to-bear a son; and now do not drink wine or strong-drink, and do not eat any uncleanness, for a Nazirite [consecrated-one] of God the boy shall be from the womb until [the] day of his death.’”
 - **Literary (OLV):** Instead, he told me, ‘See, you shall conceive and bring forth a son; therefore drink neither wine nor strong drink, and eat no unclean thing, because from the womb until the day he dies the boy shall be a Nazirite to God.’”
-- **Dynamic (ODV):** Instead, he told me, ‘You are going to become pregnant and give birth to a son. From now on, do not drink any wine or fermented drink, and do not eat anything unclean, because the boy is to be a Nazirite set apart to God from the womb until the day he dies.’”
+- **Dynamic (ODV):** Instead, he told me, ‘You are going to conceive and give birth to a son. Do not drink wine or fermented drink, and do not eat anything unclean, because from the womb until the day he dies the boy will be a Nazirite to God.’”
 - *Exegetical Note:* Subtle narrative variations mark the wife’s retelling of vv. 3–5 to Manoah: she substitutes abstract noun כָּל־טֻמְאָה (‘any uncleanness / unclean thing,’ H2932) for adjective כָּל־טָמֵא (v. 4), omits both the razor rule and the Philistine deliverance promise, and adds the poignant temporal boundary עַד־יוֹם מוֹתוֹ (‘until the day of his death’), making Samson’s lifelong consecration explicit. Contains genuine 2fs הִנָּךְ (HTm/Sp2fs), locked נְזִיר אֱלֹהִים (H5139 + H430 #4 of 8, harmonized with Num 6), and nested single curly quotes inside double quotation marks. SWETE LXX (B): Translates נְזִיר אֱלֹהִים here as ἅγιον θεοῦ (‘a holy one of God’), contrasting with its transliteration ναζεὶρ θεοῦ in v. 5.
 - *Septuagint (Swete LXX):* `καὶ εἶπέν μοι Ἰδοὺ σὺ ἐν γαστρὶ ἔχεις καὶ τέξῃ υἱόν· καὶ νῦν μὴ πίῃς οἶνον καὶ μέθυσμα, καὶ μὴ φάγῃς πᾶν ἀκάθαρτον, ὅτι ἅγιον θεοῦ ἔσται τὸ παιδάριον ἀπὸ γαστρὸς ἕως ἡμέρας θανάτου αὐτοῦ.`
 
@@ -3569,7 +3569,7 @@
 
 - **Analytical (OAV):** And Manoah entreated YHWH and said, “Please, Lord, [the] man of God whom you sent, let him come, please, again to us and teach us what we shall do to the boy who-is-to-be-born.”
 - **Literary (OLV):** Then Manoah pleaded with Yahweh: “Please, Lord, let that man of God whom you sent return to us once more, to teach us what we must do for the boy soon to be born.”
-- **Dynamic (ODV):** Then Manoah prayed earnestly to Yahweh: “Please, Lord, let the man of God whom you sent come back to us once more and instruct us on how we should raise the boy who is to be born.”
+- **Dynamic (ODV):** Then Manoah prayed earnestly to Yahweh: “Please, Lord, send back the man of God to us. Let him teach us how to raise the boy who is to be born.”
 - *Exegetical Note:* WLC paragraph start. Verb וַיֶּעְתַּר (עָתַר H6279, ‘entreated / prayed earnestly’) recalls Isaac’s prayer for barren Rebekah (Gen 25:21). Contains H3068 #4 of 18 (יְהוָה), standalone H136 (אֲדוֹנָי, here spelled plene with holem-waw—strictly locked ‘Lord’ across all three tiers; Swete LXX [B] renders double Κύριε Ἀδωναῖε), and H430 #5 of 8 (אִישׁ הָאֱלֹהִים). Polite entreaty particle בִּי (H994, ‘Please / O my Lord,’ cf. 6:15) opens a fronted object clause followed by jussive יָבוֹא־נָא (‘let him come again’). CRITICAL OSHB OVERRIDE: Token #16 Hiphil וְיוֹרֵנוּ (יָרָה III H3384, ‘teach / instruct us’—the verbal root of Torah; Swete LXX [B] συνβιβασάτω ἡμᾶς) strictly overrides automated homograph gloss ‘shoot; pour; shoot with arrows.’ Rare Qal passive participle הַיּוּלָּד (יָלַד H3205, ‘who is to be born’; Swete LXX [B] τῷ τικτομένῳ) denotes future destiny.
 - *Septuagint (Swete LXX):* `καὶ προσηύξατο Μανῶε πρὸς Κύριον καὶ εἶπεν Ἐν ἐμοί, Κύριε Ἀδωναῖε, τὸν ἄνθρωπον τοῦ θεοῦ ὃν ἀπέστειλας, ἐλθέτω δὴ ἔτι πρὸς ἡμᾶς, καὶ συνβιβασάτω ἡμᾶς τί ποιήσωμεν τῷ παιδίῳ τῷ τικτομένῳ.`
 
@@ -3578,7 +3578,7 @@
 
 - **Analytical (OAV):** And God listened to [the] voice of Manoah, and [the] angel [messenger] of God came again to the woman while she [was] sitting in the field, and Manoah her husband [was] not with her.
 - **Literary (OLV):** God listened to Manoah’s voice, and the angel of God returned to the woman while she sat in the field; Manoah her husband, however, was not with her.
-- **Dynamic (ODV):** God heard Manoah’s prayer, and the angel of God came back to the woman while she was sitting out in the field, though her husband Manoah was not with her.
+- **Dynamic (ODV):** God heard Manoah’s prayer. The angel of God returned to the woman while she sat in the field, though her husband Manoah was not with her.
 - *Exegetical Note:* Locked שָׁמַע (H8085, ‘listened / heard’) + בְּקוֹל (‘to the voice of’) confirms God’s favorable response (H430 #6–7 of 8, both capitalized ‘God’; Swete LXX [B] εἰσήκουσεν ὁ θεὸς τῆς φωνῆς Μανῶε). With gentle narrative irony, though Manoah prayed for the visitor to return ‘to us,’ the angel of God appears once again exclusively to the woman in the field (בַּשָּׂדֶה) while Manoah is absent—reinforcing her quiet centrality throughout the annunciation.
 - *Septuagint (Swete LXX):* `καὶ εἰσήκουσεν ὁ θεὸς τῆς φωνῆς Μανῶε, καὶ ἦλθεν ὁ ἄγγελος τοῦ θεοῦ ἔτι πρὸς τὴν γυναῖκα· καὶ αὕτη ἐκάθητο ἐν ἀγρῷ, καὶ Μανῶε ὁ ἀνὴρ αὐτῆς οὐκ ἦν μετ᾽ αὐτῆς.`
 
@@ -3587,7 +3587,7 @@
 
 - **Analytical (OAV):** And the woman hurried and ran and told her husband, and she said to him, “Behold, the man has appeared to me who came on that day to me.”
 - **Literary (OLV):** So the woman hurried and ran to inform her husband, saying, “See! The man who came to me that day has appeared to me!”
-- **Dynamic (ODV):** The woman quickly ran to tell her husband, “Look! The man who came to me the other day has appeared to me again!”
+- **Dynamic (ODV):** She hurried and ran to tell her husband, “Look! The man who came the other day has appeared to me again!”
 - *Exegetical Note:* A rapid chain of three wayyiqtol verbs—וַתְּמַהֵר (‘hurried,’ Piel of מָהַר H4116), וַתָּרָץ (‘ran,’ רוּץ H7323), and וַתַּגֵּד (‘told,’ Hiphil of נָגַד H5046)—conveys urgent excitement. Niphal qatal נִרְאָה (‘has appeared,’ רָאָה H7200) echoes v. 3, while temporal phrase בַיּוֹם (lit. ‘on the day,’ i.e., ‘the other day’; Swete LXX [B] ἐν ἡμέρᾳ) indicates a recent prior visitation.
 - *Septuagint (Swete LXX):* `καὶ ἐτάχυνεν ἡ γυνὴ καὶ ἔδραμεν καὶ ἀνήγγειλεν τῷ ἀνδρὶ αὐτῆς, καὶ εἶπεν πρὸς αὐτόν Ἰδοὺ ὦπται πρὸς μὲ ὁ ἀνὴρ ὃς ἦλθεν ἐν ἡμέρᾳ πρὸς μέ.`
 
@@ -3596,7 +3596,7 @@
 
 - **Analytical (OAV):** And Manoah rose and went after his wife, and he came to the man and said to him, “Are you the man who spoke to the woman?” And he said, “I [am].”
 - **Literary (OLV):** Manoah arose and followed his wife; reaching the man, he asked him, “Are you the man who spoke to the woman?” He replied, “I am.”
-- **Dynamic (ODV):** Manoah got up and followed his wife. When he reached the man, he asked him, “Are you the man who spoke to my wife?” He replied, “I am.”
+- **Dynamic (ODV):** Manoah got up and followed his wife. When he reached the man, he asked, “Are you the man who spoke to my wife?” He replied, “I am.”
 - *Exegetical Note:* CRITICAL OSHB OVERRIDE: Token #1 וַיָּקָם (Qal wayyiqtol of קוּם H6965, ‘arose / got up’) strictly overrides the corrupt automated gloss ‘Leb Qamay’! Manoah literally follows ‘after his wife’ (אַחֲרֵי אִשְׁתּוֹ)—a subtle touch matching her superior discernment throughout the scene. Interrogative הַאַתָּה (overriding OSHB ‘thou’) meets a terse, dignified single-word reply אָנִי (‘I [am]’; Swete LXX [B] explicitly supplies subject ὁ ἄγγελος ‘the angel’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη καὶ ἐπορεύθη Μανῶε ὀπίσω τῆς γυναικὸς αὐτοῦ, καὶ ἦλθεν πρὸς τὸν ἄνδρα καὶ εἶπεν αὐτῷ Εἰ σὺ εἶ ὁ ἀνὴρ ὁ λαλήσας πρὸς τὴν γυναῖκα; καὶ εἶπεν ὁ ἄγγελος Ἐγώ.`
 
@@ -3605,7 +3605,7 @@
 
 - **Analytical (OAV):** And Manoah said, “Now [when] your words come-to-pass, what shall be [the] rule [ordinance] of the boy and his work?”
 - **Literary (OLV):** Manoah asked, “When your words come to pass, what rule of life shall govern the boy, and what shall be his task?”
-- **Dynamic (ODV):** Then Manoah asked, “When your words come true, what rules should govern the boy’s life, and what will his calling be?”
+- **Dynamic (ODV):** Manoah asked, “When your words come true, what rules should govern the boy’s life, and what will his calling be?”
 - *Exegetical Note:* MT combines singular yiqtol יָבֹא (‘come to pass’) with plural noun דְבָרֶיךָ (locked דָּבָר H1697, ‘your words’; compare the K/Q adjustment to singular דְבָרְךָ in v. 17; Swete LXX [B] reads singular ὁ λόγος σου here as well). Manoah asks for both מִשְׁפַּט־הַנַּעַר (locked מִשְׁפָּט H4941, ‘rule / regulation / manner of life’; Swete LXX [B] κρίσις) and מַעֲשֵׂהוּ (‘his work / mission / vocation,’ H4639; Swete LXX [B] τὰ ποιήματα αὐτοῦ).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μανῶε Νῦν ἐλεύσεται ὁ λόγος σου· τίς ἔσται κρίσις τοῦ παιδίου καὶ τὰ ποιήματα αὐτοῦ;`
 
@@ -3623,7 +3623,7 @@
 
 - **Analytical (OAV):** From anything that goes-forth from [the] vine of the wine she shall not eat, and wine or strong-drink let her not drink, and any uncleanness let her not eat; all that I commanded her she shall keep.”
 - **Literary (OLV):** Nothing that grows on the grapevine shall she eat; neither wine nor strong drink shall she drink, nor shall she eat any unclean thing. Everything I commanded her she shall keep.”
-- **Dynamic (ODV):** She must not eat anything that comes from the grapevine, nor drink any wine or fermented drink, nor eat anything ceremonially unclean. She must carry out everything I commanded her.”
+- **Dynamic (ODV):** She must not eat anything from the grapevine, nor drink wine or fermented drink, nor eat anything ceremonially unclean. She must carry out all I commanded her.”
 - *Exegetical Note:* Expands v. 4 with explicit verbal alignment to Num 6:4: מִגֶּפֶן הַיַּיִן (‘from the vine of the wine,’ i.e., the grapevine—forbidding grapes, raisins, seeds, and skins as well as liquid wine). Pairs indicative prohibitions (לֹא תֹאכַל) with jussives (אַל־תֵּשְׁתְּ, אַל־תֹּאכַל) and closes with locked שָׁמַר (H8104, תִּשְׁמֹר ‘she shall keep/observe’). SWETE LXX (B): Renders שֵׁכָר doubly as σίκερα μέθυσμα (‘strong drink, intoxicating drink’) and ends with masculine pronoun αὐτῷ (‘all that I commanded him [i.e., the boy / Manoah]’) in contrast to MT’s clear 3fs suffix צִוִּיתִיהָ (‘I commanded her’).
 - *Septuagint (Swete LXX):* `ἀπὸ παντὸς ὃ ἐκπορεύεται ἐξ ἀμπέλου τοῦ οἴνου οὐ φάγεται, καὶ οἶνον καὶ σίκερα μέθυσμα μὴ πιέτω, καὶ πᾶν ἀκάθαρτον μὴ φαγέτω· πάντα ὅσα ἐνετειλάμην αὐτῷ φυλάξεται.`
 
@@ -3641,7 +3641,7 @@
 
 - **Analytical (OAV):** And [the] angel [messenger] of YHWH said to Manoah, “If you detain me, I will not eat of your bread [food]; and if you prepare a burnt-offering, to YHWH you shall offer it up.” For Manoah did not know that [the] angel [messenger] of YHWH [was] he.
 - **Literary (OLV):** The angel of Yahweh replied to Manoah, “Though you keep me here, I will eat none of your bread; yet if you prepare a burnt offering, present it up to Yahweh.” For Manoah still did not know that it was the angel of Yahweh.
-- **Dynamic (ODV):** The angel of Yahweh replied to Manoah, “Even if you keep me here, I will not eat your food; however, if you want to prepare a burnt offering, offer it up to Yahweh.” (Manoah did not yet realize that he was the angel of Yahweh.)
+- **Dynamic (ODV):** The angel of Yahweh replied, “Even if you keep me here, I will not eat your food. However, if you prepare a burnt offering, offer it up to Yahweh.” Manoah did not yet realize he was the angel of Yahweh.
 - *Exegetical Note:* Contains 3× H3068 (#7, #8, #9 of 18 in ch. 13): twice in מַלְאַךְ יְהוָה and once in לַיהוָה. The angel declines ordinary hospitality (לֹא־אֹכַל בְּלַחְמֶךָ, ‘I will not eat of your bread/food,’ Swete LXX [B] ἀπὸ τῶν ἄρτων σου) and redirects Manoah’s gift upward into worship: locked עֹלָה (H5930, ‘burnt offering’; Swete LXX [B] ὁλοκαύτωμα) paired with Hiphil תַּעֲלֶנָּה (עָלָה H5927, ‘offer it up’). The narrator’s parenthetical aside explains Manoah’s persistent obliviousness—he still treats his guest as a human prophet.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ ἄγγελος Κυρίου πρὸς Μανῶε Ἐὰν κατάσχῃς με, οὐ φάγομαι ἀπὸ τῶν ἄρτων σου· καὶ ἐὰν ποιήσῃς ὁλοκαύτωμα, τῷ κυρίῳ ἀνοίσεις αὐτό· ὅτι οὐκ ἔγνω Μανῶε ὅτι ἄγγελος Κυρίου αὐτός.`
 
@@ -3651,7 +3651,7 @@
 - *Ketiv/Qere:* Ketiv `דבריך` / Qere `דְבָרְךָ`
 - **Analytical (OAV):** And Manoah said to [the] angel [messenger] of YHWH, “What [lit. Who] [is] your name, that when your word comes-to-pass we may honor you?”
 - **Literary (OLV):** Manoah then asked the angel of Yahweh, “What is your name, that we may give you honor when your word comes to pass?”
-- **Dynamic (ODV):** Then Manoah asked the angel of Yahweh, “What is your name, so that we can honor you when your promise comes true?”
+- **Dynamic (ODV):** Then Manoah asked the angel of Yahweh, “What is your name, so we can honor you when your promise comes true?”
 - *Exegetical Note:* Contains H3068 #10 of 18 in ch. 13. MASORETIC KETIV/QERE (sole K/Q in ch. 13): Consonantal Ketiv דבריך (dĕbārêkā, plural ‘your words,’ matching v. 12) vs. Masoretic Qere דְבָרְךָ (dĕbārĕkā, singular ‘your word,’ locked דָּבָר H1697, harmonizing with singular verb יָבֹא and confirmed by Swete LXX [B] τὸ ῥῆμά σου). Primary tiers strictly follow Qere (‘your word’). Idiomatic interrogative מִי שְׁמֶךָ (lit. ‘Who is your name?’) probes the speaker’s personal identity and standing (compare Gen 32:27–29); Piel weqatal וְכִבַּדְנוּךָ (כָּבַד H3513, ‘we may honor you’; Swete LXX [B] δοξάσομέν σε) likely implies a customary prophetic gift or public homage.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μανῶε πρὸς τὸν ἄγγελον Κυρίου Τί τὸ ὄνομά σοι; ὅτι ἔλθοι τὸ ῥῆμά σου, καὶ δοξάσομέν σε.`
 
@@ -3660,7 +3660,7 @@
 
 - **Analytical (OAV):** And [the] angel [messenger] of YHWH said to him, “Why [is] this you ask for my name, seeing it [is] wonderful [beyond-understanding]?”
 - **Literary (OLV):** The angel of Yahweh replied, “Why inquire after my name, since it is wonderful?”
-- **Dynamic (ODV):** The angel of Yahweh answered him, “Why do you ask my name? It is beyond understanding.”
+- **Dynamic (ODV):** The angel of Yahweh answered, “Why do you ask my name? It is beyond understanding.”
 - *Exegetical Note:* Contains H3068 #11 of 18 in ch. 13. Directly echoes the mysterious nocturnal wrestling match at Peniel (Gen 32:29, לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי). Adjective פֶלִאי (פִּלְאִי H6383, from root פלא ‘be extraordinary, surpass human grasp’; Swete LXX [B] θαυμαστόν ‘wonderful’; compare Ps 139:6; Isa 9:6 [Heb. 9:5] פֶּלֶא) conveys transcendent divine mystery—too wonderful and inscrutable for human comprehension or control—and sets up an immediate Hebrew wordplay with the Hiphil participle וּמַפְלִא (‘doing wondrously’) in v. 19.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ ὁ ἄγγελος Κυρίου Εἰς τί τοῦτο ἐρωτᾷς τὸ ὄνομά μου; καὶ αὐτό ἐστιν θαυμαστόν.`
 
@@ -3669,7 +3669,7 @@
 
 - **Analytical (OAV):** So Manoah took the kid of the goats and the grain-offering [tribute-offering], and offered [them] up upon the rock to YHWH; and [he] worked-wondrously to do [it], while Manoah and his wife [were] watching.
 - **Literary (OLV):** So Manoah took the young goat along with the grain offering and offered them upon the rock to Yahweh, who worked wondrously while Manoah and his wife looked on.
-- **Dynamic (ODV):** So Manoah took the young goat together with the grain offering and presented them on the rock to Yahweh. Then the angel performed a wondrous act while Manoah and his wife watched.
+- **Dynamic (ODV):** So Manoah took the young goat and the grain offering and presented them on the rock to Yahweh. Then the angel performed a wonder while Manoah and his wife watched.
 - *Exegetical Note:* WLC paragraph start containing H3068 #12 of 18 in ch. 13 (לַיהוָה). Locked מִנְחָה (H4503, ‘grain offering,’ paired with animal sacrifice as in Lev 2; Num 15; Swete LXX [B] θυσίαν) is offered upon הַצּוּר (‘the rock,’ H6697; compare Gideon’s rock altar in 6:20–21). WORDPLAY CRUX: Hiphil participle וּמַפְלִא לַעֲשׂוֹת (פָּלָא H6381 + locked עָשָׂה H6213, ‘and acting wondrously / performing a wonder’) directly echoes the angel’s self-revelation פֶלִאי (‘wonderful’) in v. 18! Syntactically, וּמַפְלִא stands either as an epithet of Yahweh (‘to Yahweh, the One who works wonders’) or as a circumstantial predicate describing the Angel of Yahweh acting miraculously on the rock—captured across the OAV/OLV/ODV spectrum. SWETE LXX (B): Confuses root פלא with פלה (‘separate’), rendering καὶ διεχώρισεν ποιῆσαι (‘and he separated to do’).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Μανῶε τὸν ἔριφον τῶν αἰγῶν καὶ τὴν θυσίαν καὶ ἀνήνεγκεν ἐπὶ τὴν πέτραν τῷ κυρίῳ, καὶ διεχώρισεν ποιῆσαι· καὶ Μανῶε καὶ ἡ γυνὴ αὐτοῦ βλέποντες.`
 
@@ -3678,7 +3678,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when the flame went-up from upon the altar toward-the-heavens, that [the] angel [messenger] of YHWH went-up in [the] flame of the altar; and Manoah and his wife [were] watching, and they fell upon their faces to-the-earth.
 - **Literary (OLV):** As the flame leaped upward from the altar toward the heavens, the angel of Yahweh rose inside the altar’s flame; watching this, Manoah and his wife fell facedown upon the earth.
-- **Dynamic (ODV):** As the flame blazed upward from the altar toward the sky, the angel of Yahweh ascended inside the flame of the altar. Seeing this, Manoah and his wife fell facedown to the ground.
+- **Dynamic (ODV):** As the flame rose from the altar toward the sky, the angel of Yahweh ascended inside the flame. Seeing this, Manoah and his wife fell facedown to the ground.
 - *Exegetical Note:* Contains H3068 #13 of 18 in ch. 13 (מַלְאַךְ־יְהוָה). The rock of v. 19 is now explicitly designated locked הַמִּזְבֵּחַ (‘the altar,’ H4196), as fire leaps הַשָּׁמַיְמָה (locked שָׁמַיִם H8064 + directional -â, ‘toward the heavens’) and the messenger ascends inside the ascending flame—a dramatic visual fulfillment of עֹלָה (‘ascending/burnt offering,’ v. 16). Overcome with awe, Manoah and his wife prostrate themselves אָרְצָה (locked אֶרֶץ H776 + directional -â, ‘to the earth/ground’; Swete LXX [B] ἐπὶ πρόσωπον αὐτῶν ἐπὶ τὴν γῆν). Overrides automated OSHB gloss ‘forasmuch as’ on מֵעַל and עַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ ἀναβῆναι τὴν φλόγα ἐπάνω τοῦ θυσιαστηρίου ἕως τοῦ οὐρανοῦ, καὶ ἀνέβη ὁ ἄγγελος Κυρίου ἐν τῇ φλογὶ τοῦ θυσιαστηρίου· καὶ Μανῶε καὶ ἡ γυνὴ αὐτοῦ βλέποντες, καὶ ἔπεσαν ἐπὶ πρόσωπον αὐτῶν ἐπὶ τὴν γῆν.`
 
@@ -3687,7 +3687,7 @@
 
 - **Analytical (OAV):** And [the] angel [messenger] of YHWH did not add [again] to appear to Manoah and to his wife; then Manoah knew that [the] angel [messenger] of YHWH [was] he.
 - **Literary (OLV):** Never again did the angel of Yahweh appear to Manoah and his wife. Then at last Manoah knew that he was the angel of Yahweh.
-- **Dynamic (ODV):** The angel of Yahweh never appeared to Manoah and his wife again. Then Manoah realized that it truly had been the angel of Yahweh.
+- **Dynamic (ODV):** The angel of Yahweh never appeared to Manoah and his wife again. Then Manoah realized that he had been the angel of Yahweh.
 - *Exegetical Note:* Contains 2× H3068 (#14 and #15 of 18 in ch. 13). Idiom וְלֹא־יָסַף עוֹד ... לְהֵרָאֹה (יָסַף H3254 + rare Niphal infinitive construct spelling of רָאָה H7200; Swete LXX [B] οὐ προσέθηκεν ἔτι ... ὀφθῆναι) closes the theophany cleanly. Adverbial אָז (‘then’) marks Manoah’s belated realization (contrast v. 16 ‘Manoah did not know’).
 - *Septuagint (Swete LXX):* `καὶ οὐ προσέθηκεν ἔτι ὁ ἄγγελος Κυρίου ὀφθῆναι πρὸς Μανῶε καὶ πρὸς τὴν γυναῖκα αὐτοῦ· τότε ἔγνω Μανῶε ὅτι ἄγγελος Κυρίου οὗτος.`
 
@@ -3696,7 +3696,7 @@
 
 - **Analytical (OAV):** And Manoah said to his wife, “Dying we shall die, for God we have seen!”
 - **Literary (OLV):** Manoah cried to his wife, “We are sure to die—for it is God we have seen!”
-- **Dynamic (ODV):** And Manoah exclaimed to his wife, “We are certainly going to die, because we have seen God!”
+- **Dynamic (ODV):** Manoah exclaimed to his wife, “We’re sure to die, because we’ve seen God!”
 - *Exegetical Note:* Contains H430 #8 of 8 in ch. 13 (אֱלֹהִים, capitalized ‘God’). Emphatic Qal infinitive absolute + yiqtol מוֹת נָמוּת (‘dying we shall die,’ מוּת H4191; Swete LXX [B] Θανάτῳ ἀποθανούμεθα) expresses terror rooted in the Sinai conviction that no mortal can see God and live (Exod 33:20; compare Jacob in Gen 32:30 and Gideon in Judg 6:22–23). Theologically notable is Manoah’s seamless identification of seeing the Angel of Yahweh (v. 21) with seeing God himself (אֱלֹהִים רָאִינוּ)—a classic Old Testament theophanic hallmark.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μανῶε πρὸς τὴν γυναῖκα αὐτοῦ Θανάτῳ ἀποθανούμεθα, ὅτι θεὸν εἴδομεν.`
 
@@ -3705,7 +3705,7 @@
 
 - **Analytical (OAV):** And his wife said to him, “If YHWH had desired to put us to death, he would not have taken from our hand a burnt-offering and a grain-offering [tribute-offering], nor would he have shown us all these things, nor at this time would he have caused us to hear [anything] like this.”
 - **Literary (OLV):** His wife answered him, “Had Yahweh wished to put us to death, he would not have received a burnt offering and a grain offering from our hand, nor let us see all these things, nor given us such words to hear at this time.”
-- **Dynamic (ODV):** But his wife reasoned with him, “If Yahweh wanted to kill us, he would not have accepted a burnt offering and a grain offering from our hands, nor would he have shown us all these wonders or given us such a promise just now.”
+- **Dynamic (ODV):** His wife reasoned with him, “If Yahweh wanted to kill us, he wouldn’t have accepted a burnt offering and a grain offering from our hands. He wouldn’t have shown us all these wonders or given us such a promise now.”
 - *Exegetical Note:* Contains H3068 #16 of 18 in ch. 13 (יְהוָה). Manoah’s unnamed wife closes the encounter with lucid, serene theological logic framed by counterfactual particle לוּ (‘if [contrary to fact],’ H3863; Swete LXX [B] Εἰ ἤθελεν ... οὐκ ἂν ἔλαβεν). Her threefold argument cites (1) divine acceptance of locked עֹלָה וּמִנְחָה (‘burnt offering and grain offering,’ H5930 + H4503), (2) the gracious visual revelation (Hiphil הֶרְאָנוּ, רָאָה H7200), and (3) the timely spoken promise (וְכָעֵת ‘at this time,’ Swete LXX [B] καὶ καθὼς καιρός + Hiphil הִשְׁמִיעָנוּ from locked שָׁמַע H8085, lit. ‘caused us to hear’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ ἡ γυνὴ αὐτοῦ Εἰ ἤθελεν ὁ κύριος θανατῶσαι ἡμᾶς, οὐκ ἂν ἔλαβεν ἐκ χειρὸς ἡμῶν ὁλοκαύτωμα καὶ θυσίαν, καὶ οὐκ ἂν ἔδειξεν ἡμῖν ταῦτα πάντα· καὶ καθὼς καιρός, οὐκ ἂν ἠκούτισεν ἡμᾶς ταῦτα.`
 
@@ -3747,7 +3747,7 @@
 
 - **Analytical (OAV):** And he went-up and told his father and his mother, and he said, “A woman I have seen in Timnah of [the] daughters of [the] Philistines; and now, take her for me as a wife.”
 - **Literary (OLV):** Going back up, he informed his father and mother, “In Timnah I saw a woman of the Philistines’ daughters; now take her for me as a wife.”
-- **Dynamic (ODV):** He returned home and told his father and mother, “I have seen a Philistine woman in Timnah. Go and arrange for her to be my wife.”
+- **Dynamic (ODV):** He returned home and told his father and mother, “I’ve seen a Philistine woman in Timnah. Arrange for her to be my wife.”
 - *Exegetical Note:* Fronted object אִשָּׁה רָאִיתִי (‘A woman I have seen’) followed by brusque plural imperative קְחוּ־אוֹתָהּ (‘take/get her’) characterizes Samson’s impulsive, sight-driven temperament (compare Gen 34:4). SWETE LXX (B): Uniquely reverts one last time to Φυλιστιείμ in this verse (between ἀλλόφυλοι in v. 1 and v. 3), illustrating the internal translation-revision seams within Judges B.
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη καὶ ἀπήγγειλεν τῷ πατρὶ αὐτοῦ καὶ τῇ μητρὶ αὐτοῦ καὶ εἶπεν Γυναῖκα ἑόρακα ἐν Θαμνάθα ἀπὸ τῶν θυγατέρων Φυλιστιείμ, καὶ νῦν λάβετε αὐτὴν ἐμοὶ εἰς γυναῖκα.`
 
@@ -3756,7 +3756,7 @@
 
 - **Analytical (OAV):** And his father and his mother said to him, “Is there not among [the] daughters of your brothers, or among all my people, a woman, that you [are] going to take a wife from [the] Philistines, the uncircumcised?” And Samson said to his father, “Her take for me, for she [is] right in my eyes.”
 - **Literary (OLV):** His father and mother replied to him, “Is no woman to be found among your kinsmen’s daughters, or among all my own people, that you must travel to take a wife from the Philistines, the uncircumcised?” Yet Samson answered his father, “Take her for me—she is right in my eyes.”
-- **Dynamic (ODV):** His father and mother objected, “Can you not find a single woman among your own relatives or anywhere in our nation, instead of going off to marry one of the uncircumcised Philistines?” But Samson insisted to his father, “Get her for me! She looks right to me.”
+- **Dynamic (ODV):** His father and mother objected, “Can’t you find a woman among your own relatives or anywhere in our people, instead of marrying one of the uncircumcised Philistines?” But Samson insisted, “Get her for me! She looks right to me.”
 - *Exegetical Note:* Singular verb וַיֹּאמֶר and singular suffix עַמִּי (‘my people’) alongside compound subject אָבִיו וְאִמּוֹ reflect Manoah speaking as family head for both parents. Their covenantal appeal against marrying מִפְּלִשְׁתִּים הָעֲרֵלִים (‘from the uncircumcised Philistines,’ H6189; Swete LXX [B] ἀλλοφύλων τῶν ἀπεριτμήτων; compare Deut 7:3; 1 Sam 17:26) receives Samson’s defiant, fronted reply אוֹתָהּ קַח־לִי כִּי־הִיא יָשְׁרָה בְעֵינָי (‘Her take for me, for she is right/straight in my eyes,’ יָשַׁר H3474)—an unmistakable thematic echo of the book’s closing indictment that every Israelite did ‘what was right in his own eyes’ (17:6; 21:25)! Overrides automated OSHB glosses ‘thou’ (H859) and ‘spring’ on בְעֵינָי (H5869, ‘eyes’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ Μὴ οὐκ εἰσὶν θυγατέρες τῶν ἀδελφῶν σου καὶ ἐκ παντὸς τοῦ λαοῦ μου γυνή, ὅτι σὺ πορεύῃ λαβεῖν γυναῖκα ἀπὸ τῶν ἀλλοφύλων τῶν ἀπεριτμήτων; καὶ εἶπεν Σαμψὼν πρὸς τὸν πατέρα αὐτοῦ Ταύτην λάβε μοι, ὅτι αὕτη εὐθεῖα ἐν ὀφθαλμοῖς μου.`
 
@@ -3765,7 +3765,7 @@
 
 - **Analytical (OAV):** Now his father and his mother did not know that from YHWH it [fs.] [was], for an occasion [pretext] he [was] seeking from [the] Philistines; and at that time [the] Philistines [were] ruling over Israel.
 - **Literary (OLV):** Neither his father nor his mother knew that this came from Yahweh, for he was seeking a pretext against the Philistines; in those days the Philistines ruled over Israel.
-- **Dynamic (ODV):** His father and mother did not realize that Yahweh was behind this, for he was seeking an opportunity to confront the Philistines, who were ruling over Israel at that time.
+- **Dynamic (ODV):** His father and mother did not realize Yahweh was behind this. He was seeking an opportunity to confront the Philistines, who ruled Israel at that time.
 - *Exegetical Note:* Contains H3068 #1 of 3 in ch. 14 (מֵיְהוָה, ‘from Yahweh’). Crucial theological narrator’s aside demonstrating divine providence working even through Samson’s flawed desires: feminine pronoun הִיא (‘it [this matter]’) traces the marriage initiative back to Yahweh’s sovereign purpose. OT hapax תֹאֲנָה (תַּאֲנָה H8385, ‘occasion / pretext / opportunity for confrontation’; Swete LXX [B] ἐκδίκησιν ‘vengeance’) pairs with Piel participle מְבַקֵּשׁ (בָּקַשׁ H1245, ‘seeking’). Syntactically, masculine pronoun הוּא (‘he’) refers most naturally to Yahweh (antecedent מֵיְהוָה), though some interpreters read it of Samson acting as Yahweh’s unwitting instrument; all three tiers preserve ‘he’ directly in harmony with the Hebrew syntax. Uses locked מָשַׁל (H4910, מֹשְׁלִים ‘ruling,’ echoed in Judah’s lament at 15:11).
 - *Septuagint (Swete LXX):* `καὶ ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οὐκ ἔγνωσαν ὅτι παρὰ Κυρίου ἐστίν, ὅτι ἐκδίκησιν αὐτὸς ζητεῖ ἐκ τῶν ἀλλοφύλων. καὶ ἐν τῷ καιρῷ ἐκείνῳ οἱ ἀλλόφυλοι κυριεύοντες ἐν Ἰσραήλ.`
 
@@ -3774,7 +3774,7 @@
 
 - **Analytical (OAV):** And Samson went-down, and his father and his mother, to-Timnah; and they came as-far-as [the] vineyards of Timnah, and behold, a young-lion of [the] lions [was] roaring to meet him!
 - **Literary (OLV):** So Samson descended with his father and mother toward Timnah. As they drew near to Timnah’s vineyards, look—a young lion came roaring out to meet him!
-- **Dynamic (ODV):** So Samson went down to Timnah with his father and mother. As they approached the vineyards of Timnah, suddenly a young lion came roaring at him.
+- **Dynamic (ODV):** Samson went down to Timnah with his father and mother. As they approached the vineyards of Timnah, a young lion came roaring at him.
 - *Exegetical Note:* WLC paragraph start. The mention of כַּרְמֵי תִמְנָתָה (‘the vineyards of Timnah,’ כֶּרֶם H3754) quietly introduces the first brush with Nazirite boundaries (grapevine products, 13:14; Num 6:4). Idiom כְּפִיר אֲרָיוֹת (‘a young lion [in its prime],’ H3715 + H738; Swete LXX [B] σκύμνος λέοντος) depicts a fierce, mature predator—not a helpless cub. Note MT plural וַיָּבֹאוּ (‘and they came’) shifts immediately to singular לִקְרָאתוֹ (‘to meet him’), implying Samson had strayed apart from his parents (explaining v. 6b); Swete LXX (B) smooths this by reading singular καὶ ἦλθεν (‘and he came’).
 - *Septuagint (Swete LXX):* `καὶ κατέβη Σαμψὼν καὶ ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ εἰς Θαμνάθα· καὶ ἦλθεν ἕως τοῦ ἀμπελῶνος Θαμνάθα, καὶ ἰδοὺ σκύμνος λέοντος ὠρυόμενος εἰς συνάντησιν αὐτοῦ.`
 
@@ -3783,7 +3783,7 @@
 
 - **Analytical (OAV):** And [the] Spirit of YHWH rushed-mightily upon him, and he tore it apart like [the] tearing-apart of a young-goat, while nothing [at all] [was] in his hand; and he did not tell his father or his mother what he had done.
 - **Literary (OLV):** Then the Spirit of Yahweh surged upon him, and he ripped the lion apart as easily as someone might split a young goat, though his hands held nothing at all; yet he revealed nothing of what he had done to his father or mother.
-- **Dynamic (ODV):** The Spirit of Yahweh surged mightily upon him, and with his bare hands he tore the lion apart as easily as someone would tear apart a young goat. Yet he did not tell his father or mother what he had done.
+- **Dynamic (ODV):** The Spirit of Yahweh surged upon him. With his bare hands he tore the lion apart as easily as a young goat. Yet he did not tell his father or mother what he had done.
 - *Exegetical Note:* Contains H3068 #2 of 3 in ch. 14 within locked רוּחַ יְהוָה (H7307 + H3068, ‘Spirit of Yahweh’). Vivid verb וַתִּצְלַח (צָלַח I H6743, ‘rushed / surged / came mightily upon’; Swete LXX [B] ἥλατο ‘leaped upon’) is the signature charismatic-empowerment verb of Samson (14:6, 19; 15:14) and later Saul and David (1 Sam 10:6, 10; 11:6; 16:13). Piel וַיְשַׁסְּעֵהוּ כְּשַׁסַּע הַגְּדִי (שָׁסַע H8156, ‘tore/split it apart like the tearing of a kid’; Swete LXX [B] συνέτριψεν ‘crushed/shattered’) underlines superhuman bare-handed strength (וּמְאוּמָה אֵין בְּיָדוֹ), while his silence toward his parents keeps the riddle’s eventual solution strictly secret. Uses locked עָשָׂה (H6213, ‘done’).
 - *Septuagint (Swete LXX):* `καὶ ἥλατο ἐπ᾽ αὐτὸν πνεῦμα Κυρίου, καὶ συνέτριψεν αὐτὸν ὡσεὶ συντρίψει ἔριφον· καὶ οὐδὲν ἦν ἐν ταῖς χερσὶν αὐτοῦ. καὶ οὐκ ἀπήγγειλεν τῷ πατρὶ αὐτοῦ καὶ τῇ μητρὶ αὐτοῦ ὃ ἐποίησεν.`
 
@@ -3792,7 +3792,7 @@
 
 - **Analytical (OAV):** And he went-down and spoke to the woman, and she was right in [the] eyes of Samson.
 - **Literary (OLV):** Then he went down and conversed with the woman, and in Samson’s eyes she was right.
-- **Dynamic (ODV):** Then Samson went down and talked with the woman, and she pleased him well.
+- **Dynamic (ODV):** Then Samson went down and talked with the woman, and she pleased him.
 - *Exegetical Note:* Concise 6-token verse repeating Samson’s sight-driven verdict וַתִּישַׁר בְּעֵינֵי שִׁמְשׁוֹן (‘and she was right/pleasing in Samson’s eyes,’ יָשַׁר H3474, echoing v. 3; overrides automated OSHB gloss ‘spring’ on בְּעֵינֵי H5869). SWETE LXX (B): Harmonizes to plural subjects καὶ κατέβησαν καὶ ἐλάλησαν (‘and they [Samson and his parents] went down and spoke’), in contrast to MT’s singular verbs focusing squarely on Samson.
 - *Septuagint (Swete LXX):* `καὶ κατέβησαν καὶ ἐλάλησαν τῇ γυναικί, καὶ ηὐθύνθη ἐν ὀφθαλμοῖς Σαμψών.`
 
@@ -3801,7 +3801,7 @@
 
 - **Analytical (OAV):** And he returned after [some] days to take her, and he turned-aside to see the carcass of the lion; and behold, a swarm [assembly] of bees [was] in [the] body of the lion, and honey.
 - **Literary (OLV):** Some time later he came back to take her, and stepped aside from the path to inspect the lion’s carcass; inside its body he found a swarm of bees, and honey with them.
-- **Dynamic (ODV):** Some time later, when he returned to marry her, he stepped off the path to look at the lion’s carcass, and there inside the lion’s body were a swarm of bees and honey.
+- **Dynamic (ODV):** Some time later, when he returned to marry her, he stepped off the path to look at the lion’s carcass. Inside it were a swarm of bees and honey.
 - *Exegetical Note:* Idiom מִיָּמִים (‘after some days / some time later,’ allowing the arid Judean sun and scavengers to dry the carcass into a skeletal shell suitable for wild bees). Rare noun מַפֶּלֶת (H4658, from נָפַל ‘fall,’ here ‘fallen carcass’; Swete LXX [B] πτῶμα) pairs with גְּוִיָּה (H1472, ‘body/carcass’). Vivid poetic-narrative touch: עֲדַת דְּבוֹרִים uses locked עֵדָה (H5712, ordinarily ‘congregation / assembly’ of Israel; Swete LXX [B] συναγωγὴ μελισσῶν) for a ‘swarm of bees.’ SWETE LXX (B) VARIANT: Reads ἐν τῷ στόματι τοῦ λέοντος (‘in the mouth of the lion,’ also v. 9 ἀπὸ τοῦ στόματος) instead of MT בִּגְוִיַּת הָאַרְיֵה (‘in the body/carcass of the lion’).
 - *Septuagint (Swete LXX):* `καὶ ὑπέστρεψεν μεθ᾽ ἡμέρας λαβεῖν αὐτήν· καὶ ἐξέκλινεν ἰδεῖν τὸ πτῶμα τοῦ λέοντος, καὶ ἰδοὺ συναγωγὴ μελισσῶν ἐν τῷ στόματι τοῦ λέοντος καὶ μέλι.`
 
@@ -3810,7 +3810,7 @@
 
 - **Analytical (OAV):** And he scraped it out into his palms, and he went walking and eating; and he went to his father and to his mother and gave to them, and they ate; yet he did not tell them that from [the] body of the lion he had scraped-out the honey.
 - **Literary (OLV):** He scraped the honey out into his palms and ate as he walked along. Rejoining his father and mother, he shared some with them, and they ate; yet he withheld from them that he had scraped it out of the lion’s body.
-- **Dynamic (ODV):** He scooped the honey out with his hands and ate it as he walked along. When he rejoined his father and mother, he gave them some, and they ate it too—without him telling them he had taken the honey from a lion’s carcass.
+- **Dynamic (ODV):** He scooped the honey out with his hands and ate as he walked along. When he rejoined his parents, he gave them some, and they ate too. He did not tell them it came from a lion’s carcass.
 - *Exegetical Note:* CRITICAL HOMOGRAPH OVERRIDE: Both וַיִּרְדֵּהוּ (token #1) and רָדָה (token #21) belong to rare homograph רָדָה II (H7287b, ‘scrape out / scoop out [honey],’ occurring only 3× in the OT—twice right here; Swete LXX [B] ἐξεῖλεν ‘took out’), strictly distinct from royal-dominion רָדָה I (H7287a, Gen 1:26, 28)! Twin infinitives absolute וַיֵּלֶךְ הָלוֹךְ וְאָכֹל (‘walked along, walking and eating’) portray continuous casual action. Theologically, Samson quietly violates the Nazirite corpse-purity law (Num 6:6) and implicates his unknowing parents in ritual defilement (Lev 11:27, 39–40) while concealing the source. Swete LXX (B) again reads ἀπὸ τοῦ στόματος (‘from the mouth’) for MT מִגְּוִיַּת (‘from the body/carcass’).
 - *Septuagint (Swete LXX):* `καὶ ἐξεῖλεν αὐτὸ εἰς χεῖρας, καὶ ἐπορεύετο πορευόμενος καὶ ἐσθίων· καὶ ἐπορεύθη πρὸς τὸν πατέρα αὐτοῦ καὶ τὴν μητέρα αὐτοῦ, καὶ ἔδωκεν αὐτοῖς καὶ ἔφαγον, καὶ οὐκ ἀπήγγειλεν αὐτοῖς ὅτι ἀπὸ τοῦ στόματος τοῦ λέοντος ἐξεῖλεν τὸ μέλι.`
 
@@ -3821,7 +3821,7 @@
 
 - **Analytical (OAV):** And his father went-down to the woman, and Samson made a feast [drinking-banquet] there, for thus the young-men used-to-do.
 - **Literary (OLV):** Then his father went down to the woman, and Samson held a wedding feast there, for so the young men were accustomed to do.
-- **Dynamic (ODV):** Then Samson’s father went down to see the woman, and Samson threw a wedding banquet there, as was the custom for young men.
+- **Dynamic (ODV):** Samson’s father went down to see the woman, and Samson threw a wedding banquet there, as young men used to do.
 - *Exegetical Note:* Noun מִשְׁתֶּה (H4960, from שָׁתָה ‘drink’; Swete LXX [B] πότον ‘drinking-feast’) denotes a week-long wedding banquet (cf. Gen 29:22, 27)—introducing yet another tension with Samson’s Nazirite vow (Num 6:3; Judg 13:4, 14). SWETE LXX (B): Explicitly adds ζ᾽ ἡμέρας (‘for seven days’) after πότον, harmonizing with v. 12. Uses locked עָשָׂה (H6213, 2×) and overrides erroneous automated OSHB gloss ‘forasmuch as’ on adverb כֵּן (H3651, ‘thus / so’).
 - *Septuagint (Swete LXX):* `καὶ κατέβη ὁ πατὴρ αὐτοῦ πρὸς τὴν γυναῖκα· καὶ ἐποίησεν ἐκεῖ Σαμψὼν πότον ζ᾽ ἡμέρας, ὅτι οὕτως ποιοῦσιν οἱ νεανίσκοι.`
 
@@ -3830,7 +3830,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when they saw him, that they took thirty companions, and they were with him.
 - **Literary (OLV):** When they saw him, they selected thirty companions to stay at his side.
-- **Dynamic (ODV):** When the Philistines saw him, they selected thirty young men to be his wedding companions.
+- **Dynamic (ODV):** When the Philistines saw him, they chose thirty young men to be his wedding companions.
 - *Exegetical Note:* Infinitive construct כִּרְאוֹתָם אוֹתוֹ (‘when they saw him,’ רָאָה H7200; confirmed by Swete LXX [B] ὅτε εἶδον αὐτόν) implies that Samson’s formidable build prompted the Philistines to surround him with thirty groomsmen/escorts (מֵרֵעִים, H4828; Swete LXX [B] τριάκοντα κλητούς ‘thirty invited guests’—note some textual critics conjecture consonantal כיראתם ‘because they feared him,’ matching Josephus’s paraphrase, though MT and Swete B both read ‘saw’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὅτε εἶδον αὐτόν, καὶ ἔλαβον τριάκοντα κλητούς, καὶ ἦσαν μετ᾽ αὐτοῦ.`
 
@@ -3839,7 +3839,7 @@
 
 - **Analytical (OAV):** And Samson said to them, “Let me propound, please, to you a riddle: if declaring you declare it to me [within the] seven days of the feast and find [it] out, then I will give to you thirty linen-garments and thirty changes of clothing.
 - **Literary (OLV):** Samson spoke to them: “Let me set a riddle before you. Should you manage to declare its answer to me during the seven days of the feast and unravel it, I will present you with thirty linen robes and thirty changes of fine clothing.
-- **Dynamic (ODV):** Samson said to them, “Let me pose a riddle to you. If you can solve it and give me the answer within the seven days of the feast, I will give you thirty fine linen robes and thirty sets of festive clothes.
+- **Dynamic (ODV):** Samson said to them, “Let me pose a riddle. If you can solve it within the seven days of the feast, I’ll give you thirty linen robes and thirty festive outfits.
 - *Exegetical Note:* Cognate cohortative אָחוּדָה־נָּא לָכֶם חִידָה (חוּד H2330 + חִידָה H2420, ‘let me propound a riddle’; Swete LXX [B] Πρόβλημα ὑμῖν προβάλλομαι) initiates a high-stakes banquet contest, reinforced by Hiphil infinitive absolute + yiqtol הַגֵּד תַּגִּידוּ (‘declaring you declare’). The luxury wager comprises thirty סְדִינִים (סָדִין H5466, ‘fine linen garments / wraps’; Swete LXX [B] σινδόνας; compare Prov 31:24; Isa 3:23) and thirty חֲלִפֹת בְּגָדִים (‘changes of festive garments,’ H2487 + H899; Swete LXX [B] στολὰς ἱματίων)—one complete outfit per companion.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς Σαμψών Πρόβλημα ὑμῖν προβάλλομαι· ἐὰν ἀπαγγέλλοντες ἀπαγγείλητε αὐτὸ ἐν ταῖς ἑπτὰ ἡμέραις τοῦ πότου καὶ εὕρητε, δώσω ὑμῖν τριάκοντα σινδόνας καὶ τριάκοντα στολὰς ἱματίων·`
 
@@ -3848,7 +3848,7 @@
 
 - **Analytical (OAV):** But if you are not able to declare [it] to me, then you yourselves shall give to me thirty linen-garments and thirty changes of clothing.” And they said to him, “Propound your riddle, that we may hear it.”
 - **Literary (OLV):** Yet if you cannot declare it to me, then you yourselves must supply me with thirty linen robes and thirty changes of fine clothing.” They answered him, “Set forth your riddle, and let us hear it.”
-- **Dynamic (ODV):** But if you cannot give me the answer, then you must give me thirty fine linen robes and thirty sets of festive clothes.” “Pose your riddle,” they replied, “and let us hear it.”
+- **Dynamic (ODV):** If you can’t give me the answer, you must give me thirty linen robes and thirty festive outfits.” “Pose your riddle,” they replied. “Let’s hear it.”
 - *Exegetical Note:* Emphatic independent pronoun אַתֶּם (‘you yourselves’) underscores the reciprocal stakes. Emphatic imperative with paragogic -â חוּדָה חִידָתְךָ (‘propound your riddle’) pairs with locked שָׁמַע (H8085, וְנִשְׁמָעֶנָּה ‘that we may hear it’). Note Swete LXX (B) shifts its Greek equivalent for סְדִינִים from σινδόνας (v. 12) to ὀθόνια (‘linen cloths’) here and renders חֲלִיפוֹת literally as ἀλλασσομένας (‘exchangeable’).
 - *Septuagint (Swete LXX):* `καὶ ἐὰν μὴ δύνησθε ἀπαγγεῖλαί μοι, δώσετε ὑμεῖς ἐμοὶ τριάκοντα ὀθόνια καὶ τριάκοντα ἀλλασσομένας στολὰς ἱματίων. καὶ εἶπαν αὐτῷ Προβαλοῦ τὸ πρόβλημα καὶ ἀκουσόμεθα αὐτό.`
 
@@ -3857,7 +3857,7 @@
 
 - **Analytical (OAV):** And he said to them: / “From the eater came-forth food [something-eaten], / and from [the] strong came-forth sweet.” / And they were not able to declare the riddle [for] three days.
 - **Literary (OLV):** So he said to them: / “From the eater came forth fare, / and from the fierce came forth sweet.” / Yet for three days they could not unravel the riddle.
-- **Dynamic (ODV):** So he posed this to them: / “From the one who devours came a meal to eat, / and from the fierce and mighty came something sweet.” / For three days they had no way to answer the riddle.
+- **Dynamic (ODV):** So he posed this to them: / “From the one who devours came a meal to eat, / and from the fierce came something sweet.” / For three days they could not answer the riddle.
 - *Exegetical Note:* Locked 4-line mixed prose-and-poetry verse (first of 4 poetic verses in Judg 13–16): line 1 prose introduction (וַיֹּאמֶר לָהֶם), lines 2–3 Samson’s enigmatic bicolon riddle, and line 4 prose closing. Colon 1 builds tight paronomasia on root אכל—Qal participle הָאֹכֵל (‘the eater / devourer,’ H398) yielding noun מַאֲכָל (‘food / something eaten,’ H3978)—while colon 2 contrasts עַז (‘strong / fierce,’ H5794) with מָתוֹק (‘sweet,’ H4966), both governed by identical Qal qatal יָצָא (‘came forth’). Because the riddle depended on an unwitnessed private encounter (vv. 6, 8–9), it was virtually unsolvable by ordinary wit. SWETE LXX (B): Recasts the declarative bicolon into a single question—Τί βρωτὸν ἐξῆλθεν ἐκ βιβρώσκοντος καὶ ἀπὸ ἰσχυροῦ γλυκύ; (‘What eatable thing came forth from the eater, and from the strong, sweet?’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς Τί βρωτὸν ἐξῆλθεν ἐκ βιβρώσκοντος καὶ ἀπὸ ἰσχυροῦ γλυκύ; καὶ οὐκ ἠδύναντο ἀπαγγεῖλαι τὸ πρόβλημα ἐπὶ τρεῖς ἡμέρας.`
 
@@ -3866,7 +3866,7 @@
 
 - **Analytical (OAV):** And it came-to-pass on the seventh day that they said to [the] wife of Samson, “Entice your [fs.] husband so that he may declare to us the riddle, lest we burn you [fs.] and [the] house of your [fs.] father with fire! Was it to impoverish us you invited us—is it not [so]?”
 - **Literary (OLV):** On the seventh day they warned Samson’s wife, “Entice your husband to reveal this riddle to us—otherwise we will put you and your father’s household to the torch! Was it to leave us penniless that you invited us—is it not so?”
-- **Dynamic (ODV):** On the seventh day they said to Samson’s wife, “Coax your husband into telling us the answer to the riddle, or we will burn you and your father’s entire household to death! Did you invite us here just to rob us blind?”
+- **Dynamic (ODV):** On the seventh day they warned Samson’s wife, “Coax your husband into telling us the riddle, or we’ll burn you and your father’s household to death! Did you invite us here just to rob us?”
 - *Exegetical Note:* FAMOUS TEXTUAL CRUX (SEVENTH DAY VS. FOURTH DAY): MT reads בַּיּוֹם הַשְּׁבִיעִי (‘on the seventh day,’ preserved strictly in primary tiers), creating an apparent chronological tension with ‘three days’ (v. 14) and the wife’s weeping across ‘the seven days’ (v. 17). SWETE LXX (B) (with Syriac) reads ἐν τῇ ἡμέρᾳ τῇ τετάρτῃ (‘on the fourth day’—Hebrew הָרְבִיעִי, differing by two consonants from הַשְּׁבִיעִי), smoothly continuing from v. 14’s three days; alternatively, MT’s ‘seventh day’ may refer to the day of the week or the climax day when the threats peaked. All three Sp2fs suffixes (אִישֵׁךְ, אוֹתָךְ, אָבִיךְ) are genuine 2fs addressing Samson’s wife. Piel imperative פַּתִּי (פָּתָה H6601, ‘entice / seduce / coax’) ominously anticipates the Philistine rulers’ identical command to Delilah at 16:5! Rare sense of יָרַשׁ (H3423, הַלְיָרְשֵׁנוּ ‘to dispossess / impoverish us’; Swete LXX [B] ἐκβιάσαι ἡμᾶς ‘to coerce/strip us’) closes with emphatic interrogative הֲלֹא (‘is it not so?’—omitted in Swete LXX [B]).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῇ ἡμέρᾳ τῇ τετάρτῃ καὶ εἶπαν τῇ γυναικὶ Σαμψών Ἀπάτησον δὴ τὸν ἄνδρα σου καὶ ἀπαγγειλάτω σοι τὸ πρόβλημα, μή ποτε κατακαύσωμέν σε καὶ τὸν οἶκον τοῦ πατρός σου ἐν πυρί· ἢ ἐκβιάσαι ἡμᾶς κεκλήκατε;`
 
@@ -3875,7 +3875,7 @@
 
 - **Analytical (OAV):** And [the] wife of Samson wept upon him and said, “Only you hate me and do not love me! The riddle you propounded to [the] sons of my people, yet to me you have not declared [it].” And he said to her, “Behold, to my father and to my mother I have not declared [it]; and to you [fs.] shall I declare [it]?”
 - **Literary (OLV):** Samson’s wife wept upon him and pleaded, “You hate me—you do not truly love me! You set a riddle before the sons of my people, yet from me you withhold the answer.” He answered her, “Look, I have not even revealed it to my own father or mother; why should I disclose it to you?”
-- **Dynamic (ODV):** So Samson’s wife threw herself on him weeping and pleaded, “You only hate me; you do not really love me! You posed a riddle to my fellow countrymen, yet you have not even told me the answer.” He replied, “Look, I have not told my own father or mother—why should I tell you?”
+- **Dynamic (ODV):** So Samson’s wife threw herself on him weeping and pleaded, “You hate me! You don’t love me! You gave my countrymen a riddle, yet you haven’t told me!” He replied, “I haven’t told my father or mother. Why should I tell you?”
 - *Exegetical Note:* Idiom וַתֵּבְךְּ ... עָלָיו (‘wept upon/against him,’ בָּכָה H1058) portrays intense emotional pressure combining locked אָהַב (H157, ‘love’) with its opposite שָׂנֵא (H8130, ‘hate’). Samson’s rhetorical question וְלָךְ אַגִּיד (‘and to you [genuine 2fs Sp2fs] should I tell it?’; Swete LXX [B] σοὶ ἀπαγγείλω;) lacks an interrogative particle, expressing incredulity purely by intonation and contrast with his parents.
 - *Septuagint (Swete LXX):* `καὶ ἔκλαυσεν ἡ γυνὴ Σαμψὼν πρὸς αὐτὸν καὶ εἶπεν Πλὴν μεμίσηκάς με καὶ οὐκ ἠγάπησάς με, ὅτι τὸ πρόβλημα ὃ προεβάλου τοῖς υἱοῖς τοῦ λαοῦ μου οὐκ ἀπήγγειλάς μοι. καὶ εἶπεν αὐτῇ Σαμψών Εἰ τῷ πατρί μου καὶ τῇ μητρί μου οὐκ ἀπήγγελκα, σοὶ ἀπαγγείλω;`
 
@@ -3884,7 +3884,7 @@
 
 - **Analytical (OAV):** And she wept upon him [the] seven days that the feast was theirs; and it came-to-pass on the seventh day that he declared [it] to her, because she pressed him hard; and she declared the riddle to [the] sons of her people.
 - **Literary (OLV):** She kept weeping at his side across the entire seven days of their feast, until on the seventh day he gave in and told her, worn down by her relentless pressure; at once she disclosed the riddle to the sons of her people.
-- **Dynamic (ODV):** She kept weeping before him throughout the remaining days of the seven-day feast. Finally, on the seventh day, he told her the answer because she wore him down relentlessly; and she immediately passed the riddle’s answer on to her countrymen.
+- **Dynamic (ODV):** She kept weeping through the seven-day feast. Finally, on the seventh day, he told her because she wore him down, and she immediately told her countrymen the answer.
 - *Exegetical Note:* Hiphil qatal הֱצִיקַתְהוּ (צוּק H6693, ‘she pressed/harassed him hard’; Swete LXX [B] παρενώχλησεν αὐτῷ ‘troubled/pestered him’) establishes a direct verbal bridge to Delilah’s identical wearing-down of Samson at 16:16 (הֵצִיקָה לּוֹ). The sevenfold feast span (שִׁבְעַת הַיָּמִים) frames her relentless weeping across the week until Samson relents on the final day—and she betrays his secret at once to her countrymen (לִבְנֵי עַמָּהּ).
 - *Septuagint (Swete LXX):* `καὶ ἔκλαυσεν πρὸς αὐτὸν ἐπὶ τὰς ἑπτὰ ἡμέρας ἃς ἦν αὐτοῖς ὁ πότος· καὶ ἐγένετο ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ καὶ ἀπήγγειλεν αὐτῇ, ὅτι παρενώχλησεν αὐτῷ· καὶ αὐτὴ ἀπήγγειλεν τοῖς υἱοῖς τοῦ λαοῦ αὐτῆς.`
 
@@ -3893,7 +3893,7 @@
 
 - **Analytical (OAV):** And [the] men of the city said to him on the seventh day before the sun went-down: / “What [is] sweeter than honey, / and what [is] stronger than a lion?” / And he said to them: / “If you had not plowed with my heifer, / you would not have found my riddle.”
 - **Literary (OLV):** So the men of the city said to him on the seventh day, before the sun set: / “What is sweeter than honey, / and what is fiercer than a lion?” / And he retorted to them: / “Had you not plowed with my heifer, / you would never have found my riddle.”
-- **Dynamic (ODV):** On the seventh day, right before sundown, the men of the city gave him their answer: / “What tastes sweeter than honey, / and what stands fiercer than a lion?” / Samson fired back at them: / “If you had not plowed with my own young cow, / you would never have solved my riddle.”
+- **Dynamic (ODV):** On the seventh day, right before sundown, the men of the city answered him: / “What tastes sweeter than honey, / and what stands fiercer than a lion?” / Samson fired back: / “If you had not plowed with my heifer, / you would never have solved my riddle.”
 - *Exegetical Note:* Locked 6-line mixed prose-and-poetry verse (second of 4 poetic verses in Judg 13–16): line 1 prose introduction, lines 2–3 the Philistines’ bicolon riddle-answer, line 4 prose pivot (וַיֹּאמֶר לָהֶם), and lines 5–6 Samson’s biting rhyming retort. TEXTUAL & LEXICAL CRUX (הַחַרְסָה): Rare poetic noun חֶרֶס (H2775, ‘sun,’ Job 9:7; compare the place-name Heres in Judg 8:13) with paragogic -â governed by יָבֹא (‘went in / set’) means ‘before the sun went down’ (Swete LXX [B] renders opposite sense πρὸ τοῦ ἀνατεῖλαι τὸν ἥλιον ‘before the sun rose,’ while some modern critics conjecture emendation to הַחֶדְרָה ‘before he entered the bridal chamber,’ cf. 15:1; primary tiers retain MT). Lines 5–6 snap with stinging parallel end-rhyme -tî—בְּעֶגְלָתִי (‘with my heifer,’ עֶגְלָה H5697; Swete LXX [B] δαμάλει) and חִידָתִי (‘my riddle,’ H2420)—using earthy agricultural metaphor חֲרַשְׁתֶּם (חָרַשׁ I H2790a, ‘plowed’) to accuse the Philistines of coercing his bride behind his back.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτῷ οἱ ἄνδρες τῆς πόλεως ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ πρὸ τοῦ ἀνατεῖλαι τὸν ἥλιον Τί γλυκύτερον μέλιτος, καὶ τί ἰσχυρότερον λέοντος; καὶ εἶπεν αὐτοῖς Σαμψών Εἰ μὴ ἠροτριάσατε ἐν τῇ δαμάλει μου, οὐκ ἂν ἔγνωτε τὸ πρόβλημά μου.`
 
@@ -3902,7 +3902,7 @@
 
 - **Analytical (OAV):** And [the] Spirit of YHWH rushed-mightily upon him, and he went-down to Ashkelon and struck-down thirty men of them, and took their stripped-garments and gave the changes [of clothing] to those-declaring the riddle; and his anger burned, and he went-up [to the] house of his father.
 - **Literary (OLV):** Then the Spirit of Yahweh surged mightily over him; he marched down to Ashkelon, felled thirty of its men, stripped their garments as spoil, and delivered the changes of fine clothing to the men who had declared his riddle. Burning with wrath, he returned up to his father’s house.
-- **Dynamic (ODV):** Then the Spirit of Yahweh surged mightily upon him. He marched down to Ashkelon, killed thirty of their men, stripped them of their belongings, and gave the festive outfits to the men who had answered the riddle. Burning with fury, he went back up to his father’s house.
+- **Dynamic (ODV):** The Spirit of Yahweh surged upon him. He marched down to Ashkelon, killed thirty men, stripped their belongings, and gave the festive outfits to the men who solved the riddle. Burning with fury, he went back up to his father’s house.
 - *Exegetical Note:* Contains H3068 #3 of 3 in ch. 14 within locked רוּחַ יְהוָה (H7307 + H3068), again paired with surging verb וַתִּצְלַח (echoing v. 6). Traveling roughly twenty-three miles southwest to the coastal Philistine city of Ashkelon (אַשְׁקְלוֹן H831), Samson pays off the wager through lethal wordplay: he strips חֲלִיצוֹתָם (חֲלִיצָה H2488, ‘their stripped garments / spoil,’ occurring only here and 2 Sam 2:21; Swete LXX [B] τὰ ἱμάτια αὐτῶν) to hand over הַחֲלִיפוֹת (‘the festal changes of clothing,’ H2487, echoing vv. 12–13)! Unlike the four HTa mis-tags elsewhere in Judges, אַפּוֹ (אַף H639, ‘his anger / nostril’) in וַיִּחַר אַפּוֹ is correctly tagged as a noun here.
 - *Septuagint (Swete LXX):* `καὶ ἥλατο ἐπ᾽ αὐτὸν πνεῦμα Κυρίου, καὶ κατέβη εἰς Ἀσκάλωνα καὶ ἐπάταξεν ἐξ αὐτῶν τριάκοντα ἄνδρας καὶ ἔλαβεν τὰ ἱμάτια αὐτῶν, καὶ ἔδωκεν τὰς στολὰς τοῖς ἀπαγγείλασιν τὸ πρόβλημα· καὶ ὠργίσθη θυμῷ Σαμψών, καὶ ἀνέβη εἰς τὸν οἶκον τοῦ πατρὸς αὐτοῦ.`
 
@@ -3911,7 +3911,7 @@
 
 - **Analytical (OAV):** And [the] wife of Samson became [the wife] of his companion who had acted-as-friend to him.
 - **Literary (OLV):** So Samson’s bride passed to the companion who had stood beside him as best man.
-- **Dynamic (ODV):** Meanwhile, Samson’s wife was given to the friend who had attended him as his best man.
+- **Dynamic (ODV):** Meanwhile, Samson’s wife was given to the friend who served as his best man.
 - *Exegetical Note:* WLC paragraph start (concise 7-token hinge setting up the escalation in ch. 15). Idiom וַתְּהִי ... לְ (‘she became [belonging] to,’ i.e., was given in marriage to) transfers Samson’s bride to לְמֵרֵעֵהוּ אֲשֶׁר רֵעָה לוֹ (‘his companion who had acted as friend / best man to him’; Swete LXX [B] ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν). CRITICAL HOMOGRAPH OVERRIDE: Piel qatal רֵעָה (token #6) is רָעָה II (H7462b, ‘associate with / act as friend/best man’), NOT homograph רָעָה I (‘shepherd / pasture’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἡ γυνὴ Σαμψὼν ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν.`
 
@@ -3924,7 +3924,7 @@
 
 - **Analytical (OAV):** And it came-to-pass after [some] days, in [the] days of [the] wheat harvest, that Samson visited his wife with a kid of [the] goats; and he said, “Let me go-in to my wife into the inner-chamber.” But her father did not permit him to go-in.
 - **Literary (OLV):** Some time afterward, during the wheat harvest, Samson brought a young goat to visit his wife, saying, “Let me enter the inner room to be with my wife.” Yet her father refused to let him inside.
-- **Dynamic (ODV):** Some time later, during the wheat harvest, Samson went to visit his wife, bringing a young goat as a gift. He said, “I want to go into the inner room to be with my wife.” But her father refused to let him go in.
+- **Dynamic (ODV):** Some time later, during the wheat harvest, Samson brought a young goat to visit his wife. “I want to go into her room,” he said. But her father refused to let him in.
 - *Exegetical Note:* WLC paragraph start resuming the Timnah drama in late spring—בִּימֵי קְצִיר־חִטִּים (‘in the days of wheat harvest,’ May–June, when dry standing crops were acutely vulnerable to fire, v. 5). CHAPTER 15 AUDIT & VERIFIED QUMRAN BOUNDS: 20 verses (19 prose verses + strictly 1 locked poetic verse: 15:16 [3 lines]), 321 WLC tokens, strictly 2× H3068 (יְהוָה: vv. 14, 18), 0× H3069/H136, 1× H430 (אֱלֹהִים capitalized ‘God’ at v. 19), 0 Masoretic Ketiv/Qere pairs, 2 WLC paragraph starts (vv. 1, 9), 1 OSHB Sp1cp mis-tag for 3ms מִמֶּנּוּ (v. 19), and 20/20 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. Zero confirmed Qumran Judges fragments survive for Judges 15. Verb וַיִּפְקֹד (פָּקַד H6485, ‘visited,’ bringing a customary conjugal gift גְּדִי עִזִּים ‘a young goat,’ compare Gen 38:17) reflects a marriage arrangement in which the bride remained in her father’s household. Cohortative אָבֹאָה ... הֶחָדְרָה (‘let me go in to the inner chamber,’ חֶדֶר H2315 + directional -â; Swete LXX [B] εἰς τὸ ταμεῖον) expresses conjugal intent. Note Swete LXX (B) renders all 9× MT פְּלִשְׁתִּים exclusively as ἀλλόφυλοι throughout ch. 15 (plus 1 explicit-subject addition οἱ ἀλλόφυλοι in v. 10 = 10× total; Φυλιστιείμ = 0×).
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο μεθ᾽ ἡμέρας ἐν ἡμέραις θερισμοῦ πυρῶν καὶ ἐπεσκέψατο Σαμψὼν τὴν γυναῖκα αὐτοῦ ἐν ἐρίφῳ αἰγῶν, καὶ εἶπεν Εἰσελεύσομαι πρὸς τὴν γυναῖκά μου εἰς τὸ ταμεῖον· καὶ οὐκ ἔδωκεν αὐτὸν ὁ πατὴρ αὐτῆς εἰσελθεῖν.`
 
@@ -3933,7 +3933,7 @@
 
 - **Analytical (OAV):** And her father said, “Saying I said [thought] that hating you hated her, so I gave her to your companion. Is not her younger sister better [fairer] than she? Let her be, please, for you in her place.”
 - **Literary (OLV):** Her father replied, “I honestly believed you hated her utterly, so I gave her to your companion. Is her younger sister not fairer than she? Take her in her place instead, please.”
-- **Dynamic (ODV):** Her father explained, “I was convinced that you completely rejected her, so I gave her to your best man. Is her younger sister not even more attractive than she is? Please take her in her place.”
+- **Dynamic (ODV):** Her father explained, “I thought you rejected her, so I gave her to your best man. Isn’t her younger sister even prettier? Please take her instead.”
 - *Exegetical Note:* Two consecutive Qal infinitives absolute intensify the father’s nervous apology: אָמֹר אָמַרְתִּי (‘saying I said [in my heart],’ i.e., ‘I genuinely thought/assumed’) and שָׂנֹא שְׂנֵאתָהּ (‘hating you hated her’—the standard ancient Near Eastern and biblical legal idiom for spousal repudiation/divorce, compare Deut 22:13; 24:3; Swete LXX [B] Λέγων εἶπα ὅτι μισῶν ἐμίσησας αὐτήν). Offering the younger sister (אֲחֹתָהּ הַקְּטַנָּה, praised with locked טוֹבָה H2896 ‘better / fairer’) recalls Laban’s marital maneuvering in Gen 29:26–27.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ πατὴρ αὐτῆς Λέγων εἶπα ὅτι μισῶν ἐμίσησας αὐτήν, καὶ ἔδωκα αὐτὴν ἑνὶ τῶν ἐκ τῶν φίλων σου· μὴ οὐχὶ ἡ ἀδελφὴ αὐτῆς ἡ νεωτέρα αὐτῆς ἀγαθωτέρα ὑπὲρ αὐτήν; ἔστω δή σοι ἀντὶ αὐτῆς.`
 
@@ -3942,7 +3942,7 @@
 
 - **Analytical (OAV):** And Samson said to them, “I am blameless this time regarding [the] Philistines when I [am] doing harm [evil] with them.”
 - **Literary (OLV):** Samson answered them, “This time I bear no guilt before the Philistines when I bring harm upon them.”
-- **Dynamic (ODV):** Samson declared to them, “This time I am completely blameless against the Philistines when I bring harm upon them!”
+- **Dynamic (ODV):** Samson declared to them, “This time I’m blameless when I bring harm on the Philistines!”
 - *Exegetical Note:* Niphal qatal נִקֵּיתִי (נָקָה H5352, ‘I am cleared / blameless / innocent’; Swete LXX [B] Ἠθῴωμαι) uses forensic self-exoneration language: having been provoked by the Philistine breach of marriage, Samson claims moral warrant for retaliation, pairing locked עָשָׂה (H6213) with locked רָעָה (רַע H7451, ‘harm / calamity / evil’). Plural recipient לָהֶם (‘to them’) addresses the father and his assembled household.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς Σαμψών Ἠθῴωμαι καὶ τὸ ἅπαξ ἀπὸ ἀλλοφύλων, ὅτι ποιῶ ἐγὼ μετ᾽ αὐτῶν πονηρίαν.`
 
@@ -3951,7 +3951,7 @@
 
 - **Analytical (OAV):** And Samson went and caught three hundred foxes, and took torches, and turned tail to tail, and placed one torch between [the] two tails in the middle.
 - **Literary (OLV):** Out Samson went and trapped three hundred foxes; gathering torches, he turned them tail to tail, setting a single torch midway between each pair of tails.
-- **Dynamic (ODV):** So Samson went out and caught three hundred foxes. Taking torches, he tied the foxes together tail to tail in pairs and fastened a torch right between each pair of tails.
+- **Dynamic (ODV):** So Samson went out and caught three hundred foxes. Taking torches, he tied the foxes together tail to tail in pairs and fastened a torch between each pair.
 - *Exegetical Note:* Hebrew שׁוּעָלִים (שׁוּעָל H7776; Swete LXX [B] ἀλώπηκας) traditionally translates ‘foxes,’ though its lexical range in ancient Palestine readily encompasses pack-roaming golden jackals (Canis aureus), which are far easier to trap in large numbers than solitary red foxes. Hiphil וַיֶּפֶן (פָּנָה H6437, lit. ‘turned tail to tail’) paired with בַּתָּוֶךְ (‘in the middle’) depicts tethering the animals in pairs so that panic would drive them erratically across the fields rather than straight back into burrows. Swete LXX (B) explicitly adds καὶ ἔδησεν (‘and bound [it]’) at the close of the verse.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη Σαμψὼν καὶ συνέλαβεν τριακοσίας ἀλώπηκας, καὶ ἔλαβεν λαμπάδας, καὶ ἐπέστρεψεν κέρκον πρὸς κέρκον, καὶ ἔθηκεν λαμπάδα μίαν ἀνὰ μέσον τῶν δύο κέρκων καὶ ἔδησεν.`
 
@@ -3960,7 +3960,7 @@
 
 - **Analytical (OAV):** And he kindled fire in the torches and sent [them] loose into [the] standing-grain of [the] Philistines, and he burned-up from stacked-grain even to standing-grain, and even [the] olive orchards [vineyards of olive].
 - **Literary (OLV):** He kindled the torches and drove the foxes loose into the Philistines’ ripe grainfields, burning up stacked sheaves and standing grain alike, right down to the olive groves.
-- **Dynamic (ODV):** Then he lit the torches and turned the foxes loose in the Philistines’ grainfields. They burned up everything—the stacked sheaves, the standing grain, and even the vineyards and olive groves.
+- **Dynamic (ODV):** Then he lit the torches and loosed the foxes in the Philistines’ grainfields. They burned the stacked sheaves, the standing grain, the vineyards, and the olive groves.
 - *Exegetical Note:* Hiphil וַיַּבְעֶר (בָּעַר H1197, ‘kindled / burned up,’ 2×) and intensive Piel וַיְשַׁלַּח (‘dispatched / sent loose’) unleash economic devastation across the Philistine agricultural heartland: מִגָּדִישׁ וְעַד־קָמָה (‘from stacked sheaves [גָּדִישׁ H1430] to standing grain [קָמָה H7054]’). Closing construct כֶּרֶם זָיִת literally reads ‘orchard/vineyard of olive’ (an idiom for olive groves, preserved in OAV/OLV; compare Swete LXX [B] ἕως ἀμπελῶνος καὶ ἐλαίας ‘even to vineyard and olive tree,’ reflected in ODV and treating the two nouns as an asyndetic pair of cash crops).
 - *Septuagint (Swete LXX):* `καὶ ἐξέκαυσεν πῦρ ἐν ταῖς λαμπάσιν, καὶ ἐξαπέστειλεν ἐν τοῖς στάχυσιν τῶν ἀλλοφύλων· καὶ ἐκάησαν ἀπὸ ἅλωνος καὶ ἕως σταχύων ὀρθῶν, καὶ ἕως ἀμπελῶνος καὶ ἐλαίας.`
 
@@ -3969,7 +3969,7 @@
 
 - **Analytical (OAV):** And [the] Philistines said, “Who did this?” And they said, “Samson, [the] son-in-law of the Timnite, because he took his wife and gave her to his companion.” And [the] Philistines went-up and burned her and her father with fire.
 - **Literary (OLV):** The Philistines demanded, “Who did this?” Word came back, “Samson, the Timnite’s son-in-law—because the father took away Samson’s wife and handed her to his best man.” So the Philistines marched up and consumed both her and her father in fire.
-- **Dynamic (ODV):** The Philistines asked, “Who did this?” Someone answered, “It was Samson, the Timnite’s son-in-law, because the Timnite took away his wife and gave her to his best man.” So the Philistines marched up and burned the woman and her father to death.
+- **Dynamic (ODV):** The Philistines asked, “Who did this?” Someone answered, “Samson, the Timnite’s son-in-law, because the Timnite gave Samson’s wife to his best man.” So the Philistines marched up and burned the woman and her father to death.
 - *Exegetical Note:* Devastating dramatic irony: the Philistine mob executes the exact fiery atrocity (וַיִּשְׂרְפוּ אוֹתָהּ וְאֶת־אָבִיהָ בָּאֵשׁ) that Samson’s Timnite wife had betrayed her husband in 14:15 to avoid! Note the rapid shift of third-person pronouns in the bystanders’ reply—‘he [the Timnite] took his [Samson’s] wife and gave her to his [Samson’s] companion’—clarified gracefully in OLV/ODV. Uses locked עָשָׂה (H6213, ‘did’).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν οἱ ἀλλόφυλοι Τίς ἐποίησεν ταῦτα; καὶ εἶπαν Σαμψὼν ὁ νυμφίος τοῦ Θαμνεί, ὅτι ἔλαβεν τὴν γυναῖκα αὐτοῦ καὶ ἔδωκεν αὐτὴν τῷ ἐκ τῶν φίλων αὐτοῦ· καὶ ἀνέβησαν οἱ ἀλλόφυλοι καὶ ἐνέπρησαν αὐτὴν καὶ τὸν πατέρα αὐτῆς ἐν πυρί.`
 
@@ -3978,7 +3978,7 @@
 
 - **Analytical (OAV):** And Samson said to them, “If you act like this, surely I will be avenged on you, and afterward I will cease!”
 - **Literary (OLV):** Samson swore to them, “If this is how you deal with me, truly I will take vengeance on you; only afterward will I cease!”
-- **Dynamic (ODV):** Samson told them, “Since you have done a thing like this, I will not stop until I have taken full vengeance on you!”
+- **Dynamic (ODV):** Samson told them, “Since you’ve done this, I won’t stop until I’ve taken vengeance on you!”
 - *Exegetical Note:* Oath-like retaliation formula combining archaic paragogic-nun yiqtol תַּעֲשׂוּן (locked עָשָׂה H6213) with compound asseverative כִּי אִם (‘surely / I swear I will not stop until’; Swete LXX [B] ὅτι εἰ μήν) and Niphal qatal נִקַּמְתִּי (נָקַם H5358, ‘take vengeance / be avenged’; compare 16:28). Samson vows that his vengeance will escalate until accounts are settled, only then consenting to cease (אֶחְדָּל, חָדַל H2308).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς Σαμψών Ἐὰν ποιήσητε οὕτως ταύτην, ὅτι εἰ μὴν ἐκδικήσω ἐν ὑμῖν, καὶ ἔσχατον κοπάσω.`
 
@@ -3987,7 +3987,7 @@
 
 - **Analytical (OAV):** And he struck them down, leg upon thigh—a great slaughter; and he went-down and dwelt in [the] cleft of [the] crag [rock] of Etam.
 - **Literary (OLV):** He fell upon them mercilessly—leg upon thigh, a massive slaughter—then retreated down into a fissure in the cliff of Etam.
-- **Dynamic (ODV):** He attacked them viciously, cutting them to pieces in a massive slaughter; then he went down and stayed in a cave in the cliff of Etam.
+- **Dynamic (ODV):** He attacked them viciously in a massive slaughter. Then he went down and stayed in a cave in the cliff of Etam.
 - *Exegetical Note:* Colorfully brutal Hebrew martial idiom שׁוֹק עַל־יָרֵךְ (lit. ‘shin/lower-leg upon thigh,’ H7785 + H3409; Swete LXX [B] κνήμην ἐπὶ μηρόν, traditionally ‘hip and thigh’), depicting a ferocious, overwhelming rout that leaves limbs mangled and piled together, reinforced by cognate accusative מַכָּה גְדוֹלָה (‘a great blow/slaughter,’ H4347). Following the melee, Samson withdraws into Judah’s highland refuge, סְעִיף סֶלַע עֵיטָם (‘the cleft/fissure of the crag of Etam,’ סָעִיף H5585 + סֶלַע H5553; Swete LXX [B] ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ).
 - *Septuagint (Swete LXX):* `καὶ ἐπάταξεν αὐτοὺς κνήμην ἐπὶ μηρόν, πληγὴν μεγάλην· καὶ κατέβη καὶ ἐκάθισεν ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ.`
 
@@ -3998,7 +3998,7 @@
 
 - **Analytical (OAV):** And [the] Philistines went-up and encamped in Judah, and they spread-out in Lehi.
 - **Literary (OLV):** Then the Philistines came up and encamped in Judah, and they deployed in force at Lehi.
-- **Dynamic (ODV):** Then the Philistines marched up, set up camp in Judah, and spread out for a raid at Lehi.
+- **Dynamic (ODV):** The Philistines marched up, camped in Judah, and spread out for a raid at Lehi.
 - *Exegetical Note:* WLC paragraph start (concise 6-token mobilization opening the Lehi battle). Niphal וַיִּנָּטְשׁוּ (נָטַשׁ H5203, ‘spread out / deployed in raiding bands,’ compare 2 Sam 5:18, 22; Swete LXX [B] ἐξερίφησαν) brings the Philistine army to בַּלֶּחִי (‘at Lehi,’ H3896, literally ‘the Jawbone’)—a proleptic geographic name anticipating Samson’s weapon in vv. 15–17! Notice Swete LXX (B) transliterates Λεύει here, yet translates Σιαγόνος (‘Jawbone’) in vv. 14 and 19.
 - *Septuagint (Swete LXX):* `Καὶ ἀνέβησαν οἱ ἀλλόφυλοι καὶ παρενέβαλον ἐν Ἰούδᾳ, καὶ ἐξερίφησαν ἐν Λεύει.`
 
@@ -4007,7 +4007,7 @@
 
 - **Analytical (OAV):** And [the] men [lit. man] of Judah said, “Why have you come-up against us?” And they said, “To bind Samson we have come-up, to do to him just-as he did to us.”
 - **Literary (OLV):** The men of Judah demanded, “Why have you marched against us?” “We have come to tie up Samson,” they replied, “and to do to him just what he did to us.”
-- **Dynamic (ODV):** The men of Judah asked them, “Why have you marched against us?” They replied, “We have come to tie up Samson and pay him back for what he did to us.”
+- **Dynamic (ODV):** The men of Judah asked, “Why have you marched against us?” They replied, “We’ve come to tie up Samson and pay him back for what he did to us.”
 - *Exegetical Note:* Collective singular אִישׁ יְהוּדָה (‘the man [i.e., men] of Judah’) takes plural verb וַיֹּאמְרוּ. The Philistine demand—לַעֲשׂוֹת לוֹ כַּאֲשֶׁר עָשָׂה לָנוּ (‘to do to him as he did to us,’ locked עָשָׂה H6213 2×)—establishes a mirror-image lex talionis refrain that Samson throws straight back in v. 11.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν ἀνὴρ Ἰούδα Εἰς τί ἀνέβητε ἐφ᾽ ἡμᾶς; καὶ εἶπον οἱ ἀλλόφυλοι Δῆσαι τὸν Σαμψὼν ἀνέβημεν, καὶ ποιῆσαι αὐτῷ ὃν τρόπον ἐποίησεν ἡμῖν.`
 
@@ -4016,7 +4016,7 @@
 
 - **Analytical (OAV):** So three thousand men from Judah went-down to [the] cleft of [the] crag [rock] of Etam, and they said to Samson, “Do you not know that [the] Philistines [are] ruling over us? And what [is] this you have done to us?” And he said to them, “Just-as they did to me, thus I have done to them.”
 - **Literary (OLV):** So three thousand Judeans descended to the fissure in Etam’s cliff and confronted Samson: “Are you unaware that the Philistines rule over us? What have you brought upon us?” He answered them, “Whatever they did to me, the same I have done to them.”
-- **Dynamic (ODV):** So three thousand men from Judah went down to the cave in the cliff of Etam and confronted Samson: “Do you not realize that the Philistines rule over us? What have you done to us?” He answered them, “I only did to them what they did to me.”
+- **Dynamic (ODV):** Three thousand men from Judah went down to the cave in Etam’s cliff and confronted Samson: “Don’t you know the Philistines rule over us? What have you done to us?” He answered, “I only did to them what they did to me.”
 - *Exegetical Note:* A stinging indictment of Israel’s spiritual complacency: the premier tribe of Judah (contrast ch. 1!) fields 3,000 armed men not to rally behind Yahweh’s deliverer, but to arrest him and preserve comfortable subservience under foreign overlords—echoing 14:4 with locked מָשַׁל (H4910, מֹשְׁלִים בָּנוּ ‘ruling over us’; Swete LXX [B] future κυριεύσουσιν). Samson’s reply כַּאֲשֶׁר עָשׂוּ לִי כֵּן עָשִׂיתִי לָהֶם (locked עָשָׂה H6213 2×, plus 1× in Judah’s question) mirrors v. 10 word for word. Overrides automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘thus / so’).
 - *Septuagint (Swete LXX):* `καὶ κατέβησαν τρισχίλιοι ἄνδρες ἀπὸ Ἰούδα εἰς τρυμαλιὰν πέτρας Ἠτάμ, καὶ εἶπαν τῷ Σαμψών Οὐκ οἶδας ὅτι κυριεύσουσιν οἱ ἀλλόφυλοι ἡμῶν, καὶ τί τοῦτο ἐποίησας ἡμῖν; καὶ εἶπεν αὐτοῖς Σαμψών Ὃν τρόπον ἐποίησάν μοι, οὕτως ἐποίησα αὐτοῖς.`
 
@@ -4025,7 +4025,7 @@
 
 - **Analytical (OAV):** And they said to him, “To bind you we have come-down, to give you into [the] hand of [the] Philistines.” And Samson said to them, “Swear to me that you yourselves will not fall-upon me.”
 - **Literary (OLV):** They replied, “We came down to bind you and surrender you to the Philistines.” Samson told them, “Give me your oath that you will not attack me yourselves.”
-- **Dynamic (ODV):** They told him, “We have come down to tie you up and hand you over to the Philistines.” Samson replied, “Swear to me that you will not attack me yourselves.”
+- **Dynamic (ODV):** They told him, “We’ve come down to tie you up and hand you over to the Philistines.” Samson replied, “Swear to me you won’t attack me yourselves.”
 - *Exegetical Note:* Niphal imperative הִשָּׁבְעוּ לִי (‘Swear to me,’ שָׁבַע H7650) governs conjunction פֶּן (‘lest / that ... not’) with paragogic-nun yiqtol תִּפְגְּעוּן בִּי (פָּגַע H6293, ‘fall upon / attack / kill’; Swete LXX [B] συναντήσητε) and emphatic independent pronoun אַתֶּם (‘you yourselves’). Remarkably, Samson refuses to shed fellow Israelite blood, consenting to be bound by his own countrymen so long as they leave the killing to the Philistines.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτῷ Δῆσαί σε κατέβημεν, τοῦ δοῦναί σε ἐν χειρὶ ἀλλοφύλων. καὶ εἶπεν αὐτοῖς Σαμψών Ὀμόσατέ μοι μή ποτε συναντήσητε ἐν ἐμοὶ ὑμεῖς.`
 
@@ -4034,7 +4034,7 @@
 
 - **Analytical (OAV):** And they spoke to him, saying, “No, for binding we will bind you and give you into their hand, and putting-to-death we will not put you to death.” So they bound him with two new ropes and brought him up from the crag [rock].
 - **Literary (OLV):** They gave their promise: “No—we will bind you tightly and turn you over to them, yet we shall certainly not put you to death.” With two brand-new ropes they lashed him fast and led him up out of the cliff.
-- **Dynamic (ODV):** “No!” they promised him. “We will only tie you up and hand you over to them; we will certainly not kill you.” So they bound him tightly with two brand-new ropes and led him up from the cliff.
+- **Dynamic (ODV):** “No!” they promised. “We’ll only tie you up and hand you over. We won’t kill you.” So they bound him tight with two new ropes and led him from the cliff.
 - *Exegetical Note:* Two emphatic infinitive-absolute constructions seal Judah’s solemn oath: Qal אָסֹר נֶאֱסָרְךָ (‘binding we will bind you,’ אָסַר H631) and Hiphil וְהָמֵת לֹא נְמִיתֶךָ (‘and putting to death we will not put you to death,’ מוּת H4191; Swete LXX [B] δεσμῷ δήσομέν σε ... θανάτῳ οὐ θανατώσομέν σε). The בִּשְׁנַיִם עֲבֹתִים חֲדָשִׁים (‘two new thick ropes,’ עֲבֹת H5688 + חָדָשׁ H2319; Swete LXX [B] καλωδίοις καινοῖς) directly foreshadow Samson’s second decoy to Delilah in 16:11–12.
 - *Septuagint (Swete LXX):* `καὶ εἶπον αὐτῷ λέγοντες Οὐχί, ὅτι ἀλλ᾽ ἢ δεσμῷ δήσομέν σε καὶ παραδώσομέν σε ἐν χειρὶ αὐτῶν, καὶ θανάτῳ οὐ θανατώσομέν σε· καὶ ἔδησαν αὐτὸν ἐν δυσὶ καλωδίοις καινοῖς, καὶ ἀνήνεγκαν αὐτὸν ἀπὸ τῆς πέτρας ἐκείνης.`
 
@@ -4043,7 +4043,7 @@
 
 - **Analytical (OAV):** He came as-far-as Lehi, and [the] Philistines shouted-a-warcry to meet him; and [the] Spirit of YHWH rushed-mightily upon him, and the ropes that [were] upon his arms became like flax that has burned in fire, and his bonds melted from off his hands.
 - **Literary (OLV):** As he approached Lehi, the Philistines surged forward with war cries. Suddenly the Spirit of Yahweh rushed mightily over him: the cords binding his arms turned like flax charred in flame, and the fetters melted from his wrists.
-- **Dynamic (ODV):** As he arrived at Lehi, the Philistines rushed toward him shouting in triumph. Suddenly the Spirit of Yahweh surged mightily upon him! The ropes around his arms turned like flax charred by fire, and the bindings simply melted away from his hands.
+- **Dynamic (ODV):** As he reached Lehi, the Philistines rushed at him shouting in triumph. The Spirit of Yahweh surged upon him! The ropes on his arms turned like charred flax and melted from his hands.
 - *Exegetical Note:* Contains H3068 #1 of 2 in ch. 15 within locked רוּחַ יְהוָה (H7307 + H3068), once again empowered by וַתִּצְלַח (צָלַח I H6743, matching 14:6, 19). Hiphil הֵרִיעוּ (רוּעַ H7321, ‘shouted a war-cry / triumphant shout’; Swete LXX [B] expands ἠλάλαξαν καὶ ἔδραμον ‘shouted and ran’) triggers instantaneous divine empowerment. The graphic simile—thick new cords snapping like burning flax (כַּפִּשְׁתִּים אֲשֶׁר בָּעֲרוּ בָאֵשׁ, פִּשְׁתֶּה H6593) and bonds melting (Niphal וַיִּמַּסּוּ, מָסַס H4549; Swete LXX [B] ἐτάκησαν) off his wrists—anticipates the burning-tow simile of 16:9.
 - *Septuagint (Swete LXX):* `καὶ ἦλθον ἕως Σιαγόνος· καὶ οἱ ἀλλόφυλοι ἠλάλαξαν καὶ ἔδραμον εἰς συνάντησιν αὐτοῦ· καὶ ἥλατο ἐπ᾽ αὐτὸν πνεῦμα Κυρίου, καὶ ἐγενήθη τὰ καλώδια τὰ ἐπὶ βραχίοσιν αὐτοῦ ὡσεὶ στιππύον ὃ ἐξεκαύθη ἐν πυρί, καὶ ἐτάκησαν δεσμοὶ αὐτοῦ ἀπὸ χειρῶν αὐτοῦ.`
 
@@ -4052,7 +4052,7 @@
 
 - **Analytical (OAV):** And he found a fresh jawbone of a donkey, and he stretched-out his hand and took it, and he struck-down with it a thousand men.
 - **Literary (OLV):** Spotting a fresh donkey’s jawbone, he reached out, seized it, and felled a thousand men with it.
-- **Dynamic (ODV):** Finding the fresh jawbone of a donkey lying nearby, he reached down, grabbed it, and struck down a thousand men with it.
+- **Dynamic (ODV):** Finding a fresh donkey’s jawbone nearby, he grabbed it and struck down a thousand men with it.
 - *Exegetical Note:* Adjective טְרִיָּה (טָרִי H2961, ‘fresh / moist / green’—still dense, weighty, and resilient rather than brittle and sun-bleached; Swete LXX [B] interprets ἐκρεριμμένην ‘cast aside / discarded’) describes an improvised weapon of stunning irony: a newly dead unclean carcass (once again crossing the Nazirite corpse boundary of Num 6:6!) defeats an entire Philistine force (אֶלֶף אִישׁ, ‘a thousand men’—echoing Shamgar’s oxgoad in 3:31).
 - *Septuagint (Swete LXX):* `καὶ εὗρεν σιαγόνα ὄνου ἐκρεριμμένην, καὶ ἐξέτεινεν τὴν χεῖρα αὐτοῦ καὶ ἔλαβεν αὐτήν, καὶ ἐπάταξεν ἐν αὐτῇ χιλίους ἄνδρας.`
 
@@ -4061,7 +4061,7 @@
 
 - **Analytical (OAV):** And Samson said: / “With [the] jawbone of the donkey—a heap, two heaps [a donkey-load, two loads]! / With [the] jawbone of the donkey I have struck-down a thousand men!”
 - **Literary (OLV):** Then Samson declared: / “With a donkey’s jawbone—donkey-loads, mound upon double mound! / With a donkey’s jawbone I have felled a thousand men!”
-- **Dynamic (ODV):** Then Samson shouted in triumph: / “With a donkey’s jawbone I stacked them by the donkey-load—piles upon piles! / With a donkey’s jawbone I struck down a thousand fighting men!”
+- **Dynamic (ODV):** Then Samson shouted in triumph: / “With a donkey’s jawbone, piles upon piles! / With a donkey’s jawbone I struck down a thousand men!”
 - *Exegetical Note:* Locked 3-line mixed prose-and-poetry verse (third of 4 poetic verses in Judg 13–16): line 1 prose introduction (וַיֹּאמֶר שִׁמְשׁוֹן) followed by Samson’s exuberant bicolon war-boast. CELEBRATED HEBREW PARONOMASIA: Colon 1 piles up three acoustic echoes of identical consonantal root חמר—בִּלְחִי הַחֲמוֹר חֲמוֹר חֲמֹרָתָיִם—punning brilliantly on חֲמוֹר I (‘donkey,’ H2543), חֲמוֹר II / חֲמֹרָה (‘heap / pile,’ H2565, plus dual חֲמֹרָתָיִם ‘two heaps / double mound’), and cognate חֹמֶר (‘donkey-load / dry measure’)! All three tiers preserve the vivid ‘donkey / heap / donkey-load’ pun rather than flattening it. SWETE LXX (B): Vocalizes the punning nouns as an emphatic verbal sequence, rendering ἐξαλείφων ἐξήλειψα αὐτούς (‘blotting out I blotted them out’). Theologically, notice that Samson’s vaunt centers entirely on first-person הִכֵּיתִי (‘I have struck down’) without mentioning Yahweh—until crippling thirst humbles him in v. 18.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Σαμψών Ἐν σιαγόνι ὄνου ἐξαλείφων ἐξήλειψα αὐτούς, ὅτι ἐν τῇ σιαγόνι τοῦ ὄνου ἐπάταξα χιλίους ἄνδρας.`
 
@@ -4081,7 +4081,7 @@
 
 - **Analytical (OAV):** And he was exceedingly thirsty, and he called to YHWH and said, “You yourself have given by [the] hand of your servant this great deliverance; and now shall I die of thirst and fall into [the] hand of the uncircumcised?”
 - **Literary (OLV):** A fierce thirst then seized him; crying out to Yahweh, he prayed, “By your servant’s hand you have won this mighty deliverance—must I now perish of thirst and collapse into the grip of the uncircumcised?”
-- **Dynamic (ODV):** Then Samson grew desperately thirsty, so he cried out to Yahweh: “You have accomplished this great victory through your servant! Am I now going to die of thirst and fall into the hands of these uncircumcised people?”
+- **Dynamic (ODV):** Then Samson grew desperately thirsty and cried out to Yahweh: “You accomplished this great victory through your servant. Must I now die of thirst and fall into the hands of the uncircumcised?”
 - *Exegetical Note:* Contains H3068 #2 of 2 in ch. 15 (אֶל־יְהוָה). Marks the first of only two recorded prayers by Samson (the second being his dying plea in 16:28). In stark reversal of his self-congratulatory boast in v. 16, fronted pronoun אַתָּה (‘You yourself,’ overriding OSHB gloss ‘thou’) now credits Yahweh with הַתְּשׁוּעָה הַגְּדֹלָה הַזֹּאת (‘this great deliverance/victory,’ תְּשׁוּעָה H8668), and Samson humbles himself with locked עֶבֶד (H5650, עַבְדְּךָ ‘your servant’). SWETE LXX (B): Renders וַיִּקְרָא (‘he called’) as ἔκλαυσεν (‘he wept’—the same Greek rendering appearing at 16:28!) and נָתַתָּ (‘you gave’) as εὐδόκησας (‘you were well pleased’).
 - *Septuagint (Swete LXX):* `καὶ ἐδίψησεν σφόδρα, καὶ ἔκλαυσεν πρὸς Κύριον καὶ εἶπεν Σὺ εὐδόκησας ἐν χειρὶ δούλου σου τὴν σωτηρίαν τὴν μεγάλην ταύτην, καὶ νῦν ἀποθανοῦμαι τῷ δίψει καὶ ἐμπεσοῦμαι ἐν χειρὶ τῶν ἀπεριτμήτων.`
 
@@ -4090,7 +4090,7 @@
 
 - **Analytical (OAV):** And God split-open the hollow-basin [mortar] that [is] in Lehi, and waters came-forth from it; and he drank, and his spirit returned and he revived. Therefore he called its name En-hakkore [Spring of the Caller], which [is] in Lehi until this day.
 - **Literary (OLV):** God split open the hollow basin at Lehi, and water gushed forth from it. As he drank, his spirit came back to him and he revived; hence its name was called En-hakkore, still there at Lehi to this day.
-- **Dynamic (ODV):** Then God split open the hollow basin at Lehi, and water gushed out of it. Samson drank, his strength returned, and he revived. That is why the spring was named En-hakkore—the Spring of the One Who Called—and it is still there at Lehi to this day.
+- **Dynamic (ODV):** Then God split open the hollow basin at Lehi, and water gushed out. Samson drank, regained his strength, and revived. That is why the spring was named En-hakkore, and it remains at Lehi today.
 - *Exegetical Note:* Contains the sole H430 (אֱלֹהִים, capitalized ‘God’) in ch. 15. CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token #8 מִמֶּנּוּ (mimmennû, ‘from it,’ referring to masculine singular הַמַּכְתֵּשׁ ‘the hollow basin/mortar,’ H4388) is wrongly tagged HR/Sp1cp (‘from us’) in OSHB, whereas context and Swete LXX (B) ἐξ αὐτοῦ confirm unambiguous 3ms ‘from it’! TOPONYM VS. JAWBONE CRUX: Because לֶחִי means both the place Lehi and ‘jawbone,’ older interpreters (reflected in OSHB tagging token #6 H3895 common noun vs. token #21 H3896 proper noun) imagined water springing from a tooth-socket in the jawbone; however, the closing note ‘which is in Lehi to this day’ and Swete LXX (B) τὸν λάκκον τὸν ἐν τῇ Σιαγόνι (‘the hollow/pit that is in Lehi’) confirm a rock-cut mortar-shaped depression in the terrain at Lehi. Locked רוּחַ (H7307, וַתָּשָׁב רוּחוֹ ‘his spirit/vitality returned,’ compare 1 Sam 30:12) precedes the etiological spring name עֵין הַקּוֹרֵא (En-hakkore, ‘Spring of the Caller,’ H5875; Swete LXX [B] Πηγὴ τοῦ ἐπικαλουμένου), linking directly to וַיִּקְרָא (‘he called’) in v. 18 (and also punning on homonym קוֹרֵא ‘partridge’—the source of OSHB’s quirk gloss ‘partridge-spring’ on עַיִן elsewhere!). Overrides automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651).
 - *Septuagint (Swete LXX):* `καὶ ἔρρηξεν ὁ θεὸς τὸν λάκκον τὸν ἐν τῇ Σιαγόνι καὶ ἐξῆλθεν ἐξ αὐτοῦ ὕδωρ· καὶ ἔπιεν, καὶ ἐπέστρεψεν τὸ πνεῦμα αὐτοῦ καὶ ἔζησεν. διὰ τοῦτο ἐκλήθη τὸ ὄνομα αὐτῆς Πηγὴ τοῦ ἐπικαλουμένου, ἥ ἐστιν ἐν Σιαγόνι, ἕως τῆς ἡμέρας ταύτης.`
 
@@ -4099,7 +4099,7 @@
 
 - **Analytical (OAV):** And he judged Israel in [the] days of [the] Philistines twenty years.
 - **Literary (OLV):** Throughout twenty years in the Philistine era, Samson judged Israel.
-- **Dynamic (ODV):** Samson led Israel as judge for twenty years during the era of Philistine rule.
+- **Dynamic (ODV):** Samson judged Israel for twenty years during Philistine rule.
 - *Exegetical Note:* Standard concluding judge summary employing locked שָׁפַט (H8199, ‘judged / governed as charismatic deliverer-leader’; Swete LXX [B] ἔκρινεν). Its unexpected placement here—before the Gaza and Delilah narratives—and verbatim reprise at 16:31 (minus בִּימֵי פְלִשְׁתִּים ‘in the days of the Philistines’) give the Samson cycle a striking two-part architecture, framing ch. 16 as a somber, climactic sequel.
 - *Septuagint (Swete LXX):* `καὶ ἔκρινεν τὸν Ἰσραὴλ ἐν ἡμέραις ἀλλοφύλων εἴκοσι ἔτη.`
 
@@ -4112,7 +4112,7 @@
 
 - **Analytical (OAV):** And Samson went to-Gaza, and he saw there a prostitute woman, and he went-in to her.
 - **Literary (OLV):** Samson made his way to Gaza; noticing a prostitute there, he went in to her.
-- **Dynamic (ODV):** One day Samson went to Gaza, where he saw a prostitute and went in to spend the night with her.
+- **Dynamic (ODV):** One day Samson went to Gaza, saw a prostitute there, and went in to spend the night with her.
 - *Exegetical Note:* WLC paragraph start opening the tragic final chapter of the Samson cycle deep inside Philistine territory at Gaza (עַזָּתָה, H5804 + directional -â, southernmost stronghold of the Philistine pentapolis, roughly thirty-five miles southwest of Zorah). CHAPTER 16 AUDIT & VERIFIED QUMRAN BOUNDS: 31 verses (30 prose verses [including 16:23] + strictly 1 locked poetic verse: 16:24 [4 lines]), 553 WLC tokens, strictly 2× H3068 (יְהוָה: vv. 20, 28) + 1× H3069 (יֱהֹוִה in compound אֲדֹנָי יֱהֹוִה at v. 28) = 3 total Tetragrammaton occurrences, 1× H136 (v. 28), 6× H430 (אֱלֹהִים: capitalized ‘God’ at vv. 17, 28; lowercase ‘god’ for Dagon at vv. 23 [2×], 24 [2×]), 4 Ketiv/Qere verses totaling 5 pairs (vv. 18, 21, 25 [2×], 26), 3 WLC paragraph starts (vv. 1, 4, 23), 7× locked סֶרֶן (H5633: vv. 5, 8, 18 [2×], 23, 27, 30), 2 genuine 2fs Sp2fs suffixes (vv. 5, 15), and 31/31 Swete LXX (Codex Vaticanus [B]) 1:1 aligned (rendering פְּלִשְׁתִּים exclusively as ἀλλόφυλοι, Φυλιστιείμ = 0×). Zero confirmed Qumran Judges fragments survive for Judges 16. Once again, sight (וַיַּרְא, echoing 14:1–2) leads directly to reckless appetite: אִשָּׁה זוֹנָה (Qal participle of זָנָה H2181, ‘prostitute’; Swete LXX [B] γυναῖκα πόρνην) + euphemism וַיָּבֹא אֵלֶיהָ (‘went in to her’).
 - *Septuagint (Swete LXX):* `Καὶ ἐπορεύθη Σαμψὼν εἰς Γάζαν, καὶ εἶδεν ἐκεῖ γυναῖκα πόρνην καὶ εἰσῆλθεν πρὸς αὐτήν.`
 
@@ -4121,7 +4121,7 @@
 
 - **Analytical (OAV):** [It was told] to the Gazites, saying, “Samson has come here!” And they surrounded [the place] and lay-in-ambush for him all the night at [the] gate of the city; and they kept-silent all the night, saying, “Until [the] light of the morning, then we will kill him.”
 - **Literary (OLV):** Word reached the men of Gaza: “Samson is here!” They encircled the place and kept watch in ambush by the city gate all night, staying silent through the night, telling themselves, “Wait until morning light—then we will kill him.”
-- **Dynamic (ODV):** Word reached the people of Gaza, “Samson is here!” So they surrounded the place and waited in ambush for him all night at the city gate. They stayed quiet throughout the night, thinking, “When morning breaks, we will kill him.”
+- **Dynamic (ODV):** Word reached Gaza, “Samson’s here!” So they surrounded the place and waited in ambush all night at the city gate. Staying quiet, they thought, “When morning breaks, we’ll kill him.”
 - *Exegetical Note:* MT begins elliptically with לַעַזָּתִים לֵאמֹר (lit. ‘To the Gazites, saying’), implying an omitted passive verb (‘It was told’), which Swete LXX (B) explicitly supplies as καὶ ἀνηγγέλη τοῖς Γαζαίοις (‘and it was reported to the Gazites’). CRITICAL HOMOGRAPH DISTINCTION: Hithpael וַיִּתְחָרְשׁוּ derives from חָרַשׁ II (H2790b, ‘keep silent / lie quiet’; Swete LXX [B] ἐκώφευσαν), distinct from חָרַשׁ I (‘plow,’ 14:18). Contains locked אוֹר (H216, ‘light of the morning’).
 - *Septuagint (Swete LXX):* `καὶ ἀνηγγέλη τοῖς Γαζαίοις λέγοντες Ἥκει Σαμψὼν ὧδε. καὶ ἐκύκλωσαν καὶ ἐνήδρευσαν ἐπ᾽ αὐτὸν ὅλην τὴν νύκτα ἐν τῇ πύλῃ τῆς πόλεως, καὶ ἐκώφευσαν ὅλην τὴν νύκτα λέγοντες Ἕως διαφαύσῃ ὁ ὄρθρος, καὶ φονεύσωμεν αὐτόν.`
 
@@ -4130,7 +4130,7 @@
 
 - **Analytical (OAV):** And Samson lay until [the] half [middle] of the night; and he rose at [the] half [middle] of the night, and seized [the] doors of [the] gate of the city and the two gateposts, and pulled them up together-with the bar, and set [them] upon his shoulders, and carried them up to [the] top of the mountain that [is] facing Hebron.
 - **Literary (OLV):** Samson slept only till midnight. Rising at the dead of night, he gripped the double doors of the city gate together with both posts, wrenched them free—crossbar and all—hoisted them across his shoulders, and bore them up to the summit of the ridge facing Hebron.
-- **Dynamic (ODV):** But Samson lay there only until midnight. At midnight he got up, grabbed the doors of the city gate along with both gateposts, and wrenched them right out of the ground, crossbar and all. He hoisted them onto his shoulders and carried them all the way to the top of the hill facing Hebron.
+- **Dynamic (ODV):** Samson lay there only until midnight. Then he got up, grabbed the city gate doors and both gateposts, and wrenched them loose, crossbar and all. He hoisted them onto his shoulders and carried them to the hilltop facing Hebron.
 - *Exegetical Note:* Superhuman feat stripping Gaza’s defensive security bare: Samson wrenches up (וַיִּסָּעֵם, נָסַע H5265, lit. ‘pulled up like tent pegs’—echoed by the loom pin in v. 14) the massive wooden gate leaves (דַלְתוֹת), both masonry-set gateposts (הַמְּזוּזוֹת), and the locking crossbar (הַבְּרִיחַ), hauling them nearly forty miles inland and upward toward the Judean hill country overlooking Hebron (חֶבְרוֹן H2275). Overrides automated OSHB gloss ‘Rôsh’ on רֹאשׁ (H7218, ‘top/summit’). Swete LXX (B) rounds off the verse by adding καὶ ἔθηκεν αὐτὰ ἐκεῖ (‘and placed them there’).
 - *Septuagint (Swete LXX):* `καὶ ἐκοιμήθη Σαμψὼν ἕως μεσονυκτίου· καὶ ἀνέστη ἐν ἡμίσει τῆς νυκτός, καὶ ἐπελάβετο τῶν θυρῶν τῆς πύλης τῆς πόλεως σὺν τοῖς δυσὶ σταθμοῖς, καὶ ἀνεβάστασεν αὐτὰς σὺν τῷ μοχλῷ καὶ ἔθηκεν ἐπ᾽ ὤμων αὐτοῦ, καὶ ἀνέβη ἐπὶ τὴν κορυφὴν τοῦ ὄρους τοῦ ἐπὶ προσώπου Χεβρών, καὶ ἔθηκεν αὐτὰ ἐκεῖ.`
 
@@ -4141,7 +4141,7 @@
 
 - **Analytical (OAV):** And it came-to-pass after this that he loved a woman in [the] Valley [Wadi] of Sorek, and her name [was] Delilah.
 - **Literary (OLV):** Later on, he came to love a woman from the Sorek Valley—a woman named Delilah.
-- **Dynamic (ODV):** Some time afterward, Samson fell in love with a woman from the Valley of Sorek; her name was Delilah.
+- **Dynamic (ODV):** Later he fell in love with a woman from the Valley of Sorek. Her name was Delilah.
 - *Exegetical Note:* WLC paragraph start introducing the only woman in the Samson cycle whom the narrator both names and says Samson ‘loved’ (locked אָהַב H157, וַיֶּאֱהַב). Geographical irony echoes Nazirite danger: נַחַל שֹׂרֵק (‘Valley/Wadi of Sorek,’ the broad border valley running right beneath Zorah and Timnah; Swete LXX [B] conflates to Ἁλσωρήχ) takes its name from שֹׂרֵק (‘choice red grapevine,’ cf. Gen 49:11; Isa 5:2). Delilah’s name (דְּלִילָה H1807; Swete LXX [B] Δαλειδά) is left ethnically unspecified (possibly Israelite or Philistine) and invites evocative wordplay on Hebrew דַּל (‘weak/feeble/dangling locks’) or לַיְלָה (‘night’—dark foil to ‘solar’ Šimšôn!).
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο μετὰ τοῦτο καὶ ἠγάπησεν γυναῖκα ἐν Ἁλσωρήχ, καὶ ὄνομα αὐτῇ Δαλειδά.`
 
@@ -4150,7 +4150,7 @@
 
 - **Analytical (OAV):** And [the] lords [rulers] of [the] Philistines went-up to her and said to her, “Entice him and see in what his great strength [lies], and by what we may prevail against him and bind him to humble [afflict] him; and we ourselves will give to you [fs.], each man, a thousand and a hundred [pieces of] silver.”
 - **Literary (OLV):** The lords of the Philistines went up to her with a proposal: “Entice him and discover the source of his mighty strength, and how we can prevail over him to bind and humble him; every one of us will pay you eleven hundred pieces of silver.”
-- **Dynamic (ODV):** The rulers of the Philistines went up to her and said, “Coax him and find out the secret of his great strength and how we can overpower him so we can tie him up and subdue him. Each of us will pay you eleven hundred pieces of silver.”
+- **Dynamic (ODV):** The rulers of the Philistines went up to her and said, “Coax him and learn the secret of his great strength, and how we can bind and subdue him. We’ll each pay you eleven hundred pieces of silver.”
 - *Exegetical Note:* First of 7× locked historical-glossary term סֶרֶן (H5633, construct plural סַרְנֵי פְלִשְׁתִּים: OAV ‘lords [rulers] of [the] Philistines,’ OLV ‘lords of the Philistines,’ ODV ‘rulers of the Philistines’; vv. 5, 8, 18 [2×], 23, 27, 30; Swete LXX [B] οἱ ἄρχοντες τῶν ἀλλοφύλων)—the distinctive Philistine loanword title for the five pentapolis tyrants of Gaza, Ashdod, Ashkelon, Gath, and Ekron (Josh 13:3; Judg 3:3). Their opening command פַּתִּי אוֹתוֹ (Piel of פָּתָה H6601, ‘entice / seduce’) echoes 14:15 verbatim, while Piel infinitive לְעַנֹּתוֹ (עָנָה II H6031, ‘to humble / subdue / afflict’; Swete LXX [B] τοῦ ταπεινῶσαι αὐτόν) signals harsh domination. Token #20 לָךְ is genuine 2fs (Sp2fs). Each ruler pledges 1,100 pieces of silver (matching the exact 1,100-piece sum in Micah’s story at 17:2; totaling 5,500 across the five pentapolis lords).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν πρὸς αὐτὴν οἱ ἄρχοντες τῶν ἀλλοφύλων καὶ εἶπαν αὐτῇ Ἀπάτησον αὐτόν, καὶ ἴδε ἐν τίνι ἡ ἰσχὺς αὐτοῦ ἡ μεγάλη καὶ ἐν τίνι δυνησόμεθα αὐτῷ καὶ δήσομεν αὐτὸν τοῦ ταπεινῶσαι αὐτόν· καὶ ἡμεῖς δώσομέν σοι ἀνὴρ χιλίους καὶ ἑκατὸν ἀργυρίου.`
 
@@ -4159,7 +4159,7 @@
 
 - **Analytical (OAV):** So Delilah said to Samson, “Declare, please, to me in what your great strength [lies], and with what you may be bound to humble [afflict] you.”
 - **Literary (OLV):** Delilah asked Samson, “Tell me, please—what is the secret of your mighty strength, and with what could anyone bind and humble you?”
-- **Dynamic (ODV):** So Delilah asked Samson, “Please tell me where your immense strength comes from, and how someone could tie you up and subdue you.”
+- **Dynamic (ODV):** So Delilah asked Samson, “Please tell me where your great strength comes from, and how someone could tie you up and subdue you.”
 - *Exegetical Note:* Delilah poses the question with startling, almost playful directness, repeating the rulers’ exact vocabulary—בַּמֶּה כֹּחֲךָ גָדוֹל (‘in what your great strength lies’) and לְעַנּוֹתֶךָ (‘to humble/subdue you,’ עָנָה II H6031)—framing the deadly trap as an intimate bedroom game of riddles.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Δαλειδὰ πρὸς Σαμψών Ἀπάγγειλον δή μοι ἐν τίνι ἡ ἰσχύς σου ἡ μεγάλη, καὶ ἐν τίνι δεθήσῃ τοῦ ταπεινωθῆναί σε.`
 
@@ -4168,7 +4168,7 @@
 
 - **Analytical (OAV):** And Samson said to her, “If they bind me with seven fresh bowstrings [tendon-cords] that have not been dried, then I shall become-weak and become like one of humankind [any other man].”
 - **Literary (OLV):** Samson answered her, “If men bind me with seven moist bowstrings, still undried, my strength will fail and I shall be like any ordinary man.”
-- **Dynamic (ODV):** Samson answered her, “If someone ties me up with seven fresh bowstrings that have never been dried, I will lose my strength and become just like any ordinary man.”
+- **Dynamic (ODV):** Samson answered, “If someone ties me with seven fresh, undried bowstrings, I’ll lose my strength and become like any ordinary man.”
 - *Exegetical Note:* First decoy ruse: שִׁבְעָה יְתָרִים לַחִים אֲשֶׁר לֹא־חֹרָבוּ (‘seven fresh/moist bowstrings [sinew cords] that have not been dried,’ יֶתֶר H3499 + לַח H3892 + Pual חֹרָבוּ H2717; Swete LXX [B] ἑπτὰ νευρέαις ὑγραῖς μὴ διεφθαρμέναις). Remarkably, Samson flirts with his true secret from the very first test by naming the number ‘seven’ (foreshadowing his seven braids in vv. 13, 19) and using animal sinew (touching once more on Nazirite carcass proximity!). Uses locked אָדָם (H120, כְּאַחַד הָאָדָם ‘like one of humankind / any ordinary man’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὴν Σαμψών Ἐὰν δήσωσίν με ἐν ἑπτὰ νευρέαις ὑγραῖς μὴ διεφθαρμέναις, καὶ ἀσθενήσω καὶ ἔσομαι ὡς εἷς τῶν ἀνθρώπων.`
 
@@ -4177,7 +4177,7 @@
 
 - **Analytical (OAV):** Then [the] lords [rulers] of [the] Philistines brought-up to her seven fresh bowstrings [tendon-cords] that had not been dried, and she bound him with them.
 - **Literary (OLV):** So the lords of the Philistines delivered to her seven undried, moist bowstrings, and with them she bound him fast.
-- **Dynamic (ODV):** So the rulers of the Philistines brought her seven fresh bowstrings that had not been dried, and she tied him up with them.
+- **Dynamic (ODV):** So the rulers of the Philistines brought her seven fresh, undried bowstrings, and she tied him up with them.
 - *Exegetical Note:* Second of 7× locked סַרְנֵי פְלִשְׁתִּים (H5633) in ch. 16. Hiphil וַיַּעֲלוּ (‘they brought up,’ עָלָה H5927) reflects movement up from the coastal Philistine plain into the Sorek foothills.
 - *Septuagint (Swete LXX):* `καὶ ἀνήνεγκαν αὐτῇ οἱ ἄρχοντες τῶν ἀλλοφύλων ἑπτὰ νευρὰς ὑγρὰς μὴ διεφθαρμένας, καὶ ἔδησεν αὐτὸν ἐν αὐταῖς·`
 
@@ -4186,7 +4186,7 @@
 
 - **Analytical (OAV):** Now the ambush [men lying-in-wait] [was] sitting for her in the inner-room. And she said to him, “[The] Philistines [are] upon you, Samson!” And he snapped the bowstrings just-as a strand of tow snaps when it scents [smells] fire; so his strength was not known.
 - **Literary (OLV):** An ambush already waited inside the inner chamber on her behalf. She cried out, “Philistines are on you, Samson!” Instantly he snapped the bowstrings like a twisted wisp of tow at the scent of fire—and his strength stayed a mystery.
-- **Dynamic (ODV):** Meanwhile, men were waiting in ambush in the inner room. She shouted to him, “The Philistines are on you, Samson!” But he snapped the bowstrings as easily as a strand of flax snaps when it comes near fire. So the secret of his strength was still undiscovered.
+- **Dynamic (ODV):** Men waited in ambush in the inner room. She shouted, “The Philistines are on you, Samson!” He snapped the bowstrings like scorched flax. The secret of his strength remained undiscovered.
 - *Exegetical Note:* Collective singular הָאֹרֵב (‘the ambush / men lying in wait,’ Qal participle of אָרַב H693) waits in the adjoining chamber (בַּחֶדֶר). Delilah’s recurring alarm cry פְּלִשְׁתִּים עָלֶיךָ שִׁמְשׁוֹן (‘The Philistines are upon you, Samson!’—repeated at vv. 12, 14, 20) triggers an effortless breakout: Piel וַיְנַתֵּק (נָתַק H5423, ‘snapped/tore apart’) compared to פְּתִיל־הַנְּעֹרֶת (‘a twisted thread of tow/flax fiber,’ H6616 + H5296) בַּהֲרִיחוֹ אֵשׁ—vivid personifying Hiphil infinitive of רוּחַ (H7306, literally ‘when it smells/scents fire,’ rendered literally in Swete LXX [B] ἐν τῷ ὀσφρανθῆναι αὐτὸ πυρός; compare Job 14:9 ‘at the scent of water’).
 - *Septuagint (Swete LXX):* `καὶ τὸ ἔνεδρον αὐτῇ ἐκάθητο ἐν τῷ ταμείῳ, καὶ εἶπεν αὐτῷ Ἀλλόφυλοι ἐπὶ σέ, Σαμψών· καὶ διέσπασεν τὰς νευρέας ὡς εἴ τις ἀποσπάσοι στρέμμα στιππύου ἐν τῷ ὀσφρανθῆναι αὐτὸ πυρός, καὶ οὐκ ἐγνώσθη ἡ ἰσχὺς αὐτοῦ.`
 
@@ -4195,7 +4195,7 @@
 
 - **Analytical (OAV):** And Delilah said to Samson, “Behold, you have mocked me and spoken lies to me; now declare, please, to me with what you may be bound.”
 - **Literary (OLV):** Delilah protested, “Look, you have only toyed with me and fed me falsehoods! Now tell me truly, how can you be bound?”
-- **Dynamic (ODV):** Then Delilah said to Samson, “Look, you have made a fool of me and lied to me! Now please tell me how you can really be tied up.”
+- **Dynamic (ODV):** Delilah protested, “You’ve made a fool of me and lied! Now tell me how you can really be tied up.”
 - *Exegetical Note:* Hiphil הֵתַלְתָּ בִּי (הָתַל H2048, ‘you have mocked / toyed with / deceived me’; Swete LXX [B] ἐπλάνησάς με) pairs with כְּזָבִים (‘lies / falsehoods,’ H3576) to turn failure into emotional leverage, escalating the pattern across vv. 10, 13, 15.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Δαλειδὰ πρὸς Σαμψών Ἰδοὺ ἐπλάνησάς με καὶ ἐλάλησας πρὸς μὲ ψευδῆ· νῦν οὖν ἀνάγγειλόν μοι ἐν τίνι δεθήσῃ.`
 
@@ -4204,7 +4204,7 @@
 
 - **Analytical (OAV):** And he said to her, “If binding they bind me with new ropes with which work has not been done, then I shall become-weak and become like one of humankind [any other man].”
 - **Literary (OLV):** He told her, “If they lash me securely with new ropes never put to work, my strength will fail and I shall be like any ordinary man.”
-- **Dynamic (ODV):** He told her, “If someone ties me up securely with brand-new ropes that have never been used for work, I will lose my strength and become just like any ordinary man.”
+- **Dynamic (ODV):** He told her, “If someone ties me securely with new ropes never used for work, I’ll lose my strength and become like any ordinary man.”
 - *Exegetical Note:* Second decoy ruse: emphatic infinitive absolute אָסוֹר יַאַסְרוּנִי (‘binding they bind me’; Swete LXX [B] δεσμεύοντες δήσωσίν με) with בַּעֲבֹתִים חֲדָשִׁים (‘new thick ropes,’ echoing the exact ropes Judah used on Samson at 15:13!), adding the quasi-ritual detail ‘with which no work has been done’ (locked עָשָׂה H6213 + מְלָאכָה H4399; compare Num 19:2; Deut 21:3). Uses locked אָדָם (H120).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτήν Ἐὰν δεσμεύοντες δήσωσίν με ἐν καλωδίοις καινοῖς οἷς οὐκ ἐγένετο ἐν αὐτοῖς ἔργον, καὶ ἀσθενήσω καὶ ἔσομαι ὡς εἷς τῶν ἀνθρώπων.`
 
@@ -4213,7 +4213,7 @@
 
 - **Analytical (OAV):** So Delilah took new ropes and bound him with them, and she said to him, “[The] Philistines [are] upon you, Samson!”—and the ambush [was] sitting in the inner-room—and he snapped them from off his arms like a thread.
 - **Literary (OLV):** Delilah fetched unused ropes, lashed him tightly, and cried out, “Philistines are on you, Samson!”—men lay hidden in the inner room—yet he ripped the ropes from his arms as though they were bare thread.
-- **Dynamic (ODV):** So Delilah took brand-new ropes, tied him up with them, and shouted, “The Philistines are on you, Samson!”—while the men waited in ambush in the inner room. Yet he snapped the ropes off his arms like a thin thread.
+- **Dynamic (ODV):** Delilah took new ropes, tied him up, and shouted, “The Philistines are on you, Samson!” Men waited in ambush in the inner room, yet he snapped the ropes off his arms like thread.
 - *Exegetical Note:* Once again Samson shatters new ropes with effortless ease, snapping them off his arms (זְרֹעֹתָיו) כַּחוּט (‘like a thread,’ חוּט H2339; Swete LXX [B] ὡς σπαρτίον ‘like a cord/string’). Notice Swete LXX (B) alters the clause sequence and verb for the ambush, reading καὶ τὰ ἔνεδρα ἐξῆλθεν ἐκ τοῦ ταμείου (‘and the ambush came out of the inner room’) immediately before Delilah’s cry.
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Δαλειδὰ καλώδια καινὰ καὶ ἔδησεν αὐτὸν ἐν αὐτοῖς, καὶ τὰ ἔνεδρα ἐξῆλθεν ἐκ τοῦ ταμείου, καὶ εἶπεν Ἀλλόφυλοι ἐπὶ σέ, Σαμψών· καὶ διέσπασεν αὐτὰ ἀπὸ βραχιόνων αὐτοῦ ὡς σπαρτίον.`
 
@@ -4222,7 +4222,7 @@
 
 - **Analytical (OAV):** And Delilah said to Samson, “Until now you have mocked me and spoken lies to me; declare to me with what you may be bound.” And he said to her, “If you weave the seven locks [braids] of my head with the web [warp of the loom].”
 - **Literary (OLV):** Delilah pressed him again, “All this while you have trifled with me and spoken lies! Tell me how someone can bind you.” He answered her, “If you weave the seven braids of my head straight into the loom’s warp…”
-- **Dynamic (ODV):** Then Delilah told Samson, “So far you have only mocked me and fed me lies! Tell me how you can be tied up.” He answered her, “If you weave the seven braids of my hair into the warp of the loom.”
+- **Dynamic (ODV):** Then Delilah told Samson, “So far you’ve only mocked me and fed me lies! Tell me how you can be tied up.” He answered, “If you weave the seven braids of my hair into the loom’s warp.”
 - *Exegetical Note:* Third decoy ruse—now perilously touching Samson’s actual Nazirite hair: שֶׁבַע מַחְלְפוֹת רֹאשִׁי (‘the seven locks/braids of my head,’ מַחְלָפָה H4253, occurring only here and v. 19; overrides OSHB ‘Rôsh’ on רֹאשִׁי H7218) woven (תַּאַרְגִי, אָרַג H707) into הַמַּסָּכֶת (‘the web / warp threads on the loom,’ H4545). CELEBRATED HOMOIOTELEUTON TEXTUAL CRUX (vv. 13–14): MT ends v. 13 abruptly without an apodosis (‘then I shall become weak...’) and opens v. 14 abruptly with ‘and she fastened with the pin’ without narrating the weaving itself! Almost certainly an ancient Hebrew scribe’s eye skipped from the first הַמַּסָּכֶת (v. 13) to a second בַּמַּסָּכֶת (v. 14). SWETE LXX (B) PRESERVES THE LONGER TEXT: After σὺν τῷ διάσματι (‘with the warp’), Codex Vaticanus continues καὶ ἐνκρούσῃς τῷ πασσάλῳ εἰς τὸν τοῖχον, καὶ ἔσομαι ὡς εἷς τῶν ἀνθρώπων ἀσθενής (‘and drive [it] with the pin into the wall, then I shall be weak like one of [ordinary] men’)—and restores the missing weaving narrative at the head of v. 14! Primary tiers strictly translate MT without interpolating unbracketed LXX material.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Δαλειδὰ πρὸς Σαμψών Ἰδοὺ ἐπλάνησάς με καὶ ἐλάλησας πρὸς ἐμὲ ψευδῆ· ἀπάγγειλον δή μοι ἐν τίνι δεθήσῃ· καὶ εἶπεν πρὸς αὐτήν Ἐὰν ὑφάνῃς τὰς ἑπτὰ σειρὰς τῆς κεφαλῆς μου σὺν τῷ διάσματι καὶ ἐνκρούσῃς τῷ πασσάλῳ εἰς τὸν τοῖχον, καὶ ἔσομαι ὡς εἷς τῶν ἀνθρώπων ἀσθενής.`
 
@@ -4231,7 +4231,7 @@
 
 - **Analytical (OAV):** And she fastened [drove it tight] with the pin [loom-peg], and she said to him, “[The] Philistines [are] upon you, Samson!” And he awoke from his sleep and pulled-up the pin of the loom and the web.
 - **Literary (OLV):** She drove them tight with the wooden pin and cried, “Philistines are on you, Samson!” Waking from sleep, he wrenched loose both the loom’s pin and the web together.
-- **Dynamic (ODV):** So she secured his hair tightly with the loom pin and shouted, “The Philistines are on you, Samson!” But he woke up from his sleep and yanked loose both the loom pin and the woven cloth.
+- **Dynamic (ODV):** She fastened his hair tight with the loom pin and shouted, “The Philistines are on you, Samson!” He woke from sleep and yanked loose both the loom pin and the woven cloth.
 - *Exegetical Note:* Directly continues the homoioteleuton seam documented at v. 13: MT opens abruptly with וַתִּתְקַע בַּיָּתֵד (‘and she drove/fastened [it] with the pin/peg,’ תָּקַע H8628 + יָתֵד H3489—the same ominous noun used for Jael’s tent peg in 4:21; 5:26!). SWETE LXX (B) HOMOIOTELEUTON PLUS: Codex Vaticanus supplies the complete narrative bridge lost in MT: καὶ ἐγένετο ἐν τῷ κοιμᾶσθαι αὐτὸν καὶ ἔλαβεν Δαλειδὰ τὰς ἑπτὰ σειρὰς τῆς κεφαλῆς αὐτοῦ καὶ ὕφανεν ἐν τῷ διάσματι καὶ ἔπηξεν τῷ πασσάλῳ εἰς τὸν τοῖχον (‘And it came to pass while he slept that Delilah took the seven locks of his head and wove them into the warp and fixed them with the pin into the wall’), and closes by adding ἐκ τοῦ τοίχου (‘out of the wall’) after Samson yanks (וַיִּסַּע, echoing v. 3!) הַיְתַד הָאֶרֶג (‘the pin of the loom,’ אֶרֶג H708) and הַמַּסָּכֶת (‘the web’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ κοιμᾶσθαι αὐτὸν καὶ ἔλαβεν Δαλειδὰ τὰς ἑπτὰ σειρὰς τῆς κεφαλῆς αὐτοῦ καὶ ὕφανεν ἐν τῷ διάσματι καὶ ἔπηξεν τῷ πασσάλῳ εἰς τὸν τοῖχον, καὶ εἶπεν Ἀλλόφυλοι ἐπὶ σέ, Σαμψών· καὶ ἐξυπνίσθη ἐκ τοῦ ὕπνου αὐτοῦ, καὶ ἐξῆρεν τὸν πάσσαλον τοῦ ὑφάσματος ἐκ τοῦ τοίχου.`
 
@@ -4240,7 +4240,7 @@
 
 - **Analytical (OAV):** And she said to him, “How can you say, ‘I love you [fs.],’ when your heart [is] not with me? These three times you have mocked me and have not declared to me in what your great strength [lies].”
 - **Literary (OLV):** She rebuked him, “How dare you claim, ‘I love you,’ while withholding your heart from me? Three times now you have toyed with me and kept secret where your mighty strength resides!”
-- **Dynamic (ODV):** Then she said to him, “How can you claim, ‘I love you,’ when you will not even trust me with your heart? Three times now you have made a fool of me and refused to tell me the secret of your great strength.”
+- **Dynamic (ODV):** Then she said, “How can you say, ‘I love you,’ when you won’t trust me with your heart? Three times you’ve mocked me and refused to tell me the secret of your strength.”
 - *Exegetical Note:* Delilah delivers her decisive emotional indictment, echoing Samson’s Timnite bride (14:16): locked אָהַב (H157) with genuine 2fs suffix (אֲהַבְתִּיךְ, HVqp1cs/Sp2fs, ‘I love you,’ enclosed in nested single curly quotes) juxtaposed with וְלִבְּךָ אֵין אִתִּי (‘when your heart is not with me’—linking directly to v. 17, where he finally surrenders ‘all his heart’). Idiom זֶה שָׁלֹשׁ פְּעָמִים (‘these three times,’ cf. Num 22:28) marks the folklore escalation toward the fatal fourth attempt.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Δαλειδὰ πρὸς Σαμψών· Πῶς λέγεις Ἠγάπηκά σε, καὶ οὐκ ἔστιν ἡ καρδία σου μετ᾽ ἐμοῦ; τοῦτο τρίτον ἐπλάνησάς με, καὶ οὐκ ἀπήγγειλάς μοι ἐν τίνι ἡ ἰσχύς σου ἡ μεγάλη.`
 
@@ -4248,8 +4248,8 @@
 > **Hebrew (WLC):** וַיְהִי כִּי־הֵצִיקָה לּוֹ בִדְבָרֶיהָ כָּל־הַיָּמִים וַתְּאַלֲצֵהוּ וַתִּקְצַר נַפְשׁוֹ לָמוּת
 
 - **Analytical (OAV):** And it came-to-pass, because she pressed him hard with her words all the days and urged him relentlessly, that his soul [life] grew-short to die.
-- **Literary (OLV):** Day after day she wore him down with relentless words and badgering, until his very life grew weary unto death.
-- **Dynamic (ODV):** Day after day she wore him down with her nagging and pressed him so relentlessly that he was sick to death of it.
+- **Literary (OLV):** Day after day she wore him down with relentless words and badgering, until his very life grew weary to death.
+- **Dynamic (ODV):** Day after day she wore him down with her nagging and pressed him until he was sick to death of it.
 - *Exegetical Note:* Hiphil הֵצִיקָה לּוֹ בִדְבָרֶיהָ (צוּק H6693 ‘press hard’ + locked דָּבָר H1697 ‘words’) mirrors 14:17 verbatim, now intensified by OT hapax Piel וַתְּאַלֲצֵהוּ (אָלַץ H509, ‘urged / badgered / wore him down’; Swete LXX [B] ἐστενοχώρησεν αὐτόν). The devastating psychological climax וַתִּקְצַר נַפְשׁוֹ לָמוּת (קָצַר H7114 + locked נֶפֶשׁ H5315, lit. ‘his soul/life grew short to die,’ compare Num 21:4; Judg 10:16; Swete LXX [B] ὠλιγοψύχησεν ἕως τοῦ ἀποθανεῖν) reveals a mighty warrior utterly exhausted by relentless verbal siege.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὅτε ἐξέθλιψεν αὐτὸν ἐν λόγοις αὐτῆς πάσας τὰς ἡμέρας καὶ ἐστενοχώρησεν αὐτόν, καὶ ὠλιγοψύχησεν ἕως τοῦ ἀποθανεῖν.`
 
@@ -4258,7 +4258,7 @@
 
 - **Analytical (OAV):** So he declared to her all his heart and said to her, “A razor has not gone-up upon my head, for a Nazirite [consecrated-one] of God I [have been] from [the] womb of my mother; if I am shaved, then my strength will depart from me, and I shall become-weak and become like all humankind [any other man].”
 - **Literary (OLV):** At last he laid bare his whole heart to her: “No razor has ever touched my head, because from my mother’s womb I have been a Nazirite to God. Once I am shaved, my strength will abandon me; I shall weaken and be like any other mortal.”
-- **Dynamic (ODV):** Finally he opened up his whole heart to her and said, “No razor has ever touched my head, because I have been a Nazirite set apart to God from my mother’s womb. If my head is shaved, my strength will leave me, and I will grow weak and become just like anyone else.”
+- **Dynamic (ODV):** Finally he opened his whole heart to her: “No razor has ever touched my head. I’ve been a Nazirite to God from my mother’s womb. If I’m shaved, my strength will leave me, and I’ll be like anyone else.”
 - *Exegetical Note:* Samson finally discloses אֶת־כָּל־לִבּוֹ (‘all his heart’), repeating the angel’s natal oracle from 13:5 nearly word for word: מוֹרָה לֹא־עָלָה עַל־רֹאשִׁי (overrides automated OSHB glosses ‘forasmuch as’ on עַל H5921 and ‘Rôsh’ on רֹאשִׁי H7218; Swete LXX [B] σίδηρος ‘iron’) and locked נְזִיר אֱלֹהִים (H5139 + H430 #1 of 6 in ch. 16, capitalized ‘God,’ harmonized with Num 6:2–8 and Judg 13:5, 7; Swete LXX [B] ἅγιος θεοῦ ‘holy one of God’). Pual qatal גֻּלַּחְתִּי (גָּלַח H1548, ‘if I am shaved’) leads to his fatal confession—notably speaking as though his power resided mechanically in his hair (‘my strength will depart from me’), whereas v. 20 unveils the deeper theological truth that it was Yahweh himself who departed from him! Uses locked אָדָם (H120, כְּכָל־הָאָדָם ‘like all humankind / anyone else’).
 - *Septuagint (Swete LXX):* `καὶ ἀνήγγειλεν αὐτῇ τὴν πᾶσαν καρδίαν αὐτοῦ καὶ εἶπεν αὐτῇ Σίδηρος οὐκ ἀνέβη ἐπὶ τὴν κεφαλήν μου, ὅτι ἅγιος θεοῦ ἐγώ εἰμι ἀπὸ κοιλίας μητρός μου· ἐὰν οὖν ξυρήσωμαι, ἀποστήσεται ἀπ᾽ ἐμοῦ ἡ ἰσχύς μου, καὶ ἀσθενήσω καὶ ἔσομαι ὡς πάντες οἱ ἄνθρωποι.`
 
@@ -4268,7 +4268,7 @@
 - *Ketiv/Qere:* Ketiv `לה` / Qere `לִי`
 - **Analytical (OAV):** And Delilah saw that he had declared to her all his heart, so she sent and called for [the] lords [rulers] of [the] Philistines, saying, “Come-up this time, for he has declared to me all his heart.” And [the] lords [rulers] of [the] Philistines came-up to her, and they brought-up the silver in their hand.
 - **Literary (OLV):** Sensing that he had finally opened his whole heart, Delilah sent for the lords of the Philistines: “Come up just this once—he has revealed his entire heart to me!” So the lords of the Philistines ascended to her, carrying the silver in their hands.
-- **Dynamic (ODV):** When Delilah realized that he had finally revealed his whole heart to her, she sent word to summon the rulers of the Philistines: “Come up one more time, for he has opened his whole heart to me.” So the rulers of the Philistines came up to her, carrying the silver in their hands.
+- **Dynamic (ODV):** When Delilah realized he had told her everything, she summoned the rulers of the Philistines: “Come up once more. He’s opened his whole heart to me.” So they came up, carrying the silver.
 - *Exegetical Note:* MASORETIC KETIV/QERE (#1 of 5 pairs in ch. 16): Inside Delilah’s direct quotation (token #18), consonantal Ketiv reads 3fs לה (lāh, ‘to her’—likely accidental attraction to לָהּ in token #5 earlier in the verse), whereas Masoretic Qere reads 1cs לִי (lî, ‘to me,’ confirmed by Swete LXX [B] μοι). Primary tiers strictly follow Qere (‘to me’). Contains 2× locked סַרְנֵי פְלִשְׁתִּים (H5633, #3–4 of 7 in ch. 16) and a vivid triple play on root עָלָה (‘go/come up’): imperative עֲלוּ (‘come up’), Qal וְעָלוּ (‘and they came up’), and Hiphil וַיַּעֲלוּ (‘and they brought up the silver in their hand’).
 - *Septuagint (Swete LXX):* `καὶ εἶδεν Δαλειδὰ ὅτι ἀπήγγειλεν αὐτῇ πᾶσαν τὴν καρδίαν αὐτοῦ, καὶ ἀπέστειλεν καὶ ἐκάλεσεν τοὺς ἄρχοντας τῶν ἀλλοφύλων λέγουσα Ἀνάβητε ἔτι τὸ ἅπαξ τοῦτο, ὅτι ἀπήγγειλέν μοι τὴν πᾶσαν καρδίαν αὐτοῦ· καὶ ἀνέβησαν πρὸς αὐτὴν οἱ ἄρχοντες τῶν ἀλλοφύλων, καὶ ἀνήνεγκαν τὸ ἀργύριον ἐν χερσὶν αὐτῶν.`
 
@@ -4277,7 +4277,7 @@
 
 - **Analytical (OAV):** And she put him to sleep upon her knees, and she called for the man and had-shaved [shaved] off [the] seven locks [braids] of his head; and she began to humble [afflict] him, and his strength departed from upon him.
 - **Literary (OLV):** Lulling him asleep across her lap, she summoned the man and had the seven braids of his head shaved away; straightway she began to humble him, and his strength withdrew from him.
-- **Dynamic (ODV):** After lulling him to sleep on her lap, she called in a man and had him shave off the seven braids of his hair. Right away she began to subdue him, for his strength had drained away from him.
+- **Dynamic (ODV):** After lulling him asleep on her lap, she called a man in and had him shave off the seven braids of his hair. At once she began to subdue him, for his strength drained away.
 - *Exegetical Note:* Piel וַתְּיַשְּׁנֵהוּ (יָשֵׁן H3462, ‘she put/lulled him to sleep’) upon her knees/lap (עַל־בִּרְכֶּיהָ) precedes calling לָאִישׁ (‘the man’—definite article marking a prearranged accomplice/barber; Swete LXX [B] anarthrous ἄνδρα). Causative Piel 3fs וַתְּגַלַּח (‘she had [him] shave off’ or ‘she herself shaved off’ after summoning the barber) severs the outward sign of his Nazirite consecration. CRITICAL OSHB OVERRIDES: (1) Token #11 Hiphil וַתָּחֶל is חָלַל III (H2490, ‘she began’; Swete LXX [B] ἤρξατο), strictly overriding automated gloss ‘pollute; defile; profane’; (2) token #10 רֹאשׁוֹ (H7218) means ‘his head’ (not ‘Rôsh’). Note וַיָּסַר כֹּחוֹ מֵעָלָיו (‘his strength departed from upon him’) sets up the haunting theological correction in v. 20.
 - *Septuagint (Swete LXX):* `καὶ ἐκοίμισεν Δαλειδὰ τὸν Σαμψὼν ἐπὶ τὰ γόνατα αὐτῆς, καὶ ἐκάλεσεν ἄνδρα καὶ ἐξύρησεν τὰς ἑπτὰ σειρὰς τῆς κεφαλῆς αὐτοῦ· καὶ ἤρξατο ταπεινῶσαι αὐτόν, καὶ ἀπέστη ἡ ἰσχὺς αὐτοῦ ἀπ᾽ αὐτοῦ.`
 
@@ -4286,7 +4286,7 @@
 
 - **Analytical (OAV):** And she said, “[The] Philistines [are] upon you, Samson!” And he awoke from his sleep and said, “I will go-out as time after time and shake-myself-free.” Yet he himself did not know that YHWH had departed from upon him.
 - **Literary (OLV):** She called out, “Philistines are on you, Samson!” Jerking awake from sleep, he told himself, “I will step out just as every other time and shake myself loose.” Yet he did not realize that Yahweh had departed from him.
-- **Dynamic (ODV):** Then she shouted, “The Philistines are on you, Samson!” He woke from his sleep and thought to himself, “I will break out just like every other time and shake myself free.” He had no idea that Yahweh had left him.
+- **Dynamic (ODV):** She shouted, “The Philistines are on you, Samson!” He woke thinking, “I’ll break out like every other time and shake myself free.” He had no idea Yahweh had left him.
 - *Exegetical Note:* Contains H3068 #1 of 2 in ch. 16 (יְהוָה)—arguably the most poignant theological sentence in Judges. Expecting business as usual (כְּפַעַם בְּפַעַם ‘as time after time,’ Swete LXX [B] ὡς ἅπαξ καὶ ἅπαξ; Niphal וְאִנָּעֵר from נָעַר H5287 ‘shake myself free’), Samson wakes oblivious to his true loss: וְהוּא לֹא יָדַע כִּי יְהוָה סָר מֵעָלָיו (‘Yet he himself did not know that Yahweh had departed from upon him,’ echoing Saul’s tragedy in 1 Sam 16:14; 28:15). The contrast with v. 19 (‘his strength departed’) makes clear that his might never lay magically in his hair, but solely in Yahweh’s covenant presence, of which the unshorn hair was the appointed sign.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Δαλειδά Ἀλλόφυλοι ἐπὶ σέ, Σαμψών. καὶ ἐξυπνίσθη ἐκ τοῦ ὕπνου αὐτοῦ καὶ εἶπεν Ἐξελεύσομαι ὡς ἅπαξ καὶ ἅπαξ, καὶ ἐκτιναχθήσομαι· καὶ αὐτὸς οὐκ ἔγνω ὅτι ἀπέστη ὁ κύριος ἀπάνωθεν αὐτοῦ.`
 
@@ -4296,7 +4296,7 @@
 - *Ketiv/Qere:* Ketiv `האסירים` / Qere `הָאֲסוּרִים`
 - **Analytical (OAV):** And [the] Philistines seized him and gouged-out his eyes, and they brought him down to-Gaza and bound him with bronze-shackles; and he was grinding in [the] house of the bound [prison].
 - **Literary (OLV):** Seizing him, the Philistines bored out his eyes, dragged him down to Gaza, fettered him in bronze chains, and put him to grinding grain inside the house of the bound.
-- **Dynamic (ODV):** So the Philistines seized him and gouged out his eyes. They hauled him down to Gaza, bound him in bronze chains, and forced him to grind grain in the prison.
+- **Dynamic (ODV):** So the Philistines seized him and gouged out his eyes. They hauled him down to Gaza, bound him in bronze chains, and forced him to grind grain in prison.
 - *Exegetical Note:* MASORETIC KETIV/QERE (#2 of 5 pairs in ch. 16): Token #14 consonantal Ketiv reads noun האסירים (hāʾăsîrîm, ‘the prisoners’), whereas Masoretic Qere reads Qal passive participle הָאֲסוּרִים (hāʾăsûrîm, ‘the bound ones / prisoners,’ אָסַר H631; בֵּית הָאֲסוּרִים = ‘house of the bound / prison,’ identical to v. 25; Swete LXX [B] ἐν οἴκῳ τοῦ δεσμωτηρίου). Primary tiers follow Qere. Sharp poetic justice pervades every detail: the eyes that drove Samson’s impulses (14:1, 3, 7; 16:1) are brutally bored out (Piel וַיְנַקְּרוּ, נָקַר H5365); he is dragged back to Gaza whose gates he once mocked (vv. 1–3), fettered in dual bronze shackles (בַּנְחֻשְׁתַּיִם, נְחֹשֶׁת H5178), and reduced to turning a heavy millstone (טוֹחֵן, טָחַן H2912)—humiliating toil reserved for female slaves or beasts of burden (Exod 11:5; Isa 47:2).
 - *Septuagint (Swete LXX):* `καὶ ἐκράτησαν αὐτὸν οἱ ἀλλόφυλοι καὶ ἐξέκοψαν τοὺς ὀφθαλμοὺς αὐτοῦ, καὶ κατήνεγκαν αὐτὸν εἰς Γάζαν καὶ ἐπέδησαν αὐτὸν ἐν πέδαις χαλκείαις· καὶ ἦν ἀλήθων ἐν οἴκῳ τοῦ δεσμωτηρίου.`
 
@@ -4316,7 +4316,7 @@
 
 - **Analytical (OAV):** Now [the] lords [rulers] of [the] Philistines gathered-together to sacrifice a great sacrifice to Dagon their god and for rejoicing; and they said, “Our god has given into our hand Samson our enemy!”
 - **Literary (OLV):** The lords of the Philistines convened to present a grand sacrifice to Dagon their god and celebrate loudly; they boasted, “Our god has surrendered Samson, our enemy, into our grip!”
-- **Dynamic (ODV):** Now the rulers of the Philistines gathered to offer a great sacrifice to their god Dagon and to celebrate, declaring, “Our god has handed our enemy Samson over to us!”
+- **Dynamic (ODV):** The rulers of the Philistines gathered to offer a great sacrifice to their god Dagon and celebrate: “Our god has handed our enemy Samson over to us!”
 - *Exegetical Note:* WLC paragraph start (strictly prose acclamation; contrast the rhythmic triple chant in v. 24). Contains 5th of 7× locked סַרְנֵי פְלִשְׁתִּים (H5633), locked זֶבַח (H2077, ‘great sacrifice’), and 2× H430 (אֱלֹהֵיהֶם / אֱלֹהֵינוּ, #2–3 of 6 in ch. 16—both strictly lowercase ‘god,’ referring to Dagon). Dagon (דָּגוֹן H1712; compare 1 Sam 5:2–7; 1 Chr 10:10) was a prominent ancient Northwest Semitic grain/fertility deity adopted by the Philistines (later folk-etymologized with Hebrew דָּג ‘fish’). By crediting Dagon with Samson’s defeat, the Philistines elevate their festival into a direct theological challenge against Yahweh—setting the stage for Yahweh’s dramatic vindication in vv. 28–30.
 - *Septuagint (Swete LXX):* `Καὶ οἱ ἄρχοντες τῶν ἀλλοφύλων συνήχθησαν θῦσαι θυσίασμα μέγα τῷ Δαγὼν θεῷ αὐτῶν καὶ εὐφρανθῆναι, καὶ εἶπαν Ἔδωκεν ὁ θεὸς ἐν χειρὶ ἡμῶν τὸν Σαμψὼν τὸν ἐχθρὸν ἡμῶν.`
 
@@ -4325,7 +4325,7 @@
 
 - **Analytical (OAV):** And the people saw him, and they praised their god, for they said: / “Our god has given into our hand our enemy, / and the ravager of our land, / and [the one] who multiplied our slain.”
 - **Literary (OLV):** Seeing him, the crowd sang praise to their god: / “Our god has yielded our foe to our hand— / the ravager of our land, / he who multiplied our slain!”
-- **Dynamic (ODV):** When the crowd saw Samson, they shouted praises to their god: / “Our god has handed over our enemy to us— / the destroyer who ruined our fields and land, / the killer who piled up our dead!”
+- **Dynamic (ODV):** When the crowd saw Samson, they shouted praises to their god: / “Our god has handed our enemy over, / the destroyer who ruined our land, / the killer who piled up our dead!”
 - *Exegetical Note:* Locked 4-line mixed prose-and-poetry verse (fourth and final poetic verse in Judg 13–16): line 1 prose introduction (וַיִּרְאוּ אֹתוֹ הָעָם וַיְהַלְלוּ אֶת־אֱלֹהֵיהֶם כִּי אָמְרוּ, Swete LXX [B] ὕμνησαν ‘sang a hymn to’ confirming liturgical chant!) followed by the Philistine crowd’s rhythmic tricolon song. Contains 2× H430 (#4–5 of 6 in ch. 16—both strictly lowercase ‘god’ for Dagon) and locked אֶרֶץ (H776, אַרְצֵנוּ ‘our land’). Hebrew drives the victory chant with a pounding fivefold -ēnû (‘our’) rhyme across all three cola: אֱלֹהֵינוּ (‘our god’), בְיָדֵנוּ (‘in our hand’), אוֹיְבֵנוּ (‘our enemy’), אַרְצֵנוּ (‘our land,’ governed by Hiphil participle מַחֲרִיב ‘ravager/destroyer,’ חָרַב H2717), and חֲלָלֵינוּ (‘our slain,’ חָלָל H2491; Swete LXX [B] τραυματίας).
 - *Septuagint (Swete LXX):* `καὶ εἶδαν αὐτὸν ὁ λαός, καὶ ὕμνησαν τὸν θεὸν αὐτῶν ὅτι Παρέδωκεν ὁ θεὸς ἡμῶν τὸν ἐχθρὸν ἡμῶν ἐν χειρὶ ἡμῶν, τὸν ἐρημοῦντα τὴν γῆν ἡμῶν καὶ ὃς ἐπλήθυνεν τοὺς τραυματίας ἡμῶν.`
 
@@ -4335,7 +4335,7 @@
 - *Ketiv/Qere:* Ketiv `טוב` / Qere `כְּטוֹב`; Ketiv `האסירים` / Qere `הָאֲסוּרִים`
 - **Analytical (OAV):** And it came-to-pass, when their heart was good [merry], that they said, “Call for Samson, that he may make-sport for us.” So they called for Samson from [the] house of the bound [prison], and he made-sport before them; and they stood him between the pillars.
 - **Literary (OLV):** When their hearts grew high with mirth, they shouted, “Bring out Samson to make sport for us!” So they fetched him from the house of the bound, and he played before them; afterward they stood him between the pillars.
-- **Dynamic (ODV):** When they were in high spirits from feasting, they shouted, “Bring out Samson to entertain us!” So they brought Samson out of the prison, and he put on a display before them; then they stood him between the pillars.
+- **Dynamic (ODV):** When they were in high spirits from feasting, they shouted, “Bring out Samson to entertain us!” They brought him from prison to perform before them, then stood him between the pillars.
 - *Exegetical Note:* DOUBLE MASORETIC KETIV/QERE VERSE (#3 and #4 of 5 pairs in ch. 16): (1) Token #2 consonantal Ketiv reads bare טוב (ṭôb, locked H2896 ‘good/merry’), whereas Masoretic Qere supplies preposition kĕ- in כְּטוֹב (kĕṭôb, ‘when [their heart] was merry/glad,’ confirmed by Swete LXX [B] ὅτε ἠγαθύνθη); (2) token #12 consonantal Ketiv reads האסירים (hāʾăsîrîm) vs. Masoretic Qere הָאֲסוּרִים (hāʾăsûrîm, ‘house of the bound / prison,’ identical to v. 21). Primary tiers strictly follow both Qere readings. Notice the subtle orthographic shift between synonymous Piel verbs וִישַׂחֶק (שָׂחַק H7832, ‘entertain / make sport’) and וַיְצַחֵק (צָחַק H6711, ‘performed / made sport’—the lexical root of Isaac’s name!). SWETE LXX (B): Uniquely inserts a brutal detail after ἔπαιζεν ἐνώπιον αὐτῶν (‘he played before them’): καὶ ἐράπιζον αὐτόν (‘and they slapped/struck him’) before setting him between the pillars.
 - *Septuagint (Swete LXX):* `καὶ ὅτε ἠγαθύνθη ἡ καρδία αὐτῶν, καὶ εἶπαν Καλέσατε τὸν Σαμψὼν ἐξ οἴκου φυλακῆς, καὶ παιξάτω ἐνώπιον ἡμῶν. καὶ ἐκάλεσαν τὸν Σαμψὼν ἀπὸ οἴκου δεσμωτηρίου, καὶ ἔπαιζεν ἐνώπιον αὐτῶν· καὶ ἐράπιζον αὐτόν, καὶ ἔστησαν αὐτὸν ἀνὰ μέσον τῶν κιόνων.`
 
@@ -4345,7 +4345,7 @@
 - *Ketiv/Qere:* Ketiv `והימשני` / Qere `וַהֲמִשֵׁנִי`
 - **Analytical (OAV):** And Samson said to the lad holding his hand, “Leave me alone and let-me-feel the pillars upon which the house [temple] rests, that I may lean upon them.”
 - **Literary (OLV):** Samson spoke to the attendant guiding him by the hand, “Release me, and let me touch the columns supporting this house, so I can rest against them.”
-- **Dynamic (ODV):** Samson said to the young attendant holding him by the hand, “Let me be, and let me feel the pillars that support the temple so I can lean against them.”
+- **Dynamic (ODV):** Samson said to the young attendant holding his hand, “Let me feel the pillars supporting the temple so I can lean against them.”
 - *Exegetical Note:* MASORETIC KETIV/QERE (#5 of 5 pairs in ch. 16): Token #9 consonantal Ketiv reads והימשני (wahêmišēnî, reflecting an anomalous yod or secondary root ימשׁ), whereas Masoretic Qere vocalizes Hiphil imperative וַהֲמִשֵׁנִי (wahămišēnî, from מוּשׁ H4184 / מָשַׁשׁ ‘let me feel / touch’; Swete LXX [B] ψηλαφήσω ‘that I may grope/feel’). Primary tiers strictly follow Qere. The image of Israel’s mightiest champion guided by the hand by a young boy (הַנַּעַר הַמַּחֲזִיק בְּיָדוֹ) heightens the pathos just before his final turn of strength. Niphal participle נָכוֹן (כּוּן H3559, ‘firmly set/resting’) pairs with Niphal וְאֶשָּׁעֵן (שָׁעַן H8172, ‘that I may lean’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Σαμψὼν πρὸς τὸν νεανίαν τὸν κρατοῦντα τὴν χεῖρα αὐτοῦ Ἄφες με καὶ ψηλαφήσω τοὺς κίονας ἐφ᾽ οἷς ὁ οἶκος στήκει ἐπ᾽ αὐτούς, καὶ ἐπιστηριχθήσομαι ἐπ᾽ αὐτούς.`
 
@@ -4354,7 +4354,7 @@
 
 - **Analytical (OAV):** Now the house [temple] [was] full of the men and the women, and there [were] all [the] lords [rulers] of [the] Philistines; and upon the roof [were] about three thousand men and women watching at [the] sport of Samson.
 - **Literary (OLV):** Men and women packed the temple hall; every lord of the Philistines was inside, while roughly three thousand men and women crowded the roof above, watching Samson’s spectacle.
-- **Dynamic (ODV):** Now the temple was packed with men and women. All the rulers of the Philistines were inside, and about three thousand men and women were up on the roof watching Samson put on his display.
+- **Dynamic (ODV):** The temple was packed with men and women. All the rulers of the Philistines were inside, and about three thousand watched from the roof as Samson performed.
 - *Exegetical Note:* Contains 6th of 7× locked סַרְנֵי פְלִשְׁתִּים (H5633). Excavated Iron Age Philistine temples (such as Tell Qasile and Tel Miqne-Ekron) confirm an architectural hall design supported by two closely spaced central wooden columns resting on stone bases beneath heavy roof timbers—matching both the packed interior and the spectator-laden flat roof (הַגָּג). SWETE LXX (B) NUMBER VARIANT: Whereas MT reads כִּשְׁלֹשֶׁת אֲלָפִים (‘about three thousand’ men and women on the roof), Codex Vaticanus reads ὡς ἑπτακόσιοι (‘about seven hundred’ men and women)!
 - *Septuagint (Swete LXX):* `καὶ ὁ οἶκος πλήρης τῶν ἀνδρῶν καὶ τῶν γυναικῶν, καὶ ἐκεῖ πάντες οἱ ἄρχοντες τῶν ἀλλοφύλων, καὶ ἐπὶ τὸ δῶμα ὡς ἑπτακόσιοι ἄνδρες καὶ γυναῖκες οἱ θεωροῦντες ἐν παιγνίαις Σαμψών.`
 
@@ -4363,7 +4363,7 @@
 
 - **Analytical (OAV):** And Samson called to YHWH and said, “Lord YHWH, remember me, please, and strengthen me, please, only this once, [O] God, that I may be avenged [with] one vengeance for my two eyes from [the] Philistines!”
 - **Literary (OLV):** Then Samson cried aloud to Yahweh, “Lord Yahweh, remember me, please—empower me only this once, O God, so I may claim a single vengeance on the Philistines for my two eyes!”
-- **Dynamic (ODV):** Then Samson cried out to Yahweh: “Sovereign Yahweh, please remember me! Please give me strength just one more time, O God, so that with one final stroke I can take vengeance on the Philistines for my two eyes!”
+- **Dynamic (ODV):** Then Samson cried out to Yahweh: “Sovereign Yahweh, please remember me! Give me strength just this once, O God, for one stroke of vengeance on the Philistines for my two eyes!”
 - *Exegetical Note:* Contains H3068 #2 of 2 in ch. 16 (אֶל־יְהוָה), the book’s second compound sovereign title אֲדֹנָי יֱהֹוִה (H136 + H3069; compare 6:22—note WLC points יֱהֹוִה with chataf-segol under yod here vs. sheva יְהוִה in 6:22, both representing Masoretic Qere Perpetuum with vowels of אֱלֹהִים to avoid reciting ʾădōnāy twice; strictly locked ‘Lord YHWH’ [OAV], ‘Lord Yahweh’ [OLV], ‘Sovereign Yahweh’ [ODV]!), and H430 #6 of 6 (vocative הָאֱלֹהִים, capitalized ‘God’). Stacking three divine designations in Samson’s dying plea underscores total dependence on Yahweh (imperatives זָכְרֵנִי ‘remember me’ + Piel חַזְּקֵנִי ‘strengthen me’). Note masculine demonstrative הַזֶּה with feminine הַפַּעַם (‘this once’). FAMOUS SYNTAX CRUX (נְקַם־אַחַת מִשְּׁתֵי עֵינַי): Literally ‘one vengeance from/for my two eyes’—grammatically permitting either ‘one decisive stroke of vengeance for my two eyes’ (Swete LXX [B] ἀνταπόδοσιν μίαν περὶ τῶν δύο ὀφθαλμῶν μου) or fiercely ironic ‘vengeance for even one of my two eyes’ (implying the impending collapse barely repays half his blinding!). Note Swete LXX (B) renders וַיִּקְרָא as ἔκλαυσεν (‘wept,’ matching 15:18) and prints the Codex B orthographical slip Σαψψών.
 - *Septuagint (Swete LXX):* `καὶ ἔκλαυσεν Σαψψὼν πρὸς Κύριον καὶ εἶπεν Ἀδωναῖε Κύριε, μνήσθητι δή μου νῦν καὶ ἐνίσχυσόν με ἔτι τὸ ἅπαξ τοῦτο, θεέ· καὶ ἀνταποδώσω ἀνταπόδοσιν μίαν περὶ τῶν δύο ὀφθαλμῶν μου τοῖς ἀλλοφύλοις.`
 
@@ -4372,7 +4372,7 @@
 
 - **Analytical (OAV):** And Samson grasped [wrapped-around] [the] two pillars of the middle upon which the house [temple] rested, and he braced-himself against them—one with his right-hand and one with his left-hand.
 - **Literary (OLV):** Samson wrapped his arms around the twin center columns bearing the temple and braced himself hard against them—right hand on one, left hand on the other.
-- **Dynamic (ODV):** Then Samson wrapped his arms around the two central pillars supporting the temple and braced himself against them, one with his right hand and the other with his left.
+- **Dynamic (ODV):** Then Samson wrapped his arms around the two central pillars supporting the temple and braced himself against them, his right hand on one and his left on the other.
 - *Exegetical Note:* Rare graphic verb וַיִּלְפֹּת (לָפַת H3943, ‘grasped / wrapped around / twisted,’ occurring only 3× in the OT: Judg 16:29; Ruth 3:8; Job 6:18; Swete LXX [B] περιέλαβεν ‘embraced’) pairs with Niphal וַיִּסָּמֵךְ (סָמַךְ H5564, ‘braced/supported himself against them’) as Samson spans both central load-bearing columns (שְׁנֵי עַמּוּדֵי הַתָּוֶךְ) with his outstretched arms.
 - *Septuagint (Swete LXX):* `καὶ περιέλαβεν Σαμψὼν τοὺς δύο κίονας τοῦ οἴκου ἐφ᾽ οὓς ὁ οἶκος ἱστήκει, καὶ ἐπεστηρίχθη ἐπ᾽ αὐτούς, καὶ ἐκράτησεν ἕνα τῇ δεξιᾷ αὐτοῦ καὶ ἕνα τῇ ἀριστερᾷ αὐτοῦ.`
 
@@ -4381,7 +4381,7 @@
 
 - **Analytical (OAV):** And Samson said, “Let my soul [life] die with [the] Philistines!” And he bowed [pushed] with strength, and the house [temple] fell upon the lords [rulers] and upon all the people who [were] in it. So the dead whom he put-to-death in his death were more than those whom he had put-to-death in his life.
 - **Literary (OLV):** “Let me die with the Philistines!” Samson shouted. He bowed with all his might, and the temple crashed down over the lords and all the crowd within. Thus those he put to death in dying outnumbered all he had put to death while living.
-- **Dynamic (ODV):** Samson shouted, “Let me die with the Philistines!” Then he pushed with all his might, and the temple collapsed on the rulers and on everyone inside it. Thus he killed more people as he died than he had killed throughout his entire life.
+- **Dynamic (ODV):** Samson shouted, “Let me die with the Philistines!” Then he pushed with all his might, and the temple collapsed on the rulers and everyone inside. He killed more in dying than throughout his life.
 - *Exegetical Note:* Contains 7th and final locked סֶרֶן (H5633, הַסְּרָנִים ‘the lords/rulers’) in ch. 16, locked נֶפֶשׁ (H5315, תָּמוֹת נַפְשִׁי ‘let my life/self die’; Swete LXX [B] Ἀποθανέτω ψυχή μου), and locked חַי (H2416, בְּחַיָּיו ‘in his life’). Qal וַיֵּט בְּכֹחַ (נָטָה H5186, ‘bowed / strained / pushed with might’; Swete LXX [B] ἐβάσταξεν ἐν ἰσχύι ‘heaved with strength’) brings the central pillars off their stone plinths, collapsing the crowded roof onto the Philistine leadership below. Notice the striking fourfold repetition of root מות (‘die/death’) sealing Samson’s epitaph: תָּמוֹת (‘let die’), הַמֵּתִים (‘the dead’), הֵמִית (‘he put to death,’ 2×), and בְּמוֹתוֹ (‘in his death’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Σαμψών Ἀποθανέτω ψυχή μου μετὰ ἀλλοφύλων· καὶ ἐβάσταξεν ἐν ἰσχύι, καὶ ἔπεσεν ὁ οἶκος ἐπὶ τοὺς ἄρχοντας καὶ ἐπὶ πάντα τὸν λαὸν τὸν ἐν αὐτῷ· καὶ ἦσαν οἱ τεθνηκότες οὓς ἐθανάτωσεν Σαμψὼν ἐν τῷ θανάτῳ αὐτοῦ πλείους ἢ οὓς ἐθανάτωσεν ἐν τῇ ζωῇ αὐτοῦ·`
 
@@ -4390,7 +4390,7 @@
 
 - **Analytical (OAV):** Then his brothers and all [the] house of his father went-down and carried him and brought [him] up, and they buried him between Zorah and Eshtaol, in [the] tomb of Manoah his father. And he himself had judged Israel twenty years.
 - **Literary (OLV):** His brothers and all his father’s house came down, recovered his body, carried him back up, and laid him to rest in his father Manoah’s tomb, between Zorah and Eshtaol. For twenty years he had judged Israel.
-- **Dynamic (ODV):** Then his brothers and his father’s entire family went down, recovered his body, and carried him back up. They buried him in the tomb of his father Manoah, between Zorah and Eshtaol. He had led Israel as judge for twenty years.
+- **Dynamic (ODV):** His brothers and his father’s household went down, recovered his body, and carried him back up. They buried him in his father Manoah’s tomb, between Zorah and Eshtaol. He led Israel as judge for twenty years.
 - *Exegetical Note:* Provides dignified familial and geographical closure: Samson’s kin—his brothers (mentioned here for the first time, suggesting Manoah’s wife bore further sons after the annunciation!) and his father’s household—travel down to stunned Gaza unopposed to bring his body home. His burial בֵּין צָרְעָה וּבֵין אֶשְׁתָּאֹל (‘between Zorah and Eshtaol’) forms an exact literary inclusio with 13:25, where the Spirit of Yahweh first began to stir him! Closes with the canonical summary echoed from 15:20 using locked שָׁפַט (H8199, ‘judged / led as deliverer-judge’; Swete LXX [B] ἔκρινεν), bringing the entire hero-deliverer era of Judges (chs. 3–16) to a solemn end before the moral anarchy of chs. 17–21.
 - *Septuagint (Swete LXX):* `καὶ κατέβησαν οἱ ἀδελφοὶ αὐτοῦ καὶ ὁ οἶκος τοῦ πατρὸς αὐτοῦ, καὶ ἔλαβον αὐτὸν καὶ ἀνέβησαν· καὶ ἔθαψαν αὐτὸν ἀνὰ μέσον Σαραὰ καὶ ἀνὰ μέσον Ἐσθαὸλ ἐν τῷ τάφῳ Μανῶε τοῦ πατρὸς αὐτοῦ. καὶ αὐτὸς ἔκρινεν τὸν Ἰσραὴλ εἴκοσι ἔτη.`
 
@@ -4413,7 +4413,7 @@
 - *Ketiv/Qere:* Ketiv `ואתי` / Qere `וְאַתְּ`
 - **Analytical (OAV):** And he said to his mother, “The thousand and a hundred [pieces of] silver that was taken from you [fs.]—and you [fs.] uttered-a-curse and also spoke [it] in my ears—behold, the silver [is] with me; I myself took it.” And his mother said, “Blessed [be] my son by YHWH!”
 - **Literary (OLV):** He said to his mother, “The eleven hundred silver pieces taken from you—for which you invoked a curse and spoke of it in my hearing—behold, the silver is here with me; I myself took it.” And his mother answered, “Blessed be my son by Yahweh!”
-- **Dynamic (ODV):** He said to his mother, “Remember the eleven hundred pieces of silver that were stolen from you—the ones you pronounced a curse over while I was listening? Look, I have the silver right here; I am the one who took it.” His mother replied, “May Yahweh bless you, my son!”
+- **Dynamic (ODV):** He said to his mother, “Remember the eleven hundred silver pieces stolen from you, the ones you cursed while I was listening? Look, I have them here. I took them.” His mother replied, “May Yahweh bless you, my son!”
 - *Exegetical Note:* KETIV/QERE LOCK (17:2): Masoretic Ketiv reads ואתי (preserving the archaic 2fs independent pronoun ʾattî, attested in several northern/early narratives such as 1 Kgs 14:2; 2 Kgs 4:16, 23; 8:1), while Masoretic Qere reads standard 2fs וְאַתְּ (wĕʾatt; primary tiers follow Qere). Token #8 לָךְ (with Pual Qatal לֻקַּח, ‘was taken from you’) is a genuine 2fs dative of disadvantage (Sp2fs). Startlingly, the stolen sum—1,100 pieces of silver (אֶלֶף וּמֵאָה הַכֶּסֶף)—matches the exact bribe each Philistine ruler offered Delilah in 16:5! Terrified by his mother’s spoken imprecation (Qal Qatal אָלִית from אָלָה H422, ‘utter a curse/adjuration,’ uttered in his hearing, בְּאָזְנַי), Micah confesses, and his mother hastily counters her curse with a blessing invoking YHWH (locked H3068, 1st of 3× in ch. 17; locked בָּרַךְ H1288). Swete LXX (B) alters the passive clause to active οὓς ἔλαβες ἀργυρίου σεαυτῇ (‘which you took for yourself’) and supplies καί με ἠράσω (‘and you cursed me’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τῇ μητρὶ αὐτοῦ Οἱ χίλιοι καὶ ἑκατὸν οὓς ἔλαβες ἀργυρίου σεαυτῇ, καί με ἠράσω καὶ προσεῖπας ἐν ὠσί μου, ἰδοὺ τὸ ἀργύριον παρ᾽ ἐμοί, ἐγὼ ἔλαβον αὐτό. καὶ εἶπεν ἡ μήτηρ αὐτοῦ Εὐλογητὸς ὁ υἱός μου τῷ κυρίῳ.`
 
@@ -4422,7 +4422,7 @@
 
 - **Analytical (OAV):** And he returned the thousand and a hundred [pieces of] silver to his mother; and his mother said, “Consecrating [setting-apart] I have consecrated [set-apart] the silver to YHWH from my hand for my son, to make a carved-image and a cast-metal-image; and now I will return it to you [ms.].”
 - **Literary (OLV):** So he returned the eleven hundred pieces of silver to his mother; and his mother said, “I have wholly consecrated the silver from my hand to Yahweh for my son, to make a carved image and a cast metal image. Now therefore I will give it back to you.”
-- **Dynamic (ODV):** When he returned the eleven hundred pieces of silver to his mother, she declared, “I solemnly set this silver apart as holy to Yahweh on behalf of my son, to make a carved idol and a cast metal image. Now I am giving it back to you.”
+- **Dynamic (ODV):** He returned the eleven hundred silver pieces to his mother. She declared, “I consecrate this silver to Yahweh for my son, to make a carved idol and a cast metal image. Now I give it back to you.”
 - *Exegetical Note:* Emphatic Hiphil infinitive absolute + Qatal הַקְדֵּשׁ הִקְדַּשְׁתִּי (locked קָדַשׁ H6942, ‘wholly consecrate / solemnly set apart as holy’; Swete LXX [B] Ἁγιάζουσα ἡγίακα) heightens the stinging theological irony: the mother dedicates the silver directly to YHWH (locked H3068, 2nd of 3× in ch. 17) for the explicit purpose of violating the Second Commandment by fabricating פֶּסֶל וּמַסֵּכָה (‘a carved image and a cast metal image,’ H6459 + H4541; compare Exod 20:4; Deut 27:15). OSHB GLOSS TRAP OVERRIDE: automated OSHB glosses mislabel מַסֵּכָה (H4541) as ‘woven stuff; web; covering’ (homograph מַסֵּכָה II), whereas here it is unmistakably מַסֵּכָה I (‘cast/molten metal image,’ from נָסַךְ ‘pour out/cast’; Swete LXX [B] γλυπτὸν καὶ χωνευτόν). OSHB MORPH TRAP CATCH: token #21 לָךְ at sof-pasuq is pausal 2ms (lāk, spoken by the mother to her son Micah), mistakenly tagged HR/Sp2fs by OSHB—translated strictly masculine singular.
 - *Septuagint (Swete LXX):* `καὶ ἀπέδωκεν τοὺς χιλίους καὶ ἑκατὸν τοῦ ἀργυρίου τῇ μητρὶ αὐτοῦ· καὶ εἶπεν ἡ μήτηρ αὐτοῦ Ἁγιάζουσα ἡγίακα τὸ ἀργύριον τῷ κυρίῳ ἐκ χειρός μου τῷ υἱῷ μου τοῦ ποιῆσαι γλυπτὸν καὶ χωνευτόν, καὶ νῦν ἀποδώσω σοι αὐτό.`
 
@@ -4431,7 +4431,7 @@
 
 - **Analytical (OAV):** So he returned the silver to his mother; and his mother took two-hundred [pieces of] silver and gave it to the silversmith [refiner], and he made it [into] a carved-image and a cast-metal-image, and it was in [the] house of Micayehu [Micah].
 - **Literary (OLV):** So when he returned the silver to his mother, his mother took two hundred pieces of silver and gave them to a silversmith, who fashioned them into a carved image and a cast metal image; and it was in the house of Micah.
-- **Dynamic (ODV):** So he handed the silver back to his mother. She took two hundred pieces of it and gave them to a silversmith, who shaped the silver into a carved idol and a cast metal image, and they were kept in Micah’s house.
+- **Dynamic (ODV):** So he handed the silver back to his mother. She took two hundred pieces and gave them to a silversmith, who shaped a carved idol and a cast metal image. They were kept in Micah’s house.
 - *Exegetical Note:* Subtle moral satire exposes the mother’s hollow piety: after declaring all 1,100 pieces of silver ‘wholly consecrated’ to Yahweh (v. 3), she hands over only two hundred pieces (מָאתַיִם כֶּסֶף) to the silversmith (הַצּוֹרֵף, Qal participle of צָרַף H6884, ‘smelter/refiner’; Swete LXX [B] ἀργυροκόπῳ), pocketing the remaining nine hundred! Notice the singular verb וַיְהִי (‘and it was’) governing the pair פֶּסֶל וּמַסֵּכָה (H6459 + H4541, overriding OSHB ‘woven stuff’), suggesting either a single composite cult image (carved wood plated with cast silver) or a unified cultic ensemble (though 18:14, 17, 18 subsequently treat them with separate object markers). Final occurrence of the full Yahwistic name מִיכָיְהוּ (H4319) before v. 5 abbreviates it to מִיכָה.
 - *Septuagint (Swete LXX):* `καὶ ἀπέδωκεν τὸ ἀργύριον τῇ μητρὶ αὐτοῦ· καὶ ἔλαβεν ἡ μήτηρ αὐτοῦ διακοσίους ἀργυρίου καὶ ἔδωκεν αὐτὸ ἀργυροκόπῳ, καὶ ἐποίησεν αὐτὸ γλυπτὸν καὶ χωνευτόν· καὶ ἐγενήθη ἐν οἴκῳ Μειχαία.`
 
@@ -4440,7 +4440,7 @@
 
 - **Analytical (OAV):** Now the man Micah—to him [belonged] a house of gods [or: God]; and he made an ephod and household-idols [teraphim], and he filled [the] hand [ordained] of one of his sons, and he became to him a priest.
 - **Literary (OLV):** Now this man Micah had a house of gods, and he made an ephod and household idols, and he ordained one of his sons, who became his priest.
-- **Dynamic (ODV):** Now this man Micah had his own shrine for gods. He also made an ephod and some household idols, and he ordained one of his sons to serve as his priest.
+- **Dynamic (ODV):** This man Micah had his own shrine for gods. He made an ephod and household idols, and ordained one of his sons to serve as his priest.
 - *Exegetical Note:* From this verse forward the narrator drops the divine element -yĕhû from Micayehu, calling him simply מִיכָה (H4318, ‘Micah’). Casus pendens וְהָאִישׁ מִיכָה לוֹ בֵּית אֱלֹהִים (‘Now the man Micah—to him belonged a house of gods/God,’ sole H430 in ch. 17) contrasts sharply with the articular legitimate sanctuary בֵּית־הָאֱלֹהִים (‘the house of God’) at Shiloh in 18:31; Swete LXX (B) reads καὶ ὁ οἶκος Μειχαία αὐτῷ οἶκος θεοῦ (‘and the house of Micah was to him a house of God,’ apparently reflecting וְהַבַּיִת for וְהָאִישׁ). Contains three locked historical-glossary cult terms: אֵפוֹד (H646, ‘ephod,’ divinatory vestment/object; compare Gideon’s snare at 8:27), תְּרָפִים (H8655, ‘household idols / teraphim,’ family figurines linked with illicit divination; compare Gen 31:19; 1 Sam 15:23), and כֹּהֵן (H3548, ‘priest’). The technical ordination idiom וַיְמַלֵּא אֶת־יַד (‘filled the hand of,’ H4390 + H3027; compare Exod 28:41; 29:9) underscores Micah’s brazen usurpation of Mosaic priestly consecration.
 - *Septuagint (Swete LXX):* `καὶ ὁ οἶκος Μειχαία αὐτῷ οἶκος θεοῦ· καὶ ἐποίησεν ἐφὼδ καὶ θαραφείν, καὶ ἐπλήρωσεν τὴν χεῖρα ἀπὸ ἑνὸς υἱῶν αὐτοῦ, καὶ ἐγένετο αὐτῷ εἰς ἱερέα.`
 
@@ -4449,7 +4449,7 @@
 
 - **Analytical (OAV):** In those days there [was] no king in Israel; each man would do [what was] right in his own eyes.
 - **Literary (OLV):** In those days there was no king in Israel; each person would do what was right in his own eyes.
-- **Dynamic (ODV):** In those days Israel had no king; each person did what looked right in their own eyes.
+- **Dynamic (ODV):** In those days there was no king in Israel. Everyone did what was right in their own eyes.
 - *Exegetical Note:* First of four occurrences of the signature editorial refrain framing the Judges epilogue (full form here and 21:25; opening half-clause at 18:1 and 19:1; Swete LXX [B] ἐν δὲ ταῖς ἡμέραις ἐκείναις οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ· ἀνὴρ τὸ εὐθὲς ἐν ὀφθαλμοῖς αὐτοῦ ἐποίει). Uses locked מֶלֶךְ (H4428, ‘king’) and עָשָׂה (H6213, frequentative/habitual Qal Yiqtol יַעֲשֶׂה, ‘would do’), overriding automated OSHB gloss ‘spring’ on עַיִן (H5869, ‘eyes’). Directly echoes and indicts Israel against Moses’ centralized-worship warning in Deut 12:8 (‘you shall not do ... each man whatever is right in his own eyes’): religious syncretism and self-appointed worship flow naturally from the absence of covenantal leadership.
 - *Septuagint (Swete LXX):* `ἐν δὲ ταῖς ἡμέραις ἐκείναις οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ· ἀνὴρ τὸ εὐθὲς ἐν ὀφθαλμοῖς αὐτοῦ ἐποίει.`
 
@@ -4460,7 +4460,7 @@
 
 - **Analytical (OAV):** And there was a young-man from Bethlehem [of] Judah, from [the] clan of Judah, and he [was] a Levite, and he [was] sojourning there.
 - **Literary (OLV):** Now there was a young man from Bethlehem in Judah, of the clan of Judah, who was a Levite and was sojourning there.
-- **Dynamic (ODV):** Now there was a young Levite from the clan of Judah who had been living temporarily in Bethlehem in Judah.
+- **Dynamic (ODV):** A young Levite from the clan of Judah had been living temporarily in Bethlehem in Judah.
 - *Exegetical Note:* WLC paragraph start introducing the wandering young Levite (נַעַר H5288 + locked לֵוִי H3881) whose startling pedigree will not be disclosed until 18:30. Because Bethlehem was not a designated Levitical town (Josh 21), describing him both as ‘from the clan of Judah’ (מִמִּשְׁפַּחַת יְהוּדָה) and ‘a Levite ... sojourning there’ (גָר־שָׁם) indicates he was a landless resident alien attached socially or through maternal kinship to a Judahite family (Swete LXX [B] condenses to ἐκ Βηθλέεμ δήμου Ἰούδα, ‘from Bethlehem of the clan of Judah’). CRITICAL OSHB GLOSS TRAP OVERRIDE: automated OSHB glosses mislabel גָר (גּוּר H1481) as ‘dread; be afraid; stand in awe’ (homograph גּוּר III), whereas here (and vv. 8–9) it is unmistakably גּוּר I (‘sojourn / reside temporarily as a resident alien’; Swete LXX [B] παρῴκει).
 - *Septuagint (Swete LXX):* `Καὶ ἐγενήθη νεανίας ἐκ Βηθλέεμ δήμου Ἰούδα, καὶ αὐτὸς Λευείτης· καὶ οὗτος παρῴκει ἐκεῖ.`
 
@@ -4469,7 +4469,7 @@
 
 - **Analytical (OAV):** And the man departed from the city, from Bethlehem [of] Judah, to sojourn wherever he might find [a place]; and he came [to the] hill-country of Ephraim, as-far-as [the] house of Micah, while making his way [journeying].
 - **Literary (OLV):** The man departed from the town of Bethlehem in Judah to sojourn wherever he could find a place. As he made his journey, he came to the hill country of Ephraim, to the house of Micah.
-- **Dynamic (ODV):** This man left the town of Bethlehem in Judah in search of another place to live. As he traveled along, he arrived at Micah’s house in the hill country of Ephraim.
+- **Dynamic (ODV):** He left Bethlehem in Judah to find another place to live. As he traveled, he arrived at Micah’s house in the hill country of Ephraim.
 - *Exegetical Note:* Israel’s neglect of the Levitical tithe system (Num 18:21–24; Deut 12:19; 14:27–29) reduces a Levite to drifting north in search of a livelihood: לָגוּר בַּאֲשֶׁר יִמְצָא (‘to sojourn wherever he might find [a place],’ גּוּר I H1481, overriding OSHB ‘dread/be afraid’; Swete LXX [B] supplies τόπῳ ‘a place’). The closing infinitive phrase לַעֲשׂוֹת דַּרְכּוֹ (lit. ‘to make his way’; Swete LXX [B] τοῦ ποιῆσαι ὁδὸν αὐτοῦ) is an idiomatic circumstantial expression meaning ‘while traveling on his journey.’
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη ὁ ἀνὴρ ἀπὸ Βηθλέεμ τῆς πόλεως Ἰούδα παροικῆσαι ἐν ᾧ ἐὰν εὕρῃ τόπῳ, καὶ ἦλθεν ἕως ὄρους Ἐφράιμ καὶ ἕως οἴκου Μειχαία, τοῦ ποιῆσαι ὁδὸν αὐτοῦ.`
 
@@ -4478,7 +4478,7 @@
 
 - **Analytical (OAV):** And Micah said to him, “From where do you come?” And he said to him, “A Levite [am] I, from Bethlehem [of] Judah, and I [am] going to sojourn wherever I may find [a place].”
 - **Literary (OLV):** And Micah said to him, “Where do you come from?” He answered him, “I am a Levite from Bethlehem in Judah, and I am traveling to find a place to stay.”
-- **Dynamic (ODV):** Micah asked him, “Where are you coming from?” He replied, “I am a Levite from Bethlehem in Judah, and I am traveling to look for a place to settle.”
+- **Dynamic (ODV):** Micah asked him, “Where are you coming from?” He replied, “I’m a Levite from Bethlehem in Judah, traveling to find a place to settle.”
 - *Exegetical Note:* The young man fronts his prized tribal credential (לֵוִי אָנֹכִי, ‘A Levite am I,’ locked H3881) with two emphatic first-person pronouns (אָנֹכִי, H595), repeating the rootless refrain לָגוּר בַּאֲשֶׁר אֶמְצָא (‘to sojourn wherever I may find [a place],’ גּוּר I H1481; Swete LXX [B] παροικῆσαι ἐν ᾧ ἐὰν εὕρω τόπῳ).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ Μειχαίας Πόθεν ἔρχῃ; καὶ εἶπεν πρὸς αὐτόν Λευείτης εἰμὶ ἀπὸ Βαιθλέεμ Ἰούδα, καὶ ἐγὼ πορεύομαι παροικῆσαι ἐν ᾧ ἐὰν εὕρω τόπῳ.`
 
@@ -4487,7 +4487,7 @@
 
 - **Analytical (OAV):** And Micah said to him, “Dwell with me, and be to me a father and a priest; and I myself will give to you ten [pieces of] silver for the days [per year], and a suit of garments, and your sustenance [living].” So the Levite went [in].
 - **Literary (OLV):** Then Micah said to him, “Stay with me, and be to me a father and a priest, and I will give you ten pieces of silver a year, a suit of garments, and your living.” So the Levite went in.
-- **Dynamic (ODV):** Then Micah said to him, “Stay with me and serve as my spiritual father and priest. I will pay you ten pieces of silver a year, along with your clothing and your food.” So the Levite accepted and went in.
+- **Dynamic (ODV):** Micah told him, “Stay with me and be my spiritual father and priest. I’ll pay you ten pieces of silver a year, plus your clothes and food.” So the Levite went in.
 - *Exegetical Note:* Micah recruits the wandering youth with the honorific title לְאָב וּלְכֹהֵן (‘as a father and a priest,’ locked כֹּהֵן H3548; ‘father’ here denotes a revered spiritual counselor/mentor, compare Gen 45:8; 2 Kgs 2:12; 6:21—an ironic contrast with v. 11, where the youth becomes ‘like one of his sons’!). The wage expression עֲשֶׂרֶת כֶּסֶף לַיָּמִים (lit. ‘ten [shekels of] silver for the days’) uses the established Hebrew idiom יָמִים (‘days’) for a full annual cycle (‘per year’; compare Lev 25:29; 1 Sam 1:3; 2:19; 27:7), whereas Swete LXX (B) renders hyper-literally εἰς ἡμέραν (‘per day’). Rounded out with עֵרֶךְ בְּגָדִים (‘an ordered set/suit of garments,’ H6187 + H899) and מִחְיָתֶךָ (‘your sustenance/living,’ H4241). VERSE-BOUNDARY NOTE: MT closes v. 10 with וַיֵּלֶךְ הַלֵּוִי (‘So the Levite went [in]’), whereas Swete LXX (B) shifts καὶ ἐπορεύθη ὁ Λευείτης to the opening of v. 11.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ Μειχαίας Κάθου μετ᾽ ἐμοῦ, καὶ γίνου μοι εἰς πατέρα καὶ εἰς ἱερέα, καὶ ἐγὼ δώσω σοι δέκα ἀργυρίου εἰς ἡμέραν καὶ στολὴν ἱματίων καὶ τὰ πρὸς ζωήν σου.`
 
@@ -4514,7 +4514,7 @@
 
 - **Analytical (OAV):** And Micah said, “Now I know that YHWH will do-good to me, because the Levite has become to me a priest.”
 - **Literary (OLV):** Then Micah said, “Now I know that Yahweh will do good to me, because the Levite has become my priest.”
-- **Dynamic (ODV):** Then Micah declared, “Now I know that Yahweh will be good to me, since I have a Levite serving as my priest!”
+- **Dynamic (ODV):** Then Micah declared, “Now I know Yahweh will prosper me, since I have a Levite serving as my priest!”
 - *Exegetical Note:* Crowning theological irony of ch. 17: Micah confidently invokes YHWH (locked H3068, 3rd of 3× in ch. 17) with Hiphil יֵיטִיב (יָטַב H3190, ‘will do good / prosper’; Swete LXX [B] ἀγαθυνεῖ—a root ironically echoed at 18:20 when the Levite’s own heart ‘becomes good’ upon betraying Micah!). Treating Yahweh’s favor as an automatic mechanism secured by possessing stolen-silver idols and a hired Levite sets up the devastating reversal of ch. 18.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μειχαίας Νῦν ἔγνων ὅτι ἀγαθυνεῖ Κύριος ἐμοί, ὅτι ἐγένετό μοι ὁ Λευείτης εἰς ἱερέα.`
 
@@ -4527,7 +4527,7 @@
 
 - **Analytical (OAV):** In those days there [was] no king in Israel; and in those days [the] tribe of the Danite [was] seeking for itself an inheritance to dwell [in], for until that day [an allotment] had not fallen to it in [the] midst of [the] tribes of Israel as an inheritance.
 - **Literary (OLV):** In those days there was no king in Israel. And in those days the tribe of the Danites was seeking an inheritance for itself to dwell in, for until that day no territory had fallen to it as an inheritance among the tribes of Israel.
-- **Dynamic (ODV):** In those days Israel had no king. At that time the tribe of Dan was searching for an ancestral land to settle in, because up to that day they still had not come into possession of an inheritance among the tribes of Israel.
+- **Dynamic (ODV):** In those days there was no king in Israel. At that time the tribe of Dan sought an ancestral land to settle, because they still had no inheritance among the tribes of Israel.
 - *Exegetical Note:* WLC paragraph start opening ch. 18 with the half-form editorial refrain (verbatim with 17:6a; echoed at 19:1a and in full at 21:25). CHAPTER 18 AUDIT & VERIFIED QUMRAN BOUNDS: 31 prose verses (all prose; zero poetic verses), 548 WLC tokens, strictly 1× H3068 (יְהוָה: v. 6), 0× H3069, 4× H430 (אֱלֹהִים: vv. 5, 10, 24, 31), 0 Ketiv/Qere pairs, 1 special WLC marking (suspended nun in מְנַשֶּׁה at 18:30—the sole special WLC marking in Judges!), 3 WLC paragraph starts (vv. 1, 2, 7), and 31/31 Swete LXX (Codex Vaticanus [B]) aligned (with major verse-boundary splits at 18:17–18 and 18:31–19:1). Zero confirmed Qumran Judges fragments survive for Judges 18. Uses locked מֶלֶךְ (H4428), שֵׁבֶט (H7626, ‘tribe,’ 2×), and נַחֲלָה (H5159, ‘inheritance,’ 2×; final בְּנַחֲלָה functions as beth essentiae ‘as an inheritance’; Swete LXX [B] nominative κληρονομία). Though Dan had received a coastal-foothill lot under Joshua (Josh 19:40–48), Amorite resistance pressed the Danites back into the hills (Judg 1:34), leaving them without secure possession of their inheritance.
 - *Septuagint (Swete LXX):* `Ἐν ταῖς ἡμέραις ἐκείναις οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ· καὶ ἐν ταῖς ἡμέραις ἐκείναις ἡ φυλὴ Δὰν ἐζήτει αὑτῇ κληρονομίαν κατοικῆσαι, ὅτι οὐκ ἐνέπεσεν αὐτῇ ἕως τῆς ἡμέρας ἐκείνης ἐν μέσῳ φυλῶν Ἰσραὴλ κληρονομία.`
 
@@ -4536,7 +4536,7 @@
 
 - **Analytical (OAV):** So [the] sons of Dan sent from their clan five men from their whole-number [borders], men—sons of valor—from Zorah and from Eshtaol to spy-out the land and to explore it; and they said to them, “Go, explore the land.” And they came [to the] hill-country of Ephraim, as-far-as [the] house of Micah, and they spent-the-night [lodged] there.
 - **Literary (OLV):** So the sons of Dan sent five men from their clan—men of valor representing all their number—from Zorah and from Eshtaol to spy out the land and explore it; and they said to them, “Go, explore the land.” They came to the hill country of Ephraim, to the house of Micah, and lodged there.
-- **Dynamic (ODV):** So the Danites chose five valiant men from across their entire clan, from Zorah and Eshtaol, and sent them to scout and explore the land, instructing them, “Go and search out the land.” When they reached the hill country of Ephraim, they came to Micah’s house and spent the night there.
+- **Dynamic (ODV):** So the Danites sent five valiant men from their clan, from Zorah and Eshtaol, to scout and explore the land: “Go search out the land.” They reached the hill country of Ephraim and stayed the night at Micah’s house.
 - *Exegetical Note:* WLC paragraph start linking the Danite migration directly to Samson’s homeland of Zorah and Eshtaol (צָרְעָה וְאֶשְׁתָּאֹל, H6881 + H847; compare 13:2, 25; 16:31; overriding OSHB gloss ‘Zareah’). Idiom מִקְצוֹתָם (lit. ‘from their extremities/borders,’ omitted in Swete LXX [B]) means ‘representing their whole community’ (compare Gen 47:2; 1 Kgs 12:31), paired with locked חַיִל (H2428, בְּנֵי־חַיִל ‘men of valor’). CRITICAL OSHB GLOSS TRAP OVERRIDES: (1) Piel לְרַגֵּל (H7270) means ‘to spy out / scout’ (Swete LXX [B] κατασκέψασθαι; compare Josh 2:1), NOT automated OSHB ‘slander’; (2) Qal וַיָּלִינוּ (לוּן I H3885a) means ‘spent the night / lodged’ (Swete LXX [B] ηὐλίσθησαν), NOT homograph לוּן II (‘murmur’). VERSE-BOUNDARY NOTE: Swete LXX (B) appends pronoun αὐτοί to the end of v. 2 and opens v. 3 with ἐν οἴκῳ Μειχαία.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλαν οἱ υἱοὶ Δὰν ἀπὸ δήμων αὐτῶν πέντε ἄνδρας υἱοὺς δυνάμεως ἀπὸ Σαραὰ καὶ ἀπὸ Ἐσθαὸλ τοῦ κατασκέψασθαι τὴν γῆν καὶ ἐξιχνιάσαι αὐτήν, καὶ εἶπαν πρὸς αὐτούς Πορεύεσθε καὶ ἐξιχνιάσατε τὴν γῆν. καὶ ἦλθον ἕως ὄρους Ἐφράιμ ἕως οἴκου Μειχαία· καὶ ηὐλίσθησαν ἐκεῖ αὐτοὶ`
 
@@ -4545,7 +4545,7 @@
 
 - **Analytical (OAV):** While they [were] beside [the] house of Micah, they recognized the voice of the young-man, the Levite; so they turned-aside there and said to him, “Who brought you here, and what [are] you doing in this [place], and what [is] to you here?”
 - **Literary (OLV):** While they were near the house of Micah, they recognized the voice of the young Levite; so they turned aside there and said to him, “Who brought you here? What are you doing in this place, and what is your business here?”
-- **Dynamic (ODV):** While they were near Micah’s house, they recognized the voice of the young Levite. They went over to him and asked, “Who brought you here? What are you doing in this place, and what keeps you here?”
+- **Dynamic (ODV):** Near Micah’s house, they recognized the young Levite’s voice. They went over and asked, “Who brought you here? What are you doing in this place, and what keeps you here?”
 - *Exegetical Note:* Circumstantial nominal clause הֵמָּה עִם־בֵּית מִיכָה (‘While they were beside the house of Micah’; Swete LXX [B] links ἐν οἴκῳ Μειχαία to the closing verb of v. 2). Recognizing אֶת־קוֹל הַנַּעַר הַלֵּוִי (‘the voice of the young Levite,’ locked לֵוִי H3881) may indicate either personal familiarity from his earlier residence in nearby Bethlehem of Judah (just across the Judean ridge from Zorah and Eshtaol) or his distinctive southern Judahite accent among northern Ephraimites (compare the dialect test at 12:6). OSHB GLOSS TRAP OVERRIDE: Hiphil הִכִּירוּ (נָכַר I H5234) means ‘recognized / identified’ (Swete LXX [B] ἐπέγνωσαν), NOT automated OSHB ‘treat as foreign / disguise.’ Three rapid-fire questions expose the scouts’ surprise at finding a Judahite Levite officiating in Ephraim.
 - *Septuagint (Swete LXX):* `ἐν οἴκῳ Μειχαία. καὶ αὐτοὶ ἐπέγνωσαν τὴν φωνὴν τοῦ νεανίσκου τοῦ Λευείτου, καὶ ἐξέκλιναν ἐκεῖ καὶ εἶπαν αὐτῷ Τίς ἤνεγκέν σε ὧδε; καὶ τί σὺ ποιεῖς ἐν τῷ τόπῳ τούτῳ; καὶ τί σοι ὧδε;`
 
@@ -4554,7 +4554,7 @@
 
 - **Analytical (OAV):** And he said to them, “Thus and thus Micah has done for me, and he hired me, and I became to him a priest.”
 - **Literary (OLV):** He answered them, “Micah has done thus and so for me; he has hired me, and I have become his priest.”
-- **Dynamic (ODV):** He told them, “Micah made this arrangement with me—he hired me, and I have become his priest.”
+- **Dynamic (ODV):** He told them, “Micah made this arrangement with me. He hired me, and I’m his priest.”
 - *Exegetical Note:* The summary idiom כָּזֹה וְכָזֶה (feminine + masculine demonstratives, lit. ‘like this and like that’; Swete LXX [B] Οὕτως καὶ οὕτως; compare 2 Sam 11:25; 1 Kgs 14:5) condenses Micah’s contract from 17:10 so the narrator avoids repeating details already known to the reader. The Levite’s candid verb וַיִּשְׂכְּרֵנִי (שָׂכַר H7936, ‘and he hired me’; Swete LXX [B] ἐμισθώσατό με) lays bare his mercenary availability—an invitation the Danites will exploit in v. 19. Contains locked עָשָׂה (H6213) and כֹּהֵן (H3548).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτούς Οὕτως καὶ οὕτως ἐποίησέν μοι Μειχαίας καὶ ἐμισθώσατό με, καὶ ἐγενόμην αὐτῷ εἰς ἱερέα.`
 
@@ -4563,7 +4563,7 @@
 
 - **Analytical (OAV):** And they said to him, “Inquire, please, of God, so-that we may know whether our way [journey] on which we [are] going will succeed [prosper].”
 - **Literary (OLV):** Then they said to him, “Please inquire of God, that we may know whether the journey we are taking will succeed.”
-- **Dynamic (ODV):** Then they asked him, “Please consult God for us so we may know whether this journey we are on will succeed.”
+- **Dynamic (ODV):** They asked him, “Please consult God for us so we’ll know whether our journey will succeed.”
 - *Exegetical Note:* Technical oracular formula שְׁאַל־נָא בֵאלֹהִים (‘Please inquire of God,’ locked אֱלֹהִים H430, 1st of 4× in ch. 18; Swete LXX [B] Ἐρώτησον δὴ ἐν τῷ θεῷ; compare 1:1; 20:18, 23, 27), presumably expecting consultation via Micah’s ephod and household idols (17:5). Paired with 1cp cohortative וְנֵדְעָה (‘so that we may know’) and interrogative Hiphil הֲתַצְלִיחַ (צָלַח H6743, ‘will succeed/prosper’).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτῷ Ἐρώτησον δὴ ἐν τῷ θεῷ, καὶ γνωσόμεθα εἰ εὐοδωθήσεται ἡ ὁδὸς ἡμῶν, ἐν ᾗ ἡμεῖς πορευόμεθα ἐν αὐτῇ.`
 
@@ -4572,7 +4572,7 @@
 
 - **Analytical (OAV):** And the priest said to them, “Go in peace; directly-before YHWH [is] your way [journey] on which you are going.”
 - **Literary (OLV):** And the priest said to them, “Go in peace. The journey you are taking is directly before Yahweh.”
-- **Dynamic (ODV):** The priest told them, “Go in peace! Yahweh is watching closely over the journey you are taking.”
+- **Dynamic (ODV):** The priest told them, “Go in peace! Yahweh is watching over the journey you are taking.”
 - *Exegetical Note:* SOLE OCCURRENCE OF H3068 (יְהוָה) IN CHAPTER 18! Notably, the text never reports that the priest actually consulted Yahweh or received a divine answer; instead he offers a reassuring, yet deliciously ambiguous, oracle: לְכוּ לְשָׁלוֹם (‘Go in peace,’ locked שָׁלוֹם H7965) followed by נֹכַח יְהוָה דַּרְכְּכֶם (lit. ‘directly opposite / in front of YHWH is your way,’ נֹכַח H5227; Swete LXX [B] ἐνώπιον Κυρίου). While the scouts hear an endorsement of divine favor, the Hebrew spatial preposition נֹכַח equally conveys ominous scrutiny—their impending theft and unprovoked massacre lie directly under Yahweh’s all-seeing gaze (compare Prov 5:21).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς ὁ ἱερεύς Πορεύεσθε ἐν εἰρήνῃ· ἐνώπιον Κυρίου ἡ ὁδὸς ὑμῶν ἐν ᾗ πορεύεσθε ἐν αὐτῇ.`
 
@@ -4581,7 +4581,7 @@
 
 - **Analytical (OAV):** So the five men went and came to-Laish, and they saw the people who [were] in its midst dwelling in security, after [the] custom of [the] Sidonians, quiet and trusting [unsuspecting]; and there [was] no one humiliating [them in] any matter in the land, [no] possessor of restraint [ruler]; and they [were] far from [the] Sidonians, and they had no dealings [word] with anyone [humankind].
 - **Literary (OLV):** So the five men departed and came to Laish, and they saw the people who were in it living in security, after the custom of the Sidonians, quiet and unsuspecting; and there was no one in the land possessing authority to humiliate them in anything. Moreover, they were far from the Sidonians and had no ties to anyone.
-- **Dynamic (ODV):** So the five men moved on and arrived at Laish. There they saw the people living securely after the manner of the Sidonians, peaceful and unsuspecting, with no domineering ruler in the land to oppress or trouble them in any way. They lived far from Sidon and had no alliances or dealings with anyone else.
+- **Dynamic (ODV):** The five men moved on to Laish. There they saw people living securely like Sidonians, peaceful and unsuspecting, with no domineering ruler to oppress them. They lived far from Sidon and had no alliances with anyone.
 - *Exegetical Note:* WLC paragraph start arriving at Laish (לָיְשָׁה, H3919 + directional -â; called Leshem in Josh 19:47; modern Tel Dan at the northern Jordan headwaters). Grammatical shift: feminine participle יוֹשֶׁבֶת (‘dwelling,’ agreeing with the feminine city Laish) immediately pairs with masculine participles שֹׁקֵט וּבֹטֵחַ (‘quiet and trusting/unsuspecting,’ agreeing with הָעָם ‘the people’). Uses locked מִשְׁפָּט (H4941, ‘custom/manner’), דָּבָר (H1697, 2×), אֶרֶץ (H776), and אָדָם (H120). FAMOUS PHILOLOGICAL CRUX: וְאֵין־מַכְלִים דָּבָר בָּאָרֶץ יוֹרֵשׁ עֶצֶר (lit. ‘and there was no one humiliating [them in] any matter in the land, [no] possessor of restraint’). Hapax noun עֶצֶר (H6114, from עָצַר ‘restrain/govern’; compare 1 Sam 9:17) denotes coercive authority or a domineering overlord; Swete LXX (B) renders doublets διατρέπων ἢ καταισχύνων λόγον ἐν τῇ γῇ, κληρονόμος ἐκπιέζων θησαυροῦ (‘turning away or shaming a word in the land, an heir squeezing out treasure,’ reading עֶצֶר as אוֹצָר ‘treasure’). At verse end, MT and Swete LXX (B) (πρὸς ἄνθρωπον) agree on עִם־אָדָם (‘with anyone / humankind’), whereas Codex Alexandrinus (LXX-A) reads μετὰ Συρίας (‘with Aram/Syria’—classic dalet/resh confusion between אָדָם and אֲרָם).
 - *Septuagint (Swete LXX):* `Καὶ ἐπορεύθησαν οἱ πέντε ἄνδρες καὶ ἦλθον εἰς Λάισα· καὶ εἶδαν τὸν λαὸν τὸν ἐν μέσῳ αὐτῆς καθήμενον ἐπ᾽ ἐλπίδι, ὡς κρίσις Σιδωνίων ἡσυχάζουσα· καὶ οὐκ ἔστιν διατρέπων ἢ καταισχύνων λόγον ἐν τῇ γῇ, κληρονόμος ἐκπιέζων θησαυροῦ· καὶ μακράν εἰσιν Σιδωνίων, καὶ λόγον οὐκ ἔχουσιν πρὸς ἄνθρωπον.`
 
@@ -4590,7 +4590,7 @@
 
 - **Analytical (OAV):** And they came to their brothers [at] Zorah and Eshtaol, and their brothers said to them, “What [report bring] you?”
 - **Literary (OLV):** When they returned to their brothers at Zorah and Eshtaol, their brothers asked them, “What do you report?”
-- **Dynamic (ODV):** When the scouts returned to their kinsmen at Zorah and Eshtaol, their brothers asked them, “What news do you bring?”
+- **Dynamic (ODV):** When the scouts returned to their kinsmen at Zorah and Eshtaol, their brothers asked, “What news do you bring?”
 - *Exegetical Note:* Crisp idiomatic Hebrew ellipsis מָה אַתֶּם (lit. ‘What [are] you?’ = ‘What do you report? / What news have you?’). Swete LXX (B) reverses the speaker’s direction by adding οἱ πέντε ἄνδρες (‘the five men’) and rendering Τί ὑμεῖς κάθησθε; (‘Why are you sitting [idle]?’)—turning the question into a rebuke from the scouts to the stay-at-home brothers (anticipating v. 9). Primary tiers follow MT’s tighter dialogue cleanly.
 - *Septuagint (Swete LXX):* `καὶ ἦλθον οἱ πέντε ἄνδρες πρὸς τοὺς ἀδελφοὺς αὐτῶν εἰς Σαραὰ καὶ Ἐσθαόλ, καὶ εἶπον τοῖς ἀδελφοῖς αὐτῶν Τί ὑμεῖς κάθησθε;`
 
@@ -4599,7 +4599,7 @@
 
 - **Analytical (OAV):** And they said, “Arise [sg.] and let us go-up against them, for we have seen the land, and behold, [it is] very good! And you [are] keeping-silent [inactive]! Do not be sluggish to go, to enter, to possess the land.
 - **Literary (OLV):** And they replied, “Arise, let us march up against them! For we have seen the land, and behold, it is very good. And will you sit idle? Do not be slow to set out, to enter, and to take possession of the land.
-- **Dynamic (ODV):** They answered, “Get up, let us march against them! We have seen the land, and it is extraordinarily good. Why are you sitting here doing nothing? Do not hesitate to go in and take possession of the land!
+- **Dynamic (ODV):** They answered, “Get up! Let’s march against them! We’ve seen the land, and it’s very good. Why sit idle? Don’t hesitate to go in and take possession of the land!
 - *Exegetical Note:* The scouts deploy classic conquest rhetoric echoing Moses and Joshua (Deut 1:8; Josh 18:3)—chaining three consecutive infinitives לָלֶכֶת לָבֹא לָרֶשֶׁת (‘to go, to enter, to possess’) alongside locked טוֹב (H2896, טוֹבָה מְאֹד ‘very good’) and אֶרֶץ (H776, 2×)—ironically applying holy-war language to an unprovoked assault outside Dan’s allotted territory. Singular imperative with paragogic -â קוּמָה (H6965, overriding OSHB ‘Leb Qamay’ gloss; Swete LXX [B] pluralizes to Ἀνάστητε) functions as an urgent rally cry (‘Come on! Arise!’) before 1cp cohortative וְנַעֲלֶה (‘let us go up’). Niphal jussive אַל־תֵּעָצְלוּ (עָצַל H6101, ‘do not be sluggish/slow’) is the verb’s sole occurrence in the Hebrew Bible.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν Ἀνάστητε καὶ ἀναβῶμεν ἐπ᾽ αὐτούς, ὅτι εἴδομεν τὴν γῆν, καὶ ἰδοὺ ἀγαθὴ σφόδρα· καὶ ὑμεῖς ἡσυχάζετε; μὴ ὀκνήσητε τοῦ πορευθῆναι καὶ εἰσελθεῖν τοῦ κληρονομῆσαι τὴν γῆν.`
 
@@ -4608,7 +4608,7 @@
 
 - **Analytical (OAV):** When you come, you will come to a trusting [unsuspecting] people, and the land [is] wide of [both] hands [spacious]; for God has given it into your hand—a place where there [is] no lack of anything [every word/thing] that [is] on the earth.”
 - **Literary (OLV):** When you go, you will come upon an unsuspecting people, and the land is broad and open, for God has given it into your hand—a place lacking nothing of all that is on earth.”
-- **Dynamic (ODV):** When you arrive, you will come upon an unsuspecting people in a broad, spacious territory, for God has handed it over to you—a place that lacks nothing on earth.”
+- **Dynamic (ODV):** You’ll come upon an unsuspecting people in a broad, spacious land. God has handed it over to you, a place lacking nothing on earth.”
 - *Exegetical Note:* Vivid Hebrew spatial idiom רַחֲבַת יָדַיִם (lit. ‘broad of two hands,’ H7342 + H3027; compare Gen 34:21; Ps 104:25; Swete LXX [B] πλατεῖα) describes a wide-open, fertile expanse. The scouts invoke God (locked אֱלֹהִים H430, 2nd of 4× in ch. 18) with classic conquest assurance (כִּי־נְתָנָהּ אֱלֹהִים בְּיֶדְכֶם, ‘for God has given it into your hand’) and echo Moses’ Edenic description of Canaan in Deut 8:9 (אֵין־שָׁם מַחְסוֹר כָּל־דָּבָר אֲשֶׁר בָּאָרֶץ, ‘no lack of anything that is on the earth,’ locked דָּבָר H1697 + אֶרֶץ H776 [2×]).
 - *Septuagint (Swete LXX):* `καὶ ἡνίκα ἄν ἔλθητε, εἰσελεύσεσθε πρὸς λαὸν ἐπ᾽ ἐλπίδι, καὶ ἡ γῆ πλατεῖα, ὅτι ἔδωκεν αὐτὴν ὁ θεὸς ἐν χειρὶ ὑμῶν, τόπος ὅπου οὐκ ἔστιν ἐκεῖ ὑστέρημα παντὸς ῥήματος τῶν ἐν τῇ γῇ.`
 
@@ -4619,7 +4619,7 @@
 
 - **Analytical (OAV):** So there set-out from there, from [the] clan of the Danite, from Zorah and from Eshtaol, six hundred men, girded [armed] [with] weapons [articles] of war.
 - **Literary (OLV):** So six hundred men from the clan of the Danites, armed with weapons of war, set out from Zorah and Eshtaol.
-- **Dynamic (ODV):** So six hundred warriors from the clan of Dan, fully armed for battle, marched out from Zorah and Eshtaol.
+- **Dynamic (ODV):** So six hundred armed warriors from the clan of Dan marched out from Zorah and Eshtaol.
 - *Exegetical Note:* Departure of the Danite war-band: collective singular אִישׁ חָגוּר כְּלֵי מִלְחָמָה (‘six hundred men, girded/armed with instruments of war’; Swete LXX [B] plural ἑξακόσιοι ἄνδρες ἐζωσμένοι σκεύη παρατάξεως). Notice the tiny size of this migrating fighting contingent compared with the Danite census totals in Num 1:39; 26:43, underscoring that either a single clan-contingent or a diminished remnant undertook the northward migration (note מִמִּשְׁפַּחַת הַדָּנִי ‘from the clan of the Danites’). Overrides automated OSHB gloss ‘Zareah’ on צָרְעָה (H6881).
 - *Septuagint (Swete LXX):* `Καὶ ἀπῆραν ἐκεῖθεν ἀπὸ δήμων τοῦ Δάν, ἀπὸ Σαραὰ καὶ ἀπὸ Ἐσθαόλ, ἑξακόσιοι ἄνδρες ἐζωσμένοι σκεύη παρατάξεως.`
 
@@ -4628,7 +4628,7 @@
 
 - **Analytical (OAV):** And they went-up and encamped at Kiriath-jearim in Judah; therefore they called that place Mahaneh-dan [Camp of Dan] until this day—behold, [it is] behind [west of] Kiriath-jearim.
 - **Literary (OLV):** They went up and encamped at Kiriath-jearim in Judah; therefore that place is called Mahaneh-dan to this day—behold, it lies west of Kiriath-jearim.
-- **Dynamic (ODV):** They marched up and camped at Kiriath-jearim in Judah. That is why the site—located just west of Kiriath-jearim—is still called the Camp of Dan to this day.
+- **Dynamic (ODV):** They camped at Kiriath-jearim in Judah. That is why that site west of Kiriath-jearim is still called the Camp of Dan today.
 - *Exegetical Note:* Etiological wordplay linking וַיַּחֲנוּ (‘and they encamped,’ חָנָה H2583) with the toponym מַחֲנֵה־דָן (‘Mahaneh-dan / Camp of Dan,’ H4265; Swete LXX [B] Παρεμβολὴ Δάν)—echoing 13:25, where Samson was stirred by Yahweh’s Spirit in Mahaneh-dan between Zorah and Eshtaol (just west of Kiriath-jearim!). In Hebrew geographical orientation (facing sunrise in the east), אַחֲרֵי (‘behind,’ H310; Swete LXX [B] ὀπίσω) signifies ‘west of.’ Overrides automated OSHB ‘forasmuch as’ glosses on עַל־כֵּן (H5921 + H3651, ‘therefore’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν καὶ παρενέβαλον ἐν Καριαθιαρεὶμ ἐν Ἰούδα. διὰ τοῦτο ἐκλήθη ἐν ἐκείνῳ τῷ τόπῳ Παρεμβολὴ Δάν, ἕως τῆς ἡμέρας ταύτης· ἰδοὺ ὀπίσω Καριαθιαρείμ.`
 
@@ -4637,7 +4637,7 @@
 
 - **Analytical (OAV):** And they passed-on from there [to the] hill-country of Ephraim, and they came as-far-as [the] house of Micah.
 - **Literary (OLV):** From there they passed into the hill country of Ephraim and arrived at the house of Micah.
-- **Dynamic (ODV):** From there they moved on into the hill country of Ephraim until they arrived at Micah’s house.
+- **Dynamic (ODV):** From there they moved into the hill country of Ephraim until they arrived at Micah’s house.
 - *Exegetical Note:* Moving northward along the central hill-country watershed road from Kiriath-jearim into Ephraim, the Danite column arrives directly at Micah’s compound (בֵּית מִיכָה, overriding automated OSHB gloss ‘between’ on בַּיִת H1004). Swete LXX (B) agrees closely.
 - *Septuagint (Swete LXX):* `καὶ παρῆλθον ἐκεῖθεν ὄρος Ἐφράιμ καὶ ἦλθον ἕως οἴκου Μειχαία.`
 
@@ -4646,7 +4646,7 @@
 
 - **Analytical (OAV):** Then the five men who had gone to spy-out the land [of] Laish answered [spoke-up] and said to their brothers, “Do you know that there is in these houses an ephod, and household-idols [teraphim], and a carved-image, and a cast-metal-image? Now therefore, know what you will do.”
 - **Literary (OLV):** Then the five men who had gone to spy out the territory of Laish spoke up and said to their brothers, “Do you know that inside these houses there are an ephod, household idols, a carved image, and a cast metal image? Now therefore, decide what you will do.”
-- **Dynamic (ODV):** Then the five men who had scouted the region of Laish spoke up to their kinsmen, “Do you realize that in one of these houses there is an ephod, household idols, a carved idol, and a cast metal image? Now decide what you want to do!”
+- **Dynamic (ODV):** The five scouts who explored Laish spoke up to their kinsmen: “Do you know one of these houses holds an ephod, household idols, a carved idol, and a cast metal image? Decide what you want to do!”
 - *Exegetical Note:* The five scouts instigate sacrilegious plunder with a knowing nudge: וְעַתָּה דְּעוּ מַה־תַּעֲשׂוּ (‘Now therefore, know/consider what you should do!’). Plural בַּבָּתִּים הָאֵלֶּה (‘in these houses,’ Swete LXX [B] singularizes to ἐν τῷ οἴκῳ τούτῳ) portrays Micah’s estate as an extended family compound or small hamlet (compare v. 22). Enumerates all four locked cultic items from 17:3–5: אֵפוֹד (H646, ‘ephod’), תְּרָפִים (H8655, ‘household idols’), פֶּסֶל (H6459, ‘carved image’), and מַסֵּכָה (H4541, ‘cast metal image,’ overriding OSHB ‘woven stuff’). ADDITIONAL OSHB GLOSS TRAP OVERRIDES: וַיַּעֲנוּ (עָנָה I H6030a) means ‘answered / spoke up’ (Swete LXX [B] ἀπεκρίθησαν), NOT automated OSHB ‘dwell’; לְרַגֵּל (H7270) means ‘to spy out,’ NOT ‘slander.’ Notice appositional אֶת־הָאָרֶץ לַיִשׁ (‘the land, Laish’).
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθησαν οἱ πέντε ἄνδρες οἱ πεπορευμένοι κατασκέψασθαι τὴν γῆν Λάισα καὶ εἶπαν πρὸς τοὺς ἀδελφούς αὐτῶν Ἔγνωτε ὅτι ἔστιν ἐν τῷ οἴκῳ τούτῳ ἐφὼδ καὶ θεραφεὶν καὶ γλυπτὸν καὶ χωνευτόν· καὶ νῦν γνῶτε ὅ τι ποιήσετε.`
 
@@ -4655,7 +4655,7 @@
 
 - **Analytical (OAV):** So they turned-aside thither and came to [the] house of the young-man, the Levite—[the] house of Micah—and asked to him for peace [greeted him].
 - **Literary (OLV):** So they turned aside there and came to the house of the young Levite, the house of Micah, and greeted him.
-- **Dynamic (ODV):** So they turned off the road, went to the young Levite’s quarters at Micah’s house, and greeted him politely.
+- **Dynamic (ODV):** They turned off the road, went to the young Levite’s quarters at Micah’s house, and greeted him politely.
 - *Exegetical Note:* Classic Hebrew greeting idiom וַיִּשְׁאֲלוּ־לוֹ לְשָׁלוֹם (lit. ‘and they asked to him for peace/well-being,’ locked שָׁלוֹם H7965; Swete LXX [B] ἠρώτησαν αὐτὸν εἰς εἰρήνην; compare Gen 43:27; Exod 18:7; 1 Sam 10:4)—a smooth cover while six hundred armed Danites block the gate (v. 16). Apposition בֵּית־הַנַּעַר הַלֵּוִי בֵּית מִיכָה clarifies that the Levite’s residence was part of Micah’s household compound (locked לֵוִי H3881).
 - *Septuagint (Swete LXX):* `καὶ ἐξέκλιναν ἐκεῖ καὶ εἰσῆλθον εἰς τὸν οἶκον τοῦ νεανίσκου τοῦ Λευείτου, οἶκον Μειχαία, καὶ ἠρώτησαν αὐτὸν εἰς εἰρήνην.`
 
@@ -4664,7 +4664,7 @@
 
 - **Analytical (OAV):** Now six hundred men, girded [armed] [with] their weapons of war, [were] stationed [at the] entrance of the gate—those who [were] from [the] sons of Dan.
 - **Literary (OLV):** Meanwhile, the six hundred men of the sons of Dan, armed with their weapons of war, stood stationed at the entrance of the gate.
-- **Dynamic (ODV):** Meanwhile, the six hundred armed warriors of Dan positioned themselves right outside the entrance to the gate.
+- **Dynamic (ODV):** Meanwhile, the six hundred armed Danite warriors stood right outside the entrance to the gate.
 - *Exegetical Note:* Circumstantial clause staging the intimidating show of military force: Niphal participle נִצָּבִים (‘stationed / standing guard,’ נָצַב H5324) at פֶּתַח הַשָּׁעַר (‘the entrance of the gate’ to Micah’s compound). Notice MT places the relative clause אֲשֶׁר מִבְּנֵי־דָן (‘who were of the sons of Dan’) at the end of the verse, echoed closely in Swete LXX (B) (οἱ ἐκ τῶν υἱῶν Δάν).
 - *Septuagint (Swete LXX):* `καὶ οἱ ἑξακόσιοι ἄνδρες οἱ ἀνεζωσμένοι τὰ σκεύη τῆς παρατάξεως αὐτῶν ἑστῶτες παρὰ θύρας τῆς πύλης, οἱ ἐκ τῶν υἱῶν Δάν.`
 
@@ -4673,7 +4673,7 @@
 
 - **Analytical (OAV):** And the five men who had gone to spy-out the land went-up; they entered there, they took the carved-image, and the ephod, and the household-idols [teraphim], and the cast-metal-image, while the priest [was] stationed [at the] entrance of the gate along-with the six hundred men, the [ones] girded [armed] [with] the weapons of war.
 - **Literary (OLV):** And the five men who had gone to spy out the land went up, entered the house, and took the carved image, the ephod, the household idols, and the cast metal image, while the priest stood at the entrance of the gate with the six hundred men armed with weapons of war.
-- **Dynamic (ODV):** Then the five men who had scouted the land slipped inside and seized the carved idol, the ephod, the household idols, and the cast metal image, while the priest stood at the entrance to the gate with the six hundred armed warriors.
+- **Dynamic (ODV):** The five men who had scouted the land slipped inside and seized the carved idol, the ephod, the household idols, and the cast metal image. The priest stood at the gate with the six hundred armed warriors.
 - *Exegetical Note:* MAJOR SWETE LXX (B) VERSE-BOUNDARY SPLIT (18:17–18): Swete LXX (Codex Vaticanus [B]) stops v. 17 mid-sentence right after κατασκέψασθαι τὴν γῆν, (‘to spy out the land,’) and shifts the entire remainder of MT v. 17 (the entry, seizure of the four cult objects, and the standing priest) into Swete v. 18, smoothing out MT’s deliberate resumptive repetition between vv. 17 and 18. Primary tiers follow MT’s exact verse boundary. MT creates breathless narrative speed via two asyndetic Qatal verbs בָּאוּ שָׁמָּה לָקְחוּ (‘they entered there, they took...’) while the priest (locked כֹּהֵן H3548) stands outside flanked by six hundred armed men. Note OSHB tags הַפֶּסֶל as H6456 (פְּסִיל) here versus H6459 (פֶּסֶל) in vv. 14, 18, 20, 30, 31—identical Hebrew surface form rendered consistently alongside locked אֵפוֹד (H646), תְּרָפִים (H8655), and מַסֵּכָה (H4541, overriding OSHB ‘woven stuff’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν οἱ πέντε ἄνδρες οἱ πορευθέντες κατασκέψασθαι τὴν γῆν,`
 
@@ -4682,7 +4682,7 @@
 
 - **Analytical (OAV):** And when these entered [the] house of Micah and took the carved-image [and] the ephod, and the household-idols [teraphim], and the cast-metal-image, the priest said to them, “What [are] you doing?”
 - **Literary (OLV):** When these men went into Micah’s house and took the carved image, the ephod, the household idols, and the cast metal image, the priest said to them, “What are you doing?”
-- **Dynamic (ODV):** When the men went into Micah’s shrine and carried off the carved idol, the ephod, the household idols, and the cast metal image, the priest challenged them, “What are you doing?”
+- **Dynamic (ODV):** When the men entered Micah’s shrine and took the carved idol, the ephod, the household idols, and the cast metal image, the priest challenged them, “What are you doing?”
 - *Exegetical Note:* MAJOR SWETE LXX (B) VERSE-BOUNDARY SPLIT (continued from v. 17): Swete LXX (B) folds the end of MT v. 17 into v. 18 (καὶ εἰσῆλθον ἐκεῖ εἰς οἶκον Μειχαία, καὶ ὁ ἱερεὺς ἑστώς· καὶ ἔλαβον τὸ γλυπτὸν καὶ τὸ ἐφὼδ καὶ τὸ θεραφεὶν καὶ τὸ χωνευτόν...), collapsing MT’s resumptive repetition (וְאֵלֶּה בָּאוּ..., ‘And when these entered...’). NOTABLE MT SYNTAX CRUX: MT writes אֶת־פֶּסֶל הָאֵפוֹד (anarthrous פֶּסֶל directly before articular הָאֵפוֹד, lacking וְאֶת־ between them), which superficially reads like a construct chain (‘the carved image of the ephod’); however, the immediately preceding verse (v. 17 אֶת־הַפֶּסֶל וְאֶת־הָאֵפוֹד), v. 14, v. 20, and Swete LXX (B) (τὸ γλυπτὸν καὶ τὸ ἐφώδ) confirm they are two separate cult objects, indicating either asyndetic listing or early scribal haplography of הַ...וְאֶת. OAV marks the supplied conjunction [and] transparently while OLV/ODV render the fourfold list cleanly. Overrides automated OSHB ‘woven stuff’ on מַסֵּכָה (H4541).
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθον ἐκεῖ εἰς οἶκον Μειχαία, καὶ ὁ ἱερεὺς ἑστώς· καὶ ἔλαβον τὸ γλυπτὸν καὶ τὸ ἐφὼδ καὶ τὸ θεραφεὶν καὶ τὸ χωνευτόν. καὶ εἶπεν πρὸς αὐτοὺς ὁ ἱερεύς Τί ὑμεῖς ποιεῖτε;`
 
@@ -4691,7 +4691,7 @@
 
 - **Analytical (OAV):** And they said to him, “Keep-silent! Put your hand upon your mouth and go with us, and be to us a father and a priest. [Is] it good [better] for you to be a priest to [the] house of one man, or for you to be a priest to a tribe and to a clan in Israel?”
 - **Literary (OLV):** They answered him, “Be silent! Lay your hand on your mouth, go with us, and serve us as father and priest. Which is better for you—to serve as priest for a single man’s house, or for a tribe and a clan in Israel?”
-- **Dynamic (ODV):** They told him, “Be quiet! Put your hand over your mouth and come with us to serve as our spiritual father and priest. Which is better for you—to be priest for a single man’s household, or to be priest for an entire tribe and clan in Israel?”
+- **Dynamic (ODV):** “Be quiet!” they told him. “Put your hand over your mouth and come be our spiritual father and priest. Which is better: priest to one man’s house, or to a tribe and clan in Israel?”
 - *Exegetical Note:* Blending intimidation with shameless ambition, the Danites silence the priest—Hiphil imperative הַחֲרֵשׁ (חָרַשׁ II H2790b, ‘keep silent / hush,’ distinct from חָרַשׁ I ‘plow’) + gesture שִׂים־יָדְךָ עַל־פִּיךָ (‘put your hand over your mouth’; compare Job 21:5; 29:9; 40:4; Prov 30:32)—and repeat Micah’s exact recruitment title וֶהְיֵה־לָנוּ לְאָב וּלְכֹהֵן (‘and be to us a father and a priest,’ compare 17:10), dangling promotion from a private domestic shrine to an entire tribe and clan (locked שֵׁבֶט H7626 + מִשְׁפָּחָה H4940; Swete LXX [B] φυλῆς καὶ οἴκου εἰς δῆμον Ἰσραήλ). Uses locked טוֹב (H2896, comparative force in הֲטוֹב ... אוֹ ‘is it better ... or’) and כֹּהֵן (H3548, 3×), overriding automated OSHB gloss ‘desire’ on conjunction אוֹ (H176, ‘or’).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτῷ Κώφευσον, ἐπίθες τὴν χεῖρά σου ἐπὶ τὸ στόμα σου, καὶ δεῦρο μεθ᾽ ἡμῶν καὶ γένου ἡμῖν εἰς πατέρα καὶ εἰς ἱερέα· μὴ ἀγαθὸν εἶναί σε ἱερέα οἴκου ἀνδρὸς ἑνός, ἢ γενέσθαι σε ἱερέα φυλῆς καὶ οἴκου εἰς δῆμον Ἰσραήλ;`
 
@@ -4700,7 +4700,7 @@
 
 - **Analytical (OAV):** And [the] heart of the priest was-glad [became-good]; and he took the ephod, and the household-idols [teraphim], and the carved-image, and went into [the] midst of the people.
 - **Literary (OLV):** The priest’s heart was glad, so he took the ephod, the household idols, and the carved image, and went into the midst of the people.
-- **Dynamic (ODV):** The priest was delighted with the offer. He took the ephod, the household idols, and the carved idol, and fell in line right in the middle of the Danites.
+- **Dynamic (ODV):** Delighted, the priest took the ephod, the household idols, and the carved idol, and stepped into the middle of the Danites.
 - *Exegetical Note:* Biting verbal irony echoes Micah’s boast at 17:13: whereas Micah declared ‘Now I know that Yahweh will do good [יֵיטִיב, יָטַב H3190] to me,’ here the exact same root describes the mercenary priest’s delight at betraying him (וַיִּיטַב לֵב הַכֹּהֵן, lit. ‘the heart of the priest became good’; Swete LXX [B] ἠγαθύνθη ἡ καρδία τοῦ ἱερέως). TEXTUAL NOTE: MT lists only three objects here—locked אֵפוֹד (H646), תְּרָפִים (H8655), and פֶּסֶל (H6459)—omitting מַסֵּכָה (‘cast metal image’), whereas Swete LXX (B) harmonizes with vv. 14, 17–18 by adding καὶ τὸ χωνευτόν (‘and the cast metal image’); primary tiers strictly follow MT. Stepping ‘into the midst of the people’ (בְּקֶרֶב הָעָם) places the priest safely inside the armed column.
 - *Septuagint (Swete LXX):* `καὶ ἠγαθύνθη ἡ καρδία τοῦ ἱερέως, καὶ ἔλαβεν τὸ ἐφὼδ καὶ τὸ θεραφεὶν καὶ τὸ γλυπτὸν καὶ τὸ χωνευτόν, καὶ ἦλθεν ἐν μέσῳ τοῦ λαοῦ.`
 
@@ -4709,7 +4709,7 @@
 
 - **Analytical (OAV):** Then they turned and departed, and they set the little-ones [children], and the livestock, and the heavy-baggage [valuables] before them.
 - **Literary (OLV):** Then they turned and set out, placing the little ones, the livestock, and the heavy goods in front of them.
-- **Dynamic (ODV):** Then they turned and resumed their march, placing their children, livestock, and valuable possessions at the front of the column.
+- **Dynamic (ODV):** Then they turned and resumed their march, placing their children, livestock, and valuables at the front.
 - *Exegetical Note:* Shrewd tactical formation: expecting pursuit from Micah behind them, the Danite warriors place their non-combatant families (הַטַּף, H2945, ‘little ones / dependents’), herds (הַמִּקְנֶה, H4735), and baggage (הַכְּבוּדָּה, H3520) at the head of the march (לִפְנֵיהֶם, ‘before them’) while the armed men form a rear guard. OSHB GLOSS TRAP OVERRIDE: automated OSHB glosses mislabel כְּבוּדָּה (H3520, feminine substantive from כָּבֵד ‘heavy/valuable’) as adjective ‘glorious,’ whereas here it specifically denotes ‘heavy baggage / valuable household goods’ (Swete LXX [B] τὸ βάρος, ‘the heavy load/baggage’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψαν καὶ ἀπῆλθαν, καὶ ἔθηκαν τὰ τέκνα καὶ τὴν κτῆσιν καὶ τὸ βάρος ἔμπροσθεν αὐτῶν.`
 
@@ -4718,7 +4718,7 @@
 
 - **Analytical (OAV):** When they had gone-far from [the] house of Micah, the men who [were] in the houses that [were] beside [the] house of Micah were called-out [mustered], and they overtook [the] sons of Dan.
 - **Literary (OLV):** When they had gone some distance from Micah’s house, the men who lived in the houses near Micah’s house were rallied together and overtook the sons of Dan.
-- **Dynamic (ODV):** They had already put some distance between themselves and Micah’s house when Micah’s neighbors from the surrounding houses rallied together and caught up with the Danites.
+- **Dynamic (ODV):** Once they were well past Micah’s house, his neighbors rallied together and caught up with the Danites.
 - *Exegetical Note:* Circumstantial Hiphil הִרְחִיקוּ (‘they had gone far/put distance,’ רָחַק H7368) sets the chase: Niphal נִזְעֲקוּ (זָעַק H2199, ‘were called out / mustered’ for emergency defense; compare 6:34–35) + Hiphil וַיַּדְבִּיקוּ (locked דָּבַק H1692, ‘cling/cleave,’ in Hiphil ‘overtook / caught up with’; compare Gen 31:23). Swete LXX (B) explicitly inserts Micah at the head of the pursuers before ‘the men in the houses with Micah’s house,’ smoothing MT’s abrupt introduction of Micah in v. 23.
 - *Septuagint (Swete LXX):* `αὐτοὶ ἐμάκρυναν ἀπὸ οἴκου Μειχαία, καὶ ἰδοὺ Μειξαίας καὶ οἱ ἄνδρες οἱ ἐν ταῖς οἰκίαις ταῖς μετὰ οἴκου Μειχαία ἐβόησαν καὶ κατελάβοντο τοὺς υἱοὺς Δάν.`
 
@@ -4727,7 +4727,7 @@
 
 - **Analytical (OAV):** And they called-out to [the] sons of Dan; and they turned their faces around and said to Micah, “What [is] to you, that you have mustered [a company]?”
 - **Literary (OLV):** As they shouted after the sons of Dan, the Danites turned around and said to Micah, “What is the matter with you, that you have gathered such a company?”
-- **Dynamic (ODV):** When the pursuers shouted after them, the Danites turned around and asked Micah, “What is wrong with you, coming after us with a crowd like this?”
+- **Dynamic (ODV):** When the pursuers shouted after them, the Danites turned and asked Micah, “What’s wrong with you, coming with a crowd like this?”
 - *Exegetical Note:* Mocking feigned innocence: turning their faces back toward their pursuers (Hiphil וַיַּסֵּבּוּ פְּנֵיהֶם), the Danites address Micah directly with standard 2ms מַה־לְּךָ כִּי נִזְעָקְתָּ (‘What is to you, that you have mustered/called out an alarm?’—Niphal 2ms of זָעַק H2199, echoing v. 22). Swete LXX (B) omits the opening clause וַיִּקְרְאוּ אֶל־בְּנֵי־דָן (‘and they called out to the sons of Dan’) and renders נִזְעָקְתָּ as ἐβόησας (‘you shouted/cried out’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψαν τὸ πρόσωπον αὐτῶν υἱοὶ Δὰν καὶ εἶπαν τῷ Μειχαίᾳ Τί ἐστίν σοι ὅτι ἐβόησας;`
 
@@ -4736,7 +4736,7 @@
 
 - **Analytical (OAV):** And he said, “My gods [or: my god] that I made you have taken, and the priest, and you have gone-away! And what [is] left to me anymore? And how [is] this that you say to me, ‘What [is] to you [ms.]?’”
 - **Literary (OLV):** He replied, “You have taken away my gods that I made, along with the priest, and have gone off! What do I have left? How then can you ask me, ‘What is the matter with you?’”
-- **Dynamic (ODV):** Micah answered, “You stole the gods I made and carried off my priest, and you are just walking away! What do I have left? How dare you ask me, ‘What is wrong with you?’”
+- **Dynamic (ODV):** Micah answered, “You stole the gods I made and carried off my priest, and you’re just walking away! What do I have left? How dare you ask, ‘What’s wrong with you?’”
 - *Exegetical Note:* CONFIRMED OSHB Sp2fs MIS-TAG LOCK: Token #18 לָּךְ in the closing quoted question מַה־לָּךְ is strictly pausal 2ms (lāk at sof-pasuq, echoing the Danites’ own 2ms question מַה־לְּךָ to Micah in v. 23)—mistakenly tagged HR/Sp2fs by OSHB! Translated strictly masculine singular. DEVASTATING SATIRE ON IDOLATRY: Micah’s fronted cry אֶת־אֱלֹהַי אֲשֶׁר־עָשִׂיתִי לְקַחְתֶּם (‘My gods that I made you have taken!’—locked אֱלֹהִים H430, 3rd of 4× in ch. 18, + locked עָשָׂה H6213) exposes the tragicomic absurdity of handmade deities powerless to rescue themselves from thieves (anticipating Isa 44:9–20; 46:1–7). Notably, Swete LXX (B) blunts the theological offense of calling idols θεοί by translating אֱלֹהַי as τὸ γλυπτόν μου (‘my carved image’) and ends Τί κράζεις; (‘Why are you crying out?’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μειχαίας Ὅτι τὸ γλυπτόν μου ὃ ἐποίησα ἐλάβετε καὶ τὸν ἱερέα, καὶ ἐπορεύθητε· καὶ τί ἐμοὶ ἔτι; καὶ τί τοῦτο λέγετε πρὸς μέ Τί κράζεις;`
 
@@ -4745,7 +4745,7 @@
 
 - **Analytical (OAV):** And [the] sons of Dan said to him, “Do not let your voice be heard with us, lest men bitter of soul [fierce-tempered] fall-upon you [pl.], and you gather-away [forfeit] your life [soul] and [the] life [soul] of your house!”
 - **Literary (OLV):** And the sons of Dan said to him, “Let your voice not be heard among us, lest fierce-tempered men fall upon you, and you forfeit your own life and the lives of your household!”
-- **Dynamic (ODV):** The Danites warned him, “Do not let us hear another word out of you, or some hot-tempered men here may attack you, and both you and your entire household will lose your lives!”
+- **Dynamic (ODV):** The Danites warned him, “Don’t let us hear another word, or hot-tempered men here may attack you. You and your household will lose your lives!”
 - *Exegetical Note:* Chilling intimidation backed by raw numerical force: Hiphil jussive אַל־תַּשְׁמַע (locked שָׁמַע H8085, ‘do not make [your voice] heard’) warns against אֲנָשִׁים מָרֵי נֶפֶשׁ (‘men bitter of soul’—i.e., fierce, hot-tempered fighters; compare 2 Sam 17:8 of a bear robbed of cubs) falling upon (פָּגַע בְּ, H6293, ‘attack/strike down’; compare 8:21; 15:12) Micah’s band (2mp בָכֶם). The vivid closing weqatal וְאָסַפְתָּה נַפְשְׁךָ (אָסַף H622, lit. ‘and you gather away / bring to an end your life’; uses locked נֶפֶשׁ H5315 3× in this verse!) darkly shifts responsibility onto Micah himself (‘you will get yourself and your household killed’). Swete LXX (B) alters the final verb to 3mp προσθήσουσιν (‘they will add,’ reading root יָסַף for אָסַף).
 - *Septuagint (Swete LXX):* `καὶ εἶπον πρὸς αὐτὸν οἱ υἱοὶ Δάν Μὴ ἀκουσθήτω δὴ φωνή σου μεθ᾽ ἡμῶν, μή ποτε συναντήσωσιν ἐν ἡμῖν ἄνδρες πικροὶ ψυχῇ, καὶ προσθήσουσιν ψυχὴν καὶ τὴν ψυχὴν τοῦ οἴκου σου.`
 
@@ -4754,7 +4754,7 @@
 
 - **Analytical (OAV):** So [the] sons of Dan went on their way; and Micah saw that they [were] stronger than he, so he turned and returned to his house.
 - **Literary (OLV):** So the sons of Dan continued on their way; and Micah, seeing that they were stronger than he, turned around and returned to his house.
-- **Dynamic (ODV):** Then the Danites went on their way. Realizing that they were far too strong for him, Micah turned around and went back home.
+- **Dynamic (ODV):** Then the Danites went on their way. Realizing they were too strong for him, Micah turned back home.
 - *Exegetical Note:* OSHB MORPH TRAP CATCH: Token #10 מִמֶּנּוּ (mimmennû) is homographic in Hebrew between 3ms (‘than he/him’) and 1cp (‘than us’), and OSHB mistakenly tags it HR/Sp1cp! Context and Swete LXX (B) (ὑπὲρ αὐτόν, ‘stronger than he’) confirm it is strictly 3ms (‘stronger than he’). With grim poetic justice, the thief who stole from his mother (17:2) and built a private shrine to guarantee Yahweh’s blessing (17:13) is overpowered by stronger thieves and walks home empty-handed—might makes right in a kingless Israel.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθησαν οἱ υἱοὶ Δὰν εἰς ὁδὸν αὐτῶν· καὶ εἶδεν Μειχαίας ὅτι δυνατώτεροί εἰσιν ὑπὲρ αὐτόν, καὶ ἐπέστρεψεν εἰς τὸν οἶκον αὐτοῦ.`
 
@@ -4765,7 +4765,7 @@
 
 - **Analytical (OAV):** And they themselves took what Micah had made and the priest who had belonged to him, and they came upon Laish, upon a quiet and trusting [unsuspecting] people, and struck them with [the] edge [mouth] of [the] sword, and the city they burned with fire.
 - **Literary (OLV):** Taking what Micah had made and the priest who had belonged to him, they marched against Laish—a people quiet and unsuspecting—struck them down by the edge of the sword, and burned the city with fire.
-- **Dynamic (ODV):** Carrying off what Micah had made along with his priest, the Danites marched against Laish, a peaceful and unsuspecting people. They put the inhabitants to the sword and burned the city to the ground.
+- **Dynamic (ODV):** Carrying off what Micah made and his priest, the Danites marched against Laish, a peaceful, unsuspecting people. They put the inhabitants to the sword and burned the city.
 - *Exegetical Note:* Scornful narrator restraint: rather than repeating Micah’s phrase ‘his gods’ (v. 24), the narrator dismisses the plundered cult objects simply as אֵת אֲשֶׁר־עָשָׂה מִיכָה (‘that which Micah had made,’ locked עָשָׂה H6213). Repeating the poignant phrase עַם שֹׁקֵט וּבֹטֵחַ (‘a quiet and unsuspecting people,’ compare v. 7) sharpens the moral horror of an unprovoked slaughter לְפִי־חָרֶב (‘with the mouth/edge of the sword,’ compare Josh 19:47) and conflagration (שָׂרְפוּ בָאֵשׁ). Swete LXX (B) aligns closely (rendering subject explicitly as οἱ υἱοὶ Δάν).
 - *Septuagint (Swete LXX):* `καὶ οἱ υἱοὶ Δὰν ἔλαβον ὃ ἐποίησεν Μειχαίας καὶ τὸν ἱερέα ὃς ἦν αὐτῷ, καὶ ἦλθον ἐπὶ Λάισα ἐπὶ λαὸν ἡσυχάζοντα καὶ πεποιθότα ἐπ᾽ ἐλπίδι· καὶ ἐπάταξαν αὐτοὺς ἐν στόματι ῥομφαίας, καὶ τὴν πόλιν ἐνέπρησαν ἐν πυρί.`
 
@@ -4774,7 +4774,7 @@
 
 - **Analytical (OAV):** And there [was] no deliverer, for it [was] far from Sidon, and they had no dealings [word] with anyone [humankind]; and it [lay] in the valley that [belongs] to Beth-rehob. Then they rebuilt [built] the city and dwelt in it.
 - **Literary (OLV):** There was no one to rescue them, for the city was far from Sidon and they had no ties to anyone. It lay in the valley belonging to Beth-rehob. Then they rebuilt the city and settled in it.
-- **Dynamic (ODV):** There was no one to come to their rescue, because the city lay far from Sidon in the valley near Beth-rehob, and its people had no alliances with anyone else. Then the Danites rebuilt the city and settled there.
+- **Dynamic (ODV):** No one came to rescue them, because the city lay far from Sidon in the valley near Beth-rehob, with no alliances. Then the Danites rebuilt the city and settled there.
 - *Exegetical Note:* Stark pathos: וְאֵין מַצִּיל (‘and there was no deliverer/rescuer,’ Hiphil participle of נָצַל H5337; Swete LXX [B] οὐκ ἦν ὁ ῥυόμενος). Locates Laish in the lush upper Huleh Valley belonging to Beth-rehob (בֵּית־רְחוֹב, H1050; compare Num 13:21; 2 Sam 10:6; Swete LXX [B] τοῦ οἴκου Ῥαάβ). As in v. 7, MT and Swete LXX (B) (μετὰ ἀνθρώπου) read עִם־אָדָם (‘with anyone / humankind,’ locked דָּבָר H1697 + אָדָם H120), whereas Codex Alexandrinus (LXX-A) reads Συρίας (reflecting dalet/resh confusion with אֲרָם, Aram). Uses locked בָּנָה (H1129, ‘rebuilt/built’).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἦν ὁ ῥυόμενος, ὅτι μακράν ἐστιν ἀπὸ Σιδωνίων, καὶ λόγος οὐκ ἔστιν αὐτοῖς μετὰ ἀνθρώπου, καὶ αὐτὴ ἐν τῇ κοιλάδι τοῦ οἴκου Ῥαάβ. καὶ ᾠκοδόμησαν τὴν πόλιν καὶ κατεσκήνωσαν ἐν αὐτῇ,`
 
@@ -4782,8 +4782,8 @@
 > **Hebrew (WLC):** וַיִּקְרְאוּ שֵׁם־הָעִיר דָּן בְּשֵׁם דָּן אֲבִיהֶם אֲשֶׁר יוּלַּד לְיִשְׂרָאֵל וְאוּלָם לַיִשׁ שֵׁם־הָעִיר לָרִאשֹׁנָה
 
 - **Analytical (OAV):** And they called [the] name of the city Dan, after [the] name of Dan their father, who was born to Israel; however, Laish [was the] name of the city at first [formerly].
-- **Literary (OLV):** They named the city Dan, after the name of their ancestor Dan, who was born to Israel; however, the name of the city had formerly been Laish.
-- **Dynamic (ODV):** They renamed the city Dan after their ancestor Dan, who had been born to Israel, though the city had originally been called Laish.
+- **Literary (OLV):** They named the city Dan, after the name of their father Dan, who was born to Israel; however, the name of the city had formerly been Laish.
+- **Dynamic (ODV):** They renamed the city Dan after their ancestor Dan, son of Israel, though it had originally been called Laish.
 - *Exegetical Note:* Establishes the northernmost landmark of Israel (‘from Dan to Beer-sheba,’ 20:1; compare Josh 19:47, which spells the earlier name Leshem). Passive verb יוּלַּד (יָלַד H3205, ‘was born’ to Israel/Jacob, Gen 30:5–6) is tagged Pual Yiqtol (HVPi3ms) in OSHB because of its initial yod, though classical Hebrew grammar recognizes יוּלַּד here as a Qal passive / Pual perfect with plene shureq (Swete LXX [B] aorist passive ἐτέχθη). CLASSIC LXX TRANSLATION CURIOSITY: Swete LXX (B) misreads Hebrew adversative וְאוּלָם (‘however,’ H199) fused with לַיִשׁ (‘Laish’) as a single phantom place-name Οὐλαμάις (‘Oulamais’—exact counterpart to Οὐλαμλούζ for אוּלָם לוּז in Gen 28:19!).
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσαν τὸ ὄνομα τῆς πόλεως Δάν, ἐν ὀνόματι Δὰν πατρὸς αὐτῶν ὃς ἐτέχθη τῷ Ἰσραήλ· καὶ Οὐλαμάις τὸ ὄνομα τῆς πόλεως τὸ πρότερον.`
 
@@ -4792,7 +4792,7 @@
 
 - **Analytical (OAV):** And [the] sons of Dan set-up for themselves the carved-image; and Jonathan son of Gershom, son of Manasseh—he and his sons were priests to [the] tribe of the Danite until [the] day of [the] captivity [exile] of the land.
 - **Literary (OLV):** So the sons of Dan set up the carved image for themselves; and Jonathan son of Gershom, son of Manasseh—he and his sons—served as priests for the Danite tribe until the day of the land’s exile.
-- **Dynamic (ODV):** The Danites set up the carved idol for themselves, and Jonathan—son of Gershom and grandson of Manasseh—along with his descendants served as priests for the tribe of Dan until the day the people of the land were carried into exile.
+- **Dynamic (ODV):** The Danites set up the carved idol. Jonathan son of Gershom, grandson of Manasseh, and his descendants served as priests to Dan until the people of the land went into exile.
 - *Exegetical Note:* SOLE SPECIAL WLC MARKING IN JUDGES — SUSPENDED NUN IN מְנַשֶּׁה! At the climax of chs. 17–18, the narrator finally unveils the anonymous Levite’s identity: Jonathan (יְהוֹנָתָן, H3129, overriding OSHB ‘hath given’) son of Gershom (גֵּרְשֹׁם, H1647), son of Manasseh (מְנַשֶּׁה, H4519). In the Westminster Leningrad Codex (WLC), this word explicitly raises the letter nun above the line as a suspended letter inside מְנַשֶּׁה—one of only four suspended letters (otiyot teluyot) in the entire Masoretic Bible (alongside Ps 80:14; Job 38:13, 15). Because Gershom was the firstborn son of Moses (Exod 2:22; 18:3), the original consonantal text unambiguously read מֹשֶׁה (‘Moses’), a reading directly preserved by the Latin Vulgate (Moysi) and Codex Alexandrinus (LXX-A Μωυσῆ), whereas Swete LXX (Codex Vaticanus [B]) agrees with MT’s altered reading Μανασσή (‘Manasseh’). As b. Bava Batra 109b explains, ancient scribes inserted a raised nun above משה to soften Moses into Manasseh (recalling the idolatrous king Manasseh) in order to shield Moses’ honor from the scandal of his own grandson officiating over Dan’s idolatrous shrine—yet suspended the nun above the line so attentive readers could still recover ‘Moses.’ Primary tiers strictly follow MT ‘Manasseh.’ The closing notice עַד־יוֹם גְּלוֹת הָאָרֶץ (‘until the day of the exile/captivity of the land,’ Swete LXX [B] ἕως ἡμέρας ἀποικίας τῆς γῆς) points most naturally to the Assyrian deportation of northern Galilee and Dan under Tiglath-pileser III in 732 BCE (2 Kgs 15:29) or the fall of the northern kingdom in 722 BCE (2 Kgs 17:6). Overrides automated OSHB ‘Leb Qamay’ on Hiphil וַיָּקִימוּ (H6965, ‘set up’); uses locked פֶּסֶל (H6459), כֹּהֵן (H3548), שֵׁבֶט (H7626), and אֶרֶץ (H776).
 - *Septuagint (Swete LXX):* `καὶ ἔστησαν ἑαυτοῖς οἱ υἱοὶ Δὰν τὸ γλυπτόν· καὶ Ἰωναθὰμ υἱὸς Γηρσὸμ υἱὸς Μανασσή, αὐτὸς καὶ οἱ υἱοὶ αὐτοῦ ἦσαν ἱερεῖς τῇ φυλῇ Δὰν ἕως ἡμέρας ἀποικίας τῆς γῆς.`
 
@@ -4801,7 +4801,7 @@
 
 - **Analytical (OAV):** So they set [maintained] for themselves [the] carved-image of Micah which he had made, all [the] days of [the] being of [the] house of God in Shiloh.
 - **Literary (OLV):** So they maintained for themselves the carved image that Micah had made, throughout all the days that the house of God stood in Shiloh.
-- **Dynamic (ODV):** Thus they continued to worship the carved idol that Micah had made during the entire time that the house of God stood at Shiloh.
+- **Dynamic (ODV):** They continued to worship Micah’s carved idol the entire time the house of God stood at Shiloh.
 - *Exegetical Note:* MAJOR SWETE LXX (B) VERSE-BOUNDARY SHIFT (18:31–19:1): Swete LXX (Codex Vaticanus [B]) appends the opening refrain of MT 19:1a (καὶ ἐγένετο ἐν ταῖς ἡμέραις ἐκείναις καὶ οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ, ‘And it came to pass in those days that there was no king in Israel’) directly onto the end of 18:31, leaving Swete 19:1 to begin immediately with the Ephraimite Levite. Primary tiers strictly follow MT’s verse boundary without adding 19:1a. The closing contrast delivers a solemn theological indictment: Dan maintained Micah’s homemade carved image (פֶּסֶל מִיכָה אֲשֶׁר עָשָׂה, locked H6459 + H6213) throughout the entire period when the legitimate articular בֵּית־הָאֱלֹהִים (‘the house of God,’ locked H430, 4th of 4× in ch. 18—pointedly contrasting with Micah’s anarthrous בֵּית אֱלֹהִים in 17:5!) stood at Shiloh (Josh 18:1; 1 Sam 1–4; Ps 78:60).
 - *Septuagint (Swete LXX):* `καὶ ἔθηκαν αὐτοῖς τὸ γλυπτὸν ὃ ἐποίησεν Μειχαίας πάσας τὰς ἡμέρας ἃς ἦν ὁ οἶκος τοῦ θεοῦ ἐν Σηλώμ. καὶ ἐγένετο ἐν ταῖς ἡμέραις ἐκείναις καὶ οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ.`
 
@@ -4814,7 +4814,7 @@
 
 - **Analytical (OAV):** And it came-to-pass in those days, when there [was] no king in Israel, that there was a Levite man sojourning in [the] remote-flanks of [the] hill-country of Ephraim; and he took for himself a concubine woman from Bethlehem [of] Judah.
 - **Literary (OLV):** In those days, when there was no king in Israel, there was a certain Levite sojourning in the remote hill country of Ephraim, who took for himself a concubine from Bethlehem in Judah.
-- **Dynamic (ODV):** In those days, when Israel had no king, a Levite living in the remote hill country of Ephraim took a concubine from Bethlehem in Judah.
+- **Dynamic (ODV):** In those days there was no king in Israel. A Levite living in the remote hill country of Ephraim took a concubine from Bethlehem in Judah.
 - *Exegetical Note:* Sole WLC paragraph start of ch. 19, launching the closing three-chapter tragedy with the third occurrence of the Judges epilogue refrain (וּמֶלֶךְ אֵין בְּיִשְׂרָאֵל, matching 17:6; 18:1; 21:25; locked מֶלֶךְ H4428). CHAPTER 19 AUDIT & VERIFIED QUMRAN BOUNDS: 30 prose verses (0 poetic verses), 529 WLC tokens, strictly 1× H3068 (יְהוָה at v. 18; 0× H3069, 0× H136, 0× H430), 2 Ketiv/Qere verses (vv. 3, 25), 1 pausal 2ms Sp2fs OSHB mis-tag (v. 20), 1 WLC paragraph start (v. 1), and 30/30 Swete LXX (Codex Vaticanus [B]) coverage. Confirmed Qumran Judges attestation in ch. 19 is strictly limited to 4QJudgᵇ (4Q50, DJD XIV) on vv. 5–7 ONLY (zero extant Qumran fragments for vv. 1–4 or 8–30). SWETE LXX (B) VERSE-BOUNDARY SHIFT: Swete attaches MT 19:1a (‘In those days there was no king in Israel’) to the end of 18:31, so Swete 19:1 opens directly with Καὶ ἐγένετο ἀνὴρ Λευείτης (‘And there was a Levite man’). Uses locked לֵוִי (H3881) and overrides automated OSHB homograph gloss ‘dread; be afraid’ on גָּר (גּוּר I H1481, ‘sojourning as a resident alien’; Swete LXX [B] παροικῶν; linking geographically to the Bethlehem Levite of 17:7–9). בְּיַרְכְּתֵי הַר־אֶפְרַיִם (H3411, literally ‘in the remote flanks/recesses of Mount Ephraim’; Swete LXX [B] ἐν μηροῖς ὄρους Ἐφράιμ) pairs with אִשָּׁה פִילֶגֶשׁ (H802 + H6370, ‘concubine / secondary wife’).
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο ἀνὴρ Λευείτης παροικῶν ἐν μηροῖς ὄρους Ἐφράιμ, καὶ ἔλαβεν αὐτῷ γυναῖκα παλλακὴν ἀπὸ Βηθλέεμ Ἰούδα.`
 
@@ -4823,7 +4823,7 @@
 
 - **Analytical (OAV):** And his concubine was-unfaithful [played the harlot] against him, and she went-away from him to [the] house of her father, to Bethlehem [of] Judah; and she was there [a period of] days—four months.
 - **Literary (OLV):** But his concubine was unfaithful to him, and she left him and went to her father’s house in Bethlehem in Judah, and she stayed there for a period of four months.
-- **Dynamic (ODV):** However, his concubine was unfaithful to him. She left him and returned to her father’s house in Bethlehem in Judah, where she stayed for four months.
+- **Dynamic (ODV):** However, his concubine was unfaithful to him. She left him for her father’s house in Bethlehem in Judah and stayed there four months.
 - *Exegetical Note:* MAJOR TEXT-CRITICAL CRUX: MT reads וַתִּזְנֶה עָלָיו פִּילַגְשׁוֹ (Qal wayyiqtol of זָנָה H2181, ‘was unfaithful / played the harlot against him,’ overriding automated glosses ‘forasmuch as’ on עָלָיו H5921 and ‘between’ on בֵּית H1004). Ancient Greek witnesses diverge sharply: Swete LXX (Codex Vaticanus [B]) reads καὶ ἐπορεύθη ἀπ᾽ αὐτοῦ ἡ παλλακὴ αὐτοῦ (‘and his concubine went away from him’), whereas Codex Alexandrinus (LXX-A) famously reads ὠργίσθη αὐτῷ (‘grew angry with him,’ often compared by philologists to Akkadian zenû ‘be angry’ or Hebrew זָנַח ‘spurn/reject’). Primary tiers translate MT faithfully while documenting both Greek traditions. The closing temporal apposition יָמִים אַרְבָּעָה חֳדָשִׁים (lit. ‘days, four months’; Swete LXX [B] ἡμέρας δ᾽ μηνῶν) denotes ‘a space of four months’—forming a haunting numerical inclusio with the four months Benjamin’s survivors spend at the Rock of Rimmon in 20:47.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη ἀπ᾽ αὐτοῦ ἡ παλλακὴ αὐτοῦ, καὶ ἀπῆλθεν παρ᾽ αὐτοῦ εἰς οἶκον πατρὸς αὐτῆς, εἰς Βηθλέεμ Ἰούδα· καὶ ἦν ἐκεῖ ἡμέρας δ᾽ μηνῶν.`
 
@@ -4833,7 +4833,7 @@
 - *Ketiv/Qere:* Ketiv `להשיבו` / Qere `לַהֲשִׁיבָהּ`
 - **Analytical (OAV):** And her husband arose and went after her to speak upon [to] her heart, to bring her back; and his young-man [attendant] [was] with him, and a pair of donkeys. And she brought him [into the] house of her father; and [the] father of the young-woman saw him and rejoiced to meet him.
 - **Literary (OLV):** Then her husband arose and went after her to speak tenderly to her heart and bring her back, taking with him his attendant and a pair of donkeys. And she brought him into her father’s house; and when the young woman’s father saw him, he rejoiced to meet him.
-- **Dynamic (ODV):** Then her husband set out after her to speak gently with her and win her back, bringing his servant and two donkeys with him. She welcomed him into her father’s house, and when her father saw him, he was delighted to meet him.
+- **Dynamic (ODV):** Then her husband went after her to speak gently and win her back, taking his servant and two donkeys. She welcomed him inside, and her father greeted him joyfully.
 - *Exegetical Note:* KETIV/QERE #16 (Judg 19:3): Consonantal Ketiv reads להשיבו (lăhăšîbô, 3ms suffix, literally ‘to bring him/it back’—either a scribal slip or referring to his own heart/mind), whereas Masoretic Qere reads לַהֲשִׁיבָהּ (lăhăšîbāh, 3fs suffix, ‘to bring her back,’ supported by Swete LXX [B] τοῦ ἐπιστρέψαι αὐτὴν αὐτῷ). Primary tiers strictly follow Qere. The tender Hebrew idiom לְדַבֵּר עַל־לִבָּהּ (‘to speak upon/to her heart,’ compare Gen 34:3; 50:21; Ruth 2:13; Hos 2:14[16]) conveys persuasive, conciliatory speech. Note that here the narrator calls the Levite אִישָׁהּ (‘her husband,’ H376)—a warm relational term that will chill starkly into אֲדוֹנֶיהָ (‘her master/lord’) in vv. 26–27! Overrides automated OSHB glosses ‘Leb Qamay’ (Athbash trap on וַיָּקָם H6965), ‘forasmuch as’ (עַל H5921), and ‘between’ (בֵּית H1004).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη ὁ ἀνὴρ αὐτῆς καὶ ἐπορεύθη ὀπίσω αὐτῆς τοῦ λαλῆσαι ἐπὶ καρδίαν αὐτῆς, τοῦ ἐπιστρέψαι αὐτὴν αὐτῷ· καὶ νεανίας αὐτοῦ μετ᾽ αὐτοῦ καὶ ζεῦγος ὄνων. καὶ ἥδε εἰσήνεγκεν αὐτὸν εἰς οἶκον πατρὸς αὐτῆς· καὶ εἶδεν αὐτὸν ὁ πατὴρ τῆς νεάνιδος, καὶ ηὐφράνθη εἰς συνάντησιν αὐτοῦ.`
 
@@ -4842,7 +4842,7 @@
 
 - **Analytical (OAV):** And his father-in-law, [the] father of the young-woman, prevailed-upon [detained] him, and he stayed with him three days; and they ate and they drank, and they lodged [spent-the-night] there.
 - **Literary (OLV):** His father-in-law, the young woman’s father, urged him to stay, so he remained with him three days; they ate and drank, and they lodged there.
-- **Dynamic (ODV):** Her father, his father-in-law, warmly pressed him to stay, so he remained there for three days, eating, drinking, and spending the nights there.
+- **Dynamic (ODV):** His father-in-law warmly pressed him to stay, so he stayed three days, eating, drinking, and spending the nights there.
 - *Exegetical Note:* וַיֶּחֱזַק־בּוֹ (‘prevailed upon / held fast to him,’ חָזַק H2388 + בְּ) portrays extravagant ancient Near Eastern hospitality from חֹתְנוֹ (‘his father-in-law,’ Qal participle of חָתַן H2859, overriding automated gloss ‘make oneself a daughter’s husband’). CRITICAL OSHB HOMOGRAPH OVERRIDE (recurring throughout ch. 19 at vv. 4, 6, 7, 9 [2×], 10, 11, 13, 15 [2×], 20): automated OSHB glosses mislabel לוּן (H3885) as ‘murmur; cause to murmur’ (homograph לוּן II), whereas every occurrence here is unequivocally לוּן I (‘lodge / spend the night’; Swete LXX [B] αὐλίζομαι).
 - *Septuagint (Swete LXX):* `καὶ κατέσχεν αὐτὸν ὁ γαμβρὸς αὐτοῦ ὁ πατὴρ τῆς νεάνιδος, καὶ ἐκάθισεν μετ᾽ αὐτοῦ ἐπὶ τρεῖς ἡμέρας, καὶ ἔφαγον καὶ ἔπιον, καὶ ηὐλίσθησαν ἐκεῖ.`
 
@@ -4851,7 +4851,7 @@
 
 - **Analytical (OAV):** And it came-to-pass on the fourth day that they rose-early in the morning, and he arose to go; and [the] father of the young-woman said to his son-in-law, “Sustain your heart [with] a morsel of bread, and afterward you [pl.] may go.”
 - **Literary (OLV):** On the fourth day they rose early in the morning, and he got up to depart; but the young woman’s father said to his son-in-law, “Refresh your heart with a morsel of bread, and afterward you may go.”
-- **Dynamic (ODV):** On the fourth morning they got up early, and the Levite prepared to leave. But the young woman’s father said to his son-in-law, “Strengthen yourself with a bite of bread first, and then you can be on your way.”
+- **Dynamic (ODV):** On the fourth morning they got up early, and the Levite prepared to leave. His father-in-law said, “Strengthen yourself with a bite of bread first, then you can go.”
 - *Exegetical Note:* QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QJudgᵇ (4Q50, DJD XIV) preserves fragmentary attestation across Judg 19:5–7, aligning closely with the MT hospitality sequence. סְעָד לִבְּךָ פַּת־לֶחֶם (‘sustain/refresh your heart with a morsel of bread,’ סָעַד H5582 + פַּת H6595; Swete LXX [B] Στήρισόν σου τὴν καρδίαν ψωμῷ ἄρτου) directly echoes Abraham’s courteous hospitality in Gen 18:5. Notice the subtle number shift from plural וַיַּשְׁכִּימוּ (‘they rose early’) to singular וַיָּקָם (‘he got up’) and back to plural תֵּלֵכוּ (‘you [pl.] may go’). Overrides automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (H6965).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο τῇ ἡμέρᾳ τῇ τετάρτῃ καὶ ὤρθρισαν τὸ πρωὶ καὶ ἀνέστη τοῦ πορευθῆναι· καὶ εἶπεν ὁ πατὴρ τῆς νεάνιδος πρὸς τὸν νυμφίον αὐτοῦ Στήρισόν σου τὴν καρδίαν ψωμῷ ἄρτου, καὶ μετὰ τοῦτο πορεύσεσθε.`
 
@@ -4860,7 +4860,7 @@
 
 - **Analytical (OAV):** So they sat-down, and the two of them ate together and drank; and [the] father of the young-woman said to the man, “Be-willing, please, and lodge [spend-the-night], and let your heart be-glad [merry].”
 - **Literary (OLV):** So the two of them sat down and ate and drank together. Then the young woman’s father said to the man, “Please agree to stay the night, and let your heart be merry.”
-- **Dynamic (ODV):** So the two men sat down and ate and drank together. Then the young woman’s father urged him, “Please agree to spend the night and enjoy yourself.”
+- **Dynamic (ODV):** The two men sat down and ate and drank together. Then his father-in-law urged him, “Please agree to stay the night and enjoy yourself.”
 - *Exegetical Note:* Within the extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 19:5–7). Narrative irony sharpens as the two men dine alone (שְׁנֵיהֶם יַחְדָּו, ‘the two of them together’; compare v. 8), while the concubine never speaks a word across the entire chapter. Hiphil imperative הוֹאֶל־נָא (יָאַל II H2974, ‘please consent / be willing’; Swete LXX [B] Ἄγε δὴ) pairs with וְלִין (לוּן I H3885, ‘spend the night,’ overriding OSHB ‘murmur’) and the jussive idiom וְיִטַב לִבֶּךָ (‘let your heart be glad/merry,’ recurring in v. 9 and echoed grimly in v. 22).
 - *Septuagint (Swete LXX):* `καὶ ἐκάθισεν καὶ ἔφαγον οἱ δύο ἐπὶ τὸ αὐτὸ καὶ ἔπιον· καὶ εἶπεν ὁ πατὴρ τῆς νεάνιδος πρὸς τὸν ἄνδρα Ἄγε δὴ αὐλίσθητι, καὶ ἀγαθυνθήσεται ἡ καρδία σου.`
 
@@ -4869,7 +4869,7 @@
 
 - **Analytical (OAV):** And the man arose to go, but his father-in-law pressed upon him, so he turned-back and lodged [spent-the-night] there.
 - **Literary (OLV):** When the man rose to depart, his father-in-law pressed him strongly, so he turned back and lodged there again.
-- **Dynamic (ODV):** The Levite got up to leave, but his father-in-law insisted so strongly that he turned back and spent another night there.
+- **Dynamic (ODV):** When the Levite got up to leave, his father-in-law insisted so strongly that he stayed another night.
 - *Exegetical Note:* Final verse of the first extant cluster of 4QJudgᵇ (4Q50, DJD XIV, 19:5–7). וַיִּפְצַר־בּוֹ (‘pressed/urged him strongly,’ פָּצַר H6484; Swete LXX [B] ἐβιάσατο αὐτόν) plants the first deliberate lexical echo of Lot pressing the angels inside his house in Gen 19:3—foreshadowing the Sodom-like night awaiting them in Gibeah! Note Swete LXX (B) renders MT וַיָּשָׁב (‘and he turned back,’ שׁוּב H7725) as καὶ ἐκάθισεν (‘and he sat down,’ reading וַיֵּשֶׁב from יָשַׁב). Overrides automated glosses on וַיָּקָם (H6965), חֹתְנוֹ (H2859), and וַיָּלֶן (לוּן I H3885).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη ὁ ἀνὴρ τοῦ πορεύεσθαι· καὶ ἐβιάσατο αὐτὸν ὁ γαμβρὸς αὐτοῦ, καὶ ἐκάθισεν καὶ ηὐλίσθη ἐκεῖ.`
 
@@ -4878,7 +4878,7 @@
 
 - **Analytical (OAV):** And he rose-early in the morning on the fifth day to go, and [the] father of the young-woman said, “Sustain, please, your heart, and linger [tarry] until [the] declining of the day.” So the two of them ate.
 - **Literary (OLV):** On the fifth day he rose early in the morning to depart, and the young woman’s father said, “Please refresh your heart, and linger until the day declines.” So the two of them ate together.
-- **Dynamic (ODV):** On the fifth morning he again rose early to leave, but the young woman’s father said, “Please have something to strengthen yourself, and wait until the afternoon.” So the two men sat down to eat.
+- **Dynamic (ODV):** On the fifth morning he got up early again, and his father-in-law said, “Please strengthen yourself and wait until afternoon.” So the two men sat down to eat.
 - *Exegetical Note:* Hithpalpel imperative וְהִתְמַהְמְהוּ (‘and linger/tarry,’ מָהַהּ H4102, 2mp) followed by עַד־נְטוֹת הַיּוֹם (‘until the stretching/declining of the day,’ Qal infinitive construct of נָטָה H5186, i.e., past midday when shadows lengthen) delays departure fatally into late afternoon! Intriguingly, Swete LXX (B) renders וְהִתְמַהְמְהוּ as καὶ στράτευσον (‘and camp/march’). Again וַיֹּאכְלוּ שְׁנֵיהֶם (‘the two of them ate’) underscores the drawn-out hospitality between the two men.
 - *Septuagint (Swete LXX):* `καὶ ὤρθρισεν τὸ πρωὶ τῇ ἡμέρᾳ τῇ πέμπτῃ τοῦ πορευθῆναι, καὶ εἶπεν ὁ πατὴρ τῆς νεάνιδος Στήρισον δὴ τὴν καρδίαν σου, καὶ στράτευσον ἕως κλῖναι τὴν ἡμέραν· καὶ ἔφαγον οἱ δύο.`
 
@@ -4887,7 +4887,7 @@
 
 - **Analytical (OAV):** And the man arose to go—he and his concubine and his young-man [attendant]—and his father-in-law, [the] father of the young-woman, said to him, “Behold, please, the day has sunk [waned] toward evening; lodge [spend-the-night], please! Behold, [it is the] declining [encamping] of the day; lodge here and let your heart be-glad [merry], and you [pl.] shall rise-early tomorrow for your [pl.] journey, and you [sg.] shall go to your tent [home].”
 - **Literary (OLV):** When the man rose to depart—he, his concubine, and his attendant—his father-in-law, the young woman’s father, said to him, “Behold, the day is already sinking toward evening; please stay the night. See, the day is nearly spent; lodge here and let your heart be glad, and tomorrow rise early for your journey and head for your home.”
-- **Dynamic (ODV):** When the Levite finally got up to leave with his concubine and his servant, his father-in-law said to him, “Look, the day is already fading toward evening. Please stay the night! See, the day is almost over; stay here and enjoy yourself, and tomorrow you can get an early start on your journey and head home.”
+- **Dynamic (ODV):** When the Levite got up to leave with his concubine and servant, his father-in-law pleaded, “Look, it’s already fading toward evening. Please stay tonight! Tomorrow get an early start and head home.”
 - *Exegetical Note:* The father’s affectionate delay peaks in two vivid temporal idioms: רָפָה הַיּוֹם לַעֲרֹב (‘the day has sunk/relaxed toward evening,’ רָפָה H7503 + עָרַב H6150) and the striking metaphor חֲנוֹת הַיּוֹם (‘the encamping/declining of the day,’ Qal infinitive construct of חָנָה H2583, picturing daylight pitching camp for the night!). SWETE LXX (B) CONDENSATION: Codex Vaticanus omits MT’s middle clause לִינוּ־נָא הִנֵּה חֲנוֹת הַיּוֹם, jumping directly from εἰς τὴν ἑσπέραν to αὐλίσθητι ὧδε (‘lodge here’). Closing phrase לְאֹהָלֶךָ (‘to your tent,’ H168) uses the traditional Israelite idiom for ‘home’ (compare 7:8; 20:8). Overrides automated glosses on וַיָּקָם (H6965), חֹתְנוֹ (H2859), and both imperatives of לוּן I (H3885).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη ὁ ἀνὴρ τοῦ πορευθῆναι, αὐτὸς καὶ ἡ παλλακὴ αὐτοῦ καὶ ὁ νεανίας αὐτοῦ, καὶ εἶπεν αὐτῷ ὁ γαμβρὸς αὐτοῦ ὁ πατὴρ τῆς νεάνιδος Ἰδοὺ δὴ ἠσθένησεν ἡ ἡμέρα εἰς τὴν ἑσπέραν· αὐλίσθητι ὧδε καὶ ἀγαθυνθήσεται ἡ καρδία σου, καὶ ὀρθριεῖτε αὔριον εἰς ὁδὸν ὑμῶν καὶ πορεύσῃ εἰς τὸ σκήνωμά σου.`
 
@@ -4896,7 +4896,7 @@
 
 - **Analytical (OAV):** But the man was not willing to lodge [spend-the-night]; so he arose and went, and came as-far-as opposite Jebus—that [is], Jerusalem; and with him [was] a pair of saddled donkeys, and his concubine [was] with him.
 - **Literary (OLV):** But the man would not spend the night; he rose and departed, and arrived opposite Jebus (that is, Jerusalem). With him were two saddled donkeys, and his concubine was also with him.
-- **Dynamic (ODV):** But the man refused to stay another night. He set out and traveled until he came opposite Jebus, which is Jerusalem, taking his two saddled donkeys and his concubine with him.
+- **Dynamic (ODV):** Refusing to stay another night, the man set out with his two saddled donkeys and his concubine, reaching opposite Jebus, which is Jerusalem.
 - *Exegetical Note:* Leaving Bethlehem in late afternoon brings the small party about five miles north along the central ridge road to עַד־נֹכַח יְבוּס הִיא יְרוּשָׁלִָם (‘opposite Jebus—that is, Jerusalem,’ H2982 + H3389, echoing 1:8, 21; note the Masoretic qere perpetuum vocalization of יְרוּשָׁלִָם for Yĕrûšālayim). Qal passive participle חֲבוּשִׁים (חָבַשׁ H2280, ‘saddled / strapped with packs’; Swete LXX [B] ἐπισεσαγμένων) specifies packed travel mounts. Overrides automated glosses on לָלוּן (לוּן I H3885) and וַיָּקָם (H6965).
 - *Septuagint (Swete LXX):* `καὶ οὐκ εὐδόκησεν ὁ ἀνὴρ αὐλισθῆναι, καὶ ἀνέστη καὶ ἀπῆλθεν, καὶ ἦλθεν ἕως ἀπέναντι Ἰεβούς, αὕτη ἐστὶν Ἰερουσαλήμ· καὶ μετ᾽ αὐτοῦ ζεῦγος ὄνων ἐπισεσαγμένων, καὶ ἡ παλλακὴ αὐτοῦ μετ᾽ αὐτοῦ.`
 
@@ -4905,7 +4905,7 @@
 
 - **Analytical (OAV):** They [were] beside Jebus, and the day had gone-far-down exceedingly; and the young-man [attendant] said to his lord [master], “Come, please, and let us turn-aside to this city of the Jebusite, and let us lodge [spend-the-night] in it.”
 - **Literary (OLV):** When they were near Jebus and the day was far spent, the attendant said to his master, “Come, please, let us turn aside into this city of the Jebusites and spend the night in it.”
-- **Dynamic (ODV):** By the time they were near Jebus, the day was almost gone, so the servant said to his master, “Please, let us stop at this Jebusite city and spend the night here.”
+- **Dynamic (ODV):** By the time they neared Jebus, the day was almost gone. The servant urged his master, “Please, let’s stop at this Jebusite city for the night.”
 - *Exegetical Note:* Verbless circumstantial opening הֵם עִם־יְבוּס (‘They [were] beside Jebus’; Swete LXX [B] supplies verb καὶ ἤλθοσαν ‘and they came’) pairs with the rare clause וְהַיּוֹם רַד מְאֹד (‘and the day had sunk very low / was far spent,’ Qal qatal רַד from רָדַד H7286 or apocopated יָרַד, overriding automated OSHB gloss ‘beat out; beat down’; Swete LXX [B] προβεβήκει σφόδρα ‘had far advanced’). The attendant respectfully addresses the Levite as אֲדֹנָיו (‘his master/lord,’ H113) and urges turning into Jebusite Jerusalem with cohortative וְנָסוּרָה (‘let us turn aside’) and וְנָלִין (לוּן I H3885, overriding OSHB ‘murmur’).
 - *Septuagint (Swete LXX):* `καὶ ἤλθοσαν ἕως Ἰεβούς· καὶ ἡ ἡμέρα προβεβήκει σφόδρα, καὶ εἶπεν ὁ νεανίας πρὸς τὸν κύριον αὐτοῦ Δεῦρο δὴ καὶ ἐκκλίνωμεν εἰς πόλιν τοῦ Ἰεβουσεὶν ταύτην, καὶ αὐλισθῶμεν ἐν αὐτῇ.`
 
@@ -4914,7 +4914,7 @@
 
 - **Analytical (OAV):** And his lord [master] said to him, “We will not turn-aside to a foreign city, which [is] not from [the] sons of Israel here; rather, we will pass-on as-far-as Gibeah.”
 - **Literary (OLV):** But his master said to him, “We will not turn aside into a city of foreigners who do not belong to the sons of Israel; we will push on to Gibeah.”
-- **Dynamic (ODV):** His master replied, “No, we will not stop in a foreign city where the people are not Israelites. We will push on to Gibeah.”
+- **Dynamic (ODV):** His master replied, “No, we won’t stop in a foreign city where the people aren’t Israelites. We’ll push on to Gibeah.”
 - *Exegetical Note:* Searing dramatic irony drives the entire epilogue: the Levite assumes that a non-Israelite Canaanite town (עִיר נָכְרִי, Jebusite Jerusalem) is unsafe while an Israelite town—Gibeah of Benjamin (גִּבְעָה H1390, overriding automated gloss ‘hill,’ later the royal hometown of King Saul!)—will offer covenantal brotherhood, yet Israelite Gibeah turns out to be a new Sodom! Grammatical note on הֵנָּה (H2008): either the local adverb ‘here’ (supported by Swete LXX [B] ὧδε, ‘in which there are none of the sons of Israel here’; reflected in OAV) or feminine/collective pronoun referring to the city’s inhabitants (reflected in OLV/ODV).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτὸν ὁ κύριος αὐτοῦ Οὐκ ἐκκλινοῦμεν εἰς πόλιν ἀλλοτρίαν ἐν ᾗ οὐκ ἔστιν ἀπὸ υἱῶν Ἰσραὴλ ὧδε, καὶ παρελευσόμεθα ἕως Γαβαά.`
 
@@ -4923,7 +4923,7 @@
 
 - **Analytical (OAV):** And he said to his young-man [attendant], “Come, and let us draw-near to one of the places, and we will lodge [spend-the-night] in Gibeah or in Ramah.”
 - **Literary (OLV):** And he said to his attendant, “Come, let us push on to one of those towns and spend the night either in Gibeah or in Ramah.”
-- **Dynamic (ODV):** He added to his servant, “Come on, let us try to reach one of those nearby towns and spend the night in Gibeah or Ramah.”
+- **Dynamic (ODV):** He added, “Come on, let’s try to reach Gibeah or Ramah and spend the night there.”
 - *Exegetical Note:* Both Benjaminite ridge towns lay just north of Jerusalem along the watershed route: Gibeah (modern Tell el-Ful, roughly three miles north of Jerusalem) and Ramah (modern er-Ram, two miles farther north). Overrides three automated OSHB gloss traps in a single short verse: ‘murmur’ on וְלַנּוּ (לוּן I H3885), ‘hill’ / ‘the Height’ on proper names בַגִּבְעָה (H1390) and בָרָמָה (H7414), and ‘desire’ on conjunction אוֹ (H176, ‘or’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τῷ νεανίᾳ αὐτοῦ Δεῦρο καὶ ἐγγίσωμεν ἑνὶ τῶν τόπων, καὶ αὐλισθησόμεθα ἐν Γαβαὰ ἢ ἐν Ῥαμά.`
 
@@ -4932,7 +4932,7 @@
 
 - **Analytical (OAV):** So they passed-on and went-forward, and the sun went-down [lit. went-in] upon them beside Gibeah, which [belongs] to Benjamin.
 - **Literary (OLV):** So they pressed on and continued their journey, and the sun went down on them near Gibeah, which belongs to Benjamin.
-- **Dynamic (ODV):** So they pressed on, and the sun set on them just as they came near Gibeah in the territory of Benjamin.
+- **Dynamic (ODV):** So they pressed on, and the sun set on them near Gibeah in the territory of Benjamin.
 - *Exegetical Note:* Idiomatic וַתָּבֹא לָהֶם הַשֶּׁמֶשׁ (literally ‘and the sun went in for them,’ בּוֹא H935, standard Hebrew idiom for sunset; Swete LXX [B] ἔδυ ὁ ἥλιος) drops darkness over the travelers right beside הַגִּבְעָה אֲשֶׁר לְבִנְיָמִן (‘Gibeah which belongs to Benjamin,’ H1390 + H1144), sealing their fate inside Benjaminite territory.
 - *Septuagint (Swete LXX):* `καὶ παρῆλθον καὶ ἐπορεύθησαν, καὶ ἔδυ ὁ ἥλιος αὐτοῖς ἐχόμενα τῆς Γαβαά, ἥ ἐστιν τῷ Βενιαμείν.`
 
@@ -4941,7 +4941,7 @@
 
 - **Analytical (OAV):** And they turned-aside there to go-in to lodge [spend-the-night] in Gibeah; and he went-in and sat-down in [the] open-square of the city, and there [was] no man taking them into the house to lodge [spend-the-night].
 - **Literary (OLV):** They turned aside there to enter and spend the night in Gibeah. He went in and sat down in the open square of the city, for no one took them into his house to spend the night.
-- **Dynamic (ODV):** They turned off the road to go into Gibeah for the night. The Levite went in and sat down in the town square, but no one invited them into a home for the night.
+- **Dynamic (ODV):** They turned off into Gibeah for the night. The Levite sat down in the town square, but no one invited them into a home.
 - *Exegetical Note:* Sitting in בִּרְחוֹב הָעִיר (‘the open square/plaza of the city,’ H7339; Swete LXX [B] ἐν τῇ πλατείᾳ τῆς πόλεως) echoes the exact nightfall peril of Sodom’s town square in Gen 19:2! In ancient Near Eastern ethics, leaving a fellow Israelite stranded after dark without anyone ‘gathering/welcoming them into a house’ (וְאֵין אִישׁ מְאַסֵּף־אוֹתָם הַבַּיְתָה, Piel participle of אָסַף H622) constituted a glaring moral failure. Note MT’s shift from plural וַיָּסֻרוּ (‘they turned aside’) to singular וַיָּבֹא וַיֵּשֶׁב (‘he entered and sat,’ focusing on the Levite), whereas Swete LXX (B) harmonizes to plural εἰσῆλθον καὶ ἐκάθισαν. Overrides automated glosses on both occurrences of לָלוּן (לוּן I H3885), בַּגִּבְעָה (H1390), and הַבַּיְתָה (H1004).
 - *Septuagint (Swete LXX):* `καὶ ἐξέκλιναν ἐκεῖ τοῦ εἰσελθεῖν αὐλισθῆναι ἐν Γαβαά· καὶ εἰσῆλθον καὶ ἐκάθισαν ἐν τῇ πλατείᾳ τῆς πόλεως, καὶ οὐκ ἦν ἀνὴρ συνάγων αὐτοὺς εἰς οἰκίαν αὐλισθῆναι.`
 
@@ -4952,7 +4952,7 @@
 
 - **Analytical (OAV):** And behold, an old man [was] coming from his work from the field in the evening; now the man [was] from [the] hill-country of Ephraim, and he [was] sojourning in Gibeah, whereas [the] men of the place [were] Benjaminites.
 - **Literary (OLV):** Then behold, an old man came in from his work in the field at evening. Now this man was from the hill country of Ephraim and was sojourning in Gibeah, whereas the men of the place were Benjaminites.
-- **Dynamic (ODV):** Just then an elderly man came in from working in the fields at evening. He too was from the hill country of Ephraim and was living as a temporary resident in Gibeah, while the native townspeople were Benjaminites.
+- **Dynamic (ODV):** Just then an elderly man came in from working the fields at evening. He too was a temporary resident from Ephraim, while the townspeople were Benjaminites.
 - *Exegetical Note:* Presentative וְהִנֵּה (‘And behold!’) introduces the sole hospitable figure in Gibeah—and sharpens the indictment of Benjamin with a direct structural echo of Lot in Sodom (Gen 19:9): the only person willing to shelter travelers is not a native citizen, but a fellow sojourner (גָר, גּוּר I H1481, overriding automated gloss ‘dread; be afraid’; Swete LXX [B] παρῴκει) from the Levite’s own highland region of Ephraim! The closing contrastive disjunctive clause וְאַנְשֵׁי הַמָּקוֹם בְּנֵי יְמִינִי (‘whereas the men of the place were Benjaminites,’ H1145) explicitly sets the local population apart.
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ ἀνὴρ πρεσβύτης ἤρχετο ἐξ ἔργων αὐτοῦ ἐξ ἀγροῦ ἐν ἑσπέρᾳ, καὶ ὁ ἀνὴρ ἦν ἐξ ὄρους Ἐφράιμ καὶ αὐτὸς παρῴκει ἐν Γαβαά, καὶ οἱ ἄνδρες τοῦ τόπου υἱοὶ Βενιαμείν.`
 
@@ -4961,7 +4961,7 @@
 
 - **Analytical (OAV):** And he lifted-up his eyes and saw the wayfaring [traveling] man in [the] open-square of the city; and the old man said, “Where are you going, and from where do you come?”
 - **Literary (OLV):** He lifted up his eyes and saw the traveler in the open square of the city; and the old man asked, “Where are you going, and where do you come from?”
-- **Dynamic (ODV):** He looked up and noticed the traveler sitting in the town square, so the old man asked him, “Where are you headed, and where have you come from?”
+- **Dynamic (ODV):** He looked up, saw the traveler in the town square, and asked, “Where are you headed, and where have you come from?”
 - *Exegetical Note:* Classic biblical recognition idiom וַיִּשָּׂא עֵינָיו וַיַּרְא (‘lifted up his eyes and saw,’ overriding automated gloss ‘spring’ on עֵינָיו H5869; compare Gen 18:2) introduces הָאִישׁ הָאֹרֵחַ (‘the wayfaring/traveling man,’ Qal active participle of אָרַח H732; Swete LXX [B] τὸν ὁδοιπόρον ἄνδρα). The old man’s twin questions אָנָה תֵלֵךְ וּמֵאַיִן תָּבוֹא (‘Where are you going, and from where do you come?’) open the traditional hospitality inquiry.
 - *Septuagint (Swete LXX):* `καὶ ἦρεν τοὺς ὀφθαλμοὺς αὐτοῦ καὶ εἶδεν τὸν ὁδοιπόρον ἄνδρα ἐν τῇ πλατείᾳ τῆς πόλεως· καὶ εἶπεν ὁ ἀνὴρ ὁ πρεσβύτης Ποῦ πορεύῃ, καὶ πόθεν ἔρχῃ;`
 
@@ -4970,7 +4970,7 @@
 
 - **Analytical (OAV):** And he said to him, “We [are] passing-through from Bethlehem [of] Judah to [the] remote-flanks of [the] hill-country of Ephraim; from there [am] I, and I went to Bethlehem [of] Judah, and [to the] house of YHWH I [am] going, and there [is] no man taking me into the house.
 - **Literary (OLV):** He answered him, “We are traveling from Bethlehem in Judah to the remote hill country of Ephraim. I am from there; I went to Bethlehem in Judah, and now I am going to the house of Yahweh, yet no one will take me into his house.
-- **Dynamic (ODV):** He answered, “We are traveling from Bethlehem in Judah to the remote hill country of Ephraim, where I live. I went down to Bethlehem in Judah, and now I am on my way to the house of Yahweh, yet no one here will take me in for the night.
+- **Dynamic (ODV):** “We’re traveling from Bethlehem in Judah to remote Ephraim, where I live,” he answered. “I’m on my way to the house of Yahweh, yet no one here will take me in.
 - *Exegetical Note:* Contains the SOLE occurrence of H3068 (יְהוָה) in the entire 30 verses of ch. 19 (OAV ‘YHWH,’ OLV/ODV ‘Yahweh’). TEXT-CRITICAL CRUX: MT reads וְאֶת־בֵּית יְהוָה אֲנִי הֹלֵךְ (‘and to the house of YHWH I am going,’ with adverbial/directional אֶת indicating destination—i.e., the central sanctuary at Shiloh in Ephraim, compare 18:31; 21:19). By contrast, Swete LXX (Codex Vaticanus [B]) reads καὶ εἰς τὸν οἶκόν μου ἐγὼ πορεύομαι (‘and to my own house I am going,’ reflecting a Hebrew Vorlage reading בֵּיתִי ‘my house’ rather than בֵּית יְהוָה—perhaps arising from an early graphic confusion of final yod and abbreviated Tetragrammaton, or harmonization with v. 29). Primary tiers translate MT faithfully and note Swete LXX (B) transparently. Overrides automated gloss ‘between’ on both occurrences of בַּיִת (H1004).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτόν Παραπορευόμεθα ἡμεῖς ἀπὸ Βηφλέεμ Ἰούδα ἕως μηρῶν ὄρους Ἐφράιμ· ἐκεῖθεν ἐγώ εἰμι, καὶ ἐπορεύθην ἕως Βηθλέεμ Ἰούδα, καὶ εἰς τὸν οἶκόν μου ἐγὼ πορεύομαι· καὶ οὐκ ἔστιν ἀνὴρ συνάγων με εἰς τὴν οἰκίαν.`
 
@@ -4979,7 +4979,7 @@
 
 - **Analytical (OAV):** And both straw and fodder there-is for our donkeys, and also bread and wine there-is for me and for your maidservant and for the young-man [attendant] with your servants; there-is no lack of any thing [matter].”
 - **Literary (OLV):** We have both straw and fodder for our donkeys, as well as bread and wine for me, for your maidservant, and for the young man who is with your servants; there is no lack of anything.”
-- **Dynamic (ODV):** We have plenty of straw and feed for our donkeys, and bread and wine for myself, your maidservant, and the young attendant with us. We do not lack a single thing.”
+- **Dynamic (ODV):** We have straw and feed for our donkeys, and bread and wine for myself, your maidservant, and our attendant. We don’t lack a thing.”
 - *Exegetical Note:* The Levite reassures the old man that they will not be a financial burden, listing animal provender (תֶּבֶן ‘chopped straw,’ H8401 + מִסְפּוֹא ‘fodder,’ H4554) and provisions (לֶחֶם וָיַיִן ‘bread and wine’). Using deferential Near Eastern courtly courtesy, he refers to his concubine as אֲמָתֶךָ (‘your maidservant,’ H519) and to his party as עֲבָדֶיךָ (locked עֶבֶד H5650, ‘your servants’). Closes with locked דָּבָר (H1697, אֵין מַחְסוֹר כָּל־דָּבָר ‘no lack of anything’; Swete LXX [B] οὐκ ἔστιν ὑστέρημα παντὸς πράγματος).
 - *Septuagint (Swete LXX):* `καί γε ἄχυρα καὶ χορτάσματά ἐστιν τοῖς ὄνοις ἡμῶν, καὶ ἄρτοι καὶ οἶνός ἐστιν ἐμοὶ καὶ τῇ παιδίσκῃ καὶ τῷ νεανίσκῳ μετὰ τῶν παιδίων σου· οὐκ ἔστιν ὑστέρημα παντὸς πράγματος.`
 
@@ -4988,7 +4988,7 @@
 
 - **Analytical (OAV):** And the old man said, “Peace [be] to you [ms.]! Only, all your [ms.] need [be] upon me; only, in the open-square do not lodge [spend-the-night].”
 - **Literary (OLV):** The old man said, “Peace be to you! Only let all your needs rest upon me; do not spend the night in the open square.”
-- **Dynamic (ODV):** The old man replied, “Peace to you! Let me take care of everything you need; whatever you do, do not spend the night in the town square.”
+- **Dynamic (ODV):** The old man replied, “Peace to you! Let me take care of all your needs. Whatever you do, don’t spend the night in the town square.”
 - *Exegetical Note:* CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token #5 לָךְ (lāk, ‘to you’) is tagged HR/Sp2fs (feminine singular) by OSHB SOLELY because of its pausal qamets vocalization! The old man is unequivocally addressing the male Levite—confirmed immediately within the same sentence by 2ms מַחְסוֹרְךָ (‘your need,’ Sp2ms) and 2ms jussive אַל־תָּלַן (‘do not spend the night,’ Vqj2ms; overriding OSHB ‘murmur’ on לוּן I H3885). Uses locked שָׁלוֹם (H7965, ‘peace’) and overrides automated gloss ‘forasmuch as’ on עָלָי (H5921, ‘upon me / my charge’). His emphatic double רַק (‘only ... only!’) betrays his fearful knowledge of what happens after dark in Gibeah’s square (compare Lot’s urgency in Gen 19:2–3; Swete LXX [B] renders the prohibition strongly as οὐ μὴ αὐλισθήσῃ).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ ἀνὴρ ὁ πρεσβύτης Εἰρήνη σοι· πλὴν πᾶν ὑστέρημά σου ἐπ᾽ ἐμέ, πλὴν ἐν τῇ πλατείᾳ οὐ μὴ αὐλισθήσῃ.`
 
@@ -4997,7 +4997,7 @@
 
 - **Analytical (OAV):** So he brought him into his house, and mixed-fodder [gave-provender] for the donkeys; and they washed their feet, and they ate and they drank.
 - **Literary (OLV):** So he brought him into his house and gave fodder to the donkeys; and they washed their feet, and ate and drank.
-- **Dynamic (ODV):** So he brought him into his house and fed the donkeys. After the travelers washed their feet, they ate and drank together.
+- **Dynamic (ODV):** So he brought him into his house and fed the donkeys. After washing their feet, they ate and drank together.
 - *Exegetical Note:* Features the rare verbal form וַיָּבָול (Qal wayyiqtol of בָּלַל H1101, ‘mixed fodder / gave provender,’ unusual plene WLC orthography read wayyābōl; Swete LXX [B] renders freely καὶ τόπον ἐποίησεν τοῖς ὄνοις ‘and made a place for the donkeys’). Washing dusty travelers’ feet (וַיִּרְחֲצוּ רַגְלֵיהֶם) and sharing a meal complete the classic ancient Near Eastern hospitality rite (Gen 18:4; 19:2; 24:32). Overrides automated gloss ‘between’ on לְבֵיתוֹ (H1004).
 - *Septuagint (Swete LXX):* `καὶ εἰσήνεγκεν αὐτὸν εἰς τὸν οἶκον αὐτοῦ, καὶ τόπον ἐποίησεν τοῖς ὄνοις· καὶ αὐτοὶ ἐνίψαντο τοὺς πόδας αὐτῶν, καὶ ἔφαγον καὶ ἔπιον.`
 
@@ -5006,7 +5006,7 @@
 
 - **Analytical (OAV):** While they [were] making their heart glad [merry], behold, [the] men of the city—men, sons of worthlessness [scoundrels]—surrounded the house, pounding-violently on the door; and they spoke to the old man, [the] owner [master] of the house, saying, “Bring-out the man who came into your house, that we may know him!”
 - **Literary (OLV):** While they were making their hearts merry, behold, the men of the city—worthless men—surrounded the house, pounding violently on the door. They called out to the old man, the master of the house, saying, “Bring out the man who entered your house, so that we may know him!”
-- **Dynamic (ODV):** While they were relaxing and enjoying themselves, some wicked scoundrels from the city surrounded the house and began pounding violently on the door. They shouted to the old man who owned the house, “Bring out the man who came into your house so we can have sex with him!”
+- **Dynamic (ODV):** While they were relaxing, wicked scoundrels from the city surrounded the house and pounded violently on the door. They shouted to the old host, “Bring out the man who came in so we can have sex with him!”
 - *Exegetical Note:* The Sodom nightmare of Genesis 19:4–5 is reenacted inside Israel itself! Opening circumstantial clause הֵמָּה מֵיטִיבִים אֶת־לִבָּם (‘while they were making their heart merry’) shatters instantly with וְהִנֵּה (‘behold!’). Uses locked historical-glossary lemma בְּלִיַּעַל (H1100, in emphatic apposition אַנְשֵׁי בְנֵי־בְלִיַּעַל ‘men, sons of worthlessness / scoundrels’; Swete LXX [B] υἱοὶ παρανόμων ‘sons of lawbreakers’; recurring at 20:13). Hithpael participle מִתְדַּפְּקִים (דָּפַק H1849, ‘pounding/beating violently’) captures the mob’s escalating fury at the door. Their demand הוֹצֵא אֶת־הָאִישׁ ... וְנֵדָעֶנּוּ (‘Bring out the man ... that we may know him!’) echoes Gen 19:5 almost verbatim—where יָדַע (H3045, ‘know’; Swete LXX [B] ἵνα γνῶμεν αὐτόν) unmistakably denotes violent sexual assault (confirmed immediately by vv. 24–25). Preserving ‘know him’ in OAV/OLV and rendering the plain sense soberly and transparently in ODV matches GEN 19:5. Overrides automated glosses ‘between’ on הַבַּיִת/בֵּיתְךָ (H1004) and ‘forasmuch as’ on עַל (H5921).
 - *Septuagint (Swete LXX):* `αὐτοὶ δ᾽ ἀγαθύνοντες καρδίαν αὐτῶν, καὶ ἰδοὺ ἄνδρες τῆς πόλεως υἱοὶ παρανόμων ἐκύκλωσαν τὴν οἰκίαν κρούοντες ἐπὶ τὴν θύραν, καὶ εἶπον πρὸς τὸν ἄνδρα τὸν κύριον τοῦ οἴκου τὸν πρεσβύτην λέγοντες Ἐξένεγκε τὸν ἄνδρα ὃς εἰσῆλθεν εἰς τὴν οἰκίαν σου, ἵνα γνῶμεν αὐτόν.`
 
@@ -5015,7 +5015,7 @@
 
 - **Analytical (OAV):** And the man, [the] owner [master] of the house, went-out to them and said to them, “No, my brothers! Do not act-wickedly, please! Since this man has come into my house, do not do this disgraceful-outrage [folly]!
 - **Literary (OLV):** The man, the master of the house, went out to them and said, “No, my brothers, please do not act so wickedly! Now that this man has entered my house, do not commit this outrageous folly.
-- **Dynamic (ODV):** The owner of the house stepped outside and pleaded with them, “No, my brothers, please do not do something so wicked! This man is a guest in my house—do not commit such a disgraceful outrage!
+- **Dynamic (ODV):** The host stepped outside and pleaded, “No, my brothers, please don’t do something so wicked! This man’s a guest in my house. Don’t commit this disgraceful outrage!
 - *Exegetical Note:* Direct verbal parallel to Lot’s plea in Gen 19:7: אַל־אַחַי אַל־תָּרֵעוּ נָא (‘No, my brothers, please do not act wickedly,’ Hiphil jussive of רָעַע H7489; Swete LXX [B] Μή, ἀδελφοί, μὴ κακοποιήσητε δὴ). The host brands the mob’s demand הַנְּבָלָה הַזֹּאת (‘this outrageous folly / disgraceful outrage,’ נְבָלָה H5039; Swete LXX [B] τὴν ἀφροσύνην ταύτην)—the grave covenantal term for a heinous sexual or sacred violation that tears Israel’s moral fabric apart (compare Gen 34:7; Deut 22:21; Josh 7:15; Judg 20:6, 10; 2 Sam 13:12). MORPHOLOGICAL DETAIL: WLC token #18 אַל־בֵּיתִי (‘into my house’) is vocalized with pathach as a variant spelling of preposition אֶל (H413; OSHB lists strong H413 with tag HTn, though syntax is unmistakably directional ‘into my house’). Uses locked עָשָׂה (H6213) and overrides automated gloss ‘between’ on בַּיִת (H1004).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν πρὸς αὐτοὺς ὁ ἀνὴρ ὁ κύριος τοῦ οἴκου καὶ εἶπεν Μή, ἀδελφοί, μὴ κακοποιήσητε δὴ μετὰ τὸ εἰσελθεῖν τὸν ἄνδρα τοῦτον εἰς τὴν οἰκίαν μου· μὴ ποιήσητε τὴν ἀφροσύνην ταύτην.`
 
@@ -5024,7 +5024,7 @@
 
 - **Analytical (OAV):** Behold, my virgin daughter and his concubine—let me bring them out, please, and humble [violate] them, and do to them [what is] good in your [pl.] eyes; but to this man you shall not do this thing [matter] of disgraceful-outrage [folly].”
 - **Literary (OLV):** Behold, my virgin daughter and his concubine—let me bring them out to you. Violate them and do to them whatever is good in your eyes, but do not commit this outrageous folly against this man.”
-- **Dynamic (ODV):** Look, here are my virgin daughter and his concubine. Let me bring them out to you right now—abuse them and do whatever you please with them, but do not commit such a vile outrage against this man!”
+- **Dynamic (ODV):** Look, here are my virgin daughter and his concubine. Let me bring them out. Abuse them and do what you please, but don’t commit this vile outrage against this man!”
 - *Exegetical Note:* Echoing—and grimly worsening—Lot’s morally compromised counter-offer in Gen 19:8, the host offers not only his own virgin daughter (בִתִּי הַבְּתוּלָה, H1330) but also his guest’s concubine (וּפִילַגְשֵׁהוּ). Scripture records this appalling bargain with stark objectivity without endorsing it. CRITICAL OSHB HOMOGRAPH OVERRIDE: Piel imperative וְעַנּוּ derives from עָנָה II (H6031, ‘humble / violate / ravish,’ compare Gen 34:2; Deut 22:24, 29; 2 Sam 13:12, 14; Swete LXX [B] ταπεινώσατε), overriding automated OSHB gloss ‘be occupied; busied with’ (עָנָה III)! Note the bitter irony of הַטּוֹב בְּעֵינֵיכֶם (locked טוֹב H2896, ‘what is good in your eyes,’ overriding ‘spring’ on H5869), foreshadowing the book’s closing indictment ‘everyone did what was right in his own eyes’ (21:25)! Note also MT’s masculine plural pronominal suffixes אוֹתָם (2×) and לָהֶם referring to the two women (common Hebrew masculine-for-feminine plural suffixing; Swete LXX [B] uses feminine αὐτάς/αὐταῖς). Uses locked עָשָׂה (H6213) and דָּבָר (H1697).
 - *Septuagint (Swete LXX):* `ἴδε ἡ θυγάτηρ μου ἡ παρθένος καὶ ἡ παλλακὴ αὐτοῦ. ἐξάξω αὐτάς, καὶ ταπεινώσατε αὐτὰς καὶ ποιήσατε αὐταῖς τὸ ἀγαθὸν ἐν ὀφθαλμοῖς ὑμῶν· καὶ τῷ ἀνδρὶ τούτῳ οὐ ποιήσετε τὸ ῥῆμα τῆς ἀφροσύνης ταύτης.`
 
@@ -5034,7 +5034,7 @@
 - *Ketiv/Qere:* Ketiv `בעלות` / Qere `כַּעֲלוֹת`
 - **Analytical (OAV):** But the men were not willing to listen to him; so the man seized his concubine and brought [her] out to them outside. And they knew her and abused [dealt-wantonly-with] her all the night until the morning; and they let her go as the dawn ascended.
 - **Literary (OLV):** Yet the men refused to listen to him. So the man took hold of his concubine and thrust her outside to them; they knew her and abused her through the entire night until morning, and as dawn rose they let her go.
-- **Dynamic (ODV):** When the men refused to listen to him, the Levite grabbed his concubine and pushed her outside to them. They raped and brutally abused her all night long until morning, and at daybreak they finally let her go.
+- **Dynamic (ODV):** When the men refused to listen, the Levite grabbed his concubine and pushed her outside. They raped and abused her all night until dawn, then let her go.
 - *Exegetical Note:* KETIV/QERE #17 (Judg 19:25): Consonantal Ketiv reads בעלות (băʿălôt, ‘at the rising of dawn’), while Masoretic Qere reads כַּעֲלוֹת (kaʿălôt, ‘as the dawn ascended / when dawn broke,’ supported by Swete LXX [B] ὡς ἀνέβη τὸ πρωί). Primary tiers strictly follow Qere. Unlike Gen 19:10—where angelic guests intervened to pull Lot back inside—here no angel appears, and the Levite himself seizes his concubine (וַיַּחֲזֵק הָאִישׁ בְּפִילַגְשׁוֹ, Hiphil of חָזַק H2388, stark contrast to the father’s affectionate חָזַק in v. 4!) and thrusts her outside to save himself. Hithpael וַיִּתְעַלְּלוּ־בָהּ (עָלַל I H5953, ‘abused / treated cruelly / dealt wantonly with,’ compare 1 Sam 31:4; Swete LXX [B] ἐνέπαιζον ἐν αὐτῇ) overrides automated OSHB gloss ‘play the child’—and its same root עָלַל will return with grim poetic justice when Israel ‘gleans’ fleeing Benjamin in 20:45! Uses locked שָׁמַע (H8085).
 - *Septuagint (Swete LXX):* `καὶ οὐκ εὐδόκησαν οἱ ἄνδρες τοῦ εἰσακοῦσαι αὐτοῦ· καὶ ἐπελάβετο ὁ ἀνὴρ τῆς παλλακῆς αὐτοῦ καὶ ἐξήγαγεν αὐτὴν πρὸς αὐτοὺς ἔξω· καὶ ἔγνωσαν αὐτήν, καὶ ἐνέπαιζον ἐν αὐτῇ ὅλην τὴν νύκτα ἕως πρωί, καὶ ἐξαπέστειλαν αὐτὴν ὡς ἀνέβη τὸ πρωί.`
 
@@ -5043,7 +5043,7 @@
 
 - **Analytical (OAV):** And the woman came at [the] turning [approach] of the morning, and she fell [at the] doorway of [the] house of the man where her lord [master] [was] there, until the light [of day].
 - **Literary (OLV):** As morning approached, the woman came and collapsed at the doorway of the man’s house where her master was, and lay there until it was light.
-- **Dynamic (ODV):** Just as morning was approaching, the woman staggered back and collapsed at the doorway of the house where her master was staying, and she lay there until daylight.
+- **Dynamic (ODV):** Just as morning approached, the woman staggered back and collapsed at the doorway where her master stayed, and lay there until daylight.
 - *Exegetical Note:* Devastating shift in narrative nomenclature: the man introduced as אִישָׁהּ (‘her husband,’ v. 3) is now starkly titled אֲדוֹנֶיהָ (‘her lord / her master,’ H113 plural of majesty with 3fs suffix, repeated in v. 27!), emphasizing cold hierarchy and broken marital protection (Swete LXX [B] softens this back to ὁ ἀνήρ ‘her husband’). לִפְנוֹת הַבֹּקֶר (‘at the turning/approach of morning,’ פָּנָה H6437; compare Exod 14:27) closes on locked אוֹר (H216, עַד־הָאוֹר ‘until the light [of day]’; Swete LXX [B] ἕως τοῦ διαφῶσαι), marking the tragic passage from night’s terror into daylight’s exposure. Overrides automated gloss ‘between’ on בֵּית (H1004).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν ἡ γυνὴ πρὸς τὸν ὄρθρον, καὶ ἔπεσεν παρὰ τὴν θύραν τοῦ οἴκου οὗ ἦν αὐτῆς ἐκεῖ ὁ ἀνήρ, ἕως τοῦ διαφῶσαι.`
 
@@ -5052,7 +5052,7 @@
 
 - **Analytical (OAV):** And her lord [master] arose in the morning, and opened [the] doors of the house, and went-out to go on his way; and behold, the woman, his concubine, [was] fallen [at the] doorway of the house, with her hands upon the threshold!
 - **Literary (OLV):** In the morning her master got up, opened the doors of the house, and stepped out to continue his journey; and behold, there lay the woman, his concubine, fallen at the doorway of the house, with her hands upon the threshold.
-- **Dynamic (ODV):** In the morning her master got up, opened the doors of the house, and stepped outside to continue his journey—and there lay his concubine collapsed in the doorway, with her hands resting on the threshold.
+- **Dynamic (ODV):** In the morning her master got up, opened the doors to continue his journey, and found his concubine collapsed in the doorway with her hands on the threshold.
 - *Exegetical Note:* One of the most haunting visual images in all of Scripture: after apparently sleeping undisturbed indoors, אֲדֹנֶיהָ (‘her master,’ H113; Swete LXX [B] again renders ὁ ἀνὴρ αὐτῆς ‘her husband’) opens the doors merely ‘to go on his way’ (לָלֶכֶת לְדַרְכּוֹ), only to find her fallen at the doorway with וְיָדֶיהָ עַל־הַסַּף (‘and her hands upon the threshold,’ H5592; Swete LXX [B] ἐπὶ τὸ πρόθυρον)—a silent, frozen gesture of reaching for shelter that was never opened to her. Overrides automated glosses ‘Leb Qamay’ (וַיָּקָם H6965), ‘between’ (הַבַּיִת H1004, 2×), and ‘forasmuch as’ (עַל H5921).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη ὁ ἀνὴρ αὐτῆς τὸ πρωὶ καὶ ἤνοιξεν τὰς θύρας τοῦ οἴκου, καὶ ἐξῆλθεν τοῦ πορευθῆναι τὴν ὁδὸν αὐτοῦ· καὶ ἰδοὺ ἡ γυνὴ ἡ παλλακὴ αὐτοῦ πεπτωκυῖα παρὰ τὰς θύρας τοῦ οἴκου, καὶ αἱ χεῖρες αὐτῆς ἐπὶ τὸ πρόθυρον.`
 
@@ -5061,7 +5061,7 @@
 
 - **Analytical (OAV):** And he said to her, “Arise, and let us go!”—but there [was] no one answering. So he took her upon the donkey, and the man arose and went to his place.
 - **Literary (OLV):** He said to her, “Get up, and let us go!” But there was no answer. Then he lifted her onto the donkey, and the man set out and returned to his home.
-- **Dynamic (ODV):** He said to her, “Get up! Let us go.” But there was no answer. So he hoisted her onto his donkey and set out for home.
+- **Dynamic (ODV):** He said to her, “Get up! Let’s go.” There was no answer. So he hoisted her onto his donkey and set out for home.
 - *Exegetical Note:* CHILLING AMBIGUITY & SWETE LXX (B) PLUS: After the callous two-word command קוּמִי וְנֵלֵכָה (‘Get up, and let us go!’), MT states simply וְאֵין עֹנֶה (‘and there was no one answering,’ Qal active participle of עָנָה I H6030, overriding automated homograph gloss ‘dwell’!)—leaving it hauntingly unstated whether she was already dead at the threshold or died along the road. Swete LXX (Codex Vaticanus [B]) explicitly resolves MT’s ambiguity by adding ὅτι ἦν νεκρά (‘for she was dead’) immediately after καὶ οὐκ ἀπεκρίθη! Primary tiers preserve MT’s stark restraint without adding the Greek gloss. Overrides automated glosses ‘Leb Qamay’ on קוּמִי / וַיָּקָם (H6965) and ‘forasmuch as’ on עַל (H5921).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτήν Ἀνάστα καὶ ἀπέλθωμεν· καὶ οὐκ ἀπεκρίθη, ὅτι ἦν νεκρά. καὶ ἔλαβεν αὐτὴν ἐπὶ τὸν ὄνον, καὶ ἐπορεύθη εἰς τὸν τόπον αὐτοῦ.`
 
@@ -5070,7 +5070,7 @@
 
 - **Analytical (OAV):** And he came to his house, and took the knife [cleaver], and laid-hold of his concubine, and cut her up according-to her bones [limb-by-limb] into twelve pieces, and sent her throughout all [the] territory of Israel.
 - **Literary (OLV):** When he entered his house, he took a knife, laid hold of his concubine, cut her limb by limb into twelve pieces, and sent her out across the whole territory of Israel.
-- **Dynamic (ODV):** When he reached his home, he took a butcher’s knife, seized his concubine, cut her body limb by limb into twelve pieces, and sent them throughout all the territory of Israel.
+- **Dynamic (ODV):** When he reached home, he took a butcher’s knife, seized his concubine, cut her limb by limb into twelve pieces, and sent them throughout Israel.
 - *Exegetical Note:* Shocking covenantal summons steeped in inverted sacrificial vocabulary: הַמַּאֲכֶלֶת (H3979, ‘the slaughtering knife / cleaver’; Swete LXX [B] τὴν ῥομφαίαν ‘the sword’) occurs in the Torah ONLY in Abraham’s binding of Isaac on Mount Moriah (Gen 22:6, 10), while Piel וַיְנַתְּחֶהָ ... נְתָחִים (נָתַח H5408 + נֵתַח H5409) is the technical priestly verb for cutting a sacrificial animal into portions at the joints (Exod 29:17; Lev 1:6, 12)—later echoed when Saul dismembers a yoke of oxen to summon the twelve tribes to rescue Jabesh-gilead in 1 Sam 11:7! Note MT’s singular feminine suffix וַיְשַׁלְּחֶהָ (‘sent her,’ Swete LXX [B] plural αὐτά ‘them’) keeps her ravaged personhood tragically before the reader. Overrides automated gloss ‘between’ on בֵּיתוֹ (H1004).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν τὴν ῥομφαίαν καὶ ἐκράτησεν τὴν παλλακὴν αὐτοῦ, καὶ ἐμέλισεν αὐτὴν εἰς δώδεκα μέλη, καὶ ἀπέστειλεν αὐτὰ ἐν παντὶ ὁρίῳ Ἰσραήλ.`
 
@@ -5079,7 +5079,7 @@
 
 - **Analytical (OAV):** And it came-to-pass [that] everyone who saw [it] said, “Never has [anything] like this happened or been seen from [the] day [the] sons of Israel came-up from [the] land of Egypt until this day! Set [your mind] for yourselves upon it, take-counsel, and speak!”
 - **Literary (OLV):** And everyone who saw it said, “Never has anything like this happened or been seen since the day the sons of Israel came up from the land of Egypt until this day! Set your minds on it, take counsel, and speak!”
-- **Dynamic (ODV):** Everyone who saw it exclaimed, “Nothing like this has ever happened or been seen since the day the Israelites came up out of the land of Egypt until now! Think carefully about it, take counsel together, and decide what must be done!”
+- **Dynamic (ODV):** Everyone who saw it exclaimed, “Nothing like this has happened since the Israelites left Egypt until today! Think about it, take counsel, and decide what must be done!”
 - *Exegetical Note:* Frequentative weqatal וְהָיָה כָל־הָרֹאֶה וְאָמַר (‘and it happened that everyone who saw it said’) portrays the shockwave rolling through every Israelite tribe, measured against the foundational Exodus horizon (מֵאֶרֶץ מִצְרַיִם, locked אֶרֶץ H776). The closing triple imperative שִׂימוּ־לָכֶם עָלֶיהָ עֻצוּ וְדַבֵּרוּ (‘Set [your heart/mind] upon it, take counsel, and speak!’—with ellipsed לֵב after שִׂים, reflected in Swete LXX [B] θέσθε ὑμῖν αὐτοὶ ἐπ᾽ αὐτὴν βουλὴν καὶ λαλήσατε; overriding automated gloss ‘forasmuch as’ on עָלֶיהָ H5921) acts as an urgent national call to assembly—note that Codex Alexandrinus (LXX-A) inserts a longer speech placing these words in the mouth of the Levite’s messengers, whereas Swete LXX (B) agrees closely with MT.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο πᾶς ὁ βλέπων ἔλεγεν Οὐκ ἐγένετο καὶ οὐχ ἑόραται ὡς αὕτη ἀπὸ ἡμέρας ἀναβάσεως υἱῶν Ἰσραὴλ ἐκ γῆς Αἰγύπτου καὶ ἕως τῆς ἡμέρας ταύτης· θέσθε ὑμῖν αὐτοὶ ἐπ᾽ αὐτὴν βουλὴν καὶ λαλήσατε.`
 
@@ -5092,7 +5092,7 @@
 
 - **Analytical (OAV):** Then all [the] sons of Israel went-out, and the congregation assembled as one man, from Dan even to Beersheba, and [the] land of Gilead, to YHWH at Mizpah.
 - **Literary (OLV):** Then all the sons of Israel marched out, and the congregation assembled as one man—from Dan to Beersheba, along with the land of Gilead—before Yahweh at Mizpah.
-- **Dynamic (ODV):** Then all the Israelites mobilized, and the entire community assembled as one person before Yahweh at Mizpah—from Dan in the north to Beersheba in the south, along with the land of Gilead.
+- **Dynamic (ODV):** All Israel mobilized and assembled as one before Yahweh at Mizpah, from Dan to Beersheba, along with the land of Gilead.
 - *Exegetical Note:* First WLC paragraph start of ch. 20 (vv. 1, 3, 12, 17, 20, 24, 30, 35). CHAPTER 20 AUDIT & VERIFIED QUMRAN BOUNDS: 48 prose verses (0 poetic verses), 747 WLC tokens, strictly 10× H3068 (יְהוָה: vv. 1, 18, 23 [3×], 26 [2×], 27, 28, 35; 0× H3069, 0× H136), 3× H430 (אֱלֹהִים: vv. 2, 18, 27), 1 Ketiv/Qere verse (v. 13, classic qere wĕlōʾ kĕtîb), 8 WLC paragraph starts, and 48/48 Swete LXX (Codex Vaticanus [B]) coverage (with verse-boundary split at vv. 27–28). Zero confirmed Qumran Judges fragments survive for Judges 20. Contains H3068 #1 of 10 in ch. 20 and marks the FIRST canonical occurrence of the classic national merism לְמִדָּן וְעַד־בְּאֵר שֶׁבַע (‘from Dan even to Beersheba,’ linking directly back to Dan’s northern migration in ch. 18; overriding automated gloss ‘judge’ on דָּן H1835), paired with Transjordanian אֶרֶץ הַגִּלְעָד (locked אֶרֶץ H776). Uses locked עֵדָה (H5712, ‘congregation / community’) and introduces the threefold unity refrain כְּאִישׁ אֶחָד (‘as one man,’ vv. 1, 8, 11). Overrides automated gloss ‘outlook-point’ on proper place name הַמִּצְפָּה (Mizpah, H4709, Benjaminite highland assembly site roughly five miles northwest of Gibeah; Swete LXX [B] εἰς Μασσηφά).
 - *Septuagint (Swete LXX):* `Καὶ ἐξῆλθον πάντες οἱ υἱοὶ Ἰσραήλ, καὶ ἐξεκκλησιάσθη ἡ συναγωγὴ ὡς ἀνὴρ εἷς ἀπὸ Δὰν καὶ ἕως Βηρσάβεε καὶ γῆ τοῦ Γαλαὰδ πρὸς Κύριον εἰς Μασσηφά.`
 
@@ -5101,7 +5101,7 @@
 
 - **Analytical (OAV):** And [the] chiefs [lit. cornerstones] of all the people—all [the] tribes of Israel—took-their-stand in [the] assembly of [the] people of God: four hundred thousand foot soldiers drawing [the] sword.
 - **Literary (OLV):** The leaders of all the people, from all the tribes of Israel, took their stand in the assembly of the people of God—four hundred thousand foot soldiers bearing the sword.
-- **Dynamic (ODV):** The leaders of all the people and all the tribes of Israel took their places in the assembly of the people of God—four hundred thousand armed foot soldiers.
+- **Dynamic (ODV):** Leaders from all the tribes of Israel took their stand in the assembly of God’s people: four hundred thousand armed foot soldiers.
 - *Exegetical Note:* Elevated military-covenantal idiom: פִּנּוֹת כָּל־הָעָם (literally ‘the cornerstones/towers of all the people,’ פִּנָּה H6438, metaphor for tribal chiefs and pillars of the nation; compare 1 Sam 14:38; Isa 19:13). SWETE LXX (B) VARIANT: Codex Vaticanus reads κατὰ πρόσωπον Κυρίου (‘before the face of the Lord’) instead of MT’s ‘cornerstones of all the people,’ apparently reading לִפְנֵי יְהוָה for פִּנּוֹת כָּל־הָעָם! Uses locked שֵׁבֶט (H7626, ‘tribes’), קָהָל (H6951, ‘assembly’), and H430 #1 of 3 in ch. 20 (הָאֱלֹהִים ‘God,’ overriding automated gloss ‘rulers; judges’), plus overrides ‘kinsman’ on הָעָם/עַם (H5971, 2×). The vast muster of 400,000 ‘footmen drawing the sword’ (רַגְלִי שֹׁלֵף חָרֶב) underscores both national solidarity and the magnitude of the impending catastrophe.
 - *Septuagint (Swete LXX):* `καὶ ἐστάθησαν κατὰ πρόσωπον Κυρίου πᾶσαι αἱ φυλαὶ τοῦ Ἰσραὴλ ἐν ἐκκλησίᾳ τοῦ λαοῦ τοῦ θεοῦ, τετρακόσιαι χιλιάδες ἀνδρῶν πεζῶν, ἕλκοντες ῥομφαίαν.`
 
@@ -5110,7 +5110,7 @@
 
 - **Analytical (OAV):** Now [the] sons of Benjamin heard that [the] sons of Israel had gone-up to Mizpah. And [the] sons of Israel said, “Speak! How did this evil come-to-pass?”
 - **Literary (OLV):** Now the sons of Benjamin heard that the sons of Israel had gone up to Mizpah. And the sons of Israel said, “Tell us, how did this evil happen?”
-- **Dynamic (ODV):** Meanwhile, the Benjaminites heard that the Israelites had gathered up at Mizpah. Then the Israelites asked, “Tell us, how did this terrible crime happen?”
+- **Dynamic (ODV):** Meanwhile, the Benjaminites heard that Israel had gathered at Mizpah. Then the Israelites asked, “Tell us, how did this terrible crime happen?”
 - *Exegetical Note:* Second WLC paragraph start of ch. 20. The ominous parenthetical notice that Benjamin ‘heard’ (וַיִּשְׁמְעוּ, locked שָׁמַע H8085) of the Mizpah convocation immediately signals that Benjamin did NOT attend! Israel opens its judicial inquiry with the stunned lament-interrogative אֵיכָה נִהְיְתָה הָרָעָה הַזֹּאת (‘How did this evil happen?,’ אֵיכָה H349 + locked רַע H7451; note Swete LXX [B] renders אֵיכָה as ποῦ ‘where?’ and adds ἐλθόντες ‘having come’). Overrides automated gloss ‘outlook-point’ on הַמִּצְפָּה (H4709).
 - *Septuagint (Swete LXX):* `καὶ ἤκουσαν οἱ υἱοὶ Βενιαμεὶν ὅτι ἀνέβησαν οἱ υἱοὶ Ἰσραὴλ εἰς Μασσηφά· καὶ ἐλθόντες εἶπαν οἱ υἱοὶ Ἰσραήλ Λαλήσατε ποῦ ἐγένετο ἡ πονηρία αὕτη;`
 
@@ -5119,7 +5119,7 @@
 
 - **Analytical (OAV):** And the Levite man, [the] husband of the murdered woman, answered and said, “To Gibeah, which [belongs] to Benjamin, I came—I and my concubine—to lodge [spend-the-night].
 - **Literary (OLV):** And the Levite, the husband of the murdered woman, answered and said, “I came with my concubine to Gibeah, which belongs to Benjamin, to spend the night.
-- **Dynamic (ODV):** So the Levite, the husband of the murdered woman, spoke up: “My concubine and I arrived at Gibeah in Benjamin to spend the night.
+- **Dynamic (ODV):** So the Levite, husband of the murdered woman, spoke up: “My concubine and I arrived at Gibeah in Benjamin to spend the night.
 - *Exegetical Note:* Niphal participle הַנִּרְצָחָה (‘the murdered woman,’ רָצַח H7523, the exact Decalogue verb for unlawful homicide in Exod 20:13; Swete LXX [B] τῆς φονευθείσης) finally removes the haunting silence of 19:28 and names the crime outright as murder. Yet notice how the Levite’s courtroom testimony immediately edits out inconvenient details (his concubine’s flight, his five-day stay, his servant, and the old Ephraimite host). Uses locked לֵוִי (H3881) and overrides three automated OSHB gloss traps: ‘dwell’ on וַיַּעַן (עָנָה I H6030, ‘answered’), ‘hill’ on הַגִּבְעָתָה (H1390), and ‘murmur’ on לָלוּן (לוּן I H3885).
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη ὁ ἀνὴρ ὁ Λευείτης, ὁ ἀνὴρ τῆς γυναικὸς τῆς φονευθείσης, καὶ εἶπεν Εἰς Γαβαὰ τῆς Βενιαμεὶν ἦλθον ἐγὼ καὶ ἡ παλλακή μου τοῦ αὐλισθῆναι·`
 
@@ -5128,7 +5128,7 @@
 
 - **Analytical (OAV):** And [the] citizens [lords] of Gibeah rose-up against me and surrounded the house against me by night; me they intended [meant] to kill, and my concubine they humbled [violated], and she died.
 - **Literary (OLV):** And the citizens of Gibeah rose up against me and surrounded the house by night on my account. They intended to kill me, and my concubine they violated so that she died.
-- **Dynamic (ODV):** During the night, the leading men of Gibeah rose up against me and surrounded the house. They meant to kill me, and they raped my concubine until she died.
+- **Dynamic (ODV):** During the night, the leading men of Gibeah rose up and surrounded the house. They meant to kill me, and they raped my concubine until she died.
 - *Exegetical Note:* Masterpiece of subtle narrative characterization: the Levite reshapes the actual events of ch. 19 in three telling ways—(1) inflating the ‘worthless men’ of 19:22 into בַּעֲלֵי הַגִּבְעָה (‘the citizens/lords of Gibeah,’ H1167, implicating the entire town’s civic body; Swete LXX [B] οἱ ἄνδρες τῆς Γαβαά), (2) substituting אוֹתִי דִּמּוּ לַהֲרֹג (‘me they intended to kill,’ Piel of דָּמָה II H1819, overriding automated gloss ‘be like’) in place of the mob’s actual sexual demand (‘that we may know him,’ 19:22), and (3) completely omitting that HE himself seized her and thrust her outside (19:25)! Overrides automated OSHB glosses ‘Leb Qamay’ (וַיָּקֻמוּ H6965), ‘forasmuch as’ (עָלַי H5921, 2×), ‘between’ (הַבַּיִת H1004), and ‘be occupied’ (עִנּוּ, Piel of עָנָה II H6031, ‘violated/humbled’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστησαν ἐπ᾽ ἐμὲ οἱ ἄνδρες τῆς Γαβαὰ καὶ ἐκύκλωσαν ἐπ᾽ ἐμὲ ἐπὶ τὴν οἰκίαν νυκτός· ἐμὲ ἠθέλησαν φονεῦσαι καὶ τὴν παλλακήν μου ἐταπείνωσαν, καὶ ἀπέθανεν.`
 
@@ -5137,7 +5137,7 @@
 
 - **Analytical (OAV):** So I took-hold of my concubine, and cut her in pieces, and sent her throughout all [the] territory [lit. field] of [the] inheritance of Israel; for they have committed lewdness [wickedness] and disgraceful-outrage [folly] in Israel.
 - **Literary (OLV):** So I took hold of my concubine, cut her into pieces, and sent her throughout all the territory of the inheritance of Israel, because they have committed lewdness and outrageous folly in Israel.
-- **Dynamic (ODV):** So I took my concubine’s body, cut her into pieces, and sent them throughout every region of Israel’s territory, because they committed a depraved and disgraceful outrage in Israel.
+- **Dynamic (ODV):** So I cut her body into pieces and sent them across every region of Israel’s territory, because they committed a depraved and disgraceful outrage in Israel.
 - *Exegetical Note:* The Levite invokes covenantal geography—בְּכָל־שְׂדֵה נַחֲלַת יִשְׂרָאֵל (‘throughout the whole territory/field of the inheritance of Israel,’ locked נַחֲלָה H5159; Swete LXX [B] ἐν παντὶ ὁρίῳ κληρονομίας υἱῶν Ἰσραήλ)—and pairs two grave Torah legal terms for sexual atrocity: זִמָּה וּנְבָלָה (‘lewdness/depravity and outrageous folly,’ H2154 + H5039; compare Lev 18:17; 19:29; 20:14). Remarkably, Swete LXX (B) directly transliterates Hebrew זִמָּה into Greek as ζέμα alongside ἀπόπτωμα (‘fall/transgression’)! Uses locked עָשָׂה (H6213).
 - *Septuagint (Swete LXX):* `καὶ ἐκράτησα τὴν παλλακήν μου καὶ ἐμέλισα αὐτήν, καὶ ἀπέστειλα ἐν παντὶ ὁρίῳ κληρονομίας υἱῶν Ἰσραήλ, ὅτι ἐποίησαν ζέμα καὶ ἀπόπτωμα ἐν Ἰσραήλ.`
 
@@ -5146,7 +5146,7 @@
 
 - **Analytical (OAV):** Behold, all of you [are] sons of Israel; give for yourselves word [advice] and counsel here!”
 - **Literary (OLV):** Behold, all of you are sons of Israel; give your advice and counsel here!”
-- **Dynamic (ODV):** Look, all of you are Israelites—speak up and give your counsel here and now!”
+- **Dynamic (ODV):** Look, all of you are Israelites. Speak up and give your counsel here and now!”
 - *Exegetical Note:* Echoing the nationwide summons of 19:30, the Levite concludes his testimony by placing responsibility squarely upon the full tribal assembly: הָבוּ לָכֶם דָּבָר וְעֵצָה הֲלֹם (‘Give for yourselves a word/decision and counsel here!,’ locked דָּבָר H1697 + עֵצָה H6098 + adverb הֲלֹם H1988). Note Swete LXX (B) oddly renders הֲלֹם (‘here/hither’) as ἐκεῖ (‘there’).
 - *Septuagint (Swete LXX):* `ἰδοὺ πάντες ὑμεῖς υἱοὶ Ἰσραὴλ δότε ἑαυτοῖς λόγον καὶ βουλὴν ἐκεῖ.`
 
@@ -5155,7 +5155,7 @@
 
 - **Analytical (OAV):** Then all the people arose as one man, saying, “Not a man of us will go to his tent, and not a man of us will turn-aside to his house.
 - **Literary (OLV):** Then all the people rose up as one man, saying, “None of us will go to his tent, and none of us will return to his house.
-- **Dynamic (ODV):** All the people rose up together as one person and declared, “Not one of us will go back to his tent, and not one of us will return to his home.
+- **Dynamic (ODV):** All the people rose up as one and declared, “Not one of us will return to his tent or his home.
 - *Exegetical Note:* Second occurrence of the unity refrain כְּאִישׁ אֶחָד (‘as one man,’ compare vv. 1, 11). The synonymous poetic-cadenced parallel לֹא נֵלֵךְ אִישׁ לְאָהֳלוֹ וְלֹא נָסוּר אִישׁ לְבֵיתוֹ (‘none of us will go to his tent, and none will turn aside to his house’) seals a solemn collective war vow. Overrides automated glosses ‘Leb Qamay’ (וַיָּקָם H6965), ‘kinsman’ (הָעָם H5971), and ‘between’ (לְבֵיתוֹ H1004).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη πᾶς ὁ λαὸς ὡς ἀνὴρ εἷς λέγοντες Οὐκ ἀπελευσόμεθα ἀνὴρ εἰς σκήνωμα αὐτοῦ, καὶ οὐκ ἐπιστρέψομεν ἀνὴρ εἰς οἶκον αὐτοῦ.`
 
@@ -5164,7 +5164,7 @@
 
 - **Analytical (OAV):** And now, this [is] the thing [matter] that we will do to Gibeah: [we will go up] against it by lot!
 - **Literary (OLV):** Now this is what we will do to Gibeah: we will go up against it by lot.
-- **Dynamic (ODV):** Instead, this is what we will do to Gibeah: we will cast lots to march against it.
+- **Dynamic (ODV):** This is what we’ll do to Gibeah: we’ll cast lots to march against it.
 - *Exegetical Note:* Compact, elliptical military resolution in MT: עָלֶיהָ בְּגוֹרָל (literally ‘against it by lot!,’ using locked דָּבָר H1697, עָשָׂה H6213, and גּוֹרָל H1486, ‘lot’; overriding automated glosses ‘hill’ on לַגִּבְעָה H1390 and ‘forasmuch as’ on עָלֶיהָ H5921). Swete LXX (B) explicitly supplies the implied verb of marching: ἀναβησόμεθα ἐπ᾽ αὐτὴν ἐν κλήρῳ (‘we will go up against it by lot’). Casting sacred lots (as in Josh 7 and 18) frames the campaign as a solemn sacred-ban action.
 - *Septuagint (Swete LXX):* `καὶ νῦν τοῦτο τὸ ῥῆμα ὃ ποιηθήσεται τῇ Γαβαά· ἀναβησόμεθα ἐπ᾽ αὐτὴν ἐν κλήρῳ·`
 
@@ -5173,7 +5173,7 @@
 
 - **Analytical (OAV):** And we will take ten men out-of a hundred throughout all [the] tribes of Israel, and a hundred out-of a thousand, and a thousand out-of ten-thousand [a myriad], to fetch provisions for the people, to do upon their coming to Geba [Gibeah] of Benjamin according-to all the disgraceful-outrage [folly] that it has committed in Israel.”
 - **Literary (OLV):** We will take ten men out of every hundred throughout all the tribes of Israel, and a hundred out of every thousand, and a thousand out of every ten thousand, to bring provisions for the troops, so that when they arrive at Geba of Benjamin, they may repay them for all the outrageous folly they have committed in Israel.”
-- **Dynamic (ODV):** We will select ten men out of every hundred from all the tribes of Israel—a hundred out of every thousand, and a thousand out of every ten thousand—to supply food for the army, so that when the troops reach Gibeah of Benjamin, they can repay them in full for the disgraceful outrage they committed in Israel.”
+- **Dynamic (ODV):** We’ll pick ten of every hundred from all the tribes, a hundred of every thousand, and a thousand of every ten thousand to supply the army. At Gibeah of Benjamin, they’ll repay their disgraceful outrage.”
 - *Exegetical Note:* A decimated 10% commissariat (10 per 100, 100 per 1,000, 1,000 per myriad רְבָבָה H7233) gathers צֵדָה (‘provisions/rations,’ H6720) to sustain the massive coalition in the field. TOPONYMIC NOTE: MT writes לְגֶבַע בִּנְיָמִן (‘Geba of Benjamin,’ H1387, masculine form of the same root ‘hill’ as feminine גִּבְעָה ‘Gibeah,’ recurring at v. 33; compare 1 Sam 13:3, 16; Swete LXX [B] harmonizes to Γαβαὰ Βενιαμείν ‘Gibeah of Benjamin’). Preserving ‘Geba’ in OAV/OLV and clarifying ‘Gibeah’ in ODV honors both MT spelling and geographic identity. Uses locked שֵׁבֶט (H7626) and עָשָׂה (H6213, 2×), overriding ‘kinsman’ on לָעָם (H5971).
 - *Septuagint (Swete LXX):* `πλὴν λημψόμεθα δέκα ἄνδρας τοῖς ἑκατὸν εἰς πάσας φυλὰς Ἰσραήλ, καὶ ἑκατὸν τοῖς χιλίοις, καὶ χιλίους τοῖς μυρίοις, λαβεῖν ἐπισιτισμὸν τοῦ ποιῆσαι ἐλθεῖν αὐτοὺς εἰς Γαβαὰ Βενιαμείν, ποιῆσαι αὐτῇ κατὰ πᾶν τὸ ἀπόπτωμα ὃ ἐποίησεν ἐν Ἰσραήλ.`
 
@@ -5193,7 +5193,7 @@
 
 - **Analytical (OAV):** And [the] tribes of Israel sent men throughout all [the] tribes [clans] of Benjamin, saying, “What [is] this evil that has happened among you [pl.]?
 - **Literary (OLV):** And the tribes of Israel sent messengers throughout all the clans of Benjamin, saying, “What is this evil that has happened among you?
-- **Dynamic (ODV):** Then the tribes of Israel sent messengers throughout all the clans of Benjamin, asking, “What is this terrible evil that has been committed among you?
+- **Dynamic (ODV):** Then the tribes of Israel sent messengers throughout Benjamin’s clans: “What is this evil that has happened among you?
 - *Exegetical Note:* Third WLC paragraph start of ch. 20. Notably, MT uses plural locked שִׁבְטֵי (H7626) twice—first for ‘the tribes of Israel’ and then in בְּכָל־שִׁבְטֵי בִנְיָמִן (‘throughout all the tribes/clans/divisions of Benjamin,’ using שֵׁבֶט for tribal subdivisions as in Num 4:18 and 1 Sam 9:21; Swete LXX [B] smooths to singular ἐν πάσῃ φυλῇ Βενιαμείν ‘in all the tribe of Benjamin’). Uses locked רַע (H7451, הָרָעָה הַזֹּאת ‘this evil’).
 - *Septuagint (Swete LXX):* `Καὶ ἀπέστειλαν αἱ φυλαὶ Ἰσραὴλ ἄνδρας ἐν πάσῃ φυλῇ Βενιαμεὶν λέγοντες Τίς ἡ πονηρία αὕτη ἡ γενομένη ἐν ὑμῖν;`
 
@@ -5203,7 +5203,7 @@
 - *Ketiv/Qere:* Ketiv `` / Qere `בְּנֵי`
 - **Analytical (OAV):** Now therefore, give-over the men, [the] sons of worthlessness [scoundrels], who [are] in Gibeah, that we may put them to death and purge [burn-away] evil from Israel.” But [the] sons of Benjamin were not willing to listen to [the] voice of their brothers, [the] sons of Israel.
 - **Literary (OLV):** Now therefore, hand over the men, those worthless scoundrels in Gibeah, so that we may put them to death and purge evil from Israel.” Yet the sons of Benjamin refused to heed the voice of their brothers, the sons of Israel.
-- **Dynamic (ODV):** Hand over those wicked scoundrels in Gibeah so that we may put them to death and purge this evil from Israel.” But the Benjaminites refused to listen to their fellow Israelites.
+- **Dynamic (ODV):** Hand over those wicked scoundrels in Gibeah so we can put them to death and purge this evil from Israel.” But the Benjaminites refused to listen to their fellow Israelites.
 - *Exegetical Note:* KETIV/QERE #18 (Judg 20:13 — CLASSIC QERE WĔLŌʾ KĔTÎB!): In token #15, the consonantal Ketiv completely omits the word בְּנֵי (literally reading ‘and Benjamin were not willing’), whereas the Masoretic Qere supplies בְּנֵי (‘sons of Benjamin,’ standing among the classic rabbinic instances of qere wĕlōʾ kĕtîb—‘read, though not written’—and fully supported by Swete LXX [B] οἱ υἱοὶ Βενιαμείν!). Primary tiers strictly follow Qere. Israel’s demand invokes the classic Deuteronomic purge formula וּנְבַעֲרָה רָעָה מִיִּשְׂרָאֵל (‘that we may purge/burn away evil from Israel,’ Piel cohortative of בָּעַר II H1197, echoing Deut 13:5[6]; 17:7; 22:21–24; Swete LXX [B] ἐκκαθαριοῦμεν—overriding automated OSHB homograph gloss ‘be brutish; be stupid’ = בָּעַר III!). Uses locked בְּלִיַּעַל (H1100, בְּנֵי־בְלִיַּעַל), locked רַע (H7451), and locked שָׁמַע (H8085), overriding ‘hill’ on בַּגִּבְעָה (H1390).
 - *Septuagint (Swete LXX):* `καὶ νῦν δότε τοὺς ἄνδρας υἱοὺς παρανόμων τοὺς ἐν Γαβαά, καὶ θανατώσομεν αὐτοὺς καὶ ἐκκαθαριοῦμεν πονηρίαν ἀπὸ Ἰσραήλ. καὶ οὐκ εὐδόκησαν οἱ υἱοὶ Βενιαμεὶν ἀκοῦσαι τῆς φωνῆς τῶν ἀδελφῶν αὐτῶν υἱῶν Ἰσραήλ.`
 
@@ -5212,7 +5212,7 @@
 
 - **Analytical (OAV):** And [the] sons of Benjamin gathered-themselves from the cities to Gibeah to go-out to battle against [the] sons of Israel.
 - **Literary (OLV):** Instead, the sons of Benjamin gathered from their towns to Gibeah to go out to battle against the sons of Israel.
-- **Dynamic (ODV):** Instead, the Benjaminites mobilized from all their towns and gathered at Gibeah to march out to battle against the Israelites.
+- **Dynamic (ODV):** Instead, the Benjaminites mobilized from their towns and gathered at Gibeah to march out to battle against Israel.
 - *Exegetical Note:* Tribal solidarity overrides covenantal justice: rather than surrendering the criminals of Gibeah, Benjamin rallies from every town (Swete LXX [B] clarifies τῶν πόλεων αὐτῶν ‘their towns’) to Gibeah (הַגִּבְעָתָה, H1390 + directional -â, overriding automated gloss ‘hill’) for civil war.
 - *Septuagint (Swete LXX):* `καὶ συνήχθησαν οἱ υἱοὶ Βενιαμεὶν ἀπὸ τῶν πόλεων αὐτῶν εἰς Γαβαὰ ἐξελθεῖν εἰς παράταξιν πρὸς υἱοὺς Ἰσραήλ.`
 
@@ -5221,7 +5221,7 @@
 
 - **Analytical (OAV):** And [the] sons of Benjamin were mustered on that day from the cities: twenty-six thousand men drawing [the] sword, apart from [the] inhabitants of Gibeah, [who] were mustered: seven hundred chosen men.
 - **Literary (OLV):** On that day the sons of Benjamin mustered from their towns twenty-six thousand men bearing the sword, besides the inhabitants of Gibeah, who mustered seven hundred chosen men.
-- **Dynamic (ODV):** On that day the Benjaminites mustered twenty-six thousand armed soldiers from their towns, in addition to seven hundred elite warriors from Gibeah itself.
+- **Dynamic (ODV):** On that day Benjamin mustered twenty-six thousand armed soldiers from their towns, plus seven hundred elite warriors from Gibeah itself.
 - *Exegetical Note:* TEXT-CRITICAL NUMERICAL VARIANT: MT counts 26,000 sword-drawing Benjaminites from the towns plus 700 chosen men (אִישׁ בָּחוּר, H977) from Gibeah (26,700 total). By contrast, Swete LXX (Codex Vaticanus [B]) reads εἴκοσι τρεῖς χιλιάδες (‘twenty-three thousand’ plus 700 = 23,700, while Codex Alexandrinus reads 25,000—compare the battle tally of 25,100 slain in v. 35 [or 25,000 in v. 46] + 600 survivors in v. 47 = 25,700!). Primary tiers translate MT faithfully and note the lower numeral in Swete LXX (B). Hithpael וַיִּתְפָּקְדוּ / הִתְפָּקְדוּ (פָּקַד H6485) denotes military roll-call mustering.
 - *Septuagint (Swete LXX):* `καὶ ἐπεσκέπησαν οἱ υἱοὶ Βενιαμεὶν ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀπὸ τῶν πόλεων εἴκοσι τρεῖς χιλιάδες, ἀνὴρ ἕλκων ῥομφαίαν, ἐκτὸς τῶν οἰκούντων τὴν Γαβαά, οἳ ἐπεσκέπησαν ἑπτακόσιοι ἄνδρες,`
 
@@ -5230,7 +5230,7 @@
 
 - **Analytical (OAV):** Out-of all this people [force] [were] seven hundred chosen men restricted [bound] of his right hand; every one of these [could] sling a stone at a hair and not miss!
 - **Literary (OLV):** Among all this force were seven hundred chosen left-handed men; every one of them could sling a stone straight at a hair and not miss.
-- **Dynamic (ODV):** Among all these soldiers were seven hundred elite left-handed warriors—each one able to hit a single hair with a slung stone without missing.
+- **Dynamic (ODV):** Among all these soldiers were seven hundred elite left-handed warriors. Each one could hit a single hair with a slung stone without missing.
 - *Exegetical Note:* FAMOUS ECHO OF EHUD (Judg 3:15): Benjamin’s 700 elite marksmen are described with the exact ironic phrase applied to Ehud the Benjaminite—אִטֵּר יַד־יְמִינוֹ (literally ‘restricted/bound in his right hand,’ i.e., left-handed—punning again on בִּנְיָמִן ‘son of the right hand’!). Just as at 3:15, Swete LXX (Codex Vaticanus [B]) renders this as ἀμφοτεροδέξιοι (‘ambidextrous’) and merges the 700 slingers directly into the 700 men of Gibeah from v. 15. CRITICAL OSHB HOMOGRAPH OVERRIDE: Qal active participle קֹלֵעַ derives from קָלַע I (H7049a, ‘sling,’ Swete LXX [B] σφενδονῆται ‘slingers’), overriding automated OSHB gloss ‘carve’ (קָלַע II)! And Hiphil יַחֲטִא (חָטָא H2398, ‘miss the mark’) preserves the primal ballistic root meaning behind the Hebrew Bible’s primary verb for ‘sin.’ Overrides ‘kinsman’ on הָעָם (H5971).
 - *Septuagint (Swete LXX):* `ἐκλεκτοὶ ἐκ παντὸς λαοῦ ἀμφοτεροδέξιοι· πάντες οὗτοι σφενδονῆται ἐν λίθοις πρὸς τρίχα καὶ οὐκ ἐξαμαρτάνοντες.`
 
@@ -5239,7 +5239,7 @@
 
 - **Analytical (OAV):** And [the] men of Israel were mustered, apart from Benjamin: four hundred thousand men drawing [the] sword; every one of these [was] a man of war.
 - **Literary (OLV):** And the men of Israel, apart from Benjamin, mustered four hundred thousand men bearing the sword; all of these were men of war.
-- **Dynamic (ODV):** Meanwhile, Israel—apart from Benjamin—mustered four hundred thousand armed soldiers, every one of them a seasoned warrior.
+- **Dynamic (ODV):** Apart from Benjamin, Israel mustered four hundred thousand armed soldiers, every one of them a seasoned warrior.
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 20. Despite outnumbering Benjamin by roughly fifteen to one (400,000 ‘men of war’ אִישׁ מִלְחָמָה against 26,700), Israel’s overwhelming numerical advantage will prove utterly powerless across the first two days of fighting!
 - *Septuagint (Swete LXX):* `καὶ ἀνὴρ Ἰσραὴλ ἐπεσκέπησαν ἐκτὸς τοῦ Βενιαμεὶν τετρακόσιαι χιλιάδες ἀνδρῶν ἑλκόντων ῥομφαίαν· πάντες οὗτοι ἄνδρες παρατάξεως.`
 
@@ -5248,7 +5248,7 @@
 
 - **Analytical (OAV):** And they arose and went-up to Bethel, and they inquired of God; and [the] sons of Israel said, “Who shall go-up for us at the first to battle against [the] sons of Benjamin?” And YHWH said, “Judah at the first.”
 - **Literary (OLV):** Then the sons of Israel arose and went up to Bethel and inquired of God, saying, “Which of us shall go up first to battle against the sons of Benjamin?” And Yahweh said, “Judah shall go up first.”
-- **Dynamic (ODV):** Then the Israelites went up to Bethel and consulted God, asking, “Which tribe should go up first to fight against the Benjaminites?” Yahweh answered, “Judah is to go first.”
+- **Dynamic (ODV):** The Israelites went up to Bethel and consulted God: “Which tribe goes up first to fight Benjamin?” Yahweh answered, “Judah is to go first.”
 - *Exegetical Note:* Contains H430 #2 of 3 (בֵאלֹהִים ‘of God,’ overriding automated gloss ‘rulers; judges’) and H3068 #2 of 10 (יְהוָה) in ch. 20. STARK STRUCTURAL ECHO OF JUDGES 1:1–2: Israel repeats verbatim the opening oracle inquiry of the book—מִי יַעֲלֶה־לָּנוּ בַתְּחִלָּה ... יְהוּדָה בַתְּחִלָּה (‘Who shall go up for us first? ... Judah first’)—yet two chilling contrasts stand out: (1) they are marching against a brother Israelite tribe instead of Canaanites, and (2) unlike 1:2, Yahweh gives NO promise of victory (‘I have given the land into his hand’ is ominously absent)! Notice also that they do not ask WHETHER to fight, only WHO goes first. Swete LXX (B) slightly expands the reply to Ἰούδας ἐν ἀρχῇ ἀναβήσεται ἀφηγούμενος (‘Judah shall go up first as leader’). Overrides automated Athbash gloss ‘Leb Qamay’ on וַיָּקֻמוּ (H6965).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστησαν καὶ ἀνέβησαν εἰς Βαιθήλ, καὶ ἠρώτησαν ἐν τῷ θεῷ, καὶ εἶπαν οἱ υἱοὶ Ἰσραήλ Τίς ἀναβήσεται ἡμῖν ἐν ἀρχῇ εἰς παράταξιν πρὸς υἱοὺς Βενιαμείν; καὶ εἶπεν Κύριος Ἰούδας ἐν ἀρχῇ ἀναβήσεται ἀφηγούμενος.`
 
@@ -5266,7 +5266,7 @@
 
 - **Analytical (OAV):** And [the] men of Israel went-out to battle against Benjamin; and [the] men of Israel drew-up battle-array against them at Gibeah.
 - **Literary (OLV):** And the men of Israel marched out to battle against Benjamin, and the men of Israel drew up in battle array against them at Gibeah.
-- **Dynamic (ODV):** Then the Israelite forces marched out to fight Benjamin and drew up their battle lines against them at Gibeah.
+- **Dynamic (ODV):** Then the Israelite forces marched out to fight Benjamin and drew up battle lines at Gibeah.
 - *Exegetical Note:* Fifth WLC paragraph start of ch. 20. Uses the standard tactical verb עָרַךְ מִלְחָמָה (‘arrange/draw up battle lines,’ H6186, recurring in vv. 22, 30, 33; Swete LXX [B] συνῆψαν). Note collective singular אִישׁ יִשְׂרָאֵל (‘men of Israel’) governs singular וַיֵּצֵא and then plural וַיַּעַרְכוּ within the same verse.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθον πᾶς ἀνὴρ Ἰσραὴλ εἰς παράταξιν πρὸς Βενιαμεὶν καὶ συνῆψαν αὐτοῖς ἐπὶ Γαβαά·`
 
@@ -5275,7 +5275,7 @@
 
 - **Analytical (OAV):** And [the] sons of Benjamin came-out from Gibeah, and they struck-down [destroyed] in Israel on that day twenty-two thousand men to-the-ground.
 - **Literary (OLV):** Then the sons of Benjamin came out of Gibeah and struck down twenty-two thousand men of Israel to the ground on that day.
-- **Dynamic (ODV):** The Benjaminites charged out of Gibeah and cut down twenty-two thousand Israelite soldiers on the battlefield that day.
+- **Dynamic (ODV):** The Benjaminites charged out of Gibeah and cut down twenty-two thousand Israelite soldiers that day.
 - *Exegetical Note:* Shocking Day 1 disaster: the tiny besieged tribe storms out of Gibeah and lays low (Hiphil וַיַּשְׁחִיתוּ ... אָרְצָה, שָׁחַת H7843 + locked אֶרֶץ H776 with directional -â, literally ‘destroyed to the ground’; Swete LXX [B] διέφθειραν ... ἐπὶ τὴν γῆν) 22,000 Israelites!
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθον οἱ υἱοὶ Βενιαμεὶν ἀπὸ τῆς Γαβαά, καὶ διέφθειραν ἐν Ἰσραὴλ ἐν τῇ ἡμέρᾳ ἐκείνῃ δύο καὶ εἴκοσι χιλιάδας ἀνδρῶν ἐπὶ τὴν γῆν.`
 
@@ -5284,7 +5284,7 @@
 
 - **Analytical (OAV):** Yet the people, [the] men of Israel, took-courage [strengthened-themselves], and they again drew-up battle-array in the place where they had drawn-up there on the first day.
 - **Literary (OLV):** Yet the troops, the men of Israel, took courage and again drew up their battle lines in the same place where they had arrayed themselves on the first day.
-- **Dynamic (ODV):** Even so, the Israelite troops rallied their courage and once again formed their battle lines in the very same spot where they had fought on the first day.
+- **Dynamic (ODV):** Even so, the Israelite troops rallied and formed their battle lines at the same spot as the first day.
 - *Exegetical Note:* Hithpael וַיִּתְחַזֵּק (‘strengthened themselves / took courage,’ חָזַק H2388) shows Israel rallying their resolve on their own strength before v. 23 supplies their evening weeping and second inquiry at Bethel (a classic Hebrew resumptive/non-linear flashback pairing vv. 22 and 23, before v. 24 launches Day 2!). Overrides automated gloss ‘kinsman’ on הָעָם (H5971).
 - *Septuagint (Swete LXX):* `καὶ ἐνίσχυσαν ἀνὴρ Ἰσραήλ, καὶ προσέθηκαν συνάψαι παράταξιν ἐν τῷ τόπῳ ὅπου συνῆψαν ἐν τῇ ἡμέρᾳ τῇ πρώτῃ.`
 
@@ -5293,7 +5293,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel went-up and wept before YHWH until the evening; and they inquired of YHWH, saying, “Shall I again draw-near to battle against [the] sons of Benjamin my brother?” And YHWH said, “Go-up against him.”
 - **Literary (OLV):** Now the sons of Israel had gone up and wept before Yahweh until evening; and they inquired of Yahweh, saying, “Shall we again draw near to battle against the sons of Benjamin our brother?” And Yahweh said, “Go up against them.”
-- **Dynamic (ODV):** Before doing so, the Israelites had gone up and wept before Yahweh until evening, asking Yahweh, “Should we go back into battle against our brother Benjamin?” Yahweh answered, “March up against them.”
+- **Dynamic (ODV):** First, the Israelites had gone up and wept before Yahweh until evening, asking Yahweh, “Should we go back into battle against our brother Benjamin?” Yahweh answered, “March up against them.”
 - *Exegetical Note:* Contains THREE occurrences of H3068 (#3–5 of 10 in ch. 20), preserved identically across OAV (3× YHWH), OLV (3× Yahweh), and ODV (3× Yahweh). Deepening spiritual grief appears for the first time: Israel weeps until evening and finally calls Benjamin אָחִי (‘my brother,’ corporate 1cs pronoun throughout Israel’s question הַאוֹסִיף ... אָחִי and Yahweh’s 3ms pronoun אֵלָיו ‘against him,’ preserved literally in OAV and rendered naturally plural in OLV/ODV; Swete LXX [B] pluralizes to προσθῶμεν ... ἀδελφοὺς ἡμῶν ... πρὸς αὐτούς). Yet Israel still has not fasted or offered sacrifices—and Yahweh STILL withholds any promise of victory!
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν οἱ υἱοὶ Ἰσραὴλ καὶ ἔκλαυσαν ἐνώπιον Κυρίου ἕως ἑσπέρας, καὶ ἠρώτησαν ἐν Κυρίῳ λέγοντες Εἰ προσθῶμεν ἐγγίσαι εἰς παράταξιν πρὸς υἱοὺς Βενιαμεὶν ἀδελφοὺς ἡμῶν; καὶ εἶπεν Κύριος Ἀνάβητε πρὸς αὐτούς.`
 
@@ -5311,7 +5311,7 @@
 
 - **Analytical (OAV):** And Benjamin came-out to meet them from Gibeah on the second day, and they struck-down [destroyed] among [the] sons of Israel yet-again eighteen thousand men to-the-ground—all these [were] drawers of [the] sword.
 - **Literary (OLV):** And Benjamin came out from Gibeah to meet them on the second day, and struck down to the ground eighteen thousand more of the sons of Israel—all of them men bearing the sword.
-- **Dynamic (ODV):** Once again Benjamin charged out of Gibeah to meet them on the second day, cutting down another eighteen thousand Israelite warriors—all of them armed swordsmen.
+- **Dynamic (ODV):** Again Benjamin charged out of Gibeah on the second day, cutting down another eighteen thousand armed Israelite swordsmen.
 - *Exegetical Note:* Day 2 brings a second crushing defeat: 18,000 more Israelites fall to the ground (אָרְצָה, locked H776), bringing total Israelite losses to 40,000—an exact 10% decimation of the 400,000 host! SWETE LXX (B) MINUS: Codex Vaticanus omits MT’s closing phrase כָּל־אֵלֶּה שֹׁלְפֵי חָרֶב (‘all these drawers of the sword’), ending at ἐπὶ τὴν γῆν. Notice collective singular וַיֵּצֵא בִנְיָמִן shifts directly to plural וַיַּשְׁחִיתוּ.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθον οἱ υἱοὶ Βενιαμεὶν εἰς συνάντησιν αὐτοῖς ἀπὸ τῆς Γαβαὰ ἐν τῇ ἡμέρᾳ τῇ β᾽. καὶ διέφθειραν ἀπὸ υἱῶν Ἰσραὴλ ἔτι η᾽ καὶ ι᾽ χιλιάδας ἀνδρῶν ἐπὶ τὴν γῆν.`
 
@@ -5320,7 +5320,7 @@
 
 - **Analytical (OAV):** Then all [the] sons of Israel and all the people went-up and came to Bethel, and they wept and sat there before YHWH, and fasted on that day until the evening; and they offered-up burnt-offerings and peace-offerings before YHWH.
 - **Literary (OLV):** Then all the sons of Israel, the whole army, went up and came to Bethel. There they wept and sat before Yahweh, and fasted that day until evening; and they offered burnt offerings and peace offerings before Yahweh.
-- **Dynamic (ODV):** Then all the Israelites—the entire army—went up to Bethel. There they sat before Yahweh weeping, fasted that whole day until evening, and offered burnt offerings and fellowship offerings before Yahweh.
+- **Dynamic (ODV):** Then all Israel went up to Bethel. They sat before Yahweh weeping, fasted until evening, and offered burnt offerings and fellowship offerings before Yahweh.
 - *Exegetical Note:* Contains TWO occurrences of H3068 (#6–7 of 10 in ch. 20), preserved identically across all three tiers. The turning point of the war is thoroughly cultic and penitential: broken by 40,000 dead, the entire nation sits before Yahweh, fasts (וַיָּצוּמוּ, צוּם H6684—first fast in Judges!), and brings both locked עֹלוֹת (H5930, ‘burnt offerings’) and locked שְׁלָמִים (H8002, ‘peace offerings / fellowship offerings’; Swete LXX [B] ὁλοκαυτώσεις καὶ τελείας). Note the dual verb root עָלָה: Qal וַיַּעֲלוּ (‘went up’ to Bethel) opens the verse and Hiphil וַיַּעֲלוּ (‘caused to ascend / offered up’ sacrifices) closes it! Overrides ‘kinsman’ on הָעָם (H5971).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν πάντες οἱ υἱοὶ Ἰσραὴλ καὶ πᾶς ὁ λαὸς καὶ ἦλθον εἰς Βαιθήλ, καὶ ἔκλαυσαν καὶ ἐκάθισαν ἐκεῖ ἐνώπιον Κυρίου, καὶ ἐνήστευσαν ἐν τῇ ἡμέρᾳ ἐκείνῃ ἕως ἑσπέρας, καὶ ἀνήνεγκαν ὁλοκαυτώσεις καὶ τελείας ἐνώπιον Κυρίου·`
 
@@ -5329,7 +5329,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel inquired of YHWH—for there [was the] ark of [the] covenant of God in those days,
 - **Literary (OLV):** And the sons of Israel inquired of Yahweh (for the ark of the covenant of God was there in those days,
-- **Dynamic (ODV):** The Israelites inquired of Yahweh—for the ark of the covenant of God was kept at Bethel in those days,
+- **Dynamic (ODV):** The Israelites inquired of Yahweh, for the ark of the covenant of God was kept at Bethel in those days,
 - *Exegetical Note:* Contains H3068 #8 of 10 (יְהוָה) and H430 #3 of 3 (הָאֱלֹהִים ‘God,’ overriding automated gloss ‘rulers; judges’) in ch. 20, alongside locked אֲרוֹן (H727, ‘ark’) and בְּרִית (H1285, ‘covenant’). SWETE LXX (B) VERSE-BOUNDARY SPLIT: MT opens v. 27 with the main inquiry verb וַיִּשְׁאֲלוּ בְנֵי־יִשְׂרָאֵל בַּיהוָה (‘And the sons of Israel inquired of Yahweh’), then suspends the sentence for a two-verse historical parenthesis across 27b–28a explaining the presence of the ark and Phinehas at Bethel before resuming with לֵאמֹר (‘saying’) in v. 28b! To untangle this parenthesis, Swete LXX (Codex Vaticanus [B]) reduces v. 27 solely to the causal note ὅτι ἐκεῖ κιβωτὸς διαθήκης Κυρίου τοῦ θεοῦ (‘for there was the ark of the covenant of the Lord God’) and shifts MT 27a’s inquiry verb καὶ ἐπηρώτησαν οἱ υἱοὶ Ἰσραὴλ ἐν Κυρίῳ directly into v. 28 right after the Phinehas clause!
 - *Septuagint (Swete LXX):* `ὅτι ἐκεῖ κιβωτὸς διαθήκης Κυρίου τοῦ θεοῦ,`
 
@@ -5338,7 +5338,7 @@
 
 - **Analytical (OAV):** and Phinehas son of Eleazar, son of Aaron, [was] standing [ministering] before it in those days—saying, “Shall I yet again go-out to battle against [the] sons of Benjamin my brother, or shall I cease?” And YHWH said, “Go-up, for tomorrow I will give him into your [sg.] hand.”
 - **Literary (OLV):** and Phinehas son of Eleazar, son of Aaron, was ministering before it in those days), saying, “Shall we once again go out to battle against the sons of Benjamin our brother, or shall we desist?” And Yahweh said, “Go up, for tomorrow I will deliver them into your hand.”
-- **Dynamic (ODV):** and Phinehas son of Eleazar, grandson of Aaron, was serving before it in those days. They asked, “Should we go out to battle against our brother Benjamin one more time, or should we stop?” Yahweh answered, “Go up, for tomorrow I will hand them over to you.”
+- **Dynamic (ODV):** and Phinehas son of Eleazar, grandson of Aaron, served before it then. They asked, “Should we fight our brother Benjamin one more time, or stop?” Yahweh answered, “Go up, for tomorrow I will hand them over to you.”
 - *Exegetical Note:* Contains H3068 #9 of 10 in ch. 20. CRUCIAL CHRONOLOGICAL ANCHOR: Naming Phinehas son of Eleazar, grandson of Aaron (פִינְחָס H6372, Egyptian loan-name meaning ‘the Nubian / dark-complexioned one,’ overriding archaic BDB/OSHB gloss; the zealous priest of Num 25:7–13 and Josh 22:13, 30–32) demonstrates—just like Jonathan grandson of Moses in 18:30—that the horrors of Judges 17–21 occurred in the VERY FIRST generation after Joshua, placed at the end of the book for thematic climax rather than chronological order! Note עֹמֵד לְפָנָיו (‘standing [in priestly service] before it [the ark] / him [Yahweh],’ compare Deut 10:8; Swete LXX [B] feminine ἐνώπιον αὐτῆς specifically points to the ark κιβωτός). As noted at v. 27, Swete LXX (B) shifts MT 27a’s inquiry verb into v. 28 right before λέγοντες. For the FIRST time, Israel asks humbly אִם־אֶחְדָּל (‘or shall I desist?’), and for the FIRST time Yahweh responds with the holy-war assurance כִּי מָחָר אֶתְּנֶנּוּ בְיָדֶךָ (‘for tomorrow I will give him into your hand,’ compare Josh 8:1)!
 - *Septuagint (Swete LXX):* `καὶ Φεινεὲς υἱὸς Ἐλεαζὰρ υἱοῦ Ἀαρὼν παρεστηκὼς ἐνώπιον αὐτῆς ἐν ταῖς ἡμέραις ἐκείναις. καὶ ἐπηρώτησαν οἱ υἱοὶ Ἰσραὴλ ἐν Κυρίῳ λέγοντες Εἰ προσθῶμεν ἔτι ἐξελθεῖν εἰς παράταξιν πρὸς υἱοὺς Βενιαμεὶν ἀδελφοὺς ἡμῶν, ἢ ἐπίσχωμεν; καὶ εἶπεν Κύριος Ἀνάβητε, ὅτι αὔριον δώσω αὐτοὺς εἰς τὰς χεῖρας ὑμῶν.`
 
@@ -5358,7 +5358,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel went-up against [the] sons of Benjamin on the third day, and drew-up [battle-array] against Gibeah as [at the] time before [the former times].
 - **Literary (OLV):** On the third day the sons of Israel went up against the sons of Benjamin and drew up in battle array against Gibeah, as they had done before.
-- **Dynamic (ODV):** On the third day the Israelites marched up against the Benjaminites and formed their battle lines facing Gibeah just as they had done before.
+- **Dynamic (ODV):** On the third day the Israelites marched up against Benjamin and formed battle lines facing Gibeah, just as before.
 - *Exegetical Note:* Seventh WLC paragraph start of ch. 20. Idiomatic כְּפַעַם בְּפָעַם (literally ‘as time upon time,’ פַּעַם H6471; Swete LXX [B] ὡς ἅπαξ καὶ ἅπαξ; compare 16:20; Num 24:1; 1 Sam 3:10) emphasizes that Israel intentionally mimics the exact Day 1–2 deployment to lure Benjamin into overconfidence.
 - *Septuagint (Swete LXX):* `Καὶ ἀνέβησαν οἱ υἱοὶ Ἰσραὴλ πρὸς υἱοὺς Βενιαμεὶν ἐν τῇ ἡμὲρᾳ τῇ τρίτῃ, καὶ συνῆψαν πρὸς τὴν Γαβαὰ ὡς ἅπαξ καὶ ἅπαξ.`
 
@@ -5367,7 +5367,7 @@
 
 - **Analytical (OAV):** And [the] sons of Benjamin came-out to meet the people—they were drawn-away from the city—and they began to strike-down some of the people slain, as [at the] time before, along the highways (of which one goes-up [to] Bethel and one toward Gibeah), in the open-field, about thirty men in Israel.
 - **Literary (OLV):** The sons of Benjamin came out to meet the troops and were drawn away from the city. Just as before, they began to strike down and kill some of the men along the highways—one of which goes up to Bethel and the other to Gibeah—in the open country, about thirty men of Israel.
-- **Dynamic (ODV):** The Benjaminites rushed out to meet the army and were lured away from the city. Just as before, they began killing Israelite soldiers in the open countryside along the highways—one leading up to Bethel and the other toward Gibeah—striking down about thirty Israelites.
+- **Dynamic (ODV):** The Benjaminites rushed out and were lured away from the city. Just as before, they began killing Israelites along the roads leading to Bethel and Gibeah, about thirty men.
 - *Exegetical Note:* Hophal הָנְתְּקוּ מִן־הָעִיר (‘they were drawn/pulled away from the city,’ נָתַק H5423; Swete LXX [B] ἐξεκενώθησαν ‘were emptied out’) directly echoes Joshua’s ruse at Ai (Josh 8:16)! CRITICAL OSHB GLOSS OVERRIDES: (1) Hiphil וַיָּחֵלּוּ derives from locked חָלַל (H2490) in its inceptive sense ‘began’ (Swete LXX [B] ἤρξαντο), NOT homograph ‘pollute/profane’ (recurring at vv. 39, 40!); (2) חֲלָלִים (H2491) denotes ‘slain / mortally wounded casualties’ (Swete LXX [B] τραυματίας), NOT ‘profaned’ (recurring at v. 39!); (3) הָעָם (H5971, 2×) means ‘the people / troops,’ NOT ‘kinsman.’ GEOGRAPHICAL NOTE: The second highway leads גִּבְעָתָה בַּשָּׂדֶה (‘to Gibeah in the field’—perhaps an outlying rural road toward nearby Geba or Gibeon; MT clearly reads גִּבְעָתָה, echoed by Swete LXX [B] εἰς Γαβαὰ ἐν ἀγρῷ).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθον οἱ υἱοὶ Βενιαμεὶν εἰς συνάντησιν τοῦ λαοῦ καὶ ἐξεκενώθησαν τῆς πόλεως, καὶ ἤρξαντο πατάσσειν ἀπὸ τοῦ λαοῦ τραυματίας ὡς ἅπαξ καὶ ἅπαξ ἐν ταῖς ὁδοῖς, ἥ ἐστιν μία ἀναβαίνουσα εἰς Βαιθὴλ καὶ μία εἰς Γαβαὰ ἐν ἀγρῷ, ὡς τριάκοντα ἄνδρας ἐν Ἰσραήλ.`
 
@@ -5376,7 +5376,7 @@
 
 - **Analytical (OAV):** And [the] sons of Benjamin said, “Routed [struck-down] [are] they before us as at the first!” But [the] sons of Israel had said, “Let us flee and draw them away from the city to the highways.”
 - **Literary (OLV):** And the sons of Benjamin said, “They are routed before us, just as at the first!” But the sons of Israel had said, “Let us flee and draw them away from the city to the highways.”
-- **Dynamic (ODV):** The Benjaminites thought, “They are being routed right in front of us, just like the first time!” But the Israelites had planned it all, saying, “Let us fall back and lure them away from the city onto the open roads.”
+- **Dynamic (ODV):** The Benjaminites thought, “They’re routed right in front of us, like the first time!” Yet Israel planned it: “Let’s fall back and lure them onto the open roads.”
 - *Exegetical Note:* Sharp dramatic contrast in parallel speech: Benjamin boasts with Niphal participle נִגָּפִים (‘they are being struck down/routed,’ נָגַף H5062), completely blind to Israel’s prearranged strategy (pluperfect וּבְנֵי יִשְׂרָאֵל אָמְרוּ, ‘whereas the sons of Israel had said’: cohortative נָנוּסָה ‘let us flee’ + weqatal וּנְתַקְּנֻהוּ ‘and draw him [collective Benjamin] away,’ נָתַק H5423). Note Swete LXX (B) appends a rounding clause at the end of v. 32: καὶ ἐποίησαν οὕτως (‘and they did so’).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν οἱ υἱοὶ Βενιαμείν Πίπτουσιν ἐνώπιον ἡμῶν ὡς τὸ πρῶτον. καὶ οἱ υἱοὶ Ἰσραὴλ εἶπον Φύγωμεν καὶ ἐκκενώσωμεν αὐτοὺς ἀπὸ τῆς πόλεως εἰς τὰς ὁδούς· καὶ ἐποίησαν οὕτως.`
 
@@ -5385,7 +5385,7 @@
 
 - **Analytical (OAV):** So every man of Israel rose-up from his place and drew-up [battle-array] at Baal-tamar; meanwhile, [the] ambush of Israel [was] bursting-forth from its place, from [the] bare-meadow [open-ground] of Geba [Gibeah].
 - **Literary (OLV):** So all the men of Israel rose up from their positions and formed battle lines at Baal-tamar, while the Israelite ambush burst forth from its position, from the open ground around Geba.
-- **Dynamic (ODV):** Then the main Israelite force moved out from their positions and reformed their battle lines at Baal-tamar, while the Israelite ambush burst out of hiding from the open clearings near Gibeah.
+- **Dynamic (ODV):** Then the main Israelite force moved out and reformed at Baal-tamar, while the ambush burst out from the open clearings near Gibeah.
 - *Exegetical Note:* Israel’s main force pivots and stands firm at בַּעַל תָּמָר (Baal-tamar, H1193, ‘Place of the Palm,’ located just north/northeast of Gibeah), while the concealed ambush bursts out (Hiphil participle מֵגִיחַ of גִּיחַ H1518). HAPAX LEGOMENON CRUX: מִמַּעֲרֵה־גָבַע contains מַעֲרֶה (H4629, occurring only here in MT, from עָרָה ‘be bare/uncovered,’ hence BDB ‘bare/open ground/meadow of Geba [Gibeah]’). Swete LXX (Codex Vaticanus [B]) treats it as a proper toponym ἀπὸ Μαρααγάβε (‘from Maraagabe’), whereas some ancient witnesses (LXX-A, Vulgate) read מִמַּעֲרַב ‘from the west of Gibeah.’ Primary tiers follow MT vocalization faithfully and note the variant transparently. Overrides automated gloss ‘Leb Qamay’ on קָמוּ (H6965).
 - *Septuagint (Swete LXX):* `καὶ πᾶς ἀνὴρ ἀνέστη ἐκ τοῦ τόπου αὐτοῦ, καὶ συνῆψαν ἐν Βάαλ Θαμάρ· καὶ τὸ ἔνεδρον Ἰσραὴλ ἐπήρχετο ἐκ τοῦ τόπου αὐτοῦ ἀπὸ Μαρααγάβε.`
 
@@ -5394,7 +5394,7 @@
 
 - **Analytical (OAV):** And ten thousand chosen men out-of all Israel came from opposite Gibeah, and the battle grew heavy [fierce]; yet they did not know that the disaster [evil] [was] touching [closing-in] upon them.
 - **Literary (OLV):** Ten thousand chosen men from all Israel came straight against Gibeah, and the fighting grew fierce; yet Benjamin did not realize that disaster was closing in on them.
-- **Dynamic (ODV):** Ten thousand elite troops from all Israel launched a frontal assault against Gibeah, and the fighting turned fierce. Still, the Benjaminites had no idea that disaster was closing in on them.
+- **Dynamic (ODV):** Ten thousand elite troops launched a frontal assault on Gibeah, and the fighting turned fierce. Still, Benjamin had no idea disaster was closing in on them.
 - *Exegetical Note:* The 10,000 elite shock troops (אִישׁ בָּחוּר, H977) pin Benjamin in fierce combat (וְהַמִּלְחָמָה כָּבֵדָה, ‘the battle grew heavy,’ כָּבֵד H3513; compare 1 Sam 31:3). Dramatic irony peaks in וְהֵם לֹא יָדְעוּ כִּי־נֹגַעַת עֲלֵיהֶם הָרָעָה (‘yet they did not know that the disaster/evil was reaching/touching upon them,’ Qal feminine participle of נָגַע H5060 + locked רַע H7451, overriding automated gloss ‘forasmuch as’ on עֲלֵיהֶם H5921)—an ignorance shattered seven verses later in v. 41!
 - *Septuagint (Swete LXX):* `καὶ ἦλθον ἐξ ἐναντίας Γαβαὰ δέκα χιλιάδες ἀνδρῶν ἐκλεκτῶν ἐκ παντὸς Ἰσραήλ· καὶ παράταξις βαρεῖα, καὶ αὐτοὶ οὐκ ἔγνωσαν ὅτι φθάνει ἐπ᾽ αὐτοὺς ἡ κακία.`
 
@@ -5403,7 +5403,7 @@
 
 - **Analytical (OAV):** And YHWH struck-down [defeated] Benjamin before Israel; and [the] sons of Israel destroyed in Benjamin on that day twenty-five thousand and one hundred men—all these drawing [the] sword.
 - **Literary (OLV):** And Yahweh defeated Benjamin before Israel, and on that day the sons of Israel destroyed twenty-five thousand one hundred men of Benjamin, all of them bearing the sword.
-- **Dynamic (ODV):** Yahweh defeated Benjamin before Israel, and that day the Israelites struck down twenty-five thousand one hundred Benjaminite warriors—every one of them an armed swordsman.
+- **Dynamic (ODV):** Yahweh defeated Benjamin before Israel. That day Israel struck down twenty-five thousand one hundred Benjaminite warriors, every one an armed swordsman.
 - *Exegetical Note:* Eighth and final WLC paragraph start of ch. 20, containing H3068 #10 of 10 (יְהוָה) in ch. 20! Structurally, v. 35 functions as a theological headline summarizing the whole Day 3 victory (וַיִּגֹּף יְהוָה אֶת־בִּנְיָמִן, attributing the decisive rout directly to Yahweh, fulfilling the promise of v. 28!) BEFORE vv. 36–46 rewind to narrate the step-by-step tactical execution of the ambush and pursuit! Note the precise figure 25,100 here alongside the rounded breakdown of 18,000 + 5,000 + 2,000 = 25,000 in vv. 44–46 (Swete LXX [B] agrees fully with MT’s 25,100 here).
 - *Septuagint (Swete LXX):* `καὶ ἐπάταξεν Κύριος τὸν Βενιαμεὶν ἐνώπιον υἱῶν Ἰσραήλ, καὶ διέφθειραν οἱ υἱοὶ Ἰσραὴλ ἐκ τοῦ Βενιαμεὶν ἐν τῇ ἡμέρᾳ ἐκείνῃ εἴκοσι καὶ πέντε χιλιάδας καὶ ἑκατὸν ἄνδρας· πάντες οὗτοι εἷλκον ῥομφαίαν.`
 
@@ -5412,7 +5412,7 @@
 
 - **Analytical (OAV):** So [the] sons of Benjamin saw that they were struck-down [routed]. Now [the] men of Israel had given ground [place] to Benjamin, because they trusted in the ambush which they had set against Gibeah.
 - **Literary (OLV):** So the sons of Benjamin saw that they were defeated. Now the men of Israel had given ground to Benjamin because they relied on the ambush they had set against Gibeah.
-- **Dynamic (ODV):** Thus the Benjaminites saw that they were defeated. Earlier, the Israelites had deliberately yielded ground to Benjamin because they were counting on the ambush they had set around Gibeah.
+- **Dynamic (ODV):** So the Benjaminites saw they were defeated. Earlier, Israel had deliberately yielded ground, counting on their ambush set around Gibeah.
 - *Exegetical Note:* V. 36a concludes the headline summary of v. 35 (‘So the sons of Benjamin saw that they were defeated,’ Niphal נִגָּפוּ), and v. 36b launches the detailed tactical flashback explaining how the trap sprang shut (וַיִּתְּנוּ אִישׁ־יִשְׂרָאֵל מָקוֹם לְבִנְיָמִן, ‘had yielded ground/room to Benjamin,’ trusting בָטְחוּ H982 in the concealed ambush). Overrides automated gloss ‘hill’ on הַגִּבְעָה (H1390).
 - *Septuagint (Swete LXX):* `Καὶ εἶδον οἱ υἱοὶ Βενιαμεὶν ὅτι ἐπλήγησαν· καὶ ἔδωκεν ἀνὴρ Ἰσραὴλ τόπον τῷ Βενιαμείν, ὅτι ἤλπισαν πρὸς τὸ ἔνεδρον ὃ ἔθηκεν ἐπὶ τὴν Γαβαά.`
 
@@ -5421,7 +5421,7 @@
 
 - **Analytical (OAV):** And the ambush hurried and made-a-dash [rushed] against Gibeah; and the ambush spread-out [advanced] and struck the whole city with [the] edge [lit. mouth] of [the] sword.
 - **Literary (OLV):** Then the men in ambush moved swiftly and rushed into Gibeah; the ambush spread out and struck the entire city with the edge of the sword.
-- **Dynamic (ODV):** The men in ambush acted quickly and charged into Gibeah, spreading through the town and putting everyone in the city to the sword.
+- **Dynamic (ODV):** The men in ambush acted quickly and charged into Gibeah, spreading through town and putting everyone to the sword.
 - *Exegetical Note:* CRITICAL OSHB HOMOGRAPH OVERRIDE: Hiphil הֵחִישׁוּ derives from חוּשׁ I (H2363a, ‘hurry / hasten / move swiftly’; Swete LXX [B] ἐκινήθη ‘moved rapidly’), NOT homograph חוּשׁ II (‘feel / enjoy,’ which automated OSHB glosses wrongly supply!). Paired with וַיִּפְשְׁטוּ (‘made a sudden dash/raid,’ פָּשַׁט H6584) and וַיִּמְשֹׁךְ (‘deployed / spread out / marched in,’ מָשַׁךְ H4900; compare 4:6), the ambush overwhelms the undefended city לְפִי־חָרֶב (‘by the mouth/edge of the sword,’ compare Josh 8:24). Notice Swete LXX (B) opens with a clarifying temporal clause καὶ ἐν τῷ αὐτοὺς ὑποχωρῆσαι (‘and as they withdrew’).
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ αὐτοὺς ὑποχωρῆσαι καὶ τὸ ἔνεδρον ἐκινήθη· καὶ ἐξέτειναν ἐπὶ τὴν Γαβαά, καὶ ἐξεχύθη τὸ ἔνεδρον, καὶ ἐπάταξαν τὴν πόλιν ἐν στόματι ῥομφαίας.`
 
@@ -5430,7 +5430,7 @@
 
 - **Analytical (OAV):** Now the appointed-signal [prearranged-sign] belonged to [the] men of Israel with the ambush, to make a great rising-column of smoke ascend from the city.
 - **Literary (OLV):** Now the men of Israel had an appointed signal with the men in ambush, that they should send up a great column of smoke from the city.
-- **Dynamic (ODV):** Now the Israelites had arranged a signal with the men in ambush: they were to send up a huge cloud of smoke from the city.
+- **Dynamic (ODV):** Israel had arranged a signal with the ambush: they were to send up a huge cloud of smoke from the city.
 - *Exegetical Note:* Uses locked מוֹעֵד (H4150, here in its military sense ‘appointed signal / prearranged sign,’ Swete LXX [B] σημεῖον). GRAMMATICAL & TEXT-CRITICAL CRUX ON הֶרֶב (token #7): MT points הֶרֶב (H7235, Hiphil imperative/infinitive absolute of רָבָה used adverbially, ‘greatly / abundantly,’ modifying לְהַעֲלוֹתָם מַשְׂאַת הֶעָשָׁן ‘that they should make a great rising-column [מַשְׂאֵת H4864] of smoke ascend’). By contrast, Swete LXX (Codex Vaticanus [B]) reads τῆς μάχης (‘of the battle,’ apparently reflecting Hebrew חֶרֶב ‘sword/battle’ instead of הֶרֶב!). Primary tiers follow MT faithfully and document the variant transparently.
 - *Septuagint (Swete LXX):* `καὶ σημεῖον ἦν τοῖς υἱοῖς Ἰσραὴλ μετὰ τοῦ ἐνέδρου τῆς μάχης, ἀνενέγκαι αὐτοὺς σύσσημον καπνοῦ ἀπὸ τῆς πόλεως.`
 
@@ -5439,7 +5439,7 @@
 
 - **Analytical (OAV):** And [the] men of Israel turned-about in the battle, while Benjamin had begun to strike-down slain among [the] men of Israel, about thirty men; for they said, “Surely, routed, he [is] routed before us, like the first battle!”
 - **Literary (OLV):** When the men of Israel turned about in the battle, Benjamin had begun to strike down and kill about thirty men of Israel; for they said, “Surely they are completely routed before us, just as in the first battle!”
-- **Dynamic (ODV):** As the Israelites pulled back in the battle, Benjamin had begun killing about thirty Israelite men, thinking, “They are completely beaten before us, just like in the first battle!”
+- **Dynamic (ODV):** As the Israelites pulled back, Benjamin had begun killing about thirty Israelite men, thinking, “They’re beaten before us, just like in the first battle!”
 - *Exegetical Note:* Resumes the decisive pivot moment of vv. 31–32: וַיַּהֲפֹךְ אִישׁ־יִשְׂרָאֵל בַּמִּלְחָמָה (‘the men of Israel turned about in the battle’—Swete LXX [B] expands explicitly with καὶ εἶδον οἱ υἱοὶ Ἰσραὴλ ὅτι προκατελάβετο τὸ ἔνεδρον τὴν Γαβαά, καὶ ἔστησαν ἐν τῇ παρατάξει ‘and the sons of Israel saw that the ambush had already captured Gibeah, and they stood firm in battle’). Benjamin’s misplaced triumph uses an emphatic Niphal infinitive absolute + participle: אַךְ נִגּוֹף נִגָּף הוּא לְפָנֵינוּ (‘Surely, routed, he is routed before us!,’ נָגַף H5062). Again overrides automated OSHB glosses ‘pollute/profane’ on הֵחֵל (locked חָלַל H2490, ‘began’) and ‘profaned’ on חֲלָלִים (H2491, ‘slain’).
 - *Septuagint (Swete LXX):* `καὶ εἶδον οἱ υἱοὶ Ἰσραὴλ ὅτι προκατελάβετο τὸ ἔνεδρον τὴν Γαβαά, καὶ ἔστησαν ἐν τῇ παρατάξει· καὶ Βενιαμεὶν ἤρξατο πατάσσειν τραυματίας ἐν ἀνδράσιν Ἰσραὴλ ὡς τριάκοντα ἄνδρας, ὅτι εἶπαν Πάλιν πτώσει πίπτουσιν ἐνώπιον ἡμῶν, ὡς ἡ παράταξις ἡ πρώτη.`
 
@@ -5448,7 +5448,7 @@
 
 - **Analytical (OAV):** But the rising-signal began to ascend from the city—a pillar of smoke; and Benjamin turned behind him, and behold, [the] whole [whole-burnt-offering] of the city ascended toward the heavens!
 - **Literary (OLV):** Then the signal began to rise from the city in a pillar of smoke. When Benjamin looked back, behold, the whole city was going up in flames to the heavens!
-- **Dynamic (ODV):** Just then the signal began rising from the city in a towering column of smoke. When the Benjaminites looked back behind them, they saw the entire city going up in flames to the sky!
+- **Dynamic (ODV):** Just then the signal rose from the city in a towering column of smoke. Looking back, Benjamin saw the town going up in flames to the sky!
 - *Exegetical Note:* Chilling cultic reverberation of Deuteronomy 13:16[17]! As the עַמּוּד עָשָׁן (‘pillar of smoke,’ compare Josh 8:20) rises, Benjamin glances behind them and beholds כְלִיל־הָעִיר (‘the whole / whole-burnt-offering [holocaust] of the city,’ כָּלִיל H3632; Swete LXX [B] ἡ συντέλεια τῆς πόλεως) ascending to the heavens (הַשָּׁמָיְמָה, locked שָׁמַיִם H8064 + directional -â)—the exact sacred-ban term prescribed by Moses for burning an apostate Israelite city completely to Yahweh! Overrides automated gloss ‘pollute/defile’ on הֵחֵלָּה (locked חָלַל H2490, ‘began’).
 - *Septuagint (Swete LXX):* `καὶ τὸ σύσσημον ἀνέβη ἐπὶ πλεῖον ἐπὶ τῆς πόλεως ὡς στύλος καπνοῦ· καὶ ἐπέβλεψεν Βενιαμεὶν ὀπίσω αὐτοῦ, καὶ ἰδοὺ ἀνέβη ἡ συντέλεια τῆς πόλεως ἕως οὐρανοῦ.`
 
@@ -5457,7 +5457,7 @@
 
 - **Analytical (OAV):** Then [the] men of Israel turned-back, and [the] men of Benjamin were terrified [dismayed], for they saw that the disaster [evil] had touched [overtaken] them.
 - **Literary (OLV):** Then the men of Israel wheeled around, and the men of Benjamin were seized with terror, for they saw that disaster had overtaken them.
-- **Dynamic (ODV):** At that moment the Israelites wheeled around to attack, and the Benjaminites panicked in terror, realizing that disaster had overtaken them.
+- **Dynamic (ODV):** At that moment Israel wheeled around, and the Benjaminites panicked in terror, realizing disaster had overtaken them.
 - *Exegetical Note:* Directly answers the dramatic irony of v. 34 (‘they did not know that disaster was closing in on them’): as Israel’s main line wheels around (הָפַךְ, H2015), Niphal וַיִּבָּהֵל (‘were terrified/dismayed,’ בָּהַל H926; Swete LXX [B] ἔσπευσαν ‘hastened/panicked’) breaks Benjamin’s morale when they finally see כִּי־נָגְעָה עָלָיו הָרָעָה (locked רַע H7451, overriding automated gloss ‘forasmuch as’ on עָלָיו H5921).
 - *Septuagint (Swete LXX):* `καὶ ἀνὴρ Ἰσραὴλ ἐπέστρεψεν· καὶ ἔσπευσαν ἄνδρες Βενιαμείν, ὅτι εἶδον ὅτι συνήντησεν ἐπ᾽ αὐτοὺς ἡ πονηρία.`
 
@@ -5466,7 +5466,7 @@
 
 - **Analytical (OAV):** So they turned before [the] men of Israel toward [the] way of the wilderness, yet the battle clung-close [overtook] to them; and those [coming] from the cities [were] destroying them in their midst.
 - **Literary (OLV):** Therefore they turned and fled before the men of Israel toward the wilderness road, yet the battle overtook them; and those coming out of the cities were cutting them down in their midst.
-- **Dynamic (ODV):** So they broke and fled from the Israelites toward the wilderness road, but the battle pressed hard upon them, while Israelites pouring out from the towns cut right through the middle of them.
+- **Dynamic (ODV):** They broke and fled toward the wilderness road, but the battle pressed hard on them, while troops pouring out from the towns cut right through them.
 - *Exegetical Note:* Benjamin is caught in a lethal vise: fleeing east toward the Judean wilderness (דֶּרֶךְ הַמִּדְבָּר, H4057—CRITICAL OSHB HOMOGRAPH OVERRIDE here and in vv. 45, 47: automated OSHB glosses mislabel מִדְבָּר as ‘mouth’ [speech-organ], whereas here it is unequivocally ‘wilderness/desert,’ Swete LXX [B] τῆς ἐρήμου!), they are overtaken by the pursuing battle (Hiphil הִדְבִּיקָתְהוּ from locked דָּבַק H1692, literally ‘clung fast to / overtook him’) while Israelite forces emerging from Gibeah and neighboring towns (וַאֲשֶׁר מֵהֶעָרִים) hammer them in their midst (בְּתוֹכוֹ, ‘between them’). Note Swete LXX (B) clarifies וַיִּפְנוּ with καὶ ἔφυγον (‘and they fled’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέβλεψαν ἐνώπιον υἱῶν Ἰσραὴλ εἰς ὁδὸν τῆς ἐρήμου καὶ ἔφυγον· καὶ ἡ παράταξις ἔφθασεν ἐπ᾽ αὐτούς, καὶ οἱ ἀπὸ τῶν πόλεων διέφθειρον αὐτοὺς ἐν μέσῳ αὐτῶν.`
 
@@ -5475,7 +5475,7 @@
 
 - **Analytical (OAV):** They surrounded Benjamin, they pursued him relentlessly [at his resting-place], they trod him down [overtook him] as-far-as opposite Gibeah toward [the] rising of [the] sun [east].
 - **Literary (OLV):** They encircled Benjamin, pursued them without rest, and overtook them as far as opposite Gibeah toward the east.
-- **Dynamic (ODV):** They encircled the Benjaminites, chased them down without pause, and trampled them as far as the region east of Gibeah.
+- **Dynamic (ODV):** They encircled Benjamin, chased them down without pause, and trampled them as far as the region east of Gibeah.
 - *Exegetical Note:* Breathless staccato triad of asyndetic verbs—כִּתְּרוּ (‘encircled,’ Piel of כָּתַר H3803), הִרְדִיפֻהוּ (‘pursued him,’ Hiphil of רָדַף H7291), הִדְרִיכֻהוּ (‘trod him down / overtook him,’ Hiphil of דָּרַךְ H1869)—depicts total rout. FAMOUS LEXICAL/TEXTUAL CRUX ON מְנוּחָה (token #5, H4496): (1) BDB treats MT מְנוּחָה as an adverbial accusative (‘at [his] resting-place’ / ‘with ease / effortlessly / without giving rest’); (2) Swete LXX (Codex Vaticanus [B]) reads ἀπὸ Νουά (‘from Noua,’ taking the consonants as a place name, Menuhah or ‘from Nohah,’ compare 1 Chr 8:2!). Primary tiers follow MT’s lexical sense cleanly while noting the toponymic reading of Swete LXX (B). Overrides ‘hill’ on הַגִּבְעָה (H1390).
 - *Septuagint (Swete LXX):* `καὶ κατέκοπτον τὸν Βενιαμείν, καὶ ἐδίωξαν αὐτὸν ἀπὸ Νουὰ κατὰ πόδα αὐτοῦ ἕως ἀπέναντι Γαβαὰ πρὸς ἀνατολὰς ἡλίου.`
 
@@ -5484,7 +5484,7 @@
 
 - **Analytical (OAV):** And eighteen thousand men fell from Benjamin—all these [were] men of valor [strength].
 - **Literary (OLV):** Thus eighteen thousand men of Benjamin fell, all of them men of valor.
-- **Dynamic (ODV):** Eighteen thousand Benjaminites fell in that engagement, all of them valiant warriors.
+- **Dynamic (ODV):** Eighteen thousand Benjaminites fell in that battle, all of them valiant warriors.
 - *Exegetical Note:* First component of the Day 3 casualty breakdown (18,000 in the main encirclement + 5,000 in v. 45a + 2,000 in v. 45b = 25,000 in v. 46). Uses locked historical-glossary lemma חַיִל (H2428, אַנְשֵׁי־חָיִל ‘men of valor’; Swete LXX [B] ἄνδρες δυνάμεως; recurring at v. 46 and 21:10). Note the occasional Hebrew emphatic/appositional use of אֶת before a nominative phrase (אֶת־כָּל־אֵלֶּה, also in v. 46).
 - *Septuagint (Swete LXX):* `καὶ ἔπεσαν ἀπὸ Βενιαμεὶν δέκα ὀκτὼ χιλιάδες ἀνδρῶν, οἱ πάντες οὗτοι ἄνδρες δυνάμεως.`
 
@@ -5493,7 +5493,7 @@
 
 - **Analytical (OAV):** And they turned and fled toward-the-wilderness to [the] Rock [Crag] of Rimmon; and they gleaned of him along the highways five thousand men, and pressed-close [clung] after him as-far-as Gidom, and struck-down from him two thousand men.
 - **Literary (OLV):** The survivors turned and fled toward the wilderness to the Rock of Rimmon, but Israel gleaned five thousand of them along the highways, and pursued them closely as far as Gidom, striking down two thousand more of them.
-- **Dynamic (ODV):** The survivors turned and fled into the wilderness toward the Rock of Rimmon, but the Israelites cut down five thousand of them along the highways, chased them closely as far as Gidom, and killed another two thousand.
+- **Dynamic (ODV):** The survivors fled into the wilderness toward the Rock of Rimmon. Israel cut down five thousand along the highways, chased them to Gidom, and killed two thousand more.
 - *Exegetical Note:* HAUNTING VERBAL ECHO & CRITICAL OSHB TRAPS: Poel וַיְעֹלְלֻהוּ (עָלַל II H5953, ‘gleaned them’ like leftover grapes after a harvest; Swete LXX [B] ἐκαλαμήσαντο; overriding automated OSHB gloss ‘play the child’!) uses the EXACT same Hebrew root עָלַל as Gibeah’s brutal abuse of the concubine in 19:25 (וַיִּתְעַלְּלוּ־בָהּ)—a chilling poetic reversal! CRITICAL OSHB MORPHOLOGICAL TRAP: Token #17 מִמֶּנּוּ (mimmennû) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas in Hebrew the 3ms and 1cp suffixed forms of מִן are homographic, and context here is unequivocally 3ms (‘from him [collective Benjamin]’; Swete LXX [B] ἐξ αὐτῶν ‘from them’)! Also overrides automated gloss ‘mouth’ on הַמִּדְבָּרָה (H4057, ‘toward the wilderness’). Uses locked דָּבַק (H1692, וַיַּדְבִּיקוּ ‘pressed closely after’). סֶלַע הָרִמּוֹן (Rock of Rimmon, H5553 + H7417, modern Rammun roughly four miles east of Bethel) and גִּדְעֹם (Gidom, H1440; Swete LXX [B] Γεδάν) lie along the rugged eastern Benjaminite escarpment.
 - *Septuagint (Swete LXX):* `καὶ ἐπέβλεψαν οἱ λοιποὶ καὶ ἔφευγον εἰς τὴν ἔρημον πρὸς τὴν πέτραν τοῦ Ῥεμμών, καὶ ἐκαλαμήσαντο ἐξ αὐτῶν οἱ υἱοὶ Ἰσραὴλ πεντακισχιλίους ἄνδρας· καὶ κατέβησαν ὀπίσω αὐτῶν οἱ υἱοὶ Ἰσραὴλ ἕως Γεδάν, καὶ ἐπάταξαν ἐξ αὐτῶν δισχιλίους ἄνδρας.`
 
@@ -5502,7 +5502,7 @@
 
 - **Analytical (OAV):** So all the fallen from Benjamin were twenty-five thousand men drawing [the] sword on that day—all these [were] men of valor [strength].
 - **Literary (OLV):** So all of Benjamin who fell that day totaled twenty-five thousand men bearing the sword, all of them men of valor.
-- **Dynamic (ODV):** In all, twenty-five thousand armed Benjaminite soldiers fell that day, every one of them a brave warrior.
+- **Dynamic (ODV):** In all, twenty-five thousand armed Benjaminite soldiers fell that day, every one a brave warrior.
 - *Exegetical Note:* Sums the three battle figures of vv. 44–45 (18,000 + 5,000 + 2,000 = 25,000, a round total alongside the precise 25,100 in v. 35; Swete LXX [B] agrees verbatim with 25,000). Uses locked חַיִל (H2428, אַנְשֵׁי־חָיִל ‘men of valor’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένοντο πάντες οἱ πίπτοντες ἀπὸ Βενιαμεὶν εἴκοσι πέντε χιλιάδες ἀνδρῶν ἑλκόντων ῥομφαίαν ἐν τῇ ἡμέρᾳ ἐκείνῃ, οἱ πάντες οὗτοι ἄνδρες δυνάμεως.`
 
@@ -5511,7 +5511,7 @@
 
 - **Analytical (OAV):** But six hundred men turned and fled toward-the-wilderness to [the] Rock [Crag] of Rimmon, and they stayed at [the] Rock of Rimmon four months.
 - **Literary (OLV):** But six hundred men turned and fled into the wilderness to the Rock of Rimmon, and they remained at the Rock of Rimmon for four months.
-- **Dynamic (ODV):** Only six hundred men managed to escape into the wilderness to the Rock of Rimmon, where they hid out for four months.
+- **Dynamic (ODV):** Only six hundred men escaped into the wilderness to the Rock of Rimmon, where they hid out for four months.
 - *Exegetical Note:* HAUNTING STRUCTURAL INCLUSIO: The 600 sole surviving males of Benjamin cling to life at the Rock of Rimmon for אַרְבָּעָה חֳדָשִׁים (‘four months’)—matching the exact four months the Levite’s concubine stayed in Bethlehem before the tragedy began (19:2)! Overrides automated gloss ‘mouth’ on הַמִּדְבָּרָה (H4057, ‘toward the wilderness’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέβλεψαν οἱ λοιποὶ καὶ ἔφυγον εἰς τὴν ἔρημον πρὸς τὴν πέτραν τοῦ Ῥεμμὼν ἑξακόσιοι ἄνδρες, καὶ ἐκάθισαν ἐν πέτρᾳ Ῥεμμὼν τέσσαρες μῆνας.`
 
@@ -5520,7 +5520,7 @@
 
 - **Analytical (OAV):** And [the] men of Israel turned-back against [the] sons of Benjamin and struck them with [the] edge [lit. mouth] of [the] sword—from [the] entire [inhabited] city even to livestock, even to everything that was found; moreover, all the cities that were found they sent into the fire.
 - **Literary (OLV):** Then the men of Israel turned back against the Benjaminites and put them to the sword—from the entire population of each town to the livestock and everything else they found; and all the towns they came upon they set on fire.
-- **Dynamic (ODV):** Then the Israelites marched back through the territory of Benjamin and put everything to the sword—every man, woman, and child in the towns, along with the livestock and everything else they found. They also burned every Benjaminite town they came to.
+- **Dynamic (ODV):** Then Israel marched back through Benjamin and put everyone to the sword: men, women, and children in the towns, livestock, and all they found. Every town they reached they burned.
 - *Exegetical Note:* Horrific overreach of civil vengeance: Israel subjects its own brother tribe’s noncombatants, towns, and livestock to total Canaanite-style ban warfare (compare Deut 13:15–16), setting every town ablaze (שִׁלְּחוּ בָאֵשׁ, literally ‘sent into the fire,’ compare 1:8; Josh 8:8). FAMOUS TEXT-CRITICAL CRUX ON מֵעִיר מְתֹם (tokens #10–11): MT points מְתֹם (H4974, ‘entirety/soundness,’ hence ‘from the entire/populated city’); many philologists revocalize to מֵעִיר מְתִם (‘from an inhabited city / city of men,’ compare Deut 2:34; 3:6), whereas Swete LXX (Codex Vaticanus [B]) treats it as a proper town name ἀπὸ πόλεως Μεθλά (‘from the city of Methla’). Primary tiers reflect MT’s totality sense faithfully and document both the revocalization and Swete LXX (B) transparently.
 - *Septuagint (Swete LXX):* `καὶ οἱ υἱοὶ Ἰσραὴλ ἐπέστρεψαν πρὸς υἱοὺς Βενιαμείν, καὶ ἐπάταξαν αὐτοὺς ἐν στόματι ῥομφαίας ἀπὸ πόλεως Μεθλὰ καὶ ἕως κτήνους καὶ ἕως παντὸς τοῦ εὑρισκομένου εἰς πάσας τὰς πόλεις· καὶ τὰς πόλεις τὰς εὑρεθείσας ἐνέπρησαν ἐν πυρί.`
 
@@ -5533,7 +5533,7 @@
 
 - **Analytical (OAV):** Now [the] men of Israel had sworn at Mizpah, saying, “Not a man from us shall give his daughter to Benjamin for a wife.”
 - **Literary (OLV):** Earlier, the men of Israel had taken an oath at Mizpah: “No one among us shall give his daughter in marriage to Benjamin.”
-- **Dynamic (ODV):** Now the Israelites had sworn an oath at Mizpah: “Not one of us will ever give his daughter in marriage to a Benjaminite.”
+- **Dynamic (ODV):** Earlier, the Israelites had sworn an oath at Mizpah: “Not one of us will ever give his daughter in marriage to a Benjaminite.”
 - *Exegetical Note:* First WLC paragraph start of ch. 21 (vv. 1, 5, 13, 19, 23), opening with a subject-first vav-disjunctive pluperfect flashback (וְאִישׁ יִשְׂרָאֵל נִשְׁבַּע, ‘Now the men of Israel had sworn’) recalling a rash oath made at the Mizpah assembly of 20:1–11. CHAPTER 21 AUDIT & VERIFIED QUMRAN BOUNDS: 25 prose verses (0 poetic verses), 375 WLC tokens, strictly 7× H3068 (יְהוָה: vv. 3, 5 [2×], 7, 8, 15, 19; 0× H3069, 0× H136), 2× H430 (אֱלֹהִים: vv. 2, 3), 2 Ketiv/Qere verses (vv. 20, 22), 5 WLC paragraph starts, and 25/25 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. Confirmed Qumran Judges attestation in ch. 21 is strictly limited to 4QJudgᵇ (4Q50, DJD XIV) on vv. 12–25 ONLY (zero extant Qumran fragments for vv. 1–11). Note that unlike 20:45, מִמֶּנּוּ here is genuinely 1cp (‘from us,’ Swete LXX [B] ἐξ ἡμῶν). Overrides automated gloss ‘outlook-point’ on בַּמִּצְפָּה (H4709).
 - *Septuagint (Swete LXX):* `Καὶ οἱ υἱοὶ Ἰσραὴλ ὤμοσαν ἐν Μασσηφὰ λέγοντες Ἀνὴρ ἐξ ἡμῶν οὐ δώσει θυγατέρα αὐτοῦ τῷ Βενιαμεὶν εἰς γυναῖκα.`
 
@@ -5542,7 +5542,7 @@
 
 - **Analytical (OAV):** And the people came to Bethel, and they sat there until the evening before God; and they lifted-up their voice and wept a great weeping.
 - **Literary (OLV):** And the people came to Bethel and sat there until evening before God, and they lifted up their voices and wept bitterly.
-- **Dynamic (ODV):** The people came to Bethel and sat there before God until evening, raising their voices and weeping bitterly.
+- **Dynamic (ODV):** The people came to Bethel, sat before God until evening, and raised their voices weeping bitterly.
 - *Exegetical Note:* Contains H430 #1 of 2 in ch. 21 (הָאֱלֹהִים ‘God,’ overriding automated gloss ‘rulers; judges’; also overrides ‘kinsman’ on הָעָם H5971). The cognate accusative וַיִּבְכּוּ בְּכִי גָדוֹל (‘wept a great weeping,’ Swete LXX [B] ἔκλαυσαν κλαυθμὸν μέγαν) creates a poignant canonical bookend with Israel’s weeping at Bochim/Bethel at the opening of Judges (2:4–5)—except now the tears flow over self-inflicted civil slaughter!
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν ὁ λαὸς εἰς Βαιθήλ, καὶ ἐκάθισαν ἐκεῖ ἕως ἑσπέρας ἐνώπιον τοῦ θεοῦ· καὶ ἦραν φωνὴν αὐτῶν καὶ ἔκλαυσαν κλαυθμὸν μέγαν,`
 
@@ -5551,7 +5551,7 @@
 
 - **Analytical (OAV):** And they said, “Why, O YHWH, God of Israel, has this come-to-pass in Israel, that one tribe should be missing today from Israel?”
 - **Literary (OLV):** And they said, “Why, O Yahweh, God of Israel, has this happened in Israel, that one tribe should be missing from Israel today?”
-- **Dynamic (ODV):** They cried out, “Why, Yahweh, God of Israel, has this tragedy happened in Israel, leaving one tribe missing from Israel today?”
+- **Dynamic (ODV):** They cried out, “Why, Yahweh, God of Israel, has this tragedy happened, leaving one tribe missing from Israel today?”
 - *Exegetical Note:* Contains H3068 #1 of 7 (יְהוָה) and H430 #2 of 2 (אֱלֹהֵי יִשְׂרָאֵל ‘God of Israel’) in ch. 21. Devastating moral irony: after slaughtering Benjamin’s noncombatants themselves (20:48) and binding themselves by a rash intermarriage oath (21:1), the Israelites lift a pious lament asking Yahweh WHY ‘one tribe’ (locked שֵׁבֶט H7626) is ‘missing at roll-call’ (Niphal infinitive construct לְהִפָּקֵד of פָּקַד H6485; Swete LXX [B] τοῦ ἐπισκεπῆναι) from Israel!
 - *Septuagint (Swete LXX):* `καὶ εἶπαν Εἰς τί, Κύριε θεὲ Ἰσραήλ, ἐγενήθη αὕτη, τοῦ ἐπισκεπῆναι σήμερον ἀπὸ Ἰσραὴλ φυλὴν μίαν;`
 
@@ -5560,7 +5560,7 @@
 
 - **Analytical (OAV):** And it came-to-pass on the next-day that the people rose-early and built there an altar, and offered-up burnt-offerings and peace-offerings.
 - **Literary (OLV):** The next day the people rose early, built an altar there, and offered burnt offerings and peace offerings.
-- **Dynamic (ODV):** Early the next morning the people built an altar there and offered burnt offerings and fellowship offerings.
+- **Dynamic (ODV):** Early the next morning they built an altar there and offered burnt offerings and fellowship offerings.
 - *Exegetical Note:* Clusters four locked glossary terms in ten tokens: בָּנָה (H1129, ‘built’), מִזְבֵּחַ (H4196, ‘altar’), עֹלָה (H5930, ‘burnt offerings’), and שֶׁלֶם (H8002, ‘peace offerings / fellowship offerings’; Swete LXX [B] ὁλοκαυτώσεις καὶ τελείας, echoing 20:26). Yet unlike 20:27–28, notice that Israel never once inquires of Yahweh’s counsel during their entire ch. 21 rescue scheme! Overrides automated gloss ‘kinsman’ on הָעָם (H5971).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο τῇ ἐπαύριον καὶ ὤρθρισεν ὁ λαός, καὶ ᾠκοδόμησαν ἐκεῖ θυσιαστήριον, καὶ ἀνήνεγκαν ὁλοκαυτώσεις καὶ τελείας.`
 
@@ -5569,7 +5569,7 @@
 
 - **Analytical (OAV):** Then [the] sons of Israel said, “Who [is there] who did not come-up in the assembly from all [the] tribes of Israel to YHWH?” For the great oath had been [made] concerning whoever did not come-up to YHWH at Mizpah, saying, “Dying, he shall be put-to-death!”
 - **Literary (OLV):** Then the sons of Israel asked, “Who among all the tribes of Israel did not come up in the assembly to Yahweh?” For they had sworn a solemn oath concerning anyone who did not come up to Yahweh at Mizpah, saying, “He shall surely be put to death.”
-- **Dynamic (ODV):** Then the Israelites asked, “Which of all the tribes of Israel failed to come up to the assembly before Yahweh?” For they had taken a solemn oath regarding anyone who failed to appear before Yahweh at Mizpah: “That person must surely be put to death.”
+- **Dynamic (ODV):** Then the Israelites asked, “Which of all the tribes of Israel failed to join the assembly before Yahweh?” For they had sworn a solemn oath concerning anyone who failed to come up to Yahweh at Mizpah: “That person must surely be put to death.”
 - *Exegetical Note:* Second WLC paragraph start of ch. 21, containing H3068 #2–3 of 7 (יְהוָה, 2×), preserved identically across all three tiers. Rather than repenting of one rash oath (v. 1), Israel reaches for a SECOND rash oath—הַשְּׁבוּעָה הַגְּדוֹלָה (‘the great/solemn oath,’ locked שְׁבוּעָה H7621)—carrying the emphatic Mosaic capital-penalty formula מוֹת יוּמָת (Qal infinitive absolute + Hophal imperfect of מוּת H4191: OAV ‘Dying, he shall be put-to-death!,’ OLV ‘He shall surely be put to death,’ ODV ‘That person must surely be put to death’; Swete LXX [B] Θανάτῳ θανατωθήσεται). Uses locked קָהָל (H6951, ‘assembly’) and שֵׁבֶט (H7626, ‘tribes’), overriding automated gloss ‘outlook-point’ on הַמִּצְפָּה (H4709).
 - *Septuagint (Swete LXX):* `καὶ εἶπον οἱ υἱοὶ Ἰσραήλ Τίς οὐκ ἀνέβη ἐν τῇ ἐκκλησίᾳ ἀπὸ πασῶν φυλῶν Ἰσραὴλ πρὸς Κύριον; ὅτι ὁ ὅρκος μέγας ἦν τοῖς οὐκ ἀναβεβηκόσιν πρὸς Κύριον εἰς Μασσηφά, λέγοντες Θανάτῳ θανατωθήσεται.`
 
@@ -5578,7 +5578,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel had-compassion [felt-remorse] toward Benjamin their [lit. his] brother, and they said, “Today one tribe has been hewn-off [cut-down] from Israel!
 - **Literary (OLV):** And the sons of Israel felt remorse for Benjamin their brother, and said, “One tribe has been cut off from Israel today!
-- **Dynamic (ODV):** The Israelites grieved with remorse over their brother Benjamin and said, “Today a whole tribe has been cut off from Israel!
+- **Dynamic (ODV):** The Israelites grieved with remorse over their brother Benjamin. “Today a tribe has been cut off from Israel!” they said.
 - *Exegetical Note:* Niphal וַיִּנָּחֲמוּ (נָחַם H5162, ‘felt remorse / were moved to pity,’ recurring at v. 15; Swete LXX [B] παρεκλήθησαν) expresses belated sorrow over their brother (collective 3ms suffix אָחִיו, ‘his brother’). Vivid logging verb נִגְדַּע (Niphal of גָּדַע H1438, ‘hewn off / cut down like a branch’; Swete LXX [B] Ἐξεκόπη) puns subtly on locked שֵׁבֶט (H7626, both ‘branch/rod’ and ‘tribe’!).
 - *Septuagint (Swete LXX):* `καὶ παρεκλήθησαν οἱ υἱοὶ Ἰσραὴλ πρὸς Βενιαμεὶν ἀδελφὸν αὐτῶν, καὶ εἶπαν Ἐξεκόπη σήμερον φυλὴ μία ἀπὸ Ἰσραήλ·`
 
@@ -5587,7 +5587,7 @@
 
 - **Analytical (OAV):** What shall we do for them—for those who remain—for wives, seeing-that we ourselves have sworn by YHWH not to give to them from our daughters for wives?”
 - **Literary (OLV):** What shall we do for wives for those who are left, since we have sworn by Yahweh not to give them any of our daughters as wives?”
-- **Dynamic (ODV):** How can we provide wives for the survivors, since we swore by Yahweh not to give them any of our own daughters in marriage?”
+- **Dynamic (ODV):** “How can we find wives for the survivors, since we swore by Yahweh not to give them our own daughters in marriage?”
 - *Exegetical Note:* Contains H3068 #4 of 7 in ch. 21 (בַיהוָה, ‘by Yahweh,’ invoking the Tetragrammaton as guarantor of their rash vow—echoing the tragic rigidity of Jephthah’s vow in 11:35!). Notice the appositional clarification לָהֶם לַנּוֹתָרִים (‘for them—for the survivors,’ Niphal participle of יָתַר H3498; Swete LXX [B] doubles τοῖς περισσοῖς τοῖς ὑπολειφθεῖσιν). Uses locked עָשָׂה (H6213).
 - *Septuagint (Swete LXX):* `τί ποιήσωμεν αὐτοῖς τοῖς περισσοῖς τοῖς ὑπολειφθεῖσιν εἰς γυναῖκας; καὶ ἡμεῖς ὠμόσαμεν ἐν Κυρίῳ τοῦ μὴ δοῦναι αὐτοῖς ἀπὸ τῶν θυγατέρων ἡμῶν εἰς γυναῖκας.`
 
@@ -5596,7 +5596,7 @@
 
 - **Analytical (OAV):** And they said, “What one [is there] from [the] tribes of Israel who did not come-up to YHWH at Mizpah?” And behold, no man had come to the camp from Jabesh-gilead, to the assembly.
 - **Literary (OLV):** So they asked, “Is there any one of the tribes of Israel that did not come up to Yahweh at Mizpah?” And behold, no one had come to the camp from Jabesh-gilead, to the assembly.
-- **Dynamic (ODV):** So they asked, “Was there any group among the tribes of Israel that did not come up to Yahweh at Mizpah?” And sure enough, no one from Jabesh-gilead had come to the camp for the assembly.
+- **Dynamic (ODV):** So they asked, “Did any tribe of Israel fail to come up to Yahweh at Mizpah?” Sure enough, no one from Jabesh-gilead had come to the camp.
 - *Exegetical Note:* Contains H3068 #5 of 7 in ch. 21, alongside three locked glossary terms: שֵׁבֶט (H7626, ‘tribes’), מַחֲנֶה (H4264, ‘camp’), and קָהָל (H6951, ‘assembly’). CANONICAL FORESHADOWING: יָבֵישׁ גִּלְעָד (Jabesh-gilead, H3003 + H1568, a Transjordanian town in eastern Manasseh) enters Scripture right here—establishing the deep kinship bond between Jabesh-gilead and Benjamin that will later motivate Benjaminite King Saul of Gibeah to rush to rescue Jabesh-gilead from Nahash the Ammonite (1 Sam 11:1–11), and inspire the grateful men of Jabesh-gilead to risk their lives retrieving Saul’s body from Beth-shean (1 Sam 31:11–13)!
 - *Septuagint (Swete LXX):* `καὶ εἶπαν Τίς εἷς ἀπὸ φυλῶν Ἰσραὴλ ὃς οὐκ ἀνέβη πρὸς Κύριον εἰς Μασσηφά; καὶ ἰδοὺ οὐκ ἦλθεν ἀνὴρ εἰς τὴν παρεμβολὴν ἀπὸ Ἰαβεὶς Γαλαὰδ εἰς τὴν ἐκκλησίαν.`
 
@@ -5605,7 +5605,7 @@
 
 - **Analytical (OAV):** For the people were mustered, and behold, there [was] not a man there from [the] inhabitants of Jabesh-gilead.
 - **Literary (OLV):** For when the people were mustered, behold, not a single inhabitant of Jabesh-gilead was there.
-- **Dynamic (ODV):** When they took a roll call of the people, not a single person from Jabesh-gilead was present.
+- **Dynamic (ODV):** When they took a roll call of the people, not one person from Jabesh-gilead was present.
 - *Exegetical Note:* Hithpael וַיִּתְפָּקֵד הָעָם (‘and the people were mustered / roll-called,’ פָּקַד H6485, overriding automated gloss ‘kinsman’ on הָעָם H5971) confirms the absence of any delegate from Jabesh-gilead (Swete LXX [B] omits presentative וְהִנֵּה ‘and behold’).
 - *Septuagint (Swete LXX):* `καὶ ἐπεσκέπη ὁ λαός, καὶ οὐκ ἦν ἐκεῖ ἀνὴρ ἀπὸ οἰκούντων Ἰαβεὶς Γαλαάδ.`
 
@@ -5614,7 +5614,7 @@
 
 - **Analytical (OAV):** So the congregation sent there twelve thousand men from [the] sons of valor [strength], and they commanded them, saying, “Go and strike [the] inhabitants of Jabesh-gilead with [the] edge [lit. mouth] of [the] sword, along-with the women and the little-ones.
 - **Literary (OLV):** So the congregation sent twelve thousand of their bravest warriors there and commanded them, saying, “Go and strike the inhabitants of Jabesh-gilead with the edge of the sword, including the women and the little ones.
-- **Dynamic (ODV):** So the community dispatched twelve thousand of their strongest warriors with these orders: “Go and put the inhabitants of Jabesh-gilead to the sword, including the women and children.
+- **Dynamic (ODV):** So the community sent twelve thousand of their strongest warriors with these orders: “Go put Jabesh-gilead to the sword, including the women and children.
 - *Exegetical Note:* To solve one slaughter (Benjamin), Israel orders a SECOND slaughter against a fellow Israelite town—sending 12,000 ‘sons of valor’ (מִבְּנֵי הֶחָיִל, locked חַיִל H2428) by decree of locked הָעֵדָה (H5712, ‘the congregation’). SWETE LXX (B) MINUS: Codex Vaticanus omits MT’s final phrase וְהַנָּשִׁים וְהַטָּף (‘along with the women and the little ones,’ טַף H2945), ending v. 10 at ἐν στόματι ῥομφαίας (‘with the edge of the sword’).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν ἐκεῖ ἡ συναγωγὴ δώδεκα χιλιάδας ἀνδρῶν ἀπὸ υἱῶν τῆς δυνάμεως, καὶ ἐνετείλαντο αὐτοῖς λέγοντες Πορεύεσθε καὶ πατάξατε τοὺς οἰκοῦντας Ἰαβεὶς Γαλαὰδ ἐν στόματι ῥομφαίας.`
 
@@ -5623,7 +5623,7 @@
 
 - **Analytical (OAV):** And this [is] the thing [matter] that you [pl.] shall do: every male, and every woman knowing [the] bed [lying] of a male, you [pl.] shall devote-to-destruction.”
 - **Literary (OLV):** And this is what you shall do: every male and every woman who has lain with a male you shall devote to destruction.”
-- **Dynamic (ODV):** This is what you must do: completely destroy every male and every woman who is not a virgin.”
+- **Dynamic (ODV):** Here is what you must do: completely destroy every male and every woman who is not a virgin.”
 - *Exegetical Note:* Uses locked historical-glossary verb חָרַם (H2763, Hiphil תַּחֲרִימוּ: OAV ‘you shall devote-to-destruction,’ OLV ‘you shall devote to destruction,’ ODV ‘completely destroy’; Swete LXX [B] ἀναθεματιεῖτε), alongside locked דָּבָר (H1697) and עָשָׂה (H6213). Chillingly, Israel adapts the exact Midianite war decree of Num 31:17–18 (כָּל־זָכָר וְכָל־אִשָּׁה יֹדַעַת מִשְׁכַּב־זָכָר, ‘every male and every woman who has known lying with a male’) and aims the sacred ban inward against an Israelite town! SWETE LXX (B) PLUS: Codex Vaticanus makes the implicit exception explicit by adding τὰς δὲ παρθένους περιποιήσεσθε. καὶ ἐποίησαν οὕτως (‘but the virgins you shall preserve alive; and they did so’) at the end of v. 11. Primary tiers translate MT cleanly and note the expansion in Swete LXX (B).
 - *Septuagint (Swete LXX):* `καὶ τοῦτο ποιήσετε· πᾶν ἄρσεν καὶ πᾶσαν γυναῖκα εἰδυῖαν κοίτην ἄρσενος ἀναθεματιεῖτε, τὰς δὲ παρθένους περιποιήσεσθε. καὶ ἐποίησαν οὕτως·`
 
@@ -5632,7 +5632,7 @@
 
 - **Analytical (OAV):** And they found among [the] inhabitants of Jabesh-gilead four hundred virgin young-women who had not known a man by lying [with] a male; and they brought them to the camp [at] Shiloh, which [is] in [the] land of Canaan.
 - **Literary (OLV):** And they found among the inhabitants of Jabesh-gilead four hundred young virgins who had never lain with a man, and they brought them to the camp at Shiloh, which is in the land of Canaan.
-- **Dynamic (ODV):** Among the people of Jabesh-gilead they found four hundred young virgin women who had never slept with a man, and they brought them to the camp at Shiloh in the land of Canaan.
+- **Dynamic (ODV):** Among Jabesh-gilead’s people they found four hundred young virgins who had never slept with a man, and brought them to the camp at Shiloh in the land of Canaan.
 - *Exegetical Note:* QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS START): 4QJudgᵇ (4Q50, DJD XIV) resumes extant attestation across Judg 21:12–25, serving as our closest ancient Hebrew witness to the closing epilogue! The explicit geographical qualifier שִׁלֹה אֲשֶׁר בְּאֶרֶץ כְּנָעַן (‘Shiloh, which is in the land of Canaan,’ locked אֶרֶץ H776; overriding automated OSHB gloss ‘merchant’ on proper name כְּנָעַן H3667; compare Josh 21:2; 22:9) highlights the Jordan River crossing from Transjordanian Gilead back to Israel’s Cisjordanian sanctuary camp (locked מַחֲנֶה H4264). Note MT again uses masculine plural pronominal suffix אוֹתָם (‘them’) for the young women (compare 19:24; Swete LXX [B] feminine αὐτάς).
 - *Septuagint (Swete LXX):* `καὶ εὗρον ἀπὸ οἰκούντων Ἰαβεὶς Γαλαὰδ τετρακοσίας νεάνιδας παρθένους, αἵτινες οὐκ ἔγνωσαν ἄνδρα εἰς κοίτην ἄρσενος, καὶ ἤνεγκαν αὐτὰς εἰς τὴν παρεμβολὴν εἰς Σηλὼν τὴν ἐν γῇ Χανάαν.`
 
@@ -5643,7 +5643,7 @@
 
 - **Analytical (OAV):** Then the whole congregation sent and spoke to [the] sons of Benjamin who [were] at [the] Rock [Crag] of Rimmon, and they proclaimed peace to them.
 - **Literary (OLV):** Then the whole congregation sent word and spoke to the sons of Benjamin who were at the Rock of Rimmon, and proclaimed peace to them.
-- **Dynamic (ODV):** Then the whole community sent messengers to speak to the Benjaminites at the Rock of Rimmon and offered them terms of peace.
+- **Dynamic (ODV):** Then the whole community sent messengers to the Benjaminites at the Rock of Rimmon and offered them terms of peace.
 - *Exegetical Note:* Third WLC paragraph start of ch. 21 (within extant bounds of 4QJudgᵇ [4Q50, DJD XIV], 21:12–25). Uses locked עֵדָה (H5712, ‘congregation / community’) and locked שָׁלוֹם (H7965, ‘peace’). The idiom וַיִּקְרְאוּ לָהֶם שָׁלוֹם (‘proclaimed peace / offered terms of peace to them,’ Swete LXX [B] ἐκάλεσαν αὐτοὺς εἰς εἰρήνην) echoes Deuteronomy’s siege-peace formula (Deut 20:10), now sadly needed to reconcile surviving brothers hiding on the Rock of Rimmon (20:47).
 - *Septuagint (Swete LXX):* `Καὶ ἀπέστειλεν πᾶσα ἡ συναγωγὴ καὶ ἐλάλησαν πρὸς τοὺς υἱοὺς Βενιαμεὶν ἐν τῇ πέτρᾳ Ῥεμμών, καὶ ἐκάλεσαν αὐτοὺς εἰς εἰρήνην.`
 
@@ -5652,7 +5652,7 @@
 
 - **Analytical (OAV):** So Benjamin returned at that time, and they gave to them the women whom they had kept-alive from [the] women of Jabesh-gilead; yet they had not found [enough] for them thus [so].
 - **Literary (OLV):** So Benjamin returned at that time, and they gave them the women whom they had spared from the women of Jabesh-gilead; yet even so there were not enough for them.
-- **Dynamic (ODV):** So the Benjaminites returned at that time, and the Israelites gave them the women they had spared from Jabesh-gilead—but there were still not enough wives for all of them.
+- **Dynamic (ODV):** So the Benjaminites returned, and Israel gave them the women they had spared from Jabesh-gilead. Still, there were not enough wives for all of them.
 - *Exegetical Note:* Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Four hundred women from Jabesh-gilead leave two hundred of the six hundred Benjaminite survivors still without wives: וְלֹא־מָצְאוּ לָהֶם כֵּן (literally ‘yet they did not find [enough] for them thus,’ overriding automated OSHB gloss ‘forasmuch as’ on כֵּן H3651; compare Num 11:22; Josh 17:16 for idiomatic מָצָא = ‘suffice / be enough’). NOTABLE SWETE LXX (B) DIVERGENCE: Codex Vaticanus curiously renders the closing clause as καὶ ἤρεσεν αὐτοῖς οὕτως (‘and it pleased them thus,’ apparently mistaking or reading a different verb for MT’s וְלֹא־מָצְאוּ!). Piel חִיּוּ (חָיָה H2421) means ‘kept alive / spared.’
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν βενιαμεὶν πρὸς τοὺς υἱοὺς Ἰσραὴλ ἐν τῷ καιρῷ ἐκείνῳ, καὶ ἔδωκαν αὐτοῖς οἱ υἱοὶ Ἰσραὴλ τὰς γυναῖκας ἃς ἐζωοποίησαν ἀπὸ τῶν θυγατέρων Ἰαβεὶς Γαλαάδ· καὶ ἤρεσεν αὐτοῖς οὕτως.`
 
@@ -5661,7 +5661,7 @@
 
 - **Analytical (OAV):** And the people felt-remorse [had-compassion] for Benjamin, because YHWH had made a breach in [the] tribes of Israel.
 - **Literary (OLV):** And the people felt remorse for Benjamin, because Yahweh had made a breach among the tribes of Israel.
-- **Dynamic (ODV):** The people felt deep sorrow for Benjamin because Yahweh had made a gap in the tribes of Israel.
+- **Dynamic (ODV):** The people felt sorrow for Benjamin because Yahweh had made a gap among the tribes of Israel.
 - *Exegetical Note:* Contains H3068 #6 of 7 in ch. 21 (יְהוָה), within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Again (compare v. 3), the people attribute the פֶּרֶץ (‘breach / gap / breaking forth,’ H6556; Swete LXX [B] διακοπήν; compare 2 Sam 6:8) among the twelve tribes (locked שֵׁבֶט H7626 + עָשָׂה H6213) to Yahweh, even while acting on their own initiative without inquiring of him. Overrides automated gloss ‘kinsman’ on הָעָם (H5971).
 - *Septuagint (Swete LXX):* `καὶ ὁ λαὸς παρεκλήθη ἐπὶ τῷ Βενιαμείν, ὅτι ἐποίησεν Κύριος διακοπὴν ἐν ταῖς φυλαῖς Ἰσραήλ.`
 
@@ -5670,7 +5670,7 @@
 
 - **Analytical (OAV):** Then [the] elders of the congregation said, “What shall we do for those who remain for wives, since women [lit. woman] have been wiped-out from Benjamin?”
 - **Literary (OLV):** Then the elders of the congregation said, “What shall we do for wives for those who remain, since the women of Benjamin have been wiped out?”
-- **Dynamic (ODV):** So the elders of the community asked, “What can we do to get wives for the remaining men, since all the women of Benjamin have been wiped out?”
+- **Dynamic (ODV):** So the elders asked, “What can we do to get wives for the remaining men, since Benjamin’s women have been wiped out?”
 - *Exegetical Note:* Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). זִקְנֵי הָעֵדָה (‘the elders of the congregation,’ locked עֵדָה H5712) reprise the dilemma of v. 7 for the remaining 200 men, using stark collective singular Niphal נִשְׁמְדָה ... אִשָּׁה (‘woman has been exterminated/wiped out from Benjamin,’ שָׁמַד H8045; Swete LXX [B] ἠφανίσθη ... γυνή). Uses locked עָשָׂה (H6213).
 - *Septuagint (Swete LXX):* `Καὶ εἶπον οἱ πρεσβύτεροι τῆς συναγωγῆς Τί ποιήσωμεν τοῖς περισσοῖς εἰς γυναῖκας; ὅτι ἠφανίσθη ἀπὸ Βενιαμεὶν γυνή.`
 
@@ -5679,7 +5679,7 @@
 
 - **Analytical (OAV):** And they said, “[There must be] an inheritance [possession] of [the] escaped-remnant for Benjamin, so-that a tribe may not be blotted-out from Israel.
 - **Literary (OLV):** And they said, “The escaped remnant of Benjamin must have an inheritance, so that no tribe may be blotted out from Israel.
-- **Dynamic (ODV):** They declared, “The surviving remnant of Benjamin must have heirs to keep their ancestral land, so that a tribe is not wiped out from Israel.
+- **Dynamic (ODV):** They declared, “Benjamin’s surviving remnant must have heirs to keep their ancestral land, so that no tribe is wiped out from Israel.
 - *Exegetical Note:* Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). יְרֻשַּׁת פְּלֵיטָה לְבִנְיָמִן (‘an inheritance/possession for the escaped remnant of Benjamin,’ יְרֻשָּׁה H3425 + פְּלֵיטָה H6413; Swete LXX [B] Κληρονομία διασωζομένων) emphasizes the covenantal necessity of preserving all twelve tribal allotments. CRITICAL OSHB HOMOGRAPH OVERRIDE: Niphal יִמָּחֶה derives from מָחָה I (H4229a, ‘wipe out / blot out,’ compare Deut 25:6; Swete LXX [B] ἐξαλειφθήσεται), NOT homograph מָחָה II (‘full of marrow,’ which automated OSHB glosses wrongly assign!). Uses locked שֵׁבֶט (H7626).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν Κληρονομία διασωζομένων τῷ Βενιαμείν· καὶ οὐκ ἐξαλειφθήσεται φυλὴ ἀπὸ Ἰσραήλ.`
 
@@ -5688,7 +5688,7 @@
 
 - **Analytical (OAV):** Yet we ourselves are not able to give to them wives from our daughters, for [the] sons of Israel swore, saying, ‘Cursed [be] the one giving a wife to Benjamin!’”
 - **Literary (OLV):** Yet we cannot give them wives from our own daughters, for the sons of Israel have sworn, ‘Cursed be the one who gives a wife to Benjamin!’”
-- **Dynamic (ODV):** Yet we cannot give them any of our own daughters in marriage, because the Israelites swore an oath: ‘Cursed is anyone who gives a wife to Benjamin!’”
+- **Dynamic (ODV):** Yet we can’t give them any of our own daughters, because Israel swore, ‘Cursed is anyone who gives a wife to Benjamin!’”
 - *Exegetical Note:* Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Quotes the exact legal wording of the Mizpah curse using locked אָרוּר (H779, ‘Cursed be...’; Swete LXX [B] Ἐπικατάρατος, echoing the covenantal curse formulas of Deut 27:15–26)—and note the narrow legalistic loophole the elders are about to exploit: the oath forbids GIVING (נֹתֵן) a daughter, which they absurdly distinguish from letting the Benjaminites SEIZE them!
 - *Septuagint (Swete LXX):* `ὅτι ἡμεῖς οὐ δυνησόμεθα δοῦναι αὐτοῖς γυναῖκας ἀπὸ τῶν θυγατέρων ἡμῶν, ὅτι ὠμόσαμεν ἐν υἱοῖς Ἰσραὴλ λέγοντες Ἐπικατάρατος ὁ διδοὺς γυναῖκα τῷ Βενιαμείν.`
 
@@ -5697,7 +5697,7 @@
 
 - **Analytical (OAV):** So they said, “Behold, [the] pilgrim-festival [feast] of YHWH [is] at Shiloh from days to days [year by year], which [is] on the north of Bethel, toward [the] rising of the sun [east] of the highway that goes-up from Bethel to Shechem, and on the south of Lebonah.”
 - **Literary (OLV):** So they said, “Behold, there is an annual festival of Yahweh at Shiloh, north of Bethel, toward the sunrise from the main road ascending from Bethel to Shechem, and south of Lebonah.”
-- **Dynamic (ODV):** Then they said, “Look, the annual festival of Yahweh is held at Shiloh, which is north of Bethel, east of the main road going up from Bethel to Shechem, and south of Lebonah.”
+- **Dynamic (ODV):** Then they said, “Look, the annual festival of Yahweh is held at Shiloh, north of Bethel, east of the main road from Bethel to Shechem, and south of Lebonah.”
 - *Exegetical Note:* Fourth WLC paragraph start of ch. 21, containing H3068 #7 of 7 (final Tetragrammaton occurrence of the Book of Judges!), within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Uses locked חַג (H2282: OAV ‘pilgrim-festival [feast],’ OLV/ODV ‘festival’; Swete LXX [B] ἑορτὴ Κυρίου) + temporal idiom מִיָּמִים יָמִימָה (‘from days to days,’ i.e., ‘annually / year by year,’ compare 11:40; Exod 13:10; 1 Sam 1:3)—almost certainly the autumn vintage festival of Ingathering/Booths (Deut 16:13–15), given the surrounding vineyards in v. 20! The extraordinarily detailed highway directions pinpointing Shiloh (modern Khirbet Seilun, between Bethel, Shechem, and Lebonah [modern Lubban ash-Sharqiyya]) suggest a narrator writing for a later audience after Shiloh’s destruction (compare Jer 7:12; Ps 78:60).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν Ἰδοὺ δὴ ἑορτὴ Κυρίου ἐν Σηλὼν ἀφ᾽ ἡμερῶν εἰς ἡμέρας, ἥ ἐστιν ἀπὸ βορρᾶ τῆς Βαιθὴλ κατ᾽ ἀνατολὰς ἡλίου ἐπὶ τῆς ὁδοῦ τῆς ἀναβαινούσης ἀπὸ Βαιθὴλ εἰς Συχὲμ καὶ ἀπὸ νότου τῆς Λεβωνά.`
 
@@ -5707,7 +5707,7 @@
 - *Ketiv/Qere:* Ketiv `ויצו` / Qere `וַיְצַוּוּ`
 - **Analytical (OAV):** And they commanded [the] sons of Benjamin, saying, “Go and lie-in-ambush in the vineyards,
 - **Literary (OLV):** And they instructed the sons of Benjamin, saying, “Go and lie in wait in the vineyards,
-- **Dynamic (ODV):** So they instructed the Benjaminites: “Go and hide in ambush in the vineyards
+- **Dynamic (ODV):** So they instructed the Benjaminites, “Go and hide in ambush in the vineyards
 - *Exegetical Note:* KETIV/QERE #19 (Judg 21:20): Consonantal Ketiv reads singular ויצו (wayṣaw, ‘and he commanded’), whereas Masoretic Qere reads plural וַיְצַוּוּ (wayṣawwû, ‘and they commanded,’ referring to the elders of the congregation and supported by Swete LXX [B] καὶ ἐνετείλαντο). Primary tiers strictly follow Qere. Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Bitter verbal irony: the very verb of warfare ambush (אָרַב H693, ‘lie in ambush,’ used against Gibeah throughout 20:29–38!) is now directed against Israel’s own young women celebrating a sacred festival of Yahweh!
 - *Septuagint (Swete LXX):* `καὶ ἐνετείλαντο τοῖς υἱοῖς Βενιαμεὶν λέγοντες Πορεύεσθε, ἐνεδρεύσατε ἐν τοῖς ἀμπελῶσιν·`
 
@@ -5716,7 +5716,7 @@
 
 - **Analytical (OAV):** and watch, and behold: when [the] daughters of Shiloh come-out to dance in the dances, then you [pl.] shall come-out from the vineyards and seize [snatch] for yourselves, each man his wife, from [the] daughters of Shiloh, and go [to the] land of Benjamin.
 - **Literary (OLV):** and keep watch. When the daughters of Shiloh come out to join in the dances, then come out of the vineyards and each of you seize a wife for himself from the daughters of Shiloh, and return to the land of Benjamin.
-- **Dynamic (ODV):** and watch closely. When the young women of Shiloh come out to perform the festival dances, rush out of the vineyards, each of you grab a wife for himself from the young women of Shiloh, and head back to the land of Benjamin.
+- **Dynamic (ODV):** and watch closely. When the young women of Shiloh come out to dance, rush out, each grab a wife from them, and head back to the land of Benjamin.
 - *Exegetical Note:* Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Joyous liturgical dancing (לָחוּל בַּמְּחֹלוֹת, Qal infinitive construct of חוּל H2342 + מְחוֹלָה H4246; Swete LXX [B] χορεύειν ἐν τοῖς χοροῖς, compare Exod 15:20; Judg 11:34) is subverted into mass abduction by the rare predatory verb וַחֲטַפְתֶּם (חָטַף H2414, ‘snatch / seize suddenly,’ used in Ps 10:9 of a lurking lion snatching the helpless; Swete LXX [B] ἁρπάσατε)! Uses locked אֶרֶץ (H776, ‘land of Benjamin’).
 - *Septuagint (Swete LXX):* `καὶ ὄψεσθε, καὶ ἰδοὺ ἐὰν ἐξέλθωσιν αἱ θυγατέρες τῶν οἰκούντων Σηλὼν χορεύειν ἐν τοῖς χοροῖς, καὶ ἐξελεύσεσθε ἐκ τῶν ἀμπελώνων καὶ ἁρπάσατε ἑαυτοῖς ἀνὴρ γυναῖκα ἀπὸ τῶν θυγατέρων Σηλών, καὶ πορεύεσθε εἰς γῆν Βενιαμείν.`
 
@@ -5726,7 +5726,7 @@
 - *Ketiv/Qere:* Ketiv `לרוב` / Qere `לָרִיב`
 - **Analytical (OAV):** And it shall come-to-pass, when their fathers or their brothers come to contend [lodge-a-complaint] with us, that we will say to them, ‘Be-gracious to us [regarding] them, for we did not take for each man his wife in the battle, nor did you [pl.] yourselves give [them] to them—[otherwise] at this time you [pl.] would be guilty!’”
 - **Literary (OLV):** And if their fathers or brothers come to contend with us, we will say to them, ‘Be gracious to us regarding them, for we did not take a wife for every man in the battle. Besides, you did not give them away yourselves—otherwise you would now be guilty.’”
-- **Dynamic (ODV):** And if their fathers or brothers come to lodge a complaint with us, we will tell them, ‘Please be generous and let us have them, because we did not obtain enough wives for all the men in the battle at Jabesh-gilead; and since you did not give your daughters to them yourselves, you are not guilty of breaking the oath.’”
+- **Dynamic (ODV):** If their fathers or brothers complain to us, we’ll tell them, ‘Please be generous and let us have them, because we didn’t get enough wives in the battle at Jabesh-gilead. Since you didn’t give them away yourselves, you aren’t guilty of breaking the oath.’”
 - *Exegetical Note:* KETIV/QERE #20 (Judg 21:22 — FINAL K/Q PAIR OF JUDGES!): Consonantal Ketiv reads לרוב (lārôb/lĕrôb, orthographic waw/yod variant), while Masoretic Qere reads לָרִיב (lārîb, Qal infinitive construct of רִיב H7378, ‘to contend / bring a legal dispute,’ supported by Swete LXX [B] κρίνεσθαι and overriding automated OSHB gloss ‘displaying contention against him’). Primary tiers strictly follow Qere. Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). CRITICAL OSHB HOMOGRAPH OVERRIDE: Qal imperative חָנּוּנוּ derives from חָנַן I (H2603a, ‘be gracious to us / grant us graciously’; Swete LXX [B] Ἔλεος ποιήσατε ἡμῖν αὐτάς), NOT homograph חָנַן II (‘be loathsome,’ which automated OSHB glosses wrongly supply!). Also overrides ‘desire’ on אוֹ (H176, ‘or’) and archaic ‘thou’ on אַתֶּם (H859). SYNTAX & MORAL CASUISTRY: The elders’ closing defense (כִּי לֹא אַתֶּם נְתַתֶּם לָהֶם כָּעֵת תֶּאְשָׁמוּ) rests on hollow legalistic casuistry—arguing that because the fathers did not actively GIVE their daughters away (they were abducted instead!), they avoid incurring guilt (אָשַׁם H816) under the curse of v. 18 (note Swete LXX [B] misreads כָּעֵת ‘at this time / now’ as ὡς κλῆρος ‘as a lot’).
 - *Septuagint (Swete LXX):* `καὶ ἔσται ὅταν ἔλθωσιν οἱ πατέρες αὐτῶν ἢ οἱ ἀδελφοὶ αὐτῶν κρίνεσθαι πρὸς ὑμᾶς, καὶ ἐροῦμεν αὐτοῖς Ἔλεος ποιήσατε ἡμῖν αὐτάς, ὅτι οὐκ ἐλάβομεν ἀνὴρ γυναῖκα αὐτοῦ ἐν τῇ παρατάξει, ὅτι οὐχ ὑμεῖς ἐδώκατε αὐτοῖς· ὡς κλῆρος πλημμελήσατε.`
 
@@ -5735,7 +5735,7 @@
 
 - **Analytical (OAV):** And [the] sons of Benjamin did so, and they took [lifted] wives according-to their number from the dancing-women whom they carried-off [abducted]; and they went and returned to their inheritance, and they rebuilt the cities and dwelt in them.
 - **Literary (OLV):** So the sons of Benjamin did this; they took wives according to their number from the dancers whom they abducted. Then they went and returned to their inheritance, rebuilt the towns, and settled in them.
-- **Dynamic (ODV):** So the Benjaminites did just that. They took as many wives as they needed from the young women dancing there, carrying them off. Then they returned to their ancestral territory, rebuilt their towns, and settled in them.
+- **Dynamic (ODV):** So the Benjaminites did just that. They carried off as many wives as they needed from the dancers, returned to their ancestral land, rebuilt their towns, and settled there.
 - *Exegetical Note:* Fifth and final WLC paragraph start of ch. 21 (within extant bounds of 4QJudgᵇ [4Q50, DJD XIV], 21:12–25). The narrator exposes the moral ugliness of the scheme in a single blunt legal verb: אֲשֶׁר גָּזָלוּ (‘whom they tore away / robbed / abducted,’ גָּזַל H1497, standard Torah verb for violent robbery in Lev 6:2[5:21]; Deut 28:29; Swete LXX [B] ὧν ἥρπασαν)! Note also the distinctive idiom וַיִּשְׂאוּ נָשִׁים (‘lifted/took wives,’ compare Ruth 1:4; 2 Chr 11:21; Ezra 10:44) for לְמִסְפָּרָם (‘according to their number,’ i.e., 200 wives for the remaining 200 men). Uses locked עָשָׂה (H6213, overriding ‘forasmuch as’ on כֵּן H3651), נַחֲלָה (H5159, ‘inheritance’), and בָּנָה (H1129, ‘rebuilt’), with masculine plural suffix בָּהֶם referring to feminine הֶעָרִים (‘in them,’ Swete LXX [B] ἐν αὐταῖς).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησαν οὕτως οἱ υἱοὶ Βενιαμείν, καὶ ἔλαβον γυναῖκας εἰς ἀριθμὸν αὐτῶν ἀπὸ τῶν χορευουσῶν ὧν ἥρπασαν· καὶ ἐπορεύθησαν καὶ ὑπέστρεψαν εἰς τὴν κληρονομίαν αὐτῶν, καὶ ᾠκοδόμησαν τὰς πόλεις καὶ ἐκάθισαν ἐν αὐταῖς.`
 
@@ -5744,7 +5744,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel went-away [dispersed] from there at that time, each man to his tribe and to his clan; and they went-out from there, each man to his inheritance.
 - **Literary (OLV):** Then the sons of Israel dispersed from there at that time, each man returning to his tribe and clan; and from there they set out, each to his own inheritance.
-- **Dynamic (ODV):** At that time the Israelites also left and dispersed, each man returning to his own tribe and clan, and each heading back to his ancestral property.
+- **Dynamic (ODV):** At that time the Israelites dispersed, each man returning to his own tribe, clan, and ancestral property.
 - *Exegetical Note:* Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Hithpael וַיִּתְהַלְּכוּ (‘dispersed / went their ways,’ הָלַךְ H1980) dissolves the pan-tribal coalition that had gathered ‘as one man’ (20:1, 8, 11), returning every Israelite to his own tribe (locked שֵׁבֶט H7626), clan (מִשְׁפָּחָה H4940), and inheritance (locked נַחֲלָה H5159)—leaving Benjamin physically preserved yet Israel spiritually fractured.
 - *Septuagint (Swete LXX):* `καὶ περιεπάτησαν ἐκεῖθεν οἱ υἱοὶ Ἰσραὴλ ἐν τῷ καιρῷ ἐκείνῳ ἀνὴρ εἰς φυλὴν αὐτοῦ καὶ εἰς συγγενίαν αὐτοῦ, καὶ ἐξῆλθον ἐκεῖθεν ἀνὴρ εἰς κληρονομίαν αὐτοῦ.`
 
@@ -5755,7 +5755,7 @@
 
 - **Analytical (OAV):** In those days there [was] no king in Israel; each man would do [what was] right in his own eyes.
 - **Literary (OLV):** In those days there was no king in Israel; each person would do what was right in his own eyes.
-- **Dynamic (ODV):** In those days Israel had no king; each person did what looked right in their own eyes.
+- **Dynamic (ODV):** In those days there was no king in Israel. Everyone did what was right in their own eyes.
 - *Exegetical Note:* THE FINAL VERSE OF THE BOOK OF JUDGES—repeating the full editorial refrain of 17:6 verbatim across all three tiers (joining half-forms at 18:1 and 19:1; Swete LXX [B] ἐν δὲ ταῖς ἡμέραις ἐκείναις οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ· ἀνὴρ τὸ εὐθὲς ἐνώπιον αὐτοῦ ἐποίει). QUMRAN DSS WITNESS: Extant in fragmentary form at the close of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25), attesting this exact concluding verdict in the late Second Temple Hebrew tradition. Uses locked מֶלֶךְ (H4428, ‘king’) and עָשָׂה (H6213, habitual Qal Yiqtol יַעֲשֶׂה, ‘would do’), overriding automated OSHB gloss ‘spring’ on עַיִן (H5869, ‘eyes’). Measuring Israel’s downward spiral from Joshua’s death through Micah’s shrine, Gibeah’s atrocity, civil war, and the Shiloh abductions against Moses’ warning in Deut 12:8, this stark final sentence closes Judges on an aching theological question—pointing directly forward to Bethlehem in Ruth and to the rise of Israel’s monarchy in 1–2 Samuel.
 - *Septuagint (Swete LXX):* `ἐν δὲ ταῖς ἡμέραις ἐκείναις οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ· ἀνὴρ τὸ εὐθὲς ἐνώπιον αὐτοῦ ἐποίει.`
 

@@ -18,7 +18,7 @@
 
 - **Analytical (OAV):** Paul, a prisoner of Christ [Anointed] Jesus, and Timothy the brother, to Philemon, our beloved and fellow-worker,
 - **Literary (OLV):** Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our beloved fellow worker,
-- **Dynamic (ODV):** From Paul, a prisoner for Christ Jesus, together with our brother Timothy, to our dear friend and coworker Philemon,
+- **Dynamic (ODV):** From Paul, a prisoner for Christ Jesus, and our brother Timothy, to our dear friend and coworker Philemon,
 - *Exegetical Note:* Uniquely among his letters, Paul omits his customary title ἀπόστολος and introduces himself as δέσμιος Χριστοῦ Ἰησοῦ (‘a prisoner belonging to / bound for Christ Jesus’), deliberately choosing moral appeal over apostolic command (cf. vv. 8–9). Singular ὁ ἀδελφός (‘the brother’) identifies Timothy as co-sender, while Philemon is honored both personally (ἀγαπητός) and missionally (συνεργός, ‘fellow worker’).
 
 ### Philemon 1:2
@@ -26,7 +26,7 @@
 
 - **Analytical (OAV):** and to Apphia the sister, and to Archippus our fellow-soldier, and to the assembly [church] in your house:
 - **Literary (OLV):** and to Apphia our sister, and to Archippus our fellow soldier, and to the church meeting in your house:
-- **Dynamic (ODV):** to our sister Apphia, to Archippus our comrade in the struggle, and to the gathering of believers that meets in your home:
+- **Dynamic (ODV):** our sister Apphia, our fellow soldier Archippus, and the church meeting in your home:
 - *Exegetical Note:* Addressing Apphia (likely Philemon’s wife), Archippus (cf. Col 4:17), and the entire house assembly (ἡ κατ’ οἶκόν σου ἐκκλησία) turns a private slaveholding dispute into a public congregational matter in Colossae. SR-GNT reads Ἀπφίᾳ, τῇ ἀδελφῇ (‘Apphia the sister,’ supported by ℵ, A, D*, P, Ψ), whereas the Byzantine Majority Text reads Ἀπφίᾳ τῇ ἀγαπητῇ (‘Apphia the beloved’), assimilating to v. 1.
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ Ἀπφίᾳ τῇ ἀγαπητῇ, καὶ Ἀρχίππῳ τῷ συστρατιώτῃ ἡμῶν, καὶ τῇ κατ’ οἶκόν σου ἐκκλησίᾳ·`
 
@@ -35,7 +35,7 @@
 
 - **Analytical (OAV):** grace to you and peace from God our Father and [the] Lord Jesus Christ.
 - **Literary (OLV):** grace to you and peace from God our Father and the Lord Jesus Christ.
-- **Dynamic (ODV):** May grace and peace be yours from God our Father and the Lord Jesus Christ.
+- **Dynamic (ODV):** Grace and peace from God our Father and the Lord Jesus Christ.
 - *Exegetical Note:* Paul’s signature epistolary blessing fuses Hellenistic χαίρειν (‘greeting’) transformed into theological χάρις (‘grace’) with Hebraic שָׁלוֹם / εἰρήνη (‘peace/wholeness’). Plural ὑμῖν embraces the whole household church, placing God the Father and the Lord Jesus Christ under a single preposition ἀπό as the joint source of saving favor.
 
 ## Thanksgiving for Philemon’s Love and Faith (1:4–7)
@@ -45,7 +45,7 @@
 
 - **Analytical (OAV):** I give-thanks to my God always, making mention of you in my prayers,
 - **Literary (OLV):** I thank my God always whenever I remember you in my prayers,
-- **Dynamic (ODV):** I constantly thank my God every time I bring you up in my prayers,
+- **Dynamic (ODV):** I always thank my God whenever I pray for you.
 - *Exegetical Note:* Singular σου (‘of you’) shifts focus directly to Philemon. Present indicative Εὐχαριστῶ paired with present middle participle μνείαν σου ποιούμενος (‘making remembrance/mention of you’) establishes habitual intercession; πάντοτε (‘always’) can modify either the main verb or the participle (both senses reinforce uninterrupted gratitude).
 
 ### Philemon 1:5
@@ -53,7 +53,7 @@
 
 - **Analytical (OAV):** hearing of your love and the faith which you have toward the Lord Jesus and toward all the holy-ones,
 - **Literary (OLV):** for I keep hearing of your love and of the faith you hold toward the Lord Jesus and for all the saints,
-- **Dynamic (ODV):** because I keep hearing about your faith in the Lord Jesus and your love for all of God’s holy people.
+- **Dynamic (ODV):** I keep hearing about your faith in the Lord Jesus and your love for all God’s holy people.
 - *Exegetical Note:* Notice the classic Pauline chiasm (ABBA): love (A) and faith (B) → toward the Lord Jesus (B′) and toward all the holy ones (A′). Faith is directed vertically to the Lord Jesus, while love flows horizontally toward all God’s consecrated people (οἱ ἅγιοι), though πίστις can also carry ‘faithfulness/loyalty’ toward the saints. SR-GNT reads εἰς τὸν Κύριον Ἰησοῦν (ℵ, A, C, P), whereas the Byzantine Majority Text reads πρὸς τὸν κύριον Ἰησοῦν to differentiate the two prepositions.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἀκούων σου τὴν ἀγάπην, καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους,`
 
@@ -61,8 +61,8 @@
 > **Greek:** ὅπως ἡ κοινωνία τῆς πίστεώς σου, ἐνεργὴς γένηται ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν.
 
 - **Analytical (OAV):** so that the fellowship [partnership] of your faith may become effective in full-knowledge of every good [thing] that [is] in us unto Christ.
-- **Literary (OLV):** and I pray that the partnership of your faith may prove active in the full knowledge of every good thing that is in us unto Christ.
-- **Dynamic (ODV):** I pray that your partnership in the faith will grow effective as you deeply recognize every blessing we share for the honor of Christ.
+- **Literary (OLV):** and I pray that the partnership of your faith may prove active in the full knowledge of every good thing that is in us for Christ.
+- **Dynamic (ODV):** I pray your partnership in faith grows effective as you grasp every good thing we share for Christ.
 - *Exegetical Note:* Dense prayer clause linking κοινωνία (‘shared partnership/generous fellowship,’ cf. v. 17) with ἐπίγνωσις (‘penetrative full knowledge’). Preposition εἰς Χριστόν denotes direction/goal (‘leading unto Christ’s honor’). SR-GNT reads τοῦ ἐν ἡμῖν εἰς Χριστόν (‘which is in us unto Christ,’ ℵ, A, C, P, 048; some witnesses read ἐν ὑμῖν ‘in you’), whereas the Byzantine Majority Text expands the ending to εἰς χριστὸν Ἰησοῦν.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς χριστὸν Ἰησοῦν.`
 
@@ -71,7 +71,7 @@
 
 - **Analytical (OAV):** For much joy I had and encouragement [exhortation] upon your love, because the inward-parts [affections] of the holy-ones have-been-refreshed through you, brother.
 - **Literary (OLV):** For I had great joy and encouragement from your love, because the hearts of the saints have been refreshed through you, brother.
-- **Dynamic (ODV):** Your love has brought me tremendous joy and comfort, my brother, because you have refreshed the tender hearts of God’s holy people.
+- **Dynamic (ODV):** Your love brought me great joy and comfort, brother. You’ve refreshed the hearts of God’s holy people.
 - *Exegetical Note:* First of three pivotal occurrences of σπλάγχνα (‘inward parts/viscera,’ seat of tender emotion, vv. 7, 12, 20), setting up Paul’s climactic plea in v. 20 (ἀνάπαυσόν μου τὰ σπλάγχνα). Perfect passive ἀναπέπαυται (‘have been refreshed [and remain comforted]’) evokes giving rest to weary travelers. SR-GNT reads Χαρὰν γὰρ πολλὴν ἔσχον (‘For I had much joy,’ ℵ, A, C, D*, P), whereas the Byzantine Majority Text reads Χάριν γὰρ ἔχομεν πολλὴν (‘For we have much gratitude/thanks’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Χάριν γὰρ ἔχομεν πολλὴν καὶ παράκλησιν ἐπὶ τῇ ἀγάπῃ σου, ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ.`
 
@@ -82,7 +82,7 @@
 
 - **Analytical (OAV):** Therefore, having much boldness in Christ to command you what is fitting,
 - **Literary (OLV):** Accordingly, although in Christ I have every boldness to command you to do what is fitting,
-- **Dynamic (ODV):** Because of this, even though my standing in Christ gives me full boldness to order you to do what is right,
+- **Dynamic (ODV):** Because of that, my standing in Christ gives me full boldness to order you to do what’s right.
 - *Exegetical Note:* Concessive present participle ἔχων frames Paul’s rhetorical restraint: ἐν Χριστῷ παρρησίαν (‘frank, fearless authority in Christ’) would permit him to issue an apostolic order (ἐπιτάσσειν) regarding τὸ ἀνῆκον (‘what is morally due/fitting,’ cf. Col 3:18). Instead, he sets command aside in v. 9.
 
 ### Philemon 1:9
@@ -90,7 +90,7 @@
 
 - **Analytical (OAV):** on account of love I rather appeal—being such a one as Paul, an aged-man, and now also a prisoner of Christ Jesus—
 - **Literary (OLV):** yet for love’s sake I appeal to you instead—being none other than Paul, an old man, and now a prisoner of Christ Jesus as well—
-- **Dynamic (ODV):** out of love I prefer to make a personal plea instead—simply as Paul, an aging man who is now also in chains for Christ Jesus.
+- **Dynamic (ODV):** Yet out of love I’d rather make a personal plea. It’s just me, Paul, an old man and now a prisoner for Christ Jesus.
 - *Exegetical Note:* Paul invokes love (διὰ τὴν ἀγάπην) and employs παρακαλῶ (‘appeal/entreat,’ repeated in v. 10). Noun πρεσβύτης means ‘aged man’ (LSJ; Abbott-Smith p. 377), though in Koine spelling πρεσβύτης and πρεσβευτής (‘ambassador,’ cf. Eph 6:20) frequently overlapped, so early hearers may have caught both Paul’s weathered age and his ambassadorial dignity. SR-GNT reads Χριστοῦ Ἰησοῦ (ℵ, A, D*, P); the Byzantine Majority Text transposes to Ἰησοῦ χριστοῦ.
 - *Byzantine Majority ($\mathfrak{M}$):* `διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ, τοιοῦτος ὢν ὡς Παῦλος πρεσβύτης, νυνὶ δὲ καὶ δέσμιος Ἰησοῦ χριστοῦ.`
 
@@ -99,7 +99,7 @@
 
 - **Analytical (OAV):** I appeal to you concerning my child, whom I begot in the chains—Onesimus—
 - **Literary (OLV):** I appeal to you on behalf of my own child, whom I fathered while in chains, Onesimus,
-- **Dynamic (ODV):** I am pleading with you for my own spiritual child, whom I brought to new life while in prison—Onesimus.
+- **Dynamic (ODV):** I’m pleading for my child, whom I brought to faith in prison: Onesimus.
 - *Exegetical Note:* With masterful suspense, Paul withholds the slave’s name until the very last word of the clause (Ὀνήσιμον), first claiming him with tender fatherly language (τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα, ‘my child whom I fathered’ in the gospel, cf. 1 Cor 4:15). SR-GNT reads ἐν τοῖς δεσμοῖς (‘in the chains,’ ℵ*, A), whereas the Byzantine Majority Text adds μου (‘in my chains’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς μου, Ὀνήσιμον,`
 
@@ -108,7 +108,7 @@
 
 - **Analytical (OAV):** the [one] once useless to you, yet now useful both to you and to me,
 - **Literary (OLV):** who once was useless to you, yet now is truly useful to you and to me alike.
-- **Dynamic (ODV):** Once he was useless to you, despite his name, yet now he has become truly useful to both you and me.
+- **Dynamic (ODV):** Once he was useless to you, yet now he’s genuinely useful to both of us.
 - *Exegetical Note:* A famous Greek wordplay on the common slave name Ὀνήσιμος (‘Useful / Profitable,’ from ὀνίνημι, echoed again in v. 20’s ὀναίμην): once ἄχρηστος (‘useless/unserviceable’), he has been transformed in Christ into εὔχρηστος (‘genuinely useful/well-fitted for service’). In Koine itacism, εὔχρηστος also chimed audibly with Χριστός (‘Christ’). Note verse division: SR-GNT ends v. 11 at εὔχρηστον (matching ℵ, A, C), whereas the Byzantine Majority Text appends ὃν ἀνέπεμψα (‘whom I sent back’) to the close of v. 11.
 - *Byzantine Majority ($\mathfrak{M}$):* `τόν ποτέ σοι ἄχρηστον, νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον, ὃν ἀνέπεμψα·`
 
@@ -117,7 +117,7 @@
 
 - **Analytical (OAV):** whom I sent-back to you, him—that is, my own inward-parts [affections]—
 - **Literary (OLV):** I am sending him back to you—him, that is, my very own heart—
-- **Dynamic (ODV):** I am sending him back to you now, and sending him is like sending my own very heart.
+- **Dynamic (ODV):** I’m sending him back, and it feels like sending my own heart.
 - *Exegetical Note:* Epistolary aorist ἀνέπεμψα (‘I have sent back / am sending back’ from the recipient’s reading perspective; note legal overtone of referring a case to a competent authority). Paul identifies Onesimus directly as τὰ ἐμὰ σπλάγχνα (‘my very heart / deepest affections,’ echoing v. 7). SR-GNT preserves the abrupt, emotionally charged Alexandrian syntax ὃν ἀνέπεμψά σοι αὐτόν, τοῦτ’ ἔστιν τὰ ἐμὰ σπλάγχνα (ℵ*, A, 048; anacoluthon without an imperative here), whereas the Byzantine Majority Text smooths it by adding σὺ δὲ ... προσλαβοῦ (‘and you welcome him,’ borrowing from v. 17).
 - *Byzantine Majority ($\mathfrak{M}$):* `σὺ δὲ αὐτόν, τοῦτ’ ἔστιν τὰ ἐμὰ σπλάγχνα, προσλαβοῦ·`
 
@@ -126,7 +126,7 @@
 
 - **Analytical (OAV):** whom I myself was wishing to keep-back for myself, so that on behalf of you he might serve me in the chains of the good-news [gospel],
 - **Literary (OLV):** whom I myself would have liked to keep with me, so that in your stead he might serve me while I am bound in chains for the gospel,
-- **Dynamic (ODV):** I really wanted to keep him here with me so that he could serve me in your place while I am in chains for the good news,
+- **Dynamic (ODV):** I wanted to keep him here to serve me in your place while I’m chained for the good news.
 - *Exegetical Note:* Imperfect ἐβουλόμην expresses a genuine, unfulfilled wish (‘I was wanting / would gladly have kept’) in contrast to decisive aorist ἠθέλησα in v. 14. Present subjunctive διακονῇ (‘might continually serve’) with ὑπὲρ σοῦ (‘on your behalf / in your stead’) gently signals how Philemon could still release Onesimus for gospel service. SR-GNT reads ὑπὲρ σοῦ μοι διακονῇ (ℵ, A, C, D*); the Byzantine Majority Text places μοι after διακονῇ.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, ἵνα ὑπὲρ σοῦ διακονῇ μοι ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου·`
 
@@ -135,7 +135,7 @@
 
 - **Analytical (OAV):** yet apart from your consent nothing I willed to do, so that your good [deed] might not be as according-to necessity, but according-to free-will.
 - **Literary (OLV):** yet without your consent I chose to do nothing, so that your goodness might not be as though by compulsion, but of your own free will.
-- **Dynamic (ODV):** but I refused to do anything without your agreement, so that any kindness you show would come freely from your heart rather than under pressure.
+- **Dynamic (ODV):** But I wouldn’t do anything without your consent. Any kindness you show should come freely, not under pressure.
 - *Exegetical Note:* Aorist ἠθέλησα (‘I resolved/chose’) marks Paul’s firm respect for Philemon’s γνώμη (‘judgment, consent’). Contrast between κατὰ ἀνάγκην (‘under compulsion/obligation’) and κατὰ ἑκούσιον (‘voluntarily, of free will’) underscores that Christian ethics must flow from willing love rather than coercion.
 
 ### Philemon 1:15
@@ -143,7 +143,7 @@
 
 - **Analytical (OAV):** For perhaps on account of this he was separated for an hour, so that forever you might have-him-back,
 - **Literary (OLV):** Perhaps for this very reason he was separated from you for a brief while, so that you might regain him forever—
-- **Dynamic (ODV):** Perhaps the very reason he was separated from you for a short time was so that you could have him back permanently—
+- **Dynamic (ODV):** Maybe he was separated from you briefly so you could have him back for good,
 - *Exegetical Note:* Tactful divine passive ἐχωρίσθη (‘he was parted/separated’—avoiding the harsh legal label ‘fled as a runaway’) points gently to God’s overruling providence (cf. Gen 45:5–8). Temporal contrast πρὸς ὥραν (‘for an hour/brief season’) vs. αἰώνιον (‘eternal/forever’) pairs with commercial verb ἀπέχω (‘receive in full’), foreshadowing the financial metaphor of vv. 18–19.
 
 ### Philemon 1:16
@@ -151,7 +151,7 @@
 
 - **Analytical (OAV):** no longer as a slave, but above a slave, a beloved brother, especially to me, and how much more to you, both in flesh and in [the] Lord.
 - **Literary (OLV):** no longer as a slave, but more than a slave—a beloved brother, especially to me, yet how much more to you, both in the flesh and in the Lord.
-- **Dynamic (ODV):** no longer as a slave, but far more than a slave: a dearly loved brother. He means so much to me, and he will mean even more to you, both as a human member of your household and as a fellow believer in the Lord.
+- **Dynamic (ODV):** no longer as a slave, but more than a slave: a beloved brother. He means so much to me, and even more to you, both in earthly life and in the Lord.
 - *Exegetical Note:* The theological summit of the letter: under Greco-Roman law Philemon held absolute power over a δοῦλος (‘slave’), yet Paul redefines Onesimus’s identity as ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν (‘above a slave, a beloved brother’). The double sphere καὶ ἐν σαρκὶ καὶ ἐν Κυρίῳ (‘both in human/earthly life and in the Lord’) insists that new-creation kinship cannot remain abstractly spiritual—it must transform tangible social reality.
 - *Byzantine Majority ($\mathfrak{M}$):* `οὐκέτι ὡς δοῦλον, ἀλλ’ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ.`
 
@@ -162,7 +162,7 @@
 
 - **Analytical (OAV):** If therefore you hold me [as] a partner, receive him as myself.
 - **Literary (OLV):** If, then, you count me a partner, receive him as you would myself.
-- **Dynamic (ODV):** So if you truly consider me your partner, welcome him with the same warmth you would show me.
+- **Dynamic (ODV):** So if you count me your partner, welcome him as you’d welcome me.
 - *Exegetical Note:* First-class conditional clause Εἰ οὖν με ἔχεις κοινωνόν assumes the partnership (κοινωνός, cognate with v. 6’s κοινωνία, carrying both commercial-associate and gospel-fellowship resonance). Aorist middle imperative προσλαβοῦ (‘receive warmly into your fellowship/home,’ cf. Rom 14:1; 15:7) places Onesimus on full parity with Paul himself (ὡς ἐμέ).
 
 ### Philemon 1:18
@@ -170,7 +170,7 @@
 
 - **Analytical (OAV):** And if in anything he wronged you or owes [you], charge this to me.
 - **Literary (OLV):** And if he wronged you in anything or owes you anything, enter that to my account.
-- **Dynamic (ODV):** If he has wronged you in any way or owes you money, put it on my account.
+- **Dynamic (ODV):** If he wronged you or owes you anything, charge it to me.
 - *Exegetical Note:* Without confirming guilt (diplomatic conditional Εἰ δέ τι), Paul steps in as legal guarantor using the mercantile accounting term ἐλλογάω (‘enter to one’s debit/account’; cf. Rom 5:13). SR-GNT reads the rare -άω imperative ἐλλόγα (ℵ, A, C, D*), whereas the Byzantine Majority Text normalizes to -έω form ἐλλόγει.
 - *Byzantine Majority ($\mathfrak{M}$):* `Εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει, τοῦτο ἐμοὶ ἐλλόγει·`
 
@@ -179,7 +179,7 @@
 
 - **Analytical (OAV):** I, Paul, wrote with my own hand: I myself will repay—that I may not say to you that even yourself to me you owe-in-addition.
 - **Literary (OLV):** I, Paul, write this with my own hand: I will repay it—not to mention that you owe me your very self as well.
-- **Dynamic (ODV):** I, Paul, am writing this pledge in my own handwriting: I will pay it back—though I need hardly remind you that you owe me your very own life.
+- **Dynamic (ODV):** I, Paul, wrote this with my own hand: I’ll pay it back. Not to mention you owe me your very self.
 - *Exegetical Note:* Taking the pen himself (ἔγραψα τῇ ἐμῇ χειρί, epistolary aorist), Paul executes a legally binding promissory note (χειρόγραφον, ἐγὼ ἀποτίσω ‘I will pay in full’), then adds a masterstroke of gentle paraleipsis (ἵνα μὴ λέγω): Philemon owes his own eternal life in Christ (σεαυτόν) as an additional debt (προσοφείλεις) to Paul’s evangelism.
 
 ### Philemon 1:20
@@ -187,7 +187,7 @@
 
 - **Analytical (OAV):** Yes, brother, may I have-benefit from you in [the] Lord; refresh my inward-parts [affections] in Christ.
 - **Literary (OLV):** Yes, brother, may I have this benefit from you in the Lord; refresh my heart in Christ.
-- **Dynamic (ODV):** Yes, my brother, do me this favor in the Lord—bring deep refreshment to my heart in Christ.
+- **Dynamic (ODV):** Yes, brother, do me this favor in the Lord. Refresh my heart in Christ.
 - *Exegetical Note:* Second subtle pun on Onesimus’s name: aorist middle optative ὀναίμην (from ὀνίνημι, ‘may I receive profit/joy/benefit from you!’) directly echoes Ὀνήσιμος (‘Useful’). The imperative ἀνάπαυσόν μου τὰ σπλάγχνα (‘refresh my heart/affections’) closes the emotional arc opened in vv. 7 and 12. SR-GNT reads ἐν Χριστῷ (ℵ, A, C, D*, P), whereas the Byzantine Majority Text repeats ἐν κυρίῳ from the preceding clause.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ναί, ἀδελφέ, ἐγώ σου ὀναίμην ἐν κυρίῳ· ἀνάπαυσόν μου τὰ σπλάγχνα ἐν κυρίῳ.`
 
@@ -196,7 +196,7 @@
 
 - **Analytical (OAV):** Having-confidence in your obedience I wrote to you, knowing that even beyond what [things] I say you will do.
 - **Literary (OLV):** Assured of your obedience, I am writing to you, knowing that you will do even beyond what I say.
-- **Dynamic (ODV):** I am writing with complete confidence that you will respond willingly—indeed, I know you will go even further than what I am asking.
+- **Dynamic (ODV):** I’m writing sure you’ll respond willingly. I know you’ll do even more than I’m asking.
 - *Exegetical Note:* Perfect active participle Πεποιθώς (‘standing persuaded/confident’) combines with perfect εἰδώς (‘knowing’). The phrase ὑπὲρ ἃ λέγω (‘beyond the things I say’) famously leaves room for manumission or releasing Onesimus to assist Paul’s gospel mission without Paul imposing it by command. SR-GNT reads plural relative ἃ (ℵ, A, C, P); the Byzantine Majority Text reads singular ὃ.
 - *Byzantine Majority ($\mathfrak{M}$):* `Πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι, εἰδὼς ὅτι καὶ ὑπὲρ ὃ λέγω ποιήσεις.`
 
@@ -205,7 +205,7 @@
 
 - **Analytical (OAV):** And at-the-same-time also prepare for me a guest-room, for I hope that through your [plural] prayers I shall be graciously-given to you [plural].
 - **Literary (OLV):** At the same time, prepare a guest room for me as well, for I hope that through your prayers I will be graciously restored to you.
-- **Dynamic (ODV):** One more thing: get a guest room ready for me, because I trust that through all your prayers God will graciously restore me to you.
+- **Dynamic (ODV):** Also, get a guest room ready for me. I hope God will answer your prayers and send me back to you.
 - *Exegetical Note:* Present imperative ἑτοίμαζε (‘prepare’) for ξενία (‘hospitality/guest lodging’) adds warm personal anticipation—and gentle accountability! Notice the shift back to plural ὑμῶν / ὑμῖν (the entire house church of v. 2) and divine passive future χαρισθήσομαι (cognate with χάρις, ‘I shall be granted as a gracious gift’).
 
 ## Final Greetings and Benediction (1:23–25)
@@ -215,7 +215,7 @@
 
 - **Analytical (OAV):** Epaphras greets you, my fellow-captive in Christ Jesus,
 - **Literary (OLV):** Epaphras, my fellow prisoner in Christ Jesus, sends you greetings,
-- **Dynamic (ODV):** Epaphras, who is a fellow prisoner with me for Christ Jesus, sends you his greetings,
+- **Dynamic (ODV):** Epaphras, my fellow prisoner in Christ Jesus, sends greetings.
 - *Exegetical Note:* Epaphras, evangelist of the Lycus Valley churches (Col 1:7; 4:12–13), is called ὁ συναιχμάλωτός μου (‘my fellow prisoner of war / fellow captive’). SR-GNT reads singular verb Ἀσπάζεται agreeing with the first named subject (ℵ, A, C, D*, P), whereas the Byzantine Majority Text conforms to plural Ἀσπάζονται anticipating the four coworkers in v. 24.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ἀσπάζονταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου ἐν χριστῷ Ἰησοῦ,`
 
@@ -224,7 +224,7 @@
 
 - **Analytical (OAV):** Mark, Aristarchus, Demas, Luke, my fellow-workers.
 - **Literary (OLV):** as do Mark, Aristarchus, Demas, and Luke, my fellow workers.
-- **Dynamic (ODV):** and so do my coworkers Mark, Aristarchus, Demas, and Luke.
+- **Dynamic (ODV):** So do my coworkers Mark, Aristarchus, Demas, and Luke.
 - *Exegetical Note:* The exact same circle of companions named in Col 4:10–14 (minus Jesus Justus), confirming the tight historical link between Philemon and Colossians dispatched together via Tychicus and Onesimus (Col 4:7–9).
 
 ### Philemon 1:25
@@ -379,8 +379,8 @@
 - Comparative of πρέσβυς (‘older’; LSJ; Abbott-Smith p. 377), occurring 5× in 1 Timothy and Titus (plus πρεσβυτέριον ‘council of elders’ 1× in 1 Tim 4:14; cf. πρεσβύτης ‘aged man’ in Titus 2:2; Phlm 9). Context clearly distinguishes generational age (‘older man’ / ‘older women’, 1 Tim 5:1–2) from recognized congregational leadership (‘elders’, 1 Tim 5:17, 19; Titus 1:5).
 
 ### διάκονος (*diakonos*) — 12×
-- **Locked Renderings:** OAV: *servant (or: deacon)* | OLV: *servant (or: deacon)* | ODV: *servant [or: deacon]*
-- Ordinary Koine term for an attendant, agent, or table-servant (LSJ I–II; Abbott-Smith p. 108), occurring 12× across six epistles (cognates διακονία 5×, διακονέω 4×). Refers both to general gospel ministry—Paul himself, Tychicus, Epaphras, Timothy (Eph 3:7; 6:21; Col 1:7, 23, 25; 1 Tim 4:6)—and to the recognized local congregational office paired with overseers in Phil 1:1 and 1 Tim 3:8, 12 (‘deacon’).
+- **Locked Renderings:** OAV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)* | OLV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)* | ODV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)*
+- Ordinary Koine term for an attendant, agent, or table-servant (LSJ I–II; Abbott-Smith p. 108), occurring 12× across six epistles (cognates διακονία 5×, διακονέω 4×). Refers both to general gospel ministry—Paul himself, Tychicus, Epaphras, Timothy (Eph 3:7; 6:21; Col 1:7, 23, 25; 1 Tim 4:6)—and to the recognized local congregational office paired with overseers in Phil 1:1 and 1 Tim 3:8, 12 (‘deacon’). Under Charter §4.2, whenever διάκονος is ambiguous between general service and formal office (e.g., Phoebe in Rom 16:1), all three tiers render ‘servant’ and document ‘deacon’ as a lexical alternative in the apparatus.
 
 ### διδασκαλία (*didaskalia*) — 17×
 - **Locked Renderings:** OAV: *teaching* | OLV: *teaching (or: doctrine)* | ODV: *teaching / sound instruction*
@@ -391,8 +391,8 @@
 - Occurs exclusively in the plural (τὰ ἔθνη, 21/21 occurrences across 6 books), translating Hebrew גּוֹיִם (gôyîm, ‘nations’ outside Israel; Abbott-Smith p. 130). In Galatians and Ephesians it highlights the dramatic redemptive inclusion of non-Jews into Abraham’s blessing and Israel’s commonwealth without Torah circumcision (Gal 2:14–15; 3:8, 14; Eph 2:11; 3:6–8); in missionary notices (1 Tim 3:16; 2 Tim 4:17) ‘nations’ captures the universal horizon.
 
 ### ἀδελφός (ἀδελφοί) (*adelphos (adelphoi)*) — 63×
-- **Locked Renderings:** OAV: *brother / brothers* | OLV: *brother / brothers and sisters* | ODV: *brother / brothers and sisters*
-- Paul’s warmest fictive-kinship address for fellow believers (63× across 9 books; absent only from Titus), comprising 14 singular occurrences (specific male individuals, e.g., Timothy, Tychicus, Epaphroditus, Onesimus) and 49 plural occurrences (ἀδελφοί). Because Koine Greek uses masculine plural ἀδελφοί inclusively for mixed groups of men and women (LSJ I.2; Abbott-Smith p. 9), OAV preserves literal ‘brothers’ while OLV and ODV render inclusive ‘brothers and sisters’ whenever the congregation as a whole is addressed (note 1 Tim 5:1–2 explicitly pairs ἀδελφούς and ἀδελφάς).
+- **Locked Renderings:** OAV: *brother / brothers* | OLV: *brother / brothers* | ODV: *brother / brothers and sisters*
+- Paul’s warmest fictive-kinship address for fellow believers (63× across 9 books; absent only from Titus), comprising 14 singular occurrences (specific male individuals, e.g., Timothy, Tychicus, Epaphroditus, Onesimus) and 49 plural occurrences (ἀδελφοί). Because Koine Greek uses masculine plural ἀδελφοί inclusively for mixed groups of men and women (LSJ I.2; Abbott-Smith p. 9), Under Charter §4.2, both OAV and OLV preserve literal ‘brothers’ wherever the Greek does not specify sisters, while ODV may render idiomatic ‘brothers and sisters’ when addressing a mixed congregation (note 1 Tim 5:1–2 explicitly pairs ἀδελφούς and ἀδελφάς).
 
 ### οἰκονομία (*oikonomia*) — 5×
 - **Locked Renderings:** OAV: *stewardship [household-administration]* | OLV: *stewardship / plan (administration)* | ODV: *divine plan / entrusted stewardship*
@@ -447,8 +447,8 @@
 - In classical Greek, ‘announcement’ or ‘undertaking’ (LSJ I–II); in Paul (16× across Gal 10×, Eph 4×, 1 Tim 4:8, 2 Tim 1:1), God’s unilateral, irrevocable covenant pledge—specifically the promise made to Abraham and his seed (Gal 3:14–29; 4:23–28) and sealed by the promised Holy Spirit (Eph 1:13; 2:12; 3:6; Abbott-Smith p. 161).
 
 ### υἱοθεσία (*huiothesia*) — 2×
-- **Locked Renderings:** OAV: *adoption-as-sons* | OLV: *adoption as sons (or: adoption as children)* | ODV: *adoption as God’s children*
-- Distinctively Pauline legal metaphor drawn from Greco-Roman civic adoption inscriptions (υἱός + τίθημι, ‘placing as a full legal son and heir’; LSJ; Abbott-Smith p. 454). Occurs 2× in this subcorpus (Gal 4:5; Eph 1:5; elsewhere only Rom 8:15, 23; 9:4). Because first-century inheritance law vested full heirship in the status of ‘son’ regardless of gender (cf. Gal 3:28), OAV locks ‘adoption-as-sons’, OLV preserves ‘adoption as sons’ (with apparatus note on inclusive heirship), and ODV renders ‘adoption as God’s children’.
+- **Locked Renderings:** OAV: *adoption-as-sons* | OLV: *adoption as sons* | ODV: *adoption as sons*
+- Distinctively Pauline legal metaphor drawn from Greco-Roman civic adoption inscriptions (υἱός + τίθημι, ‘placing as a full legal son and heir’; LSJ; Abbott-Smith p. 454). Occurs 2× in this subcorpus (Gal 4:5; Eph 1:5; elsewhere only Rom 8:15, 23; 9:4). Because first-century inheritance law vested full heirship in the status of ‘son’ regardless of gender (cf. Gal 3:28), OAV locks ‘adoption-as-sons’, OLV preserves ‘adoption as sons’ (with apparatus note on inclusive heirship), and under Charter §4.2, ODV also retains ‘adoption as sons’ to preserve the legal heirship metaphor.
 
 ### ἐπίγνωσις (*epignōsis*) — 12×
 - **Locked Renderings:** OAV: *full-knowledge* | OLV: *knowledge (full knowledge)* | ODV: *deep knowledge / true understanding*

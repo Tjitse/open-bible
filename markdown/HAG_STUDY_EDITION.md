@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** In [the] year two of Darius the king, in the sixth month, on day one of the month, [the] word of YHWH came by [the] hand of Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the great priest, saying:
 - **Literary (OLV):** In the second year of King Darius, in the sixth month, on the first day of the month, the word of Yahweh came by the hand of Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, saying:
-- **Dynamic (ODV):** On the first day of the sixth month, during the second year of King Darius’s reign, Yahweh sent a message through the prophet Haggai to Zerubbabel son of Shealtiel, the governor of Judah, and to Joshua son of Jehozadak, the high priest:
+- **Dynamic (ODV):** On the first day of the sixth month, in King Darius’s second year, Yahweh spoke through the prophet Haggai. His message went to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest:
 - *Exegetical Note:* Opens the Book of Haggai with a precise Persian-era regnal date formula and an initial Masoretic paragraph break. The second year of Darius I Hystaspes (522–486 BCE), sixth month (Elul), first day corresponds to August 29, 520 BCE—the festival of the New Moon (חֹדֶשׁ, H2320), when Judeans gathered at the ruined temple site. The phrase בְּיַד־חַגַּי (‘by the hand of Haggai,’ H3027 + H2292, from חַג ‘festival,’ perhaps ‘Festal’) presents the prophet as Yahweh’s authorized instrument. Two post-exilic leaders receive the oracle: Zerubbabel (זְרֻבָּבֶל, H2216, Akkadian Zēr-Bābili ‘offspring of Babylon’), grandson of King Jehoiachin and Persian-appointed פֶּחָה (‘governor,’ H6346; Swete Septuagint softens the imperial title to ἐκ φυλῆς Ἰούδα ‘from the tribe of Judah’), and Joshua (יְהוֹשֻׁעַ, H3091, spelled Jeshua in Ezra–Nehemiah), bearing the post-exilic title הַכֹּהֵן הַגָּדוֹל (‘the high priest,’ literally ‘the great priest,’ H3548 + H1419).
 - *Septuagint (Swete LXX):* `ΕΝ τῷ δευτέρῳ ἔτει ἐπὶ Δαρίου τοῦ βασιλέως ἐν τῷ μηνὶ τῷ ἕκτῳ μιᾷ τοῦ μηνὸς ἐγένετο λόγος Κυρίου ἐν χειρὶ Ἁγγαίου τοῦ προφήτου λέγων Εἰπὸν πρὸς Ζοροβαβὲλ τὸν τοῦ Σαλαθιὴλ ἐκ φυλῆς Ἰούδα καὶ πρὸς Ἰησοῦν τὸν τοῦ Ἰωσεδὲκ τὸν ἱερέα τὸν μέγαν λέγων`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** Thus has YHWH of Hosts spoken, saying: “This people have said, ‘Not [the] time of coming, [the] time of [the] house of YHWH to be built.’”
 - **Literary (OLV):** Thus says Yahweh of Hosts: “This people say, ‘The time has not yet come—the time for the house of Yahweh to be rebuilt.’”
-- **Dynamic (ODV):** This is what Yahweh of Hosts says: “These people keep saying, ‘The right time has not arrived yet—it is not time to rebuild the house of Yahweh.’”
+- **Dynamic (ODV):** Yahweh of Hosts says: “These people say, ‘The time has not yet come. It is not time to rebuild Yahweh’s house.’”
 - *Exegetical Note:* Introduces the book’s dominant divine epithet יְהוָה צְבָאוֹת (‘Yahweh of Hosts,’ H3068 + H6635; Swete Septuagint Κύριος Παντοκράτωρ), which appears fourteen times across Haggai’s thirty-eight verses to underscore cosmic sovereignty amid Judah’s fragile Persian-province status. Referring to Judah coolly as הָעָם הַזֶּה (‘this people,’ H5971 + H2088) rather than ‘my people’ signals covenant estrangement (cf. Isa 6:9; Jer 14:10). The quoted excuse לֹא עֶת־בֹּא עֶת־בֵּית יְהוָה לְהִבָּנוֹת is syntactically compressed—literally ‘not time-of coming, time-of the house of Yahweh to be built’ (Qal infinitive construct בֹּא from בּוֹא H935 + Niphal infinitive construct לְהִבָּנוֹת from בָּנָה H1129; Swete Septuagint smooths the repetition to Οὐχ ἥκει ὁ καιρὸς τοῦ οἰκοδομῆσαι τὸν οἶκον Κυρίου). Perhaps citing Jeremiah’s seventy-year prophecy (Jer 25:11; 29:10; cf. 586–520 BCE = 66 years) alongside crop failures and regional opposition (Ezra 4), the returnees excused eighteen years of delay since Cyrus’s decree.
 - *Septuagint (Swete LXX):* `Τάδε λέγει Κύριος Παντοκράτωρ λέγων Ὁ λαὸς οὗτος λέγουσιν Οὐχ ἥκει ὁ καιρὸς τοῦ οἰκοδομῆσαι τὸν οἶκον Κυρίου.`
 
@@ -48,7 +48,7 @@
 
 - **Analytical (OAV):** “Is [it] time for you, [even] you, to dwell in your houses [that are] paneled, while this house [is] in-ruins?”
 - **Literary (OLV):** “Is it time for you—you yourselves—to live in your paneled houses, while this house stands in ruins?”
-- **Dynamic (ODV):** “Is it really the right time for you to settle comfortably in your timber-paneled homes while this house still stands in ruins?”
+- **Dynamic (ODV):** “Is it time for you to live in paneled houses while this house stands in ruins?”
 - *Exegetical Note:* Turns the people’s own catchword עֵת (‘time,’ H6256, from 1:2) back upon them with biting irony, reinforced by the doubled second-person pronoun לָכֶם אַתֶּם (‘for you yourselves’). The Qal passive participle סְפוּנִים (from סָפַן, H5603, ‘cover, roof, panel with timber’; Swete Septuagint κοιλοστάθμοις ‘with coffered ceilings’) is vocabulary associated with royal palaces and Solomon’s temple (1 Kgs 6:9; 7:3, 7; Jer 22:14), highlighting either luxury finishes or at minimum completed, well-roofed dwellings in stark contrast to Yahweh’s temple, which remains חָרֵב (‘in ruins / waste / parched,’ H2720)—a keyword that prepares the devastating wordplay on חֹרֶב (‘drought’) in 1:11. Note Swete Septuagint reads ὁ δὲ οἶκος ὑμῶν (‘your house’) rather than the Masoretic Text’s הַבַּיִת הַזֶּה (‘this house’).
 - *Septuagint (Swete LXX):* `Εἰ καιρὸς μὲν ὑμῖν ἐστιν τοῦ οἰκεῖν ἐν οἴκοις ὑμῶν κοιλοστάθμοις, ὁ δὲ οἶκος ὑμῶν ἐξηρήμωται;`
 
@@ -57,7 +57,7 @@
 
 - **Analytical (OAV):** And now, thus has YHWH of Hosts spoken: “Set your heart upon your ways!
 - **Literary (OLV):** Now then, thus says Yahweh of Hosts: “Set your heart upon your ways!
-- **Dynamic (ODV):** Now listen to what Yahweh of Hosts says: “Take a careful look at how things are going for you!
+- **Dynamic (ODV):** Now Yahweh of Hosts says: “Look closely at how your ways are going!
 - *Exegetical Note:* Introduces Haggai’s signature refrain שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם (‘set your heart upon your ways,’ H7760 + H3824 + H1870; Swete Septuagint Τάξατε δὴ τὰς καρδίας ὑμῶν εἰς τὰς ὁδοὺς ὑμῶν), recurring five times across the book (1:5, 7; 2:15, 18 bis). In Hebrew anthropology, לֵבָב denotes the seat of reflection, moral discernment, and resolve, so ‘setting one’s heart upon one’s ways’ summons the people to examine both their misplaced priorities and the baffling economic futility Yahweh is about to recount in verse 6.
 - *Septuagint (Swete LXX):* `καὶ νῦν τάδε λέγει Κύριος Παντοκράτωρ Τάξατε δὴ τὰς καρδίας ὑμῶν εἰς τὰς ὁδοὺς ὑμῶν·`
 
@@ -66,7 +66,7 @@
 
 - **Analytical (OAV):** You have sown much, and bringing-in [is] little; eating, and there is not to fullness; drinking, and there is not to being-satisfied; clothing, and there is not to warmth for him; and the one earning-wages earns-wages into a pierced pouch.”
 - **Literary (OLV):** You have sown much, yet gathered little; you eat, yet never to fullness; you drink, yet never to satisfaction; you put on clothes, yet none of you gets warm; and the one who earns wages earns them into a pierced pouch.”
-- **Dynamic (ODV):** You have planted plenty of seed, yet you harvest very little. You eat, yet you are never full; you drink, yet your thirst is never quenched. You bundle up in clothes, yet you still cannot get warm. And the laborer who earns wages drops them straight into a punctured purse.”
+- **Dynamic (ODV):** You sow much, yet harvest little. You eat, yet never feel full. You drink, yet stay thirsty. You wear clothes, yet stay cold. The worker drops his wages into a purse with holes.”
 - *Exegetical Note:* Conveys relentless frustration through a rapid-fire rhythmic prose sequence of four staccato infinitives absolute following the initial finite verb זְרַעְתֶּם (‘you have sown,’ H2232): וְהָבֵא (‘and bringing in,’ H935), אָכוֹל (‘eating,’ H398), שָׁתוֹ (‘drinking,’ H8354), and לָבוֹשׁ (‘clothing,’ H3847). Each effort meets negation (וְאֵין): never reaching שָׂבְעָה (‘satiety,’ H7654), שָׁכְרָה (‘drinking one’s fill,’ H7937, here abundance rather than debauchery; cf. Gen 43:34), or חֹם (‘warmth,’ H2527). The closing image pairs a doubled Hithpael participle of שָׂכַר (‘earn wages,’ H7936) with צְרוֹר נָקוּב (‘a pierced pouch / bag with holes,’ H6872 + Qal passive participle of נָקַב, H5344; Swete Septuagint εἰς δεσμὸν τετρυπημένον), echoing the futility curses of the Mosaic covenant (Deut 28:38–40; Lev 26:26; Mic 6:14–15).
 - *Septuagint (Swete LXX):* `ἐσπείρατε πολλὰ καὶ εἰσηνέγκατε ὀλίγα, ἐφάγετε καὶ οὐκ εἰς πλησμονήν, ἐπίετε καὶ οὐκ εἰς μέθην, περιεβάλεσθε καὶ οὐκ ἐθερμάνθητε ἐν αὐτοῖς, καὶ ὁ τοὺς μισθοὺς συνάγων συνήγαγεν εἰς δεσμὸν τετρυπημένον.`
 
@@ -77,7 +77,7 @@
 
 - **Analytical (OAV):** Thus has YHWH of Hosts spoken: “Set your heart upon your ways!
 - **Literary (OLV):** Thus says Yahweh of Hosts: “Set your heart upon your ways!
-- **Dynamic (ODV):** This is what Yahweh of Hosts says: “Think hard about the path you are on!
+- **Dynamic (ODV):** Yahweh of Hosts says: “Look closely at your ways!
 - *Exegetical Note:* Opens a third Masoretic paragraph by repeating the messenger formula and solemn admonition of verse 5 almost verbatim (omitting only וְעַתָּה, ‘and now’). The repetition signals a decisive pivot from diagnosing Judah’s economic distress (1:5–6) to issuing the direct command to rebuild the temple and revealing the theological cause of the drought (1:8–11).
 - *Septuagint (Swete LXX):* `τάδε λέγει Κύριος Παντοκράτωρ Θέσθε τὰς καρδίας ὑμῶν εἰς τὰς ὁδοὺς ὑμῶν·`
 
@@ -87,7 +87,7 @@
 - *Ketiv/Qere:* Ketiv `ואכבד` / Qere `וְאֶכָּבְדָה`
 - **Analytical (OAV):** Go up [to] the mountain, and bring timber, and build the house, and I will be pleased with it and let me be honored,” says YHWH.
 - **Literary (OLV):** Go up into the hill country, haul timber, and build the house, so that I may delight in it and be honored,” says Yahweh.
-- **Dynamic (ODV):** Go up into the hill country, bring down timber, and rebuild the temple! Then I will take delight in it and receive the honor due to me,” says Yahweh.
+- **Dynamic (ODV):** Climb the hill country, bring timber, and rebuild the house. Then I will delight in it and be honored,” says Yahweh.
 - *Exegetical Note:* Issues three concrete commands—עֲלוּ (‘go up,’ H5927) to הָהָר (‘the hill country / mountain,’ H2022, referring to the forested Judean highlands rather than distant Lebanon), וַהֲבֵאתֶם עֵץ (‘and bring timber,’ H935 + H6086; Swete Septuagint reads κόψατε ξύλα ‘cut wood’), and וּבְנוּ הַבָּיִת (‘and build the house,’ H1129 + H1004)—linked to two divine promises: Qal וְאֶרְצֶה־בּוֹ (‘and I will take pleasure in it,’ H7521, cultic acceptance terminology) and Niphal וְאֶכָּבְדָה (from כָּבַד, H3513, ‘be honored / glorified,’ cognate with כָּבוֹד ‘glory’). This verb is the sole Masoretic Ketiv/Qere pair in the Book of Haggai: the Ketiv reads ואכבד (standard Niphal yiqtol, ‘and I will be glorified’), whereas the Qere adds the cohortative paragogic he, וְאֶכָּבְדָה (‘and let me be honored / that I may be glorified,’ followed in the translation; Swete Septuagint renders future passive καὶ ἐνδοξασθήσομαι).
 - *Septuagint (Swete LXX):* `ἀνάβητε εἰς τὸ ὄρος καὶ κόψατε ξύλα καὶ οἰκοδομήσατε τὸν οἶκον, καὶ εὐδοκήσω ἐν αὐτῷ καὶ ἐνδοξασθήσομαι, εἶπεν Κύριος.`
 
@@ -96,7 +96,7 @@
 
 - **Analytical (OAV):** “Turning toward much, and behold, [it came] to little! And you brought [it] home, and I blew upon it. On-account-of what?” declaration-of YHWH of Hosts. “On-account-of my house, which [is] in-ruins, while you [are] running, each man to his own house.
 - **Literary (OLV):** “You turned toward much, yet look—it shrank to little! When you carried it home, I blew upon it. For what reason?” declares Yahweh of Hosts. “Because my house stands in ruins, while each of you hurries to his own house.
-- **Dynamic (ODV):** “You expected a rich harvest, yet it amounted to almost nothing; and what little you brought home, I blew away with a puff of breath! Why did I do that?” declares Yahweh of Hosts. “Because my own house still stands in ruins, while every one of you hurries off to look after his own house.
+- **Dynamic (ODV):** “You expected much, yet it came to little. What you brought home, I blew away. Why?” declares Yahweh of Hosts. “Because my house lies in ruins, while each of you runs to his own house.
 - *Exegetical Note:* Exposes the spiritual root of Judah’s material scarcity. Opening with the infinitive absolute פָּנֹה (‘turning / looking expectantly,’ H6437), Yahweh describes their meager harvest vanishing as though he blew chaff away with a single breath (וְנָפַחְתִּי בוֹ, Qal of נָפַח, H5301). The sharp rhetorical interrogation יַעַן מֶה (‘Because of what? / Why?,’ H3282 + H4100; Swete Septuagint misses the question and renders διὰ τοῦτο ‘therefore’) drives home the indictment: Yahweh’s house (בֵּיתִי) stands חָרֵב (‘in ruins,’ H2720), while the people are ‘running’ (Qal participle רָצִים from רוּץ, H7323, depicting eager absorption) each to his own house (אִישׁ לְבֵיתוֹ).
 - *Septuagint (Swete LXX):* `ἐπεβλέψατε εἰς πολλὰ καὶ ἐγένετο ὀλίγα, καὶ εἰσηνέχθη εἰς τὸν οἶκον καὶ ἐξεφύσησα αὐτά. διὰ τοῦτο τάδε λέγει Κύριος Παντοκράτωρ Ἀνθ᾽ ὧν ὁ οἶκός μού ἐστιν ἔρημος, ὑμεῖς δὲ διώκετε ἕκαστος εἰς τὸν οἶκον αὐτοῦ,`
 
@@ -105,7 +105,7 @@
 
 - **Analytical (OAV):** Therefore, on-account-of you, [the] heavens have withheld from dew, and the earth has withheld its produce.
 - **Literary (OLV):** Therefore, on your account, the heavens have held back their dew, and the earth has held back its yield.
-- **Dynamic (ODV):** That is why the skies above you have held back their dew and the earth has refused to yield its crops.
+- **Dynamic (ODV):** That is why the skies held back dew and the earth held back its crops.
 - *Exegetical Note:* Personifies heaven and earth—the two classic covenant witnesses (Deut 30:19; 32:1)—enforcing the Deuteronomic rain curse (Deut 11:17; 28:23–24; Lev 26:19–20). The double use of the verb כָּלָא (‘shut up / restrain / withhold,’ H3607) stresses total ecological shutdown: the prepositional phrase עֲלֵיכֶם (H5921) carries a double resonance, meaning both ‘above you’ spatially and ‘because of you / on your account’ causally. Without summer night-mist (טַל, H2919), Judean vineyards and summer crops perish. Swete Septuagint shifts both verbs into the future tense (ἀνέξει ... ὑποστελεῖται).
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἀνέξει ὁ οὐρανὸς ἀπὸ δρόσου, καὶ ἡ γῆ ὑποστελεῖται τὰ ἐκφόρια αὐτῆς·`
 
@@ -114,7 +114,7 @@
 
 - **Analytical (OAV):** And I called-for a drought upon the land and upon the mountains, and upon the grain and upon the new-wine and upon the fresh-oil, and upon what the ground brings-forth, and upon the humankind and upon the livestock, and upon all [the] toil of hands.”
 - **Literary (OLV):** And I called for a drought across the land and the hills, upon the grain, the new wine, and the fresh oil, upon everything the ground yields, upon humankind and livestock, and upon all the toil of your hands.”
-- **Dynamic (ODV):** I myself summoned a drought across the land and the hills—parching the grain, the new wine, and the fresh olive oil, everything the soil produces, along with people, livestock, and every result of your hard labor.”
+- **Dynamic (ODV):** I called a drought on the land and hills. It struck grain, new wine, fresh oil, and all the soil yields. It struck people, livestock, and all your hard labor.”
 - *Exegetical Note:* Delivers a striking Hebrew paronomasia linking sin and judgment: because Yahweh’s house lies חָרֵב (‘in ruins / desolate,’ 1:4, 9), Yahweh summons חֹרֶב (‘drought / parching heat,’ H2721)—built from the exact same three consonants (חרב)—with the royal decree verb וָאֶקְרָא (‘and I called / summoned,’ H7121; cf. 2 Kgs 8:1). Strikingly, Swete Septuagint misreads the unpointed consonants חרב as חֶרֶב (‘sword’), translating καὶ ἐπάξω ῥομφαίαν (‘and I will bring a sword’). The ninefold repetition of עַל (‘upon’) sweeps across the full covenant triad of agricultural blessing—דָּגָן (‘grain,’ H1715), תִּירוֹשׁ (‘new wine,’ H8492), and יִצְהָר (‘fresh oil,’ H3323; cf. Deut 7:13; 11:14; Hos 2:10 [EV 2:8])—all produce of the ground (אֲדָמָה, H127), people, livestock (בְּהֵמָה, H929), and all יְגִיעַ כַּפָּיִם (‘toil of hands,’ H3018 + H3709).
 - *Septuagint (Swete LXX):* `καὶ ἐπάξω ῥομφαίαν ἐπὶ τὴν γῆν καὶ ἐπὶ τὰ ὄρη, καὶ ἐπὶ τὸν σῖτον καὶ ἐπὶ τὸν οἶνον καὶ ἐπὶ τὸ ἔλαιον καὶ ὅσα ἐκφέρει ἡ γῆ, καὶ ἐπὶ τοὺς ἀνθρώπους καὶ ἐπὶ τὰ κτήνη, καὶ ἐπὶ πάντας τοὺς πόνους τῶν χειρῶν αὐτῶν.`
 
@@ -125,7 +125,7 @@
 
 - **Analytical (OAV):** Then Zerubbabel son of Shealtiel and Joshua son of Jehozadak, the great priest, and all [the] remnant of the people listened to [the] voice of YHWH their God and to [the] words of Haggai the prophet, as YHWH their God had sent him; and the people feared from-before YHWH.
 - **Literary (OLV):** Then Zerubbabel son of Shealtiel, Joshua son of Jehozadak the high priest, and all the remnant of the people heeded the voice of Yahweh their God and the words of Haggai the prophet, just as Yahweh their God had sent him; and the people stood in awe before Yahweh.
-- **Dynamic (ODV):** Then Zerubbabel son of Shealtiel, Joshua son of Jehozadak the high priest, and all the remnant of the people obeyed the voice of Yahweh their God and heeded the words of the prophet Haggai, whom Yahweh their God had sent to them. And the people were filled with deep reverence before Yahweh.
+- **Dynamic (ODV):** Then Zerubbabel son of Shealtiel, Joshua son of Jehozadak the high priest, and all the remnant obeyed Yahweh their God. They heeded Haggai, the prophet Yahweh their God had sent. And the people stood in awe of Yahweh.
 - *Exegetical Note:* Opens a fourth Masoretic paragraph recording an extraordinarily rare prophetic outcome: immediate, wholehearted obedience from civil leader, high priest, and community alike (compare Jeremiah’s rejected ministry in Jer 42–43). The verb שָׁמַע בְּקוֹל (‘listen to / obey the voice of,’ H8085 + H6963) is paired with וַיִּירְאוּ הָעָם מִפְּנֵי יְהוָה (‘and the people feared/stood in awe before Yahweh,’ H3372 + H6440), demonstrating authentic covenant repentance. Notably, ‘this people’ (1:2) is now dignified with the theological title שְׁאֵרִית הָעָם (‘the remnant of the people,’ H7611; repeated in 1:14 and 2:2; Swete Septuagint οἱ κατάλοιποι τοῦ λαοῦ), identifying the returned exiles as the preserved covenant core promised by the pre-exilic prophets. Here Shealtiel appears in the contracted spelling שַׁלְתִּיאֵל (without aleph, as also in 1:14; 2:2, versus שְׁאַלְתִּיאֵל in 1:1; 2:23).
 - *Septuagint (Swete LXX):* `Καὶ ἤκουσεν Ζοροβαβὲλ ὁ τοῦ Σαλαθιὴλ ἐκ φυλῆς Ἰούδα καὶ Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ ὁ ἱερεύς ὁ μέγας καὶ πάντες οἱ κατάλοιποι τοῦ λαοῦ τῆς φωνῆς Κυρίου τοῦ θεοῦ αὐτῶν καὶ τῶν λόγων Ἁγγαίου τοῦ προφήτου, καθότι ἐξαπέστειλεν αὐτὸν Κύριος ὁ θεὸς αὐτῶν πρὸς αὐτούς, καὶ ἐφοβήθη ὁ λαὸς ἀπὸ προσώπου Κυρίου.`
 
@@ -134,7 +134,7 @@
 
 - **Analytical (OAV):** And Haggai, [the] messenger of YHWH, spoke in [the] commission of YHWH to the people, saying: “I [am] with you,” declaration-of YHWH.
 - **Literary (OLV):** Then Haggai, the messenger of Yahweh, spoke to the people with Yahweh’s commission, saying: “I am with you,” declares Yahweh.
-- **Dynamic (ODV):** Then Haggai, acting as Yahweh’s messenger, delivered Yahweh’s reassuring word to the people: “I am with you,” declares Yahweh.
+- **Dynamic (ODV):** Then Haggai, Yahweh’s messenger, gave the people Yahweh’s word: “I am with you,” declares Yahweh.
 - *Exegetical Note:* Contains two unique lexical features: Haggai is the only human prophet in the Hebrew Bible explicitly titled מַלְאַךְ יְהוָה (‘messenger of Yahweh,’ H4397 + H3068, a title elsewhere reserved for the heavenly angel of Yahweh; compare the priestly title in Mal 2:7 and the name Malachi in Mal 1:1), and he speaks בְּמַלְאֲכוּת יְהוָה (‘by the message / commission of Yahweh,’ H4400, an Old Testament hapax legomenon; Swete Septuagint reads ἐν ἀγγέλοις Κυρίου ‘among the messengers of the Lord,’ apparently reading a plural form). The entire oracle consists of a single covenantal promise of presence—אֲנִי אִתְּכֶם (‘I am with you,’ cf. Gen 26:24; Exod 3:12; Isa 41:10)—underscoring that Yahweh’s gracious presence precedes and empowers the rebuilding work.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἁγγαῖος ἄγγελος κυρίου ἐν ἀγγέλοις Κυρίου τῷ λαῷ Ἐγώ εἰμι μεθ᾽ ὑμῶν, λέγει Κύριος.`
 
@@ -143,7 +143,7 @@
 
 - **Analytical (OAV):** And YHWH stirred-up the spirit of Zerubbabel son of Shealtiel, governor of Judah, and the spirit of Joshua son of Jehozadak, the great priest, and the spirit of all [the] remnant of the people; and they came and did work in [the] house of YHWH of Hosts, their God,
 - **Literary (OLV):** So Yahweh awakened the spirit of Zerubbabel son of Shealtiel, governor of Judah, and the spirit of Joshua son of Jehozadak, the high priest, and the spirit of all the remnant of the people. They came and set to work on the house of Yahweh of Hosts, their God,
-- **Dynamic (ODV):** Yahweh roused the spirit of Zerubbabel son of Shealtiel, the governor of Judah, the spirit of Joshua son of Jehozadak, the high priest, and the spirit of all the remnant of the people. So they came together and went to work on the temple of Yahweh of Hosts, their God,
+- **Dynamic (ODV):** Yahweh stirred the spirit of Zerubbabel son of Shealtiel, governor of Judah. He stirred Joshua son of Jehozadak the high priest and all the remnant. They came and began work on the house of Yahweh of Hosts, their God,
 - *Exegetical Note:* Attributes the resumption of temple construction directly to divine initiative using the Hiphil verb וַיָּעַר (from עוּר, H5782, ‘stir up, awaken, rouse’) with רוּחַ (‘spirit,’ H7307)—the exact theological idiom Ezra uses for Yahweh stirring up King Cyrus and the returning Judeans (Ezra 1:1, 5; cf. 2 Chr 36:22). Notably, the divine epithet expands to יְהוָה צְבָאוֹת אֱלֹהֵיהֶם (‘Yahweh of Hosts, their God,’ H3068 + H6635 + H430), sealing the covenant reconciliation begun in 1:12–13. The noun מְלָאכָה (‘work / craftsmanship,’ H4399) echoes the sacred construction labor of the Tabernacle and First Temple (Exod 35:35; 1 Kgs 7:14).
 - *Septuagint (Swete LXX):* `καὶ ἐξήγειρεν Κύριος τὸ πνεῦμα Ζοροβαβὲλ τοῦ Σαλαθιὴλ ἐκ φυλῆς Ἰσύδα καὶ τὸ πνεῦμα Ἰησοῦ τοῦ Ἰωσεδὲκ τοῦ ἱερέως τοῦ μεγάλου καὶ τὸ πνεῦμα τῶν καταλοίπων παντὸς τοῦ λαοῦ, καὶ εἰσῆλθον καὶ ἐποίουν ἔργα ἐν τῷ οἴκῳ Κυρίου Παντοκράτορος θεοῦ αὐτῶν,`
 
@@ -152,7 +152,7 @@
 
 - **Analytical (OAV):** on day twenty and four of the sixth month, in [the] year two of Darius the king.
 - **Literary (OLV):** on the twenty-fourth day of the sixth month, in the second year of King Darius.
-- **Dynamic (ODV):** on the twenty-fourth day of the sixth month, in the second year of King Darius’s reign.
+- **Dynamic (ODV):** on the twenty-fourth day of the sixth month, in King Darius’s second year.
 - *Exegetical Note:* [EV 1:15] Completes the sentence of verse 14 with the precise date construction resumed: the twenty-fourth day of the sixth month (Elul), year two of Darius I—September 21, 520 BCE, twenty-three days after Haggai’s inaugural oracle (1:1), allowing time to organize labor and haul timber from the hills. Although the Masoretic Text places an open paragraph break before 1:15 (grouping it structurally alongside the date headings of chapter 2) while keeping the verse numbered 1:15 (matching English versification), the Swete Septuagint omits a separate verse 1:15 and attaches this entire date clause directly to the beginning of Hag.2:1 (τῇ τετράδι καὶ εἰκάδι τοῦ μηνὸς τοῦ ἕκτου τῷ δευτέρῳ ἔτει ἐπὶ Δαρίου τοῦ βασιλέως).
 
 # Haggai — Chapter 2
@@ -164,7 +164,7 @@
 
 - **Analytical (OAV):** In the seventh [month], on twenty and one of the month, [the] word of YHWH came by [the] hand of Haggai the prophet, saying:
 - **Literary (OLV):** In the seventh month, on the twenty-first day of the month, the word of Yahweh came by the hand of Haggai the prophet, saying:
-- **Dynamic (ODV):** On the twenty-first day of the seventh month, Yahweh sent another message through the prophet Haggai:
+- **Dynamic (ODV):** On the twenty-first day of the seventh month, Yahweh spoke through the prophet Haggai:
 - *Exegetical Note:* Opens chapter 2 with a Masoretic paragraph break dating Haggai’s second oracle to the twenty-first day of the seventh month (Tishri), year two of Darius I—October 17, 520 BCE, barely four weeks after work resumed (1:15). That exact date was the seventh and climactic day of the Feast of Booths (Sukkot, Lev 23:34–36)—the very festival during which King Solomon had dedicated the magnificent First Temple (1 Kgs 8:2, 65; 2 Chr 7:8–9)—making the contrast between Solomon’s splendor and the modest Second Temple acutely painful for the builders. In the Swete Septuagint, Hag.2:1 begins by prepending the date clause of Masoretic 1:15 (τῇ τετράδι καὶ εἰκάδι τοῦ μηνὸς τοῦ ἕκτου τῷ δευτέρῳ ἔτει ἐπὶ Δαρίου τοῦ βασιλέως) before translating 2:1 (Τῷ μηνὶ τῷ ἑβδόμῳ μιᾷ καὶ εἰκάδι τοῦ μηνὸς ἐλάλησεν Κύριος ἐν χειρὶ Ἁγγαίου τοῦ προφήτου λέγων).
 - *Septuagint (Swete LXX):* `τῇ τετράδι καὶ εἰκάδι τοῦ μηνὸς τοῦ ἕκτου τῷ δευτέρῳ ἔτει ἐπὶ Δαρίου τοῦ βασιλέως. Τῷ μηνὶ τῷ ἑβδόμῳ μιᾷ καὶ εἰκάδι τοῦ μηνὸς ἐλάλησεν Κύριος ἐν χειρὶ Ἁγγαίου τοῦ προφήτου λέγων`
 
@@ -173,7 +173,7 @@
 
 - **Analytical (OAV):** “Speak now to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the great priest, and to [the] remnant of the people, saying:
 - **Literary (OLV):** “Speak now to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, and to the remnant of the people, saying:
-- **Dynamic (ODV):** “Deliver this message to Zerubbabel son of Shealtiel, the governor of Judah, to Joshua son of Jehozadak, the high priest, and to the remnant of the people:
+- **Dynamic (ODV):** “Speak to Zerubbabel son of Shealtiel, governor of Judah, to Joshua son of Jehozadak the high priest, and to the remnant of the people:
 - *Exegetical Note:* Addresses all three pillars of the restored community together—governor Zerubbabel, high priest Joshua, and שְׁאֵרִית הָעָם (‘the remnant of the people,’ H7611)—whereas Haggai’s first oracle (1:1) had addressed only the two leaders. The polite exhortative particle נָא (H4994; Swete Septuagint δὴ) attaches to the imperative אֱמָר (‘Speak,’ H559), lending urgency and pastoral warmth to Yahweh’s word of encouragement.
 - *Septuagint (Swete LXX):* `Εἰπὸν δὴ πρὸς Ζοροβαβὲλ τὸν Σαλαθιὴλ ἐκ φυλῆς Ἰούδα καὶ πρὸς Ἰησοῦν τὸν τοῦ Ἰωσεδὲκ τὸν ἱερέα τὸν μέγαν καὶ πρὸς πάντας τοὺς καταλοίπους τοῦ λαοῦ λέγων`
 
@@ -182,7 +182,7 @@
 
 - **Analytical (OAV):** ‘Who among you [is] the one-left-over who saw this house in its former glory? And what [are] you seeing [of] it now? Is [it] not like it as nothing in your eyes?
 - **Literary (OLV):** ‘Who is left among you who saw this house in its former glory? And how do you see it now? Does it not appear to you as nothing in comparison?
-- **Dynamic (ODV):** ‘Who among you is still alive who remembers seeing this temple in its former splendor? How does it look to you now? Compared to what it was, does it not seem like nothing at all?
+- **Dynamic (ODV):** ‘Who among you still remembers this house in its former glory? How does it look now? Does it not look like nothing to you?
 - *Exegetical Note:* Directly confronts the builders’ discouragement with three piercing rhetorical questions. Because Nebuchadnezzar destroyed Solomon’s temple in 586 BCE, sixty-six years before this oracle in 520 BCE, elderly survivors (הַנִּשְׁאָר, Niphal participle of שָׁאַר ‘remain / be left over,’ H7604) still carried vivid memories of its gold-overlaid splendor (כְּבוֹדוֹ הָרִאשׁוֹן, H3519 + H7223; compare the weeping of the older generation in Ezra 3:12). Remarkably, Haggai refers to both the ruined Solomonic sanctuary and the emerging structure as ‘this house’ (הַבַּיִת הַזֶּה), affirming unbroken covenantal continuity rather than two rival shrines. The elliptical comparative הֲלוֹא כָמֹהוּ כְּאַיִן (‘Is it not like it—like nothing?’) is smoothed by Swete Septuagint to καθὼς οὐχ ὑπάρχοντα ἐνώπιον ὑμῶν (‘as if it did not exist before you’).
 - *Septuagint (Swete LXX):* `Τίς ἐξ ὑμῶν ὃς εἶδεν τὸν οἶκον τοῦτον ἐν τῇ δόξῃ αὐτοῦ τῇ ἔμπροσθεν; καὶ πῶς ὑμεῖς βλέπετε αὐτὸν νῦν; καθὼς οὐχ ὑπάρχοντα ἐνώπιον ὑμῶν.`
 
@@ -191,7 +191,7 @@
 
 - **Analytical (OAV):** Yet now, be-strong, Zerubbabel,’ declaration-of YHWH; ‘and be-strong, Joshua son of Jehozadak, the great priest; and be-strong, all [the] people of the land,’ declaration-of YHWH, ‘and work! For I [am] with you,’ declaration-of YHWH of Hosts.
 - **Literary (OLV):** Even now, be strong, Zerubbabel,’ declares Yahweh. ‘Be strong, Joshua son of Jehozadak, the high priest; be strong, all people of the land,’ declares Yahweh, ‘and do the work—for I am with you,’ declares Yahweh of Hosts.
-- **Dynamic (ODV):** Even so, be strong, Zerubbabel,’ declares Yahweh. ‘Be strong, Joshua son of Jehozadak, the high priest! Be strong, all you people of the land,’ declares Yahweh, ‘and keep working! For I myself am with you,’ declares Yahweh of Hosts.
+- **Dynamic (ODV):** Still, be strong, Zerubbabel,’ declares Yahweh. ‘Be strong, Joshua son of Jehozadak, the high priest! Be strong, all people of the land,’ declares Yahweh. ‘Keep working! I am with you,’ declares Yahweh of Hosts.
 - *Exegetical Note:* Counters nostalgic despair with a threefold royal-covenantal charge—חֲזַק (‘Be strong!,’ H2388)—echoing Yahweh’s charge to Joshua at the Jordan (Josh 1:6–9) and David’s solemn temple-building charge to Solomon (1 Chr 22:13; 28:10, 20: ‘Be strong and courageous, and do it [וַעֲשֵׂה]’). Three solemn divine authentications (נְאֻם־יְהוָה twice, culminating in נְאֻם יְהוָה צְבָאוֹת) punctuate the verse and anchor the command וַעֲשׂוּ (‘and work / act!,’ H6213) in Yahweh’s renewed promise of presence (כִּי־אֲנִי אִתְּכֶם, repeating 1:13). Here כָּל־עַם הָאָרֶץ (‘all the people of the land,’ H5971 + H776) denotes the Judean citizenry alongside governor and priest, rather than the hostile neighboring groups designated by that phrase in Ezra 4:4.
 - *Septuagint (Swete LXX):* `⸂⸆⸃ καὶ νῦν κατίσχυε, Ζοροβαβέλ, λέγει Κύριος, καὶ κατίσχυε, Ἰησοῦ ὁ τοῦ Ἰωσεδὲκ ὁ ἱερεὺς ὁ μέγας, καὶ κατισχυέτω πᾶς ὁ λαὸς τῆς γῆς, λέγει Κύριος, καὶ ποιεῖτε· διότι μεθ᾽ ὑμῶν ἐγώ εἰμι, λέγει Κύριος ὁ παντοκράτωρ,`
 
@@ -200,7 +200,7 @@
 
 - **Analytical (OAV):** ‘[According to] the word which I cut with you at your going-out from Egypt, and my Spirit [is] standing in your midst; do not fear!’
 - **Literary (OLV):** ‘According to the promise that I covenanted with you when you came out of Egypt, my Spirit abides in your midst. Do not fear!’
-- **Dynamic (ODV):** ‘I remain faithful to the covenant promise I made with you when you came out of Egypt, and my Spirit stands firm right here among you. Do not be afraid!’
+- **Dynamic (ODV):** ‘My promise stands from the covenant I made when you left Egypt. My Spirit remains in your midst. Do not fear!’
 - *Exegetical Note:* Grounds post-exilic rebuilding in the unbroken Sinai covenant. The opening Masoretic clause אֶת־הַדָּבָר אֲשֶׁר־כָּרַתִּי אִתְּכֶם בְּצֵאתְכֶם מִמִּצְרַיִם presents a well-known syntactic difficulty: the accusative particle אֶת stands without an explicit governing verb, and כָּרַת (‘cut,’ H3772, normally paired with בְּרִית ‘covenant’) takes הַדָּבָר (‘the word / promise,’ H1697) as its object. Grammarians either read אֶת as ‘according to / with respect to’ (an emphatic accusative of reference), link it loosely back to ‘work’ in 2:4 (‘keep the word’), or suspect an early ellipsis; notably, the Swete Septuagint omits this entire opening clause, beginning verse 5 directly at καὶ τὸ πνεῦμά μου ἐφέστηκεν ἐν μέσῳ ὑμῶν· θαρσεῖτε (‘and my Spirit stands in your midst; take courage’). The feminine participle עֹמֶדֶת (‘standing / remaining steadfast,’ from עָמַד H5975) depicts Yahweh’s Spirit (רוּחִי, H7307) as an abiding pillar of presence, recalling the Exodus pillar of cloud and fire (Isa 63:11; Neh 9:19–20).
 - *Septuagint (Swete LXX):* `καὶ τὸ πνεῦμά μου ἐφέστηκεν ἐν μέσῳ ὑμῶν· θαρσεῖτε.`
 
@@ -211,7 +211,7 @@
 
 - **Analytical (OAV):** For thus has YHWH of Hosts spoken: ‘Yet once—a little [while] it [is]—and I [am] shaking the heavens and the earth and the sea and the dry-land;
 - **Literary (OLV):** For thus says Yahweh of Hosts: ‘One time more—a short while from now—I am about to shake the heavens and the earth, the sea and the dry land.
-- **Dynamic (ODV):** For this is what Yahweh of Hosts says: ‘In just a little while, once more I am going to shake the heavens and the earth, the seas and the dry land.
+- **Dynamic (ODV):** Yahweh of Hosts says: ‘In just a little while, I will shake the heavens and the earth again, along with the sea and the dry land.
 - *Exegetical Note:* Opens a second Masoretic paragraph in chapter 2 with elevated rhythmic prose announcing a cosmic theophany. The compressed temporal idiom עוֹד אַחַת מְעַט הִיא (literally ‘yet one [time], a little it [is],’ H5750 + H259 + H4592 + H1931) stresses both imminent certainty and decisive finality; Swete Septuagint simplifies it to Ἔτι ἅπαξ (‘Yet once more’), the exact Greek wording cited in Hebrews 12:26 to expound the unshakable kingdom. The Hiphil participle מַרְעִישׁ (from רָעַשׁ, H7493, ‘cause to quake / shake’) evokes Sinai’s seismic tremor (Judg 5:4–5; Ps 68:9 [EV 68:8]) expanded across the entire fourfold created order: heavens, earth, sea (הַיָּם, H3220), and dry land (הֶחָרָבָה, H2724).
 - *Septuagint (Swete LXX):* `διότι λέγει Κύριος Παντοκράτωρ Ἔτι ἅπαξ ἐγὼ σείσω τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ τὴν ξηράν,`
 
@@ -220,7 +220,7 @@
 
 - **Analytical (OAV):** and I will shake all the nations, and [the] desired-things of all the nations will come, and I will fill this house [with] glory,’ says YHWH of Hosts.
 - **Literary (OLV):** I will shake all the nations, and the desired treasures of all the nations will come pouring in; and I will fill this house with glory,’ says Yahweh of Hosts.
-- **Dynamic (ODV):** I will shake every nation on earth, and the prized treasures of all the nations will stream in here, and I will fill this temple with glory,’ says Yahweh of Hosts.
+- **Dynamic (ODV):** I will shake all nations. Their prized treasures will pour in, and I will fill this house with glory,’ says Yahweh of Hosts.
 - *Exegetical Note:* Contains the most famous philological crux in Haggai: וּבָאוּ חֶמְדַּת כָּל־הַגּוֹיִם. Although the construct noun חֶמְדַּת (from חֶמְדָּה, H2532, ‘desire, desirable thing, treasure’) is morphologically feminine singular, it governs a third-person plural verb וּבָאוּ (‘and they will come,’ H935), indicating a collective plural sense—‘the desired things / treasures of all the nations’ (compare 1 Sam 9:20; Dan 11:38). Both the immediate context of verse 8 (‘Mine is the silver and mine is the gold’; cf. Isa 60:5–11) and the Swete Septuagint (καὶ ἥξει τὰ ἐκλεκτὰ πάντων τῶν ἐθνῶν, neuter plural ‘the choice treasures of all the nations’) confirm this collective wealth reading. By contrast, Jerome’s Latin Vulgate rendered the singular construct personally as veniet Desideratus cunctis gentibus (‘the Desired One of all nations will come’), inspiring a long-standing Christian messianic and hymnic tradition (‘Desire of every nation’). The promise וּמִלֵּאתִי אֶת־הַבַּיִת הַזֶּה כָּבוֹד (‘and I will fill this house with glory,’ H4390 + H3519) recalls Yahweh’s visible glory filling both the Tabernacle and Solomon’s temple (Exod 40:34–35; 1 Kgs 8:10–11).
 - *Septuagint (Swete LXX):* `καὶ συνσείσω πάντα τὰ ἔθνη, καὶ ἥξει τὰ ἐκλεκτὰ πάντων τῶν ἐθνῶν· καὶ πλήσω τὸν οἶκον τοῦτον δόξης, λέγει Κύριος Παντοκράτωρ.`
 
@@ -229,7 +229,7 @@
 
 - **Analytical (OAV):** ‘To me [belongs] the silver, and to me [belongs] the gold,’ declaration-of YHWH of Hosts.
 - **Literary (OLV):** ‘Mine is the silver, and mine is the gold,’ declares Yahweh of Hosts.
-- **Dynamic (ODV):** ‘All the silver belongs to me, and all the gold belongs to me,’ declares Yahweh of Hosts.
+- **Dynamic (ODV):** ‘The silver is mine, and the gold is mine,’ declares Yahweh of Hosts.
 - *Exegetical Note:* Reinforces verse 7 with two terse, parallel verbless clauses fronting the possessive pronoun לִי (‘to me / mine’) before הַכֶּסֶף (‘the silver,’ H3701) and הַזָּהָב (‘the gold,’ H2091; Swete Septuagint ἐμὸν τὸ ἀργύριον καὶ ἐμὸν τὸ χρυσίον). The poor post-exilic community need not despair over lacking Solomon’s treasury: every ounce of bullion in Persia’s imperial vaults belongs to Yahweh of Hosts, who would in fact soon redirect royal Persian tribute toward completing the Jerusalem temple (Ezra 6:8–10).
 - *Septuagint (Swete LXX):* `ἐμὸν τὸ ἀργύριον καὶ ἐμὸν τὸ χρυσίον, λέγει Κύριος Παντοκράτωρ.`
 
@@ -238,7 +238,7 @@
 
 - **Analytical (OAV):** ‘Greater will be [the] glory of this house, the latter than the former,’ says YHWH of Hosts; ‘and in this place I will give peace,’ declaration-of YHWH of Hosts.”
 - **Literary (OLV):** ‘The coming glory of this house will surpass its former glory,’ says Yahweh of Hosts. ‘And in this place I will bestow peace,’ declares Yahweh of Hosts.”
-- **Dynamic (ODV):** ‘The future glory of this temple will surpass all the glory it knew before,’ says Yahweh of Hosts. ‘And in this very place I will establish lasting peace,’ declares Yahweh of Hosts.”
+- **Dynamic (ODV):** ‘This house’s coming glory will outshine its former glory,’ says Yahweh of Hosts. ‘And in this place I will give peace,’ declares Yahweh of Hosts.”
 - *Exegetical Note:* Crowns the second oracle with a promise of surpassing glory and wholeness. In the phrase כְּבוֹד הַבַּיִת הַזֶּה הָאַחֲרוֹן מִן־הָרִאשׁוֹן, the masculine singular adjective הָאַחֲרוֹן (‘the latter,’ H314) can grammatically modify either כְּבוֹד (‘the latter glory of this house,’ directly matching 2:3 בִּכְבוֹדוֹ הָרִאשׁוֹן ‘in its former glory’ and explicitly confirmed by Swete Septuagint’s feminine agreement ἡ δόξα τοῦ οἴκου τούτου ἡ ἐσχάτη ὑπὲρ τὴν πρώτην) or הַבַּיִת (‘the glory of this latter house’). The promise concludes with שָׁלוֹם (‘peace / wholeness / well-being,’ H7965) bestowed בַּמָּקוֹם הַזֶּה (‘in this place,’ H4725—the Deuteronomic designation for Yahweh’s chosen sanctuary, Deut 12:5, 11). Notably, the Swete Septuagint appends an expansive interpretive gloss after the closing formula: καὶ εἰρήνην ψυχῆς εἰς περιποίησιν παντὶ τῷ κτίζοντι τοῦ ἀναστῆσαι τὸν ναὸν τοῦτον (‘and peace of soul for preservation to everyone who labors to raise up this temple’).
 - *Septuagint (Swete LXX):* `διότι μεγάλη ἔσται ἡ δόξα τοῦ οἴκου τούτου ἡ ἐσχάτη ὑπὲρ τὴν πρώτην, λέγει Κύριος Παντοκράτωρ· καὶ ἐν τῷ τόπῳ τούτῳ δώσω εἰρήνην, λέγει Κύριος Παντοκράτωρ, καὶ εἰρήνην ψυχῆς εἰς περιποίησιν παντὶ τῷ κτίζοντι τοῦ ἀναστῆσαι τὸν ναὸν τοῦτον.`
 
@@ -249,7 +249,7 @@
 
 - **Analytical (OAV):** On twenty and four of the ninth [month], in [the] year two of Darius, [the] word of YHWH came to Haggai the prophet, saying:
 - **Literary (OLV):** On the twenty-fourth day of the ninth month, in the second year of Darius, the word of Yahweh came to Haggai the prophet, saying:
-- **Dynamic (ODV):** On the twenty-fourth day of the ninth month, in the second year of King Darius’s reign, Yahweh spoke to the prophet Haggai:
+- **Dynamic (ODV):** On the twenty-fourth day of the ninth month, in Darius’s second year, Yahweh spoke to the prophet Haggai:
 - *Exegetical Note:* Opens the third Masoretic paragraph of chapter 2, dating Haggai’s third oracle to the twenty-fourth day of the ninth month (Kislev), year two of Darius I—December 18, 520 BCE, two months after the Sukkot oracle (2:1) and precisely three months after construction resumed (1:15). Winter rains had just begun and autumn sowing was underway (2:19), marking the formal refoundation ceremony of the temple (2:18). Notice the subtle shift in preposition from בְּיַד (‘by the hand of,’ 1:1, 3; 2:1) to אֶל (‘to,’ H413; also in 2:20), emphasizing the direct personal commission to Haggai to seek a priestly ruling.
 - *Septuagint (Swete LXX):* `Τετράδι καὶ εἰκάδι τοῦ ἐνάτου μηνὸς ἔτους δευτέρου ἐπὶ Δαρίου ἐγένετο λόγος Κυρίου πρὸς Ἁγγαῖον τὸν προφήτην λέγων`
 
@@ -258,7 +258,7 @@
 
 - **Analytical (OAV):** Thus has YHWH of Hosts spoken: “Ask now the priests [for] instruction, saying:
 - **Literary (OLV):** Thus says Yahweh of Hosts: “Ask the priests for a ruling on the law, saying:
-- **Dynamic (ODV):** This is what Yahweh of Hosts says: “Go ask the priests for an official ruling from the law:
+- **Dynamic (ODV):** Yahweh of Hosts says: “Ask the priests for a ruling on the law:
 - *Exegetical Note:* Sends Haggai to request an authoritative תּוֹרָה (‘instruction / legal ruling,’ H8451; Swete Septuagint νόμον) from the priests (הַכֹּהֲנִים, H3548), exercising the judicial-teaching office entrusted to the Aaronic priesthood in Lev 10:10–11 and Deut 17:8–11; 33:10 (compare Mal 2:6–7). Haggai uses the priests’ own undisputed ritual jurisprudence to deliver an unexpected prophetic verdict on Judah’s spiritual condition.
 - *Septuagint (Swete LXX):* `Τάδε λέγει Κύριος Παντοκράτωρ Ἐπερώτησον τοὺς ἱερεῖς νόμον λέγων`
 
@@ -267,7 +267,7 @@
 
 - **Analytical (OAV):** ‘Behold, [if] a man carries flesh of holiness in [the] fold of his garment, and touches with his fold to the bread, or to the stew, or to the wine, or to oil, or to any food, will it become-holy?’” And the priests answered and said, “No.”
 - **Literary (OLV):** ‘If someone carries consecrated meat in the fold of his garment, and with that fold touches bread, stew, wine, oil, or any other food, does it become holy?’” And the priests answered and said, “No.”
-- **Dynamic (ODV):** ‘Suppose a man carries consecrated sacrificial meat wrapped in the fold of his robe, and that fold brushes against bread, stew, wine, olive oil, or any other food—does that food become holy?’” The priests answered, “No.”
+- **Dynamic (ODV):** ‘Suppose a man carries holy meat in his robe’s fold. That fold touches bread, stew, wine, oil, or any food. Does the food become holy?’” The priests answered, “No.”
 - *Exegetical Note:* Poses the first case study in ritual contagion. The archaic conditional particle הֵן (H2005, here functioning like אִם ‘if,’ confirmed by Swete Septuagint Ἐὰν) introduces a scenario grounded in Lev 6:20 [EV 6:27]: carrying בְּשַׂר־קֹדֶשׁ (‘consecrated / holy meat,’ H1320 + H6944) in the כָּנָף (‘fold / hem / corner,’ literally ‘wing,’ H3671) of one’s garment communicates first-degree holiness to the garment itself, yet secondary contact from that garment to ordinary foods—bread (לֶחֶם, H3899), boiled stew (נָזִיד, H5138; cf. Gen 25:29), wine, oil, or any מַאֲכָל (‘food,’ H3978)—does not transmit holiness (Qal הֲיִקְדָּשׁ from קָדַשׁ, H6942). The priests respond accurately with a crisp single word: לֹא (‘No’).
 - *Septuagint (Swete LXX):* `Ἐὰν λάβῃ ἄνθρωπος κρέας ἅγιον ἐν τῷ ἄκρῳ τοῦ ἱματίου αὐτοῦ, καὶ ἅψηται τὸ ἄκρον τοῦ ἱματίου αὐτοῦ ἄρτου ἢ ἑψέματος ἢ οἴνου ἢ ἐλαίου ἢ παντὸς βρώματος, εἰ ἁγιασθήσεται; καὶ ἀπεκρίθησαν οἱ ἱερεῖς καὶ εἶπαν Οὔ.`
 
@@ -276,7 +276,7 @@
 
 - **Analytical (OAV):** And Haggai said, “If one unclean of a [dead] person touches any of these, will it become-unclean?” And the priests answered and said, “It will become-unclean.”
 - **Literary (OLV):** Then Haggai said, “If one who is unclean from contact with a dead body touches any of these, does it become unclean?” And the priests answered and said, “It becomes unclean.”
-- **Dynamic (ODV):** Then Haggai asked, “What if someone who is ceremonially unclean from touching a corpse touches any of those same foods—do they become unclean?” The priests answered, “Yes, they become unclean.”
+- **Dynamic (ODV):** Haggai asked, “If someone unclean from a corpse touches these, do they become unclean?” The priests answered, “Yes, they become unclean.”
 - *Exegetical Note:* Establishes the decisive asymmetry between holiness and impurity under Levitical law. The construct phrase טְמֵא־נֶפֶשׁ (‘unclean by a dead body,’ H2931 + H5315; Swete Septuagint μεμιαμμένος ἀκάθαρτος ἐπὶ ψυχῇ) is standard priestly shorthand for corpse defilement, the most virulent source of ritual impurity (Lev 22:4; Num 5:2; 9:10; 19:11–22). Unlike holiness, which does not spread automatically by secondary contact (2:12), defilement transfers readily at a single touch (Qal יִטְמָא from טָמֵא, H2930).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἁγγαῖος Ἐὰν ἅψηται μεμιαμμένος ἀκάθαρτος ἐπὶ ψυχῇ ἐπὶ παντὸς τούτων, εἰ μιανθήσεται; καὶ ἀπεκρίθησαν οἱ ἱερεῖς καὶ εἶπαν Μιανθήσεται.`
 
@@ -285,7 +285,7 @@
 
 - **Analytical (OAV):** Then Haggai answered and said, “So [is] this people, and so [is] this nation before me,” declaration-of YHWH, “and so [is] every work of their hands; and what they offer there, unclean [is] it.
 - **Literary (OLV):** Then Haggai responded, “So it is with this people and with this nation in my sight,” declares Yahweh, “and so with every work of their hands; whatever they present there is unclean.
-- **Dynamic (ODV):** Then Haggai declared, “That is exactly how it is with this people and this nation in my sight,” declares Yahweh. “Everything their hands produce is defiled, and every sacrifice they offer on that altar is unclean.
+- **Dynamic (ODV):** Haggai replied, “So it is with this people and nation before me,” declares Yahweh. “Everything their hands make is defiled. Whatever they offer there is unclean.
 - *Exegetical Note:* Springs the prophetic trap upon Judah (though some interpreters have linked ‘this nation’ to Samaritans offering help in Ezra 4:2–3, the parallel with הָעָם הַזֶּה in 1:2 and the direct second-person pivot in 2:15–19 make clear that Haggai addresses the Judeans themselves). Merely resuming temple work or standing near a holy altar (‘there,’ שָׁם, H8033—referring to the altar erected in Ezra 3:2–3) could not automatically sanctify a community long contaminated by covenant neglect; on the contrary, their persistent disobedience defiled every crop and sacrifice they presented (יַקְרִיבוּ, Hiphil of קָרַב, H7126). Notably, the Swete Septuagint inserts a lengthy condemnation at the end of 2:14 absent from the Masoretic Text: ἕνεκεν τῶν λημμάτων αὐτῶν τῶν ὀρθρινῶν, ὀδυνηθήσονται ἀπὸ προσώπου πόνων αὐτῶν· καὶ ἐμισεῖτε ἐν πύλαις ἐλέγχοντας (‘because of their morning gains, they shall grieve on account of their toils; and you hated those who reprove in the gates,’ echoing Amos 5:10).
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη Ἁγγαῖος καὶ εἶπεν Οὕτως ὁ λαὸς οὗτος, καὶ οὕτως τὸ ἔθνος τοῦτο ἐνώπιον ἐμοῦ, λέγει Κύριος, καὶ οὕτως πάντα τὰ ἔργα τῶν χειρῶν αὐτῶν, καὶ ὃς ἐὰν ἐγγίσῃ ἐκεῖ, μιανθήσεται ἕνεκεν τῶν λημμάτων αὐτῶν τῶν ὀρθρινῶν, ὀδυνηθήσονται ἀπὸ προσώπου πόνων αὐτῶν· καὶ ἐμισεῖτε ἐν πύλαις ἐλέγχοντας.`
 
@@ -294,7 +294,7 @@
 
 - **Analytical (OAV):** And now, set now your heart from this day and onward, from-before [the] setting of stone upon stone in [the] temple of YHWH:
 - **Literary (OLV):** Now then, set your heart upon this—from this day backward, before stone was laid upon stone in the temple of Yahweh:
-- **Dynamic (ODV):** Now look back carefully from this day, thinking about how things were before one stone was placed upon another in Yahweh’s temple:
+- **Dynamic (ODV):** Now think back from today. Remember before one stone was laid on another in Yahweh’s temple.
 - *Exegetical Note:* Reintroduces Haggai’s refrain שִׂימוּ־נָא לְבַבְכֶם (‘set your heart carefully,’ cf. 1:5, 7) with the directional idiom מִן־הַיּוֹם הַזֶּה וָמָעְלָה (‘from this day and upward,’ H3117 + H4605; Swete Septuagint ἀπὸ τῆς ἡμέρας ταύτης καὶ ὑπεράνω). Although מָעְלָה typically points forward in time (as in 2:18), the immediately following temporal qualifier מִטֶּרֶם שׂוּם־אֶבֶן אֶל־אֶבֶן (‘before setting stone upon stone,’ H2962 + H7760 + H68) in 2:15 directs the listeners’ reflection backward over the lean years preceding the temple’s reconstruction (2:16–17) before 2:18–19 turns their gaze decisively forward. Here הֵיכַל יְהוָה (‘temple / palace of Yahweh,’ H1964 + H3068) replaces the simpler term ‘house’ used earlier.
 - *Septuagint (Swete LXX):* `καὶ νῦν θέσθε δὴ εἰς τὰς καρδίας ὑμῶν ἀπὸ τῆς ἡμέρας ταύτης καὶ ὑπεράνω, πρὸ τοῦ θεῖναι λίθον ἐπὶ λίθον ἐν τῷ ναῷ Κυρίου,`
 
@@ -303,7 +303,7 @@
 
 - **Analytical (OAV):** from their being [so], one came to a heap of twenty [measures], and it was ten; one came to the winevat to draw fifty trough-measures, and it was twenty.
 - **Literary (OLV):** how did you fare? When someone came to a grain heap of twenty measures, there were only ten; when someone came to the winevat to draw fifty measures, there were only twenty.
-- **Dynamic (ODV):** How did things go for you back then? Whenever a farmer went to a heap of grain expecting twenty measures, there were only ten; whenever someone went to the winevat to draw fifty measures, there were only twenty.
+- **Dynamic (ODV):** How did you fare? A man went to a grain heap expecting twenty measures, and found ten. He went to the winevat for fifty measures, and drew twenty.
 - *Exegetical Note:* Illustrates the past curse with stark agricultural math—yields slashed by fifty to sixty percent. The opening Hebrew token מִהְיוֹתָם (literally ‘from their being [so],’ prefix מִ־ + Qal infinitive construct of הָיָה H1961 + 3mp suffix) is notoriously terse; Swete Septuagint reads τίνες ἦτε (‘who/how were you?,’ apparently dividing the consonants as מִי הֱיִיתֶם), which captures the natural rhetorical force (‘how did you fare?’). The rare noun פּוּרָה (H6333, occurring elsewhere in the Old Testament only in Isa 63:3 for a winepress trough) functions here as a liquid measure of wine drawn (לַחְשֹׂף, H2834, ‘scoop / draw out’) from the יֶקֶב (‘winevat,’ H3342; Swete Septuagint specifies σάτα ‘seahs’ of barley and μετρητάς ‘measures’ of wine).
 - *Septuagint (Swete LXX):* `τίνες ἦτε, ὅτε ἐνεβάλλετε εἰς κυψέλην κριθῆς εἴκοσι σάτα, καὶ ἐγένετο κριθῆς δέκα σάτα, καὶ εἰσεπορεύεσθε εἰς τὸ ὑπολήνιον ἐξαντλῆσαι πεντήκοντα μετρητάς, καὶ ἐγένοντο εἴκοσι.`
 
@@ -312,7 +312,7 @@
 
 - **Analytical (OAV):** I struck you with the blight and with the mildew and with the hail—all [the] work of your hands—yet there was none of you [turning] to me,” declaration-of YHWH.
 - **Literary (OLV):** I struck you and all the work of your hands with blight, mildew, and hail, yet you did not turn to me,” declares Yahweh.
-- **Dynamic (ODV):** I struck you and every crop your hands worked to grow with scorching blight, mildew, and hail—yet still you refused to turn back to me,” declares Yahweh.
+- **Dynamic (ODV):** I struck you and all your crops with blight, mildew, and hail. Still, you did not turn back to me,” declares Yahweh.
 - *Exegetical Note:* Directly echoes the covenant plagues of Deuteronomy 28:22 and Amos 4:9, pairing שִׁדָּפוֹן (‘scorching blight / east-wind blast,’ H7711) and יֵרָקוֹן (‘pale-yellow mildew / rust,’ H3420) with בָּרָד (‘hail,’ H1259; Swete Septuagint renders ἀφορία ‘barrenness,’ ἀνεμοφθορία ‘wind-blight,’ and χαλάζῃ ‘hail’). The closing accusation וְאֵין־אֶתְכֶם אֵלַי is strikingly elliptical—literally ‘and there was not you toward me’ (with accusative suffix אֶתְכֶם serving as subject after אֵין, H369)—meaning ‘yet you did not return to me,’ as explicitly filled out by Swete Septuagint (καὶ οὐκ ἐπεστρέψατε πρὸς μέ, echoing Amos 4:6–11).
 - *Septuagint (Swete LXX):* `ἐπάταξα ὑμᾶς ἐν ἀφορίᾳ καὶ ἐν ἀνεμοφθορίᾳ καὶ ἐν χαλάζῃ, πάντα τὰ ἔργα τῶν χειρῶν ὑμῶν, καὶ οὐκ ἐπεστρέψατε πρὸς μέ, λέγει Κύριος.`
 
@@ -321,7 +321,7 @@
 
 - **Analytical (OAV):** “Set now your heart from this day and onward, from day twenty and four of the ninth [month], even from the day on which [the] temple of YHWH was founded—set your heart!
 - **Literary (OLV):** “Set your heart carefully from this day onward, from the twenty-fourth day of the ninth month—the very day Yahweh’s temple was founded—set your heart upon it!
-- **Dynamic (ODV):** “So mark this day carefully in your minds from this moment onward—this twenty-fourth day of the ninth month, the very day the foundation of Yahweh’s temple has been laid—take good note of it!
+- **Dynamic (ODV):** “Mark this day carefully from today on. It is the twenty-fourth day of the ninth month, the day Yahweh’s temple foundation was laid. Take note of it!
 - *Exegetical Note:* Frames the historical turning point with a double inclusio of שִׂימוּ ... לְבַבְכֶם (‘set your heart!’) at both the beginning and the end of the verse. Now מִן־הַיּוֹם הַזֶּה וָמָעְלָה (‘from this day onward,’ Swete Septuagint ἀπὸ τῆς ἡμέρας ταύτης καὶ ἐπέκεινα) pivots decisively toward the future, anchoring the reversal of the curse to December 18, 520 BCE—the day the temple of Yahweh was formally refounded (Pual יֻסַּד from יָסַד, H3245, ‘lay foundations / refound,’ probably a ceremonial rededication/refoundation rite following initial work begun in Cyrus’s day, Ezra 3:10; 5:16, and clearing of rubble begun three months earlier in Hag 1:15).
 - *Septuagint (Swete LXX):* `ὑποτάξατε δὴ τὰς καρδίας ⸆ ὑμῶν ἀπὸ τῆς ἡμέρας ταύτης καὶ ἐπέκεινα, ἀπὸ τῆς τετράδος καὶ εἰκάδος τοῦ ἐνάτου μηνός, καὶ ἀπὸ τῆς ἡμέρας ἧς τεθεμελίωται ὁ ναὸς Κυρίου· θέσθε ἐν ταῖς καρδίαις ὑμῶν,`
 
@@ -330,7 +330,7 @@
 
 - **Analytical (OAV):** Is [the] seed still in the granary? And as-yet the vine, and the fig-tree, and the pomegranate, and [the] tree of the olive have not borne [fruit]. From this day I will bless [you].”
 - **Literary (OLV):** Is the seed still sitting in the granary? Even now the vine, the fig tree, the pomegranate, and the olive tree have borne no fruit. Yet from this day onward I will bless you.”
-- **Dynamic (ODV):** Is there any grain seed left in the barn? No—and the grapevine, the fig tree, the pomegranate, and the olive tree have not produced a single crop yet. Even so, from this very day forward, I will pour out my blessing!”
+- **Dynamic (ODV):** Is seed still sitting in the barn? No! The vine, fig, pomegranate, and olive bear no fruit yet. Even so, from this day on I will bless you.”
 - *Exegetical Note:* Tests the community’s faith at the barest moment of the agricultural year. In mid-December (Kislev 24), the grain seed (הַזֶּרַע, H2233) has already been sown into winter soil and is no longer sitting in the מְגוּרָה (‘granary / storage bin,’ H4035—occurring only here in the sense ‘granary,’ distinct from the homograph ‘fright / terror’ in Isa 66:4; Swete Septuagint misreads the phrase as εἰ ἐπιγνωσθήσεται ἐπὶ τῆς ἅλω ‘whether it will still be known on the threshing floor’), while the four classic orchard staples of Judah—vine (גֶּפֶן, H1612), fig (תְּאֵנָה, H8384), pomegranate (רִמּוֹן, H7416), and olive tree (עֵץ הַזַּיִת, H6086 + H2132; cf. Deut 8:8)—stand winter-bare and have not yet borne fruit (לֹא נָשָׂא, singular verb summing up the quartet). Precisely before a single sprout is visible, Yahweh issues an unconditional three-word pledge: מִן־הַיּוֹם הַזֶּה אֲבָרֵךְ (‘From this day I will bless,’ Piel of בָּרַךְ, H1288).
 - *Septuagint (Swete LXX):* `εἰ ἐπιγνωσθήσεται ἐπὶ τῆς ἅλω, καὶ εἰ ἔτι ἡ ἄμπελος καὶ ἡ συκῆ καὶ ἡ ῥόα καὶ τὰ ξύλα τῆς ἐλαίας τὰ οὐ φέροντα καρπόν· ἀπὸ τῆς ἡμέρας ταύτης εὐλογήσω.`
 
@@ -341,7 +341,7 @@
 
 - **Analytical (OAV):** And [the] word of YHWH came a second-time to Haggai on twenty and four of the month, saying:
 - **Literary (OLV):** And the word of Yahweh came a second time to Haggai on the twenty-fourth day of the month, saying:
-- **Dynamic (ODV):** On that very same twenty-fourth day of the month, Yahweh spoke a second message to Haggai:
+- **Dynamic (ODV):** That same twenty-fourth day of the month, Yahweh spoke a second time to Haggai:
 - *Exegetical Note:* Opens the fourth and final Masoretic paragraph of chapter 2, recording a second oracle delivered on the very same day as the temple refoundation—Kislev 24 (December 18, 520 BCE; שֵׁנִית ‘a second time,’ H8145). Whereas the earlier oracle addressed the entire community publicly, this closing prophecy is directed specifically to Zerubbabel (2:21–23). Note Swete Septuagint adds the title τὸν προφήτην (‘the prophet’) after Haggai’s name.
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο λόγος Κυρίου ἐκ δευτέρου πρὸς Ἁγγαῖον τὸν προφήτην τετράδι καὶ εἰκάδι τοῦ μηνὸς λέγων`
 
@@ -350,7 +350,7 @@
 
 - **Analytical (OAV):** “Speak to Zerubbabel, governor of Judah, saying, ‘I [am] shaking the heavens and the earth,
 - **Literary (OLV):** “Speak to Zerubbabel, governor of Judah, saying, ‘I am about to shake the heavens and the earth,
-- **Dynamic (ODV):** “Tell Zerubbabel, the governor of Judah: ‘I am about to shake both the heavens and the earth!
+- **Dynamic (ODV):** “Tell Zerubbabel, governor of Judah: ‘I am about to shake the heavens and the earth!
 - *Exegetical Note:* Resumes the cosmic shaking theme of 2:6 (אֲנִי מַרְעִישׁ אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ, H7493), now focused directly on Zerubbabel as heir to the Davidic line amid the upheavals that marked Darius I’s early reign (522–520 BCE), when rebellions erupted across Babylon, Media, Elam, and Egypt. Notice Swete Septuagint harmonizes this verse with 2:6 by expanding the list to include ‘the sea and the dry land’ (καὶ τὴν θάλασσαν καὶ τὴν ξηράν) and again renders Zerubbabel’s title as ἐκ φυλῆς Ἰούδα (‘from the tribe of Judah’).
 - *Septuagint (Swete LXX):* `Εἰπὸν πρὸς Ζοροβαβὲλ τὸν τοῦ Σαλαθιὴλ ἐκ φυλῆς Ἰούδα λέγων Ἐγὼ σείω τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ τὴν ξηράν,`
 
@@ -359,7 +359,7 @@
 
 - **Analytical (OAV):** and I will overturn [the] throne of kingdoms, and I will destroy [the] strength of [the] kingdoms of the nations; and I will overturn chariot and its riders, and horses and their riders will go-down, each by [the] sword of his brother.
 - **Literary (OLV):** and I will topple the thrones of kingdoms and crush the power of the kingdoms of the nations; I will overturn chariot and drivers, and horses and their riders will plunge down, each by his brother’s sword.
-- **Dynamic (ODV):** I will topple royal thrones and shatter the military power of the foreign empires. I will overturn war chariots and their drivers; warhorses and their riders will tumble to the ground, each man cut down by the sword of his own comrade.
+- **Dynamic (ODV):** I will topple royal thrones and crush the power of foreign kingdoms. I will overturn chariots and drivers. Horses and riders will fall, each man by his brother’s sword.
 - *Exegetical Note:* Draws on Israel’s Exodus and holy-war traditions to portray Yahweh’s unilateral overthrow of imperial power. The verb וְהָפַכְתִּי (‘and I will overturn / overthrow,’ H2015, twice) recalls the total cataclysm of Sodom and Gomorrah (Gen 19:25; Amos 4:11), while chariots, horses, and riders plunging down (וְיָרְדוּ, H3381) echo the Song of the Sea (Exod 15:1, 4, 21). The climactic phrase אִישׁ בְּחֶרֶב אָחִיו (‘each by the sword of his brother,’ H376 + H2719 + H251) invokes the classic panic-slaughter motif of Yahweh’s holy wars (Judg 7:22; 1 Sam 14:20; Ezek 38:21; Zech 14:13), showing that Judah will not win liberation by military revolt, but by Yahweh’s sovereign intervention.
 - *Septuagint (Swete LXX):* `καὶ καταστρέψω θρόνους βασιλέων, καὶ ὀλεθρεύσω δύναμιν βασιλέων τῶν ἐθνῶν, καὶ καταστρέψω ἅρματα καὶ ἀναβάτας, καὶ καταβήσονται ἵπποι καὶ ἀναβάται αὐτῶν ἕκαστος ἐν ῥομφαίᾳ πρὸς τὸν ἀδελφὸν αὐτοῦ.`
 
@@ -368,7 +368,7 @@
 
 - **Analytical (OAV):** On that day,’ declaration-of YHWH of Hosts, ‘I will take you, Zerubbabel son of Shealtiel, my servant,’ declaration-of YHWH, ‘and I will make you like the signet-ring, for you I have chosen,’ declaration-of YHWH of Hosts.”
 - **Literary (OLV):** On that day,’ declares Yahweh of Hosts, ‘I will take you, Zerubbabel son of Shealtiel, my servant,’ declares Yahweh, ‘and set you in place like a signet ring; for it is you I have chosen,’ declares Yahweh of Hosts.”
-- **Dynamic (ODV):** On that day,’ declares Yahweh of Hosts, ‘I will take you, Zerubbabel son of Shealtiel, my servant,’ declares Yahweh, ‘and I will wear you like my own signet ring, for I have chosen you,’ declares Yahweh of Hosts.”
+- **Dynamic (ODV):** On that day,’ declares Yahweh of Hosts, ‘I will take you, Zerubbabel son of Shealtiel, my servant,’ declares Yahweh. ‘I will wear you like a signet ring, for I have chosen you,’ declares Yahweh of Hosts.”
 - *Exegetical Note:* Concludes the Book of Haggai with an unmistakable messianic-Davidic climax sealed by three occurrences of נְאֻם־יְהוָה [צְבָאוֹת]. Every key term evokes the Davidic covenant: בַּיּוֹם הַהוּא (‘on that day,’ eschatological horizon), אֶקָּחֲךָ (‘I will take you,’ cf. 2 Sam 7:8), עַבְדִּי (‘my servant,’ H5650—the preeminent title of David, 2 Sam 7:5, 8; Ezek 34:23–24; 37:24–25), and כִּי־בְךָ בָחַרְתִּי (‘for you I have chosen,’ H977—cf. 1 Kgs 8:16; Ps 78:70). Most dramatically, the promise וְשַׂמְתִּיךָ כַּחוֹתָם (‘and I will make you like a signet ring,’ H7760 + H2368; Swete Septuagint ὡς σφραγῖδα)—the personal engraved seal worn by a monarch to authenticate royal decrees—deliberately reverses Jeremiah 22:24, where Yahweh swore to tear off King Coniah (Jehoiachin) like a signet ring on his right hand. Now Yahweh restores that royal seal upon Zerubbabel, Jehoiachin’s own grandson (1 Chr 3:17–19; Matt 1:12; Luke 3:27), reaffirming that the Davidic promise survived the exile.
 - *Septuagint (Swete LXX):* `ἐν τῇ ἡμέρᾳ ἐκείνῃ, λέγει Κύριος Παντοκράτωρ, λήμψομαί σε Ζοροβαβὲλ τὸν τοῦ Σαλαθιὴλ τὸν δοῦλόν μου, λέγει Κύριος, καὶ θήσομαί σε ὡς σφραγῖδα, διότι σὲ ᾑρέτισα, λέγει Κύριος Παντοκράτωρ.`
 

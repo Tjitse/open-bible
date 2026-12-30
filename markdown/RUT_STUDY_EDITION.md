@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** And it came-to-pass in [the] days of [the] judging of the judges, that there was a famine in the land. And a man went from Bethlehem [of] Judah to sojourn in [the] fields of Moab—he, and his wife, and his two sons.
 - **Literary (OLV):** In the days when the judges governed, there came a famine in the land; and a man from Bethlehem in Judah departed to sojourn in the country of Moab, he together with his wife and his two sons.
-- **Dynamic (ODV):** During the era when the judges led Israel, a severe famine struck the land. A man from Bethlehem in Judah set out to live temporarily in the territory of Moab, taking his wife and his two sons with him.
+- **Dynamic (ODV):** When the judges led Israel, a famine struck the land. A man from Bethlehem in Judah went to live in Moab with his wife and two sons.
 - *Exegetical Note:* WLC opens the sole Masoretic paragraph break of Ruth 1, launching a four-chapter historical narrative set during Israel’s turbulent pre-monarchic period. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR RUTH 1: 22 strictly prose verses (0 poetic verses, 0 line breaks), 325 WLC tokens, 7× H3068 (יְהוָה: vv. 6, 8, 9, 13, 17, 21 [2×]), 3× H430 (אֱלֹהִים: vv. 15, 16 [2×]), 2× H7706 (שַׁדַּי: vv. 20, 21), 1 Ketiv/Qere pair (v. 8), 1 WLC paragraph start (v. 1), and 22/22 Swete LXX aligned. Verified DSS bounds in ch. 1: strictly 4QRuthᵃ (4Q104, DJD XVI, c. 50 BCE: 1:1–12) and 4QRuthᵇ (4Q105, DJD XVI, late 1st c. BCE–1st c. CE: 1:1–6, 12–15); zero Qumran manuscripts survive across 1:16–22. Opening idiom בִּימֵי שְׁפֹט הַשֹּׁפְטִים (‘in the days of the judging of the judges,’ locked שָׁפַט H8199, construct infinitive + active participle) anchors Ruth directly after Judges (cf. Judg 2:16–19). Sharp geographic irony: famine (רָעָב H7458) drives a family out of בֵּית לֶחֶם (‘Bethlehem,’ literally ‘House of Bread’) across the Dead Sea to Moab. CRITICAL OSHB OVERRIDE: Infinitive לָגוּר (גּוּר I H1481, ‘sojourn / reside as a resident alien’; Swete LXX τοῦ παροικῆσαι) strictly overrides the homograph gloss ‘dread; be afraid’ (גּוּר II/III). Plural construct שְׂדֵי מוֹאָב (‘fields/country of Moab’) appears as singular ἐν ἀγρῷ Μωάβ in Swete LXX, which also omits ‘two’ (שְׁנֵי) before ‘his sons.’ Extant in both 4Q104 (1:1–12) and 4Q105 (1:1–6).
 - *Septuagint (Swete LXX):* `ΚΑΙ ἐγένετο ἐν τῷ κρίνειν τοὺς κριτὰς καὶ ἐγένετο λιμὸς ἐν τῇ γῇ· καὶ ἐπορεύθη ἀνὴρ ἀπὸ Βαιθλέεμ τῆς Ἰούδα τοῦ παροικῆσαι ἐν ἀγρῷ Μωάβ, αὐτὸς καὶ ἡ γυνὴ αὐτοῦ καὶ οἱ υἱοὶ αὐτοῦ.`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** And [the] name of the man [was] Elimelech, and [the] name of his wife [was] Naomi, and [the] name of his two sons [was] Mahlon and Chilion—Ephrathites from Bethlehem [of] Judah. And they came [to the] fields of Moab and remained [were] there.
 - **Literary (OLV):** The man’s name was Elimelech, his wife’s name was Naomi, and the names of his two sons were Mahlon and Chilion—Ephrathites from Bethlehem in Judah. They came to the country of Moab and settled there.
-- **Dynamic (ODV):** The man was named Elimelech, his wife was Naomi, and their two sons were Mahlon and Chilion. They belonged to the Ephrathite clan of Bethlehem in Judah. When they arrived in Moab, they settled there.
+- **Dynamic (ODV):** The man’s name was Elimelech, his wife was Naomi, and their sons were Mahlon and Chilion. They were Ephrathites from Bethlehem in Judah. They came to Moab and settled there.
 - *Exegetical Note:* Introduces the family through deeply resonant Hebrew names: אֱלִימֶלֶךְ (‘Elimelech,’ literally ‘My God is King,’ H458—rendered Ἀβειμέλεχ ‘Abimelech’ throughout Swete LXX), נָעֳמִי (‘Naomi,’ from נֹעַם ‘pleasantness/delight,’ H5281, anticipating her lament in 1:20), and the ominous pair מַחְלוֹן (‘Mahlon,’ H4248, linked to ‘weakness/sickness’) and כִּלְיוֹן (‘Chilion,’ H3630, linked to ‘wasting away / coming to an end’). Notably, Swete LXX (Codex Vaticanus) drops the entire clause naming Naomi (‘and the name of his wife was Naomi’) by homoioteleuton across repeated וְשֵׁם (‘and the name’). Gentilic אֶפְרָתִים (‘Ephrathites,’ H673) identifies them with Ephrathah, the ancestral clan-district of Bethlehem (cf. Gen 35:19; Mic 5:1 [Eng. 5:2]; Ruth 4:11). Final clause וַיִּהְיוּ־שָׁם (‘and they were/remained there’) signals that a temporary sojourn (לָגוּר, v. 1) lengthened into a settled residence. Extant in 4Q104 (1:1–12) and 4Q105 (1:1–6).
 - *Septuagint (Swete LXX):* `καὶ ὄνομα τῷ ἀνδρὶ Ἀβειμέλεχ, καὶ ὄνομα τοῖς δυσὶν υἱοῖς αὐτοῦ Μααλὼν καὶ Κελαιών, Ἐφραθαῖοι ἐκ Βαιθλέεμ τῆς Ἰούδα· καὶ ἤλθοσαν εἰς ἀγρὸν Μωὰβ καὶ ἦσαν ἐκεῖ.`
 
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** And Elimelech, [the] husband of Naomi, died; and she was left—she and her two sons.
 - **Literary (OLV):** Then Elimelech, Naomi’s husband, died, and she was left behind with her two sons.
-- **Dynamic (ODV):** Before long, Naomi’s husband Elimelech died, leaving her alone with her two sons.
+- **Dynamic (ODV):** Then Naomi’s husband Elimelech died, leaving her with her two sons.
 - *Exegetical Note:* Stark narrative compression shifts the story’s focal center onto Naomi: Elimelech is now identified specifically as אִישׁ נָעֳמִי (‘the husband of Naomi’), and Niphal wayyiqtol וַתִּשָּׁאֵר (‘she was left / remained,’ שָׁאַר H7604; Swete LXX κατελείφθη) initiates the vocabulary of bereavement that intensifies in v. 5. Extant in 4Q104 (1:1–12) and 4Q105 (1:1–6).
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανεν Ἀβειμέλεχ ὁ ἀνὴρ τῆς Νωεμείν, καὶ κατελείφθη αὕτη καὶ οἱ δύο υἱοὶ αὐτῆς.`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** And they took [lifted] for themselves Moabite wives: [the] name of the one [was] Orpah, and [the] name of the second [was] Ruth. And they dwelt there about ten years.
 - **Literary (OLV):** They took Moabite wives for themselves; the name of the one was Orpah, and the name of the second was Ruth. There they lived for about ten years.
-- **Dynamic (ODV):** The two sons married Moabite women; one was named Orpah and the other was named Ruth. They continued living in Moab for roughly ten years.
+- **Dynamic (ODV):** They married Moabite women. One was named Orpah and the other Ruth. They lived in Moab for about ten years.
 - *Exegetical Note:* Uses the idiom נָשָׂא אִשָּׁה (literally ‘lift/take a wife,’ H5375; cf. Judg 21:23; Ezra 9:2; 2 Chr 11:21) alongside classical לָקַח אִשָּׁה (used in 4:13). Note OSHB leaves pronominal preposition לָהֶם (‘for themselves’) without Strong’s or gloss tags, parsed directly from morphology HR/Sp3mp. Proper name רוּת (‘Ruth,’ H7327) overrides the automated etymological gloss ‘Ruth; friendship,’ though commentators long note a possible phonetic link to רְעוּת (‘companion/friendship’), contrasting with עָרְפָּה (‘Orpah,’ H6204, often associated with עֹרֶף ‘back of the neck,’ foreshadowing her turning back in v. 14). Ten childless years (כְּעֶשֶׂר שָׁנִים) quietly underscore looming barrenness and vulnerability before the final blow falls in v. 5. Extant in 4Q104 (1:1–12) and 4Q105 (1:1–6).
 - *Septuagint (Swete LXX):* `καὶ ἐλάβοσαν ἑαυτοῖς γυναῖκας Μωαβείτιδας· ὄνομα τῇ μιᾷ Ὀρφά, καὶ ὄνομα τῇ δευτέρᾳ Ῥούθ· καὶ κατῴκησαν ἐκεῖ ὡς δέκα ἔτη.`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** And both of them also died, Mahlon and Chilion; and the woman was left [bereft] of her two children and of her husband.
 - **Literary (OLV):** Then both Mahlon and Chilion died as well, and the woman was left bereft of her two children and her husband.
-- **Dynamic (ODV):** Then both Mahlon and Chilion died too, leaving Naomi stripped of her husband and both of her children.
+- **Dynamic (ODV):** Then Mahlon and Chilion died too, leaving Naomi without her husband or her two children.
 - *Exegetical Note:* Tragedy reaches rock bottom: Naomi is now referred to simply as הָאִשָּׁה (‘the woman’), stripped of every male protector in a foreign land. Tenderness deepens through the shift from בָנִים (‘sons,’ vv. 1–3) to יְלָדֶיהָ (‘her two boys/children,’ יֶלֶד H3206—creating a poignant lexical arc resolved when Naomi cradles הַיֶּלֶד ‘the child’ Obed in 4:16!). Preposition מִן after Niphal וַתִּשָּׁאֵר expresses privation (‘left bereft of’). Swete LXX reverses the order of the bereaved relatives to ‘from her husband and from her two sons’ (ἀπὸ τοῦ ἀνδρὸς αὐτῆς καὶ ἀπὸ τῶν δύο υἱῶν αὐτῆς). Extant in 4Q104 (1:1–12) and 4Q105 (1:1–6).
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανον καί γε ἀμφότεροι, Μααλὼν καὶ Χελαιών· καὶ κατελείφθη ἡ γυνὴ ἀπὸ τοῦ ἀνδρὸς αὐτῆς καὶ ἀπὸ τῶν δύο υἱῶν αὐτῆς.`
 
@@ -66,7 +66,7 @@
 
 - **Analytical (OAV):** Then she arose—she and her daughters-in-law—and turned-back from [the] fields of Moab, for she had heard in [the] field of Moab that YHWH had visited [attended-to] his people to give them bread.
 - **Literary (OLV):** Then she rose, she and her daughters-in-law, to return from the country of Moab; for she had heard in the country of Moab that Yahweh had visited his people by giving them bread.
-- **Dynamic (ODV):** Then Naomi prepared to leave Moab and return home with her daughters-in-law, because she had heard while still in Moab that Yahweh had come to the aid of his people and given them food again.
+- **Dynamic (ODV):** Naomi got ready to leave Moab with her daughters-in-law. While still in Moab, she had heard that Yahweh had come to help his people and given them food.
 - *Exegetical Note:* Opens the central turning movement of ch. 1 with the first occurrence of its controlling Leitwort שׁוּב (‘return / turn back,’ H7725, occurring 12× in ch. 1 alone: vv. 6, 7, 8, 10, 11, 12, 15 [2×], 16, 21, 22 [2×]) and the first appearance of the Tetragrammaton יְהוָה (H3068, 1st of 7× in ch. 1; 1st of 18× in Ruth). TWO CRITICAL OSHB OVERRIDES: (1) Qal wayyiqtol וַתָּקָם (קוּם H6965, ‘arose’) strictly overrides the corrupted automated Athbash gloss ‘Leb Qamay’; (2) עַמּוֹ (עַם H5971, ‘his people’) overrides the rare homograph gloss ‘kinsman.’ Theological hinge: Yahweh ‘visited / attended graciously to’ (פָּקַד H6485; Swete LXX Ἐπέσκεπται, cf. Gen 21:1; Exod 4:31) his people to give them לָחֶם (‘bread/food,’ echoing בֵּית לֶחֶם ‘House of Bread’ in v. 1). MT keeps all three verbs 3fs singular centering on Naomi, whereas Swete LXX pluralizes ἀπέστρεψαν (‘they returned’) and ἤκουσαν (‘they heard’) and inserts ‘two’ before ‘daughters-in-law.’ Extant in 4Q104 (1:1–12) and closing the opening band of 4Q105 (1:1–6).
 - *Septuagint (Swete LXX):* `Καὶ ἀνέστη αὕτη καὶ αἱ δύο νύμφαι αὐτῆς καὶ ἀπέστρεψαν ἐξ ἀγροῦ Μωάβ, ὅτι ἤκουσαν ἐν ἀγρῷ Μωὰβ ὅτι Ἐπέσκεπται Κύριος τὸν λαὸν αὐτοῦ, δοῦναι αὐτοῖς ἄρτους.`
 
@@ -75,7 +75,7 @@
 
 - **Analytical (OAV):** So she went-forth from the place where she had been, and her two daughters-in-law [were] with her; and they walked on the road to return to [the] land of Judah.
 - **Literary (OLV):** So she set out from the place where she had stayed, with her two daughters-in-law beside her, and they walked along the road to return to the land of Judah.
-- **Dynamic (ODV):** So she departed from the place where she had been living, accompanied by her two daughters-in-law, and together they set out along the road back to the land of Judah.
+- **Dynamic (ODV):** She left the place where she had been living, with her two daughters-in-law, and they took the road back to Judah.
 - *Exegetical Note:* Marks the physical departure (יָצָא H3318) from Moab onto the road (דֶּרֶךְ H1870) toward Judah, using the second occurrence of Leitwort שׁוּב (‘to return,’ inf. const. לָשׁוּב) alongside directional הָ on שָׁמָּה (‘there’). The shift from 3fs singular וַתֵּצֵא (‘she went out’) to 3fp plural וַתֵּלַכְנָה (‘they walked’) underscores that both Moabite widows initially set out alongside Naomi until she halts them in v. 8. Extant in 4Q104 (1:1–12).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν ἐκ τοῦ τόπου οὗ ἦν ἐκεῖ, καὶ αἱ δύο νύμφαι αὐτῆς μετ᾽ αὐτῆς· καὶ ἐπορεύοντο ἐν τῇ ὁδῷ τοῦ ἐπιστρέψαι εἰς τὴν γῆν Ἰούδα.`
 
@@ -85,7 +85,7 @@
 - *Ketiv/Qere:* Ketiv `יעשה` / Qere `יַעַשׂ`
 - **Analytical (OAV):** And Naomi said to her two daughters-in-law, “Go, return, each-woman to [the] house of her mother. May YHWH deal with you [mp.] [in] steadfast-love [covenant-loyalty], just-as you [mp.] have dealt with the dead and with me.
 - **Literary (OLV):** Then Naomi said to her two daughters-in-law, “Go, each of you, return to your mother’s house. May Yahweh show you steadfast love, just as you have shown it toward the dead and toward me.
-- **Dynamic (ODV):** Along the way, Naomi said to her two daughters-in-law, “Go back, each of you, to your mother’s home. May Yahweh treat you with covenant loyalty, just as you have faithfully cared for the dead and for me.
+- **Dynamic (ODV):** Naomi said to her daughters-in-law, “Go back, each of you, to your mother’s home. May Yahweh show you covenant loyalty, as you have shown to the dead and to me.
 - *Exegetical Note:* MASORETIC KETIV/QERE #1 OF 13 (1:8): Ketiv writes standard yiqtol יעשה while Qere reads the short jussive יַעַשׂ (‘may he act/deal,’ H6213), supported by Swete LXX optative ποιήσαι (‘may he do’); all primary tiers follow Qere. TWO CRITICAL OSHB OVERRIDES: (1) חֶסֶד (H2617a, locked ‘steadfast-love / covenant-loyalty’; Swete LXX ἔλεος) strictly overrides homograph gloss ‘shame; reproach’ (H2617b), introducing the book’s defining covenant virtue (recurring at 2:20; 3:10); (2) בֵּית (H1004, ‘house’) overrides erroneous gloss ‘between.’ Notably, Naomi directs each widow to ‘her mother’s house’ (בֵּית אִמָּהּ), an intimate biblical phrase associated with maternal counsel and marriage arrangements (cf. Gen 24:28; Song 3:4; 8:2). Grammatical feature: MT employs 2mp masculine suffixes עִמָּכֶם (‘with you’) and עֲשִׂיתֶם (‘you have dealt’) in addressing two women—a colloquial gender neutralization recurring throughout ch. 1 (vv. 9, 11, 13, 19). Contains 1× H3068 (יְהוָה, 2nd of 7× in ch. 1). Extant in 4Q104 (1:1–12).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Νωεμεὶν ταῖς νύμφαις αὐτῆς Πορεύεσθε δή, ἀποστράφητε ἑκάστη εἰς οἶκον μητρὸς αὐτῆς· ποιήσαι Κύριος μεθ᾽ ὑμῶν ἔλεος, καθὼς ἐποιήσατε μετὰ τῶν τεθνηκότων καὶ μετ᾽ ἐμοῦ·`
 
@@ -94,7 +94,7 @@
 
 - **Analytical (OAV):** May YHWH grant to you [mp.] that you [fp.] may find a resting-place [security], each-woman [in the] house of her husband.” And she kissed them, and they lifted their voice and wept.
 - **Literary (OLV):** May Yahweh grant that each of you find a resting place in the house of a husband.” Then she kissed them, and they cried aloud and wept.
-- **Dynamic (ODV):** May Yahweh grant each of you a secure home with a new husband.” Then she kissed them farewell, and they cried aloud and wept.
+- **Dynamic (ODV):** May Yahweh grant each of you a secure home with a husband.” Then she kissed them goodbye, and they wept aloud.
 - *Exegetical Note:* Naomi’s benediction introduces מְנוּחָה (‘resting place / security,’ H4496; Swete LXX ἀνάπαυσιν), forging a direct thematic bond with 3:1, where Naomi actively seeks a מָנוֹחַ (‘resting place / secure home,’ H4494) for Ruth. Syntax: 2fp imperative וּמְצֶאןָ (‘and find!’) following optative יִתֵּן expresses assured wish/purpose (‘that you may find’; Swete LXX optative εὕροιτε), while pronominal gender shifts mid-verse from 2mp לָכֶם to 3fp לָהֶן and קוֹלָן. TWO OSHB OVERRIDES: (1) בֵּית (H1004, ‘house’) overrides ‘between’; (2) וַתִּשַּׁק (נָשַׁק I H5401, ‘kissed’; Swete LXX κατεφίλησεν) strictly overrides homograph gloss ‘handle; be equiped with’ (נָשַׁק II). Contains 1× H3068 (יְהוָה, 3rd of 7× in ch. 1). Extant in 4Q104 (1:1–12).
 - *Septuagint (Swete LXX):* `δῴη Κύριος ὑμῖν καὶ εὕροιτε ἀνάπαυσιν, ἑκάστη ἐν οἴκῳ ἀνδρὸς αὐτῆς. καὶ κατεφίλησεν αὐτάς· καὶ ἐπῆραν τὴν φωνὴν αὐτῶν καὶ ἔκλαυσαν.`
 
@@ -103,7 +103,7 @@
 
 - **Analytical (OAV):** And they said to her, “Surely [No, rather], with you [sg.] we will return to your [sg.] people.”
 - **Literary (OLV):** And they answered her, “No, we will return with you to your people.”
-- **Dynamic (ODV):** They protested, “No! We are going back with you to your own people.”
+- **Dynamic (ODV):** They said, “No, we will return with you to your people.”
 - *Exegetical Note:* Both daughters-in-law initially speak in unison (3fp וַתֹּאמַרְנָה), opening with strong adversative/asseverative כִּי (‘No, rather / Surely’; Swete LXX omits כִּי) and echoing Leitwort שׁוּב (‘we will return,’ 1cp yiqtol נָשׁוּב)—remarkable because neither Moabite woman has ever lived in Judah, yet they claim Naomi’s homeland as a ‘return.’ OSHB OVERRIDE: עַמֵּךְ (עַם H5971, ‘your people’; Swete LXX τὸν λαόν σου) strictly overrides ‘kinsman.’ Extant in 4Q104 (1:1–12).
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτῇ Μετὰ σοῦ ἐπιστρέφομεν εἰς τὸν λαόν σου.`
 
@@ -112,7 +112,7 @@
 
 - **Analytical (OAV):** And Naomi said, “Return, my daughters! Why would you [fp.] walk with me? [Are] there still sons for me in my womb [inward-parts] that they might become husbands for you [mp.]?
 - **Literary (OLV):** But Naomi said, “Turn back, my daughters! Why should you go with me? Do I still have sons in my womb who could become your husbands?
-- **Dynamic (ODV):** But Naomi replied, “Go back, my daughters. Why come with me? Do I still have sons inside my womb who could grow up to be your husbands?
+- **Dynamic (ODV):** But Naomi replied, “Go back, my daughters. Why come with me? Do I still have sons in my womb to become your husbands?
 - *Exegetical Note:* Naomi tenderly addresses both widows as בְנֹתַי (‘my daughters’) and gently dismantles their hope through a poignant allusion to Israelite levirate marriage custom (Deut 25:5–10), under which a brother-in-law married a childless widow to preserve the deceased brother’s lineage. Concrete noun מֵעַי (‘my inward parts / womb,’ H4578; Swete LXX ἐν τῇ κοιλίᾳ μου) sharpens the stark biological impossibility, while 2mp לָכֶם again neutralizes feminine plural reference. Extant in 4Q104 (1:1–12).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Νωεμείν Ἐπιστράφητε δή, θυγατέρες μου· καὶ ἵνα τί πορεύεσθε μετ᾽ ἐμοῦ; μὴ ἔτι μοι υἱοὶ ἐν τῇ κοιλίᾳ μου, καὶ ἔσονται ὑμῖν εἰς ἄνδρας;`
 
@@ -121,7 +121,7 @@
 
 - **Analytical (OAV):** Return, my daughters, go! For I have grown-too-old to belong to a husband. Even-if I said, ‘There-is hope for me,’ even-if I belonged tonight to a husband and even bore sons,
 - **Literary (OLV):** Turn back, my daughters, go your way, for I am too old to have a husband. Even if I thought there were hope for me—even if I were joined to a husband tonight and even bore sons—
-- **Dynamic (ODV):** Return home, my daughters, go on your way. I am far too old to marry again. Even if I dared to hope—even if I married a husband tonight and somehow gave birth to sons—
+- **Dynamic (ODV):** Go back, my daughters. Go your way. I am too old to marry again. Even if I had hope, even if I married tonight and gave birth to sons,
 - *Exegetical Note:* Stacks three concessive hypotheticals (כִּי ... גַּם ... וְגַם) to press home the absurdity of waiting for nonexistent brothers-in-law. Comparative מִן before infinitive construct מִהְיוֹת לְאִישׁ (‘too old from belonging to a man/husband,’ cf. Swete LXX τοῦ μὴ εἶναι ἀνδρί) expresses inability through age. Notably, Naomi’s word תִקְוָה (‘hope,’ H8615; Swete LXX ὑπόστασις) sounds out as a seemingly dead ember that the remainder of the book will miraculously rekindle. VERIFIED DSS BOUNDARY: Final extant verse of 4QRuthᵃ (4Q104, 1:1–12) and resumption of 4QRuthᵇ (4Q105, opening its second extant band 1:12–15).
 - *Septuagint (Swete LXX):* `ἐπιστράφητε δή, θυγατέρες μου, διότι γεγήρακα τοῦ μὴ εἶναι ἀνδρί· ὅτι εἶπα ὅτι ἔστιν μοι ὑπόστασις τοῦ γενηθῆναί με ἀνδρὶ καὶ τέξομαι υἱούς,`
 
@@ -130,7 +130,7 @@
 
 - **Analytical (OAV):** would you [fp.] wait for them until they grew-up? Would you [fp.] shut-yourselves-off for them so-as not to belong to a husband? No, my daughters! For [it is] exceedingly bitter to me more-than for you [mp.], because [the] hand of YHWH has gone-out against me.”
 - **Literary (OLV):** would you wait for them until they grew up? Would you hold yourselves back for them from having a husband? No, my daughters, for it is far more bitter for me than for you, because the hand of Yahweh has gone out against me.”
-- **Dynamic (ODV):** would you wait for them until they were grown? Would you keep yourselves from marrying anyone else for their sake? No, my daughters. My grief is far more bitter than yours, because the hand of Yahweh has turned against me.”
+- **Dynamic (ODV):** would you wait for them to grow up? Would you hold yourselves back from marrying for their sake? No, my daughters. My grief is more bitter than yours, because the hand of Yahweh has turned against me.”
 - *Exegetical Note:* Features two striking lexical markers: (1) twice-repeated interrogative הֲלָהֵן (literally ‘therefore / for them,’ H3860—an Aramaizing particle cf. Dan 2:6, though Swete LXX renders pronominally αὐτούς / αὐτοῖς ‘for them’); and (2) OT hapax legomenon תֵּעָגֵנָה (Niphal yiqtol 2fp of עָגַן H5702, ‘shut yourselves off / refrain from remarrying’; Swete LXX κατασχεθήσεσθε), the lexical root behind later rabbinic ʿăgûnâ (‘chained woman’ unable to remarry). Preposition מִכֶּם (2mp suffix) may express either comparison (‘more bitter for me than for you,’ Swete LXX ὑπὲρ ὑμᾶς) or cause (‘because of you / for your sake’). Naomi’s raw theological cry—יָצְאָה בִי יַד־יְהוָה (‘the hand of Yahweh has gone out against me,’ echoing divine affliction idiom in Exod 9:3; Judg 2:15)—prepares for her Mara lament in vv. 20–21. Contains 1× H3068 (יְהוָה, 4th of 7× in ch. 1). Extant in 4Q105 (1:12–15).
 - *Septuagint (Swete LXX):* `μὴ αὐτοὺς προσδέξεσθε ἕως οὗ ἁδρυνθῶσιν; ἢ αὐτοῖς κατασχεθήσεσθε τοῦ μὴ γενέσθαι ἀνδρί; μὴ δὴ θυγατέρες μου, ὅτι ἐπικράνθη μοι ὑπὲρ ὑμᾶς, ὅτι ἐξῆλθεν ἐν ἐμοὶ χεὶρ Κυρίου.`
 
@@ -139,7 +139,7 @@
 
 - **Analytical (OAV):** And they lifted their voice and wept again. And Orpah kissed her mother-in-law, but Ruth clung to her.
 - **Literary (OLV):** Then they lifted their voices and wept once more. Orpah kissed her mother-in-law farewell, but Ruth clung to her.
-- **Dynamic (ODV):** At this they wept aloud once more. Then Orpah gave her mother-in-law a parting kiss, but Ruth clung to her.
+- **Dynamic (ODV):** Again they wept aloud. Orpah kissed her mother-in-law goodbye, but Ruth clung to her.
 - *Exegetical Note:* Pivotal dramatic fork of the entire book: Orpah honors Naomi’s sensible counsel with a parting kiss (וַתִּשַּׁק, נָשַׁק I H5401, overriding homograph gloss ‘handle; be equiped with’), whereas disjunctive waw + subject + qatal וְרוּת דָּבְקָה בָּהּ (‘but Ruth clung to her’) deploys locked covenant verb דָּבַק (H1692; cf. marital cleaving in Gen 2:24 and covenant devotion to Yahweh in Deut 10:20; 11:22; 13:5 [Eng. 13:4], echoed in Boaz’s field at Ruth 2:8, 21, 23). Notably, MT leaves Orpah’s departure implicit until v. 15, whereas Swete LXX explicitly inserts καὶ ἐπέστρεψεν εἰς τὸν λαὸν αὐτῆς (‘and returned to her people’) and renders דָּבְקָה softly as ἠκολούθησεν (‘followed’). Extant in 4Q105 (1:12–15).
 - *Septuagint (Swete LXX):* `καὶ ἐπῆραν τὴν φωνὴν αὐτῶν καὶ ἔκλαυσαν ἔτι· καὶ κατεφίλησεν Ὀρφὰ τὴν πενθερὰν αὐτῆς καὶ ἐπέστρεψεν εἰς τὸν λαὸν αὐτῆς, Ῥοὺθ δὲ ἠκολούθησεν αὐτῇ.`
 
@@ -148,7 +148,7 @@
 
 - **Analytical (OAV):** And she said, “Behold, your [sg.] sister-in-law has returned to her people and to her gods; return after your [sg.] sister-in-law.”
 - **Literary (OLV):** And Naomi said, “Look, your sister-in-law has returned to her people and to her gods; turn back and follow your sister-in-law.”
-- **Dynamic (ODV):** Naomi urged her, “Look, your sister-in-law has gone back to her own people and her own gods. Follow her back home.”
+- **Dynamic (ODV):** Naomi said, “Look, your sister-in-law has gone back to her people and her gods. Follow her back.”
 - *Exegetical Note:* Marks the first of 4 occurrences of אֱלֹהִים (H430) in Ruth—explicitly plural אֱלֹהֶיהָ (‘her gods,’ i.e., Moabite deities such as Chemosh, cf. Num 21:29; Judg 11:24; Swete LXX τοὺς θεοὺς αὐτῆς), setting up the dramatic theological contrast with Ruth’s singular confession in v. 16! Kinship term יְבִמְתֵּךְ (‘your sister-in-law,’ H2994, 2×) echoes the technical levirate vocabulary of Deut 25:7, 9, while double שׁוּב (שָׁבָה ... שׁוּבִי) tests Ruth’s resolve one final time. OSHB OVERRIDE: עַמָּהּ (עַם H5971, ‘her people’) overrides ‘kinsman.’ Swete LXX makes speaker and addressee explicit (Νωεμεὶν πρὸς Ῥούθ). VERIFIED DSS BOUNDARY: Final extant verse of 4QRuthᵇ (4Q105, 1:12–15)—zero Qumran manuscripts of Ruth survive across 1:16–22.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Νωεμεὶν πρὸς Ῥούθ Ἰδοὺ ἀνέστρεψεν σύννυμφός σου πρὸς λαὸν αὐτῆς καὶ πρὸς τοὺς θεοὺς αὐτῆς· ἐπιστράφητι δὴ καὶ σὺ ὀπίσω τῆς συννύμφου σου.`
 
@@ -157,7 +157,7 @@
 
 - **Analytical (OAV):** And Ruth said, “Do not press upon me to forsake you [sg.], to turn-back from behind you [sg.]; for to where you [sg.] walk I will walk, and in where you [sg.] lodge I will lodge; your [sg.] people [are] my people, and your [sg.] God [is] my God.
 - **Literary (OLV):** But Ruth answered, “Implore me not to forsake you, nor to turn aside from walking after you; for where you walk, there I will walk, and where you pass the night, there I will lodge. Your people are my people, and your God is my God.
-- **Dynamic (ODV):** Ruth replied, “Please do not insist that I abandon you or turn back from staying at your side. Wherever your journey leads, I will travel beside you; wherever you spend the night, there I will stay. Your people are now my own people, and your God is my own God.
+- **Dynamic (ODV):** Ruth replied, “Do not urge me to leave you or turn back from following you. Where you go, I will go. Where you stay, I will stay. Your people will be my people, and your God my God.
 - *Exegetical Note:* Ruth’s celebrated covenant pledge is formatted as elevated, balanced prose in both WLC and BHS (strictly prose, zero line breaks), yet rises to lyrical majesty through tight parallel clauses and verbless declarations. THREE CRITICAL OSHB OVERRIDES: (1) לְעָזְבֵךְ (עָזַב I H5800, ‘forsake/leave’) strictly overrides homograph ‘restore; repair’ (עָזַב II); (2) תָּלִינִי / אָלִין (לִין I H3885, ‘lodge / spend the night’; Swete LXX αὐλισθῇς / αὐλισθήσομαι) strictly overrides homograph ‘murmur’ (לוּן II); (3) עַמֵּךְ / עַמִּי (עַם H5971, ‘people’) overrides ‘kinsman.’ Opening verb אַל־תִּפְגְּעִי־בִי (פָּגַע בְּ H6293) means ‘do not press/entreat me’ (contrast hostile ‘accost/molest’ in 2:22). Notice the abrupt, absolute verbless covenant formula עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי (‘Your people are my people, and your God is my God,’ containing 2× H430 אֱלֹהִים—construed singular here as the one God of Israel, Swete LXX ὁ θεός, decisively repudiating Moab’s plural ‘gods’ in v. 15!). Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `εἶπεν δὲ Ῥούθ Μὴ ἀπαντήσαι ἐμοὶ τοῦ καταλιπεῖν σε ἢ ἀποστρέψαι ὄπισθέν σου, ὅτι σὺ ὅπου ἐὰν πορευθῇς πορεύσομαι, καὶ οὗ ἐὰν αὐλισθῇς αὐλισθήσομαι· ὁ λαός σου λαός μου, καὶ ὁ θεός σου θεός μου·`
 
@@ -166,7 +166,7 @@
 
 - **Analytical (OAV):** In where you [sg.] die I will die, and there I will be-buried. Thus may YHWH do to me, and thus may he add, if [anything but] death separates between me and between you [sg.].”
 - **Literary (OLV):** At the very place where you die, I too will die, and there also will I be buried. Thus may Yahweh deal with me, and add still more, should anything except death come between me and you.”
-- **Dynamic (ODV):** Wherever you meet death, there I will die as well, and in that same ground I will be buried. May Yahweh call me to severe account if anything other than death ever parts me from you.”
+- **Dynamic (ODV):** Where you die, I will die, and there I will be buried. May Yahweh punish me if anything except death parts me from you.”
 - *Exegetical Note:* Seals Ruth’s conversion and lifelong solidarity with a solemn Israelite self-imprecatory oath invoking Israel’s covenant God by his personal name יְהוָה (H3068, 5th of 7× in ch. 1): כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף (‘Thus may Yahweh do to me, and thus may he add,’ matching royal/prophetic oaths in 1 Sam 3:17; 14:44; 2 Sam 3:9, 35; Swete LXX τάδε ποιήσαι μοι Κύριος καὶ τάδε προσθείη). Choosing burial (Niphal אֶקָּבֵר, קָבַר H6912) in Naomi’s ancestral ground permanently severs Ruth from her Moabite family tomb. Concluding clause כִּי הַמָּוֶת יַפְרִיד בֵּינִי וּבֵינֵךְ follows standard Hebrew oath ellipsis (‘if anything other than death separates between me and you,’ though some scholars read an even more daring hyperbole: ‘if even death itself separates us’). Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `καὶ οὗ ἐὰν ἀποθάνῃς ἀποθανοῦμαι, κἀκεῖ ταφήσομαι. τάδε ποιήσαι μοι Κύριος καὶ τάδε προσθείη, ὅτι θάνατος διαστελεῖ ἀνὰ μέσον ἐμοῦ καὶ σοῦ.`
 
@@ -175,7 +175,7 @@
 
 - **Analytical (OAV):** And she saw that she [was] strengthening-herself [determined] to walk with her, so she ceased to speak to her.
 - **Literary (OLV):** When Naomi saw that she was steadfastly resolved to go with her, she ceased trying to persuade her.
-- **Dynamic (ODV):** When Naomi saw that Ruth was completely determined to accompany her, she stopped trying to talk her out of it.
+- **Dynamic (ODV):** When Naomi saw that Ruth was determined to go with her, she stopped trying to persuade her.
 - *Exegetical Note:* Hithpael participle מִתְאַמֶּצֶת (אָמַץ H553, literally ‘strengthening herself / showing herself resolute’; Swete LXX κραταιοῦται) captures Ruth’s unshakable moral courage. Naomi’s silence (וַתֶּחְדַּל לְדַבֵּר אֵלֶיהָ, ‘she ceased speaking to her’; Swete LXX explicitly supplies Νωεμείν and adds ἔτι ‘anymore’) leaves the emotional tension unresolved as the two widows complete their climb into Judah. Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `ἰδοῦσα δὲ Νωεμεὶν ὅτι κραταιοῦται αὐτὴ τοῦ πορεύεσθαι μετ᾽ αὐτῆς, ἐκόπασεν τοῦ λαλῆσαι πρὸς αὐτὴν ἔτι.`
 
@@ -186,7 +186,7 @@
 
 - **Analytical (OAV):** So the two of them [mp.] walked until their coming [to] Bethlehem. And it came-to-pass, at their coming [to] Bethlehem, that all the city was-stirred over them, and [the women] said, “Is this Naomi?”
 - **Literary (OLV):** So the two of them journeyed on until they reached Bethlehem. When they entered Bethlehem, the entire town was astir over them, and the women exclaimed, “Can this be Naomi?”
-- **Dynamic (ODV):** So the two of them traveled on until they arrived in Bethlehem. As soon as they entered the town, the whole community was buzzing with commotion over their return, and the women asked in disbelief, “Could this really be Naomi?”
+- **Dynamic (ODV):** So the two of them went on until they reached Bethlehem. When they entered the town, the whole place stirred over them, and the women asked, “Can this be Naomi?”
 - *Exegetical Note:* Opens the Bethlehem homecoming with vivid auditory drama: Niphal wayyiqtol וַתֵּהֹם (הוּם H1949, ‘was stirred/agitated/abuzz,’ Swete LXX ἤχησεν ‘resounded,’ echoing the commotion of 1 Sam 4:5; 1 Kgs 1:45) sweeps the entire town (כָּל־הָעִיר, feminine). OSHB OVERRIDE: Preposition עֲלֵיהֶן (‘over/about them,’ H5921) strictly overrides automated gloss ‘forasmuch as’ (Swete LXX narrows to singular ἐπ᾽ αὐτῆς ‘over her’). Crucially, the verb וַתֹּאמַרְנָה is 3fp feminine plural—identifying the speakers specifically as the women of Bethlehem, who reappear in 4:14–17 to celebrate Naomi’s restoration! Note masculine plural suffix on שְׁתֵּיהֶם (‘the two of them,’ cf. 1:8; 4:11). Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `Ἐπορεύθησαν δὲ ἀμφότεραι ἕως τοῦ παραγενέσθαι αὐτὰς εἰς Βαιθλέεμ. καὶ ἤχησεν πᾶσα ἡ πόλις ἐπ᾽ αὐτῆς, καὶ εἶπον Αὕτη ἐστὶν Νωεμείν;`
 
@@ -195,7 +195,7 @@
 
 - **Analytical (OAV):** And she said to them [fp.], “Do not call me Naomi; call me Mara, for Shaddai [Almighty] has dealt-bitterly with me exceedingly.
 - **Literary (OLV):** She answered them, “Stop calling me Naomi; name me Mara instead, for bitter indeed is what the Almighty has dealt me.
-- **Dynamic (ODV):** She answered them, “Do not call me Naomi anymore; call me Mara instead, because the Almighty has filled my life with deep bitterness.
+- **Dynamic (ODV):** She answered, “Do not call me Naomi. Call me Mara, because the Almighty has filled my life with bitterness.
 - *Exegetical Note:* Launches Naomi’s piercing prose lament (strictly prose, zero line breaks) built on stark Hebrew paronomasia: נָעֳמִי (‘Naomi,’ evoking נֹעַם ‘pleasantness/delight’) is renounced in favor of מָרָא (‘Mara,’ ‘Bitter,’ H4755, spelled with Aramaizing final aleph; translated directly by Swete LXX as Πικράν ‘Bitter’) because שַׁדַּי (‘Shaddai / the Almighty,’ H7706, 1st of 2× in Ruth; Swete LXX ὁ ἱκανός ‘the Sufficient One,’ echoing patriarchal/Joban divine address) has dealt bitterly with her (Hiphil הֵמַר from מָרַר H4843, echoing מַר־לִי in v. 13). Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς αὐτάς Μὴ δὴ καλεῖτέ με Νωεμείν, καλέσατέ με Πικράν, ὅτι ἐπικράνθη ἐν ἐμοὶ ὁ ἱκανὸς σφόδρα.`
 
@@ -204,7 +204,7 @@
 
 - **Analytical (OAV):** I went-away full, yet empty-handed [empty] YHWH has brought-me-back. Why do you [fp.] call me Naomi, when YHWH has testified-against me and Shaddai [Almighty] has brought-calamity upon me?”
 - **Literary (OLV):** Full I departed, yet empty Yahweh has returned me. Why still name me Naomi, when Yahweh has borne witness against me and the Almighty has afflicted me with ruin?”
-- **Dynamic (ODV):** I left here full, yet Yahweh has brought me home empty. Why keep calling me Naomi, when Yahweh has spoken against me and the Almighty has burdened me with disaster?”
+- **Dynamic (ODV):** I left full, yet Yahweh has brought me back empty. Why call me Naomi, when Yahweh has spoken against me and the Almighty has brought disaster on me?”
 - *Exegetical Note:* Climax of Naomi’s lament pairs two occurrences of יְהוָה (H3068, 6th and 7th of 7× in ch. 1) with the second and final occurrence of שַׁדַּי (‘Shaddai / the Almighty,’ H7706; Swete LXX ὁ ἱκανός). Fronted contrast מְלֵאָה (‘full’) vs. רֵיקָם (‘empty,’ H7387) launches a deliberate literary arc answered directly in 3:17, where Boaz insists Ruth must not return רֵיקָם (‘empty-handed’) to Naomi—and poignantly ironic already here, since faithful Ruth stands right beside her! CRITICAL OSHB OVERRIDE: Qal qatal עָנָה בִי (עָנָה I H6030, courtroom verb ‘testified against me,’ cf. Exod 20:16; Deut 19:18; 1 Sam 12:3) strictly overrides automated gloss ‘dwell.’ Notably, Swete LXX translates ἐταπείνωσέν με (‘humbled/afflicted me’), vocalizing the consonants ענה as Piel עִנָּה (‘afflicted,’ עָנָה II). Paired Hiphil הֵרַע (רָעַע H7489; Swete LXX ἐκάκωσέν με) denotes bringing disaster/misfortune rather than moral evil. Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `ἐγὼ πλήρης ἐπορεύθην, καὶ κενὴν ἀπέστρεψέν με ὁ κύριος· καὶ ἵνα τί καλεῖτέ με Νωεμείν, καὶ Κύριος ἐταπείνωσέν με, καὶ ὁ ἱκανὸς ἐκάκωσέν με;`
 
@@ -213,7 +213,7 @@
 
 - **Analytical (OAV):** So Naomi returned, and Ruth the Moabitess, her daughter-in-law, with her—the one who returned from [the] fields of Moab. And they [mp.] came [to] Bethlehem at [the] beginning of [the] harvest of barley.
 - **Literary (OLV):** Thus Naomi returned, and with her Ruth the Moabite, her daughter-in-law, who came back from the country of Moab. They arrived in Bethlehem just as the barley harvest began.
-- **Dynamic (ODV):** So Naomi returned from the land of Moab, accompanied by her Moabite daughter-in-law Ruth. They reached Bethlehem just as the barley harvest was beginning.
+- **Dynamic (ODV):** So Naomi returned from Moab with Ruth, her Moabite daughter-in-law. They arrived in Bethlehem just as the barley harvest began.
 - *Exegetical Note:* Seals ch. 1 with an inclusio of Leitwort שׁוּב (וַתָּשָׁב and articular Qatal הַשָּׁבָה, ‘the one who returned,’ an unusual relative-verb construction recurring in 2:6 and 4:3, bringing the ch. 1 count of שׁוּב to 12×). Notice masculine plural pronoun הֵמָּה (‘they’) referring to the two women (matching 1:8, 19). The chapter’s closing time marker—בִּתְחִלַּת קְצִיר שְׂעֹרִים (‘at the beginning of the barley harvest,’ mid-to-late spring around Passover, late April)—breaks the darkness of famine and lament with a quiet dawn of hope, setting the stage for ch. 2. Zero Qumran manuscripts survive across 1:16–22.
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν Νωεμεὶν καὶ Ῥοὺθ ἡ Μωαβεῖτις ἡ νύμφη αὐτῆς ἐπιστρέφουσα ἐξ ἀγροῦ Μωάβ· αὗται δὲ παρεγενήθησαν εἰς Βαιθλέεμ ἐν ἀρχῇ θερισμοῦ κριθῶν.`
 
@@ -227,7 +227,7 @@
 - *Ketiv/Qere:* Ketiv `מידע` / Qere `מוֹדַע`
 - **Analytical (OAV):** Now Naomi had a relative [kinsman] of her husband, a man mighty of strength [wealth/worth], from [the] clan of Elimelech; and his name [was] Boaz.
 - **Literary (OLV):** Among her husband’s kin, Naomi had a relative—a man of noble standing from Elimelech’s clan—named Boaz.
-- **Dynamic (ODV):** On her late husband’s side, Naomi had a kinsman—a wealthy, respected man from Elimelech’s clan whose name was Boaz.
+- **Dynamic (ODV):** On her husband’s side, Naomi had a relative named Boaz, a wealthy, respected man from Elimelech’s clan.
 - *Exegetical Note:* WLC opens the sole Masoretic paragraph break of Ruth 2, introducing the human instrument of providence before Ruth even steps into the fields. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR RUTH 2: 23 strictly prose verses (0 poetic verses, 0 line breaks), 378 WLC tokens, 5× H3068 (יְהוָה: vv. 4 [2×], 12 [2×], 20), 1× H430 (אֱלֹהֵי יִשְׂרָאֵל: v. 12), 1× H113 (אֲדֹנִי: v. 13), 0× H7706, 1 Ketiv/Qere pair (v. 1), 1 WLC paragraph start (v. 1), and 23/23 Swete LXX aligned. Verified DSS bounds in ch. 2: strictly 2QRuthᵃ (2Q16, DJD III, c. 50 CE: 2:13–23); zero Qumran manuscripts survive across 2:1–12. MASORETIC KETIV/QERE #2 OF 13 (2:1): Ketiv writes מידע (possibly Pual participle mĕyuddāʿ ‘well-known acquaintance’), whereas Qere reads noun מוֹדַע (môdaʿ ‘kinsman/relative,’ H4129, matching מֹדַעְתָּנוּ in 3:2 and Swete LXX γνώριμος); all primary tiers follow Qere. Locked epithet אִישׁ גִּבּוֹר חַיִל (גִּבּוֹר H1368 + חַיִל H2428, ‘man of standing/wealth/worth’; Swete LXX δυνατὸς ἰσχύι) forges a deliberate thematic triad with Ruth as אֵשֶׁת חַיִל (‘woman of noble character,’ 3:11) and the elders’ blessing עֲשֵׂה־חַיִל (4:11). OSHB OVERRIDE: Proper name בֹּעַז (‘Boaz,’ H1162) strictly overrides the automated etymology gloss ‘quickness’ (traditionally associated with ‘in him is strength,’ cf. the temple pillar in 1 Kgs 7:21). Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `Καὶ τῇ Νωεμεὶν ἀνὴρ γνώριμος τῷ ἀνδρὶ αὐτῆς· ὁ δὲ ἀνὴρ δυνατὸς ἰσχύι ἐκ τῆς συγγενίας Ἀβειμέλεχ, καὶ ὄνομα αὐτῷ Βόος.`
 
@@ -236,7 +236,7 @@
 
 - **Analytical (OAV):** And Ruth the Moabitess said to Naomi, “Let me please go to the field and glean among the ears-of-grain behind [one in] whose eyes I may find favor [grace].” And she said to her, “Go, my daughter.”
 - **Literary (OLV):** And Ruth the Moabite said to Naomi, “Let me go to the field and glean among the ears of grain behind someone in whose eyes I may find favor.” And Naomi said to her, “Go, my daughter.”
-- **Dynamic (ODV):** Ruth the Moabite said to Naomi, “Please let me go out to the fields and gather leftover grain behind anyone who looks kindly on me.” Naomi answered, “Go ahead, my daughter.”
+- **Dynamic (ODV):** Ruth the Moabite said to Naomi, “Please let me go to the fields and gather leftover grain behind someone who treats me kindly.” Naomi said, “Go ahead, my daughter.”
 - *Exegetical Note:* Ruth takes courageous initiative grounded in Israel’s Torah welfare law, which reserved field edges and dropped stalks for the poor, the widow, and the resident foreigner (Lev 19:9–10; 23:22; Deut 24:19). Two cohortative verbs with precative particle נָּא (אֵלְכָה־נָּא ... וַאֲלַקֳטָּה, ‘let me please go ... and glean’) mark courteous deference to Naomi, who responds warmly with ‘my daughter’ (בִתִּי). Locked חֵן (H2580, ‘favor’; Swete LXX χάριν) pairs with OSHB OVERRIDE on בְּעֵינָיו (עַיִן H5869, ‘in his eyes,’ strictly overriding ‘spring; partridge-spring’). Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ῥοὺθ ἡ Μωαβεῖτις πρὸς Νωεμείν Πορευθῶ δὴ εἰς ἀγρόν, καὶ συνάξω ἐν τοῖς στάχυσιν κατόπισθεν οὗ ἐὰν εὕρω χάριν ἐν ὀφθαλμοῖς αὐτοῦ. εἶπεν δὲ αὐτῇ Πορεύου, θυγάτηρ.`
 
@@ -245,7 +245,7 @@
 
 - **Analytical (OAV):** So she went and came and gleaned in the field behind the reapers. And her chance chanced [she happened by chance upon] [the] portion of the field belonging-to Boaz, who [was] from [the] clan of Elimelech.
 - **Literary (OLV):** So she went out, entered the field, and gleaned behind the reapers; and as chance would have it, she came upon the parcel of land belonging to Boaz, who was of the clan of Elimelech.
-- **Dynamic (ODV):** So she went out and began gleaning in a field behind the harvesters. As it happened, she found herself working in the section of the field that belonged to Boaz, from the clan of Elimelech.
+- **Dynamic (ODV):** So she went out and gleaned behind the harvesters. As it happened, she found herself in the field belonging to Boaz, from Elimelech’s clan.
 - *Exegetical Note:* Celebrated masterpiece of Hebrew narrative irony: the cognate verb-noun play וַיִּקֶר מִקְרֶהָ (literally ‘and her chance chanced / her fortune befell her,’ קָרָה H7136 + מִקְרֶה H4745; mirrored in Swete LXX περιέπεσεν περιπτώματι) subtly winks at Yahweh’s unseen providence guiding Ruth’s steps to Boaz’s exact parcel (חֶלְקַת הַשָּׂדֶה) amid Bethlehem’s unfenced communal patchwork of fields. CRITICAL OSHB OVERRIDES: (1) הַקֹּצְרִים (קָצַר II H7114b, ‘the reapers/harvesters’; Swete LXX τῶν θεριζόντων) strictly overrides homograph gloss ‘be short; shorten’ (קָצַר I H7114a, recurring throughout vv. 4–7, 9, 14); (2) בֹּעַז (H1162) overrides ‘quickness.’ Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη, καὶ συνέλεξεν ἐν τῷ ἀγρῷ κατόπισθεν τῶν θεριζόντων· καὶ περιέπεσεν περιπτώματι τῇ μερίδι τοῦ ἀγροῦ Βόος, τοῦ ἐκ συγγενείας Ἀβειμέλεχ.`
 
@@ -254,7 +254,7 @@
 
 - **Analytical (OAV):** And behold, Boaz [was] coming from Bethlehem; and he said to the reapers, “YHWH [be] with you [pl.]!” And they said to him, “May YHWH bless you [sg.]!”
 - **Literary (OLV):** Just then Boaz arrived from Bethlehem, and he greeted the reapers, “Yahweh be with you!” And they answered him, “May Yahweh bless you!”
-- **Dynamic (ODV):** Just then Boaz arrived from Bethlehem and greeted the harvesters, “May Yahweh be with you!” They answered him, “May Yahweh bless you!”
+- **Dynamic (ODV):** Just then Boaz arrived from Bethlehem and greeted the harvesters, “Yahweh be with you!” They replied, “May Yahweh bless you!”
 - *Exegetical Note:* Dramatic deictic particle וְהִנֵּה (‘and behold!’) paired with active participle בָּא (‘was coming/arriving’) captures cinematic timing—just as Ruth works his parcel, Boaz steps onto the scene! Their reciprocal harvest benediction (יְהוָה עִמָּכֶם / יְבָרֶכְךָ יְהוָה, echoing Ps 129:8; Judg 6:12; locked בָּרַךְ H1288) reveals a pious, mutually respectful household in stark contrast to the moral chaos of Judges. Contains 2× H3068 (יְהוָה, 1st and 2nd of 5× in ch. 2; Swete LXX Κύριος). Overrides automated OSHB glosses on בֹּעַז (‘quickness’) and לַקּוֹצְרִים (‘be short’). Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `Καὶ ἰδοὺ Βόος ἦλθεν ἐκ Βαιθλέεμ καὶ εἶπεν τοῖς θερίζουσιν Κύριος μεθ᾽ ὑμῶν· καὶ εἶπον αὐτῷ Εὐλογήσαι σε Κύριος.`
 
@@ -263,7 +263,7 @@
 
 - **Analytical (OAV):** Then Boaz said to his young-man who [was] stationed over the reapers, “To whom [does] this young-woman [belong]?”
 - **Literary (OLV):** Then Boaz asked his servant in charge of the reapers, “To whom does this young woman belong?”
-- **Dynamic (ODV):** Boaz asked the foreman supervising the harvesters, “Whose household does that young woman belong to?”
+- **Dynamic (ODV):** Boaz asked the foreman over the harvesters, “Whose household does that young woman belong to?”
 - *Exegetical Note:* Boaz addresses his field foreman (לְנַעֲרוֹ הַנִּצָּב עַל־הַקּוֹצְרִים, Niphal participle of נָצַב H5324; Swete LXX τῷ παιδαρίῳ αὐτοῦ τῷ ἐφεστῶτι) with the kinship question לְמִי הַנַּעֲרָה הַזֹּאת (‘To whom does this young woman belong?’)—inquiring not into ownership, but into which Bethlehem household or family she is attached (an answer the foreman immediately supplies via Naomi in v. 6). Overrides OSHB glosses on עַל (‘forasmuch as’) and הַקּוֹצְרִים (‘be short’). Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Βόος τῷ παιδαρίῳ αὐτοῦ τῷ ἐφεστῶτι ἐπὶ τοὺς θερίζοντας Τίνος ἡ νεᾶνις αὕτη;`
 
@@ -272,7 +272,7 @@
 
 - **Analytical (OAV):** And the young-man who [was] stationed over the reapers answered and said, “A young Moabite woman [is] she—the one who returned with Naomi from [the] field of Moab.
 - **Literary (OLV):** The servant in charge of the reapers answered, “She is a young Moabite woman, the one who came back with Naomi from the country of Moab.
-- **Dynamic (ODV):** The foreman supervising the harvesters replied, “She is the young Moabite woman who came back with Naomi from Moab.
+- **Dynamic (ODV):** The foreman replied, “She is the young Moabite woman who came back with Naomi from Moab.
 - *Exegetical Note:* The foreman identifies Ruth by ethnicity and by her celebrated return with Naomi (articular Qal participle הַשָּׁבָה, echoing Leitwort שׁוּב from ch. 1; cf. 1:22; 4:3). OSHB OVERRIDES: וַיַּעַן (עָנָה I H6030, ‘answered’; Swete LXX ἀπεκρίθη) strictly overrides automated gloss ‘dwell,’ alongside עַל (‘over’) and הַקּוֹצְרִים (‘reapers’). Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη τὸ παιδάριον τὸ ἐφεστὸς ἐπὶ τοὺς θερίζοντας καὶ εἶπεν Ἡ παῖς ἡ Μωαβεῖτίς ἐστιν, ἡ ἀποστραφεῖσα μετὰ Νωεμεὶν ἐξ ἀγροῦ Μωάβ·`
 
@@ -281,7 +281,7 @@
 
 - **Analytical (OAV):** And she said, ‘Let me please glean and gather among the sheaves behind the reapers.’ So she came and has remained-standing from then, the morning, even until now; this [is] her sitting [in] the house [shelter] a little.”
 - **Literary (OLV):** She asked, ‘Please let me glean and gather among the sheaves behind the reapers.’ So she came and has stayed on her feet from early morning until now, except for resting a brief while in the shelter.”
-- **Dynamic (ODV):** She asked permission to glean and gather grain among the sheaves behind the harvesters. She has been out here working steadily from early morning until now, pausing in the field shelter only for a brief rest.”
+- **Dynamic (ODV):** She asked to glean and gather among the sheaves behind the harvesters. She has been working since early morning, resting only briefly in the shelter.”
 - *Exegetical Note:* FAMOUS TEXTUAL AND SYNTACTIC CRUX (זֶה שִׁבְתָּהּ הַבַּיִת מְעָט): Literally in MT, ‘this [is] her sitting [in] the house a little’—an abrupt, elliptical Hebrew clause (note OSHB gloss trap on הַבַּיִת H1004, erroneously glossed ‘between’ instead of ‘house/shelter,’ and on בָעֳמָרִים H6016, glossed ‘omer’ instead of ‘sheaves’). Two main readings prevail: (1) reading MT directly (followed in all three primary tiers), the foreman commends Ruth’s tireless industry from early morning until now, noting she has paused only briefly in the shade of the field hut/shelter (or sat at home briefly); (2) Swete LXX translates οὐ κατέπαυσεν ἐν τῷ ἀγρῷ μικρόν (‘she has not rested even a little in the field,’ also rendering MT עַד־עַתָּה ‘until now’ as ἕως ἑσπέρας ‘until evening’), likely reflecting a Hebrew Vorlage reading לֹא שָׁבְתָה בַּשָּׂדֶה מְעָט (‘she has not rested in the field a little’). Notably, Ruth politely requested permission to gather ‘among the sheaves’ (בָעֳמָרִים)—a privilege beyond normal gleaning that the foreman awaited Boaz’s ruling to grant (explicitly authorized by Boaz in v. 15!). Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Συλλέξω δὴ καὶ συνάξω ἐν τοῖς δράγμασιν ὄπισθεν τῶν θεριζόντων· καὶ ἦλθεν καὶ ἔστη ἀπὸ πρωίθεν καὶ ἕως ἑσπέρας, οὐ κατέπαυσεν ἐν τῷ ἀγρῷ μικρόν.`
 
@@ -292,7 +292,7 @@
 
 - **Analytical (OAV):** Then Boaz said to Ruth, “Have you [sg.] not heard [Listen well], my daughter? Do not go to glean in another field, and also do not pass-on from here, but thus cling [stay-close] with my young-women.
 - **Literary (OLV):** Then Boaz said to Ruth, “Listen well, my daughter: do not go to glean in another field, nor leave this place, but cling closely to my young women.
-- **Dynamic (ODV):** Boaz then spoke to Ruth: “Listen carefully, my daughter. Do not go to glean in anyone else’s field, and do not leave this place; stay right here alongside my young women workers.
+- **Dynamic (ODV):** Boaz spoke to Ruth, “Listen, my daughter. Do not glean in another field, and do not leave here. Stay close to my young women.
 - *Exegetical Note:* Boaz addresses Ruth with warm paternal courtesy (בִּתִּי ‘my daughter,’ signaling generational difference and honorable protection) and uses rhetorical הֲלוֹא שָׁמַעַתְּ (‘Have you not heard?’ = ‘Listen well,’ locked שָׁמַע H8085). Crucially, Boaz invokes locked verb דָּבַק (H1692, תִדְבָּקִין with archaic/emphatic paragogic nun; Swete LXX κολλήθητι)—the exact covenant verb describing Ruth’s clinging to Naomi in 1:14, echoed again in 2:21 and 2:23! Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Βόος πρὸς Ῥούθ Οὐκ ἤκουσας, θυγάτηρ; μὴ πορευθῇς ἐν ἀγρῷ συλλέξαι ἑτέρῳ· καὶ σὺ οὐ πορεύσῃ ἐντεῦθεν, ὧδε κολλήθητι μετὰ τῶν κορασίων μου.`
 
@@ -301,7 +301,7 @@
 
 - **Analytical (OAV):** [Let] your [sg.] eyes [be] on the field which they reap, and walk after them [fp.]. Have I not commanded the young-men not to touch you [sg.]? And [when] you [sg.] are-thirsty, then go to the vessels and drink from what the young-men draw.”
 - **Literary (OLV):** Keep your eyes on the field where they are reaping, and follow behind the women. Have I not charged the young men not to molest you? Whenever you are thirsty, go to the water jars and drink from what the young men have drawn.”
-- **Dynamic (ODV):** Watch which field the men are harvesting, and follow along behind the women. I have already ordered the young men not to lay a hand on you. Whenever you grow thirsty, go over to the jars and drink from the water the men have drawn.”
+- **Dynamic (ODV):** Watch which field they harvest, and follow behind the women. I have ordered the young men not to bother you. When you are thirsty, go to the jars and drink what the men have drawn.”
 - *Exegetical Note:* Boaz reverses ancient social hierarchy: instead of a foreign widow drawing water for Israelite men, his male workers (הַנְּעָרִים) have drawn water for her! Euphemistic verb נָגַע (לְבִלְתִּי נָגְעֵךְ, ‘not to touch/molest you,’ H5060; Swete LXX τοῦ μὴ ἅψασθαί σου) denotes physical or sexual harassment (cf. Gen 20:6; 26:11; Prov 6:29). Morphological features: two paragogic nuns (יִקְצֹרוּן, יִשְׁאֲבוּן), rare defective archaic 2fs vocalization in WLC וְהָלַכְתִּ (ḥiriq without yod) (‘and walk’), and defective conditional weqatal וְצָמִת (צָמֵא H6770, ‘when you are thirsty’). OSHB OVERRIDES: עֵינַיִךְ (H5869, ‘your eyes’) overrides ‘spring,’ and יִקְצֹרוּן (H7114b, ‘reap’) overrides ‘be short.’ Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `οἱ ὀφθαλμοί σου εἰς τὸν ἀγρὸν οὗ ἐὰν θερίζωσιν, καὶ πορεύσῃ κατόπισθεν αὐτῶν· ἰδοὺ ἐνετειλάμην τοῖς παιδαρίοις τοῦ μὴ ἅψασθαί σου· καὶ ὅ τι διψήσεις, καὶ πορευθήσῃ εἰς τὰ σκεύη καὶ πίεσαι ὅθεν ἂν ὑδρεύωνται τὰ παιδάρια.`
 
@@ -310,7 +310,7 @@
 
 - **Analytical (OAV):** And she fell upon her face and bowed-down to [the] ground, and said to him, “Why have I found favor [grace] in your [sg.] eyes, to take-notice-of [recognize] me, though I [am] a foreigner?”
 - **Literary (OLV):** At this she fell on her face, bowing low to the ground, and said to him, “Why have I found such favor in your eyes that you take notice of me, though I am a foreigner?”
-- **Dynamic (ODV):** Ruth fell facedown and bowed low to the ground before him, asking, “Why have you looked so favorably upon me and shown me such regard, when I am only a foreigner?”
+- **Dynamic (ODV):** Ruth bowed facedown to the ground and asked, “Why have you shown me such favor and taken notice of me, though I am a foreigner?”
 - *Exegetical Note:* Features one of the finest Hebrew wordplays in Ruth: Hiphil infinitive לְהַכִּירֵנִי (נָכַר H5234, ‘to recognize / take kindly notice of me’; Swete LXX τοῦ ἐπιγνῶναί με) stands directly beside adjective נָכְרִיָּה (‘foreigner/stranger,’ H5237; Swete LXX ξένη) from the identical consonantal root נכר—literally ‘to recognize me, though I am an unrecognized stranger!’ CRITICAL OSHB OVERRIDE: H5234 לְהַכִּירֵנִי strictly overrides the misapplied homograph gloss ‘act; treat as foreign; strange; disguise,’ alongside עַל (‘upon’) and בְּעֵינֶיךָ (‘in your eyes’). Deep Near Eastern prostration (Hishtaphel וַתִּשְׁתַּחוּ, שָׁחָה H7812, + directional הָ on אָרְצָה) expresses profound humility and gratitude. Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ ἔπεσεν ἐπὶ πρόσωπον αὐτῆς καὶ προσεκύνησεν ἐπὶ τὴν γῆν, καὶ εἶπεν πρὸς αὐτόν Τί ὅτι εὗρον χάριν ἐν ὀφθαλμοῖς σου τοῦ ἐπιγνῶναί με, καὶ ἐγώ εἰμι ξένη;`
 
@@ -319,7 +319,7 @@
 
 - **Analytical (OAV):** And Boaz answered and said to her, “Telling, it has been told to me all that you [sg.] have done with your [sg.] mother-in-law after [the] death of your [sg.] husband, and how you [sg.] forsook your [sg.] father and your [sg.] mother and [the] land of your [sg.] birth, and walked to a people whom you [sg.] did not know yesterday [or the] day-before.
 - **Literary (OLV):** Boaz replied, “Word has indeed reached me of everything you have done for your mother-in-law since your husband’s death—how you parted from father and mother and from your birthland, and traveled to a people entirely unknown to you in days past.
-- **Dynamic (ODV):** Boaz replied to her, “I have been told the full story of everything you have done for your mother-in-law since your husband died—how you left behind your parents and your homeland to join a people who were complete strangers to you.
+- **Dynamic (ODV):** Boaz replied, “I have heard all you have done for your mother-in-law since your husband died. You left your parents and homeland to join a people who were strangers to you.
 - *Exegetical Note:* Features the first of 2 Infinitive Absolutes in Ruth: Hophal infinitive absolute + Hophal qatal הֻגֵּד הֻגַּד (נָגַד H5046, literally ‘telling, it has been told’; mirrored in Swete LXX Ἀπαγγελίᾳ ἀπηγγέλη), underscoring emphatic completeness. Deliberate patriarchal echo: Boaz describes Ruth’s sacrificial pilgrimage—leaving father, mother, and ‘land of your birth’ (אֶרֶץ מוֹלַדְתֵּךְ, cf. Gen 12:1; 24:4, 7)—in unmistakable Abrahamic terms, casting the Moabite widow as a spiritual daughter of Abraham! Idiom תְּמוֹל שִׁלְשׁוֹם (literally ‘yesterday [and] the third day ago,’ Swete LXX ἐχθὲς καὶ τρίτης) means ‘previously / before now.’ THREE OSHB OVERRIDES: וַיַּעַן (עָנָה I H6030, ‘answered’) overrides ‘dwell’; וַתַּעַזְבִי (עָזַב I H5800, ‘forsook/left’) overrides ‘restore; repair’; עַם (H5971, ‘people’) overrides ‘kinsman.’ Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη Βόος καὶ εἶπεν αὐτῇ Ἀπαγγελίᾳ ἀπηγγέλη μοι ὅσα πεποίηκας μετὰ τῆς πενθερᾶς σου μετὰ τὸ ἀποθανεῖν τὸν ἄνδρα σου, καὶ πῶς κατέλιπες τὸν πατέρα σου καὶ τὴν μητέρα σου καὶ τὴν γῆν γενέσεώς σου, καὶ ἐπορεύθης πρὸς λαὸν ὃν οὐκ ᾔδεις ἐχθὲς καὶ τρίτης.`
 
@@ -328,7 +328,7 @@
 
 - **Analytical (OAV):** May YHWH repay your [sg.] deed, and may your [sg.] reward [wages] be complete from with YHWH, [the] God of Israel, under whose wings you [sg.] have come to seek-refuge.”
 - **Literary (OLV):** May Yahweh repay all you have done, and may your wages be paid in full by Yahweh, the God of Israel—beneath whose wings you have come seeking refuge.”
-- **Dynamic (ODV):** May Yahweh reward you for all you have done! May you receive a full recompense from Yahweh, the God of Israel, beneath whose protective wings you have come to find refuge.”
+- **Dynamic (ODV):** May Yahweh reward you for what you have done. May Yahweh, the God of Israel, repay you in full, for you have come to take refuge beneath his wings.”
 - *Exegetical Note:* THEOLOGICAL PEAK OF CH. 2 AND MANDATORY THEMATIC LINK TO 3:9 (כָּנָף, H3671): Boaz’s lyrical prose benediction pairs Piel יְשַׁלֵּם (‘repay/recompense,’ שָׁלַם H7999) with cognate adjective שְׁלֵמָה (‘full/complete,’ שָׁלֵם H8003; Swete LXX πλήρης), invoking יְהוָה twice (3rd and 4th of 5× H3068 in ch. 2) alongside the sole occurrence of אֱלֹהִים in ch. 2 (אֱלֹהֵי יִשְׂרָאֵל, 4th and final H430 in Ruth). Metaphor לַחֲסוֹת תַּחַת־כְּנָפָיו (‘to take refuge under his wings,’ חָסָה H2620 + כָּנָף H3671; Swete LXX πεποιθέναι ὑπὸ τὰς πτέρυγας αὐτοῦ) draws on Deuteronomic and Psalmic imagery of God sheltering Israel like a mother eagle (Deut 32:11; Pss 17:8; 36:8 [Eng. 36:7]; 57:2 [Eng. 57:1]; 91:4)—and sets up the masterstroke of 3:9, where Ruth asks Boaz himself to become the answer to his own prayer by spreading his כָּנָף (‘wing / corner of his garment’) over her! Zero Qumran manuscripts survive across 2:1–12.
 - *Septuagint (Swete LXX):* `ἀποτίσαι Κύριος τὴν ἐργασίαν σου· γένοιτο ὁ μισθός σου πλήρης παρὰ Κυρίου θεοῦ Ἰσραήλ, πρὸς ὃν ἦλθες πεποιθέναι ὑπὸ τὰς πτέρυγας αὐτοῦ.`
 
@@ -337,7 +337,7 @@
 
 - **Analytical (OAV):** And she said, “May I find favor [grace] in your [sg.] eyes, my lord, for you [sg.] have comforted me and for you [sg.] have spoken to [the] heart of your [sg.] maidservant—though I am not like one of your [sg.] maidservants.”
 - **Literary (OLV):** And she said, “May I continue to find favor in your eyes, my lord, for you have comforted me and spoken tenderly to your maidservant, though I am not even like one of your own maidservants.”
-- **Dynamic (ODV):** She answered, “May I continue to find favor in your eyes, my lord, for you have comforted me and spoken so kindly to your maidservant—even though I do not hold the standing of one of your own maidservants.”
+- **Dynamic (ODV):** She answered, “May I keep finding favor in your eyes, my lord. You have comforted me and spoken kindly to your servant, though I am not even equal to one of your servants.”
 - *Exegetical Note:* Contains the SOLE occurrence of אָדוֹן (H113, human title אֲדֹנִי ‘my lord’; Swete LXX κύριε) in Ruth, strictly rendered lowercase ‘my lord’ across all tiers. Tender Hebrew idiom דִּבֶּר עַל־לֵב (‘speak upon/to the heart of,’ cf. Gen 34:3; 50:21; Judg 19:3; Isa 40:2; overriding OSHB gloss ‘forasmuch as’ on עַל) expresses deep consolation alongside Piel נִחַמְתָּנִי (‘you have comforted me,’ נָחַם H5162). Notice Ruth uses the humbler status term שִׁפְחָה (‘maidservant,’ H8198, 2×) here, contrasting with marriage-eligible אָמָה in 3:9. TEXT-CRITICAL NOTE: MT closes with humble negation וְאָנֹכִי לֹא אֶהְיֶה כְּאַחַת שִׁפְחֹתֶיךָ (‘though I am not like one of your maidservants’), whereas Swete LXX drops the negative לֹא and reads καὶ ἰδοὺ ἐγὼ ἔσομαι ὡς μία τῶν παιδισκῶν σου (‘and behold I shall be as one of your maidservants’). VERIFIED DSS BOUNDARY: Opens 2QRuthᵃ (2Q16, DJD III, c. 50 CE: extant across 2:13–23).
 - *Septuagint (Swete LXX):* `ἡ δὲ εἶπεν Εὕροιμι χάριν ἐν ὀφθαλμοῖς σου, κύριε, ὅτι παρεκάλεσάς με, καὶ ὅτι ἐλάλησας ἐπὶ καρδίαν τῆς δούλης σου, καὶ ἰδοὺ ἐγὼ ἔσομαι ὡς μία τῶν παιδισκῶν σου.`
 
@@ -346,7 +346,7 @@
 
 - **Analytical (OAV):** And Boaz said to her at [the] time of the meal [food], “Draw-near hither, and eat from the bread, and dip your [sg.] morsel in the sour-wine [vinegar].” So she sat beside the reapers, and he handed to her roasted-grain; and she ate, and was-satisfied, and had-left-over.
 - **Literary (OLV):** At mealtime Boaz said to her, “Come over here; eat some of the bread and dip your morsel in the sour wine.” So she sat beside the reapers, and he passed her roasted grain; she ate until she was satisfied, and still had some left over.
-- **Dynamic (ODV):** At mealtime Boaz called to her, “Come over here, share the bread, and dip your piece in the sour wine.” So she sat beside the harvesters, and Boaz himself served her roasted grain. She ate until she was completely full, and still had food left over.
+- **Dynamic (ODV):** At mealtime Boaz said, “Come over here, eat some bread, and dip it in the sour wine.” She sat beside the harvesters, and he served her roasted grain. She ate until she was full, with food left over.
 - *Exegetical Note:* Mealtime fellowship welcomes the foreign gleaner into the harvest community’s table (using sour wine / vinegar dip חֹמֶץ H2558 to refresh laborers in the harvest heat, and roasted/parched grain קָלִי H7039). Features OT hapax legomenon וַיִּצְבָּט (צָבַט H6642, ‘handed / held out / offered,’ cognate with post-biblical Hebrew/Aramaic ‘grasp, pass’; Swete LXX paraphrases ἐβούνισεν ‘heaped up’). Rapid three-verb crescendo וַתֹּאכַל וַתִּשְׂבַּע וַתֹּתַר (‘she ate, was satisfied, and had left over’) anticipates her thoughtful care for Naomi in v. 18. Note WLC prints לָה without mappiq before בֹעַז. Overrides OSHB gloss ‘be short’ on הַקּוֹצְרִים. Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῇ Βόος Ἤδη ὥρα τοῦ φαγεῖν, πρόσελθε ὧδε καὶ φάγεσαι τῶν ἄρτων, καὶ βάψεις τὸν ψωμόν σου τῷ ὄξει. καὶ ἐκάθισεν Ῥοὺθ ἐκ πλαγίων τῶν θεριζόντων· καὶ ἐβούνισεν αὐτῇ Βόος ἄλφιτον, καὶ ἔφαγεν καὶ ἐνεπλήσθη καὶ κατέλιπεν,`
 
@@ -355,7 +355,7 @@
 
 - **Analytical (OAV):** And she arose to glean; and Boaz commanded his young-men, saying, “Even between the sheaves let her glean, and do not humiliate her.
 - **Literary (OLV):** When she rose to glean, Boaz instructed his young men, “Let her glean even among the sheaves, and do not put her to shame.
-- **Dynamic (ODV):** When Ruth got up to resume gleaning, Boaz gave orders to his young men: “Let her gather grain even right among the bound sheaves, and do not embarrass or mistreat her.
+- **Dynamic (ODV):** When Ruth got up to glean, Boaz told his young men, “Let her gather even among the sheaves, and do not shame her.
 - *Exegetical Note:* Boaz quietly grants Ruth the extraordinary privilege she had politely requested in v. 7—gleaning directly among the cut and bound sheaves (הָעֳמָרִים, H6016, overriding automated gloss ‘omer’)—and forbids his workers to humiliate her (Hiphil תַכְלִימוּהָ, כָּלַם H3637; Swete LXX μὴ καταισχύνητε αὐτήν). CRITICAL OSHB OVERRIDE: Qal wayyiqtol וַתָּקָם (קוּם H6965, ‘she arose’) strictly overrides the corrupted Athbash gloss ‘Leb Qamay.’ Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη τοῦ συλλέγειν. καὶ ἐνετείλατο Βόος τοῖς παιδαρίοις αὐτοῦ λέγων Καί γε ἀνὰ μέσον τῶν δραγμάτων συλλεγέτω, καὶ μὴ καταισχύνητε αὐτήν·`
 
@@ -364,7 +364,7 @@
 
 - **Analytical (OAV):** And also, drawing-out, you [pl.] shall draw-out for her from the bundles and leave [them], so that she may glean, and do not rebuke her.”
 - **Literary (OLV):** Moreover, deliberately pull out stalks for her from the bundles and leave them behind for her to glean, and do not rebuke her.”
-- **Dynamic (ODV):** Even more, purposefully pull out extra stalks from the bundles and drop them behind for her to pick up, and do not scold her.”
+- **Dynamic (ODV):** Even better, pull out stalks from the bundles and drop them for her to gather. Do not scold her.”
 - *Exegetical Note:* Features the second and final Infinitive Absolute in Ruth: Qal infinitive absolute + Qal yiqtol שֹׁל־תָּשֹׁלּוּ (שָׁלַל H7997, literally ‘drawing-out, you shall draw-out’), charging the harvesters to scatter abundant grain deliberately without wounding Ruth’s dignity as a charity case! Note rare noun הַצְּבָתִים (‘bundles/handfuls of cut grain,’ צֶבֶת H6653, biblical hapax legomenon). OSHB OVERRIDE: וַעֲזַבְתֶּם (עָזַב I H5800, ‘leave behind’) strictly overrides homograph ‘restore; repair.’ Swete LXX expands the verse with a double infinitive-style clause (βαστάζοντες βαστάξατε ... παραβάλλοντες παραβαλεῖτε) and inserts καὶ φάγεται (‘and she shall eat’). Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ βαστάζοντες βαστάξατε αὐτῇ, καί γε παραβάλλοντες παραβαλεῖτε αὐτῇ ἐκ τῶν βεβουνισμένων· καὶ φάγεται καὶ συλλέξει, καὶ οὐκ ἐπιτιμήσετε αὐτῇ.`
 
@@ -375,7 +375,7 @@
 
 - **Analytical (OAV):** So she gleaned in the field until the evening, and she beat-out what she had gleaned; and it was about an ephah of barley.
 - **Literary (OLV):** So Ruth gleaned in the field until evening; then she threshed out what she had gathered, and it came to about an ephah of barley.
-- **Dynamic (ODV):** So Ruth gleaned in the field until evening. When she beat out the grain she had gathered, it came to nearly an ephah of barley—about thirty pounds.
+- **Dynamic (ODV):** Ruth gleaned in the field until evening. When she beat out what she had gathered, it came to nearly an ephah of barley.
 - *Exegetical Note:* After working through the day, Ruth beats the husks off the stalks with a stick (וַתַּחְבֹּט, חָבַט H2251; Swete LXX ἐράβδισεν, cf. Gideon in Judg 6:11). The staggering yield—כְּאֵיפָה שְׂעֹרִים (‘about an ephah of barley,’ אֵיפָה H374; Swete LXX ὡς οἰφὶ κριθῶν)—equals roughly 22 liters (about 30–50 pounds / 14–22 kilograms of threshed grain), enough to feed two women for several weeks from a single day’s labor! Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ συνέλεξεν ἐν τῷ ἀγρῷ ἕως ἑσπέρας, καὶ ἐράβδισεν ἃ συνέλεξεν, καὶ ἐγενήθη ὡς οἰφὶ κριθῶν.`
 
@@ -384,7 +384,7 @@
 
 - **Analytical (OAV):** And she lifted [it] up and came [into] the city, and her mother-in-law saw what she had gleaned; and she brought-out and gave to her what she had left-over from her satisfaction [being-filled].
 - **Literary (OLV):** She shouldered it and went into the town, and her mother-in-law saw how much she had gleaned. Ruth also brought out and gave her what she had saved after eating her fill.
-- **Dynamic (ODV):** She carried the barley back into town and showed her mother-in-law all she had gleaned. Then Ruth pulled out the food she had saved from her midday meal and gave it to Naomi as well.
+- **Dynamic (ODV):** She carried it into town and showed her mother-in-law how much she had gleaned. Then she brought out the food she had saved from her meal and gave it to Naomi.
 - *Exegetical Note:* Quietly displays Ruth’s filial tenderness: beyond hauling home an ephah of threshed barley, she produces the portion of roasted grain she had deliberately saved from her own lunch (אֵת אֲשֶׁר־הוֹתִרָה מִשָּׂבְעָהּ, directly echoing וַתִּשְׂבַּע וַתֹּתַר in v. 14!). Swete LXX explicitly inserts subject Ῥούθ before ‘gave.’ Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `Καὶ ἦρεν καὶ εἰσῆλθεν εἰς τὴν πόλιν· καὶ εἶδεν ἡ πενθερὰ αὐτῆς ἃ συνέλεξεν, καὶ ἐξενέγκασα Ῥοὺθ ἔδωκεν αὐτῇ ἃ κατέλιπεν ἐξ ὧν ἐνεπλήσθη.`
 
@@ -393,7 +393,7 @@
 
 - **Analytical (OAV):** And her mother-in-law said to her, “Where did you [sg.] glean today, and where did you [sg.] work? May the one taking-notice-of you [sg.] be blessed!” So she told her mother-in-law with whom she had worked, and said, “[The] name of the man with whom I worked today [is] Boaz.”
 - **Literary (OLV):** Her mother-in-law asked her, “Where did you glean today, and where did you work? Blessed be the one who took notice of you!” So Ruth told her mother-in-law with whom she had worked, saying, “The name of the man with whom I worked today is Boaz.”
-- **Dynamic (ODV):** Her mother-in-law exclaimed, “Where did you glean today? Whose field did you work in? Blessed be the man who took such kind notice of you!” Then Ruth told her mother-in-law whose field she had worked in: “The name of the man I worked for today is Boaz.”
+- **Dynamic (ODV):** Naomi asked, “Where did you glean today? Where did you work? Blessed be the man who noticed you!” Ruth told her, “The man I worked for today is named Boaz.”
 - *Exegetical Note:* Masterful narrative suspense: Naomi echoes Ruth’s very verb from v. 10 (מַכִּירֵךְ, Hiphil participle of נָכַר H5234, ‘the one taking notice of you,’ overriding automated OSHB gloss ‘treat as foreign’; Swete LXX ὁ ἐπιγνούς σε) alongside locked בָּרַךְ (H1288) and עָשָׂה (H6213, here ‘worked’). The Hebrew delays the dramatic revelation until the very last word of the verse—בֹּעַז (‘Boaz,’ H1162, overriding ‘quickness’)—preserved in end position across all three tiers! Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῇ ἡ πενθερὰ αὐτῆς Ποῦ συνέλεξας σήμερον καὶ ποῦ ἐποίησας; εἴη ὁ ἐπιγνούς σε εὐλογημένος. καὶ ἀνήγγειλεν Ῥοὺθ τῇ πενθερᾷ αὐτῆς ποῦ ἐποίησεν, καὶ εἶπεν Τὸ ὄνομα τοῦ ἀνδρὸς μεθ᾽ οὗ ἐποίησα σήμερον Βόος.`
 
@@ -402,7 +402,7 @@
 
 - **Analytical (OAV):** And Naomi said to her daughter-in-law, “Blessed [be] he by YHWH, who has not forsaken his steadfast-love [covenant-loyalty] with the living and with the dead!” And Naomi said to her, “Near to us [is] the man; [one] of our kinsman-redeemers [is] he.”
 - **Literary (OLV):** Then Naomi said to her daughter-in-law, “May he be blessed of Yahweh, who has not abandoned his steadfast love—neither toward the living nor toward the dead!” She added, “That man is near kin to us; he is one of our kinsman-redeemers.”
-- **Dynamic (ODV):** Naomi exclaimed to her daughter-in-law, “May Yahweh bless him—he has not abandoned his covenant loyalty to the living or to the dead!” Then Naomi added, “That man is a close relative of ours; he is one of our family redeemers!”
+- **Dynamic (ODV):** Naomi exclaimed, “May Yahweh bless him! He has not withheld his covenant loyalty from the living or the dead.” She added, “That man is a close relative of ours. He is one of our family redeemers.”
 - *Exegetical Note:* THEOLOGICAL & STRUCTURAL TURNING POINT OF THE BOOK: Naomi’s bitter despair from 1:20–21 shatters into spontaneous praise of יְהוָה (H3068, 5th and final occurrence in ch. 2). Celebrated grammatical ambiguity: relative pronoun אֲשֶׁר (‘who’) can refer either to Yahweh (who has never abandoned his covenant loyalty, cf. Gen 24:27) or to Boaz (who keeps faith with both the living widows and deceased Elimelech/Mahlon)—an intentional double resonance preserved cleanly in OAV and OLV. Introduces the book’s defining legal-theological root גָּאַל / גֹּאֵל (locked ‘kinsman-redeemer,’ H1350, 1st of 23× total in Ruth, grounded in Lev 25:25–55; Swete LXX ἐκ τῶν ἀγχιστευόντων ἡμᾶς). FOUR CRITICAL OSHB OVERRIDES: עָזַב (H5800, ‘forsaken’) overrides ‘restore; repair’; חַסְדּוֹ (H2617a, locked ‘steadfast-love / covenant-loyalty’) overrides ‘shame; reproach’; הַחַיִּים (H2416, ‘the living’) overrides ‘kinsfolk’; מִגֹּאֲלֵנוּ (H1350, ‘of our kinsman-redeemers’) overrides noun gloss ‘redemption.’ Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Νωεμεὶν τῇ νύμφῃ αὐτῆς Εὐλογητός ἐστιν τῷ κυρίῳ, ὅτι οὐκ ἐνκατέλιπεν τὸ ἔλεος αὐτοῦ μετὰ τῶν ζώντων καὶ μετὰ τῶν τεθνηκότων. καὶ εἶπεν αὐτῇ Νωεμείν Ἐγγίζει ἡμῖν ὁ ἀνήρ, ἐκ τῶν ἀγχιστευόντων ἡμᾶς ἐστιν.`
 
@@ -411,7 +411,7 @@
 
 - **Analytical (OAV):** And Ruth the Moabitess said, “Also indeed he said to me, ‘With the young-workers [mp.] who [belong] to me you [sg.] shall cling until they have finished all the harvest which [belongs] to me.’”
 - **Literary (OLV):** Then Ruth the Moabite said, “Moreover, he told me, ‘Stay close by my workers until they have finished all of my harvest.’”
-- **Dynamic (ODV):** Ruth the Moabite added, “He also told me, ‘Stay close alongside my harvest workers until they have brought in my entire harvest.’”
+- **Dynamic (ODV):** Ruth the Moabite said, “He also told me, ‘Stay close to my workers until they finish my harvest.’”
 - *Exegetical Note:* Ruth excitedly reports Boaz’s ongoing invitation using locked verb דָּבַק (H1692, תִּדְבָּקִין with paragogic nun; Swete LXX κολλήθητι). Subtle character detail: whereas Boaz specifically told Ruth to stay with his feminine attendants (נַעֲרֹתָי, v. 8), Ruth summarizes collectively with masculine plural הַנְּעָרִים (‘the young workers/servants,’ Swete LXX τῶν παιδαρίων μου)—prompting Naomi’s prudent reminder in v. 22 to keep strictly with ‘his young women’ (נַעֲרוֹתָיו)! Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ῥοὺθ πρὸς τὴν πενθερὰν αὐτῆς Καί γε ὅτι εἶπεν πρὸς μέ Μετὰ τῶν παιδαρίων μου κολλήθητι ἕως ἂν τελέσωσιν ὅλον τὸν ἀμητὸν ὃς ὑπάρχει μοι.`
 
@@ -420,7 +420,7 @@
 
 - **Analytical (OAV):** And Naomi said to Ruth her daughter-in-law, “[It is] good, my daughter, that you [sg.] go-out with his young-women, so that they do not fall-upon [accost] you [sg.] in another field.”
 - **Literary (OLV):** And Naomi said to Ruth her daughter-in-law, “It is good, my daughter, that you go out with his young women, lest you be accosted in another field.”
-- **Dynamic (ODV):** Naomi answered her daughter-in-law Ruth, “It is far better, my daughter, for you to go out with his young women, so that no one will harass you in someone else’s field.”
+- **Dynamic (ODV):** Naomi replied, “It is good, my daughter, to go out with his young women. Then no one will harass you in another field.”
 - *Exegetical Note:* Naomi endorses Boaz’s provision (locked טוֹב H2896, ‘good’) while reinforcing the safety of remaining with Boaz’s young women (נַעֲרוֹתָיו). Verb יִפְגְּעוּ־בָךְ (impersonal 3mp of פָּגַע בְּ H6293, ‘fall upon / accost / molest’; Swete LXX ἀπαντήσονταί σοι) carries the harsher sense of unwelcome confrontation, contrasting sharply with Ruth’s tender use of the same idiom (‘do not press me’) in 1:16. Extant in 2Q16 (2:13–23).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Νωεμεὶν πρὸς Ῥοὺθ τὴν νύμφην αὐτῆς Ἀγαθόν, θυγάτηρ, ὅτι ἐπορεύθης μετὰ τῶν κορασίων αὐτοῦ, καὶ οὐκ ἀπαντήσονταί σοι ἐν ἀγρῷ ἑτέρῳ.`
 
@@ -429,7 +429,7 @@
 
 - **Analytical (OAV):** So she clung to [the] young-women of Boaz to glean until [the] completion of [the] harvest of barley and [the] harvest of wheat; and she dwelt with her mother-in-law.
 - **Literary (OLV):** So Ruth stayed closely with Boaz’s young women to glean until the end of both the barley harvest and the wheat harvest; and she lived with her mother-in-law.
-- **Dynamic (ODV):** So Ruth stayed close beside Boaz’s young women, gleaning through the end of both the barley and wheat harvests, while continuing to live with her mother-in-law.
+- **Dynamic (ODV):** So Ruth stayed close to Boaz’s young women, gleaning until both the barley and wheat harvests ended. And she lived with her mother-in-law.
 - *Exegetical Note:* Seals ch. 2 with the fourth and final occurrence of locked verb דָּבַק (H1692, וַתִּדְבַּק; Swete LXX προσεκολλήθη) in Ruth, spanning the roughly seven-week harvest cycle from barley (late April / Passover) through wheat (early June / Festival of Weeks, cf. Exod 34:22; Deut 16:9). Closing clause וַתֵּשֶׁב אֶת־חֲמוֹתָהּ (‘and she dwelt with her mother-in-law’) quietly registers an unsolved problem: sustenance is secured for now, yet the harvest is ending and no marriage or redemption has occurred—propelling Naomi’s daring plan in 3:1! VERIFIED DSS BOUNDARY: Closes the ch. 2 extant band of 2QRuthᵃ (2Q16, 2:13–23; resumes at 3:1–8).
 - *Septuagint (Swete LXX):* `καὶ προσεκολλήθη Ῥοὺθ τοῖς κορασίοις Βόος συλλέγειν ἕως οὗ συνετέλεσεν τὸν θερισμὸν τῶν κριθῶν καὶ τῶν πυρῶν. καὶ ἐκάθισεν μετὰ τῆς πενθερᾶς αὐτῆς.`
 
@@ -442,7 +442,7 @@
 
 - **Analytical (OAV):** And Naomi her mother-in-law said to her, “My daughter, shall I not seek for you [sg.] a resting-place [security] that it may be-well for you [sg.]?
 - **Literary (OLV):** Then Naomi her mother-in-law said to her, “My daughter, should I not seek a resting place for you, where it may go well with you?
-- **Dynamic (ODV):** One day Naomi her mother-in-law said to her, “My daughter, should I not find a secure home for you, where you will be well cared for?
+- **Dynamic (ODV):** One day Naomi said to her, “My daughter, should I not find a secure home for you, where you will be well cared for?
 - *Exegetical Note:* WLC opens the sole Masoretic paragraph break of Ruth 3, launching Naomi’s bold nocturnal plan as the harvest season closes. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR RUTH 3: 18 strictly prose verses (0 poetic verses, 0 line breaks), 257 WLC tokens, 2× H3068 (יְהוָה: vv. 10, 13), 0× H430, 0× H7706, 6 Ketiv/Qere verses / 8 Ketiv/Qere pairs (vv. 3 [2×], 4, 5, 12, 14 [2×], 17—the highest K/Q density in Ruth!), 1 WLC paragraph start (v. 1), and 18/18 Swete LXX aligned. Verified DSS bounds in ch. 3: strictly 2QRuthᵃ (2Q16, DJD III, c. 50 CE: 3:1–8) and 2QRuthᵇ (2Q17, DJD III, c. 50 BCE: 3:13–18); zero Qumran manuscripts survive across 3:9–12. Thematic echo: מָנוֹחַ (‘resting place / security,’ H4494; Swete LXX ἀνάπαυσιν) deliberately resumes Naomi’s prayer for מְנוּחָה in 1:9—what she once prayed Yahweh would grant in Moab, she now actively seeks in Bethlehem! Extant in 2Q16 (3:1–8).
 - *Septuagint (Swete LXX):* `Εἶπεν δὲ αὐτῇ Νωεμεὶν ἡ πενθερὰ αὐτῆς Θυγάτηρ, οὐ μὴ ζητήσω σοι ἀνάπαυσιν ἵνα εὖ γένηταί σοι;`
 
@@ -451,7 +451,7 @@
 
 - **Analytical (OAV):** And now, [is] not Boaz our kinsman, whose young-women you [sg.] were with? Behold, he [is] winnowing [the] threshing-floor of barley tonight.
 - **Literary (OLV):** Now is not Boaz, whose young women you have worked alongside, our kinsman? Look, tonight he will be winnowing barley at the threshing floor.
-- **Dynamic (ODV):** Think about it: Boaz, whose young women you worked alongside, is our close relative. Look—tonight he is winnowing barley out at the threshing floor.
+- **Dynamic (ODV):** Boaz, whose young women you worked beside, is our close relative. Tonight he is winnowing barley at the threshing floor.
 - *Exegetical Note:* Resumes the kinship noun מֹדַעְתָּנוּ (‘our relative/kinsman,’ abstract noun מוֹדַעַת H4130 used concretely; Swete LXX γνώριμος ἡμῶν), echoing Qere מוֹדַע in 2:1. Active participle זֹרֶה (זָרָה H2219, ‘winnowing’) reflects ancient Judean harvest practice: farmers waited until late afternoon and evening when steady sea breezes swept across elevated open threshing floors (גֹּרֶן H1637), tossing threshed grain into the air so the lighter chaff blew away while the heavier barley fell back onto the pile. Overrides automated OSHB gloss ‘quickness’ on בֹעַז. Extant in 2Q16 (3:1–8).
 - *Septuagint (Swete LXX):* `καὶ νῦν οὐχὶ Βόος γνώριμος ἡμῶν, οὗ ἦς μετὰ τῶν κορασίων αὐτοῦ; ἰδοὺ αὐτὸς λικμᾷ τὸν ἅλωνα τῶν κριθῶν ταύτῃ τῇ νυκτί.`
 
@@ -461,7 +461,7 @@
 - *Ketiv/Qere:* Ketiv `שמלתך` / Qere `שִׂמְלֹתַיִךְ`; Ketiv `וירדתי` / Qere `וְיָרַדְתְּ`
 - **Analytical (OAV):** Therefore wash-yourself, and anoint-yourself, and put your [sg.] garments upon you [sg.], and go-down [to] the threshing-floor; do not make-yourself-known to the man until his finishing to eat and to drink.
 - **Literary (OLV):** So bathe, anoint yourself with oil, put on your best garments, and go down to the threshing floor; but do not make yourself known to the man until he has finished eating and drinking.
-- **Dynamic (ODV):** So wash yourself, put on perfumed oil, dress in your finest clothes, and go down to the threshing floor. Do not let the man know you are there until he has finished eating and drinking.
+- **Dynamic (ODV):** So wash yourself, put on perfumed oil, wear your best clothes, and go down to the threshing floor. Do not let him know you are there until he finishes eating and drinking.
 - *Exegetical Note:* MASORETIC KETIV/QERE #3 AND #4 OF 13 (3:3, TWO PAIRS): (1) Ketiv writes defective singular שמלתך (‘your cloak/mantle,’ mirrored by Swete LXX singular τὸν ἱματισμόν σου), while Qere reads plural שִׂמְלֹתַיִךְ (‘your garments/clothes,’ H8071); primary tiers follow Qere. (2) Ketiv writes וירדתי preserving an archaic 2fs suffix -tî (resembling 1cs in consonants, NOT ‘I will go down’!), which Qere normalizes to standard 2fs weqatal וְיָרַדְתְּ (‘and go down,’ matching the identical archaic pattern in 3:4). GEOGRAPHIC LXX DISCREPANCY: Swete LXX renders ἀναβήσῃ (‘you shall go up’), contradicting MT ‘go down’ (Bethlehem sat atop a limestone ridge above the valley threshing floors; ironically Swete LXX agrees with MT κατέβη ‘went down’ at 3:6!). Swete LXX also reverses ‘to eat and to drink’ to πιεῖν καὶ φαγεῖν (‘to drink and to eat’). Bathing, anointing with oil (סוּךְ H5480), and changing clothing mark the formal end of widowhood mourning and bridal readiness (cf. 2 Sam 12:20; Ezek 16:9–10). OSHB OVERRIDE: עָלַיִךְ (‘upon you,’ H5921) overrides ‘forasmuch as.’ Extant in 2Q16 (3:1–8, partially fragmentary).
 - *Septuagint (Swete LXX):* `σὺ δὲ λούσῃ καὶ ἀλείψῃ καὶ περιθήσεις τὸν ἱματισμόν σου ἐπὶ σέ, καὶ ἀναβήσῃ ἐπὶ τὸν ἅλω· μὴ γνωρισθῇς τῷ ἀνδρὶ ἕως οὗ συντελέσαι αὐτὸν πιεῖν καὶ φαγεῖν·`
 
@@ -471,7 +471,7 @@
 - *Ketiv/Qere:* Ketiv `ושכבתי` / Qere `וְשָׁכָבְתְּ`
 - **Analytical (OAV):** And it shall be, when he lies-down, that you [sg.] shall note [know] the place where he lies-down there; then go-in and uncover [the] place-of his feet and lie-down; and he will tell you [sg.] what you [sg.] shall do.”
 - **Literary (OLV):** Then when he lies down, take note of the place where he lies; go in, uncover his feet, and lie down. He himself will tell you what you are to do.”
-- **Dynamic (ODV):** When he lies down to sleep, pay careful attention to the exact spot where he rests. Then slip over, uncover his feet, and lie down there. He will tell you what you should do.”
+- **Dynamic (ODV):** When he lies down, note the spot where he sleeps. Then go over, uncover his feet, and lie down. He will tell you what to do.”
 - *Exegetical Note:* MASORETIC KETIV/QERE #5 OF 13 (3:4): Ketiv writes ושכבתי preserving the same archaic 2fs ending -tî seen in 3:3 (וירדתי), normalized by Qere to standard 2fs weqatal וְשָׁכָבְתְּ (‘and lie down’); primary tiers follow Qere. Paragogic nun appears on תַּעַשִׂין (‘you shall do’). EXEGETICAL NOTE ON מַרְגְּלֹתָיו (‘THE PLACE AT HIS FEET,’ H4772; Swete LXX τὰ πρὸς ποδῶν αὐτοῦ): Rendered faithfully and literally without sanitizing or over-sexualizing the Hebrew. Because Hebrew רֶגֶל (‘foot’) can carry euphemistic nuance in select OT passages (e.g., Exod 4:25; Judg 3:24; 1 Sam 24:4 [Eng. 24:3]), commentators debate whether Naomi’s nocturnal strategy is intentionally evocative and daring—placing Ruth in a vulnerable posture signaling a bold marriage appeal (echoed in 3:9 ‘spread your wing,’ cf. Ezek 16:8)—or purely a chaste, discreet device so the cool midnight air would chill Boaz’s uncovered feet and wake him privately. The narrator carefully underscores both Ruth’s ‘noble character’ (3:11) and Boaz’s scrupulous moral restraint throughout the night (3:10–14). Extant in 2Q16 (3:1–8).
 - *Septuagint (Swete LXX):* `καὶ ἔσται ἐν τῷ κοιμηθῆναι αὐτὸν καὶ γνώσῃ τὸν τόπον ὅπου κοιμᾶται ἐκεῖ, καὶ ἐλεύσῃ καὶ ἀποκαλύψεις τὰ πρὸς ποδῶν αὐτοῦ καὶ κοιμηθήσῃ, καὶ αὐτὸς ἀπαγγελεῖ σοι ἃ ποιήσεις.`
 
@@ -481,7 +481,7 @@
 - *Ketiv/Qere:* Ketiv `` / Qere `אֵלַי`
 - **Analytical (OAV):** And she said to her, “All that you [sg.] say to me I will do.”
 - **Literary (OLV):** And Ruth answered her, “Everything you say to me I will do.”
-- **Dynamic (ODV):** Ruth replied, “I will do everything you have told me to do.”
+- **Dynamic (ODV):** Ruth replied, “I will do everything you say.”
 - *Exegetical Note:* MASORETIC KETIV/QERE #6 OF 13 (3:5 — QERE WELO KETIV): Preposition אֵלַי (‘to me’) is absent from the MT consonantal text (Ketiv empty) yet read aloud by the Masoretic Qere tradition (Qere wəlo ketiv, ‘read, not written,’ identical to 3:17). All primary tiers follow Qere (‘to me’). Notably, Swete LXX (Πάντα ὅσα ἐὰν εἴπῃς ποιήσω) also omits πρός με (‘to me’), aligning with the consonantal Ketiv while explicitly inserting subject Ῥούθ (‘Ruth’). Extant in 2Q16 (3:1–8).
 - *Septuagint (Swete LXX):* `εἶπεν δὲ Ῥοὺθ πρὸς αὐτήν Πάντα ὅσα ἐὰν εἴπῃς ποιήσω.`
 
@@ -492,7 +492,7 @@
 
 - **Analytical (OAV):** So she went-down [to] the threshing-floor and did according-to all that her mother-in-law had commanded her.
 - **Literary (OLV):** So she went down to the threshing floor and carried out everything her mother-in-law had instructed her.
-- **Dynamic (ODV):** So Ruth went down to the threshing floor and followed every instruction her mother-in-law had given her.
+- **Dynamic (ODV):** So she went down to the threshing floor and did all her mother-in-law had told her.
 - *Exegetical Note:* Concise narrative compliance (וַתֵּרֶד ‘she went down,’ here matched by Swete LXX κατέβη, confirming MT directionality against LXX ἀναβήσῃ in v. 3!). Sets up a subtle dramatic surprise: while Ruth obeys Naomi’s preparatory steps faithfully, at the decisive midnight encounter in v. 9 she speaks boldly on her own initiative rather than waiting passively as Naomi had envisioned in v. 4! Extant in 2Q16 (3:1–8).
 - *Septuagint (Swete LXX):* `Καὶ κατέβη εἰς τὸν ἅλω, καὶ ἐποίησεν κατὰ πάντα ὅσα ἐνετείλατο αὐτῇ ἡ πενθερὰ αὐτῆς.`
 
@@ -501,7 +501,7 @@
 
 - **Analytical (OAV):** And Boaz ate and drank, and his heart was-glad; and he came to lie-down at [the] end of the grain-heap. Then she came in-secrecy [quietly] and uncovered [the] place-of his feet and lay-down.
 - **Literary (OLV):** When Boaz had eaten and drunk and his heart was merry, he went to lie down at the edge of the grain heap. Then Ruth came quietly, uncovered his feet, and lay down.
-- **Dynamic (ODV):** After Boaz finished eating and drinking and was in good spirits, he went over to lie down at the edge of the barley pile. Ruth approached quietly, uncovered his feet, and lay down.
+- **Dynamic (ODV):** When Boaz finished eating and drinking and felt content, he lay down at the edge of the barley pile. Ruth slipped over quietly, uncovered his feet, and lay down.
 - *Exegetical Note:* Idiom וַיִּיטַב לִבּוֹ (‘and his heart was good/glad,’ cf. Judg 16:25; 19:6, 9) depicts the warm contentment of a celebratory harvest meal rather than drunkenness; landowners slept beside the winnowed heap (הָעֲרֵמָה, H6194) to guard the season’s harvest from thieves. Adverbial בַלָּט (לָט H3909, ‘in secrecy / stealthily / quietly,’ Swete LXX κρυφῇ) heightens the hushed midnight atmosphere. On מַרְגְּלֹתָיו (‘the place at his feet’), see the exegetical note at 3:4. TEXT-CRITICAL NOTE: Swete LXX omits both וַיֵּשְׁתְּ (‘and drank’) and the final verb וַתִּשְׁכָּב (‘and lay down’). Extant in 2Q16 (3:1–8).
 - *Septuagint (Swete LXX):* `καὶ ἔφαγεν Βόος καὶ ἠγαθύνθη ἡ καρδία αὐτοῦ, καὶ ἦλθεν κοιμηθῆναι ἐν μερίδι τῆς στοιβῆς· ἡ δὲ ἦλθεν κρυφῇ καὶ ἀπεκάλυψεν τὰ πρὸς ποδῶν αὐτοῦ.`
 
@@ -510,7 +510,7 @@
 
 - **Analytical (OAV):** And it came-to-pass in [the] middle of the night that the man was-startled [trembled] and turned-over, and behold, a woman [was] lying [at the] place-of his feet!
 - **Literary (OLV):** At midnight the man was startled and turned over—and there was a woman lying at his feet!
-- **Dynamic (ODV):** Around midnight Boaz woke with a start and turned over, and there—to his astonishment—was a woman lying at his feet!
+- **Dynamic (ODV):** At midnight Boaz woke with a start and turned over. To his surprise, a woman was lying at his feet!
 - *Exegetical Note:* Vivid nocturnal awakening pairs Qal וַיֶּחֱרַד (חָרַד H2729, ‘trembled / was startled’) with rare Niphal וַיִּלָּפֵת (לָפַת H3943, ‘twisted/turned himself around,’ occurring only 3× in the OT, including Samson grasping the pillars in Judg 16:29; Swete LXX ἐξέστη ... καὶ ἐταράχθη ‘was startled and troubled’). Dramatic וְהִנֵּה (‘and behold!’) shifts perspective into Boaz’s startled gaze in the pitch darkness. On מַרְגְּלֹתָיו, see 3:4. VERIFIED DSS BOUNDARY: Final extant verse of the ch. 3 band of 2QRuthᵃ (2Q16, 3:1–8; resumes at 4:3–4); zero Qumran manuscripts survive across 3:9–12.
 - *Septuagint (Swete LXX):* `ἐγένετο δὲ ἐν τῷ μεσονυκτίῳ καὶ ἐξέστη ὁ ἀνὴρ καὶ ἐταράχθη, καὶ ἰδοὺ γυνὴ κοιμᾶατι πρὸς ποδῶν αὐτοῦ.`
 
@@ -519,7 +519,7 @@
 
 - **Analytical (OAV):** And he said, “Who [are] you [sg.]?” And she said, “I [am] Ruth, your [sg.] maidservant. Spread your [sg.] wing [corner of garment] over your [sg.] maidservant, for a kinsman-redeemer [are] you [sg.].”
 - **Literary (OLV):** “Who are you?” he asked. She replied, “It is I, Ruth, your maidservant. Spread the wing of your cloak over your maidservant, for you are indeed a kinsman-redeemer.”
-- **Dynamic (ODV):** He asked, “Who are you?” She replied, “I am Ruth, your servant. Spread the edge of your cloak over me, for you are a family redeemer.”
+- **Dynamic (ODV):** He asked, “Who are you?” She answered, “I am Ruth, your servant. Spread the edge of your cloak over me, for you are a family redeemer.”
 - *Exegetical Note:* CLIMAX OF CH. 3 AND MANDATORY THEMATIC ECHO OF 2:12 (כָּנָף, H3671): Stepping beyond Naomi’s passive wait (3:4), Ruth audaciously proposes marriage and redemption! First, she upgrades her self-designation from humble שִׁפְחָה (2:13) to marriage-eligible אָמָה (‘maidservant,’ H519, cf. Abigail in 1 Sam 25:24–41). Second, her breathtaking petition וּפָרַשְׂתָּ כְנָפֶךָ עַל־אֲמָתְךָ (‘spread your wing / corner of your cloak over your maidservant’; Swete LXX περιβαλεῖς τὸ πτερύγιόν σου) directly echoes Boaz’s own blessing in 2:12—where he praised Ruth for taking refuge under Yahweh’s ‘wings’ (כְּנָפָיו, H3671)—calling Boaz himself to become the tangible answer to his prayer! Spreading one’s garment corner over a woman was an established Near Eastern idiom for covenantal marriage protection (cf. Ezek 16:8; Deut 23:1 [Eng. 22:30]). Grounding her appeal in כִּי גֹאֵל אָתָּה (‘for you are a kinsman-redeemer,’ locked גָּאַל H1350, overriding OSHB gloss ‘redemption’ and עַל ‘forasmuch as’), Ruth fuses property redemption (Lev 25:25) with family-line preservation (Deut 25:5–10). Zero Qumran manuscripts survive across 3:9–12.
 - *Septuagint (Swete LXX):* `εἶπεν δέ Τίς εἶ σύ; ἡ δὲ εἶπεν Ἐγώ εἰμι Ῥοὺθ ἡ δούλη σου, καὶ περιβαλεῖς τὸ πτερύγιόν σου ἐπὶ τὴν δούλην σου, ὅτι ἀγχιστεὺς εἶ σύ.`
 
@@ -528,7 +528,7 @@
 
 - **Analytical (OAV):** And he said, “Blessed [are] you [sg.] by YHWH, my daughter! You [sg.] have made your [sg.] latter steadfast-love [covenant-loyalty] better than the first, in not walking after the young-men, whether poor or rich.
 - **Literary (OLV):** “May Yahweh bless you, my daughter!” he answered. “This second act of steadfast love surpasses even the first, for you have not sought out younger men, rich or poor.
-- **Dynamic (ODV):** Boaz exclaimed, “May Yahweh bless you, my daughter! This latest act of covenant loyalty is even greater than your first, because you have not chased after younger men, whether poor or wealthy.
+- **Dynamic (ODV):** Boaz said, “May Yahweh bless you, my daughter! This second act of covenant loyalty surpasses your first, since you have not chased younger men, rich or poor.
 - *Exegetical Note:* Boaz responds immediately with reverent acclaim invoking יְהוָה (H3068, 1st of 2× in ch. 3; Swete LXX expands to τῷ κυρίῳ θεῷ ‘by the Lord God’ and adds explicit subject Βόος). Contains the third and final occurrence of locked חֶסֶד (H2617a, ‘steadfast-love / covenant-loyalty,’ strictly overriding OSHB homograph gloss ‘shame; reproach’ H2617b; echoing 1:8; 2:20): Ruth’s ‘first’ loyalty was leaving Moab to care for Naomi; her ‘latter’ loyalty (הָאַחֲרוֹן) is seeking an older kinsman-redeemer to perpetuate Mahlon’s and Elimelech’s lineage rather than pursuing younger men (הַבַּחוּרִים, H970) for personal advantage. Zero Qumran manuscripts survive across 3:9–12.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Βόος Εὐλογημένη σὺ τῷ κυρίῳ θεῷ, θύγατερ, ὅτι ἠγάθυνας τὸ ἔλεός σου τὸ ἔσχατον ὑπὲρ τὸ πρῶτον τὸ μὴ πορευθῆναι ὀπίσω νεανιῶν, εἴτοι πτωχὸς εἴτοι πλούσιος.`
 
@@ -537,7 +537,7 @@
 
 - **Analytical (OAV):** And now, my daughter, do not fear; all that you [sg.] say I will do for you [sg.], for all [the] gate of my people knows that a woman of worth [noble-character] [are] you [sg.].
 - **Literary (OLV):** Take heart now, my daughter; do not be afraid. All that you ask I will do for you, for everyone at my people’s gate knows you to be a woman of true worth.
-- **Dynamic (ODV):** So do not worry, my daughter. I will carry out everything you have asked, because our whole community knows you are a woman of genuine strength and character.
+- **Dynamic (ODV):** Do not be afraid, my daughter. I will do all you ask, because everyone in town knows you are a woman of noble character.
 - *Exegetical Note:* Boaz reassures Ruth (locked יָרֵא H3372, ‘do not fear’) with an extraordinary public commendation: אֵשֶׁת חַיִל (locked חַיִל H2428, ‘woman of noble character / worth’; Swete LXX γυνὴ δυνάμεως)—the exact Hebrew honorific celebrated in Prov 31:10 (the chapter immediately preceding Ruth in the Tiberian Masoretic order of Leningrad Codex/BHS) and the deliberate counterpart to Boaz’s own title אִישׁ גִּבּוֹר חַיִל in 2:1 (completed by עֲשֵׂה־חַיִל in 4:11). Metonymy כָּל־שַׁעַר עַמִּי (‘the whole gate of my people,’ i.e., the entire civic assembly/township gathered at Bethlehem’s gate, anticipating 4:1–11; overriding OSHB gloss ‘kinsman’ on עַמִּי) is rendered by Swete LXX as πᾶσα φυλὴ λαοῦ μου (‘every tribe of my people,’ matching 4:10). Zero Qumran manuscripts survive across 3:9–12.
 - *Septuagint (Swete LXX):* `καὶ νῦν, θύγατερ, μὴ φοβοῦ· πάντα ὅσα ἐὰν εἴπῃς ποιήσω σοι· οἶδεν γὰρ πᾶσα φυλὴ λαοῦ μου ὅτι γυνὴ δυνάμεως εἶ σύ.`
 
@@ -547,7 +547,7 @@
 - *Ketiv/Qere:* Ketiv `אם` / Qere ``
 - **Analytical (OAV):** And now, truly, indeed a kinsman-redeemer [am] I; yet also there-is a kinsman-redeemer nearer than I.
 - **Literary (OLV):** Now it is indeed true that I am a kinsman-redeemer; yet there is a kinsman-redeemer closer than I.
-- **Dynamic (ODV):** It is indeed true that I am a family redeemer, yet there is another redeemer who is even more closely related than I am.
+- **Dynamic (ODV):** Yes, I am a family redeemer, yet there is a redeemer closer than I am.
 - *Exegetical Note:* MASORETIC KETIV/QERE #7 OF 13 (3:12 — KETIV WELO QERE): After כִּי אָמְנָם כִּי, the MT consonantal text writes particle אם (‘if,’ Ketiv), which the Masoretes mark as Ketiv wəlo qere (‘written, not read’), omitting it from vocalized reading (so that the clause reads simply ‘Now truly I am a kinsman-redeemer,’ without a dangling conditional ‘if’). Swete LXX (καὶ ὅτι ἀληθῶς ἀγχιστεὺς ἐγώ εἰμι) likewise omits ‘if’; all primary tiers follow Qere. Plot twist of legal integrity: rather than bypassing custom, Boaz discloses a closer kinsman-redeemer (גֹּאֵל קָרוֹב מִמֶּנִּי, locked H1350, overriding OSHB gloss ‘redemption’) who holds prior legal right (Lev 25:48–49). Zero Qumran manuscripts survive across 3:9–12.
 - *Septuagint (Swete LXX):* `καὶ ὅτι ἀληθῶς ἀγχιστεὺς ἐγώ εἰμι· καί γέ ἐστιν ἀγχιστεὺς ἐγγίων ὑπὲρ ἐμέ.`
 
@@ -556,7 +556,7 @@
 
 - **Analytical (OAV):** Lodge [spend-the-night] tonight, and it shall be in the morning: if he will redeem you [sg.], good—let him redeem [you]; but if he does not delight to redeem you [sg.], then I myself will redeem you [sg.], [as] YHWH lives! Lie-down until the morning.”
 - **Literary (OLV):** Stay and lodge here tonight. When morning comes, should he be willing to redeem you, good—let him do so. Yet if he refuses to redeem you, then as Yahweh lives, I myself will take up your redemption. Rest now until morning.”
-- **Dynamic (ODV):** Stay here for the rest of the night. In the morning, if he is willing to act as your redeemer, fine—let him redeem you. But if he refuses to redeem you, then as surely as Yahweh lives, I will redeem you myself! Now lie down and rest until morning.”
+- **Dynamic (ODV):** Stay here tonight. In the morning, if he wants to redeem you, good. Let him do it. If he refuses, then as Yahweh lives, I will redeem you myself. Now rest until morning.”
 - *Exegetical Note:* Boaz seals his commitment with Israel’s most solemn covenant oath—חַי־יְהוָה (‘As Yahweh lives!’ H3068, 2nd and final occurrence in ch. 3; note Swete LXX adds a curious doublet ζῇ Κύριος, σὺ εἶ Κύριος)—and frames Ruth’s safe rest with imperative לִינִי (‘lodge / spend the night,’ לִין I H3885, echoing Ruth’s vow תָּלִינִי אָלִין in 1:16!). THREE OSHB OVERRIDES: לִינִי strictly overrides homograph ‘murmur’ (לוּן II); חַי (H2416, ‘living/lives’) strictly overrides ‘kinsfolk’; four occurrences of גָּאַל (H1350, locked ‘redeem’) override noun gloss ‘redemption.’ Locked טוֹב (H2896, ‘good’) underscores Boaz’s selfless readiness to yield if the nearer kinsman fulfills his duty. VERIFIED DSS BOUNDARY: Opens 2QRuthᵇ (2Q17, DJD III, c. 50 BCE: extant across 3:13–18).
 - *Septuagint (Swete LXX):* `αὐλίσθητι τὴν νύκτα, καὶ ἔσται τὸ πρωὶ ἐὰν ἀγχιστεύσῃ σε, ἀγαθόν, ἀγχιστευέτω· ἐὰν δὲ μὴ βούληται ἀγχιστεῦσαί σε, ἀγχιστεύσω σε ἐγώ, ζῇ Κύριος, σὺ εἶ Κύριος· κοιμήθητι ἕως πρωί.`
 
@@ -566,7 +566,7 @@
 - *Ketiv/Qere:* Ketiv `מרגלתו` / Qere `מַרְגְּלוֹתָיוֹ`; Ketiv `בטרום` / Qere `בְּטֶרֶם`
 - **Analytical (OAV):** So she lay [at the] place-of his feet until the morning, and she arose before a man could recognize his neighbor. And he said, “Let it not be-known that the woman came [to] the threshing-floor.”
 - **Literary (OLV):** So she lay at his feet until morning, and she rose before one person could recognize another; for he said, “Let it not become known that a woman came to the threshing floor.”
-- **Dynamic (ODV):** So Ruth lay at his feet until morning, then got up in the pre-dawn darkness before anyone could recognize another person. For Boaz said, “No one must find out that a woman came to the threshing floor.”
+- **Dynamic (ODV):** So Ruth lay at his feet until morning, rising before anyone could recognize another. Boaz had said, “No one must know that a woman came to the threshing floor.”
 - *Exegetical Note:* MASORETIC KETIV/QERE #8 AND #9 OF 13 (3:14, TWO PAIRS): (1) Ketiv writes defective singular-looking מרגלתו while Qere reads plural construct מַרְגְּלוֹתָיוֹ (‘at the place of his feet,’ H4772—notably, WLC’s surface Qere retains an anomalous extra final waw); (2) Ketiv writes plene archaic/dialectal בטרום (ṭərôm) while Qere reads standard בְּטֶרֶם (‘before,’ H2962). Primary tiers follow Qere on both pairs. TWO OSHB OVERRIDES: וַתָּקָם (קוּם H6965, ‘arose’) strictly overrides ‘Leb Qamay,’ and יַכִּיר (Hiphil נָכַר H5234, ‘recognize’) strictly overrides ‘treat as foreign.’ Protecting Ruth’s reputation before the gate hearing, MT leaves the speaker of וַיֹּאמֶר (‘and he said’) unnamed—either Boaz speaking aloud to Ruth or silently to himself—whereas Swete LXX explicitly inserts subject Βόος (‘Boaz’). Extant in 2Q17 (3:13–18).
 - *Septuagint (Swete LXX):* `καὶ ἐκοιμήθη πρὸς ποδῶν αὐτοῦ ἕως πρωί· ἡ δὲ ἀνέστη πρὸ τοῦ ἐπιγνῶναι ἄνδρα τὸν πλησίον αὐτοῦ· καὶ εἶπεν Βόος Μὴ γνωσθήτω ὅτι ἦλθεν γυνὴ εἰς τὴν ἅλωνα.`
 
@@ -575,7 +575,7 @@
 
 - **Analytical (OAV):** And he said, “Bring the cloak [shawl] which [is] upon you [sg.] and hold it.” So she held it; and he measured six [measures of] barley and laid [it] upon her; and he went [into] the city.
 - **Literary (OLV):** Then he said, “Bring the shawl you are wearing and hold it out.” She held it open, and he measured out six measures of barley and placed it upon her. Then he went into the town.
-- **Dynamic (ODV):** Then Boaz told her, “Take off the shawl you are wearing and hold it open.” As she held it, he measured out six generous scoops of barley and lifted the bundle onto her shoulders. Then he headed into town.
+- **Dynamic (ODV):** Then he told her, “Take off your shawl and hold it open.” She held it out, and he measured six scoops of barley and lifted it onto her. Then he went into town.
 - *Exegetical Note:* Boaz loads Ruth’s wide outer shawl (הַמִּטְפַּחַת, H4304, cf. Isa 3:22; Swete LXX τὸ περίζωμα) with שֵׁשׁ־שְׂעֹרִים (‘six [measures of] barley’—Hebrew omits the unit name, likely six seahs or heavy scoops totaling roughly 25–35 kilograms / 55–80 pounds, a striking gift symbolizing fullness and pledge of commitment). TEXT-CRITICAL CRUX (וַיָּבֹא הָעִיר ‘HE WENT’ VS. ‘SHE WENT’): MT reads masculine singular Qal wayyiqtol וַיָּבֹא (‘and he went into the city’—indicating Boaz immediately set off for Bethlehem’s gate, linking directly into 4:1!), followed strictly across all three primary tiers. The Aramaic Targum likewise preserves the masculine reading (‘Boaz went’). By contrast, the Latin Vulgate (ingressa est), Syriac Peshitta, and several medieval Hebrew MSS read feminine וַתָּבֹא (‘and she went into the city’), linking directly to 3:16; Swete LXX εἰσῆλθεν is grammatically gender-neutral (‘went in’) before explicitly naming Ῥούθ in v. 16. OSHB OVERRIDE: עָלַיִךְ / עָלֶיהָ (‘upon you / upon her’) overrides ‘forasmuch as.’ Extant in 2Q17 (3:13–18).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῇ Φέρε τὸ περίζωμα τὸ ἐπάνω σου. καὶ ἐκράτησεν αὐτό, καὶ ἐμέτρησεν ἓξ κριθῶν καὶ ἐπέθηκεν ἐπ᾽ αὐτήν· καὶ εἰσῆλθεν εἰς τὴν πόλιν.`
 
@@ -586,7 +586,7 @@
 
 - **Analytical (OAV):** And she came to her mother-in-law, and she said, “Who [are] you [sg.], my daughter?” And she told her all that the man had done for her.
 - **Literary (OLV):** When Ruth came to her mother-in-law, Naomi asked, “How did it go with you, my daughter?” Then Ruth told her everything the man had done for her.
-- **Dynamic (ODV):** When Ruth returned to her mother-in-law, Naomi asked, “How did things turn out for you, my daughter?” Ruth told her everything Boaz had done for her,
+- **Dynamic (ODV):** When Ruth reached her mother-in-law, Naomi asked, “How did things turn out for you, my daughter?” Ruth told her all that Boaz had done for her,
 - *Exegetical Note:* Poignant verbal echo: Naomi greets Ruth in the pre-dawn gloom with מִי־אַתְּ בִּתִּי (literally ‘Who are you, my daughter?’—exact words of Boaz’s midnight question מִי־אָתּ in v. 9!). While partly practical in the dim light, Hebrew idiom ‘Who are you?’ here carries the rich existential sense of ‘What is your new status now? / How did it go with you?’ (preserved literally in OAV and idiomatically in OLV/ODV). Notably, Swete LXX omits מִי־אַתְּ entirely, reading simply Θύγατερ (‘Daughter’). Extant in 2Q17 (3:13–18).
 - *Septuagint (Swete LXX):* `καὶ Ῥοὺθ εἰσῆλθεν πρὸς τὴν πενθερὰν αὐτῆς· ἡ δὲ εἶπεν αὐτῇ Θύγατερ· καὶ εἶπεν αὐτῇ πάντα ὅσα ἐποίησεν αὐτῇ ὁ ἀνήρ.`
 
@@ -596,7 +596,7 @@
 - *Ketiv/Qere:* Ketiv `` / Qere `אֵלַי`
 - **Analytical (OAV):** And she said, “These six [measures] of barley he gave to me, for he said to me, ‘Do not come empty-handed to your [sg.] mother-in-law.’”
 - **Literary (OLV):** She added, “These six measures of barley were his gift to me; for he spoke to me saying, ‘You must not return to your mother-in-law empty-handed.’”
-- **Dynamic (ODV):** and explained, “He sent along these six measures of barley because he told me, ‘Never arrive at your mother-in-law’s home empty-handed.’”
+- **Dynamic (ODV):** and added, “He gave me these six measures of barley because he said, ‘Do not go back to your mother-in-law empty-handed.’”
 - *Exegetical Note:* MASORETIC KETIV/QERE #10 OF 13 (3:17 — QERE WELO KETIV): Preposition אֵלַי (‘to me’) is absent from the MT consonantal text (Ketiv empty) yet read by the Masoretic Qere (exact counterpart of 3:5); unlike 3:5, Swete LXX here includes πρὸς μέ (‘to me’). All primary tiers follow Qere. Extant within the fragmentary range of 2QRuthᵇ (2Q17, 3:13–18), though given its fragmentary state no argument from silence can be made regarding אֵלַי in 2Q17. DELIBERATE THEMATIC ARC (רֵיקָם, H7387): Boaz’s message—‘Do not go empty-handed (רֵיקָם) to your mother-in-law’—directly answers Naomi’s bitter lament in 1:21 (‘empty [רֵיקָם] Yahweh has brought me back’), signaling that Yahweh is already turning Naomi’s emptiness into overflowing fullness!
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῇ Τὰ ἓξ τῶν κριθῶν ταῦτα ἔδωκέν μοι, ὅτι εἶπεν πρὸς μέ Μὴ εἰσέλθῃς κενὴ πρὸς τὴν πενθεράν σου.`
 
@@ -605,7 +605,7 @@
 
 - **Analytical (OAV):** Then she said, “Sit-still, my daughter, until you [sg.] know how [the] matter will fall; for the man will not be-quiet unless he has finished the matter today.”
 - **Literary (OLV):** Then Naomi replied, “Be still and wait, my daughter, until you see which way things fall; this man will not rest easy until he brings the matter to an end today.”
-- **Dynamic (ODV):** Naomi told her, “Wait patiently, my daughter, until you see how this unfolds, because that man will not stop until he finishes the whole business today.”
+- **Dynamic (ODV):** Naomi replied, “Wait patiently, my daughter, until you see how this turns out. That man will not rest until he settles the matter today.”
 - *Exegetical Note:* Naomi reads Boaz’s character and the six-measure pledge with serene confidence: imperative שְׁבִי (‘sit still / wait,’ יָשַׁב H3427) + paragogic nun תֵּדְעִין (‘you know’) + locked דָּבָר (H1697, ‘matter/affair,’ 2×). Idiom אֵיךְ יִפֹּל דָּבָר (‘how the matter will fall / turn out’) is curiously negated in Swete LXX as πῶς οὐ πεσεῖται ῥῆμα (‘how the word will not fail’). Closing pledge—‘he will not rest until he finishes the matter today’ (כִּי־אִם־כִּלָּה הַדָּבָר הַיּוֹם)—launches the decisive legal scene at the Bethlehem gate in ch. 4! VERIFIED DSS BOUNDARY: Final extant verse of 2QRuthᵇ (2Q17, 3:13–18).
 - *Septuagint (Swete LXX):* `ἡ δὲ εἶπεν Κάθου, θύγατερ, ἕως τοῦ ἐπιγνῶναί σε πῶς οὐ πεσεῖται ῥῆμα· οὐ γὰρ μὴ ἡσυχάσῃ ὁ ἀνὴρ ἕως ἄν τελέσῃ τὸ ῥῆμα σήμερον.`
 
@@ -618,7 +618,7 @@
 
 - **Analytical (OAV):** Now Boaz went-up [to] the gate and sat there; and behold, the kinsman-redeemer of whom Boaz had spoken [was] passing-by! And he said, “Turn-aside, sit here, So-and-so [unnamed-one].” So he turned-aside and sat-down.
 - **Literary (OLV):** Meanwhile Boaz went up to the city gate and sat down there. Just then the kinsman-redeemer of whom Boaz had spoken was passing by. Boaz called to him, “Turn aside and sit down here, So-and-so.” So he turned aside and sat down.
-- **Dynamic (ODV):** Meanwhile, Boaz went up to the town gate and took a seat there. Just as the closer family redeemer he had mentioned was walking past, Boaz called out, “Step over here and sit down, my friend.” So the man turned aside and sat down.
+- **Dynamic (ODV):** Meanwhile, Boaz went to the town gate and sat down. As the closer redeemer he had mentioned walked past, Boaz called, “Come over here and sit down, my friend.” So the man sat down.
 - *Exegetical Note:* WLC opens the first of two Masoretic paragraph breaks in Ruth 4 (vv. 1, 18), launching the decisive legal assembly at Bethlehem’s city gate (הַשַּׁעַר, seat of ancient civic courts; Boaz ‘went up’ עָלָה from the lower valley threshing floor!). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR RUTH 4: 22 strictly prose verses (0 poetic verses, 0 line breaks), 335 WLC tokens, 4× H3068 (יְהוָה: vv. 11, 12, 13, 14), 0× H430, 0× H7706, 3 Ketiv/Qere verses / 3 Ketiv/Qere pairs (vv. 4, 5, 6), 2 WLC paragraph starts (vv. 1, 18), and 22/22 Swete LXX aligned. Completes Ruth’s exact book totals (4 chapters, 85 prose verses, 1,295 tokens, 18× H3068, 4× H430, 2× H7706, 1× H113, 11 K/Q verses / 13 K/Q pairs). Verified DSS bounds in ch. 4: strictly 2QRuthᵃ (2Q16, DJD III, c. 50 CE: 4:3–4) ONLY; zero Qumran manuscripts survive at 4:1–2 or across 4:5–22. FAMOUS LITERARY IRONY (פְּלֹנִי אַלְמֹנִי, H6423 + H492): While Boaz certainly addressed his relative by name, the narrator deliberately substitutes the rhyming Hebrew placeholder פְּלֹנִי אַלְמֹנִי (‘a certain unnamed one / So-and-so,’ cf. 1 Sam 21:3; 2 Kgs 6:8; Swete LXX κρύφιε ‘hidden/secret one’)—erasing from memory the name of the very man who refuses to raise up Mahlon’s name lest he impair his own inheritance (v. 6)! Overrides OSHB glosses on בֹּעַז (‘quickness’) and הַגֹּאֵל (‘redemption’). Zero Qumran manuscripts survive at 4:1–2.
 - *Septuagint (Swete LXX):* `Καὶ Βόος ἀνέβη ἐπὶ τὴν πύλην καὶ ἐκάθισεν ἐκεῖ, καὶ ἰδοὺ ὁ ἀγχιστευτὴς παρεπορεύετο ὃν εἶπεν Βόος. καὶ εἶπεν πρὸς αὐτὸν Βόος Ἐκκλίνας κάθισον ὧδε, κρύφιε· καὶ ἐξέκλινεν καὶ ἐκάθισεν.`
 
@@ -627,7 +627,7 @@
 
 - **Analytical (OAV):** And he took ten men from [the] elders of the city and said, “Sit here.” And they sat-down.
 - **Literary (OLV):** Then Boaz took ten men from among the elders of the town and said, “Sit down here.” And they sat down.
-- **Dynamic (ODV):** Then Boaz gathered ten of the town’s elders and invited them, “Please sit down here.” So they took their seats.
+- **Dynamic (ODV):** Boaz gathered ten of the town’s elders and said, “Sit down here.” They took their seats.
 - *Exegetical Note:* Boaz convenes a formal judicial quorum of ten town elders (עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר) at the city gate so that the property transfer and marital redemption will stand beyond legal challenge (vv. 9–11; Swete LXX explicitly inserts subject Βόος). Zero Qumran manuscripts survive at 4:1–2.
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Βόος δέκα ἄνδρας ἀπὸ τῶν πρεσβυτέρων τῆς πόλεως καὶ εἶπεν Καθίσατε ὧδε· καὶ ἐκάθισαν.`
 
@@ -636,7 +636,7 @@
 
 - **Analytical (OAV):** Then he said to the kinsman-redeemer, “[The] portion of the field which [belonged] to our brother Elimelech, Naomi—the one who returned from [the] field of Moab—is selling [has put up for sale].
 - **Literary (OLV):** He said to the kinsman-redeemer, “Naomi, who has returned from the country of Moab, is selling the parcel of land that belonged to our brother Elimelech.
-- **Dynamic (ODV):** Boaz then addressed the closer redeemer: “Naomi, who returned from Moab, is selling the piece of land that belonged to our kinsman Elimelech.
+- **Dynamic (ODV):** He addressed the closer redeemer, “Naomi, who returned from Moab, is selling the land that belonged to our kinsman Elimelech.
 - *Exegetical Note:* Boaz skillfully frames the case around property alone before mentioning Ruth in v. 5! Qal qatal מָכְרָה (מָכַר H4376) functions here as an inceptive/performative perfect (‘is selling / has resolved to sell’; Swete LXX curiously alters to passive ἣ δέδοται Νωεμείν ‘which has been given to Naomi’), referring to Naomi’s disposal of the usufruct or family land rights under Lev 25:25. Notice אָחִינוּ (‘our brother,’ meaning close clan kinsman), articular Qatal הַשָּׁבָה (‘who returned,’ echoing 1:22; 2:6), and OSHB gloss override on לַגֹּאֵל (‘kinsman-redeemer,’ not ‘redemption’). VERIFIED DSS BOUNDARY: Opens the final extant band of 2QRuthᵃ (2Q16, DJD III: 4:3–4).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Βόος τῷ ἀγχιστεῖ Τὴν μερίδα τοῦ ἀγροῦ ἥ ἐστιν τοῦ ἀδελφοῦ ἡμῶν τοῦ Ἀβειμέλεχ, ἣ δέδοται Νωεμεὶν τῇ ἐπιστρεφούσῃ ἐξ ἀγροῦ Μωάβ,`
 
@@ -646,7 +646,7 @@
 - *Ketiv/Qere:* Ketiv `ואדע` / Qere `וְאֵדְעָה`
 - **Analytical (OAV):** And I said [thought], I will uncover your [sg.] ear, saying, ‘Buy [it] before those sitting [here] and before [the] elders of my people.’ If you [sg.] will redeem [it], redeem [it]; but if he [one] will not redeem [it], tell me, so that I may know, for there-is no one besides you [sg.] to redeem [it], and I [am] after you [sg.].” And he said, “I will redeem [it].”
 - **Literary (OLV):** So I thought I would inform you and say, ‘Acquire it in the presence of those seated here and before the elders of my people.’ If you will redeem it, redeem it; but if you will not redeem it, tell me so that I may know, for there is no one ahead of you to redeem it, and I come after you.” And he replied, “I will redeem it.”
-- **Dynamic (ODV):** So I decided to bring this to your attention and say: ‘Buy it here in the presence of these witnesses and the elders of our people.’ If you are willing to redeem it, go ahead and redeem it. But if you choose not to redeem it, tell me so that I may know, because you hold the first right of redemption and I am next in line after you.” The man answered, “I will redeem it.”
+- **Dynamic (ODV):** I decided to tell you and say, ‘Buy it in front of those seated here and our town elders.’ If you want to redeem it, do so. If you choose not to redeem it, tell me so I know. You have first right, and I am next.” The man replied, “I will redeem it.”
 - *Exegetical Note:* MASORETIC KETIV/QERE #11 OF 13 (4:4): Ketiv writes standard yiqtol ואדע (‘and I will know’) while Qere reads cohortative וְאֵדְעָה (‘so that I may know,’ expressing purpose/resolve); all primary tiers follow Qere. Tactile idiom אֶגְלֶה אָזְנְךָ (‘I will uncover your ear,’ i.e., ‘disclose/inform you,’ cf. 1 Sam 9:15; 20:2) echoes the verb גָּלָה (‘uncover’) from 3:4, 7. Grammatical nuance: MT shifts unexpectedly from 2ms תִּגְאַל (‘if you will redeem’) to 3ms יִגְאַל (‘and if he/one will not redeem’—reflected transparently in OAV and smoothed to 2ms in OLV/ODV, matching Swete LXX εἰ δὲ μὴ ἀγχιστεύεις and several Hebrew MSS). SWETE LXX JSON ARTIFACT ALERT: The duplicated Greek clause in the Swete LXX source JSON (Ἐγώ εἰμι ἀγχιστεῦσαι, κἀγώ εἰμι μετὰ σέ. ὁ δὲ εἶπεν Ἐγώ εἰμι ἀγχιστεύσω) is a mechanical Swete/XML alignment dittography artifact, NOT a genuine ancient Septuagint variant! Overrides OSHB glosses on עַמִּי (‘my people’) and גָּאַל (‘redeem’). VERIFIED DSS BOUNDARY: Final extant verse of 2QRuthᵃ (2Q16, 4:3–4)—zero Qumran manuscripts of Ruth survive anywhere across 4:5–22.
 - *Septuagint (Swete LXX):* `κἀγὼ εἶπα Ἀποκαλύψω τὸ οὖς σου λέγων Κτῆσαι ἐναντίον τῶν καθημένων καὶ ἐναντίον τῶν πρεσβυτέρων τοῦ λαοῦ μου· εἰ ἀγχιστεύεις, ἀγχίστευε· εἰ δὲ μὴ ἀγχιστεύεις, ἀνάγγειλόν μοι, καὶ γνώσομαι ὅτι οὐκ ἔστιν παρὲξ σοῦ τοῦ ἀγχιστεῦσαι, κἀγώ εἰμι μετὰ σέ. ὁ δὲ εἶπεν Ἐγώ εἰμι ἀγχιστεῦσαι, κἀγώ εἰμι μετὰ σέ. ὁ δὲ εἶπεν Ἐγώ εἰμι ἀγχιστεύσω.`
 
@@ -656,7 +656,7 @@
 - *Ketiv/Qere:* Ketiv `קניתי` / Qere `קָנִיתָה`
 - **Analytical (OAV):** And Boaz said, “On [the] day of your [sg.] acquiring the field from [the] hand of Naomi, also from [with] Ruth the Moabitess, [the] wife of the dead [man], you [sg.] have acquired [her] to raise-up [the] name of the dead [man] upon his inheritance.”
 - **Literary (OLV):** Boaz responded, “The moment you purchase the field out of Naomi’s hand, you must take Ruth the Moabite as well—the widow of the departed man—so that the name of the deceased may stand raised upon his inheritance.”
-- **Dynamic (ODV):** Then Boaz added, “On the day you buy the field from Naomi, you must also marry Ruth the Moabite, the dead man’s widow, in order to preserve the deceased man’s name on his ancestral land.”
+- **Dynamic (ODV):** Boaz added, “When you buy the field from Naomi, you must also marry Ruth the Moabite, the dead man’s widow. That keeps his name alive on his ancestral land.”
 - *Exegetical Note:* MASORETIC KETIV/QERE #12 OF 13 (4:5 — PRIMARY TEXTUAL CRUX OF RUTH): Ketiv writes 1cs קניתי (‘I acquire / I have acquired’), whereas Qere reads 2ms קָנִיתָה (qānîtā, spelled with rare paragogic he -āh in WLC, ‘you acquire / you must acquire’). All three primary tiers follow Masoretic Qere (2ms), supported by Swete LXX (καὶ αὐτὴν κτήσασθαί σε δεῖ ‘you must acquire her also’), Latin Vulgate (debes accipere ‘you must take’), and Syriac Peshitta, stating the legal condition binding Ruth’s marriage to the purchase of Elimelech’s field (harmonizing with Boaz’s summary in v. 10). Under the alternative Ketiv 1cs reading (favored by several modern commentators, though not the ancient versions), Boaz announces: ‘On the day you buy the field from Naomi and from Ruth the Moabite, I myself am acquiring the widow of the dead man to raise up his name on his inheritance’—explaining why the kinsman immediately balks in v. 6, realizing an heir born to Boaz and Ruth would reclaim the field he had just purchased! THREE CRITICAL OSHB OVERRIDES: (1) Token #8 וּמֵאֵת (tagged H853 ‘mark of the accusative’) is actually compound preposition מִן + אֵת (‘and from [with]’ Ruth, NOT the direct object marker, though often construed inclusively with Qere); (2) לְהָקִים (Hiphil inf. const. of קוּם H6965, ‘to raise up’) strictly overrides corrupted gloss ‘Leb Qamay’; (3) עַל (‘upon’) overrides ‘forasmuch as.’ Locked נַחֲלָה (H5159, ‘inheritance’) joins redemption (Lev 25:25) with levirate name-preservation (Deut 25:5–6). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Βόος Ἐν ἡμέρᾳ τοῦ κτήσασθαί σε τὸν ἀγρὸν ἐκ χειρὸς Νωεμεὶν καὶ παρὰ Ῥοὺθ τῆς Μωαβείτιδος γυναικὸς τοῦ τεθνηκότος, καὶ αὐτὴν κτήσασθαί σε δεῖ, ὥστε ἀναστῆσαι τὸ ὄνομα τοῦ τεθνηκότος ἐπὶ τῆς κληρονομίας αὐτοῦ.`
 
@@ -666,7 +666,7 @@
 - *Ketiv/Qere:* Ketiv `לגאול` / Qere `לִגְאָל`
 - **Analytical (OAV):** And the kinsman-redeemer said, “I am not able to redeem [it] for myself, lest I ruin my inheritance. Redeem for yourself—you [sg.]—my right-of-redemption, for I am not able to redeem [it].”
 - **Literary (OLV):** At that the kinsman-redeemer replied, “Then I cannot redeem it myself, lest I bring ruin upon my own inheritance. Claim my right of redemption as your own, for I am unable to redeem it.”
-- **Dynamic (ODV):** At that, the closer redeemer replied, “Then I cannot redeem it for myself, or I might jeopardize my own estate. You take my right of redemption for yourself, because I cannot redeem it.”
+- **Dynamic (ODV):** The closer redeemer replied, “Then I cannot redeem it, or I might harm my own estate. Take my right of redemption yourself, because I cannot redeem it.”
 - *Exegetical Note:* MASORETIC KETIV/QERE #13 OF 13 (4:6): Ketiv writes plene infinitive construct לגאול while Qere reads defective לִגְאָל (phonetically shortened with qamets-hatuf before maqqef in לִגְאָל־לִי); primary tiers follow Qere. The unnamed relative’s abrupt reversal exposes financial self-interest: purchasing land whose title would ultimately pass to a son credited to Mahlon’s line (v. 5) threatened to dilute his own patrimony (locked נַחֲלָה H5159, ‘inheritance’; Hiphil אַשְׁחִית, שָׁחַת H7843, ‘ruin/impair’). Introduces abstract noun גְּאֻלָּה (‘right of redemption,’ H1353; Swete LXX ἀγχιστείαν, recurring in v. 7) alongside four forms of locked גָּאַל (H1350). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ ἀγχιστεύς Οὐ δυνήσομαι ἀγχιστεῦσαι ἐμαυτῷ, μή ποτε διαφθείρω τὴν κληρονομίαν μου· ἀγχίστευσον σεαυτῷ τὴν ἀγχιστείαν μου, ὅτι οὐ δυνήσομαι ἀγχιστεῦσαι.`
 
@@ -675,7 +675,7 @@
 
 - **Analytical (OAV):** Now this [was the custom] formerly in Israel concerning the redemption and concerning the exchange, to confirm every matter: a man drew-off his sandal and gave [it] to his neighbor; and this [was] the attestation in Israel.
 - **Literary (OLV):** Now this was the custom in former times in Israel concerning redemption and exchange, to confirm any transaction: a man would pull off his sandal and hand it to the other party. This was the manner of attestation in Israel.
-- **Dynamic (ODV):** Now in earlier times in Israel, to make any transaction involving redemption or transfer of property legally binding, a man would take off his sandal and hand it to the other party. That served as a formal legal confirmation in Israel.
+- **Dynamic (ODV):** In earlier times in Israel, to confirm a redemption or property transfer, a man removed his sandal and handed it to the other party. That made the agreement legally binding in Israel.
 - *Exegetical Note:* The narrator inserts an antiquarian footnote (לְפָנִים בְּיִשְׂרָאֵל ‘formerly in Israel,’ signaling historical distance from the Judges era, cf. 1 Sam 9:9) explaining the legal sandal custom. CRUCIAL LEGAL CONTRAST WITH DEUT 25:9: Whereas Deuteronomy prescribes a shaming ritual in which a widow pulls off a refusing brother-in-law’s sandal and spits in his face, here the renouncing kinsman peacefully removes his own sandal (שָׁלַף אִישׁ נַעֲלוֹ, נַעַל H5275) and hands it to Boaz as an amicable attestation (הַתְּעוּדָה, H8584; Swete LXX μαρτύριον) transferring land and redemption rights—closely paralleling ancient Near Eastern (Nuzi) property-transfer rites! TWO OSHB OVERRIDES: Late Biblical Hebrew Piel infinitive לְקַיֵּם (קוּם H6965, ‘to confirm/validate’) strictly overrides corrupted Athbash gloss ‘Leb Qamay,’ and עַל (2×) overrides ‘forasmuch as.’ Swete LXX expands ‘to his neighbor’ with τῷ ἀγχιστεύοντι τὴν ἀγχιστείαν αὐτοῦ (‘to the one redeeming his right of redemption’). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ τοῦτο τὸ δικαίωμα ἔμπροσθεν ἐν τῷ Ἰσραὴλ ἐπὶ τὴν ἀγχιστείαν καὶ ἐπὶ τὸ ἀντάλλαγμα, τοῦ στῆσαι πάντα λόγον· καὶ ὑπελύετο ὁ ἀνὴρ τὸ ὑπόδημα αὐτοῦ καὶ ἐδίδου τῷ πλησίον αὐτοῦ τῷ ἀγχιστεύοντι τὴν ἀγχιστείαν αὐτοῦ· καὶ τοῦτο ἦν μαρτύριον ἐν Ἰσραήλ.`
 
@@ -684,7 +684,7 @@
 
 - **Analytical (OAV):** So the kinsman-redeemer said to Boaz, “Buy [it] for yourself.” And he drew-off his sandal.
 - **Literary (OLV):** So the kinsman-redeemer said to Boaz, “Buy it for yourself,” and he pulled off his sandal.
-- **Dynamic (ODV):** So the closer redeemer told Boaz, “Buy it for yourself,” and he took off his sandal.
+- **Dynamic (ODV):** So the closer redeemer told Boaz, “Buy it for yourself,” and took off his sandal.
 - *Exegetical Note:* Executes the legal renunciation described in v. 7 with crisp economy: the kinsman utters the formal transfer imperative קְנֵה־לָךְ (‘Buy [it] for yourself!’) and draws off his sandal (וַיִּשְׁלֹף נַעֲלוֹ). MORPHOLOGICAL TRAP IN OSHB: Pausal 2ms preposition לָךְ (‘for yourself’) is identical in pointing to contextual 2fs לָךְ, causing OSHB’s automated parser to tag it erroneously as Sp2fs (2nd feminine singular) even though the speaker is unmistakably addressing Boaz! Swete LXX harmonizes explicitly with vv. 6–7 by adding τὴν ἀγχιστείαν μου (‘my right of redemption’) and καὶ ἔδωκεν αὐτῷ (‘and gave it to him’). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ ἀγχιστεὺς τῷ Βόος Κτῆσαι σεαυτῷ τὴν ἀγχιστείαν μου· καὶ ὑπελύσατο τὸ ὑπόδημα αὐτοῦ καὶ ἔδωκεν αὐτῷ.`
 
@@ -693,7 +693,7 @@
 
 - **Analytical (OAV):** Then Boaz said to the elders and all the people, “Witnesses [are] you [pl.] today that I have acquired all that [belonged] to Elimelech, and all that [belonged] to Chilion and Mahlon, from [the] hand of Naomi.
 - **Literary (OLV):** Then Boaz declared to the elders and all the people, “You are witnesses this day that I have bought from the hand of Naomi everything that belonged to Elimelech and everything that belonged to Chilion and Mahlon.
-- **Dynamic (ODV):** Then Boaz announced to the elders and all the townspeople gathered there, “Today you are witnesses that I have purchased from Naomi everything that belonged to Elimelech, as well as everything that belonged to Chilion and Mahlon.
+- **Dynamic (ODV):** Boaz told the elders and all the people, “Today you are witnesses. I have bought from Naomi all that belonged to Elimelech, Chilion, and Mahlon.
 - *Exegetical Note:* Boaz solemnly calls the ten elders and the gathered townspeople (כָּל־הָעָם, overriding automated OSHB gloss ‘kinsman’ on הָעָם) as public legal witnesses (עֵדִים אַתֶּם הַיּוֹם, framed as an inclusio at the start of v. 9 and end of v. 10!). Notably, Boaz lists ‘Chilion and Mahlon’ in reverse order from 1:2, 5—perhaps saving Mahlon’s name for last so it links smoothly into v. 10, where Ruth is finally identified as Mahlon’s widow! Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `Καὶ εἶπεν Βόος τοῖς πρεσβυτέροις καὶ παντὶ τῷ λαῷ Μάρτυρες ὑμεῖς σήμερον ὅτι κέκτημαι πάντα τὰ τοῦ Ἀβειμέλεχ καὶ πάντα ὅσα ὑπάρχει τῷ Χελαιὼν καὶ τῷ Μααλὼν ἐκ χειρὸς Νωεμείν·`
 
@@ -702,7 +702,7 @@
 
 - **Analytical (OAV):** And also Ruth the Moabitess, [the] wife of Mahlon, I have acquired for myself as a wife, to raise-up [the] name of the dead [man] upon his inheritance, so that [the] name of the dead [man] shall not be cut-off from among his brothers and from [the] gate of his place. Witnesses [are] you [pl.] today!”
 - **Literary (OLV):** Furthermore, Ruth the Moabite, Mahlon’s widow, I have taken to be my wife—to raise up the deceased man’s name upon his inheritance, so that his name will not be cut off from his brothers or from the gate of his homeland. Today you are witnesses!”
-- **Dynamic (ODV):** Furthermore, I have taken Ruth the Moabite, Mahlon’s widow, to be my wife, in order to preserve the deceased man’s name on his ancestral property, so that his name will never vanish from among his relatives or from the gate of his hometown. Today you are witnesses!”
+- **Dynamic (ODV):** I have also taken Ruth the Moabite, Mahlon’s widow, as my wife, to keep the dead man’s name on his land. Then his name will not vanish from his kin or his hometown gate. Today you are witnesses!”
 - *Exegetical Note:* For the first time in the entire book, Ruth is explicitly named as אֵשֶׁת מַחְלוֹן (‘the wife/widow of Mahlon’). Boaz’s lofty covenant purpose—to raise up (לְהָקִים, Hiphil inf. const. of קוּם H6965, strictly overriding OSHB gloss ‘Leb Qamay’) the dead man’s name on his inheritance (locked נַחֲלָה H5159) so that it is never cut off (locked Niphal יִכָּרֵת, כָּרַת H3772) from his kinsmen or the civic memory of Bethlehem’s gate (מִשַּׁעַר מְקוֹמוֹ)—contrasts sharply with the unnamed kinsman’s self-protective refusal in v. 6! Swete LXX renders ‘from the gate of his place’ as ἐκ τῆς φυλῆς λαοῦ αὐτοῦ (‘from the tribe of his people,’ echoing 3:11). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καί γε Ῥοὺθ τὴν Μωαβεῖτιν τὴν γυναῖκα Μααλὼν κέκτημαι ἐμαυτῷ εἰς γυναῖκα τοῦ ἀναστῆσαι τὸ ὄνομα τοῦ τεθνηκότος ἐπὶ τῆς κληρονομίας αὐτοῦ, καὶ οὐκ ἐξολεθρευθήσεται τὸ ὄνομα τοῦ τεθνηκότος ἐκ τῶν ἀδελφῶν αὐτοῦ καὶ ἐκ τῆς φυλῆς λαοῦ αὐτοῦ· μάρτυρες ὑμεῖς σήμερον.`
 
@@ -711,7 +711,7 @@
 
 - **Analytical (OAV):** And all the people who [were] in the gate and the elders said, “[We are] witnesses! May YHWH make the woman who [is] coming into your [sg.] house like Rachel and like Leah, the two of whom [mp.] built [the] house of Israel! And act-worthily [gain strength/standing] in Ephrathah, and proclaim [make] a name in Bethlehem!
 - **Literary (OLV):** Every one of the people in the gate, together with the elders, declared, “We stand as witnesses! May Yahweh grant that this woman entering your home become like Rachel and Leah—both of whom built the house of Israel. Act worthily in Ephrathah, and make a celebrated name in Bethlehem!
-- **Dynamic (ODV):** All the townspeople at the gate and the elders replied, “We are witnesses! May Yahweh make this woman who is entering your home like Rachel and Leah, the two who built the house of Israel. May you prosper with honor in Ephrathah and gain an enduring name in Bethlehem!
+- **Dynamic (ODV):** All the people at the gate and the elders replied, “We are witnesses! May Yahweh make this woman entering your home like Rachel and Leah, who built Israel’s house. Prosper in Ephrathah and win renown in Bethlehem!
 - *Exegetical Note:* The Bethlehem community seals the legal witness with an exuberant nuptial blessing invoking יְהוָה (H3068, 1st of 4× in ch. 4; note Swete LXX splits the speech so the people declare Μάρτυρες and the elders pronounce the blessing). Remarkably, Israel’s elders welcome Ruth the Moabite into full equality with Jacob’s matriarchs Rachel and Leah (Gen 29–30, listing Rachel first, with locked בָּנָה H1129 ‘built’—and note masculine suffix שְׁתֵּיהֶם ‘the two of them,’ matching 1:19!). Completes the book’s triad of locked חַיִל (H2428): Boaz’s standing (2:1) and Ruth’s noble character (3:11) blossom into the imperative blessing עֲשֵׂה־חַיִל (‘act worthily / prosper in standing’) in Ephrathah and ‘proclaim/make a name’ (וּקְרָא־שֵׁם) in Bethlehem! Swete LXX alters 2ms imperative עֲשֵׂה into 3cp aorist καὶ ἐποίησαν δύναμιν (‘and they wrought strength,’ referring back to Rachel and Leah). Overrides OSHB glosses on הָעָם (‘people’) and בֵּית (‘house,’ 2×). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ εἴποσαν πᾶς ὁ λαὸς οἱ ἐν τῇ πύλῃ Μάρτυρες. καὶ οἱ πρεσβύτεροι εἴποσαν Δῴη Κύριος τὴν γυναῖκά σου τὴν εἰσπορευομένην εἰς τὸν οἶκόν σου ὡς Ῥαχὴλ καὶ ὡς Λείαν, αἳ ᾠκοδόμησαν ἀμφότεραι τὸν οἶκον τοῦ Ἰσραὴλ καὶ ἐποίησαν δύναμιν ἐν Ἐφράθα· καὶ ἔσται ὄνομα ἐν Βαιθλέεμ.`
 
@@ -720,7 +720,7 @@
 
 - **Analytical (OAV):** And may your [sg.] house be like [the] house of Perez, whom Tamar bore to Judah, from the seed [offspring] which YHWH will give to you [sg.] from this young-woman.”
 - **Literary (OLV):** And out of the offspring Yahweh will bestow upon you through this young woman, may your household flourish like that of Perez, the son Tamar bore to Judah.”
-- **Dynamic (ODV):** And through the offspring Yahweh grants you by this young woman, may your household prosper just like Perez’s, the line Tamar gave to Judah.”
+- **Dynamic (ODV):** Through the offspring Yahweh gives you by this young woman, may your house flourish like that of Perez, whom Tamar bore to Judah.”
 - *Exegetical Note:* Second stanza of the elders’ blessing invokes יְהוָה (H3068, 2nd of 4× in ch. 4) and locked זֶרַע (H2233, ‘seed / offspring’; Swete LXX σπέρματος), daringly linking Ruth the Moabite widow to Tamar the Canaanite widow of Gen 38! Just as Tamar secured levirate justice to perpetuate Judah’s line through Perez—ancestral founder of Bethlehem’s clans—so Ruth will perpetuate that same Judahite line toward David (vv. 18–22) and ultimately the Messiah (Matt 1:3–6, where both Tamar and Ruth are explicitly named!). Overrides OSHB gloss ‘between’ on בֵיתְךָ and כְּבֵית. Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ γένοιτο ὁ οἶκός σου ὡς ὁ οἶκος Φάρες, ὃν ἔτεκεν Θαμὰρ τῷ Ἰούδᾳ, ἐκ τοῦ σπέρματος οὗ δώσει Κύριός σοι ἐκ τῆς παιδίσκης ταύτης.`
 
@@ -731,7 +731,7 @@
 
 - **Analytical (OAV):** So Boaz took Ruth, and she became his wife, and he went-in to her; and YHWH gave her conception, and she bore a son.
 - **Literary (OLV):** So Boaz took Ruth, and she became his wife. When he went in to her, Yahweh granted her conception, and she bore a son.
-- **Dynamic (ODV):** So Boaz married Ruth, and they came together as husband and wife. Yahweh enabled her to conceive, and she gave birth to a son.
+- **Dynamic (ODV):** So Boaz married Ruth, and she became his wife. Yahweh enabled her to conceive, and she bore a son.
 - *Exegetical Note:* Only the second time in the entire book (matching 1:6, where Yahweh gave bread to his people) that the narrator directly attributes an event to יְהוָה (H3068, 3rd of 4× in ch. 4): after a decade of childless marriage in Moab (1:4), וַיִּתֵּן יְהוָה לָהּ הֵרָיוֹן (‘Yahweh gave her conception,’ הֵרָיוֹן H2032; Swete LXX κύησιν), echoing Yahweh’s sovereign opening of matriarchal wombs in Genesis (Gen 21:1–2; 25:21; 29:31; 30:22). Notably, Swete LXX abbreviates the opening clauses by omitting וַתְּהִי־לוֹ לְאִשָּׁה וַיָּבֹא אֵלֶיהָ (‘and she became his wife and he went in to her’). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `Καὶ ἔλαβεν Βόος τὴν Ῥούθ, καὶ ἔδωκεν αὐτῇ Κύριος κύησιν, καὶ ἔτεκεν υἱόν.`
 
@@ -740,7 +740,7 @@
 
 - **Analytical (OAV):** And the women said to Naomi, “Blessed [be] YHWH, who has not caused a kinsman-redeemer to cease for you [sg.] today! And may his name be proclaimed in Israel!
 - **Literary (OLV):** Then the women exclaimed to Naomi, “Praised be Yahweh, who has not left you bereft of a kinsman-redeemer today! May this child’s name win renown throughout Israel!
-- **Dynamic (ODV):** Then the women of Bethlehem said to Naomi, “Praise be to Yahweh, who today has not denied you a family redeemer! May his name be celebrated across all of Israel!
+- **Dynamic (ODV):** The women said to Naomi, “Praise Yahweh, who has not left you without a family redeemer today! May his name be honored across Israel!
 - *Exegetical Note:* The women of Bethlehem—whose stunned cry ‘Is this Naomi?’ greeted her empty arrival in 1:19—now erupt in joyful praise of יְהוָה (H3068, 4th and final occurrence in ch. 4; 18th of 18× in Ruth!). STARTLING THEOLOGICAL CLIMAX: Locked גֹּאֵל (H1350, ‘kinsman-redeemer,’ 23rd and final occurrence of the root גָּאַל/גְּאֻלָּה in Ruth, overriding OSHB gloss ‘redemption’) is applied here not to Boaz, but to the newborn infant Obed himself (paired with Hiphil הִשְׁבִּית from locked שָׁבַת H7673, ‘has not caused to cease / left you without’)! Closing prayer וְיִקָּרֵא שְׁמוֹ בְּיִשְׂרָאֵל (‘may his name be proclaimed/renowned in Israel’) looks forward to Obed’s royal grandson David (Swete LXX alters ‘his name’ שְׁמוֹ to ‘your name’ τὸ ὄνομά σου). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αἱ γυναῖκες πρὸς Νωεμείν Εὐλογητὸς Κύριος ὅς οὐ κατέλυσέ σοι σήμερον τὸν ἀγχιστέα, καὶ καλέσαι τὸ ὄνομά σου ἐν Ἰσραήλ·`
 
@@ -749,7 +749,7 @@
 
 - **Analytical (OAV):** And he shall be to you [sg.] a restorer of life [soul] and a sustainer of your [sg.] old-age [gray-hair]; for your [sg.] daughter-in-law, who loves you [sg.], has borne him—she who [is] better to you [sg.] than seven sons.”
 - **Literary (OLV):** To you he will be a restorer of life, sustaining you in your gray years; for your own daughter-in-law has borne him—she who loves you, and proves better for you than seven sons.”
-- **Dynamic (ODV):** This little one will breathe fresh life into you and care for you through your later years. Your daughter-in-law, who loves you deeply, is his mother—and she is a greater blessing to you than seven sons!”
+- **Dynamic (ODV):** He will renew your life and care for you in your old age. Your daughter-in-law, who loves you, gave birth to him. She is better to you than seven sons!”
 - *Exegetical Note:* Gathers the book’s deepest thematic threads into one luminous tribute. First, לְמֵשִׁיב נֶפֶשׁ (Hiphil participle of Leitwort שׁוּב H7725 + locked נֶפֶשׁ H5315, literally ‘one who restores life/soul’; Swete LXX ἐπιστρέφοντα ψυχήν, echoing Ps 19:8 [Eng. 19:7]; 23:3) crowns the 15-fold שׁוּב motif of Ruth (12× in ch. 1!), paired with Pilpel infinitive וּלְכַלְכֵּל (‘to sustain/nourish,’ כּוּל H3557, recalling Joseph sustaining aged Jacob in Gen 45:11; 47:12; 50:21). Second, the women utter one of the most remarkable affirmations of womanhood in ancient literature: Ruth, ‘who loves you’ (locked אָהַב H157—the sole occurrence of ‘love’ in Ruth!), is ‘better to you than seven sons’ (locked טוֹב H2896, surpassing the biblical symbol of ideal filial completeness, cf. 1 Sam 1:8; 2:5; Job 1:2!). Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ ἔσται σοι εἰς ἐπιστρέφοντα ψυχὴν καὶ τοῦ διαθρέψαι τὴν πολιάν σου, ὅτι ἡ νύμφη ἡ ἀγαπήσασά σε ἔτεκεν αὐτόν, ἥ ἐστιν ἀγαθή σοι ὑπὲρ ἑπτὰ υἱούς.`
 
@@ -758,7 +758,7 @@
 
 - **Analytical (OAV):** And Naomi took the child and laid him in her bosom [lap], and she became a nurse [guardian] to him.
 - **Literary (OLV):** So Naomi gathered the child into her arms, cradling him against her bosom, and tended him as his nurse.
-- **Dynamic (ODV):** Naomi took the child into her arms, held him close against her chest, and cared for him as his nurse.
+- **Dynamic (ODV):** Naomi took the child, held him against her chest, and cared for him as his nurse.
 - *Exegetical Note:* Quiet, tender reversal of 1:5: the woman left bereft of her two children (יְלָדֶיהָ, 1:5) now cradles הַיֶּלֶד (‘the child,’ יֶלֶד H3206) against her bosom/lap (בְחֵיקָהּ, חֵיק H2436; Swete LXX εἰς τὸν κόλπον αὐτῆς—a gesture of both maternal affection and quasi-adoptive kinship recognition, cf. Gen 30:3; 48:12). Feminine Qal active participle לְאֹמֶנֶת (אָמַן H539, ‘nurse / foster caregiver / guardian’; Swete LXX εἰς τιθηνόν, cf. Num 11:12; 2 Sam 4:4) depicts Naomi’s renewed vitality and joyful purpose. Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Νωεμεὶν τὸ παιδίον καὶ ἔθηκεν εἰς τὸν κόλπον αὐτῆς, καὶ ἐγενήθη αὐτῷ εἰς τιθηνόν.`
 
@@ -767,7 +767,7 @@
 
 - **Analytical (OAV):** And the neighbor-women called a name for him, saying, “A son has been born to Naomi!” And they called his name Obed; he [was] [the] father of Jesse, [the] father of David.
 - **Literary (OLV):** The women of the neighborhood bestowed a name upon the boy, crying, “A son is born for Naomi!” Obed is what they called him—he who became father to Jesse, father to David.
-- **Dynamic (ODV):** The neighbor women gave the boy a name, declaring, “To Naomi a son is born!” So they named him Obed. He became the father of Jesse, who was the father of David.
+- **Dynamic (ODV):** The neighbor women named the boy, saying, “A son is born to Naomi!” They called him Obed. He became the father of Jesse, the father of David.
 - *Exegetical Note:* In the sole instance in the Hebrew Bible where neighbor women (הַשְּׁכֵנוֹת, H7934) confer a child’s name, they celebrate Naomi’s restored lineage—יֻלַּד־בֵּן לְנָעֳמִי (‘A son has been born to Naomi!’)—and name him עוֹבֵד (‘Obed,’ H5744, ‘Servant/Worshipper,’ strictly overriding automated OSHB gloss ‘worshipper’ as a proper name; spelled plene עוֹבֵד here and in v. 21, defective עֹבֵד in v. 22). The closing six words abruptly widen the village idyll onto Israel’s grand redemptive horizon: ‘he was the father of Jesse, the father of David’—revealing that a Moabite widow’s steadfast love helped shape Israel’s royal messianic dynasty! Zero Qumran manuscripts survive across 4:5–22.
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσαν αὐτοῦ αἱ γείτονες ὄνομα λέγουσαι Ἐτέχθη υἱὸς τῇ Νωεμείν, καὶ ἐκάλεσαν τὸ ὄνομα αὐτοῦ Ὠβήδ· οὗτος πατὴρ Ἰεσσαὶ πατρὸς Δαυείδ.`
 

@@ -1,4 +1,4 @@
-# VerseStead Open Bible — Complete 66-Book Canon (`v2.0.0`)
+# VerseStead Open Bible — Complete 66-Book Canon (`v2.1.0`)
 
 **Clean-room, open-source, 3-tier English Bible translation (Old & New Testaments)** published by **Scroll and Hearth LLC** and dedicated to the public domain under **CC0 1.0 Universal**.
 
@@ -17,7 +17,7 @@
   - **`OAV` — Open Analytical Version:** Hyper-literal structural transparency (verbal aspect, source syntax, `[supplied]` words).
   - **`OLV` — Open Literary Version:** Dignified, speakable formal equivalence suited for reading, study, and liturgy.
   - **`ODV` — Open Dynamic Version:** Natural, clear contemporary English preserving full theological precision.
-- **5-Pass Committee Audit & Full Transparency:** Every chapter passes automated structural/lexical gates (**0 errors, 0 warnings**) plus multi-pass fidelity, clean-room literary polish, and **Two-Stage Blind Back-Translation Audits** across **all 1,189/1,189 chapters** ([`audit/`](./audit/), 701 audit reports + `bible_audit_report.json`).
+- **5-Pass Committee Audit & Full Transparency:** Every chapter passes automated structural/lexical gates (**0 errors, 0 warnings**) plus multi-pass fidelity, clean-room literary polish, and **Two-Stage Blind Back-Translation Audits** across **all 1,189/1,189 chapters** ([`audit/`](./audit/), 807 audit reports + `bible_audit_report.json`).
 - **100% Clean-Room Provenance:** Zero text ingested from copyrighted modern English translations or proprietary lexicons. See [`CHARTER.md`](./CHARTER.md) and [`NOTICE.md`](./NOTICE.md).
 
 ---
@@ -28,35 +28,35 @@
 | Verse | `OAV` (Analytical) | `OLV` (Literary) | `ODV` (Dynamic) |
 |---|---|---|---|
 | **1:1** | In [the] beginning God created the heavens and the earth. | In the beginning God created the heavens and the earth. | In the beginning God created the heavens and the earth. |
-| **1:2** | Now the earth was formlessness and emptiness, and darkness [was] over [the] face of [the] deep [abyss], and [the] Spirit [wind] of God [was] hovering [brooding] over [the] face of the waters. | Now the earth was formless and void; darkness lay upon the face of the deep, while above the face of the waters the Spirit of God was hovering. | The earth was formless and empty; darkness blanketed the watery abyss, and above the waters the Spirit of God kept hovering. |
+| **1:2** | Now the earth was formlessness and emptiness, and darkness [was] over [the] face of [the] deep [abyss], and [the] Spirit [wind] of God [was] hovering [brooding] over [the] face of the waters. | Now the earth was formless and void; darkness lay upon the face of the deep, while above the face of the waters the Spirit of God was hovering. | The earth was formless and empty. Darkness blanketed the watery abyss, and above the waters the Spirit of God was hovering. |
 
 ### Psalm 23:1–3
 | Verse | `OAV` (Analytical) | `OLV` (Literary) | `ODV` (Dynamic) |
 |---|---|---|---|
-| **23:1** | A psalm of David. / YHWH [is] my shepherd; / I will not lack. | A psalm of David. / Yahweh is shepherd to me; / nothing do I lack. | A psalm of David. / Yahweh shepherds me; / I have everything I need. |
-| **23:2** | In meadows of fresh-grass he causes-me-to-lie-down; / beside waters of resting-places he leads me. | In meadows of young grass he sets me at rest; / beside tranquil waters he gently brings me. | He settles me down in lush, grassy meadows; / he guides me gently beside restful streams. |
-| **23:3** | My soul [life] he brings-back [restores]; / he guides me in [the] tracks of righteousness / for [the] sake of his name. | My soul he revives; / he directs me down tracks of righteousness, / for the sake of his name. | He refreshes my weary soul; / he guides me along the right trails / for the honor of his name. |
+| **23:1** | A psalm of David. / YHWH [is] my shepherd; / I will not lack. | A psalm of David. / Yahweh is shepherd to me; / nothing do I lack. | A psalm of David. / Yahweh is my shepherd. / I lack nothing. |
+| **23:2** | In meadows of fresh-grass he causes-me-to-lie-down; / beside waters of resting-places he leads me. | In meadows of young grass he sets me at rest; / beside tranquil waters he gently brings me. | He lets me rest in green meadows. / He leads me beside quiet waters. |
+| **23:3** | My soul [life] he brings-back [restores]; / he guides me in [the] tracks of righteousness / for [the] sake of his name. | My soul he revives; / he directs me down tracks of righteousness, / for the sake of his name. | He restores my soul. / He guides me along right paths / for his name’s sake. |
 
 ### John 1:1–3
 | Verse | `OAV` (Analytical) | `OLV` (Literary) | `ODV` (Dynamic) |
 |---|---|---|---|
-| **1:1** | In [the] beginning was the Word, and the Word was toward [with] God, and God was the Word. | In the beginning was the Word, / and the Word was face-to-face with God, / and the Word was God. | From the very beginning the Word already existed. The Word was in intimate communion with God, and the Word was fully God. |
-| **1:2** | This [one] was in [the] beginning toward [with] God. | This One was in the beginning / face-to-face with God. | He already existed at the very beginning in intimate communion with God. |
-| **1:3** | All [things] through him came-to-be, and apart from him came-to-be not even one [thing]. What has come-to-be | Through him all things came into being, / and apart from him not even one thing came into being. / That which has come into being | Everything came into existence through him, and apart from him not a single thing came into existence. Whatever has come into existence |
+| **1:1** | In [the] beginning was the Word, and the Word was toward [with] God, and God was the Word. | In the beginning was the Word, / and the Word was face-to-face with God, / and the Word was God. | From the very beginning the Word already existed, / and the Word lived in communion with God, / and the Word was God. |
+| **1:2** | This [one] was in [the] beginning toward [with] God. | This One was in the beginning / face-to-face with God. | He already existed in the very beginning / in communion with God. |
+| **1:3** | All [things] through him came-to-be, and apart from him came-to-be not even one [thing]. What has come-to-be | Through him all things came into being, / and apart from him not even one thing came into being. / That which has come into being | Through him everything came into existence, / and apart from him nothing came into existence. / What has come into existence |
 
 ---
 
-## One-Click Downloads (`v2.0.0` Release)
+## One-Click Downloads (`v2.1.0` Release)
 
-Download ready-to-use bundles from the **[`v2.0.0` Release](https://github.com/Tjitse/open-bible/releases/tag/v2.0.0)**:
+Download ready-to-use bundles from the **[`v2.1.0` Release](https://github.com/Tjitse/open-bible/releases/tag/v2.1.0)**:
 
 - `open-bible-OAV-usfm.zip` — All 66 books in USFM 3.0 (`OAV`)
 - `open-bible-OLV-usfm.zip` — All 66 books in USFM 3.0 (`OLV`)
 - `open-bible-ODV-usfm.zip` — All 66 books in USFM 3.0 (`ODV`)
 - `open-bible-study-editions-markdown.zip` — All 66 Markdown Study Editions with parallel tiers & exegetical notes
-- `open-bible-complete-json.zip` — All 1,189 audited chapter JSONs (`929` OT + `260` NT) + 11 glossaries + `bible_manifest.json` + legal/charter docs
+- `open-bible-complete-json.zip` — All 1,189 audited chapter JSONs (`929` OT + `260` NT) + 11 glossaries + `bible_manifest.json` + legal/charter/editorial docs
 
-*(Previous NT-only release remains archived at [`v1.0.0-nt`](https://github.com/Tjitse/open-bible/releases/tag/v1.0.0-nt).)*
+*(Previous releases remain archived at [`v2.0.0`](https://github.com/Tjitse/open-bible/releases/tag/v2.0.0) and [`v1.0.0-nt`](https://github.com/Tjitse/open-bible/releases/tag/v1.0.0-nt).)*
 
 ---
 
@@ -73,8 +73,9 @@ open-bible/
 │   ├── ot/            # 929 audited OT chapter JSONs (GEN–MAL)
 │   └── nt/            # 260 audited NT chapter JSONs (MAT–REV)
 ├── glossaries/        # 11 locked theological glossaries (5 OT + 6 NT)
-├── audit/             # 701 audit reports + bible_audit_report.json + bible_manifest.json
-├── CHARTER.md         # Translation methodology & clean-room governance
+├── docs/              # ODV Editorial Playbook & OT/NT Notable Alternative Renderings
+├── audit/             # 807 audit reports + bible_audit_report.json + bible_manifest.json
+├── CHARTER.md         # Translation methodology & clean-room governance (v2.1)
 ├── LICENSE            # CC0 1.0 Universal (translation text & apparatus)
 ├── LICENSE-CODE       # MIT License (Scroll and Hearth LLC)
 └── NOTICE.md          # CC BY 4.0 upstream attributions & naming notice

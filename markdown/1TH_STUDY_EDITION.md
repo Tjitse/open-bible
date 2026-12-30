@@ -18,7 +18,7 @@
 
 - **Analytical (OAV):** Paul, and Silvanus, and Timothy, to the assembly [church] of [the] Thessalonians in God [the] Father and [the] Lord Jesus Christ: grace to you and peace.
 - **Literary (OLV):** Paul, Silvanus, and Timothy, to the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace.
-- **Dynamic (ODV):** From Paul, Silvanus, and Timothy, to the gathering of believers in Thessalonica who belong to God the Father and the Lord Jesus Christ: May grace and peace be yours.
+- **Dynamic (ODV):** Paul, Silvanus, and Timothy, to the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace and peace to you.
 - *Exegetical Note:* Likely Paul’s earliest surviving letter (c. 50–51 CE), co-sent with Silvanus (the Silas of Acts 15–18) and Timothy without asserting apostolic title. Both ἐκκλησία (‘civic assembly / covenant congregation’) and the bold joint preposition ἐν (‘in God the Father and the Lord Jesus Christ’) place the risen Jesus on the same divine plane as the Father. SR-GNT preserves the terse early greeting χάρις ὑμῖν καὶ εἰρήνη (supported by B, F, G, 0278); the Byzantine Majority Text expands it to Paul’s standard formula by adding ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ χριστοῦ (‘from God our Father and the Lord Jesus Christ’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Παῦλος καὶ Σιλουανὸς καὶ Τιμόθεος, τῇ ἐκκλησίᾳ Θεσσαλονικέων ἐν θεῷ πατρί, καὶ κυρίῳ Ἰησοῦ χριστῷ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ χριστοῦ.`
 
@@ -29,7 +29,7 @@
 
 - **Analytical (OAV):** We give-thanks to God always concerning all of you, making mention upon [in] our prayers, unceasingly
 - **Literary (OLV):** We give thanks to God always for all of you, making mention of you in our prayers, unceasingly
-- **Dynamic (ODV):** We constantly thank God for every one of you, mentioning you in our prayers without ceasing,
+- **Dynamic (ODV):** We always thank God for all of you, constantly mentioning you in our prayers.
 - *Exegetical Note:* Opens a sweeping single Greek period spanning vv. 2–5 driven by the present indicative Εὐχαριστοῦμεν (‘we continually give thanks’) and three adverbial participles (ποιούμενοι, μνημονεύοντες, εἰδότες). SR-GNT omits ὑμῶν after μνείαν (supported by ℵ, A, B) and places ἀδιαλείπτως (‘unceasingly’) at the close of v. 2; the Byzantine Majority Text reads μνείαν ὑμῶν ποιούμενοι and places ἀδιαλείπτως at the head of v. 3 to modify μνημονεύοντες.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Εὐχαριστοῦμεν τῷ θεῷ πάντοτε περὶ πάντων ὑμῶν, μνείαν ὑμῶν ποιούμενοι ἐπὶ τῶν προσευχῶν ἡμῶν,`
 
@@ -38,7 +38,7 @@
 
 - **Analytical (OAV):** remembering your work of faith, and [your] toil of love, and [your] endurance of hope of our Lord Jesus Christ, before our God and Father,
 - **Literary (OLV):** remembering before our God and Father your work of faith, your toil of love, and your endurance of hope in our Lord Jesus Christ,
-- **Dynamic (ODV):** recalling before our God and Father how your faith produces active deeds, how your love drives your tireless toil, and how your confident hope in our Lord Jesus Christ fuels your perseverance.
+- **Dynamic (ODV):** Before our God and Father we recall your active faith, your labor of love, and your patient endurance grounded in confident hope in our Lord Jesus Christ.
 - *Exegetical Note:* Introduces Paul’s earliest attested faith–love–hope triad, pairing each virtue with its concrete outward fruit via genitives of source: ἔργον τῆς πίστεως (‘work springing from faith’), κόπος τῆς ἀγάπης (‘wearying toil driven by love’), and ὑπομονὴ τῆς ἐλπίδος (‘courageous endurance anchored in hope’). The objective genitive τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ identifies the risen Lord as the focus of that hope, while τοῦ Θεοῦ καὶ Πατρὸς ἡμῶν unites God and Father under one article (Granville Sharp construction).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἀδιαλείπτως μνημονεύοντες ὑμῶν τοῦ ἔργου τῆς πίστεως, καὶ τοῦ κόπου τῆς ἀγάπης, καὶ τῆς ὑπομονῆς τῆς ἐλπίδος τοῦ κυρίου ἡμῶν Ἰησοῦ χριστοῦ, ἔμπροσθεν τοῦ θεοῦ καὶ πατρὸς ἡμῶν·`
 
@@ -46,8 +46,8 @@
 > **Greek:** εἰδότες, ἀδελφοὶ ἠγαπημένοι ὑπὸ τοῦ Θεοῦ, τὴν ἐκλογὴν ὑμῶν,
 
 - **Analytical (OAV):** knowing, brothers having-been-loved by God, your election [choosing],
-- **Literary (OLV):** knowing, brothers and sisters loved by God, that he has chosen you,
-- **Dynamic (ODV):** For we know, dear brothers and sisters deeply loved by God, that he has chosen you as his own,
+- **Literary (OLV):** knowing, brothers loved by God, that he has chosen you,
+- **Dynamic (ODV):** We know, brothers and sisters loved by God, that he chose you.
 - *Exegetical Note:* Perfect passive participle ἠγαπημένοι ὑπὸ τοῦ Θεοῦ echoes Israel’s covenant title in the LXX (Deut 33:12; Isa 44:2), expressing an abiding state of divine affection. Masculine plural vocative ἀδελφοί addresses the mixed congregation inclusively (‘brothers’ in OAV; ‘brothers and sisters’ in OLV/ODV). SR-GNT includes the article τοῦ before Θεοῦ; the Byzantine Majority Text reads anarthrous ὑπὸ θεοῦ.
 - *Byzantine Majority ($\mathfrak{M}$):* `εἰδότες, ἀδελφοὶ ἠγαπημένοι ὑπὸ θεοῦ, τὴν ἐκλογὴν ὑμῶν·`
 
@@ -56,7 +56,7 @@
 
 - **Analytical (OAV):** because our good-news [gospel] did not come-to-be unto you in word only, but also in power, and in [the] Holy Spirit, and [in] much full-conviction, just as you know what-sort [of people] we became to you on-account-of you.
 - **Literary (OLV):** because our gospel came to you not in word alone, but also in power, in the Holy Spirit, and with deep conviction—just as you know what manner of people we proved to be among you for your sake.
-- **Dynamic (ODV):** because when we brought the good news to you, it did not arrive as mere words, but with divine power, the Holy Spirit, and overwhelming conviction. You yourselves know how we lived among you for your good.
+- **Dynamic (ODV):** Our good news didn’t come to you as mere words, but with power, the Holy Spirit, and deep conviction. You know how we lived among you for your sake.
 - *Exegetical Note:* Aorist ἐγενήθη (used twice, of both the gospel’s arrival and the conduct of the missionaries) contrasts bare rhetorical speech (λόγος μόνον) with the Spirit-empowered apostolic proclamation. Πληροφορία πολλή denotes rich, unshakable inner certainty. SR-GNT omits repeated ἐν before πληροφορίᾳ and before ὑμῖν (supported by ℵ, A, C, P); the Byzantine Majority Text supplies ἐν in both places.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅτι τὸ εὐαγγέλιον ἡμῶν οὐκ ἐγενήθη εἰς ὑμᾶς ἐν λόγῳ μόνον, ἀλλὰ καὶ ἐν δυνάμει, καὶ ἐν πνεύματι ἁγίῳ, καὶ ἐν πληροφορίᾳ πολλῇ, καθὼς οἴδατε οἷοι ἐγενήθημεν ἐν ὑμῖν δι’ ὑμᾶς.`
 
@@ -65,7 +65,7 @@
 
 - **Analytical (OAV):** And you became imitators of us and of the Lord, having-welcomed the word in much affliction with joy of [the] Holy Spirit,
 - **Literary (OLV):** And you became imitators of us and of the Lord, welcoming the word amid severe affliction with joy given by the Holy Spirit,
-- **Dynamic (ODV):** You began following our example—and the Lord’s—when you embraced the message despite heavy suffering, filled with the joy that comes from the Holy Spirit.
+- **Dynamic (ODV):** You became imitators of us and of the Lord. You welcomed the message amid heavy suffering, filled with the Holy Spirit’s joy.
 - *Exegetical Note:* Aorist participle δεξάμενοι (‘having warmly welcomed’) marks the decisive reception of the gospel amid civic hostility (cf. Acts 17:5–9). The paradox of ἐν θλίψει πολλῇ (‘in heavy crushing pressure’) paired with χαρὰ Πνεύματος Ἁγίου (‘joy produced by the Holy Spirit’) mirrors the cruciform pattern of Christ himself and his messengers.
 
 ### 1 Thessalonians 1:7
@@ -73,7 +73,7 @@
 
 - **Analytical (OAV):** so as for you to become patterns [models] to all those believing in Macedonia and in Achaia.
 - **Literary (OLV):** so that you became patterns to all who believe in Macedonia and in Achaia.
-- **Dynamic (ODV):** As a result, you became a shining model for every believer throughout Macedonia and Achaia.
+- **Dynamic (ODV):** So you became a model for every believer in Macedonia and Achaia.
 - *Exegetical Note:* Τύπος originally meant the impression left by a striking blow, hence a stamp, pattern, or exemplar. SR-GNT reads plural τύπους (‘patterns,’ aligning with plural ὑμᾶς; supported by ℵ, A, C, P, and Byzantine) and repeats ἐν before τῇ Ἀχαΐᾳ (supported by ℵ, A, C, D); the Byzantine Majority Text omits the second ἐν (while B and D* read singular τύπον).
 - *Byzantine Majority ($\mathfrak{M}$):* `ὥστε γενέσθαι ὑμᾶς τύπους πᾶσιν τοῖς πιστεύουσιν ἐν τῇ Μακεδονίᾳ καὶ τῇ Ἀχαΐᾳ.`
 
@@ -82,7 +82,7 @@
 
 - **Analytical (OAV):** For from you has-rung-out the word of the Lord, not only in Macedonia and in Achaia, but in every place your faith toward God has-gone-forth, so that we have no need to speak anything.
 - **Literary (OLV):** For from you the word of the Lord has rung out—not only in Macedonia and Achaia, but in every place your faith toward God has gone forth, leaving us no need to say anything.
-- **Dynamic (ODV):** The Lord’s message has echoed out from you like a trumpet blast—not only through Macedonia and Achaia, for word of your trust in God has spread everywhere, so we scarcely need to say anything about it.
+- **Dynamic (ODV):** The Lord’s message rang out from you, not only in Macedonia and Achaia. Your faith in God has spread everywhere, so we don’t need to say a thing.
 - *Exegetical Note:* New Testament hapax ἐξήχηται (perfect passive of ἐξηχέω, ‘sound out like thunder or a horn’) pairs with perfect ἐξελήλυθεν (‘has gone forth’) to depict a past outburst whose reverberation still fills the Roman provinces along the Via Egnatia. SR-GNT omits καί after ἀλλ’ and orders ἔχειν ἡμᾶς; the Byzantine Majority Text reads ἀλλὰ καὶ and transposes ἡμᾶς ἔχειν.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἀφ’ ὑμῶν γὰρ ἐξήχηται ὁ λόγος τοῦ κυρίου οὐ μόνον ἐν τῇ Μακεδονίᾳ καὶ ἐν τῇ Ἀχαΐᾳ, ἀλλὰ καὶ ἐν παντὶ τόπῳ ἡ πίστις ὑμῶν ἡ πρὸς τὸν θεὸν ἐξελήλυθεν, ὥστε μὴ χρείαν ἡμᾶς ἔχειν λαλεῖν τι.`
 
@@ -91,7 +91,7 @@
 
 - **Analytical (OAV):** For they themselves report concerning us what-kind-of entrance we had toward you, and how you turned-back to God from the idols, to serve-as-slaves a living and true God,
 - **Literary (OLV):** For people everywhere keep telling of the welcome we received from you, and how you turned to God from idols to serve a living and true God,
-- **Dynamic (ODV):** People everywhere are already telling how warmly you received us when we arrived, and how you abandoned lifeless idols to turn and serve the living, true God,
+- **Dynamic (ODV):** People keep telling how warmly you welcomed us, and how you turned from idols to serve the living, true God
 - *Exegetical Note:* Εἴσοδος (‘entrance / reception’) introduces the theme Paul expands in 2:1–12. Aorist ἐπεστρέψατε (‘you turned decisively’) followed by present infinitive δουλεύειν (‘to serve as slaves / devote lifelong service’) reflects early missionary preaching to Gentiles (cf. Acts 14:15), contrasting dead pagan cult images (εἴδωλα) with Israel’s living and genuine God (Θεὸς ζῶν καὶ ἀληθινός).
 
 ### 1 Thessalonians 1:10
@@ -99,7 +99,7 @@
 
 - **Analytical (OAV):** and to await his Son from the heavens, whom he raised from the dead—Jesus, the [one] rescuing us out-of the coming wrath.
 - **Literary (OLV):** and to wait for his Son from heaven, whom he raised from the dead—Jesus, who rescues us from the coming wrath.
-- **Dynamic (ODV):** and to wait eagerly for his Son to return from heaven—Jesus, whom God raised from the dead, the very one who rescues us from the coming judgment.
+- **Dynamic (ODV):** and wait for his Son from heaven. That’s Jesus, whom God raised from the dead, the one who rescues us from the coming wrath.
 - *Exegetical Note:* New Testament hapax ἀναμένειν denotes patient, eager anticipation. Placing Ἰησοῦν in dramatic delayed apposition focuses attention on his saving role as ὁ ῥυόμενος (‘the Rescuer,’ present substantive participle). SR-GNT reads ἐκ τῆς ὀργῆς (‘out of the wrath,’ supported by ℵ, B, D, P); the Byzantine Majority Text reads ἀπὸ τῆς ὀργῆς (‘from the wrath’).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ ἀναμένειν τὸν υἱὸν αὐτοῦ ἐκ τῶν οὐρανῶν, ὃν ἤγειρεν ἐκ τῶν νεκρῶν, Ἰησοῦν, τὸν ῥυόμενον ἡμᾶς ἀπὸ τῆς ὀργῆς τῆς ἐρχομένης.`
 
@@ -111,8 +111,8 @@
 > **Greek:** Αὐτοὶ γὰρ οἴδατε, ἀδελφοί, τὴν εἴσοδον ἡμῶν τὴν πρὸς ὑμᾶς, ὅτι οὐ κενὴ γέγονεν,
 
 - **Analytical (OAV):** For you yourselves know, brothers, our entrance [coming] unto you, that it has not become empty [in-vain];
-- **Literary (OLV):** For you yourselves know, brothers and sisters, that our coming to you was not in vain;
-- **Dynamic (ODV):** You know firsthand, brothers and sisters, that our visit to you was no empty failure;
+- **Literary (OLV):** For you yourselves know, brothers, that our coming to you was not in vain;
+- **Dynamic (ODV):** You know firsthand, brothers and sisters, that our visit to you wasn’t a failure.
 - *Exegetical Note:* Resumes εἴσοδος (‘entrance / arrival’) from 1:9 with emphatic Αὐτοὶ γὰρ οἴδατε (‘for you yourselves know’), appealing to shared memory. Perfect active γέγονεν (‘has not turned out empty/hollow’) stresses that the lasting fruit of Paul’s mission still stands visible in the congregation.
 
 ### 1 Thessalonians 2:2
@@ -120,7 +120,7 @@
 
 - **Analytical (OAV):** but having-suffered-before and having-been-mistreated, just as you know, in Philippi, we spoke-boldly in our God to speak to you the good-news [gospel] of God in much struggle.
 - **Literary (OLV):** rather, though we had suffered beforehand and been outrageously mistreated in Philippi, as you know, we grew bold in our God to speak to you the gospel of God amid fierce struggle.
-- **Dynamic (ODV):** even though we had just been beaten and publicly humiliated in Philippi, as you know, our God gave us courage to proclaim his good news to you in the face of fierce struggle.
+- **Dynamic (ODV):** Even after we’d suffered and been mistreated in Philippi, as you know, our God gave us courage to share his good news with you despite fierce opposition.
 - *Exegetical Note:* Aorist participles προπαθόντες (NT hapax, ‘having suffered beforehand’) and ὑβρισθέντες (‘having been outrageously insulted/abused’) recall the unlawful flogging and imprisonment at Philippi (Acts 16:19–40). Ἐπαρρησιασάμεθα (‘spoke with fearless candor’) and ἐν πολλῷ ἀγῶνι (athletic/forensic ‘contest, struggle’) contrast apostolic courage with wandering sophists who fled at the first sign of trouble.
 
 ### 1 Thessalonians 2:3
@@ -128,7 +128,7 @@
 
 - **Analytical (OAV):** For our exhortation [appeal] [is] not out-of error, nor out-of impurity, nor in deceit;
 - **Literary (OLV):** For our appeal does not spring from error or impurity, nor is it laced with deceit;
-- **Dynamic (ODV):** Our message did not arise from delusion or impure motives, nor were we trying to trick anyone;
+- **Dynamic (ODV):** Our appeal didn’t come from error, impure motives, or deceit.
 - *Exegetical Note:* Παράκλησις here denotes public apostolic appeal and urging. Three negated vices distinguish Paul from charlatan preachers: πλάνη (‘wandering error / delusion’), ἀκαθαρσία (‘moral or greedy impurity’), and δόλος (‘bait / cunning deceit’). SR-GNT reads οὐδέ before ἐν δόλῳ (supported by ℵ, B, C, D); the Byzantine Majority Text reads οὔτε.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἡ γὰρ παράκλησις ἡμῶν οὐκ ἐκ πλάνης, οὐδὲ ἐξ ἀκαθαρσίας, οὔτε ἐν δόλῳ·`
 
@@ -137,7 +137,7 @@
 
 - **Analytical (OAV):** but just as we have-been-approved by God to be entrusted-with the good-news [gospel], thus we speak—not as pleasing people, but God, the [one] testing our hearts.
 - **Literary (OLV):** rather, just as we have been approved by God to be entrusted with the gospel, so we speak—not aiming to please people, but God, who examines our hearts.
-- **Dynamic (ODV):** instead, because God tested us and found us fit to be entrusted with his good news, that is how we speak—not trying to win human applause, but seeking to please God, who searches our hearts.
+- **Dynamic (ODV):** God tested us and entrusted us with his good news. So we speak not to please people, but God, who examines our hearts.
 - *Exegetical Note:* Wordplay frames the verse with δοκιμάζω (assaying metal for purity): perfect passive δεδοκιμάσμεθα (‘we stand tested and approved’) grounds passive πιστευθῆναι (‘to be entrusted with,’ cf. 1 Tim 1:11), while present participle τῷ δοκιμάζοντι depicts God’s ongoing scrutiny of apostolic motives. SR-GNT omits the article τῷ before Θεῷ; the Byzantine Majority Text reads ἀλλὰ τῷ θεῷ.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἀλλὰ καθὼς δεδοκιμάσμεθα ὑπὸ τοῦ θεοῦ πιστευθῆναι τὸ εὐαγγέλιον, οὕτως λαλοῦμεν, οὐχ ὡς ἀνθρώποις ἀρέσκοντες, ἀλλὰ τῷ θεῷ τῷ δοκιμάζοντι τὰς καρδίας ἡμῶν.`
 
@@ -146,7 +146,7 @@
 
 - **Analytical (OAV):** For neither ever in a word of flattery did we come-to-be, just as you know, nor in a pretext of greed—God [is] witness—
 - **Literary (OLV):** For we never used flattering words, as you know, nor wore a disguise for greed—God is witness—
-- **Dynamic (ODV):** As you well know, we never used smooth flattery, nor did we put on a mask to hide greed—God himself is our witness—
+- **Dynamic (ODV):** As you know, we never used flattery or hid greed behind a mask. God is our witness.
 - *Exegetical Note:* Πρόφασις πλεονεξίας (‘a front/cloak masking covetousness’) paired with λόγος κολακείας (‘flattering talk,’ NT hapax) echoes Greco-Roman critiques of mercenary rhetoricians. Because outward speech can be checked by human witnesses (‘as you know’), while inward greed cannot, Paul invokes a solemn parenthetical oath: Θεὸς μάρτυς (‘God is witness’).
 
 ### 1 Thessalonians 2:6
@@ -154,7 +154,7 @@
 
 - **Analytical (OAV):** nor seeking glory from people, neither from you nor from others,
 - **Literary (OLV):** nor did we seek glory from people, whether from you or from others,
-- **Dynamic (ODV):** nor were we chasing human praise, either from you or from anyone else,
+- **Dynamic (ODV):** We didn’t seek praise from you or from anyone else,
 - *Exegetical Note:* Δόξα here retains its classical civic sense of ‘human honor, acclaim, prestige’ (in contrast to divine glory in v. 12). Note the verse-division difference: SR-GNT ends v. 6 after ἄλλων and places the concessive clause δυνάμενοι ἐν βάρει εἶναι, ὡς Χριστοῦ ἀπόστολοι at the opening of v. 7, whereas the Byzantine Majority Text attaches that clause to the end of v. 6.
 - *Byzantine Majority ($\mathfrak{M}$):* `οὔτε ζητοῦντες ἐξ ἀνθρώπων δόξαν, οὔτε ἀφ’ ὑμῶν οὔτε ἀπὸ ἄλλων, δυνάμενοι ἐν βάρει εἶναι, ὡς χριστοῦ ἀπόστολοι,`
 
@@ -163,7 +163,7 @@
 
 - **Analytical (OAV):** being-able to be in weight [a burden], as apostles [sent-ones] of Christ. Yet we became infants [little-children] in [the] midst of you, as [when] a nursing-mother warms [cherishes] her own children.
 - **Literary (OLV):** though we could have made weighty demands as apostles of Christ. Instead, we became little children in your midst, like a nursing mother cherishing her own children.
-- **Dynamic (ODV):** even though as apostles of Christ we had every right to claim authority and support. Instead, we became like little children among you—and cared for you like a nursing mother tenderly cherishing her own children.
+- **Dynamic (ODV):** though as apostles of Christ we could’ve made demands. Instead, we became like little children among you, like a nursing mother cherishing her own children.
 - *Exegetical Note:* Contains a celebrated textual crux alongside a verse-boundary shift. SR-GNT opens v. 7 with δυνάμενοι ἐν βάρει εἶναι (‘able to carry weight / impose a burden,’ blending apostolic authority and financial maintenance, cf. v. 9) and reads νήπιοι (‘infants / little children,’ strongly attested by 𝔓⁶⁵, ℵ*, B, C*, D*, F, G, Old Latin, Vulgate, Coptic), whereas the Byzantine Majority Text puts δυνάμενοι ... ἀπόστολοι in v. 6 and reads ἤπιοι (‘gentle,’ supported by A, C2, D2, Ψ, Majority Text). Because the preceding verb ἐγενήθημεν ends in -ν, either dittography (creating νήπιοι) or haplography (creating ἤπιοι) was easy; νήπιοι is the harder reading, underscoring disarming innocence before Paul shifts vividly to the image of a τροφός (‘wet nurse / nursing mother’) warming (θάλπῃ) her own children.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἀλλ’ ἐγενήθημεν ἤπιοι ἐν μέσῳ ὑμῶν ὡς ἂν τροφὸς θάλπῃ τὰ ἑαυτῆς τέκνα·`
 
@@ -172,7 +172,7 @@
 
 - **Analytical (OAV):** Thus yearning-affectionately for you, we were-gladly-wanting to share with you not only the good-news [gospel] of God, but also our own souls [lives], because beloved to us you became.
 - **Literary (OLV):** With such warm longing for you, we gladly wished to share not only God’s gospel with you, but our own lives as well, because you became beloved to us.
-- **Dynamic (ODV):** Because we felt such tender affection for you, we were eager to give you not only God’s good news, but our very lives too—that is how dear you became to us.
+- **Dynamic (ODV):** We cared for you so deeply that we wanted to share not just God’s good news, but our very lives. That’s how dear you became to us.
 - *Exegetical Note:* Ὁμειρόμενοι (NT hapax, a rare poetic/affectionate verb meaning ‘longing warmly for’) governs unaugmented imperfect εὐδοκοῦμεν (‘we gladly kept wanting’). Sharing τὰς ἑαυτῶν ψυχάς (‘our own lives/selves’) captures total relational vulnerability. SR-GNT closes with aorist ἐγενήθητε (‘you became,’ ℵ, A, B, C, D); the Byzantine Majority Text reads perfect γεγένησθε (‘you have become’).
 - *Byzantine Majority ($\mathfrak{M}$):* `οὕτως, ὁμειρόμενοι ὑμῶν, εὐδοκοῦμεν μεταδοῦναι ὑμῖν οὐ μόνον τὸ εὐαγγέλιον τοῦ θεοῦ, ἀλλὰ καὶ τὰς ἑαυτῶν ψυχάς, διότι ἀγαπητοὶ ἡμῖν γεγένησθε.`
 
@@ -182,8 +182,8 @@
 > **Greek:** Μνημονεύετε γάρ, ἀδελφοί, τὸν κόπον ἡμῶν καὶ τὸν μόχθον· νυκτὸς καὶ ἡμέρας ἐργαζόμενοι, πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν, ἐκηρύξαμεν εἰς ὑμᾶς τὸ εὐαγγέλιον τοῦ Θεοῦ.
 
 - **Analytical (OAV):** For you remember, brothers, our toil and hardship: working night and day, toward not burdening any of you, we heralded unto you the good-news [gospel] of God.
-- **Literary (OLV):** For you remember, brothers and sisters, our toil and hardship: we labored night and day so we would impose no burden on any of you as we heralded God’s gospel to you.
-- **Dynamic (ODV):** Surely you remember our hard work and exhaustion, brothers and sisters! We worked at our trade night and day so we would not be a financial burden to any of you while we proclaimed God’s good news to you.
+- **Literary (OLV):** For you remember, brothers, our toil and hardship: we labored night and day so we would impose no burden on any of you as we heralded God’s gospel to you.
+- **Dynamic (ODV):** You remember our hard work and exhaustion, brothers and sisters! We labored night and day so we wouldn’t burden anyone while proclaiming God’s good news to you.
 - *Exegetical Note:* Pairs κόπος (‘exhausting labor’) and μόχθος (‘painful hardship/drudgery’), referring to Paul’s artisan leatherworking/tentmaking (Acts 18:3; 2 Thess 3:8) practiced before dawn and into the evening so the gospel stayed free of charge. SR-GNT has asyndeton before νυκτός (supported by ℵ, A, B, D, F, G); the Byzantine Majority Text inserts γάρ (‘for working night and day’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Μνημονεύετε γάρ, ἀδελφοί, τὸν κόπον ἡμῶν καὶ τὸν μόχθον· νυκτὸς γὰρ καὶ ἡμέρας ἐργαζόμενοι, πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν, ἐκηρύξαμεν εἰς ὑμᾶς τὸ εὐαγγέλιον τοῦ θεοῦ.`
 
@@ -192,7 +192,7 @@
 
 - **Analytical (OAV):** You [are] witnesses, and God, how devoutly and righteously and blamelessly we came-to-be toward you who believe,
 - **Literary (OLV):** You are witnesses, and so is God, how devoutly, uprightly, and blamelessly we conducted ourselves toward you who believe,
-- **Dynamic (ODV):** Both you and God are witnesses to how pure, upright, and above reproach our conduct was toward you believers,
+- **Dynamic (ODV):** You and God are witnesses to how devoutly, uprightly, and blamelessly we lived among you believers.
 - *Exegetical Note:* Three stacked adverbs summarize apostolic integrity before both human and divine tribunals: ὁσίως (‘devoutly / in pious fidelity toward God’), δικαίως (‘justly / uprightly toward people’), and ἀμέμπτως (‘blamelessly / giving no legitimate cause for reproach’).
 
 ### 1 Thessalonians 2:11
@@ -200,7 +200,7 @@
 
 - **Analytical (OAV):** just as you know how [we treated] each one of you, as a father [treats] his own children,
 - **Literary (OLV):** just as you know how we dealt with each one of you, like a father with his own children,
-- **Dynamic (ODV):** and you remember how we cared for every single one of you, just as a father guides his own children,
+- **Dynamic (ODV):** You know how we treated each of you like a father with his own children,
 - *Exegetical Note:* Shifts from maternal tenderness (v. 7) to paternal instruction, emphasizing personal attention to ἕνα ἕκαστον ὑμῶν (‘each individual one of you’). SR-GNT ends v. 11 at ἑαυτοῦ and places all three accompanying participles in v. 12; the Byzantine Majority Text draws παρακαλοῦντες ὑμᾶς καὶ παραμυθούμενοι back into v. 11.
 - *Byzantine Majority ($\mathfrak{M}$):* `καθάπερ οἴδατε ὡς ἕνα ἕκαστον ὑμῶν, ὡς πατὴρ τέκνα ἑαυτοῦ, παρακαλοῦντες ὑμᾶς καὶ παραμυθούμενοι`
 
@@ -209,7 +209,7 @@
 
 - **Analytical (OAV):** exhorting you, and encouraging [you], and solemnly-testifying, toward your walking worthily of God, the [one] having-called you into his own kingdom and glory.
 - **Literary (OLV):** urging you, encouraging you, and charging you to walk worthily of God, who called you into his own kingdom and glory.
-- **Dynamic (ODV):** urging, comforting, and solemnly challenging you to live in a way that honors God, who called you to share in his own kingdom and glory.
+- **Dynamic (ODV):** urging, comforting, and charging you to live worthy of God, who calls you into his kingdom and glory.
 - *Exegetical Note:* Three present participles—παρακαλοῦντες (‘exhorting/urging’), παραμυθούμενοι (‘comforting/cheering’), and μαρτυρόμενοι (‘solemnly insisting/charging’)—lead into the ethical goal εἰς τὸ περιπατεῖν (‘to walk/live’ worthily of God). SR-GNT reads present infinitive περιπατεῖν (‘habitually walk’) and aorist participle καλέσαντος (‘who called you,’ ℵ, A); the Byzantine Majority Text reads aorist infinitive περιπατῆσαι and present participle καλοῦντος (‘who calls you,’ B, D, Majority).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ μαρτυρόμενοι, εἰς τὸ περιπατῆσαι ὑμᾶς ἀξίως τοῦ θεοῦ τοῦ καλοῦντος ὑμᾶς εἰς τὴν ἑαυτοῦ βασιλείαν καὶ δόξαν.`
 
@@ -220,7 +220,7 @@
 
 - **Analytical (OAV):** And on-account-of this we also give-thanks to God unceasingly, that having-received [the] word of hearing from us [which is] of God, you welcomed [it] not [as] a word of humans, but just as it truly is, a word of God, which also is-at-work in you who believe.
 - **Literary (OLV):** And for this reason we too thank God unceasingly, that when you received the word of God that you heard from us, you welcomed it not as a human word, but as what it truly is, the word of God—which is also actively at work in you who believe.
-- **Dynamic (ODV):** This is why we never stop thanking God: when you heard God’s message from us, you did not accept it as mere human teaching, but welcomed it for what it truly is—the very word of God, which continues to work powerfully inside you who trust him.
+- **Dynamic (ODV):** That’s why we never stop thanking God. When you heard God’s message from us, you didn’t take it as human teaching. You welcomed it as God’s true word, which keeps working in you believers.
 - *Exegetical Note:* Contrasts two verbs of reception: παραλαβόντες (‘having received’ transmitted tradition externally) and ἐδέξασθε (‘you warmly embraced/welcomed’ internally). Middle/passive ἐνεργεῖται (‘is energetically at work’) takes either ‘the word of God’ or ‘God’ as antecedent. SR-GNT opens with Καὶ διὰ τοῦτο and orders καθὼς ἀληθῶς ἐστίν; the Byzantine Majority Text omits initial Καί and orders καθώς ἐστιν ἀληθῶς.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Διὰ τοῦτο καὶ ἡμεῖς εὐχαριστοῦμεν τῷ θεῷ ἀδιαλείπτως, ὅτι παραλαβόντες λόγον ἀκοῆς παρ’ ἡμῶν τοῦ θεοῦ, ἐδέξασθε οὐ λόγον ἀνθρώπων, ἀλλὰ καθώς ἐστιν ἀληθῶς, λόγον θεοῦ, ὃς καὶ ἐνεργεῖται ἐν ὑμῖν τοῖς πιστεύουσιν.`
 
@@ -228,8 +228,8 @@
 > **Greek:** Ὑμεῖς γὰρ μιμηταὶ ἐγενήθητε, ἀδελφοί, τῶν ἐκκλησιῶν τοῦ Θεοῦ, τῶν οὐσῶν ἐν τῇ Ἰουδαίᾳ ἐν Χριστῷ Ἰησοῦ, ὅτι τὰ αὐτὰ ἐπάθετε, καὶ ὑμεῖς ὑπὸ τῶν ἰδίων συμφυλετῶν, καθὼς καὶ αὐτοὶ ὑπὸ τῶν Ἰουδαίων,
 
 - **Analytical (OAV):** For you became imitators, brothers, of the assemblies [churches] of God which are in Judea in Christ Jesus, because the same [things] you also suffered under your own countrymen, just as they also [did] under the Judeans [Jews],
-- **Literary (OLV):** For you, brothers and sisters, became imitators of the churches of God in Christ Jesus that are in Judea, because you suffered the same things from your own countrymen as they did from the Judeans,
-- **Dynamic (ODV):** For you, brothers and sisters, walked in the same footsteps as God’s churches in Judea that belong to Christ Jesus: you endured the same kind of mistreatment from your own fellow citizens that they suffered from their fellow Judeans,
+- **Literary (OLV):** For you, brothers, became imitators of the churches of God in Christ Jesus that are in Judea, because you suffered the same things from your own countrymen as they did from the Judeans,
+- **Dynamic (ODV):** You, brothers and sisters, imitated God’s churches in Judea that belong to Christ Jesus. You suffered from your own countrymen just as they did from the Judeans,
 - *Exegetical Note:* Sets up a geographic and civic parallel: just as the Gentile Thessalonians were harassed by their own συμφυλέται (‘fellow citizens/countrymen,’ NT hapax), the churches ἐν τῇ Ἰουδαίᾳ suffered from their own countrymen, οἱ Ἰουδαῖοι (‘the Judeans / Jews’—specifically hostile Judean religious opponents, not an ethnic condemnation of Jewish people as a whole, since Paul and the Judean churches themselves were Jewish).
 
 ### 1 Thessalonians 2:15
@@ -237,7 +237,7 @@
 
 - **Analytical (OAV):** those who killed both the Lord Jesus and the prophets, and drove us out, and [are] not pleasing God, and [are] hostile to all people,
 - **Literary (OLV):** who killed both the Lord Jesus and the prophets, and drove us out; they displease God and set themselves against all humanity,
-- **Dynamic (ODV):** those who killed the Lord Jesus just as their forebears killed the prophets, and who drove us out as well. They displease God and work against the good of all people,
+- **Dynamic (ODV):** who killed the Lord Jesus and the prophets and drove us out. They displease God and oppose all people
 - *Exegetical Note:* Echoes classic intra-Jewish prophetic indictment (cf. 1 Kgs 19:10; Neh 9:26; Matt 23:29–37; Acts 7:52) directed against the persecuting faction that opposed both Messiah and the apostolic mission. SR-GNT reads τοὺς προφήτας (‘the prophets,’ supported by ℵ, A, B, D*); the Byzantine Majority Text adds ἰδίους (‘their own prophets’).
 - *Byzantine Majority ($\mathfrak{M}$):* `τῶν καὶ τὸν κύριον ἀποκτεινάντων Ἰησοῦν καὶ τοὺς ἰδίους προφήτας, καὶ ἡμᾶς ἐκδιωξάντων, καὶ θεῷ μὴ ἀρεσκόντων, καὶ πᾶσιν ἀνθρώποις ἐναντίων,`
 
@@ -246,7 +246,7 @@
 
 - **Analytical (OAV):** hindering us to speak to the nations [Gentiles] so that they might be saved, toward filling-up their sins always. Yet the wrath has-come upon them unto [the] end.
 - **Literary (OLV):** by hindering us from speaking to the Gentiles so that they might be saved—thus always filling up the measure of their sins. But wrath has overtaken them at last.
-- **Dynamic (ODV):** by trying to stop us from sharing the message with the Gentiles so they can be saved. In doing this, they keep filling up the full measure of their sins—yet God’s wrath has finally caught up with them.
+- **Dynamic (ODV):** by blocking us from speaking to the Gentiles so they can be saved. They keep filling up their sins, and wrath has finally caught up with them.
 - *Exegetical Note:* Αναπληρῶσαι αὐτῶν τὰς ἁμαρτίας echoes Gen 15:16 LXX (‘the sins of the Amorites are not yet filled up’). Aorist ἔφθασεν (‘has arrived / overtaken’) paired with εἰς τέλος carries two well-attested nuances: temporal (‘at last / finally’) or intensive (‘completely / to the uttermost’), viewing divine judgment on persecutors as already set in motion.
 - *Byzantine Majority ($\mathfrak{M}$):* `κωλυόντων ἡμᾶς τοῖς ἔθνεσιν λαλῆσαι ἵνα σωθῶσιν, εἰς τὸ ἀναπληρῶσαι αὐτῶν τὰς ἁμαρτίας πάντοτε· ἔφθασεν δὲ ἐπ’ αὐτοὺς ἡ ὀργὴ εἰς τέλος.`
 
@@ -256,8 +256,8 @@
 > **Greek:** Ἡμεῖς δέ, ἀδελφοί, ἀπορφανισθέντες ἀφʼ ὑμῶν, πρὸς καιρὸν ὥρας, προσώπῳ οὐ καρδίᾳ, περισσοτέρως ἐσπουδάσαμεν τὸ πρόσωπον ὑμῶν ἰδεῖν ἐν πολλῇ ἐπιθυμίᾳ.
 
 - **Analytical (OAV):** But we, brothers, having-been-orphaned from you for a season of an hour, in face not in heart, all-the-more hastened [strove] to see your face in much longing.
-- **Literary (OLV):** But we, brothers and sisters, torn from you like orphans for a brief season—in presence, not in heart—were all the more eager, with deep longing, to see you face to face.
-- **Dynamic (ODV):** As for us, brothers and sisters, once we were torn away from you for a short while—separated in body, though never in heart—we felt an overwhelming desire and did everything we could to see you face to face again.
+- **Literary (OLV):** But we, brothers, torn from you like orphans for a brief season—in presence, not in heart—were all the more eager, with deep longing, to see you face to face.
+- **Dynamic (ODV):** As for us, brothers and sisters, we were torn from you briefly, in person though not in heart. With deep longing we tried all the harder to see you face to face.
 - *Exegetical Note:* Rare aorist passive participle ἀπορφανισθέντες (NT hapax, ‘bereaved / made orphans,’ extending the chapter’s family imagery of vv. 7, 11) expresses the abrupt pain of Paul’s forced departure from Thessalonica (Acts 17:10). Contrast προσώπῳ οὐ καρδίᾳ (‘in face/presence, not in heart’) uses standard Greco-Roman epistolary friendship language.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ἡμεῖς δέ, ἀδελφοί, ἀπορφανισθέντες ἀφ’ ὑμῶν πρὸς καιρὸν ὥρας, προσώπῳ οὐ καρδίᾳ, περισσοτέρως ἐσπουδάσαμεν τὸ πρόσωπον ὑμῶν ἰδεῖν ἐν πολλῇ ἐπιθυμίᾳ·`
 
@@ -266,7 +266,7 @@
 
 - **Analytical (OAV):** Because we wanted to come to you—I indeed, Paul, both once and twice—and Satan hindered us.
 - **Literary (OLV):** For we wanted to come to you—I, Paul, tried again and again—yet Satan blocked our way.
-- **Dynamic (ODV):** We truly wanted to return to you—I, Paul, tried more than once—but Satan stood in our way and blocked us.
+- **Dynamic (ODV):** We wanted to come to you. I, Paul, tried more than once, but Satan blocked us.
 - *Exegetical Note:* Emphatic ἐγὼ μὲν Παῦλος breaks from the plural to underscore Paul’s personal determination, using idiomatic καὶ ἅπαξ καὶ δίς (‘again and again / more than once’). Ἐνέκοψεν (‘cut into / dug a trench across a road to halt an army’) depicts Satanic obstruction—likely operating through the legal security bond posted by Jason in Acts 17:9. SR-GNT reads Διότι (‘because,’ ℵ, A, B, D*); the Byzantine Majority Text reads διό (‘therefore’).
 - *Byzantine Majority ($\mathfrak{M}$):* `διὸ ἠθελήσαμεν ἐλθεῖν πρὸς ὑμᾶς, ἐγὼ μὲν Παῦλος καὶ ἅπαξ καὶ δίς, καὶ ἐνέκοψεν ἡμᾶς ὁ Σατανᾶς.`
 
@@ -275,7 +275,7 @@
 
 - **Analytical (OAV):** For who [is] our hope or joy or crown of boasting? Or [is it] not indeed you, before our Lord Jesus in his coming [presence]?
 - **Literary (OLV):** For who is our hope, or joy, or crown of boasting before our Lord Jesus at his coming? Is it not you?
-- **Dynamic (ODV):** After all, what is our confident hope, our joy, and the victor’s wreath we will proudly hold up before our Lord Jesus when he returns? It is you!
+- **Dynamic (ODV):** Who is our confident hope, our joy, our crown of pride before our Lord Jesus at his return? Isn’t it you?
 - *Exegetical Note:* Στέφανος καυχήσεως (‘victor’s laurel wreath of boasting,’ echoing Prov 16:31; Ezek 16:12 LXX) anticipates the eschatological παρουσία (‘royal arrival/coming,’ locked Pauline term—its first occurrence in the NT). Here Paul reclaims imperial advent vocabulary for the return of Lord Jesus.
 
 ### 1 Thessalonians 2:20
@@ -283,7 +283,7 @@
 
 - **Analytical (OAV):** For you are our glory and our joy.
 - **Literary (OLV):** Indeed, you are our glory and our joy.
-- **Dynamic (ODV):** Yes, you yourselves are our glory and our joy!
+- **Dynamic (ODV):** Yes, you’re our glory and our joy!
 - *Exegetical Note:* Emphatic fronted Ὑμεῖς (‘you!’) closes the chapter’s defense of apostolic integrity: far from seeking human δόξα (‘acclaim,’ v. 6), Paul finds his true δόξα (‘glory’) and χαρά (‘joy’) in the Thessalonian believers themselves standing faithful before Christ.
 
 # 1 Thessalonians — Chapter 3
@@ -295,7 +295,7 @@
 
 - **Analytical (OAV):** Therefore no-longer bearing-up [enduring], we were-well-pleased to be left-behind in Athens alone,
 - **Literary (OLV):** Therefore, when we could bear it no longer, we resolved to be left alone in Athens,
-- **Dynamic (ODV):** So when we could stand the suspense no longer, we chose to stay behind in Athens by ourselves,
+- **Dynamic (ODV):** So when we couldn’t stand waiting any longer, we chose to stay behind in Athens alone.
 - *Exegetical Note:* Στέγω originally meant ‘cover tightly / keep water out,’ hence ‘bear up under emotional strain.’ First-person plural ηὐδοκήσαμεν (augmented aorist in SR-GNT; unaugmented εὐδοκήσαμεν in the Byzantine Majority Text) is an epistolary plural referring to Paul choosing solitude in Athens (Acts 17:15–16) to dispatch Timothy north.
 - *Byzantine Majority ($\mathfrak{M}$):* `Διὸ μηκέτι στέγοντες, εὐδοκήσαμεν καταλειφθῆναι ἐν Ἀθήναις μόνοι,`
 
@@ -304,7 +304,7 @@
 
 - **Analytical (OAV):** and we sent Timothy, our brother and servant of God in the good-news [gospel] of Christ, toward strengthening you and exhorting [you] on-behalf-of your faith,
 - **Literary (OLV):** and we sent Timothy, our brother and God’s servant in the gospel of Christ, to strengthen and encourage you concerning your faith,
-- **Dynamic (ODV):** and we sent Timothy—our brother and God’s faithful servant in the good news of Christ—to strengthen your hearts and encourage you in your faith,
+- **Dynamic (ODV):** We sent Timothy, our brother and God’s servant in the good news of Christ, to strengthen and encourage you in your faith,
 - *Exegetical Note:* Timothy is honored both as τὸν ἀδελφὸν ἡμῶν (‘our brother,’ singular) and as διάκονον τοῦ Θεοῦ (‘servant/minister of God,’ locked Pauline lemma). SR-GNT reads διάκονον τοῦ Θεοῦ and ὑπέρ without a second ὑμᾶς (supported by ℵ, A, P); the Byzantine Majority Text conflates early readings into διάκονον τοῦ θεοῦ καὶ συνεργὸν ἡμῶν (‘and our coworker’) and reads παρακαλέσαι ὑμᾶς περί (while B reads συνεργὸν τοῦ θεοῦ).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ ἐπέμψαμεν Τιμόθεον τὸν ἀδελφὸν ἡμῶν καὶ διάκονον τοῦ θεοῦ καὶ συνεργὸν ἡμῶν ἐν τῷ εὐαγγελίῳ τοῦ χριστοῦ, εἰς τὸ στηρίξαι ὑμᾶς καὶ παρακαλέσαι ὑμᾶς περὶ τῆς πίστεως ὑμῶν,`
 
@@ -313,7 +313,7 @@
 
 - **Analytical (OAV):** [that] no-one be-unsettled in these afflictions; for you yourselves know that unto this we are-appointed.
 - **Literary (OLV):** so that no one might be shaken by these afflictions; for you yourselves know that we are appointed for this.
-- **Dynamic (ODV):** so that none of you would be shaken by these hardships. After all, you yourselves know that suffering is part of what we are appointed to endure.
+- **Dynamic (ODV):** so none of you would be shaken by these hardships. You know we’re appointed for this.
 - *Exegetical Note:* Σαίνεσθαι (NT hapax) originally described a dog wagging its tail or fawning, developing in late Koine into ‘be agitated, unsettled, or swayed.’ Κείμεθα (‘we are laid/set/appointed,’ cf. Luke 2:34; Phil 1:16) frames affliction not as an accident of fate, but as part of God’s eschatological path for followers of the crucified Messiah.
 
 ### 1 Thessalonians 3:4
@@ -321,7 +321,7 @@
 
 - **Analytical (OAV):** For indeed when we were with you, we were-telling-beforehand to you that we are-about to be afflicted, just as indeed it came-to-pass and you know.
 - **Literary (OLV):** Indeed, when we were with you, we kept telling you beforehand that we were going to suffer affliction—just as it happened, and as you know.
-- **Dynamic (ODV):** In fact, while we were still with you, we warned you repeatedly that we were bound to face persecution—and it happened just as we said, as you know firsthand.
+- **Dynamic (ODV):** Even when we were with you, we kept warning you we’d face affliction. And it happened, just as you know.
 - *Exegetical Note:* Imperfect προελέγομεν (‘we repeatedly told you beforehand’) contrasts sharply with aorist ἐγένετο (‘it actually happened’): Paul’s initial catechesis in Thessalonica never promised ease, but prepared new believers realistically for tribulation (μέλλομεν θλίβεσθαι).
 
 ### 1 Thessalonians 3:5
@@ -329,7 +329,7 @@
 
 - **Analytical (OAV):** On-account-of this I also, no-longer bearing-up, sent toward knowing your faith, lest somehow the [one] tempting had-tempted you and our toil should-become unto emptiness.
 - **Literary (OLV):** For this reason, when I too could bear it no longer, I sent to learn about your faith, fearing that somehow the tempter might have tempted you and our labor would turn out to be in vain.
-- **Dynamic (ODV):** That is why, when I could wait no longer, I sent Timothy to find out how your faith was holding up—afraid that the tempter might have lured you away and left all our hard work empty.
+- **Dynamic (ODV):** So when I couldn’t bear it any longer, I sent to check on your faith. I worried the tempter might have lured you away, leaving our work in vain.
 - *Exegetical Note:* Shifts to singular κἀγὼ ... ἔπεμψα (‘I too sent’) to express raw pastoral urgency. Notice the mood contrast after μή πως: aorist indicative ἐπείρασεν fears a real past assault by ὁ πειράζων (‘the Tempter,’ i.e., Satan, cf. 2:18), while aorist subjunctive γένηται dreads the resulting possibility that apostolic labor might come to nothing.
 - *Byzantine Majority ($\mathfrak{M}$):* `Διὰ τοῦτο κἀγώ, μηκέτι στέγων, ἔπεμψα εἰς τὸ γνῶναι τὴν πίστιν ὑμῶν, μήπως ἐπείρασεν ὑμᾶς ὁ πειράζων, καὶ εἰς κενὸν γένηται ὁ κόπος ἡμῶν.`
 
@@ -340,7 +340,7 @@
 
 - **Analytical (OAV):** But just-now Timothy having-come to us from you and having-brought-good-news to us of your faith and your love, and that you have good remembrance of us always, longing to see us just as we also [long to see] you—
 - **Literary (OLV):** But now that Timothy has just returned to us from you and brought us the good news of your faith and love—reporting that you always hold fond memories of us and long to see us just as we also long to see you—
-- **Dynamic (ODV):** But now Timothy has just returned from visiting you and brought us wonderful news about your faith and love! He told us that you always remember us warmly and long to see us just as much as we long to see you.
+- **Dynamic (ODV):** Now Timothy has just returned from you with great news of your faith and love! He says you remember us fondly and long to see us as much as we long to see you.
 - *Exegetical Note:* Marks the sole occurrence in Paul where εὐαγγελίζομαι (‘announce good news’) describes something other than the saving gospel itself—conveying Paul’s relief and elation at Timothy’s report from Thessalonica (delivered to Paul in Corinth, Acts 18:5). Present participle ἐπιποθοῦντες underscores reciprocal, heartfelt yearning.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἄρτι δὲ ἐλθόντος Τιμοθέου πρὸς ἡμᾶς ἀφ’ ὑμῶν, καὶ εὐαγγελισαμένου ἡμῖν τὴν πίστιν καὶ τὴν ἀγάπην ὑμῶν, καὶ ὅτι ἔχετε μνείαν ἡμῶν ἀγαθὴν πάντοτε, ἐπιποθοῦντες ἡμᾶς ἰδεῖν, καθάπερ καὶ ἡμεῖς ὑμᾶς·`
 
@@ -348,8 +348,8 @@
 > **Greek:** Διὰ τοῦτο παρεκλήθημεν, ἀδελφοί, ἐφʼ ὑμῖν ἐπὶ πάσῃ τῇ ἀνάγκῃ καὶ θλίψει ἡμῶν, διὰ τῆς ὑμῶν πίστεως.
 
 - **Analytical (OAV):** on-account-of this we were-encouraged, brothers, over you amid all our distress and affliction, through your faith.
-- **Literary (OLV):** for this reason, brothers and sisters, amid all our distress and affliction we have been encouraged about you through your faith.
-- **Dynamic (ODV):** Because of this, brothers and sisters, amid all our own hardship and suffering, your steadfast faith has brought us immense encouragement.
+- **Literary (OLV):** for this reason, brothers, amid all our distress and affliction we have been encouraged about you through your faith.
+- **Dynamic (ODV):** So, brothers and sisters, amid all our distress and hardship, your faith encouraged us deeply.
 - *Exegetical Note:* Aorist passive παρεκλήθημεν (‘we were comforted/encouraged’) completes the sentence begun in v. 6. SR-GNT orders ἀνάγκῃ καὶ θλίψει (‘distress/necessity and affliction,’ supported by ℵ, A, B, D, F, G); the Byzantine Majority Text reverses the pair to θλίψει καὶ ἀνάγκῃ.
 - *Byzantine Majority ($\mathfrak{M}$):* `διὰ τοῦτο παρεκλήθημεν, ἀδελφοί, ἐφ’ ὑμῖν ἐπὶ πάσῃ τῇ θλίψει καὶ ἀνάγκῃ ἡμῶν διὰ τῆς ὑμῶν πίστεως·`
 
@@ -358,7 +358,7 @@
 
 - **Analytical (OAV):** Because now we live, if you stand-firm in [the] Lord.
 - **Literary (OLV):** For now we truly live, since you are standing firm in the Lord.
-- **Dynamic (ODV):** We feel completely alive again knowing that you are standing rock-solid in the Lord!
+- **Dynamic (ODV):** Now we truly live, since you stand firm in the Lord!
 - *Exegetical Note:* Rare Hellenistic construction ἐάν + present indicative στήκετε assumes the condition is actually being fulfilled (‘if—as indeed you are doing—you stand firm’). Ζῶμεν (‘we live!’) expresses exuberant revival of spirit after agonizing anxiety.
 
 ### 1 Thessalonians 3:9
@@ -366,7 +366,7 @@
 
 - **Analytical (OAV):** For what thanksgiving are-we-able to render-back to God concerning you, over all the joy with-which we rejoice on-account-of you before our God,
 - **Literary (OLV):** For what thanks can we possibly render back to God for you, for all the joy with which we rejoice before our God because of you,
-- **Dynamic (ODV):** How could we ever thank God enough for you, given all the overflowing joy we feel in his presence because of you,
+- **Dynamic (ODV):** How can we ever thank God enough for you, for all the joy we feel before him because of you?
 - *Exegetical Note:* Echoes Ps 116:12 (115:3 LXX: ‘What shall I render back to the Lord?’) with a cognate dative idiom (ἐπὶ πάσῃ τῇ χαρᾷ ᾗ χαίρομεν, ‘over all the joy with which we rejoice’), highlighting joy anchored ἔμπροσθεν τοῦ Θεοῦ ἡμῶν (‘in the presence of our God’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Τίνα γὰρ εὐχαριστίαν δυνάμεθα τῷ θεῷ ἀνταποδοῦναι περὶ ὑμῶν, ἐπὶ πάσῃ τῇ χαρᾷ ᾗ χαίρομεν δι’ ὑμᾶς ἔμπροσθεν τοῦ θεοῦ ἡμῶν,`
 
@@ -375,7 +375,7 @@
 
 - **Analytical (OAV):** night and day, exceedingly-beyond-measure pleading toward seeing your face and supplying the deficiencies of your faith?
 - **Literary (OLV):** pleading beyond measure night and day that we may see you face to face and supply whatever is still lacking in your faith?
-- **Dynamic (ODV):** while night and day we plead earnestly to see you face to face again and help build up whatever is still incomplete in your faith?
+- **Dynamic (ODV):** Night and day we plead earnestly to see you face to face and supply what’s still lacking in your faith.
 - *Exegetical Note:* Triple-compound adverb ὑπερεκπερισσοῦ (‘far beyond all measure,’ printed as two words ὑπὲρ ἐκπερισσοῦ in the Byzantine Majority Text) intensifies δεόμενοι (‘beseeching’). Καταρτίσαι (‘mend, restore, complete,’ used of mending fishing nets in Mark 1:19) gently prepares for the practical and eschatological teaching of chs. 4–5.
 - *Byzantine Majority ($\mathfrak{M}$):* `νυκτὸς καὶ ἡμέρας ὑπὲρ ἐκπερισσοῦ δεόμενοι εἰς τὸ ἰδεῖν ὑμῶν τὸ πρόσωπον, καὶ καταρτίσαι τὰ ὑστερήματα τῆς πίστεως ὑμῶν;`
 
@@ -386,7 +386,7 @@
 
 - **Analytical (OAV):** Now may God himself, even our Father, and our Lord Jesus direct-straight our way toward you.
 - **Literary (OLV):** Now may our God and Father himself, and our Lord Jesus, make straight our path to you.
-- **Dynamic (ODV):** May our God and Father himself, together with our Lord Jesus, clear the way for us to come back to you.
+- **Dynamic (ODV):** Now may our God and Father himself, and our Lord Jesus, clear our path to you.
 - *Exegetical Note:* A striking early witness to Paul’s high Christology: two coordinated subjects—God our Father and our Lord Jesus—govern a single singular aorist optative verb, κατευθύναι (‘may he direct straight / clear obstacles from the road,’ countering Satan’s roadblock in 2:18). SR-GNT reads Ἰησοῦς (ℵ, A, B, D*); the Byzantine Majority Text expands to Ἰησοῦς χριστός.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Αὐτὸς δὲ ὁ θεὸς καὶ πατὴρ ἡμῶν, καὶ ὁ κύριος ἡμῶν Ἰησοῦς χριστός, κατευθύναι τὴν ὁδὸν ἡμῶν πρὸς ὑμᾶς·`
 
@@ -395,7 +395,7 @@
 
 - **Analytical (OAV):** And may the Lord cause you to increase and overflow in love toward one-another and toward all, just as we also [do] toward you,
 - **Literary (OLV):** And may the Lord make you increase and abound in love for one another and for all people, just as we do for you,
-- **Dynamic (ODV):** And may the Lord cause your love to grow and spill over toward one another and toward everyone else, just as our love overflows for you,
+- **Dynamic (ODV):** May the Lord make your love grow and overflow for each other and for everyone, just as ours does for you.
 - *Exegetical Note:* Transitive optatives πλεονάσαι (‘cause to multiply/increase’) and περισσεύσαι (‘cause to overflow/abound’) pray that Christian love extend beyond the congregation (εἰς ἀλλήλους) to the wider, even hostile, civic community (εἰς πάντας).
 
 ### 1 Thessalonians 3:13
@@ -403,7 +403,7 @@
 
 - **Analytical (OAV):** toward strengthening your hearts blameless in holiness before our God and Father, at the coming [presence] of our Lord Jesus with all his holy-ones. Amen!
 - **Literary (OLV):** so that he may establish your hearts blameless in holiness before our God and Father, at the coming of our Lord Jesus with all his holy ones. Amen!
-- **Dynamic (ODV):** so that he will strengthen your hearts to stand blameless and wholly devoted before our God and Father when our Lord Jesus returns with all his holy ones. Amen!
+- **Dynamic (ODV):** May he strengthen your hearts, blameless and holy before our God and Father, at the return of our Lord Jesus with all his holy ones. Amen.
 - *Exegetical Note:* Echoes Zech 14:5 LXX (‘the Lord my God will come, and all the holy ones with him’), where τῶν ἁγίων αὐτοῦ (‘his holy ones’) refers to heavenly angels (cf. 2 Thess 1:7) or inclusively to both angels and redeemed saints (cf. 1 Thess 4:14). SR-GNT reads Ἰησοῦ (omitting Χριστοῦ) and closes the first half of the letter with liturgical Ἀμήν! (supported by ℵ, A, D*); the Byzantine Majority Text reads Ἰησοῦ χριστοῦ and omits Ἀμήν.
 - *Byzantine Majority ($\mathfrak{M}$):* `εἰς τὸ στηρίξαι ὑμῶν τὰς καρδίας ἀμέμπτους ἐν ἁγιωσύνῃ, ἔμπροσθεν τοῦ θεοῦ καὶ πατρὸς ἡμῶν, ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ χριστοῦ μετὰ πάντων τῶν ἁγίων αὐτοῦ.`
 
@@ -415,8 +415,8 @@
 > **Greek:** Λοιπὸν οὖν, ἀδελφοί, ἐρωτῶμεν ὑμᾶς καὶ παρακαλοῦμεν ἐν Κυρίῳ Ἰησοῦ, καθὼς παρελάβετε παρʼ ἡμῶν, τὸ πῶς δεῖ ὑμᾶς περιπατεῖν καὶ ἀρέσκειν Θεῷ (καθὼς καὶ περιπατεῖτε), ἵνα περισσεύητε μᾶλλον.
 
 - **Analytical (OAV):** Finally therefore, brothers, we ask you and exhort [you] in [the] Lord Jesus, just as you received from us how it-is-necessary for you to walk and to please God—just as indeed you are-walking—that you may abound more.
-- **Literary (OLV):** Finally, then, brothers and sisters, we ask and urge you in the Lord Jesus that—just as you received instruction from us on how you ought to walk and please God, and indeed you are walking—you abound in it still more.
-- **Dynamic (ODV):** Finally, brothers and sisters, we ask and urge you in the Lord Jesus: you learned from us how to live in a way that pleases God—and indeed you are already living that way—so keep growing in it more and more.
+- **Literary (OLV):** Finally, then, brothers, we ask and urge you in the Lord Jesus that—just as you received instruction from us on how you ought to walk and please God, and indeed you are walking—you abound in it still more.
+- **Dynamic (ODV):** Finally, brothers and sisters, we ask and urge you in the Lord Jesus: you learned from us how to live and please God. Keep growing in it more and more.
 - *Exegetical Note:* Λοιπὸν οὖν transitions from apostolic recollection (chs. 1–3) to ethical exhortation (chs. 4–5). Παρελάβετε (‘you received’) invokes authoritative moral instruction handed down during Paul’s founding visit, while περιπατεῖν (‘walk’) preserves the Hebraic-Pauline metaphor for daily conduct. SR-GNT includes the warm parenthetical affirmation καθὼς καὶ περιπατεῖτε (‘just as indeed you are walking,’ attested by ℵ, A, B, D*, F, G); the Byzantine Majority Text omits this parenthetical clause.
 - *Byzantine Majority ($\mathfrak{M}$):* `Λοιπὸν οὖν, ἀδελφοί, ἐρωτῶμεν ὑμᾶς καὶ παρακαλοῦμεν ἐν κυρίῳ Ἰησοῦ καθὼς παρελάβετε παρ’ ἡμῶν τὸ πῶς δεῖ ὑμᾶς περιπατεῖν καὶ ἀρέσκειν θεῷ, ἵνα περισσεύητε μᾶλλον.`
 
@@ -425,7 +425,7 @@
 
 - **Analytical (OAV):** For you know what charges [instructions] we gave to you through the Lord Jesus.
 - **Literary (OLV):** For you know what instructions we gave you through the Lord Jesus.
-- **Dynamic (ODV):** You remember the clear directives we gave you by the authority of the Lord Jesus.
+- **Dynamic (ODV):** You know the instructions we gave you through the Lord Jesus.
 - *Exegetical Note:* Παραγγελία denotes an authoritative command or military/civic charge, delivered not on Paul’s private whim but διὰ τοῦ Κυρίου Ἰησοῦ (‘through the authority of the Lord Jesus’).
 
 ### 1 Thessalonians 4:3
@@ -433,7 +433,7 @@
 
 - **Analytical (OAV):** For this is [the] will of God, your sanctification [consecration]: for you to abstain from sexual-immorality,
 - **Literary (OLV):** God’s will is this—your sanctification: that you abstain from sexual immorality;
-- **Dynamic (ODV):** God’s will is that you be set apart in holiness: stay completely away from sexual immorality,
+- **Dynamic (ODV):** God’s will is your holiness: stay away from sexual immorality.
 - *Exegetical Note:* Anarthrous θέλημα τοῦ Θεοῦ is unpacked by ὁ ἁγιασμὸς ὑμῶν (‘your consecration/sanctification’—moral separation for God, locked Pauline term). Πορνεία encompasses every form of sexual conduct outside faithful marriage, directly confronting prevailing Greco-Roman sexual norms in a busy port city.
 
 ### 1 Thessalonians 4:4
@@ -441,7 +441,7 @@
 
 - **Analytical (OAV):** each of you to know [how] to possess [acquire] his own vessel in sanctification and honor,
 - **Literary (OLV):** that each of you know how to keep his own vessel in sanctification and honor,
-- **Dynamic (ODV):** and that every one of you learn to exercise self-control over your own body in holiness and honor,
+- **Dynamic (ODV):** Each of you must learn to control your own body in holiness and honor,
 - *Exegetical Note:* A famous Pauline interpretive crux centers on τὸ ἑαυτοῦ σκεῦος κτᾶσθαι (literally ‘acquire/possess one’s own vessel’). Two readings have strong ancient support: (1) ‘master/control one’s own body’ (understanding σκεῦος as the human body, cf. 2 Cor 4:7, and κτάομαι as ‘gain mastery over / keep’); or (2) ‘take/live with one’s own wife’ (taking κτάομαι in its standard sense ‘acquire in marriage,’ cf. Ruth 4:10 LXX; Sir 36:29; 1 Pet 3:7). OAV and OLV preserve the Greek metaphor ‘vessel,’ while ODV renders the widely held bodily self-control sense.
 
 ### 1 Thessalonians 4:5
@@ -449,7 +449,7 @@
 
 - **Analytical (OAV):** not in passion of craving, just as also the nations [Gentiles] who do not know God,
 - **Literary (OLV):** not in passionate craving, like the Gentiles who do not know God;
-- **Dynamic (ODV):** not driven by unrestrained lust, like the pagan nations who do not know God.
+- **Dynamic (ODV):** not in passionate lust, like the Gentiles who don’t know God.
 - *Exegetical Note:* Πάθος ἐπιθυμίας (‘passionate craving / uncontrolled lust’) echoes Israel’s Scriptures (Ps 79:6; Jer 10:25 LXX: ‘the nations that do not know you’), reminding former pagan Thessalonians that knowing the living God transforms desire itself.
 
 ### 1 Thessalonians 4:6
@@ -457,7 +457,7 @@
 
 - **Analytical (OAV):** not to overstep and take-advantage-of his brother in this matter, because [the] Lord [is] avenger concerning all these [things], just as we also told you beforehand and solemnly-warned [you].
 - **Literary (OLV):** that no one transgress and exploit his brother in this matter, because the Lord executes justice in all these matters, just as we warned you beforehand and solemnly testified.
-- **Dynamic (ODV):** No one should cross the line and exploit a fellow believer in this matter, because the Lord brings justice against all such wrongs—just as we warned you plainly and solemnly before.
+- **Dynamic (ODV):** No one should cross the line and exploit a fellow believer in this matter. The Lord brings justice for all these wrongs, just as we warned you solemnly before.
 - *Exegetical Note:* Ὑπερβαίνειν (‘step over a boundary’) and πλεονεκτεῖν (‘greedily exploit/defraud’) ἐν τῷ πράγματι (‘in this matter’) refer primarily to violating a fellow believer’s marriage or household in sexual misconduct (though applicable to greedy exploitation more broadly). Ἔκδικος Κύριος echoes Ps 94:1 LXX (‘God of vengeance is the Lord’). SR-GNT reads anarthrous Κύριος and first-aorist προείπαμεν; the Byzantine Majority Text reads ὁ κύριος and second-aorist προείπομεν.
 - *Byzantine Majority ($\mathfrak{M}$):* `τὸ μὴ ὑπερβαίνειν καὶ πλεονεκτεῖν ἐν τῷ πράγματι τὸν ἀδελφὸν αὐτοῦ· διότι ἔκδικος ὁ κύριος περὶ πάντων τούτων, καθὼς καὶ προείπομεν ὑμῖν καὶ διεμαρτυράμεθα.`
 
@@ -466,7 +466,7 @@
 
 - **Analytical (OAV):** For God did not call us upon [for] impurity, but in sanctification [consecration].
 - **Literary (OLV):** For God did not call us to impurity, but in sanctification.
-- **Dynamic (ODV):** God has not called us to live in impurity, but to live a life set apart in holiness.
+- **Dynamic (ODV):** God didn’t call us to impurity, but to holiness.
 - *Exegetical Note:* Shifts prepositions deliberately from ἐπὶ ἀκαθαρσίᾳ (‘with impurity as the aim’) to ἐν ἁγιασμῷ (‘within the ongoing sphere of holiness’): consecration is not merely a distant goal but the very element in which God’s called people live.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὐ γὰρ ἐκάλεσεν ἡμᾶς ὁ θεὸς ἐπὶ ἀκαθαρσίᾳ, ἀλλ’ ἐν ἁγιασμῷ.`
 
@@ -475,7 +475,7 @@
 
 - **Analytical (OAV):** Therefore indeed the [one] rejecting [this] rejects not a human, but God, the [one] giving his Holy Spirit into you.
 - **Literary (OLV):** Therefore, whoever disregards this instruction disregards not a human being, but God—who gives his Holy Spirit to you.
-- **Dynamic (ODV):** So anyone who brushes this teaching aside is not rejecting a human opinion, but rejecting God himself—the very God who continually gives you his Holy Spirit.
+- **Dynamic (ODV):** So anyone who rejects this doesn’t reject a person, but God, who keeps giving you his Holy Spirit.
 - *Exegetical Note:* Emphatic inferential Τοιγαροῦν (‘therefore indeed,’ rare in the NT) grounds apostolic ethics in Ezekiel’s new-covenant promise (Ezek 36:27; 37:14 LXX: ‘I will give my Spirit into you’). SR-GNT reads present participle τὸν διδόντα (‘who continually gives,’ supported by ℵ*, B, D, F, G), emphasizing ongoing empowerment; the Byzantine Majority Text reads aorist τὸν καὶ δόντα (‘who also gave’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Τοιγαροῦν ὁ ἀθετῶν οὐκ ἄνθρωπον ἀθετεῖ, ἀλλὰ τὸν θεὸν τὸν καὶ δόντα τὸ πνεῦμα αὐτοῦ τὸ ἅγιον εἰς ὑμᾶς.`
 
@@ -485,16 +485,16 @@
 > **Greek:** Περὶ δὲ τῆς φιλαδελφίας, οὐ χρείαν ἔχετε γράφειν ὑμῖν, αὐτοὶ γὰρ ὑμεῖς θεοδίδακτοί ἐστε, εἰς τὸ ἀγαπᾶν ἀλλήλους.
 
 - **Analytical (OAV):** Now concerning brotherly-love, you have no need [for us] to write to you, for you yourselves are God-taught toward loving one-another.
-- **Literary (OLV):** Now concerning love for the brothers and sisters, you do not need us to write to you, for you yourselves are taught by God to love one another.
-- **Dynamic (ODV):** As for loving one another as God’s family, you really do not need us to write to you about it, because God himself has already taught you how to love each other.
+- **Literary (OLV):** Now concerning love for the brothers, you do not need us to write to you, for you yourselves are taught by God to love one another.
+- **Dynamic (ODV):** About loving your brothers and sisters, you don’t need us to write to you. God himself has taught you to love one another.
 - *Exegetical Note:* Φιλαδελφία (‘sibling love’) expands kinship affection across the entire believing community. Θεοδίδακτοι (NT hapax, likely coined by Paul from Isa 54:13 LXX, διδακτοὺς θεοῦ) affirms that the indwelling Spirit (v. 8) writes the command of love directly onto the hearts of believers (cf. Jer 31:33–34).
 
 ### 1 Thessalonians 4:10
 > **Greek:** Καὶ γὰρ ποιεῖτε αὐτὸ εἰς πάντας τοὺς ἀδελφοὺς, τοὺς ἐν ὅλῃ τῇ Μακεδονίᾳ. Παρακαλοῦμεν δὲ ὑμᾶς, ἀδελφοί, περισσεύειν μᾶλλον,
 
 - **Analytical (OAV):** For indeed you are-doing it toward all the brothers who [are] in all Macedonia; yet we exhort you, brothers, to abound more,
-- **Literary (OLV):** Indeed, you are practicing this toward all the brothers and sisters throughout Macedonia. Yet we urge you, brothers and sisters, to abound in it still more,
-- **Dynamic (ODV):** In fact, you are already showing that love to all the believers throughout Macedonia. Even so, brothers and sisters, we encourage you to love even more deeply,
+- **Literary (OLV):** Indeed, you are practicing this toward all the brothers throughout Macedonia. Yet we urge you, brothers, to abound in it still more,
+- **Dynamic (ODV):** In fact, you already show it to all the believers across Macedonia. Still, brothers and sisters, we urge you to love even more.
 - *Exegetical Note:* Commends tangible hospitality and mutual aid extending across the Roman province of Macedonia (including Philippi and Berea) before gently nudging the congregation toward still greater generosity (περισσεύειν μᾶλλον, echoing v. 1).
 
 ### 1 Thessalonians 4:11
@@ -502,7 +502,7 @@
 
 - **Analytical (OAV):** and to be-ambitious to live-quietly and to practice your own [affairs], and to work with your own hands, just as we charged you,
 - **Literary (OLV):** and to aim earnestly at living quietly, attending to your own affairs, and working with your own hands, just as we charged you,
-- **Dynamic (ODV):** and to make it your goal to live a calm, settled life, mind your own business, and earn your living with your own hands, just as we told you to do,
+- **Dynamic (ODV):** Aim to live quietly, mind your own business, and work with your own hands, just as we told you.
 - *Exegetical Note:* Playful cultural paradox: φιλοτιμεῖσθαι (‘aspire ambitiously for public honor’) paired with ἡσυχάζειν (‘live quietly / refrain from restless meddling’) subverts Greco-Roman status-seeking and rebukes converts who had quit manual labor—either relying on wealthy patrons or expecting Christ’s immediate return (cf. 2 Thess 3:6–12).
 
 ### 1 Thessalonians 4:12
@@ -510,7 +510,7 @@
 
 - **Analytical (OAV):** so that you may walk seemly toward those outside, and may have need of nothing [or: no-one].
 - **Literary (OLV):** so that you may walk with proper dignity before outsiders and be dependent on no one.
-- **Dynamic (ODV):** so that your daily life will earn the respect of outsiders and you will not have to depend on anyone else.
+- **Dynamic (ODV):** Then you’ll earn the respect of outsiders and won’t depend on anyone.
 - *Exegetical Note:* Περιπατῆτε εὐσχημόνως (‘walk decently/honorably’) commends quiet integrity before τοὺς ἔξω (‘outsiders,’ non-believing neighbors). Genitive μηδενός is ambiguous between masculine (‘dependent on no one’) and neuter (‘lacking nothing’); both reinforce dignified self-sufficiency.
 
 ## Hope for Those Who Have Fallen Asleep at the Lord’s Coming (4:13–18)
@@ -519,8 +519,8 @@
 > **Greek:** Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν, ἀδελφοί, περὶ τῶν κοιμωμένων, ἵνα μὴ λυπῆσθε, καθὼς καὶ οἱ λοιποὶ, οἱ μὴ ἔχοντες ἐλπίδα.
 
 - **Analytical (OAV):** Now we do not want you to be-ignorant, brothers, concerning those falling-asleep, so that you may not grieve just as also the rest, those not having hope.
-- **Literary (OLV):** We do not want you to remain unaware, brothers and sisters, about those who are falling asleep, so that you do not grieve like the rest who have no hope.
-- **Dynamic (ODV):** Now, brothers and sisters, we do not want you to be left in the dark about believers who have died, so that you will not grieve like people who have no confident hope.
+- **Literary (OLV):** We do not want you to remain unaware, brothers, about those who are falling asleep, so that you do not grieve like the rest who have no hope.
+- **Dynamic (ODV):** Brothers and sisters, we don’t want you uninformed about those who’ve died. Don’t grieve like others who have no confident hope.
 - *Exegetical Note:* Paul’s disclosure formula (Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν) addresses acute pastoral grief: some Thessalonians had died prior to Christ’s return, and survivors feared they might miss the parousia. Κοιμάω (‘sleep’) is a tender biblical metaphor for physical death awaiting resurrection awakening. SR-GNT reads present passive participle τῶν κοιμωμένων (‘those sleeping / falling asleep,’ ℵ, A, B); the Byzantine Majority Text reads perfect τῶν κεκοιμημένων (‘those who have fallen asleep’).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν, ἀδελφοί, περὶ τῶν κεκοιμημένων, ἵνα μὴ λυπῆσθε, καθὼς καὶ οἱ λοιποὶ οἱ μὴ ἔχοντες ἐλπίδα.`
 
@@ -529,7 +529,7 @@
 
 - **Analytical (OAV):** For if we believe that Jesus died and rose-again, thus also God will bring with him those having-fallen-asleep through Jesus.
 - **Literary (OLV):** For since we believe that Jesus died and rose again, so too God will bring with him, through Jesus, those who have fallen asleep.
-- **Dynamic (ODV):** Since we believe that Jesus died and rose to life again, we also trust that when Jesus returns, God will bring back with him all the believers who have died in him.
+- **Dynamic (ODV):** We believe Jesus died and rose again. So God will also bring back with him those who died in Jesus.
 - *Exegetical Note:* First-class condition (Εἰ ... πιστεύομεν, ‘since we indeed believe’) quotes an early creedal core (Ἰησοῦς ἀπέθανεν καὶ ἀνέστη) without softening Jesus’s death to ‘sleep’—because Jesus truly died, believers merely ‘sleep.’ Syntactically, διὰ τοῦ Ἰησοῦ (‘through Jesus’) can modify either τοὺς κοιμηθέντας (‘those who fell asleep through/in union with Jesus,’ reflected in OAV) or the main verb ἄξει (‘God will bring them through Jesus,’ reflected in OLV).
 
 ### 1 Thessalonians 4:15
@@ -537,7 +537,7 @@
 
 - **Analytical (OAV):** For this we say to you in [by] a word of [the] Lord, that we the living, those remaining-behind unto the coming [presence] of the Lord, will certainly not precede those having-fallen-asleep;
 - **Literary (OLV):** This we tell you by a word from the Lord: we who are living, who remain until the coming of the Lord, will in no way precede those who have fallen asleep.
-- **Dynamic (ODV):** We tell you this on the authority of a word from the Lord: those of us who are still alive when the Lord returns will certainly not get ahead of those who have already died.
+- **Dynamic (ODV):** By a word from the Lord, we tell you this: those of us still alive at the Lord’s return won’t go ahead of those who’ve died.
 - *Exegetical Note:* Ἐν λόγῳ Κυρίου invokes either an unrecorded saying of the earthly Jesus (cf. Matt 24:30–31) or a Spirit-given prophetic revelation from the risen Lord. Emphatic double negative οὐ μὴ φθάσωμεν (‘will in no way outstrip/precede’) reassures the bereaved that deceased believers suffer zero disadvantage at the παρουσία.
 
 ### 1 Thessalonians 4:16
@@ -545,7 +545,7 @@
 
 - **Analytical (OAV):** because the Lord himself, with a shout-of-command, with [the] voice of an archangel, and with [the] trumpet of God, will descend from heaven, and the dead in Christ will rise first;
 - **Literary (OLV):** For the Lord himself will come down from heaven with a commanding shout, an archangel’s voice, and the trumpet of God, and the dead in Christ will rise first.
-- **Dynamic (ODV):** For the Lord himself will come down from heaven with a ringing cry of command, the shout of an archangel, and the blast of God’s trumpet—and first, those who died united with Christ will rise.
+- **Dynamic (ODV):** The Lord himself will come down from heaven with a cry of command, the voice of an archangel, and the trumpet of God. First, the dead in Christ will rise.
 - *Exegetical Note:* Three resonant Sinai-theophany images (cf. Exod 19:16–19; Isa 27:13; Zech 9:14) announce Christ’s descent: κέλευσμα (NT hapax, a commander’s or rowing-master’s rallying cry), φωνὴ ἀρχαγγέλου (‘voice of an archangel’), and σάλπιγξ Θεοῦ (‘God’s eschatological trumpet’). First in order (πρῶτον) comes the resurrection of οἱ νεκροὶ ἐν Χριστῷ (‘the dead in Christ’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὅτι αὐτὸς ὁ κύριος ἐν κελεύσματι, ἐν φωνῇ ἀρχαγγέλου, καὶ ἐν σάλπιγγι θεοῦ, καταβήσεται ἀπ’ οὐρανοῦ, καὶ οἱ νεκροὶ ἐν χριστῷ ἀναστήσονται πρῶτον·`
 
@@ -554,7 +554,7 @@
 
 - **Analytical (OAV):** then we the living, those remaining-behind, together with them will be caught-up in clouds unto a meeting of the Lord into [the] air; and thus always with [the] Lord we will be.
 - **Literary (OLV):** Then we who are living, who remain, will be caught up alongside them in clouds to welcome the Lord in the air; and thus we shall always be with the Lord.
-- **Dynamic (ODV):** After that, we who are still alive and remain will be swept up together with them in the clouds to welcome the Lord in the air—and from then on we will be with the Lord forever.
+- **Dynamic (ODV):** Then those of us still alive will be caught up with them in the clouds to meet the Lord in the air. And so we’ll be with the Lord forever.
 - *Exegetical Note:* Future passive ἁρπαγησόμεθα (‘we will be snatched/caught up,’ Latin Vulgate rapiemur) pairs with the civic technical term ἀπάντησις (‘formal welcoming delegation,’ cf. Matt 25:6; Acts 28:15): in Hellenistic royal visits (παρουσίαι), citizens streamed outside their city gates to meet an approaching monarch and escort him back into the city in triumph. The climax is not the aerial location, but eternal union: πάντοτε σὺν Κυρίῳ ἐσόμεθα (‘always with the Lord we will be’).
 
 ### 1 Thessalonians 4:18
@@ -562,7 +562,7 @@
 
 - **Analytical (OAV):** Consequently encourage [comfort] one-another with these words.
 - **Literary (OLV):** Therefore encourage one another with these words.
-- **Dynamic (ODV):** So comfort and strengthen one another with these words.
+- **Dynamic (ODV):** So encourage one another with these words.
 - *Exegetical Note:* Παρακαλεῖτε unites tender consolation for the grieving with sturdy pastoral encouragement—the true purpose of Paul’s eschatological teaching.
 
 # 1 Thessalonians — Chapter 5
@@ -573,8 +573,8 @@
 > **Greek:** Περὶ δὲ τῶν χρόνων καὶ τῶν καιρῶν, ἀδελφοί, οὐ χρείαν ἔχετε ὑμῖν γράφεσθαι.
 
 - **Analytical (OAV):** Now concerning the times and the seasons, brothers, you have no need [for anything] to be written to you;
-- **Literary (OLV):** Now concerning the times and the seasons, brothers and sisters, you have no need for anything to be written to you,
-- **Dynamic (ODV):** Now, brothers and sisters, you do not need us to write to you about exact dates and times,
+- **Literary (OLV):** Now concerning the times and the seasons, brothers, you have no need for anything to be written to you,
+- **Dynamic (ODV):** About the times and seasons, brothers and sisters, you don’t need us to write to you.
 - *Exegetical Note:* Pairs χρόνοι (‘spans/chronology of time’) and καιροί (‘appointed epochs/decisive moments,’ echoing Dan 2:21 LXX and Acts 1:7) to pivot from the resurrection of deceased believers (4:13–18) to readiness for the Day of the Lord.
 
 ### 1 Thessalonians 5:2
@@ -582,7 +582,7 @@
 
 - **Analytical (OAV):** for you yourselves know accurately that [the] day of [the] Lord comes thus as a thief in [the] night.
 - **Literary (OLV):** for you yourselves know well that the day of the Lord comes just like a thief in the night.
-- **Dynamic (ODV):** because you already know clearly that the Day of the Lord will arrive unexpectedly, like a burglar in the middle of the night.
+- **Dynamic (ODV):** You know well that the day of the Lord comes like a thief in the night.
 - *Exegetical Note:* Combines the prophetic OT motif of ‘the Day of YHWH’ (Joel 2:1; Amos 5:18–20) with Jesus’s own parable of the unexpected nocturnal thief (Matt 24:43; Luke 12:39). Present indicative ἔρχεται (‘comes’) expresses vivid prophetic certainty. SR-GNT reads anarthrous ἡμέρα Κυρίου (ℵ, A, B, D, F, G); the Byzantine Majority Text adds the article ἡ ἡμέρα κυρίου.
 - *Byzantine Majority ($\mathfrak{M}$):* `Αὐτοὶ γὰρ ἀκριβῶς οἴδατε ὅτι ἡ ἡμέρα κυρίου ὡς κλέπτης ἐν νυκτὶ οὕτως ἔρχεται·`
 
@@ -591,7 +591,7 @@
 
 - **Analytical (OAV):** Whenever they say, ‘Peace and security,’ then sudden destruction stands-over them, just as the birth-pang [comes] upon the [woman] having in [the] womb, and they will certainly not escape.
 - **Literary (OLV):** When people are saying, ‘Peace and security,’ then sudden destruction will fall upon them, like labor pains upon a woman with child, and they will by no means escape.
-- **Dynamic (ODV):** Just when people are boasting, ‘Peace and security at last!’ sudden ruin will strike them without warning—like labor pains seizing a pregnant woman—and there will be no escape.
+- **Dynamic (ODV):** When people say, ‘Peace and security!’ sudden ruin hits them like labor pains on a pregnant woman. There’s no escape.
 - *Exegetical Note:* ‘Peace and security’ (Εἰρήνη καὶ ἀσφάλεια) directly echoes Roman imperial propaganda (Pax et Securitas, celebrated on coinage and civic inscriptions in Roman Thessalonica) as well as false prophetic assurances (Jer 6:14; Ezek 13:10). Sudden birth pangs (ὠδίν) stress both unpredictability and inevitability. SR-GNT opens with asyndetic Ὅταν and reads ἐπίσταται αὐτοῖς (an un-aspirated orthographic variant of ἐφίσταται, ‘comes upon,’ supported by ℵ*, A, B, F, G); the Byzantine Majority Text adds γάρ and orders αὐτοῖς ἐφίσταται.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅταν γὰρ λέγωσιν, Εἰρήνη καὶ ἀσφάλεια, τότε αἰφνίδιος αὐτοῖς ἐφίσταται ὄλεθρος, ὥσπερ ἡ ὠδὶν τῇ ἐν γαστρὶ ἐχούσῃ, καὶ οὐ μὴ ἐκφύγωσιν.`
 
@@ -599,8 +599,8 @@
 > **Greek:** Ὑμεῖς δέ, ἀδελφοί, οὐκ ἐστὲ ἐν σκότει, ἵνα ἡ ἡμέρα ὑμᾶς ὡς κλέπτας καταλάβῃ.
 
 - **Analytical (OAV):** But you, brothers, are not in darkness, so that the day should overtake you as thieves;
-- **Literary (OLV):** But you, brothers and sisters, are not in darkness, so that the day should overtake you like thieves;
-- **Dynamic (ODV):** Yet you, brothers and sisters, are not living in the dark, so that day should not surprise you the way daylight catches thieves off guard.
+- **Literary (OLV):** But you, brothers, are not in darkness, so that the day should overtake you like thieves;
+- **Dynamic (ODV):** Yet you, brothers and sisters, aren’t in darkness. That day won’t surprise you like a thief.
 - *Exegetical Note:* Noteworthy textual variant: SR-GNT reads accusative plural ὡς κλέπτας (‘like thieves,’ supported by A, B, and Coptic)—meaning daylight breaks in and catches burglars unawares—whereas the Byzantine Majority Text (with ℵ, D, F, G) reads nominative singular ὡς κλέπτης (‘like a thief’), assimilating to the metaphor in v. 2.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὑμεῖς δέ, ἀδελφοί, οὐκ ἐστὲ ἐν σκότει, ἵνα ἡ ἡμέρα ὑμᾶς ὡς κλέπτης καταλάβῃ·`
 
@@ -608,8 +608,8 @@
 > **Greek:** Πάντες γὰρ ὑμεῖς υἱοὶ φωτός ἐστε, καὶ υἱοὶ ἡμέρας. Οὐκ ἐσμὲν νυκτὸς οὐδὲ σκότους.
 
 - **Analytical (OAV):** for all of you are sons of light and sons of day; we are not of night nor of darkness.
-- **Literary (OLV):** for you are all children of light and children of day; we are neither of night nor of darkness.
-- **Dynamic (ODV):** For every one of you belongs to the light and to the day; we have no part in the night or in darkness.
+- **Literary (OLV):** for you are all sons of light and sons of day; we are neither of night nor of darkness.
+- **Dynamic (ODV):** You’re all children of light and children of day. We don’t belong to night or darkness.
 - *Exegetical Note:* Semitic idiom υἱοὶ φωτός / υἱοὶ ἡμέρας (‘sons/children characterized by light and day,’ cf. Luke 16:8; John 12:36) shifts seamlessly from second-person affirmation (ὑμεῖς) to inclusive first-person solidarity (Οὐκ ἐσμέν). SR-GNT includes causal γάρ (ℵ, A, B, D*); the Byzantine Majority Text omits γάρ.
 - *Byzantine Majority ($\mathfrak{M}$):* `πάντες ὑμεῖς υἱοὶ φωτός ἐστε καὶ υἱοὶ ἡμέρας· οὐκ ἐσμὲν νυκτὸς οὐδὲ σκότους·`
 
@@ -618,7 +618,7 @@
 
 - **Analytical (OAV):** So then, let us not sleep as the rest, but let us stay-awake and be-sober.
 - **Literary (OLV):** So then, let us not sleep as the rest do, but let us keep watch and stay sober.
-- **Dynamic (ODV):** Therefore, let us not drift into spiritual sleep like everyone else, but stay alert and clearheaded.
+- **Dynamic (ODV):** So let’s not sleep like everyone else. Let’s stay alert and clearheaded.
 - *Exegetical Note:* Hortatory present subjunctives (μὴ καθεύδωμεν ... γρηγορῶμεν καὶ νήφωμεν) urge habitual vigilance and moral self-possession rather than passive indifference. SR-GNT reads ὡς οἱ λοιποί (ℵ*, B); the Byzantine Majority Text adds καί (ὡς καὶ οἱ λοιποί).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἄρα οὖν μὴ καθεύδωμεν ὡς καὶ οἱ λοιποί, ἀλλὰ γρηγορῶμεν καὶ νήφωμεν.`
 
@@ -627,7 +627,7 @@
 
 - **Analytical (OAV):** For those sleeping sleep by night, and those getting-drunk are-drunk by night;
 - **Literary (OLV):** For those who sleep, sleep at night, and those who get drunk are drunk at night;
-- **Dynamic (ODV):** After all, night is the time when people sleep and when drunkards lose their senses;
+- **Dynamic (ODV):** Those who sleep do it at night, and those who get drunk do it at night.
 - *Exegetical Note:* A proverbial observation distinguishing the inceptive participle μεθυσκόμενοι (‘those getting drunk’) from the stative verb μεθύουσιν (‘are intoxicated’), setting up the bright daytime contrast of v. 8.
 
 ### 1 Thessalonians 5:8
@@ -635,7 +635,7 @@
 
 - **Analytical (OAV):** but we, being of day, let us be-sober, having-put-on a breastplate of faith and love, and [as] a helmet, [the] hope of salvation.
 - **Literary (OLV):** but since we belong to the day, let us stay sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation.
-- **Dynamic (ODV):** but because we belong to the daylight, let us keep our heads clear, strapping on faith and love as our breastplate and wearing the confident hope of salvation as our helmet.
+- **Dynamic (ODV):** Since we belong to the day, let’s stay clearheaded. Put on faith and love as a breastplate, and the confident hope of salvation as a helmet.
 - *Exegetical Note:* Adapts the Divine Warrior’s armor in Isa 59:17 LXX (breastplate and helmet) into Paul’s hallmark triad—faith, love, and hope (cf. 1:3)—equipping believers like daytime sentries awaiting the Lord’s arrival (cf. Eph 6:13–17).
 
 ### 1 Thessalonians 5:9
@@ -643,7 +643,7 @@
 
 - **Analytical (OAV):** Because God did not appoint us unto wrath, but unto [the] obtaining of salvation through our Lord Jesus Christ,
 - **Literary (OLV):** For God did not appoint us to wrath, but to attain salvation through our Lord Jesus Christ,
-- **Dynamic (ODV):** For God did not appoint us to face his wrath, but to receive full salvation through our Lord Jesus Christ,
+- **Dynamic (ODV):** God didn’t appoint us to face wrath, but to gain salvation through our Lord Jesus Christ.
 - *Exegetical Note:* Περιποίησις σωτηρίας (‘acquisition/obtaining of salvation’) looks back to Jesus’s deliverance from the coming wrath (1:10) and grounds believer assurance in God’s gracious purpose (οὐκ ἔθετο ... ἀλλά).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὅτι οὐκ ἔθετο ἡμᾶς ὁ θεὸς εἰς ὀργήν, ἀλλ’ εἰς περιποίησιν σωτηρίας διὰ τοῦ κυρίου ἡμῶν Ἰησοῦ χριστοῦ,`
 
@@ -652,7 +652,7 @@
 
 - **Analytical (OAV):** the [one] having-died concerning [for] us, so that whether we are-awake or we sleep, together with him we may live.
 - **Literary (OLV):** who died for us so that whether we are awake or asleep we may live together with him.
-- **Dynamic (ODV):** who died for our sake so that whether we are still alive or have already died when he returns, we will live together with him.
+- **Dynamic (ODV):** He died for us so that whether we’re awake or asleep, we’ll live together with him.
 - *Exegetical Note:* Masterfully pivots the vocabulary of vv. 6–7: here γρηγορῶμεν (‘we are awake’) and καθεύδωμεν (‘we sleep’) refer not to moral alertness vs. apathy, but back to 4:13–17—being physically alive or having fallen asleep in death at the parousia. SR-GNT reads περὶ ἡμῶν (‘concerning/for us,’ ℵ*, B); the Byzantine Majority Text reads ὑπὲρ ἡμῶν (‘on our behalf’).
 - *Byzantine Majority ($\mathfrak{M}$):* `τοῦ ἀποθανόντος ὑπὲρ ἡμῶν, ἵνα, εἴτε γρηγορῶμεν εἴτε καθεύδωμεν, ἅμα σὺν αὐτῷ ζήσωμεν.`
 
@@ -661,7 +661,7 @@
 
 - **Analytical (OAV):** Therefore encourage one-another and build-up one the other, just as indeed you are-doing.
 - **Literary (OLV):** Therefore encourage one another and build each other up, just as indeed you are doing.
-- **Dynamic (ODV):** So keep encouraging one another and building each other up, just as you are already doing.
+- **Dynamic (ODV):** So keep encouraging and building each other up, just as you’re doing.
 - *Exegetical Note:* Echoes 4:18 while adding the architectural metaphor οἰκοδομεῖτε (‘build up as a spiritual house,’ cf. 1 Cor 3:9–16; Eph 2:20–22), warmly affirming the congregation’s existing care (καθὼς καὶ ποιεῖτε).
 
 ## Community Harmony, Joy, Prayer, and Discernment (5:12–22)
@@ -670,8 +670,8 @@
 > **Greek:** Ἐρωτῶμεν δὲ ὑμᾶς, ἀδελφοί, εἰδέναι τοὺς κοπιῶντας ἐν ὑμῖν, καὶ προϊσταμένους ὑμῶν ἐν Κυρίῳ, καὶ νουθετοῦντας ὑμᾶς,
 
 - **Analytical (OAV):** Now we ask you, brothers, to know [recognize] those toiling among you and leading [caring-for] you in [the] Lord and admonishing you,
-- **Literary (OLV):** Now we ask you, brothers and sisters, to recognize those who labor among you, who preside over you in the Lord and admonish you,
-- **Dynamic (ODV):** Now, brothers and sisters, we ask you to honor those who work hard among you—the leaders who care for you in the Lord and offer you wise guidance—
+- **Literary (OLV):** Now we ask you, brothers, to recognize those who labor among you, who preside over you in the Lord and admonish you,
+- **Dynamic (ODV):** Now, brothers and sisters, honor those who work hard among you, who lead you in the Lord and guide you.
 - *Exegetical Note:* A single Greek article (τούς) binds three present participles to one group of emerging congregational leaders: κοπιῶντας (‘toiling strenuously’), προϊσταμένους (‘standing before / leading and caring for’), and νουθετοῦντας (‘admonishing / instructing the mind’). Εἰδέναι here carries the Semitic sense ‘acknowledge with due respect.’
 
 ### 1 Thessalonians 5:13
@@ -679,7 +679,7 @@
 
 - **Analytical (OAV):** and to esteem them exceedingly-beyond-measure in love on-account-of their work. Be-at-peace among yourselves.
 - **Literary (OLV):** and to esteem them beyond measure in love for the sake of their work. Be at peace among yourselves.
-- **Dynamic (ODV):** and to show them the deepest respect and love because of the work they do. Live in harmony with one another.
+- **Dynamic (ODV):** Hold them in the highest love because of their work. Live at peace with each other.
 - *Exegetical Note:* Respect rests not on social rank but διὰ τὸ ἔργον αὐτῶν (‘because of their faithful labor’). Closing imperative Εἰρηνεύετε ἐν ἑαυτοῖς (‘cultivate peace among yourselves,’ echoing Mark 9:50) heals any tension between leaders and restless members.
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ ἡγεῖσθαι αὐτοὺς ὑπὲρ ἐκπερισσοῦ ἐν ἀγάπῃ διὰ τὸ ἔργον αὐτῶν. Εἰρηνεύετε ἐν ἑαυτοῖς.`
 
@@ -687,8 +687,8 @@
 > **Greek:** Παρακαλοῦμεν δὲ ὑμᾶς, ἀδελφοί, νουθετεῖτε τοὺς ἀτάκτους, παραμυθεῖσθε τοὺς ὀλιγοψύχους, ἀντέχεσθε τῶν ἀσθενῶν, μακροθυμεῖτε πρὸς πάντας.
 
 - **Analytical (OAV):** And we exhort you, brothers: admonish the disorderly [idle], comfort the fainthearted, hold-fast-to the weak, be-patient toward all.
-- **Literary (OLV):** And we urge you, brothers and sisters: admonish the unruly, encourage the fainthearted, support the weak, be patient with everyone.
-- **Dynamic (ODV):** We also urge you, brothers and sisters: warn those who refuse to keep in step, comfort those who feel discouraged, stand beside the weak, and show patient endurance toward everyone.
+- **Literary (OLV):** And we urge you, brothers: admonish the unruly, encourage the fainthearted, support the weak, be patient with everyone.
+- **Dynamic (ODV):** We urge you, brothers and sisters: warn the unruly, comfort the fainthearted, help the weak, and be patient with everyone.
 - *Exegetical Note:* Addresses the entire congregation (ἀδελφοί) in mutual pastoral care: ἄτακτοι (originally military ‘out of ranks / insubordinate,’ here disorderly/idle members, cf. 2 Thess 3:6–11), ὀλιγόψυχοι (NT hapax, ‘small-souled / discouraged,’ perhaps grieving or intimidated by persecution), and ἀσθενεῖς (‘the spiritually or socially vulnerable,’ to be held up firmly, ἀντέχεσθε).
 
 ### 1 Thessalonians 5:15
@@ -696,7 +696,7 @@
 
 - **Analytical (OAV):** See [to it] lest anyone render-back evil instead-of evil to anyone, but always pursue the good, both toward one-another and toward all.
 - **Literary (OLV):** See that no one repays evil for evil to anyone, but always pursue what is good for one another and for all.
-- **Dynamic (ODV):** Make sure no one pays back wrong for wrong; instead, always chase after what brings real good—both for one another and for everyone else.
+- **Dynamic (ODV):** Make sure no one pays back evil for evil. Always pursue what’s good for each other and for everyone.
 - *Exegetical Note:* Echoes Jesus’s non-retaliation ethic (Matt 5:38–48; Luke 6:27–36; cf. Rom 12:17) in a city where believers faced ongoing hostility: not merely refraining from vengeance, but actively hunting down (διώκετε) the good of neighbors and persecutors alike.
 
 ### 1 Thessalonians 5:16
@@ -704,7 +704,7 @@
 
 - **Analytical (OAV):** Always rejoice.
 - **Literary (OLV):** Rejoice always.
-- **Dynamic (ODV):** Be joyful always.
+- **Dynamic (ODV):** Rejoice always.
 - *Exegetical Note:* Opens a crisp staccato triad of plural imperatives (vv. 16–18) portraying the communal worship posture of a Spirit-filled church. Πάντοτε χαίρετε commands resilient eschatological joy rooted in Christ, not shallow cheerfulness.
 
 ### 1 Thessalonians 5:17
@@ -720,7 +720,7 @@
 
 - **Analytical (OAV):** In everything give-thanks; for this [is] God’s will in Christ Jesus unto you.
 - **Literary (OLV):** Give thanks in all circumstances; for this is God’s will for you in Christ Jesus.
-- **Dynamic (ODV):** Give thanks in every circumstance, for this is what God wills for you as people united with Christ Jesus.
+- **Dynamic (ODV):** Give thanks in every situation. That’s God’s will for you in Christ Jesus.
 - *Exegetical Note:* Ἐν παντί (‘in every circumstance’—not necessarily ‘for’ evil itself, but amid every situation) completes the triad of vv. 16–18: joy, prayer, and gratitude together form God’s will for the church in Christ Jesus.
 
 ### 1 Thessalonians 5:19
@@ -728,7 +728,7 @@
 
 - **Analytical (OAV):** The Spirit do not quench.
 - **Literary (OLV):** Do not quench the Spirit.
-- **Dynamic (ODV):** Do not extinguish the Spirit’s fire.
+- **Dynamic (ODV):** Don’t quench the Spirit.
 - *Exegetical Note:* Σβέννυτε (‘extinguish/douse a fire’) evokes the biblical image of the Spirit as flame (cf. Matt 3:11; Acts 2:3; 2 Tim 1:6), warning the congregation against stifling genuine charismatic manifestations in gathered worship.
 
 ### 1 Thessalonians 5:20
@@ -736,7 +736,7 @@
 
 - **Analytical (OAV):** Prophecies do not despise.
 - **Literary (OLV):** Do not despise prophecies,
-- **Dynamic (ODV):** Do not dismiss prophetic words,
+- **Dynamic (ODV):** Don’t despise prophecies.
 - *Exegetical Note:* Closely linked to v. 19: perhaps disillusionment over unfulfilled or erratic prophetic utterances (cf. 2 Thess 2:2) had tempted some Thessalonians to treat all inspired congregational prophecy with contempt (ἐξουθενέω, ‘treat as nothing’).
 
 ### 1 Thessalonians 5:21
@@ -744,7 +744,7 @@
 
 - **Analytical (OAV):** All [things] test; the good hold-fast.
 - **Literary (OLV):** test everything; hold fast to what is good.
-- **Dynamic (ODV):** but examine everything carefully and cling to what is good.
+- **Dynamic (ODV):** Test everything, and hold fast to what’s good.
 - *Exegetical Note:* Balances openness to the Spirit with rigorous communal discernment: δοκιμάζετε (‘assay/test like metal,’ cf. 2:4; 1 Cor 14:29) urges weighing every prophetic claim against the apostolic gospel and retaining τὸ καλόν (‘what is genuine and noble’). SR-GNT opens asyndetically with Πάντα (ℵ*, A); the Byzantine Majority Text inserts δέ (πάντα δὲ).
 - *Byzantine Majority ($\mathfrak{M}$):* `πάντα δὲ δοκιμάζετε· τὸ καλὸν κατέχετε·`
 
@@ -753,7 +753,7 @@
 
 - **Analytical (OAV):** From every form [kind] of evil abstain.
 - **Literary (OLV):** Abstain from every kind of evil.
-- **Dynamic (ODV):** Keep away from every form of evil.
+- **Dynamic (ODV):** Stay away from every kind of evil.
 - *Exegetical Note:* Εἶδος here carries its standard Hellenistic sense of ‘kind, class, species, form’ (rather than ‘outward appearance’), pairing with v. 21: cling to every genuine good, and reject every kind of evil (whether false prophecy or moral corruption).
 
 ## Benediction of Whole-Person Sanctification (5:23–24)
@@ -763,7 +763,7 @@
 
 - **Analytical (OAV):** Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blamelessly at the coming [presence] of our Lord Jesus Christ.
 - **Literary (OLV):** Now may the God of peace himself sanctify you through and through; and may your spirit, soul, and body be kept whole and blameless at the coming of our Lord Jesus Christ.
-- **Dynamic (ODV):** Now may the God of peace himself make you completely holy through and through, and may your whole being—spirit, soul, and body—be kept intact and blameless at the return of our Lord Jesus Christ.
+- **Dynamic (ODV):** Now may the God of peace himself make you completely holy. May your whole spirit, soul, and body be kept blameless at the return of our Lord Jesus Christ.
 - *Exegetical Note:* Two rare compounds emphasize total consecration: ὁλοτελεῖς (NT hapax, ‘completely / to the very end’) and singular predicate ὁλόκληρον (‘intact / whole in every part’), governing the holistic triad πνεῦμα, ψυχή, σῶμα (‘spirit, soul, and body’). Rather than teaching a strict philosophical tripartite division of human nature, Paul piles up terms to declare that every dimension of embodied human life belongs to God’s sanctifying work until the παρουσία.
 
 ### 1 Thessalonians 5:24
@@ -771,7 +771,7 @@
 
 - **Analytical (OAV):** Faithful [is] the [one] calling you, who also will do [it].
 - **Literary (OLV):** Faithful is the one who calls you, and he will surely do it.
-- **Dynamic (ODV):** The God who calls you is completely faithful, and he will bring this to pass.
+- **Dynamic (ODV):** The one who calls you is faithful, and he will do it.
 - *Exegetical Note:* Present participle ὁ καλῶν (‘the one who continually calls you’) grounds the lofty prayer of v. 23 in God’s unwavering covenant fidelity (Πιστός): what God demands, God himself accomplishes (ὃς καὶ ποιήσει).
 
 ## Final Greetings, Reading Charge, and Grace (5:25–28)
@@ -780,8 +780,8 @@
 > **Greek:** Ἀδελφοί, προσεύχεσθε καὶ περὶ ἡμῶν.
 
 - **Analytical (OAV):** Brothers, pray also concerning us.
-- **Literary (OLV):** Brothers and sisters, pray for us as well.
-- **Dynamic (ODV):** Brothers and sisters, please pray for us too.
+- **Literary (OLV):** Brothers, pray for us as well.
+- **Dynamic (ODV):** Brothers and sisters, pray for us too.
 - *Exegetical Note:* Reciprocal apostolic humility: after praying fervently for the Thessalonians (1:2; 3:11–13; 5:23), Paul asks them to intercede for him and his coworkers. SR-GNT includes ascensive καί (‘for us also,’ supported by B, D*, P); the Byzantine Majority Text omits καί.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ἀδελφοί, προσεύχεσθε περὶ ἡμῶν.`
 
@@ -789,16 +789,16 @@
 > **Greek:** Ἀσπάσασθε τοὺς ἀδελφοὺς πάντας ἐν φιλήματι ἁγίῳ.
 
 - **Analytical (OAV):** Greet all the brothers with a holy kiss.
-- **Literary (OLV):** Greet all the brothers and sisters with a holy kiss.
-- **Dynamic (ODV):** Greet all the brothers and sisters with a warm, holy kiss.
+- **Literary (OLV):** Greet all the brothers with a holy kiss.
+- **Dynamic (ODV):** Greet all the brothers and sisters with a holy kiss.
 - *Exegetical Note:* Earliest New Testament mention of the liturgical φίλημα ἅγιον (‘holy kiss,’ cf. Rom 16:16; 1 Cor 16:20; 2 Cor 13:12; 1 Pet 5:14)—a tangible sign of family reconciliation and unity across social divisions.
 
 ### 1 Thessalonians 5:27
 > **Greek:** Ἐνορκίζω ὑμᾶς τὸν Κύριον, ἀναγνωσθῆναι τὴν ἐπιστολὴν πᾶσιν τοῖς ἀδελφοῖς.
 
 - **Analytical (OAV):** I put-under-oath you [by] the Lord [for] the letter to be read-aloud to all the brothers.
-- **Literary (OLV):** I charge you solemnly before the Lord that this letter be read aloud to all the brothers and sisters.
-- **Dynamic (ODV):** By the Lord’s authority, I solemnly charge you to have this letter read aloud to all the brothers and sisters in the church.
+- **Literary (OLV):** I charge you solemnly before the Lord that this letter be read aloud to all the brothers.
+- **Dynamic (ODV):** I solemnly charge you before the Lord to read this letter aloud to all the brothers and sisters.
 - *Exegetical Note:* First-person singular Ἐνορκίζω (NT hapax, ‘adjure / place under oath,’ cf. Byzantine Ὁρκίζω) breaks into Paul’s own urgent voice to ensure no faction or absentee misses the public reading (ἀναγνωσθῆναι) of his letter—a striking early witness to apostolic letters being read aloud in worship like Scripture. SR-GNT reads πᾶσιν τοῖς ἀδελφοῖς (ℵ*, B, D, F, G); the Byzantine Majority Text adds ἁγίοις (‘all the holy brothers’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὁρκίζω ὑμᾶς τὸν κύριον, ἀναγνωσθῆναι τὴν ἐπιστολὴν πᾶσιν τοῖς ἁγίοις ἀδελφοῖς.`
 
@@ -807,7 +807,7 @@
 
 - **Analytical (OAV):** The grace of our Lord Jesus Christ [be] with you. Amen!
 - **Literary (OLV):** The grace of our Lord Jesus Christ be with you. Amen!
-- **Dynamic (ODV):** May the grace of our Lord Jesus Christ be with you all. Amen!
+- **Dynamic (ODV):** May the grace of our Lord Jesus Christ be with you all. Amen.
 - *Exegetical Note:* Closes the epistle with Paul’s signature grace benediction, framing the entire letter in χάρις (1:1; 5:28). Both SR-GNT and the Byzantine Majority Text include final Ἀμήν (omitted by B, D*, F, G).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ χριστοῦ μεθ’ ὑμῶν. Ἀμήν.`
 
@@ -955,8 +955,8 @@
 - Comparative of πρέσβυς (‘older’; LSJ; Abbott-Smith p. 377), occurring 5× in 1 Timothy and Titus (plus πρεσβυτέριον ‘council of elders’ 1× in 1 Tim 4:14; cf. πρεσβύτης ‘aged man’ in Titus 2:2; Phlm 9). Context clearly distinguishes generational age (‘older man’ / ‘older women’, 1 Tim 5:1–2) from recognized congregational leadership (‘elders’, 1 Tim 5:17, 19; Titus 1:5).
 
 ### διάκονος (*diakonos*) — 12×
-- **Locked Renderings:** OAV: *servant (or: deacon)* | OLV: *servant (or: deacon)* | ODV: *servant [or: deacon]*
-- Ordinary Koine term for an attendant, agent, or table-servant (LSJ I–II; Abbott-Smith p. 108), occurring 12× across six epistles (cognates διακονία 5×, διακονέω 4×). Refers both to general gospel ministry—Paul himself, Tychicus, Epaphras, Timothy (Eph 3:7; 6:21; Col 1:7, 23, 25; 1 Tim 4:6)—and to the recognized local congregational office paired with overseers in Phil 1:1 and 1 Tim 3:8, 12 (‘deacon’).
+- **Locked Renderings:** OAV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)* | OLV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)* | ODV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)*
+- Ordinary Koine term for an attendant, agent, or table-servant (LSJ I–II; Abbott-Smith p. 108), occurring 12× across six epistles (cognates διακονία 5×, διακονέω 4×). Refers both to general gospel ministry—Paul himself, Tychicus, Epaphras, Timothy (Eph 3:7; 6:21; Col 1:7, 23, 25; 1 Tim 4:6)—and to the recognized local congregational office paired with overseers in Phil 1:1 and 1 Tim 3:8, 12 (‘deacon’). Under Charter §4.2, whenever διάκονος is ambiguous between general service and formal office (e.g., Phoebe in Rom 16:1), all three tiers render ‘servant’ and document ‘deacon’ as a lexical alternative in the apparatus.
 
 ### διδασκαλία (*didaskalia*) — 17×
 - **Locked Renderings:** OAV: *teaching* | OLV: *teaching (or: doctrine)* | ODV: *teaching / sound instruction*
@@ -967,8 +967,8 @@
 - Occurs exclusively in the plural (τὰ ἔθνη, 21/21 occurrences across 6 books), translating Hebrew גּוֹיִם (gôyîm, ‘nations’ outside Israel; Abbott-Smith p. 130). In Galatians and Ephesians it highlights the dramatic redemptive inclusion of non-Jews into Abraham’s blessing and Israel’s commonwealth without Torah circumcision (Gal 2:14–15; 3:8, 14; Eph 2:11; 3:6–8); in missionary notices (1 Tim 3:16; 2 Tim 4:17) ‘nations’ captures the universal horizon.
 
 ### ἀδελφός (ἀδελφοί) (*adelphos (adelphoi)*) — 63×
-- **Locked Renderings:** OAV: *brother / brothers* | OLV: *brother / brothers and sisters* | ODV: *brother / brothers and sisters*
-- Paul’s warmest fictive-kinship address for fellow believers (63× across 9 books; absent only from Titus), comprising 14 singular occurrences (specific male individuals, e.g., Timothy, Tychicus, Epaphroditus, Onesimus) and 49 plural occurrences (ἀδελφοί). Because Koine Greek uses masculine plural ἀδελφοί inclusively for mixed groups of men and women (LSJ I.2; Abbott-Smith p. 9), OAV preserves literal ‘brothers’ while OLV and ODV render inclusive ‘brothers and sisters’ whenever the congregation as a whole is addressed (note 1 Tim 5:1–2 explicitly pairs ἀδελφούς and ἀδελφάς).
+- **Locked Renderings:** OAV: *brother / brothers* | OLV: *brother / brothers* | ODV: *brother / brothers and sisters*
+- Paul’s warmest fictive-kinship address for fellow believers (63× across 9 books; absent only from Titus), comprising 14 singular occurrences (specific male individuals, e.g., Timothy, Tychicus, Epaphroditus, Onesimus) and 49 plural occurrences (ἀδελφοί). Because Koine Greek uses masculine plural ἀδελφοί inclusively for mixed groups of men and women (LSJ I.2; Abbott-Smith p. 9), Under Charter §4.2, both OAV and OLV preserve literal ‘brothers’ wherever the Greek does not specify sisters, while ODV may render idiomatic ‘brothers and sisters’ when addressing a mixed congregation (note 1 Tim 5:1–2 explicitly pairs ἀδελφούς and ἀδελφάς).
 
 ### οἰκονομία (*oikonomia*) — 5×
 - **Locked Renderings:** OAV: *stewardship [household-administration]* | OLV: *stewardship / plan (administration)* | ODV: *divine plan / entrusted stewardship*
@@ -1023,8 +1023,8 @@
 - In classical Greek, ‘announcement’ or ‘undertaking’ (LSJ I–II); in Paul (16× across Gal 10×, Eph 4×, 1 Tim 4:8, 2 Tim 1:1), God’s unilateral, irrevocable covenant pledge—specifically the promise made to Abraham and his seed (Gal 3:14–29; 4:23–28) and sealed by the promised Holy Spirit (Eph 1:13; 2:12; 3:6; Abbott-Smith p. 161).
 
 ### υἱοθεσία (*huiothesia*) — 2×
-- **Locked Renderings:** OAV: *adoption-as-sons* | OLV: *adoption as sons (or: adoption as children)* | ODV: *adoption as God’s children*
-- Distinctively Pauline legal metaphor drawn from Greco-Roman civic adoption inscriptions (υἱός + τίθημι, ‘placing as a full legal son and heir’; LSJ; Abbott-Smith p. 454). Occurs 2× in this subcorpus (Gal 4:5; Eph 1:5; elsewhere only Rom 8:15, 23; 9:4). Because first-century inheritance law vested full heirship in the status of ‘son’ regardless of gender (cf. Gal 3:28), OAV locks ‘adoption-as-sons’, OLV preserves ‘adoption as sons’ (with apparatus note on inclusive heirship), and ODV renders ‘adoption as God’s children’.
+- **Locked Renderings:** OAV: *adoption-as-sons* | OLV: *adoption as sons* | ODV: *adoption as sons*
+- Distinctively Pauline legal metaphor drawn from Greco-Roman civic adoption inscriptions (υἱός + τίθημι, ‘placing as a full legal son and heir’; LSJ; Abbott-Smith p. 454). Occurs 2× in this subcorpus (Gal 4:5; Eph 1:5; elsewhere only Rom 8:15, 23; 9:4). Because first-century inheritance law vested full heirship in the status of ‘son’ regardless of gender (cf. Gal 3:28), OAV locks ‘adoption-as-sons’, OLV preserves ‘adoption as sons’ (with apparatus note on inclusive heirship), and under Charter §4.2, ODV also retains ‘adoption as sons’ to preserve the legal heirship metaphor.
 
 ### ἐπίγνωσις (*epignōsis*) — 12×
 - **Locked Renderings:** OAV: *full-knowledge* | OLV: *knowledge (full knowledge)* | ODV: *deep knowledge / true understanding*

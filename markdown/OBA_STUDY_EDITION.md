@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** [The] vision of Obadiah. / Thus has Lord YHWH said concerning Edom: / A report we have heard from YHWH, / and an envoy among the nations has been sent: / “Arise, and let us rise-up against her for battle!”
 - **Literary (OLV):** The vision of Obadiah. / So speaks the Lord Yahweh concerning Edom: / We have heard word from Yahweh, / and an envoy has been dispatched among the nations: / “Up! Let us rise against her for war!”
-- **Dynamic (ODV):** The vision of Obadiah. / This is what the Sovereign Yahweh declares concerning Edom: / We have received a report from Yahweh, / and a herald has been dispatched among the nations: / “Rise up! Let us march against her to war!”
+- **Dynamic (ODV):** The vision of Obadiah. / The Sovereign Yahweh says of Edom: / We have heard a report from Yahweh. / An envoy has been sent among the nations: / “Rise up! Let us march against her to war!”
 - *Exegetical Note:* Opens the shortest book in the Old Testament—standing in deliberate canonical sequence directly after Amos 9:12’s promise concerning ‘the remnant of Edom’—with a crisp two-word superscription, חֲזוֹן עֹבַדְיָה (‘The vision of Obadiah,’ חָזוֹן H2377 + עֹבַדְיָה H5662, ‘Servant/Worshiper of Yah’; cf. Isa 1:1; Nah 1:1), followed immediately by the poetic oracle under the compound title אֲדֹנָי יְהוִה (H136 + H3069) alongside standalone יְהוָה (H3068). Verses 1–9 share a remarkable verbatim poetic overlap with Jeremiah’s oracle against Edom in Jeremiah 49:7–16 (specifically vv. 1–4 with Jer 49:14–16, vv. 5–6 with Jer 49:9–10, and v. 8 with Jer 49:7), reflecting either shared dependence on an earlier liturgical oracle against Edom or prophetic reuse. Here Masoretic Obadiah reads communal 1cp שָׁמַעְנוּ (‘we have heard’) and Pual שֻׁלָּח (‘has been sent’), whereas Jeremiah 49:14 reads 1cs שָׁמַעְתִּי (‘I have heard’—mirrored by Swete Septuagint Obad 1:1 ἤκουσα) and Qal passive participle שָׁלוּחַ. Swete Septuagint also misreads צִיר (‘envoy/messenger,’ H6735) from מָצוֹר (‘siege’) as περιοχήν (‘blockade/siege’). The feminine suffix on עָלֶיהָ (‘against her’) personifies Edom as a land/nation.
 - *Septuagint (Swete LXX):* `ΟΡΑΣΙΣ Ὀβδειού. Τάδε λέγει Κύριος ὁ θεὸς τῇ Ἰδουμαίᾳ Ἀκοὴν ἤκουσα παρὰ Κυρίου, καὶ περιοχὴν εἰς τὰ ἔθνη ἐξαπέστειλεν Ἀνάστητε καὶ ἐξαναστῶμεν ἐπ᾽ αὐτὴν εἰς πόλεμον.`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** “Behold, small I have made you among the nations; / despised [are] you exceedingly!
 - **Literary (OLV):** “Look, I have made you small among the nations; / you are deeply despised!
-- **Dynamic (ODV):** “Look, I am reducing you to insignificance among the nations; / you will be thoroughly despised!
+- **Dynamic (ODV):** “Look, I have made you small among the nations. / You are despised!
 - *Exegetical Note:* Echoes Jeremiah 49:15 almost word for word (where Jeremiah reads בָּזוּי בָּאָדָם, ‘despised among humankind,’ rather than Obadiah’s emphatic בָּזוּי אַתָּה מְאֹד, ‘greatly despised are you’). The Qatal verb נְתַתִּיךָ (נָתַן, H5414, literally ‘I have given/made you’) acts as a prophetic perfect announcing Yahweh’s decree as already sealed: Edom, once proud over its mountain trade routes, will be stripped to a minor, scorned remnant (קָטֹן H6996 + Qal passive participle בָּזוּי, בָּזָה H959).
 - *Septuagint (Swete LXX):* `ἰδοὺ ὀλιγοστὸν δέδωκά σε ἐν τοῖς ἔθνεσιν, ἠτιμωμένος σὺ εἶ σφόδρα·`
 
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** [The] insolence of your heart has deceived you, / [you] who dwell in [the] clefts of [the] rock [Sela], / [whose] dwelling [is] a height, / saying in his heart, ‘Who will bring me down [to the] ground?’
 - **Literary (OLV):** Your heart’s arrogance has deceived you, / you who lodge in the fissures of the cliff, / whose dwelling stands high aloft, / saying in your heart, ‘Who can bring me down to earth?’
-- **Dynamic (ODV):** Your proud heart has deceived you, / you who live perched in the rocky clefts of Sela, / making your home in the mountain heights / and boasting to yourself, ‘Who could ever drag me down to the ground?’
+- **Dynamic (ODV):** Your heart’s pride has deceived you, / you who live in rocky clefts, / making your home on high, / saying to yourself, ‘Who can bring me down to earth?’
 - *Exegetical Note:* Parallels Jeremiah 49:16a closely, exposing Edom’s fatal delusion: זְדוֹן לִבְּךָ הִשִּׁיאֶךָ (‘the insolence/arrogance of your heart has deceived you,’ זָדוֹן H2087 + Hiphil of נָשָׁא H5377, ironically echoed in v. 7 when Edom’s own allies deceive her!). The poetic participle שֹׁכְנִי preserves the archaic hireq compaginis linking suffix (‘you who dwell,’ שָׁכַן H7931), while בְחַגְוֵי־סֶּלַע (‘in the clefts of the rock/cliff,’ חֲגָו H2288 + סֶלַע H5553) evokes both Edom’s dizzying red sandstone gorges (the region later famed for Petra) and its renowned mountain stronghold Sela (2 Kgs 14:7; Isa 16:1). Notice the classic Hebrew prophetic shift from second person (לִבְּךָ, ‘your heart’) to third person (שִׁבְתּוֹ, ‘his dwelling’; בְּלִבּוֹ, ‘in his heart’) framing Edom’s arrogant challenge.
 - *Septuagint (Swete LXX):* `ὑπερηφανία τῆς καρδίας σου ἐπῆρέν σε κατασκηνοῦντα ἐν ταῖς ὀπαῖς τῶν πετρῶν· ὑψῶν κατοικίαν αὐτοῦ, λέγων ἐν καρδίᾳ αὐτοῦ Τίς με κατάξει ἐπὶ τὴν γῆν;`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** Though you soar-high like the eagle, / and though between stars your nest is set, / from there I will bring you down”—declaration-of YHWH.
 - **Literary (OLV):** Though you climb high like the eagle, / and though your nest rests between the stars, / from there I will pull you down,” declares Yahweh.
-- **Dynamic (ODV):** Even if you soar as high as an eagle / and build your nest right among the stars, / from there I will bring you crashing down,” declares Yahweh.
+- **Dynamic (ODV):** Though you soar like the eagle / and set your nest among the stars, / I will bring you down from there,” declares Yahweh.
 - *Exegetical Note:* Parallels Jeremiah 49:16b and verbally echoes Amos 9:2 (מִשָּׁם אוֹרִידֵם, ‘from there I will bring them down,’ Hiphil of יָרַד H3381), sealing the verdict with נְאֻם־יְהוָה (‘declares Yahweh,’ H5002 + H3068). Neither the soaring range of הַנֶּשֶׁר (‘the eagle / griffon vulture,’ H5404) nor a nest (קֵן, H7064) placed (Qal passive participle שִׂים, שׂוּם H7760; Swete Septuagint shifts to active subjunctive θῇς, ‘you set’) among the stars (בֵּין כּוֹכָבִים) lies beyond Yahweh’s sovereignty.
 - *Septuagint (Swete LXX):* `ἐὰν μετεωρισθῇς ὡς ἀετός, καὶ ἐὰν ἀνὰ μέσον τῶν ἄστρων θῇς νοσσιάν σου, ἐκεῖθεν κατάξω σε, λέγει Κύριος.`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** If thieves came to you, / if plunderers of night— / how you have been ruined!— / would they not steal [only] their sufficiency? / If grape-gatherers came to you, would they not leave gleanings?
 - **Literary (OLV):** If thieves came to you, / if plunderers by night— / how utterly ruined you are!— / would they not steal only what was enough for them? / If grape-gatherers came to you, would they not leave some gleanings?
-- **Dynamic (ODV):** If burglars broke in on you, / or raiders struck in the night— / oh, how completely ruined you are!— / would they not take only as much as they could carry? / If grape-harvesters came through your vineyards, would they not leave a few gleanings behind?
+- **Dynamic (ODV):** If thieves came to you, / or raiders by night, / oh, how ruined you are! / Would they not steal only what they needed? / If grape-pickers came, would they not leave gleanings?
 - *Exegetical Note:* Parallels Jeremiah 49:9 (in inverted order), heightening the catastrophe by contrasting ordinary robbery and harvest with Edom’s total stripping. Even night raiders (שׁוֹדְדֵי לַיְלָה, H7703 + H3915) steal only דַּיָּם (‘what suffices them,’ H1767), and grape-gatherers (בֹּצְרִים, H1219) leave behind עֹלֵלוֹת (‘gleanings,’ H5955; cf. Deut 24:21). Interrupting the conditional sentence mid-breath, Obadiah erupts with a poignant lament exclamation: אֵיךְ נִדְמֵיתָה (‘How you have been destroyed / cut off!’ Niphal of דָּמָה II, H1820; Swete Septuagint ποῦ ἂν ἀπερρίφης, ‘where would you have been cast away?’)—a touch unique to Obadiah.
 - *Septuagint (Swete LXX):* `εἰ κλέπται εἰσῆλθον πρὸς σὲ ἢ λῃσταὶ νυκτός, ποῦ ἂν ἀπερρίφης; οὐκ ἂν ἔκλεψαν τὰ ἱκανὰ ἑαυτοῖς; καὶ εἰ τρυγηταὶ εἰσῆλθον πρὸς σέ, οὐκ ἂν ὑπελίποντο ἐπιφυλλίδας;`
 
@@ -64,7 +64,7 @@
 
 - **Analytical (OAV):** How Esau has been ransacked! / His hidden-treasures have been searched-out!
 - **Literary (OLV):** How Esau has been searched through, / his secret treasures uncovered!
-- **Dynamic (ODV):** How thoroughly Esau has been stripped bare, / and every one of his hidden treasures looted!
+- **Dynamic (ODV):** How Esau has been stripped bare, / his hidden treasures searched out!
 - *Exegetical Note:* Parallels Jeremiah 49:10a, amplifying the shock of v. 5 with a terse, five-word lament couplet. The plural Niphal verb נֶחְפְּשׂוּ (חָפַשׂ, H2664, ‘searched through / ransacked’) treats the ancestral name עֵשָׂו (‘Esau,’ H6215; first of seven occurrences in Obadiah, emphasizing Edom’s kinship with Jacob) as a collective people. The parallel line uses the rare Aramaizing verb נִבְעוּ (Niphal of בָּעָה, H1158, ‘sought out / uncovered’; cf. Isa 21:12) and the biblical hapax noun מַצְפֻּנָיו (‘his hidden treasures / secret caches,’ H4710, from צָפַן ‘hide’).
 - *Septuagint (Swete LXX):* `πῶς ἐξηρευνήθη Ἠσαὺ καὶ κατελήμφθη αὐτοῦ τὰ κεκρυμμένα.`
 
@@ -73,7 +73,7 @@
 
 - **Analytical (OAV):** To the border they have driven you—all [the] men of your covenant; / they have deceived you, they have prevailed against you—[the] men of your peace; / [those who eat] your bread lay a trap beneath you; / there-is no understanding in him!
 - **Literary (OLV):** All your covenant allies have driven you to the border; / those at peace with you have deceived you and overpowered you; / those who share your bread set a snare beneath your feet— / there is no discernment left in you!
-- **Dynamic (ODV):** All your treaty allies have pushed you right to the border; / your trusted friends have betrayed and overpowered you; / the very people who ate your bread have set a trap under your feet— / and Edom does not even have the sense to see it!
+- **Dynamic (ODV):** All your allies drove you to the border. / Your friends deceived and overpowered you. / Those who ate your bread laid a trap beneath you. / There is no discernment left in him!
 - *Exegetical Note:* Captures the biting historical irony of Edom’s fall (as Arabian/Nabatean tribes and former Neo-Babylonian confederates gradually pushed Edomites out of Mount Seir into southern Judah during the sixth and fifth centuries BCE). The opening clause עַד־הַגְּבוּל שִׁלְּחוּךָ (‘to the border they have sent/driven you,’ Piel of שָׁלַח H7971) mocks diplomatic protocol: escorting a valued guest to the frontier becomes forced expulsion by אַנְשֵׁי בְרִיתֶךָ (‘the men of your treaty/covenant,’ H1285). Repeating v. 3’s verb הִשִּׁיאוּךָ (‘they have deceived you,’ נָשָׁא H5377), Edom’s אַנְשֵׁי שְׁלֹמֶךָ (‘men of your peace / trusted allies,’ H7965; cf. Jer 38:22) overpower him, while the compressed poetic phrase לַחְמְךָ יָשִׂימוּ מָזוֹר תַּחְתֶּיךָ omits the participle ‘those who eat’ (compare Ps 41:10 [EV 41:9], אֹכֵל לַחְמִי; Swete Septuagint omits לַחְמְךָ altogether) and depicts table-companions laying a מָזוֹר (‘snare/net/ambush,’ H4204; LXX ἔνεδρα, distinct from homograph H4205 ‘wound’). The closing taunt אֵין תְּבוּנָה בּוֹ (‘there is no understanding in him,’ H8394) punctures Edom’s international reputation for wisdom, setting up v. 8.
 - *Septuagint (Swete LXX):* `ἕως τῶν ὁρίων ἐξαπέστειλάν σε· πάντες οἱ ἄνδρες τῆς διαθήκης σου ἀντέστησάν σοι, ἠδυνάσθησαν πρὸς σὲ ἄνδρες εἰρηνικοί σου, ἔθηκαν ἔνεδρα ὑποκάτω σου, οὐκ ἔστιν σύνεσις αὐτοῖς.`
 
@@ -82,7 +82,7 @@
 
 - **Analytical (OAV):** Will I not in that day—declaration-of YHWH— / destroy wise-men from Edom, / and understanding from [the] mountain of Esau?
 - **Literary (OLV):** Will I not on that day—declares Yahweh— / destroy the wise men out of Edom / and discernment from Mount Esau?
-- **Dynamic (ODV):** On that day—declares Yahweh— / will I not wipe out the wise sages from Edom / and strip all discernment from Mount Esau?
+- **Dynamic (ODV):** On that day, declares Yahweh, / will I not destroy Edom’s wise men / and discernment from Mount Esau?
 - *Exegetical Note:* Directly answers the closing taunt of v. 7 (‘there is no understanding in him’) and parallels Jeremiah 49:7. Across the ancient Near East, Edom and its district of Teman were renowned as centers of wisdom tradition (cf. Job 2:11 Eliphaz the Temanite; Bar 3:22–23). Under the solemn formula נְאֻם־יְהוָה (‘declares Yahweh,’ H5002 + H3068), Yahweh asks an emphatic rhetorical question (הֲלוֹא, ‘Will I not...?’, followed by apodosis waw in וְהַאֲבַדְתִּי, Hiphil of אָבַד H6), decreeing the collapse of Edom’s famed sages (חֲכָמִים, H2450) and political insight (תְּבוּנָה, H8394) across הַר עֵשָׂו (‘Mount Esau,’ the Edomite highlands east of the Arabah).
 - *Septuagint (Swete LXX):* `ἐν ἐκείνῃ τῇ ἡμέρᾳ, λέγει Κύριος, ἀπολῶ σοφοὺς ἐκ τῆς Ἰδουμαίας καὶ σύνεσιν ἐξ ὄρους Ἠσαύ·`
 
@@ -91,7 +91,7 @@
 
 - **Analytical (OAV):** And your mighty-warriors will be shattered, [O] Teman, / in-order-that every man may be cut-off from [the] mountain of Esau by slaughter.
 - **Literary (OLV):** Your mighty warriors will be shattered, O Teman, / so that everyone on Mount Esau will be cut off by slaughter.
-- **Dynamic (ODV):** Your brave warriors will panic and crumble, O Teman, / until everyone on Mount Esau is cut down in the slaughter.
+- **Dynamic (ODV):** Your warriors will crumble, Teman, / until everyone on Mount Esau is cut down in slaughter.
 - *Exegetical Note:* Pairs the collapse of Edom’s sages (v. 8) with the terror of its soldiers: גִבּוֹרֶיךָ (‘your mighty warriors,’ H1368) of תֵּימָן (Teman, H8487, a chief district and city of Edom, cf. Amos 1:12; Jer 49:7; Hab 3:3) are shattered with dismay (וְחַתּוּ, חָתַת H2865), leaving Mount Esau cut off (Niphal יִכָּרֶת, כָּרַת H3772) מִקָּטֶל (‘by/from slaughter,’ biblical hapax noun קֶטֶל H6993). Notably, Swete Septuagint transfers מִקָּטֶל to the beginning of v. 10 (διὰ τὴν σφαγὴν καὶ τὴν ἀσέβειαν ἀδελφοῦ σου Ἰακώβ, ‘because of the slaughter and impiety against your brother Jacob’), linking the bloodshed directly to Edom’s crime against Judah; the Masoretic verse division, however, balances the rhythmic cadence of vv. 9 and 10 cleanly.
 - *Septuagint (Swete LXX):* `καὶ πτοηθήσονται οἱ μαχηταί σου οἱ ἐκ Θαιμάν, ὅπως ἐξαρθῇ ἄνθρωπος ἐξ ὄρους Ἠσαύ·`
 
@@ -102,7 +102,7 @@
 
 - **Analytical (OAV):** Because-of [the] violence [done to] your brother Jacob, / shame will cover you, and you will be cut-off forever.
 - **Literary (OLV):** Because of the violence done to your brother Jacob, / shame will cloak you, and you will be cut off forever.
-- **Dynamic (ODV):** Because of the violence you committed against your brother Jacob, / shame will engulf you, and you will be wiped out forever.
+- **Dynamic (ODV):** Because of the violence done to your brother Jacob, / shame will cover you, and you will be cut off forever.
 - *Exegetical Note:* Pivots from the announcement of Edom’s downfall (vv. 1–9) to the moral indictment explaining why judgment is irrevocable (vv. 10–14). The construct phrase מֵחֲמַס אָחִיךָ יַעֲקֹב uses an objective genitive—‘because of the violence done to your brother Jacob’ (חָמָס H2555 + אָח H251 + יַעֲקֹב H3290)—forming an exact syntactic and thematic parallel to Joel 4:19 [EV 3:19] (מֵחֲמַס בְּנֵי־יְהוּדָה, ‘because of the violence done to the people of Judah’) and echoing Amos 1:11’s condemnation of Edom for pursuing his brother with the sword. Violating ancestral brotherhood (Gen 25:24–26; Deut 23:8 [EV 23:7]) brings covering shame (בוּשָׁה, H955) and permanent cutting off (וְנִכְרַתָּ לְעוֹלָם, echoing v. 9).
 - *Septuagint (Swete LXX):* `διὰ τὴν σφαγὴν καὶ τὴν ἀσέβειαν ἀδελφοῦ σου Ἰακὼβ καλύψει σε αἰσχύνη, καὶ ἐξαρθήσῃ εἰς τὸν αἰῶνα.`
 
@@ -112,7 +112,7 @@
 - *Ketiv/Qere:* Ketiv `שערו` / Qere `שְׁעָרָיו`
 - **Analytical (OAV):** In [the] day of your standing aloof [opposite], / in [the] day of strangers carrying-off captive his wealth [forces], / and foreigners entered his gates, / and upon Jerusalem they cast a lot— / you also [were] like one of them!
 - **Literary (OLV):** On the day you stood aloof, / on the day strangers carried off his wealth, / and foreigners entered his gates / and cast lots over Jerusalem, / you too were like one of them!
-- **Dynamic (ODV):** On the day you stood coldly watching from the sidelines, / when foreign invaders hauled away Jacob’s wealth / and marched right through his gates, / casting lots to divide up Jerusalem— / you acted just like one of them!
+- **Dynamic (ODV):** On the day you stood aloof, / when strangers hauled off his wealth, / foreigners entered his gates, / and cast lots over Jerusalem, / you too acted like one of them!
 - *Exegetical Note:* Recalls the devastating Babylonian conquest of Jerusalem in 586 BCE (compare Ps 137:7; Lam 4:21–22; Ezek 25:12–14; 35:5–15). Edom’s betrayal begins with cold apathy—עֲמָדְךָ מִנֶּגֶד (‘your standing opposite / aloof,’ H5975 + H5048)—while זָרִים (‘strangers,’ H2114) carried off Judah’s חֵילוֹ (‘wealth/strength/forces,’ H2428) and נָכְרִים (‘foreigners,’ H5237) cast lots (יַדּוּ גוֹרָל, rare verb יָדַד H3032 shared with Joel 4:3 [EV 3:3] and Nah 3:10 + גּוֹרָל H1486) over Jerusalem’s spoils and captives, exposing Edom as morally indistinguishable from the invaders (גַּם־אַתָּה כְּאַחַד מֵהֶם). This verse contains Obadiah’s sole Masoretic Ketiv/Qere pair: the Ketiv reads singular שערו (‘his gate’), while the Qere reads plural שְׁעָרָיו (‘his gates,’ H8179, followed here and confirmed by Swete Septuagint εἰς πύλας αὐτοῦ).
 - *Septuagint (Swete LXX):* `Ἀφ᾽ ἧς ἡμέρας ἀντέστης ἐξ ἐναντίας ἐν ἡμέραις αἰχμαλωτευόντων ἀλλογενῶν δύναμιν αὐτοῦ, καὶ ἀλλότριοι εἰσῆλθον εἰς πύλας αὐτοῦ καὶ ἐπὶ Ἰερουσαλὴμ ἔβαλον κλήρους, καὶ σὺ ἦς ὡς εἷς ἐξ αὐτῶν.`
 
@@ -121,7 +121,7 @@
 
 - **Analytical (OAV):** And do not look [gloat] on [the] day of your brother, on [the] day of his misfortune; / and do not rejoice over [the] sons of Judah on [the] day of their ruin; / and do not make-great your mouth [boast] on [the] day of distress.
 - **Literary (OLV):** You should not have gloated over your brother’s day, the day of his misfortune; / you should not have rejoiced over the people of Judah on the day of their ruin; / you should not have boasted arrogantly on the day of distress.
-- **Dynamic (ODV):** You had no right to gloat over your brother on his day of disaster! / You had no right to celebrate over the people of Judah on the day of their ruin, / or to jeer and boast on their day of anguish!
+- **Dynamic (ODV):** You should not have gloated on your brother’s day of misfortune. / You should not have celebrated over Judah’s ruin, / or boasted on the day of distress.
 - *Exegetical Note:* Launches a gripping, rhythmic sequence of eight negated jussives with אַל (vv. 12–14: three in v. 12, three in v. 13, two in v. 14) that escalates step by step from malicious watching to active looting and murder. Grammatically, Hebrew אַל plus the jussive normally voices a direct prohibition (‘Do not look...’; mirrored in Swete Septuagint aorist subjunctives μὴ ἐπίδῃς ... μὴ ἐπιχαρῇς), yet anchored immediately to the past-tense memory of 586 BCE in v. 11 it operates with dramatic vividness as retrospective moral reproach (‘You should not have gloated...’), replaying the crime before the courtroom of heaven. Note the sharp Hebrew idioms: רָאָה בְּ (‘look upon with malicious delight / gloat’), בְּיוֹם נָכְרוֹ (‘on the day of his misfortune/estrangement,’ נֶכֶר H5235, echoing נָכְרִים ‘foreigners’ in v. 11 and rendered ἐν ἡμέρᾳ ἀλλοτρίων by LXX), and הִגְדִּיל פֶּה (‘make the mouth big’ = boast/mock arrogantly, H1431 + H6310; cf. Ezek 35:13).
 - *Septuagint (Swete LXX):* `καὶ μὴ ἐπίδῃς ἡμέραν ἀδελφοῦ σου ἐν ἡμέρᾳ ἀλλοτρίων, καὶ μὴ ἐπιχαρῇς ἐπὶ τοὺς υἱοὺς Ἰούδα ἐν ἡμέρᾳ ἀπωλίας αὐτῶν, καὶ μὴ μεγαλορημονῇς ἐν ἡμέρᾳ θλίψεως·`
 
@@ -130,7 +130,7 @@
 
 - **Analytical (OAV):** Do not enter [the] gate of my people on [the] day of their calamity; / do not look [gloat], you also, upon his misery on [the] day of his calamity; / and do not stretch-out [your hand] against his wealth on [the] day of his calamity.
 - **Literary (OLV):** You should not have marched through the gate of my people on the day of their calamity; / you should not have gloated—even you!—over his suffering on the day of his calamity; / you should not have looted his wealth on the day of his calamity.
-- **Dynamic (ODV):** You had no right to march through my people’s gates on their day of calamity! / You—of all people!—had no right to gloat over their suffering on their day of calamity, / or to reach out and plunder their wealth on their day of calamity!
+- **Dynamic (ODV):** You should not have entered my people’s gates in their calamity. / You should not have gloated over their suffering in their calamity, / or looted their wealth in their calamity.
 - *Exegetical Note:* Escalates from gloating at a distance (v. 12) to stepping across the threshold of devastated Jerusalem (בְשַׁעַר־עַמִּי, ‘the gate of my people’—note Yahweh’s own tender first-person claim ‘my people’!) and plundering its goods. Every line ends with the haunting drumbeat בְּיוֹם אֵידָם / בְּיוֹם אֵידוֹ (‘on the day of their/his calamity,’ אֵיד H343, creating an unforgettable sonic assonance with אֱדוֹם, ‘Edom’!). The third verb תִּשְׁלַחְנָה (שָׁלַח, H7971, with elliptical יָד ‘hand’ implied, ‘reach out against his wealth’) displays a rare morphological form identical to a 2fp jussive, widely analyzed by Hebrew grammarians as carrying the archaic singular energetic/paragogic -nâ ending (here functioning as 2ms; compare the analogous 3fs forms in Judg 5:26, Exod 1:10, and Isa 28:3; Swete Septuagint reads 2ms συνεπιθῇ, ‘join in attacking’).
 - *Septuagint (Swete LXX):* `μηδὲ εἰσέλθῃς εἰς πύλας λαῶν ἐν ἡμέρᾳ πόνων αὐτῶν, μηδὲ ἐπίδῃς καὶ σὺ τὴν συναγωγὴν αὐτῶν ἐν ἡμέρᾳ ὀλέθρου αὐτῶν, μηδὲ συνεπιθῇ ἐπὶ τὴν δύναμιν αὐτῶν ἐν ἡμέρᾳ ἀπωλίας αὐτῶν·`
 
@@ -139,7 +139,7 @@
 
 - **Analytical (OAV):** And do not stand at the crossroads [parting-of-the-ways] to cut-off his fugitives; / and do not hand-over his survivors on [the] day of distress.
 - **Literary (OLV):** You should not have stood at the crossroads to cut down his fugitives, / nor handed over his survivors on the day of distress.
-- **Dynamic (ODV):** You had no right to wait in ambush at the crossroads to slaughter his fleeing refugees, / or to capture and hand over his survivors on that day of anguish!
+- **Dynamic (ODV):** You should not have stood at the crossroads to cut down his fugitives, / or handed over his survivors on the day of distress.
 - *Exegetical Note:* Reaches the darkest atrocity of the eightfold indictment: Edomite patrols posted עַל־הַפֶּרֶק (‘at the crossroads / mountain pass / fork in the road,’ פֶּרֶק H6563b, occurring only here in this topographic sense; Swete Septuagint ἐπὶ τὰς διεκβολάς, ‘at the passes/outlets’) to massacre Judean פְּלִיטָיו (‘fugitives,’ H6412) and turn over (Hiphil of סָגַר H5462—the exact slave-handover verb condemned in Amos 1:6, 9!) his שְׂרִידָיו (‘survivors,’ H8300) to the Babylonians. Obadiah sets up devastating poetic justice with that very noun: because Edom handed over Judah’s שָׂרִיד (‘survivors’), v. 18 decrees there will be no שָׂרִיד (‘survivor’) left for the house of Esau.
 - *Septuagint (Swete LXX):* `μηδὲ ἐπιστῇς ἐπὶ τὰς διεκβολὰς αὐτοῦ ἐξολεθρεῦσαι τοὺς ἀνασωζομένους αὐτοῦ, μηδὲ συγκλείσῃς τοὺς φεύγοντας αὐτοῦ ἐν ἡμέρᾳ θλίψεως.`
 
@@ -150,7 +150,7 @@
 
 - **Analytical (OAV):** For near [is the] day of YHWH upon all the nations! / Just as you have done, it will be done to you; / your recompense [dealing] will return upon your own head.
 - **Literary (OLV):** For the Day of Yahweh draws near against all the nations! / Just as you acted, so will it be done to you; / your own dealing will return upon your head.
-- **Dynamic (ODV):** For the Day of Yahweh is close at hand for all the nations! / Just as you treated others, so you will be treated; / what you have done will come crashing back onto your own head.
+- **Dynamic (ODV):** The Day of Yahweh is near for all nations! / As you have done, so it will be done to you. / Your deeds will return on your own head.
 - *Exegetical Note:* Marks the theological hinge of the entire book, expanding judgment from Edom to every arrogant empire on earth through the prophetic centerpiece יוֹם־יְהוָה (‘the Day of Yahweh,’ H3117 + H3068; Swete Septuagint ἡμέρα Κυρίου)—echoing Joel 4:14 [EV 3:14] (כִּי קָרוֹב יוֹם יְהוָה, ‘for the Day of Yahweh is near’) and Zephaniah 1:7, 14. The second and third lines articulate the classic biblical principle of exact moral retribution (lex talionis): כַּאֲשֶׁר עָשִׂיתָ יֵעָשֶׂה לָּךְ (‘as you have done, it will be done to you,’ Qal + Niphal of עָשָׂה H6213) and גְּמֻלְךָ יָשׁוּב בְּרֹאשֶׁךָ (‘your recompense/dealing will return upon your head,’ גְּמוּל H1576 + שׁוּב H7725 + רֹאשׁ H7218—matching Joel 4:4, 7 [EV 3:4, 7] verbatim!).
 - *Septuagint (Swete LXX):* `διότι ἐγγὺς ἡμέρα Κυρίου ἐπὶ πάντα τὰ ἔθνη· ὃν τρόπον ἐποίησας, οὕτως ἔσται σοι· τὸ ἀνταπόδομά σου ἀνταποδοθήσεται εἰς κεφαλήν σου·`
 
@@ -159,7 +159,7 @@
 
 - **Analytical (OAV):** For just as you have drunk upon [the] mountain of my holiness, / all the nations will drink continually; / and they will drink and gulp-down, / and they will be as though they had never been.
 - **Literary (OLV):** For just as you drank on my holy mountain, / so all the nations will drink endlessly; / they will drink and gulp it down, / and be as if they never were.
-- **Dynamic (ODV):** For just as you drank on my holy mountain, / so all the nations will drink the cup of judgment without ceasing; / they will drink and swallow it down to the dregs, / and vanish as though they had never existed.
+- **Dynamic (ODV):** Just as you drank on my holy mountain, / all nations will drink without end. / They will drink and gulp it down, / and be as though they never were.
 - *Exegetical Note:* Employs the potent prophetic metaphor of drinking the cup of Yahweh’s wrath (cf. Jer 25:15–29; 49:12; Isa 51:17–23; Hab 2:16). Notice the sudden shift from 2ms (v. 15) to 2mp שְׁתִיתֶם (‘you [plural] have drunk on my holy mountain,’ הַר קָדְשִׁי H2022 + H6944), which commentators interpret in two rich ways: (1) addressed to Judeans who drank the bitter cup of divine discipline on Mount Zion in 586 BCE, now assured that the cup passes permanently (תָּמִיד, H8548, ‘continually’) to all hostile nations (matching Jer 49:12); or (2) addressed to Edomites and Babylonian invaders who held sacrilegious victory banquets atop desecrated Zion (reflected in Swete Septuagint’s 2ms ἔπιες, ‘you drank’), now forced to drink judgment instead of wine. The rare verb וְלָעוּ (Qal of לוּעַ, H3886, ‘swallow greedily / gulp down’; LXX reads καταβήσονται, ‘they will go down’) leads to total erasure: וְהָיוּ כְּלוֹא הָיוּ (‘they will be as though they had never been’).
 - *Septuagint (Swete LXX):* `διότι ὃν τρόπον ἔπιες ἐπὶ τὸ ὄρος τὸ ἅγιόν μου, πίονται καὶ καταβήσονται, καὶ ἔσονται καθὼς οὐχ ὑπάρχοντες.`
 
@@ -168,7 +168,7 @@
 
 - **Analytical (OAV):** But on Mount Zion there will be escape [an escaped-remnant], / and it will be holiness; / and [the] house of Jacob will possess their possessions.
 - **Literary (OLV):** But on Mount Zion there will be deliverance, / and it will be holy; / and the house of Jacob will possess its inheritance.
-- **Dynamic (ODV):** Yet on Mount Zion there will be a rescued remnant, / and the mountain will be holy once again; / and the house of Jacob will reclaim its rightful inheritance.
+- **Dynamic (ODV):** Yet on Mount Zion there will be deliverance, / and it will be holy. / Jacob’s house will reclaim its inheritance.
 - *Exegetical Note:* Reverses the desolation of Zion in unmistakable canonical dialogue with Joel: the opening clause וּבְהַר צִיּוֹן תִּהְיֶה פְלֵיטָה (‘but on Mount Zion there will be escape / an escaped remnant,’ פְּלֵיטָה H6413; Swete Septuagint σωτηρία, ‘salvation/deliverance’) virtually reproduces Joel 3:5 [EV 2:32], while וְהָיָה קֹדֶשׁ (‘and it will be holiness/holy,’ H6944) echoes Joel 4:17 [EV 3:17]. The closing promise—וְיָרְשׁוּ בֵּית יַעֲקֹב אֵת מוֹרָשֵׁיהֶם (‘and the house of Jacob will possess their possessions,’ יָרַשׁ H3423 + מוֹרָשׁ H4180)—announces the repossession of ancestral territory (cf. Amos 9:12); Swete Septuagint reads a slightly different vocalization, מוֹרִישֵׁיהֶם (Hiphil participle), translating τοὺς κατακληρονομήσαντας αὐτούς (‘those who dispossessed them’).
 - *Septuagint (Swete LXX):* `Ἐν δὲ τῷ ὄρει Σειὼν ἔσται σωτηρία, καὶ ἔσται ἅγιον καὶ κατακληρονομήσουσιν ὁ οἶκος Ἰακὼβ τοὺς κατακληρονομήσαντας αὐτούς.`
 
@@ -177,7 +177,7 @@
 
 - **Analytical (OAV):** And [the] house of Jacob will be fire, / and [the] house of Joseph flame, / and [the] house of Esau for stubble; / and they will blaze among them and devour them, / and there will not be a survivor for [the] house of Esau—for YHWH has spoken.
 - **Literary (OLV):** The house of Jacob will be a fire, / and the house of Joseph a flame, / and the house of Esau will become stubble; / they will blaze among them and consume them, / and no survivor will remain for the house of Esau—for Yahweh has spoken.
-- **Dynamic (ODV):** The house of Jacob will be a blazing fire, / and the house of Joseph a scorching flame, / while the house of Esau will be dry stubble; / they will ignite and consume them completely, / leaving not a single survivor for the house of Esau—for Yahweh himself has spoken!
+- **Dynamic (ODV):** Jacob’s house will be a fire, / Joseph’s house a flame, / and Esau’s house dry stubble. / They will burn and consume them. / No survivor will remain for Esau’s house, for Yahweh has spoken.
 - *Exegetical Note:* Envisions a fully reunited Israel—combining southern בֵית־יַעֲקֹב (‘house of Jacob’) with northern בֵּית יוֹסֵף (‘house of Joseph,’ cf. Amos 5:6, 15; Zech 10:6)—acting as fire (אֵשׁ) and flame (לֶהָבָה, H3852) against the dry stubble (קַשׁ, H7179) of בֵּית עֵשָׂו (‘the house of Esau’). The judgment brings exact talionic closure to v. 14: because Edom betrayed Judah’s survivors (שְׂרִידָיו), there will be no שָׂרִיד (‘survivor,’ H8300) for Esau (Swete Septuagint renders שָׂרִיד idiomatically as πυροφόρος, ‘fire-bearer,’ an ancient Greek expression for the sole survivor spared in a disaster). The solemn messenger seal כִּי יְהוָה דִּבֵּר (‘for Yahweh has spoken,’ H3068 + Piel of דָּבַר H1696; cf. Isa 1:2; Joel 4:8 [EV 3:8]) guarantees the decree.
 - *Septuagint (Swete LXX):* `καὶ ἔσται ὁ οἶκος Ἰακὼβ πῦρ, ὁ δὲ οἶκος Ἰωσὴφ φλόξ, ὁ δὲ οἶκος Ἠσαὺ εἰς καλάμην, καὶ ἐκκαυθήσονται εἰς αὐτοὺς καὶ καταφάγονται αὐτούς, καὶ οὐκ ἔσται πυροφόρος τῷ οἴκῳ Ἠσαύ, διότι Κύριος ἐλάλησεν.`
 
@@ -188,7 +188,7 @@
 
 - **Analytical (OAV):** And [those of] the Negev will possess Mount Esau, / and [those of] the Shephelah [lowlands] the Philistines; / and they will possess [the] territory of Ephraim and [the] territory of Samaria, / and Benjamin [will possess] Gilead.
 - **Literary (OLV):** Those of the Negev will possess Mount Esau, / and those of the Shephelah, the Philistine territory; / they will possess the open land of Ephraim and Samaria, / and Benjamin will hold Gilead.
-- **Dynamic (ODV):** The people of the Negev will take possession of the hills of Esau, / and the people of the western foothills will take over the territory of the Philistines; / they will reclaim the fields of Ephraim and Samaria, / and the tribe of Benjamin will take possession of Gilead.
+- **Dynamic (ODV):** Those of the Negev will possess Mount Esau. / Those of the western foothills will take Philistine land. / They will possess Ephraim’s fields and Samaria, / and Benjamin will hold Gilead.
 - *Exegetical Note:* Maps out a sweeping four-directional territorial restoration radiating outward from post-586 Judah’s surviving core (reclaiming the ideal boundaries of the Davidic kingdom promised in Amos 9:11–12): southeast, inhabitants of הַנֶּגֶב (‘the Negev,’ southern arid zone, H5045) expand into הַר עֵשָׂו (‘Mount Esau’); west, inhabitants of הַשְּׁפֵלָה (‘the Shephelah / western foothills,’ H8219) move onto the Philistine coastal plain; north, they repossess שְׂדֵה אֶפְרַיִם (‘the open country/territory of Ephraim’) and שְׂדֵה שֹׁמְרוֹן (‘the territory of Samaria’); and east across the Jordan, Benjamin inherits הַגִּלְעָד (‘Gilead,’ H1568). Note that Swete Septuagint reads τὸ ὄρος Ἐφράιμ (‘the hill country of Ephraim’) for MT שְׂדֵה אֶפְרַיִם.
 - *Septuagint (Swete LXX):* `καὶ κατακληρονομήσουσιν οἱ ἐν Νάγεβ τὸ ὄρος τὸ Ἠσαύ, καὶ οἱ ἐν τῇ Σεφηλὰ τοὺς ἀλλοφύλους· καὶ κατακληρονομήσουσιν τὸ ὄρος Ἐφράιμ καὶ τὸ πεδίον Σαμαρείας καὶ Βενιαμεὶν καὶ τὴν Γαλααδεῖτιν.`
 
@@ -197,7 +197,7 @@
 
 - **Analytical (OAV):** And [the] exiles of this host [rampart] of [the] sons of Israel / [will possess] what [belongs to the] Canaanites as-far-as Zarephath; / and [the] exiles of Jerusalem who [are] in Sepharad / will possess the cities of the Negev.
 - **Literary (OLV):** The exiles of this host of the people of Israel / will possess the Canaanite lands as far as Zarephath; / and the exiles of Jerusalem who are in Sepharad / will possess the cities of the Negev.
-- **Dynamic (ODV):** This exiled company of the people of Israel / will possess the Canaanite coast all the way north to Zarephath, / while the exiles of Jerusalem living far away in Sepharad / will return to possess the towns of the Negev.
+- **Dynamic (ODV):** This exiled company of Israelites / will possess Canaanite lands as far as Zarephath. / Jerusalem’s exiles in Sepharad / will possess the Negev’s towns.
 - *Exegetical Note:* One of the most intriguing geographical and syntactic cruxes in the Twelve, gathering home both northern and southern diasporas. First, וְגָלֻת הַחֵל־הַזֶּה לִבְנֵי יִשְׂרָאֵל contains the difficult phrase הַחֵל־הַזֶּה (vocalized as חֵיל ‘rampart/fortress,’ H2426, or taken as a spelling of חַיִל ‘host/army/company,’ H2428—so ‘the exiles of this host of Israel’; Swete Septuagint reads from הֵחֵל as ἡ ἀρχὴ αὕτη, ‘this beginning,’ while some scholars compare Assyrian deportation site Halah in 2 Kgs 17:6). Their elliptical verb ‘will possess’ extends northward over אֲשֶׁר־כְּנַעֲנִים עַד־צָרְפַת (‘what belongs to the Canaanites [Phoenicians] as far as Zarephath,’ modern Sarafand on the Lebanese coast between Tyre and Sidon, 1 Kgs 17:9; LXX γῆ τῶν Χαναναίων ἕως Σαρέπτων). Second, the Jerusalem exiles in סְפָרָד (Sepharad, biblical hapax H5614; Swete LXX curiously reads ἕως Ἐφράθα, ‘to Ephrathah’) almost certainly refer to Sardis (Old Persian Sparda, Lydian Sfard, Aramaic Sprd in a fifth-century bilingual inscription from Sardis), the western Anatolian provincial capital of Lydia in the Neo-Babylonian and Persian empires—not medieval Spain, a later rabbinic association—who return to resettle the cities of the Negev vacated as the Negev’s residents expand into Edom (v. 19).
 - *Septuagint (Swete LXX):* `καὶ τῆς μετοικεσίας ἡ ἀρχὴ αὕτη· τοῖς υἱοῖς Ἰσραήλ, γῆ τῶν Χαναναίων ἕως Σαρέπτων, καὶ ἡ μετοικεσία Ἰερουσαλὴμ ἕως Ἐφράθα· κληρονομήσουσιν τὰς πόλεις τοῦ Νάγεβ.`
 
@@ -206,7 +206,7 @@
 
 - **Analytical (OAV):** And deliverers [saviors] will go-up upon Mount Zion / to judge [rule] Mount Esau; / and the kingship [kingdom] will belong to YHWH.
 - **Literary (OLV):** Deliverers will ascend Mount Zion / to govern Mount Esau, / and the kingdom will belong to Yahweh.
-- **Dynamic (ODV):** Deliverers will march up onto Mount Zion / to rule over Mount Esau, / and the kingdom will belong to Yahweh alone.
+- **Dynamic (ODV):** Deliverers will climb Mount Zion / to govern Mount Esau, / and the kingdom will belong to Yahweh.
 - *Exegetical Note:* Crowns Obadiah with a majestic eschatological vision of divine kingship. Ascending Mount Zion (עָלָה, H5927, the classic pilgrimage and enthronement verb) are מוֹשִׁעִים (‘saviors / deliverers,’ Hiphil active participle of יָשַׁע H3467)—consciously evoking the charismatic judge-deliverers Yahweh raised up in Judges 2:16; 3:9, 15 and Nehemiah 9:27—to שָׁפַט (‘judge / govern / exercise righteous rule,’ H8199) over Mount Esau. (Notice Swete Septuagint reads a passive vocalization, ἀνασωζόμενοι, ‘those who have been rescued/saved,’ descending ἐξ ὄρους Σειών, ‘from Mount Zion,’ to execute vengeance on Esau.) Yet human deliverers are never the final sovereign; the book ends by lifting every gaze to the ultimate throne: וְהָיְתָה לַיהוָה הַמְּלוּכָה (‘and the kingship/kingdom will belong to Yahweh,’ H3068 + H4410; compare Ps 22:29 [EV 22:28]; Zech 14:9; Rev 11:15).
 - *Septuagint (Swete LXX):* `καὶ ἀναβήσονται ἀνασωζόμενοι ἐξ ὄρους Σειὼν τοῦ ἐκδικῆσαι τὸ ὄρος Ἠσαύ, καὶ ἔσται τῷ κυρίῳ ἡ βασιλεία.`
 

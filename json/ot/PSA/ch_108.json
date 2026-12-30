@@ -25,7 +25,7 @@
       "is_poetry": false,
       "analytical": "A song. A psalm [melody] of David.",
       "literary": "A song. A psalm of David.",
-      "dynamic": "A song, a psalm by David.",
+      "dynamic": "A song. A psalm of David.",
       "exegetical_note": "Masoretic paragraph start; MT 108:1 [EV heading] (Category A1 standalone prose superscription shifting English verse numbers by −1 throughout the poetic body: MT 108:2–14 = EV 108:1–13; Swete 107:1–14 aligns 1:1 with MT). Swete 107:1 reads ᾨδὴ ψαλμοῦ τῷ Δαυείδ. Composite Book V Davidic victory psalm assembled from two Book II Elohistic doublets—Ps 57:8–12 (here vv. 2–6) and Ps 60:7–14 (here vv. 7–14)—dropping both lament openings of Ps 57 and Ps 60 to forge a single confident hymn of praise and battle assurance. Retains 6 occurrences of אֱלֹהִים while replacing אֲדֹנָי of Ps 57:10 with יְהוָה (H3068) at v. 4."
     },
     {
@@ -34,7 +34,7 @@
       "is_poetry": true,
       "analytical": "Steadfast [is] my heart, God;\nI will sing and I will make-melody—even [with] my glory!",
       "literary": "Firm is my heart, God;\nI will sing out and raise a melody—yes, with my whole glory!",
-      "dynamic": "My heart is steady and confident, God;\nI will sing and make music with my whole being!",
+      "dynamic": "My heart is steady, God.\nI will sing and make music with my whole being!",
       "exegetical_note": "MT 108:2 [EV 108:1]; Swete 107:2 (Ἑτοίμη ἡ καρδία μου, ὁ θεός, ἑτοίμη ἡ καρδία μου, ᾄσομαι καὶ ψαλῶ ἐν τῇ δόξῃ μου·). Doublet variant against Ps 57:8–9: whereas MT 57:8 doubles Niphal participle נָכוֹן לִבִּי (‘steadfast is my heart,’ כּוּן H3559; note Swete 107:2 harmonizes back to 57:8 by doubling ἑτοίμη ἡ καρδία μου), MT 108:2 states נָכוֹן לִבִּי once and draws אַף־כְּבוֹדִי (‘even my glory,’ H637 + H3519—poetic idiom for one’s whole inner self/soul, cf. Ps 16:9; 30:13; Swete ἐν τῇ δόξῃ μου ‘with my glory’) up from 57:9 onto the end of v. 2."
     },
     {
@@ -43,7 +43,7 @@
       "is_poetry": true,
       "analytical": "Awake, harp and lyre!\nI will awaken [the] dawn!",
       "literary": "Rouse yourselves, harp and lyre!\nI will rouse the coming dawn!",
-      "dynamic": "Wake up, harp and lyre!\nI myself will wake the dawn!",
+      "dynamic": "Awake, harp and lyre!\nI will wake the dawn!",
       "exegetical_note": "MT 108:3 [EV 108:2]; Swete 107:3 (ἐγέρθητι, ψαλτήριον καὶ κιθάρα· ἐξεγερθήσομαι ὄρθρου.). Doublet of Ps 57:9b–c (bicolon here since עוּרָה כְבוֹדִי was absorbed into v. 2). Pairs Qal imperative with paragogic he עוּרָה (‘Awake!’ עוּר H5782) addressing הַנֵּבֶל וְכִנּוֹר (‘harp and lyre,’ נֵבֶל II H5035, NOT ‘skin-bottle,’ + H3658) with daring Hiphil cohortative אָעִירָה שָּׁחַר (‘I will awaken the dawn!’ H7837; Swete softens to passive ἐξεγερθήσομαι ὄρθρου ‘I will wake at dawn’)."
     },
     {
@@ -52,7 +52,7 @@
       "is_poetry": true,
       "analytical": "I will give-thanks-to you among the peoples, YHWH,\nand I will sing-praise-to you among [the] nations.",
       "literary": "Among the peoples I will give you thanks, Yahweh,\nand among the nations I will sound your praise.",
-      "dynamic": "I will thank you openly among the peoples, Yahweh,\nand I will sing praises to you among the nations.",
+      "dynamic": "I will give thanks to you among the peoples, Yahweh.\nI will sing praise to you among the nations.",
       "exegetical_note": "MT 108:4 [EV 108:3]; Swete 107:4 (ἐξομολογήσομαί σοι ἐν λαοῖς, Κύριε, καὶ ψαλῶ σοι ἐν ἔθνεσιν·). With Masoretic paseq after בָעַמִּים in WLC; sole occurrence of יְהוָה (H3068) in Ps 108. Two real variants against Ps 57:10: Book V replaces Elohistic אֲדֹנָי with covenant name יְהוָה and prefixes conjunction וַ to אֲזַמֶּרְךָ (‘and I will sing praise to you,’ matching Swete καὶ ψαλῶ). Morphological trap: exactly as in Ps 57:10, WLC/Codex L writes the final word with an anomalous maqqef split בַּל־אֻמִּים (causing automated OSHB parsers to mis-tag בַּל as negative particle H1077!), whereas Hebrew grammar, context, and Swete ἐν ἔθνεσιν confirm the prepositional noun בַּלְאֻמִּים (‘among the nations,’ בְּ + לְאֹם H3816)."
     },
     {
@@ -61,7 +61,7 @@
       "is_poetry": true,
       "analytical": "For great above [the] heavens [is] your steadfast-love,\nand to [the] clouds your faithfulness.",
       "literary": "For your steadfast love rises great above the heavens,\nand your faithfulness stretches high to the clouds.",
-      "dynamic": "For your unfailing love towers above the heavens,\nand your faithfulness reaches up to the skies.",
+      "dynamic": "Your unfailing love rises above the heavens,\nand your faithfulness reaches the clouds.",
       "exegetical_note": "MT 108:5 [EV 108:4]; Swete 107:5 (ὅτι μέγα ἐπάνω τῶν οὐρανῶν τὸ ἔλεός σου, καὶ ἕως τῶν νεφελῶν ἡ ἀλήθειά σου.). Doublet variant against Ps 57:11: intensifies עַד־שָׁמַיִם (‘to the heavens’) into compound preposition מֵעַל־שָׁמַיִם (‘above the heavens,’ corroborated by Swete ἐπάνω τῶν οὐρανῶν), magnifying covenant חֶסֶד (‘steadfast love,’ H2617) and אֱמֶת (‘faithfulness,’ H571) above the skies (שְׁחָקִים, H7834)."
     },
     {
@@ -70,7 +70,7 @@
       "is_poetry": true,
       "analytical": "Be-exalted above [the] heavens, God,\nand above all the earth [let] your glory [be]!",
       "literary": "Rise high above the heavens, God,\nand let your glory span the whole earth!",
-      "dynamic": "Be exalted above the heavens, God,\nand let your glory shine over all the earth!",
+      "dynamic": "Be exalted above the heavens, God!\nLet your glory cover all the earth!",
       "exegetical_note": "MT 108:6 [EV 108:5]; Swete 107:6 (ὑψώθητι ἐπὶ τοὺς οὐρανούς, ὁ θεός, καὶ ἐπὶ πᾶσαν τὴν γῆν ἡ δόξα σου.). Matches Ps 57:12 almost verbatim (adding conjunction וְ before עַל כָּל־הָאָרֶץ, matching Swete καὶ ἐπὶ πᾶσαν τὴν γῆν). Qal imperative with paragogic he רוּמָה (‘Be exalted,’ H7311) closes the Ps 57 half of the composite psalm."
     },
     {
@@ -79,7 +79,7 @@
       "is_poetry": true,
       "analytical": "In-order-that your beloved-ones may be delivered,\nsave [with] your right-hand and answer me!",
       "literary": "So that those you hold dear may be rescued,\ndeliver by your right hand and answer me!",
-      "dynamic": "So that those you love may be rescued,\nbring victory with your right hand and answer me!",
+      "dynamic": "So those you love may be rescued,\nsave with your right hand and answer me!",
       "exegetical_note": "MT 108:7 [EV 108:6]; Swete 107:7 (ὅπως ἂν ῥυσθῶσιν οἱ ἀγαπητοί σου, σῶσον τῇ δεξιᾷ σου καὶ ἐπάκουσόν μου.). Begins the second half of the doublet (Ps 108:7–14 = Ps 60:7–14). Crucially, whereas Ps 60:7 has a Masoretic Ketiv/Qere pair (Ketiv ועננו ‘answer us’ vs. Qere וַעֲנֵנִי ‘answer me’), Ps 108:7 prints 1cs וַעֲנֵנִי directly in the consonantal text (no K/Q), agreeing with Swete ἐπάκουσόν μου. Retains archaic paragogic -ûn on Niphal יֵחָלְצוּן (חָלַץ ‘be delivered,’ H2502) and instrumental יְמִינְךָ (‘with your right hand,’ H3225)."
     },
     {
@@ -88,7 +88,7 @@
       "is_poetry": true,
       "analytical": "God has spoken in his holiness [sanctuary]:\n“I will exult, I will portion-out Shechem,\nand [the] Valley of Succoth I will measure-out.",
       "literary": "God has proclaimed inside his sanctuary:\n“Jubilant, I will parcel out Shechem\nand survey the Valley of Succoth.",
-      "dynamic": "God has spoken from his holy sanctuary:\n“In triumph I will divide up Shechem\nand measure out the Valley of Succoth.",
+      "dynamic": "God has spoken from his sanctuary:\n“In triumph I will divide Shechem\nand measure the Valley of Succoth.",
       "exegetical_note": "MT 108:8 [EV 108:7]; Swete 107:8 (ὁ θεὸς ἐλάλησεν ἐν τῷ ἁγίῳ αὐτοῦ Ὑψωθήσομαι καὶ διαμεριῶ Σίκιμα, καὶ τὴν κοιλάδα τῶν σκηνωμάτων ἐκμετρήσω.). With Masoretic paseq after אֱלֹהִים in WLC; verbatim parallel to Ps 60:8, introducing the divine war oracle spanning vv. 8–10. בְּקָדְשׁוֹ (קֹדֶשׁ, H6944) can mean either ‘in his sanctuary’ (Swete ἐν τῷ ἁγίῳ αὐτοῦ) or ‘by his holiness’ (cf. Amos 4:2). Note that Swete 107:8 renders אֶעְלֹזָה (‘I will exult,’ H5937) as Ὑψωθήσομαι (‘I will be exalted,’ vs. Ἀγαλλιάσομαι in Swete 59:8)."
     },
     {
@@ -97,7 +97,7 @@
       "is_poetry": true,
       "analytical": "To me [belongs] Gilead, to me Manasseh;\nand Ephraim [is the] stronghold [helmet] of my head;\nJudah [is] my scepter [lawgiver].",
       "literary": "To me belongs Gilead, to me Manasseh;\nEphraim serves as the armor of my head,\nJudah is my commander’s staff.",
-      "dynamic": "Gilead belongs to me, and Manasseh is mine;\nEphraim is the helmet protecting my head,\nand Judah is my royal scepter.",
+      "dynamic": "Gilead is mine, and Manasseh is mine.\nEphraim is my helmet,\nand Judah is my scepter.",
       "exegetical_note": "MT 108:9 [EV 108:8]; Swete 107:9 (ἐμός ἐστιν Γαλαάδ, καὶ ἐμός ἐστιν Μανασσή, καὶ Ἐφράιμ ἀντίλημψις τῆς κεφαλῆς μου· Ἰούδας βασιλεύς μου,). With Masoretic paseq after גִלְעָד in WLC; parallel to Ps 60:9, dropping conjunction וְ before the second לִי for brisk asyndetic cadence (Swete retains καί). Claims all Israel as God’s royal battle array—Transjordanian Gilead and Manasseh, northern Ephraim as מָעוֹז רֹאשִׁי (‘defense/helmet of my head,’ H4581 + H7218), and southern Judah as מְחֹקְקִי (‘my royal scepter / lawgiver,’ Poel ptc. חָקַק H2710, echoing Gen 49:10)."
     },
     {
@@ -106,7 +106,7 @@
       "is_poetry": true,
       "analytical": "Moab [is the] pot of my washing;\nupon Edom I will cast my sandal;\nover Philistia I will shout-in-triumph!”",
       "literary": "Moab is a basin for my washing;\nat Edom I fling down my sandal;\nover Philistia I raise my triumphal shout!”",
-      "dynamic": "Moab is merely my washbasin;\nI toss my sandal onto Edom to claim it;\nover Philistia I shout aloud in triumph!”",
+      "dynamic": "Moab is my washbasin.\nOn Edom I toss my sandal.\nOver Philistia I shout in triumph!”",
       "exegetical_note": "MT 108:10 [EV 108:9]; Swete 107:10 (Μωὰβ λέβης τῆς ἐλπίδος μου· ἐπὶ τὴν Ἰδουμαίαν ἐκτενῶ τὸ ὑπόδημά μου, ἐμοὶ οἱ ἀλλόφυλοι ὑπετάγησαν.). Closes the divine oracle (begun at v. 8), with Masoretic paseq after מוֹאָב in WLC. Major doublet variant against Ps 60:10: whereas Ps 60:10 ends with ironic 2fs imperative עָלַי פְּלֶשֶׁת הִתְרֹעָעִי (‘Over me, Philistia, shout in triumph!’), Ps 108:10 reads direct 1cs Hithpolel imperfect עֲלֵי־פְלֶשֶׁת אֶתְרוֹעָע (‘Over Philistia I shout in triumph!’ רוּעַ H7321; note Swete retains ἐμοὶ οἱ ἀλλόφυλοι ὑπετάγησαν ‘to me the foreigners have been subjected’). Moab as סִיר רַחְצִי (‘my washbasin,’ H5518 + H7366; Swete τῆς ἐλπίδος μου read Aramaic רְחַץ ‘trust’) and the sandal tossed over Edom (H5275; cf. Ruth 4:7–8) signify subjugation and legal claim."
     },
     {
@@ -115,7 +115,7 @@
       "is_poetry": true,
       "analytical": "Who will bring me [to the] fortified-city?\nWho has led me to Edom?",
       "literary": "Who will guide me into the fortified stronghold?\nWho will escort me onward into Edom?",
-      "dynamic": "Who will march me into the fortified city?\nWho will lead my advance all the way to Edom?",
+      "dynamic": "Who will bring me into the fortified city?\nWho will lead me to Edom?",
       "exegetical_note": "MT 108:11 [EV 108:10]; Swete 107:11 (τίς ἀπάξει με εἰς πόλιν περιοχῆς; τίς ὁδηγήσει με ἕως τῆς Ἰδουμαίας;). Doublet variant against Ps 60:11: substitutes synonymous עִיר מִבְצָר (‘fortified city / stronghold,’ H5892 + H4013) for עִיר מָצוֹר (H4692) in Ps 60:11—evoking Edom’s impregnable rock fortress (such as Sela or Bozrah). Pairs Hiphil yiqtol יֹבִלֵנִי (יָבַל ‘bring, lead,’ H2986) with Qal qatal נָחַנִי (נָחָה ‘lead,’ H5148, with future-modal force matching Swete ὁδηγήσει)."
     },
     {
@@ -124,7 +124,7 @@
       "is_poetry": true,
       "analytical": "Have [you] not, God, rejected us?\nAnd you do not go-forth, God, with our armies.",
       "literary": "Have you not spurned us, God?\nYou no longer step forth, God, beside our troops.",
-      "dynamic": "Have you not cast us off, God?\nYou no longer march out, God, with our armies.",
+      "dynamic": "Have you not rejected us, God?\nYou no longer march out with our armies.",
       "exegetical_note": "MT 108:12 [EV 108:11]; Swete 107:12 (οὐχὶ σύ, ὁ θεός, ὁ ἀπωσάμενος ἡμᾶς; καὶ οὐχὶ ἐξελεύσῃ, ὁ θεός, ἐν ταῖς δυνάμεσιν ἡμῶν;). Doublet variant against Ps 60:12: MT 108:12 omits independent pronoun אַתָּה (‘you’) after interrogative הֲלֹא (whereas Swete 107:12 retains οὐχὶ σύ). Laments God’s apparent withdrawal (זְנַחְתָּנוּ, H2186) from marching with Israel’s armies (בְּצִבְאֹתֵינוּ, H6635)."
     },
     {
@@ -133,7 +133,7 @@
       "is_poetry": true,
       "analytical": "Give to us help from [the] foe,\nfor vain [is] deliverance of humankind.",
       "literary": "Lend us your aid against the adversary,\nfor deliverance by mortal hands comes to nothing.",
-      "dynamic": "Give us help against our adversary,\nfor human rescue is completely worthless.",
+      "dynamic": "Help us against the adversary,\nbecause human rescue is worthless.",
       "exegetical_note": "MT 108:13 [EV 108:12]; Swete 107:13 (δὸς ἡμῖν βοήθειαν ἐκ θλίψεως, καὶ ματαία σωτηρία ἀνθρώπου.). Verbatim parallel to Ps 60:13. Imperative הָבָה (יָהַב ‘give, grant,’ H3051) governs archaic poetic feminine absolute עֶזְרָת (‘help,’ H5833) against מִצָּר (‘from the adversary/distress,’ H6862), confessing that תְּשׁוּעַת אָדָם (‘human deliverance,’ H8668) is שָׁוְא (‘vain, empty,’ H7723)."
     },
     {
@@ -142,7 +142,7 @@
       "is_poetry": true,
       "analytical": "With God we will do valor,\nand he—he will trample-down our foes.",
       "literary": "Through God we will do deeds of valor;\nit is he who will trample our adversaries.",
-      "dynamic": "With God we will perform mighty deeds;\nhe himself will trample our adversaries underfoot.",
+      "dynamic": "With God we will do mighty deeds.\nHe will trample our adversaries.",
       "exegetical_note": "MT 108:14 [EV 108:13]; Swete 107:14 (ἐν τῷ θεῷ ποιήσομεν δύναμιν, καὶ αὐτὸς ἐξουδενώσει τοὺς ἐχθροὺς ἡμῶν.). Verbatim parallel to Ps 60:14 (note Swete 107:14 renders צָרֵינוּ as τοὺς ἐχθροὺς ἡμῶν ‘our enemies,’ vs. τοὺς θλίβοντας ἡμᾶς in 59:14). Closes the composite victory hymn in resolute faith: בֵּאלֹהִים נַעֲשֶׂה־חָיִל (‘with God we will do valiantly,’ H6213 + H2428; cf. Num 24:18; Ps 118:15–16), because emphatic וְהוּא (‘and he himself’) will trample down (יָבוּס, בּוּס H947) all צָרֵינוּ (‘our adversaries,’ H6862)."
     }
   ]

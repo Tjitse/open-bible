@@ -1,4 +1,4 @@
-# Open Bible Translation Charter (v2.0 — 66-Book Old & New Testament)
+# Open Bible Translation Charter (v2.1 — 66-Book Old & New Testament)
 
 ## 1. Mission & Clean-Room Open-Source Commitment
 This project produces a transparent, reproducible, multi-tier English Bible translation directly from **open-license ancient language manuscripts, morphological parse trees, and public-domain lexicons**, released freely for unrestricted global reuse, adaptation, liturgy, software integration, and scholarly peer review.
@@ -32,6 +32,7 @@ Rather than forcing a false compromise between word-for-word transparency and na
      - Historical presents (*legei*, *blepei*, *erchetai*) preserved or marked transparently.
      - Perfect tense-forms (*gegonen*, *heōraken*, *memartyrēken*) rendered to show completed action with continuing present state/effect.
   3. Bracket implied English words `[thus]` that have no direct Greek lexical counterpart.
+  4. **Literal Gender Fidelity:** Never neutralize gendered Hebrew, Aramaic, or Greek language where the original text is not gender-neutral (see §4.2).
 
 ### Tier 2: Open Literary Version (`OLV` — Literary Formal Equivalence)
 - **Objective:** Dignified, cadenced, speakable English prose and poetry that stays faithful to Greek word-level nuance and imagery without wooden syntax.
@@ -41,6 +42,7 @@ Rather than forcing a false compromise between word-for-word transparency and na
   3. Render Greek poetic/chiastic structures (such as the Prologue hymn in 1:1–18) with rhythmic lineation.
   4. In narrative books (the Gospels and Acts), render Greek historical-present narrative verbs (*legei*, *erchetai*, *agousin*) into natural English past tense (*said*, *came*, *led*), reserving historical presents strictly for `OAV` (timeless citations such as *"Scripture says"* or *"Isaiah says"* remain present tense).
   5. Never use single square brackets `[...]` inside `OLV` or `ODV` (reserve `[...]` strictly for `OAV` supplied words and `[[ ... ]]` exclusively for text-critical disputed passages, whole or partial verses).
+  6. **Literal Gender Fidelity:** Never neutralize gendered Hebrew, Aramaic, or Greek language where the original text is not gender-neutral (see §4.2).
 
 ### Tier 3: Open Dynamic Version (`ODV` — Contemporary Idiomatic)
 - **Objective:** Immediate clarity and natural contemporary English flow, conveying the communicative force and thought-for-thought meaning an ancient Greek hearer understood.
@@ -48,6 +50,7 @@ Rather than forcing a false compromise between word-for-word transparency and na
   1. Unpack dense Greek genitives, idioms, and double entendres into clear, vivid modern English while anchoring shifts in the exegetical apparatus.
   2. Smooth Semitic-Greek discourse markers (*kai egeneto*, *apekrithē kai eipen* — "answered and said") into natural conversational transitions.
   3. Never flatten theological depth into slang; preserve reverence and precision through clear contemporary diction.
+  4. **Idiomatic Boundary on Gender & Ambiguous Terms:** `ODV` may retain idiomatic *“brothers and sisters”* (mixed-audience `ἀδελφοί`) and *“ancestors”* (`πατέρες`/`אָבוֹת`), **except** it must preserve original masculine wording on explicit `ἀνήρ`/`ἄνδρες`, legal `υἱοθεσία` (*“adoption as sons”*) and Pauline filial heirship passages, and fixed masculine idioms (*“Son of Man”*, *“man of God”*, *“faithful men”* in `2TI 2:2`). Ambiguous `διάκονος` is rendered *“servant”* in all three tiers (see §4.2).
 
 ---
 
@@ -62,8 +65,22 @@ Rather than forcing a false compromise between word-for-word transparency and na
 ---
 
 ## 4. Lexical Locking & Theological Vocabulary Policy
+
+### 4.1 Locked Lexemes & Accuracy
 - Recurring Johannine keywords (*logos*, *archē*, *zōē*, *phōs*, *skotia*, *katalambanō*, *skēnoō*, *monogenēs*, *charis*, *alētheia*, *kosmos*, *pisteuō*, *martyria*, *exēgeomai*) are locked in `data/glossary_johannine.json`.
 - Where traditional English renderings obscure 1st-century Koine lexical meaning (e.g., rendering *monogenēs* as "only begotten" from *gennaō* rather than "one-and-only / unique in kind" from *genos*), the main tiers use accurate lexical renderings while the apparatus explicitly explains both the etymology and historical translation tradition.
+
+### 4.2 Gender Fidelity & `διάκονος` Policy
+1. **`OAV` & `OLV` Literal Gender Preservation:** Neither `OAV` nor `OLV` may neutralize gendered Hebrew, Aramaic, or Greek language where the original text is not gender-neutral:
+   - `ἀδελφός`/`ἀδελφοί` and Heb. `אָח`/`אַחִים` → **`brother`/`brothers`** (never adding *“and sisters”* unless `ἀδελφή`/`ἀδελφαί`/`אָחוֹת` appears in the source text).
+   - `υἱός`/`υἱοί`/`υἱοθεσία` and Heb. `בֵּן`/`בָּנִים` → **`son`/`sons`/`adoption as sons`** (never *“children”* or *“sons and daughters”* unless `τέκνον`/`παιδίον`/`θυγάτηρ`/`יֶלֶד`/`טַף`/`בַּת` is present).
+   - `πατήρ`/`πατέρες` and Heb. `אָב`/`אָבוֹת` → **`father`/`fathers`** (never *“ancestors”* or *“forefathers”* in `OAV` or `OLV`).
+2. **Explicit Male `ἀνήρ`/`ἄνδρες` & Fixed Idioms (All Three Tiers):** Preserve male gender wherever Greek uses explicit `ἀνήρ`/`ἄνδρες` across `OAV`, `OLV`, and `ODV` (never neutralizing `ἄνδρες ἀδελφοί` to *“Brothers and sisters”*). Lexically generic `ἄνθρωπος` (*human*/*person*/*people*/*humanity*) remains gender-neutral where Koine uses it generically, **except** fixed masculine idioms (*“Son of Man”*, *“man of God”* in `1TI 6:11` & `2TI 3:17`, and *“faithful/trustworthy men”* in `2TI 2:2`), which are preserved across all three tiers.
+3. **`ODV` Idiomatic Boundary:** `ODV` may retain idiomatic *“brothers and sisters”* for mixed-congregation `ἀδελφοί` and *“ancestors”* for `πατέρες`/`אָבוֹת`, while preserving masculine wording on explicit `ἀνήρ`/`ἄνδρες`, legal `υἱοθεσία` (*“adoption as sons”*) and Pauline filial heirship (`ROM 8:14–23; 9:4; GAL 3:26; 4:5–7; EPH 1:5`), and the fixed masculine idioms above.
+4. **`διάκονος` Ambiguity Rule (All Three Tiers):** Whenever Greek `διάκονος` is ambiguous between general *servant* and the formal church office *deacon* (e.g., Phoebe in `ROM 16:1`), render it **`servant`** across **all three tiers** (`OAV`, `OLV`, `ODV`), noting *deacon* as a lexical alternative in `exegetical_note`. Reserve `deacon`/`deacons` strictly for unambiguous formal-office contexts (`PHP 1:1`, `1TI 3:8`, `1TI 3:12`).
+
+### 4.3 Quotation Consistency Across Testaments
+- When a New Testament (or later Old Testament) passage directly quotes an earlier biblical text, the quotation must use the same wording as rendered in the source passage within the same tier (for example, `PSA 2:7`’s *“today I have begotten you”* is preserved identically in `ACT 13:33`, `HEB 1:5`, and `HEB 5:5` across `OAV`, `OLV`, and `ODV`), except where the inspired Greek quote intentionally diverges from the Masoretic Hebrew (following the LXX or apostolic adaptation), which is documented transparently in `exegetical_note`.
 
 ---
 

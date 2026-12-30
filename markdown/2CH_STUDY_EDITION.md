@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** And Solomon, son of David, strengthened-himself over his kingdom, and YHWH his God [was] with him, and he made-him-great exceedingly.
 - **Literary (OLV):** Solomon, son of David, firmly secured his kingdom; Yahweh his God was with him and magnified him exceedingly.
-- **Dynamic (ODV):** Solomon son of David firmly secured his royal authority, and Yahweh his God was with him and elevated him to extraordinary greatness.
+- **Dynamic (ODV):** Solomon son of David firmly secured his royal rule. Yahweh his God was with him and raised him to great prominence.
 - *Exegetical Note:* Masoretic paragraph start (1st of 3 in ch. 1: vv. 1, 11, 14). Chapter 1 overview: 18 prose verses (284 Hebrew words), 6 occurrences of the Tetragrammaton (יְהוָה, H3068, at vv. 1, 3, 5, 6, 9, 18: rendered YHWH in OAV and Yahweh in OLV/ODV), 7 occurrences of Elohim (אֱלֹהִים, H430), 0 occurrences of H3069, H3050, or H136, 0 Masoretic Ketiv/Qere pairs, 3 pausal second-person masculine singular pronominal suffixes addressing Solomon (vv. 7, 12 [2×]), and a chapter-boundary verse-numbering shift at v. 18 (corresponding to Swete LXX and English versions 2:1). Hithpael wayyiqtol וַיִּתְחַזֵּק (חָזַק H2388, ‘strengthened himself / established his hold firmly’) is the Chronicler’s signature royal-accession verb (cf. 12:13; 13:21; 17:1; 21:4; 27:6), omitting the palace succession intrigue of 1 Kgs 1–2 to present a seamless transition from David. Late Biblical Hebrew noun מַלְכוּת (H4438, ‘kingdom / royal rule’). Piel וַיְגַדְּלֵהוּ לְמָעְלָה (גָּדַל H1431 + מַעַל H4605 with directional ending, literally ‘magnified him upward’; Swete ἐμεγάλυνεν αὐτὸν εἰς ὕψος) echoes 1 Chr 29:25.
 - *Septuagint (Swete LXX):* `ΚΑΙ ἐνίσχυσεν Σαλωμὼν υἱὸς Δαυεὶδ ἐπὶ τὴν βασιλείαν αὐτοῦ, καὶ Κύριος ὁ θεὸς αὐτοῦ μετ᾽ αὐτοῦ καὶ ἐμεγάλυνεν αὐτὸν εἰς ὕψος·`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** And Solomon spoke to all Israel, to [the] commanders of the thousands and of the hundreds, and to the judges, and to every leader in all Israel, [the] heads of the fathers.
 - **Literary (OLV):** Solomon addressed all Israel—the commanders of thousands and of hundreds, the judges, and every leader throughout Israel, the heads of the fathers’ households.
-- **Dynamic (ODV):** Solomon summoned all Israel—the military commanders of thousands and hundreds, the judges, and all the leaders throughout Israel, the heads of the ancestral families.
+- **Dynamic (ODV):** Solomon summoned all Israel: the commanders of thousands and hundreds, the judges, and every leader, including the heads of the ancestral households.
 - *Exegetical Note:* The verb וַיֹּאמֶר (‘spoke / gave word,’ אָמַר H559) without a following direct quotation carries the sense ‘summoned / addressed’ (Swete εἶπεν ... πρός). Military and civic leadership spans שָׂרֵי הָאֲלָפִים וְהַמֵּאוֹת (‘commanders of thousands and hundreds,’ H8269), הַשֹּׁפְטִים (‘the judges,’ H8199), every נָשִׂיא (‘leader / tribal prince,’ H5387—not homograph ‘rising mist’), and רָאשֵׁי הָאָבוֹת (‘heads of fathers’ houses,’ H7218 + H1), highlighting unanimous national participation in Solomon’s inaugural worship (contrast the brief notice in 1 Kgs 3:4). Swete reads ἐναντίον Ἰσραήλ (‘before Israel’) for the second לְכָל־יִשְׂרָאֵל.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Σαλωμὼν πρὸς πάντα Ἰσραήλ, τοῖς χιλιάρχοις καὶ τοῖς ἑκατοντάρχοις καὶ τοῖς κριταῖς καὶ πᾶσιν τοῖς ἄρχουσιν ἐναντίον Ἰσραήλ, τοῖς ἄρχουσι τῶν πατριῶν.`
 
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** And Solomon and all the assembly with him went to the high-place which [was] in Gibeon, for there was [the] tent of meeting of God, which Moses [the] servant of YHWH had made in the wilderness.
 - **Literary (OLV):** Solomon and the whole assembly with him went to the high place at Gibeon, for God’s tent of meeting—which Moses, the servant of Yahweh, had made in the wilderness—stood there.
-- **Dynamic (ODV):** Then Solomon and the entire assembly went with him to the high place at Gibeon, because God’s tent of meeting, which Moses the servant of Yahweh had constructed in the wilderness, stood there.
+- **Dynamic (ODV):** Solomon and the entire assembly went to the high place at Gibeon. God’s tent of meeting stood there, the one Moses, Yahweh’s servant, built in the wilderness.
 - *Exegetical Note:* Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). הַקָּהָל (‘the assembly,’ H6951; Swete ἡ ἐκκλησία) is a core Chronicler designation for the unified worshiping community. בָּמָה (‘high place,’ H1116) denotes an elevated sanctuary; the Chronicler explicitly explains why Solomon worshiped at Gibeon (cf. 1 Kgs 3:4): the Mosaic אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete ἡ σκηνὴ τοῦ μαρτυρίου ‘tent of testimony’) had been stationed there since David’s reign (1 Chr 16:39; 21:29). Note בַּמִּדְבָּר (‘in the wilderness,’ מִדְבָּר I H4057—not homograph מִדְבָּר II ‘mouth’).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη Σαλωμὼν καὶ πᾶσα ἡ ἐκκλησία εἰς τὴν ὑψηλὴν τὴν ἐν Γαβαών, οὗ ἐκεῖ ἦν ἡ σκηνὴ τοῦ μαρτυρίου τοῦ θεοῦ ἣν ἐποίησεν Μωυσῆς παῖς Κυρίου ἐν τῇ ἐρήμῳ.`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** However, [the] ark of God David had brought-up from Kiriath-jearim to [the place] which David had prepared for it, for he had pitched for it a tent in Jerusalem.
 - **Literary (OLV):** David, however, had brought the ark of God up from Kiriath-jearim to the site he had prepared for it, for he had pitched a tent for it in Jerusalem.
-- **Dynamic (ODV):** Yet David had already carried the ark of God up from Kiriath-jearim to the place set aside for it in Jerusalem, where he had pitched a tent to house it.
+- **Dynamic (ODV):** David had already brought God’s ark from Kiriath-jearim to the place prepared for it in Jerusalem, where he had pitched a tent for it.
 - *Exegetical Note:* Opens with adversative אֲבָל (‘however / but,’ H61, characteristic of Late Biblical Hebrew), accounting for the temporary division of Israel’s cultic furniture between the Tabernacle at Gibeon and the ark in Jerusalem (1 Chr 13–16). Notable Late Biblical Hebrew syntax in בַּהֵכִין לוֹ דָּוִיד: preposition בְּ fused with the definite article הַ functioning as a relative marker before finite Hiphil Qatal הֵכִין (כּוּן H3559), meaning ‘to the place which David had prepared for it’ (cf. 1 Chr 26:28; 2 Chr 29:36); Swete simplifies the clause to ὅτι ἡτοίμασεν αὐτῇ σκηνὴν εἰς Ἰερουσαλήμ (‘for he had prepared a tent for it in Jerusalem’).
 - *Septuagint (Swete LXX):* `ἀλλὰ κιβωτὸν τοῦ θεοῦ ἀνήνεγκεν Δαυεὶδ ἐκ πόλεως Καριαθιαρείμ, ὅτι ἡτοίμασεν αὐτῇ σκηνὴν εἰς Ἰερουσαλήμ.`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** Moreover, the altar of bronze which Bezalel son of Uri, son of Hur, had made, he had set before [the] tabernacle of YHWH; and Solomon and the assembly sought it.
 - **Literary (OLV):** Moreover, the bronze altar made by Bezalel son of Uri, son of Hur, had been placed before the tabernacle of Yahweh; and Solomon and the assembly sought it.
-- **Dynamic (ODV):** Furthermore, the bronze altar that Bezalel son of Uri, grandson of Hur, had crafted stood in front of the tabernacle of Yahweh, so Solomon and the assembly went there to seek him.
+- **Dynamic (ODV):** The bronze altar made by Bezalel son of Uri, son of Hur, stood before Yahweh’s tabernacle. So Solomon and the assembly went there to seek him.
 - *Exegetical Note:* Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). References the Mosaic bronze altar fabricated by Bezalel (Exod 31:2; 38:1–7). Textual vocalization crux: MT points שָׂם as Qal Qatal 3ms of שׂוּם (H7760, ‘he set / had been set,’ followed in OAV/OLV), whereas Swete LXX (ἐκεῖ ἦν ‘was there’), Vulgate, and several Hebrew manuscripts point the same consonants as the adverb שָׁם (‘there,’ cf. v. 3). Wayyiqtol וַיִּדְרְשֵׁהוּ (דָּרַשׁ H1875, the Chronicler’s recurring verb ‘seek / resort to’) carries a third-person masculine singular object suffix referring either to the bronze altar/sanctuary (Swete neuter ἐξεζήτησεν αὐτό, reflected in OAV/OLV) or directly to Yahweh (reflected in ODV).
 - *Septuagint (Swete LXX):* `καὶ τὸ θυσιαστήριον τὸ χαλκοῦν ὃ ἐποίησεν Βεσελεὴλ υἱὸς Οὐρείου υἱοῦ Ὣρ ἐκεῖ ἦν ἔναντι τῆς σκηνῆς Κυρίου· καὶ ἐξεζήτησεν αὐτὸ Σαλωμὼν καὶ ἡ ἐκκλησία,`
 
@@ -64,7 +64,7 @@
 
 - **Analytical (OAV):** And Solomon went-up there to [the] altar of bronze before YHWH, which [belonged] to [the] tent of meeting, and he offered-up upon it a thousand burnt-offerings.
 - **Literary (OLV):** There Solomon ascended to the bronze altar before Yahweh—the altar belonging to the tent of meeting—and offered a thousand burnt offerings upon it.
-- **Dynamic (ODV):** Solomon went up to the bronze altar in front of Yahweh at the tent of meeting and offered a thousand burnt offerings on it.
+- **Dynamic (ODV):** Solomon went up to the bronze altar before Yahweh at the tent of meeting and offered a thousand burnt offerings on it.
 - *Exegetical Note:* Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). The apocopated form וַיַּעַל (עָלָה H5927) occurs twice with identical vocalization: the second is unambiguously Hiphil (‘offered up’ a thousand burnt offerings, עֹלוֹת H5930; cf. 1 Kgs 3:4), while the first may be read either as Qal (‘went up’ to the altar, followed in the main text for clarity) or as a resumptive Hiphil anticipating the object (as in Swete’s double ἤνεγκεν ‘offered’).
 - *Septuagint (Swete LXX):* `καὶ ἤνεγκεν ἐκεῖ Σαλωμὼν ἐπὶ τὸ θυσιαστήριον τὸ χαλκοῦν ἐνώπιον Κυρίου τὸ ἐν τῇ σκηνῇ, καὶ ἤνεγκεν ἐπ᾽ αὐτὸ ὁλοκαύτωσιν χιλίαν.`
 
@@ -73,7 +73,7 @@
 
 - **Analytical (OAV):** In that night God appeared to Solomon and said to him, “Ask what I shall give to you.”
 - **Literary (OLV):** That night God appeared to Solomon and said to him, “Ask what I should give you.”
-- **Dynamic (ODV):** That very night God appeared to Solomon and said, “Name whatever gift you would like from me.”
+- **Dynamic (ODV):** That night God appeared to Solomon and said, “Ask what I should give you.”
 - *Exegetical Note:* Niphal Qatal נִרְאָה (רָאָה H7200, ‘appeared’) introduces the Gibeon theophany (parallel 1 Kgs 3:5, which specifies ‘in a dream by night’). Grammar note: the pronominal suffix in לָךְ (‘to you’) is the standard Masoretic pausal vocalization of the second-person masculine singular form (לְךָ) addressed directly to King Solomon (agreeing with masculine imperative שְׁאַל ‘ask’); though visually identical to the regular feminine form, it is unambiguously masculine here (as also twice in v. 12). Swete renders Αἴτησαι τί σοι δῶ (‘Ask what I should give to you’).
 - *Septuagint (Swete LXX):* `Ἐν τῇ νυκτὶ ἐκείνῃ ὤφθη ὁ θεὸς τῷ Σαλωμὼν καὶ εἶπεν αὐτῷ Αἴτησαι τί σοι δῶ.`
 
@@ -82,7 +82,7 @@
 
 - **Analytical (OAV):** And Solomon said to God, “You have done great steadfast-love with David my father, and you have made-me-king in his place.
 - **Literary (OLV):** Solomon answered God, “You have extended great steadfast love to my father David, and you have appointed me king in his place.
-- **Dynamic (ODV):** Solomon replied to God, “You poured out deep covenant faithfulness on my father David, and you have set me up as king in his place.
+- **Dynamic (ODV):** Solomon answered God, “You have shown great steadfast love to my father David, and you have made me king in his place.
 - *Exegetical Note:* חֶסֶד גָּדוֹל (‘great steadfast love / covenant faithfulness,’ חֶסֶד I H2617—never the homograph ‘reproach/shame’; Swete ἔλεος μέγα) grounds Solomon’s petition in Yahweh’s dynastic covenant with David (1 Chr 17). Hiphil Qatal וְהִמְלַכְתַּנִי (מָלַךְ H4427, ‘you have made me king’) attributes Solomon’s accession directly to divine sovereignty rather than human politics. Parallel 1 Kgs 3:6–7 is condensed here to spotlight the Davidic promise and royal vocation.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Σαλωμὼν πρὸς τὸν θεόν Ὃ ἐποίησας μετὰ Δαυεὶδ τοῦ πατρός μου ἔλεος μέγα, καὶ ἐβασίλευσάς με ἀντ᾽ αὐτοῦ.`
 
@@ -91,7 +91,7 @@
 
 - **Analytical (OAV):** Now, YHWH God, let your word with David my father be-confirmed, for you have made-me-king over a people numerous like [the] dust of the earth.
 - **Literary (OLV):** Now, Yahweh God, let your word to my father David stand confirmed, since you have made me king over a people numerous as the dust of the earth.
-- **Dynamic (ODV):** Now, Yahweh God, carry out the promise you gave to my father David, because you have set me as king over a people as countless as the dust of the earth.
+- **Dynamic (ODV):** Now, Yahweh God, confirm the promise you made to my father David. You have made me king over a people as numerous as the dust of the earth.
 - *Exegetical Note:* Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Niphal jussive יֵאָמֵן (אָמַן H539, ‘let be confirmed / proven faithful’) echoes David’s own covenant prayer in 1 Chr 17:23 (וְיֵאָמֵן עַד־עוֹלָם). Swete reads πιστωθήτω τὸ ὄνομά σου (‘let your name be confirmed’ = שְׁמֶךָ) against MT דְּבָרְךָ (‘your word’). Simile עַם רַב כַּעֲפַר הָאָרֶץ (‘a people numerous as the dust of the earth,’ H5971 + H7227 + H6083) links the Davidic monarchy directly to the patriarchal blessing given to Abraham and Jacob (Gen 13:16; 28:14).
 - *Septuagint (Swete LXX):* `καὶ νῦν, Κύριε ὁ θεός, πιστωθήτω τὸ ὄνομά σου ἐπὶ Δαυεὶδ πατέρα μου, ὅτι σὺ ἐβασίλευσάς με ἐπὶ λαὸν πολὺν ὡς ὁ χνοῦς τῆς γῆς.`
 
@@ -100,7 +100,7 @@
 
 - **Analytical (OAV):** Now give to me wisdom and knowledge, so-that I may go-out before this people and come-in; for who can judge this great people of yours?”
 - **Literary (OLV):** Give me wisdom and knowledge now, that I may go out and come in before this people; for who is able to govern this vast people of yours?”
-- **Dynamic (ODV):** Please give me wisdom and knowledge so I can lead this people well—for who could ever govern such a vast people of yours?”
+- **Dynamic (ODV):** Give me wisdom and knowledge to lead this people. Who could govern such a great people of yours?”
 - *Exegetical Note:* The pair חָכְמָה וּמַדָּע (‘wisdom and knowledge,’ H2451 + Late Biblical Hebrew מַדָּע H4093, also in vv. 11–12, Eccl 10:20, and Dan 1:4, 17; Swete σοφίαν καὶ σύνεσιν) replaces 1 Kgs 3:9’s ‘listening heart’ while emphasizing practical royal and judicial governance. Two Qal cohortatives with prefixed conjunction (וְאֵצְאָה ... וְאָבוֹאָה, ‘so that I may go out and come in,’ H3318 + H935) express purpose and employ the classic biblical merism for comprehensive royal and military leadership (Num 27:17; 1 Sam 18:13, 16; 1 Kgs 3:7). Verb יִשְׁפֹּט (שָׁפַט H8199) spans both judicial discernment and royal governance.
 - *Septuagint (Swete LXX):* `νῦν σοφίαν καὶ σύνεσιν δός μοι, καὶ ἐξελεύσομαι ἐνώπιον τοῦ λαοῦ τούτου καὶ εἰσελεύσομαι· ὅτι τίς κρινεῖ τὸν λαόν σου τὸν μέγαν τοῦτον;`
 
@@ -109,7 +109,7 @@
 
 - **Analytical (OAV):** And God said to Solomon, “Because this was with your heart, and you have not asked-for riches, possessions, and honor, nor [the] life of those-hating you, and also many days you have not asked-for, but you have asked for yourself wisdom and knowledge, that you may judge my people over whom I have made-you-king,
 - **Literary (OLV):** God replied to Solomon, “Because this was your heart’s intention—and you asked neither for wealth, possessions, nor honor, nor for the life of your foes, nor even for many days, but asked for wisdom and knowledge for yourself so that you might govern my people over whom I have made you king—
-- **Dynamic (ODV):** God said to Solomon, “Because this was truly what you wanted in your heart—not wealth, property, or prestige, nor the death of your enemies, nor even a long life, but wisdom and knowledge to govern my people, whom I have placed under your rule—
+- **Dynamic (ODV):** God replied to Solomon, “Because this was in your heart, you did not ask for wealth, possessions, or honor. You did not ask for your enemies’ death or a long life. Instead, you asked for wisdom and knowledge to govern my people, over whom I made you king.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 3 in ch. 1). Idiom הָיְתָה זֹאת עִם־לְבָבֶךָ (‘this was with/in your heart,’ H3824) is a favorite Chronicler expression for settled purpose (cf. 1 Chr 22:7; 28:2; 2 Chr 6:7–8). The triad עֹשֶׁר נְכָסִים וְכָבוֹד (‘riches, possessions, and honor,’ H6239 + Late Biblical Hebrew נְכָסִים H5233 + H3519) expands 1 Kgs 3:11’s wealth motif (Swete renders the first two as a construct phrase πλοῦτον χρημάτων ‘wealth of goods’). Idiom נֶפֶשׁ שֹׂנְאֶיךָ (‘the life of those who hate you,’ H5315 + H8130) means the defeat or death of personal foes.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ θεὸς πρὸς Σαλωμών Ἀνθ᾽ ὧν ἐγένετο τοῦτο ἐν τῇ καρδίᾳ σου, καὶ οὐκ ᾐτήσω πλοῦτον χρημάτων οὐδὲ δόξαν οὐδὲ τὴν ψυχὴν τῶν ὑπεναντίων, καὶ ἡμέρας πολλὰς οὐκ ᾐτήσω, καὶ ᾔτησας σεαυτῷ σοφίαν καὶ σύνεσιν ὅπως κρίνῃς τὸν λαόν μου ἐφ᾽ ὃν ἐβασίλευσά σε ἐπ᾽ αὐτόν·`
 
@@ -118,7 +118,7 @@
 
 - **Analytical (OAV):** the wisdom and the knowledge [are] given to you; and riches and possessions and honor I will give to you, such-as has not been like-it to the kings who [were] before you, and after you there will not be like-it.”
 - **Literary (OLV):** wisdom and knowledge are granted to you. Yet I will also give you wealth, possessions, and honor such as no king before you possessed, and none after you will ever equal.”
-- **Dynamic (ODV):** wisdom and knowledge are yours. Beyond that, I will give you riches, property, and prestige beyond anything a king before you ever held—or any king after you will ever hold.”
+- **Dynamic (ODV):** So wisdom and knowledge are yours. Beyond that, I will give you wealth, possessions, and honor unlike any king before you or after you.”
 - *Exegetical Note:* Both occurrences of לָךְ (‘to you,’ after נָתוּן and after אֶתֶּן) exhibit the Masoretic pausal vocalization of the second-person masculine singular pronominal suffix addressed to Solomon (as in v. 7; note unambiguous masculine forms לְפָנֶיךָ and אַחֲרֶיךָ later in the same verse). Masculine singular Qal passive participle נָתוּן (נָתַן H5414) agrees with the nearer masculine noun הַמַּדָּע (‘knowledge’) or the compound idea (‘is granted’; Swete renders actively δίδωμί σοι ‘I give to you’). Notice that unlike 1 Kgs 3:14, the Chronicler omits the conditional promise of long life, focusing instead on Solomon’s unparalleled splendor as Temple builder.
 - *Septuagint (Swete LXX):* `τὴν σοφίαν καὶ τὴν σύνεσιν δίδωμί σοι, καὶ πλοῦτον καὶ χρήματα καὶ δόξαν δώσω σοι, ὡς οὐκ ἐγενήθη ὅμοιός σοι ἐν τοῖς βασιλεῦσι τοῖς ἔμπροσθέ σου, καὶ μετὰ σὲ οὐκ ἔσται οὕτως.`
 
@@ -127,7 +127,7 @@
 
 - **Analytical (OAV):** So Solomon came from [lit. to] the high-place which [was] in Gibeon [to] Jerusalem, from before [the] tent of meeting; and he reigned over Israel.
 - **Literary (OLV):** Then Solomon returned to Jerusalem from the high place at Gibeon, from before the tent of meeting, and reigned over Israel.
-- **Dynamic (ODV):** Solomon then departed from the tent of meeting at the high place of Gibeon and traveled back to Jerusalem, where he ruled over Israel.
+- **Dynamic (ODV):** Solomon returned from the tent of meeting at the high place of Gibeon to Jerusalem and ruled over Israel.
 - *Exegetical Note:* Textual and grammatical crux: MT reads וַיָּבֹא שְׁלֹמֹה לַבָּמָה אֲשֶׁר־בְּגִבְעוֹן יְרוּשָׁלִַם (‘came to the high place that was at Gibeon, Jerusalem’), followed immediately by מִלִּפְנֵי אֹהֶל מוֹעֵד (‘from before the tent of meeting’). Swete LXX (ἐκ Μαβὰ τῆς ἐν Γαβαὼν τῆς ἐν Ἰερουσαλήμ, with Μαβά a Greek transposition of Βαμά), Syriac, and Vulgate reflect מֵהַבָּמָה (‘from the high place’). Scholars either take MT’s preposition לְ in the archaic West Semitic ablative sense ‘from’ (cognate with Ugaritic l, preserved transparently alongside the literal gloss in OAV and rendered ‘from’ in OLV/ODV) or view לַבָּמָה as an early scribal assimilation to v. 3.
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν Σαλωμὼν ἐκ Μαβὰ τῆς ἐν Γαβαὼν τῆς ἐν Ἰερουσαλὴμ πρὸ προσώπου σκηνῆς μαρτυρίου, καὶ ἐβασίλευσεν ἐπὶ Ἰσραήλ.`
 
@@ -138,7 +138,7 @@
 
 - **Analytical (OAV):** And Solomon gathered chariots and horsemen; and there were to him a thousand and four hundred chariots, and twelve thousand horsemen, and he stationed them in [the] cities of the chariots and with the king in Jerusalem.
 - **Literary (OLV):** Solomon amassed chariots and horsemen; he had fourteen hundred chariots and twelve thousand horsemen, and he stationed them in the chariot cities and alongside the king in Jerusalem.
-- **Dynamic (ODV):** Solomon built up a force of chariots and horsemen; he had fourteen hundred chariots and twelve thousand horsemen, which he stationed in the chariot cities and also near the king in Jerusalem.
+- **Dynamic (ODV):** Solomon amassed chariots and horsemen. He had fourteen hundred chariots and twelve thousand horsemen, stationed in the chariot cities and with the king in Jerusalem.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 3 in ch. 1). Verses 14–17 closely parallel 1 Kgs 10:26–29 (and are largely repeated in 2 Chr 9:25–28), placed early by the Chronicler to illustrate the immediate fulfillment of God’s promise of wealth and honor in v. 12. Collective noun רֶכֶב (H7393, ‘chariots / chariotry’) paired with פָּרָשִׁים (H6571, ‘horsemen / chariot-steeds’; Swete ἱππεῖς). Hiphil וַיַּנִּיחֵם (נוּחַ/יָנַח H3240, ‘stationed / placed them’). Swete renders וְעִם־הַמֶּלֶךְ as καὶ ὁ λαὸς μετὰ τοῦ βασιλέως (‘and the people with the king’), a double translation of unvocalized עם as both ‘people’ (עַם) and ‘with’ (עִם).
 - *Septuagint (Swete LXX):* `Καὶ συνήγαγεν Σαλωμὼν ἅρματα καὶ ἱππεῖς, καὶ ἐγένοντο αὐτῷ χίλια καὶ τετρακόσια ἅρματα καὶ δώδεκα χιλιάδες ἱππέων· καὶ κατέλιπεν αὐτὰ ἐν πόλεσιν τῶν ἁρμάτων, καὶ ὁ λαὸς μετὰ τοῦ βασιλέως ἐν Ἰερουσαλήμ.`
 
@@ -147,7 +147,7 @@
 
 - **Analytical (OAV):** And the king made the silver and the gold in Jerusalem like the stones, and the cedars he made like the sycamores which [are] in the lowland [Shephelah] for abundance.
 - **Literary (OLV):** The king made silver and gold as abundant in Jerusalem as stones, and cedar wood as plentiful as the sycamore trees in the Shephelah.
-- **Dynamic (ODV):** The king made silver and gold as commonplace in Jerusalem as stones, and cedar wood as abundant as the sycamore-fig trees in the western foothills.
+- **Dynamic (ODV):** The king made silver and gold as common in Jerusalem as stones, and cedar as plentiful as the sycamore-fig trees in the foothills.
 - *Exegetical Note:* Compared with 1 Kgs 10:27 (which mentions only silver), the Chronicler adds וְאֶת־הַזָּהָב (‘and the gold’; Swete reverses the order to ‘gold and silver’ and inserts ἐν τῇ Ἰουδαίᾳ ‘in Judea’ after cedars). שִׁקְמִים (H8256, Ficus sycomorus) are hardy, prolific sycamore-fig trees characteristic of הַשְּׁפֵלָה (‘the Shephelah / western lowland foothills,’ H8219), contrasting vividly with imported Lebanese cedar (אֲרָזִים H730).
 - *Septuagint (Swete LXX):* `καὶ ἔθηκεν ὁ βασιλεὺς τὸ χρυσίον καὶ τὸ ἀργύριον ἐν Ἰερουσαλὴμ ὡς λίθους, καὶ τὰς κέδρους ἐν τῇ Ἰουδαίᾳ ὡς συκαμίνους τὰς ἐν τῇ πεδινῇ εἰς πλῆθος.`
 
@@ -156,7 +156,7 @@
 
 - **Analytical (OAV):** And [the] export of the horses which [belonged] to Solomon [was] from Egypt and from Kue; [the] traders of the king would take [them] from Kue at a price.
 - **Literary (OLV):** Solomon’s horses were brought out of Egypt and Kue; the royal merchants acquired them from Kue at a set price.
-- **Dynamic (ODV):** Solomon’s horses were imported from Egypt and Kue, where the royal merchants bought them at a set price.
+- **Dynamic (ODV):** Solomon’s horses came from Egypt and Kue. The royal merchants bought them there at a set price.
 - *Exegetical Note:* Important historical-geographic crux: MT מִקְוֵא (2×; spelled מִקְוֵה in 1 Kgs 10:28) consists of preposition מִן (‘from’) + proper toponym קְוֵא (Kue/Que, eastern Cilicia in southern Anatolia, famed in Neo-Assyrian records for horse breeding). Older interpretations read מִקְוֶה (H4723) as a common noun (‘in droves / by company’), while Swete LXX misunderstands the two occurrences as καὶ ἡ τιμή (‘and the price’) and πορεύεσθαι (‘to go’). מוֹצָא (H4161, literally ‘place/act of going forth / export’) denotes the source from which Solomon’s traders (סֹחֲרֵי הַמֶּלֶךְ, Qal participle of סָחַר H5503) acquired horses.
 - *Septuagint (Swete LXX):* `καὶ ἡ ἔξοδος τῶν ἱππέων τῷ Σαλωμὼν ἐξ Αἰγύπτου, καὶ ἡ τιμὴ τῶν ἐμπόρων τοῦ βασιλέως· πορεύεσθαι ἠγόραζον.`
 
@@ -165,7 +165,7 @@
 
 - **Analytical (OAV):** And they brought-up and exported from Egypt a chariot for six hundred [shekels of] silver, and a horse for a hundred and fifty; and thus for all [the] kings of the Hittites and [the] kings of Aram by their hand they would export [them].
 - **Literary (OLV):** A chariot brought out of Egypt fetched six hundred shekels of silver, and a horse a hundred and fifty; in the same way, through these traders, they were exported to all the kings of the Hittites and the kings of Aram.
-- **Dynamic (ODV):** They brought a chariot up from Egypt for six hundred shekels of silver and a horse for a hundred and fifty; and in the same way, these royal traders exported them to all the kings of the Hittites and the kings of Aram.
+- **Dynamic (ODV):** They imported a chariot from Egypt for six hundred shekels of silver and a horse for one hundred fifty. They exported them the same way to all the Hittite and Aramean kings.
 - *Exegetical Note:* Illustrates Solomon’s lucrative role as commercial broker between Egypt (famed for lightweight war chariots, מֶרְכָּבָה H4818) and the northern Neo-Hittite city-states (מַלְכֵי הַחִתִּים, e.g., Carchemish and Hamath) and Aramean kingdoms (מַלְכֵי אֲרָם; Swete βασιλεῦσιν Συρίας ‘kings of Syria’). The price unit ‘shekels’ is idiomatically implied after numerals before כֶּסֶף (‘silver,’ H3701); a chariot cost four times a single horse (600 vs. 150 shekels). Closing idiom בְּיָדָם יוֹצִיאוּ (‘by their hand they exported,’ Hiphil of יָצָא H3318) refers to the king’s traders acting as intermediaries.
 - *Septuagint (Swete LXX):* `καὶ ἐνέβαινον καὶ ἐξῆγον ἐξ Αἰγύπτου ἅρμα ἓν ἑξακοσίων ἀργυρίου, καὶ ἵππον ἑκατὸν καὶ πεντήκοντα· καὶ οὕτως πᾶσιν τοῖς βασιλεῦσιν τῶν Χετταίων καὶ βασιλεῦσιν Συρίας ἐν χερσὶν αὐτῶν ἔφερον.`
 
@@ -176,7 +176,7 @@
 
 - **Analytical (OAV):** Now Solomon gave-word to build a house for [the] name of YHWH, and a house for his kingdom.
 - **Literary (OLV):** Solomon then determined to build a house for the name of Yahweh and a palace for his kingdom.
-- **Dynamic (ODV):** Then Solomon resolved to build a temple for the name of Yahweh and a royal palace for his own kingdom.
+- **Dynamic (ODV):** Then Solomon decided to build a temple for Yahweh’s name and a royal palace for himself.
 - *Exegetical Note:* Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Chapter-boundary and verse-numbering shift: MT 1:18 corresponds to Swete LXX (2 Paralipomena) 2:1 and English versions 2:1, where Codex Vaticanus reads Καὶ εἶπεν Σαλωμὼν τοῦ οἰκοδομῆσαι οἶκον τῷ ὀνόματι Κυρίου καὶ οἶκον τῇ βασιλείᾳ αὐτοῦ (‘And Solomon gave word to build a house for the name of the Lord and a house for his kingdom’). Hebrew idiom אָמַר + לְ + infinitive construct (וַיֹּאמֶר ... לִבְנוֹת) expresses formal royal resolve or decree (‘gave word / purposed to build’; cf. 1 Kgs 5:19 [EV 5:5]). Parallel phrases בַּיִת לְשֵׁם יְהוָה (‘a house for the name of Yahweh,’ reflecting Deuteronomic Name theology, Deut 12:5, 11) and בַּיִת לְמַלְכוּתוֹ (‘a house for his kingdom,’ i.e., royal palace) frame the entire building program of chs. 2–8.
 
 # 2 Chronicles — Chapter 2
@@ -188,7 +188,7 @@
 
 - **Analytical (OAV):** And Solomon counted seventy thousand men [as] burden-bearers, and eighty thousand men [as] stonecutters in the hill-country, and overseers over them three thousand and six hundred.
 - **Literary (OLV):** Solomon numbered seventy thousand men as carriers and eighty thousand as stonecutters in the hill country, with three thousand six hundred overseers above them.
-- **Dynamic (ODV):** Solomon conscripted seventy thousand men as carriers, eighty thousand as stonecutters in the hill country, and three thousand six hundred foremen to supervise them.
+- **Dynamic (ODV):** Solomon assigned seventy thousand men as carriers, eighty thousand as stonecutters in the hills, and three thousand six hundred foremen to oversee them.
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 2: vv. 1, 2, 10, 16). Chapter 2 overview: 17 prose verses (327 Hebrew words), 5 occurrences of the Tetragrammaton (יְהוָה, H3068, at vv. 3 [2×], 10, 11 [2×]: rendered YHWH in OAV and Yahweh in OLV/ODV), 5 occurrences of Elohim (אֱלֹהִים, H430), 0 occurrences of H3069, H3050, or H136, and 0 Masoretic Ketiv/Qere pairs. Verse-numbering shift throughout chapter 2: because MT 1:18 stands as 2:1 in Swete LXX (2 Paralipomena) and English versions, every verse of MT 2:1–17 corresponds to Swete LXX and EV 2:2–18. Here MT 2:1 corresponds to Swete LXX 2:2 (καὶ συνήγαγεν Σαλωμὼν ἑβδομήκοντα χιλιάδας ἀνδρῶν ‘and Solomon gathered seventy thousand men,’ omitting סַבָּל ‘burden-bearer’ H5449). The labor force totals 153,600 (70,000 + 80,000 + 3,600), forming a structural inclusio with vv. 16–17; Piel participle מְנַצְּחִים (נָצַח H5329, ‘overseers / foremen’) numbers 3,600 here (compare 1 Kgs 5:30 [EV 5:16], which counts 3,300 overseers alongside 550 chief officers in 1 Kgs 9:23 vs. 250 in 2 Chr 8:10—both totaling 3,850 supervisors).
 - *Septuagint (Swete LXX):* `Καὶ εἶπεν Σαλωμὼν τοῦ οἰκοδομῆσαι οἶκον τῷ ὀνόματι Κυρίου καὶ οἶκον τῇ βασιλείᾳ αὐτοῦ.`
 
@@ -199,7 +199,7 @@
 
 - **Analytical (OAV):** And Solomon sent to Huram king of Tyre, saying, “As you dealt with David my father and sent to him cedars to build for himself a house to dwell in—
 - **Literary (OLV):** Solomon sent a message to Huram, king of Tyre: “As you acted toward my father David, sending him cedar timber to build a palace to live in, do the same for me.
-- **Dynamic (ODV):** Then Solomon sent this message to King Huram of Tyre: “Deal with me as you dealt with my father David when you sent him cedar timber to build his royal palace.
+- **Dynamic (ODV):** Solomon sent this message to King Huram of Tyre: “Deal with me as you dealt with my father David when you sent cedar to build his palace.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 2). Verse-numbering shift: corresponds to Swete LXX 2:3 (EV 2:3; Καὶ ἀπέστειλεν Σαλωμὼν πρὸς Χειρὰμ βασιλέα Τύρου). Chronicles consistently spells the Phoenician king’s name חוּרָם (Huram, H2361), whereas 1 Kings 5 spells it חִירָם (Hiram; Swete Χειράμ). Hebrew opens with an elliptical comparative clause (כַּאֲשֶׁר עָשִׂיתָ ... ‘As you dealt with David my father ...’), leaving the implied apodosis (‘so deal with me,’ supplied gracefully in OLV/ODV while preserving the unfinished protasis in OAV) before introducing Solomon’s temple project in v. 3 (cf. 1 Chr 14:1).
 - *Septuagint (Swete LXX):* `καὶ συνήγαγεν Σαλωμὼν ἑβδομήκοντα χιλιάδας ἀνδρῶν καὶ ὀγδοήκοντα χιλιάδας λατόμων ἐν τῷ ὄρει, καὶ οἱ ἐπιστάται ἐπ᾽ αὐτῶν τρισχίλιοι ἑξακόσιοι.`
 
@@ -208,7 +208,7 @@
 
 - **Analytical (OAV):** behold, I [am] building a house for [the] name of YHWH my God, to consecrate [it] to him, to burn before him incense of fragrant-spices, and [the] continual row [of bread], and burnt-offerings for the morning and for the evening, for the Sabbaths and for the new-moons and for [the] appointed-festivals of YHWH our God; forever [is] this upon Israel.
 - **Literary (OLV):** I am now about to build a house for the name of Yahweh my God, dedicating it to him for the burning of fragrant incense before him, for the continual arrangement of the bread of the Presence, and for morning and evening burnt offerings, on Sabbaths, new moons, and the appointed festivals of Yahweh our God—a lasting statute for Israel.
-- **Dynamic (ODV):** I am now preparing to build a temple for the name of Yahweh my God and dedicate it to him—a place for burning fragrant incense before him, for setting out the continual bread of the Presence, and for offering burnt offerings every morning and evening, as well as on the Sabbaths, the new moon festivals, and the appointed feasts of Yahweh our God. This is a permanent obligation for Israel.
+- **Dynamic (ODV):** I am preparing to build a temple for the name of Yahweh my God and dedicate it to him. Fragrant incense will burn before him there. The bread of the Presence will be set out continually. Morning and evening burnt offerings will be offered, along with those for Sabbaths, New Moons, and the appointed feasts of Yahweh our God. This is a lasting decree for Israel.
 - *Exegetical Note:* Divine Name: 2× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verse-numbering shift: corresponds to Swete LXX 2:4 (EV 2:4), where Codex Vaticanus adds ὁ υἱὸς αὐτοῦ (‘I, his son’) after ἐγώ, omits סַמִּים (‘fragrant spices,’ H5561), and adds διὰ παντός (‘continually’) to the burnt offerings. Expanding markedly on 1 Kgs 5:17–19 [EV 5:3–5], the Chronicler presents Solomon explaining Israel’s daily and seasonal Torah liturgy to a foreign king: קְטֹרֶת־סַמִּים (‘fragrant incense,’ Exod 30:7–8, 34), מַעֲרֶכֶת תָּמִיד (‘continual row [of bread of the Presence],’ H4635 + H8548, Lev 24:5–9; Swete πρόθεσιν διὰ παντός), daily morning/evening burnt offerings (Exod 29:38–42), and the three calendrical tiers of Sabbaths, new moons (חֳדָשִׁים H2320), and appointed festivals (מוֹעֲדֵי H4150; Num 28–29).
 - *Septuagint (Swete LXX):* `Καὶ ἀπέστειλεν Σαλωμὼν πρὸς Χειρὰμ βασιλέα Τύρου λέγων Ὡς ἐποίησας μετὰ τοῦ πατρός μου Δαυεὶδ καὶ ἀπέστειλας αὐτῷ κέδρους τοῦ οἰκοδομῆσαι αὑτῷ οἶκον κατοικῆσαι ἐν αὐτῷ,`
 
@@ -217,7 +217,7 @@
 
 - **Analytical (OAV):** And the house which I [am] building [is] great, for greater [is] our God than all the gods.
 - **Literary (OLV):** The house I am building will be great, because our God is greater than all the gods.
-- **Dynamic (ODV):** The temple I am going to build will be magnificent, because our God is greater than all other gods.
+- **Dynamic (ODV):** The temple I will build will be great, because our God is greater than all gods.
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:5 (EV 2:5; καὶ ὁ οἶκος ὃν ἐγὼ οἰκοδομῶ μέγας, ὅτι μέγας ὁ θεὸς ἡμῶν παρὰ πάντας τοὺς θεούς). Notice both singular and plural uses of אֱלֹהִים (H430) within a single clause: אֱלֹהֵינוּ (‘our God’) contrasted via comparative preposition מִן with מִכָּל־הָאֱלֹהִים (‘than all the gods’), echoing classic Israelite hymnic confession (Exod 18:11; Ps 95:3; 135:5).
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ ἐγὼ ὁ υἱὸς αὐτοῦ οἰκοδομῶ οἶκον τῷ ὀνόματι Κυρίου θεοῦ μου, ἁγιάσαι αὐτὸν αὐτῷ τοῦ θυμιᾷν ἀπέναντι αὐτοῦ θυμίαμα καὶ πρόθεσιν διὰ παντός, καὶ τοῦ ἀναφέρειν ὁλοκαυτώματα διὰ παντὸς τὸ πρωὶ καὶ τὸ δεὶλης, καὶ ἐν τοῖς σαββάτοις καὶ ἐν ταῖς νουμηνίαις καὶ ἐν ταῖς ἑορταῖς τοῦ κυρίου θεοῦ ἡμῶν, εἰς τὸν αἰῶνα τοῦτο ἐπὶ τὸν Ἰσραήλ.`
 
@@ -226,7 +226,7 @@
 
 - **Analytical (OAV):** Yet who can retain strength to build for him a house, seeing-that the heavens and [the] heavens of the heavens cannot contain him? And who [am] I that I should build for him a house, except to burn-incense before him?
 - **Literary (OLV):** Yet who has the strength to build him a house, when the heavens—even the highest heavens—cannot contain him? And who am I that I should build him a house, except to burn incense before him?
-- **Dynamic (ODV):** Yet who has the capacity to build a house for him, when even the heavens and the highest heavens cannot contain him? And who am I to build him a temple, except as a place to burn incense in his presence?
+- **Dynamic (ODV):** Yet who can build a house for him? Even the heavens and the highest heavens cannot contain him. Who am I to build him a temple, except to burn incense before him?
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:6 (EV 2:6), which softens MT’s spatial language לֹא יְכַלְכְּלֻהוּ (‘cannot contain him,’ Pilpel of כּוּל H3557) to οὐ φέρουσιν αὐτοῦ τὴν δόξαν (‘cannot bear his glory’). Idiom עָצַר כֹּחַ (‘retain strength / be able,’ H6113 + H3581 כֹּחַ I ‘strength,’ never homograph כֹּחַ II ‘chameleon’) is characteristic of Late Biblical Hebrew (cf. 2 Chr 13:20; 22:9; Dan 10:8, 16; 11:6). Solomon’s theological qualification anticipates his great dedication prayer in 2 Chr 6:18 (1 Kgs 8:27): the Temple does not confine the transcendent Creator, but provides a consecrated place לְהַקְטִיר לְפָנָיו (‘to burn incense / make smoke-offerings before him,’ H6999).
 - *Septuagint (Swete LXX):* `καὶ ὁ οἶκος ὃν ἐγὼ οἰκοδομῶ μέγας, ὅτι μέγας ὁ θεὸς ἡμῶν παρὰ πάντας τοὺς θεούς.`
 
@@ -235,7 +235,7 @@
 
 - **Analytical (OAV):** And now send to me a skilled man to work in the gold and in the silver and in the bronze and in the iron, and in the purple and crimson and blue, and knowing [how] to engrave engravings, with the skilled-men who [are] with me in Judah and in Jerusalem, whom David my father prepared.
 - **Literary (OLV):** Send me, therefore, a craftsman skilled to work in gold, silver, bronze, and iron, and in purple, crimson, and blue yarn, practiced also in engraving, to labor beside the skilled artisans here with me in Judah and Jerusalem whom my father David prepared.
-- **Dynamic (ODV):** Therefore, send me a master craftsman skilled in working with gold, silver, bronze, and iron, as well as purple, crimson, and blue fabrics, and experienced in engraving, to work alongside the skilled artisans here with me in Judah and Jerusalem whom my father David recruited.
+- **Dynamic (ODV):** So send me a craftsman skilled in gold, silver, bronze, iron, and purple, crimson, and blue fabrics, and experienced in engraving. He will work with the skilled artisans in Judah and Jerusalem whom my father David provided.
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:7 (EV 2:7), which omits תְּכֵלֶת (‘blue / violet,’ H8504) from the textile triad. אִישׁ־חָכָם (‘skilled / wise man,’ H2450) invokes artisanal wisdom echoing Bezalel and Oholiab (Exod 31:3–6; 35:31–35). Late Biblical Hebrew textile vocabulary appears in אַרְגְּוָן (H710, Aramaic-influenced spelling of classical אַרְגָּמָן ‘purple,’ which returns in v. 13) and כַּרְמִיל (H3758, ‘crimson / carmine,’ replacing Pentateuchal תּוֹלַעַת שָׁנִי). Cognate phrase לְפַתֵּחַ פִּתּוּחִים (Piel of פָּתַח II H6605 + H6603, ‘to engrave engravings’) denotes relief carving and chased metalwork. David’s prior preparation of artisans (הֵכִין) refers back to 1 Chr 22:15.
 - *Septuagint (Swete LXX):* `καὶ τίς ἰσχύσει οἰκοδομῆσαι αὐτῷ οἶκον; ὅτι ὁ οὐρανὸς καὶ ὁ οὐρανὸς τοῦ οὐρανοῦ οὐ φέρουσιν αὐτοῦ τὴν δόξαν· καὶ τίς ἐγὼ οἰκοδομῶν αὐτῷ οἶκον; ὅτι ἀλλ᾽ ἢ τοῦ θυμιᾷν κατέναντι αὐτοῦ.`
 
@@ -244,7 +244,7 @@
 
 - **Analytical (OAV):** And send to me timbers of cedars, cypresses, and algum-trees from the Lebanon, for I myself know that your servants know [how] to cut timbers of Lebanon; and behold, my servants [shall be] with your servants,
 - **Literary (OLV):** Send me cedar, cypress, and algum timber from Lebanon as well, for I know your servants are practiced in felling the timber of Lebanon. My own servants will join your servants
-- **Dynamic (ODV):** Also send me cedar, cypress, and algum timber from Lebanon, because I know how skilled your men are at felling Lebanese timber. My own servants will work alongside yours
+- **Dynamic (ODV):** Send me cedar, cypress, and algum timber from Lebanon as well. I know your men are skilled at cutting Lebanese timber. My servants will work with yours
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:8 (EV 2:8), which renders אַלְגּוּמִּים as πεύκινα (‘pine’) and reverses the closing pronouns to οἱ παῖδές σου μετὰ τῶν παίδων μου (‘your servants with my servants’). Timber triad: אֲרָזִים (‘cedars,’ H730), בְּרוֹשִׁים (‘cypresses / junipers,’ H1265), and אַלְגּוּמִּים (‘algum trees,’ H418, metathesized spelling of אַלְמֻגִּים ‘almug’ in 1 Kgs 10:11–12). While 2 Chr 9:10–11 notes later shipments of algum wood from Ophir, here prized algum/juniper timber is sourced through Phoenician depots in Lebanon (הַלְּבָנוֹן H3844). The verbless clause וְהִנֵּה עֲבָדַי עִם־עֲבָדֶיךָ flows directly into the purpose infinitive opening v. 8.
 - *Septuagint (Swete LXX):* `καὶ νῦν ἀπόστειλόν μοι ἄνδρα σοφὸν καὶ εἰδότα τοῦ ποιῆσαι ἐν τῷ χρυσίῳ καὶ ἐν τῷ ἀργυρίῳ, ἐν τῷ χαλκῷ καὶ ἐν τῷ σιδήρῳ καὶ ἐν τῇ πορφύρᾳ καὶ ἐν τῷ κοκκίνῳ, καὶ ἐπιστάμενον γλύψαι γλυφὴν μετὰ τῶν σοφῶν τῶν μετ᾽ ἐμοῦ ἐν Ἰούδᾳ καὶ ἐν Ἰερουσαλήμ, ἃ ἡτοίμασεν Δαυεὶδ ὁ πατήρ μου.`
 
@@ -253,7 +253,7 @@
 
 - **Analytical (OAV):** even to prepare for me timbers in abundance, for the house which I [am] building [shall be] great and wonderful.
 - **Literary (OLV):** in preparing timber for me in great supply, since the house I am building will be great and wondrous.
-- **Dynamic (ODV):** to prepare an abundant supply of timber for me, since the temple I am building will be vast and extraordinary.
+- **Dynamic (ODV):** to prepare plenty of timber for me. The temple I am building will be great and wondrous.
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:9 (EV 2:9), which inserts πορεύσονται (‘they will go’) before ἑτοιμάσαι (‘to prepare’) to smooth the Hebrew infinitival continuation from v. 7, and renders גָּדוֹל וְהַפְלֵא as μέγας καὶ ἔνδοξος (‘great and glorious’). Rare syntactic pairing: adjective גָּדוֹל (‘great,’ H1419) coordinated with Hiphil infinitive absolute הַפְלֵא (פָּלָא H6381, literally ‘making extraordinary / wonderful,’ used adverbially or predicatively, cf. Isa 29:14; Joel 2:26).
 - *Septuagint (Swete LXX):* `καὶ ἀπόστειλόν μοι ξύλα κέδρινα καὶ ἀρκεύθινα καὶ πεύκινα ἐκ τοῦ Λιβάνου, ὅτι ἐγὼ οἶδα ὡς οἱ δοῦλοί σου οἴδασιν κόπτειν ξύλα ἐκ τοῦ Λιβάνου· καὶ ἰδοὺ οἱ παῖδές σου μετὰ τῶν παίδων μου`
 
@@ -262,7 +262,7 @@
 
 - **Analytical (OAV):** And behold, to the woodcutters, to those-felling the trees, I have given beaten wheat for your servants—twenty thousand kors—and barley, twenty thousand kors, and wine, twenty thousand baths, and oil, twenty thousand baths.”
 - **Literary (OLV):** As for the woodcutters who fell the trees, I am supplying your servants with twenty thousand kors of beaten wheat, twenty thousand kors of barley, twenty thousand baths of wine, and twenty thousand baths of oil.”
-- **Dynamic (ODV):** As provisions for your woodcutters who fell the timber, I will supply twenty thousand kors of crushed wheat, twenty thousand kors of barley, twenty thousand baths of wine, and twenty thousand baths of oil.”
+- **Dynamic (ODV):** To feed your woodcutters who fell the timber, I will supply twenty thousand kors of crushed wheat and twenty thousand of barley. I will also send twenty thousand baths of wine and twenty thousand of oil.”
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:10 (EV 2:10), where Codex Vaticanus accidentally omits the final item (‘twenty thousand baths of oil’) by homoioteleuton on εἴκοσι χιλιάδας (‘twenty thousand’). Performative/epistolary Qatal נָתַתִּי (‘I have given / I hereby assign’). Crux on חִטִּים מַכּוֹת: מַכּוֹת (H4347, from נָכָה ‘strike/beat’) denotes ‘beaten / crushed / threshed wheat’ (compare parallel 1 Kgs 5:25 [EV 5:11] מַכֹּלֶת ‘food/provisions,’ a one-letter consonantal variation reflected in Swete’s conflated reading εἰς βρώματα ... σῖτον εἰς δόματα ‘for food ... wheat for gifts’). Measures: one כֹּר (‘kor,’ H3734) equaled roughly 220 liters (~6 bushels), and one בַּת (‘bath,’ H1324) equaled roughly 22 liters (~6 gallons).
 - *Septuagint (Swete LXX):* `πορεύσονται ἑτοιμάσαι μοι ξύλα εἰς πλῆθος, ὅτι ὁ οἶκος ὃν ἐγὼ οἰκοδομῶ μέγας καὶ ἔνδοξος.`
 
@@ -273,7 +273,7 @@
 
 - **Analytical (OAV):** Then Huram king of Tyre answered in writing and sent to Solomon: “Because-of [the] love of YHWH for his people, he has set you over them [as] king.”
 - **Literary (OLV):** Huram, king of Tyre, replied in writing and sent word to Solomon: “Because Yahweh loves his people, he has set you over them as king.”
-- **Dynamic (ODV):** King Huram of Tyre sent this written reply to Solomon: “Because Yahweh loves his people, he has placed you over them as king.”
+- **Dynamic (ODV):** King Huram of Tyre replied in writing to Solomon: “Because Yahweh loves his people, he has made you king over them.”
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 2). Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verse-numbering shift: corresponds to Swete LXX 2:11 (EV 2:11; καὶ εἶπεν Χειρὰμ βασιλεὺς Τύρου ἐν γραφῇ). Prepositional phrase בִּכְתָב (‘in writing / in a letter,’ כָּתָב H3791, Late Biblical Hebrew administrative term) underscores official royal diplomacy. בְּאַהֲבַת יְהוָה אֶת־עַמּוֹ (‘because of Yahweh’s love for his people,’ verbal noun אַהֲבָה H160 governing direct-object marker אֶת) anticipates the Queen of Sheba’s nearly identical confession in 2 Chr 9:8 (1 Kgs 10:9).
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ τοῖς ἐργαζομένοις τοῖς κόπτουσιν ξύλα εἰς βρώματα δέδωκα σῖτον εἰς δόματα τοῖς παισίν σου, κόρων εἴκοσι χιλιάδας, καὶ κριθῶν κόρων εἴκοσι χιλιάδας, καὶ οἴνου μέτρων εἴκοσι χιλιάδας.`
 
@@ -282,7 +282,7 @@
 
 - **Analytical (OAV):** And Huram said, “Blessed [be] YHWH, God of Israel, who made the heavens and the earth, who has given to David the king a wise son, knowing discretion and understanding, who will build a house for YHWH and a house for his kingdom.
 - **Literary (OLV):** Huram continued: “Blessed be Yahweh, God of Israel, maker of the heavens and the earth, who has given King David a wise son, gifted with discretion and understanding, who will build a house for Yahweh and a palace for his own kingdom.
-- **Dynamic (ODV):** He added: “May Yahweh, the God of Israel, who made the heavens and the earth, be blessed! He has given King David a wise son, endowed with insight and understanding, who will build a temple for Yahweh and a royal palace for his own kingdom.
+- **Dynamic (ODV):** He added, “Blessed be Yahweh, the God of Israel, who made heaven and earth! He has given King David a wise son, full of insight and understanding, to build a temple for Yahweh and a royal palace for himself.
 - *Exegetical Note:* Divine Name: 2× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verse-numbering shift: corresponds to Swete LXX 2:12 (EV 2:12; omits הַמֶּלֶךְ ‘the king’ after David). In Chronicles, the Phoenician king extends 1 Kgs 5:21 [EV 5:7]’s blessing into a full universalist creation doxology—אֲשֶׁר עָשָׂה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ (‘who made the heavens and the earth,’ cf. Ps 115:15; 121:2; 124:8; 134:3; 146:6). Pair שֵׂכֶל וּבִינָה (‘discretion/insight and understanding,’ H7922 + H998) echoes David’s prayer for Solomon in 1 Chr 22:12.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Χειρὰμ βασιλεὺς Τύρου ἐν γραφῇ καὶ ἀπέστειλεν πρὸς Σαλωμών Ἐν τῷ ἀγαπῆσαι Κύριον τὸν λαὸν αὐτοῦ ἔδωκέν σε ἐπ᾽ αὐτοὺς βασιλέα.`
 
@@ -291,7 +291,7 @@
 
 - **Analytical (OAV):** And now I have sent a skilled man, knowing understanding, Huram-abi [lit. Huram my master-father],
 - **Literary (OLV):** I now send a skilled craftsman, a man of understanding, Huram-abi,
-- **Dynamic (ODV):** Now I am sending you a master craftsman endowed with great understanding, named Huram-abi.
+- **Dynamic (ODV):** Now I am sending you a skilled craftsman of great understanding, Huram-abi.
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:13 (EV 2:13; καὶ νῦν ἀπέσταλκά σοι ἄνδρα σοφὸν καὶ εἰδότα σύνεσιν τὸν Χειρὰμ τὸν πατέρα μου ‘Hiram my father’). Famous lexical crux on לְחוּרָם אָבִי: prefixed לְ acts as the Late Biblical Hebrew direct-object marker (cf. 1 Chr 18:10; 2 Chr 17:7), while אָבִי (H1, literally ‘my father’; cf. 4:16 חוּרָם אָבִיו ‘Huram his master-father’) functions either as an ancient Near Eastern honorific title for a senior royal master craftsman or counselor (cf. Gen 45:8 ‘a father to Pharaoh’; Judg 17:10; 2 Kgs 6:21) or as part of the proper designation Huram-abi (distinct from King Huram of Tyre himself; cf. 1 Kgs 7:13). Epistolary Qatal שָׁלַחְתִּי (‘I have sent / I am sending’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Χειράμ Εὐλογητὸς Κύριος ὁ θεὸς Ἰσραὴλ ὃς ἐποίησεν τὸν οὐρανὸν καὶ τὴν γῆν, ὃς ἔδωκεν τῷ Δαυεὶδ υἱὸν σοφὸν καὶ ἐπιστάμενον σύνεσιν καὶ ἐπιστήμην, ὃς οἰκοδομήσει οἶκον τῷ κυρίῳ καὶ οἶκον τῇ βασιλείᾳ αὐτοῦ.`
 
@@ -300,7 +300,7 @@
 
 - **Analytical (OAV):** [the] son of a woman from [the] daughters of Dan, and his father [was] a Tyrian man; knowing [how] to work in the gold and in the silver, in the bronze, in the iron, in the stones and in the wood, in the purple, in the blue, and in the fine-linen, and in the crimson, and to engrave every engraving, and to devise every design which shall be given to him, with your skilled-men and [the] skilled-men of my lord David your father.
 - **Literary (OLV):** son of a woman from the daughters of Dan, whose father was a Tyrian. He knows how to work in gold, silver, bronze, iron, stone, and wood, as well as in purple, blue, fine linen, and crimson; he knows how to engrave every kind of carving and devise every design entrusted to him, alongside your own skilled artisans and those of my lord, your father David.
-- **Dynamic (ODV):** His mother is from the tribe of Dan and his father is a man of Tyre. He is an expert in working with gold, silver, bronze, iron, stone, and wood, as well as purple, blue, and crimson fabrics and fine linen. He can execute any kind of engraving and carry out any artistic design entrusted to him, working together with your own skilled artisans and those of my lord, your father David.
+- **Dynamic (ODV):** His mother is from Dan and his father is a man of Tyre. He works skillfully in gold, silver, bronze, iron, stone, wood, purple, blue, crimson, and fine linen. He can do any engraving and carry out any design given to him. He will work with your craftsmen and those of my lord, your father David.
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:14 (EV 2:14), which inserts καὶ ὑφαίνειν (‘and to weave’) before the four textiles and renders passive יִנָּתֶן־לוֹ (‘may be given to him’) actively as ὅσα ἂν δῷς αὐτῷ (‘whatever you may give to him’). Huram-abi’s mother is here from ‘the daughters of Dan’ (compare 1 Kgs 7:14 ‘a widow of the tribe of Naphtali’—harmonized geographically because Dan relocated into Naphtali’s northern frontier, Judg 18, while also evoking Oholiab of Dan, Exod 31:6). The craftsmanship list expands Solomon’s request (v. 6) with stone, wood, and fine linen (בּוּץ H948, Late Biblical Hebrew byssus), and directly quotes Bezalel’s call in Exod 31:4 and 35:32 (לַחְשֹׁב כָּל־מַחֲשָׁבֶת ‘to devise every design’). Note אֲדֹנִי (‘my lord,’ H113, human royal honorific for King David).
 - *Septuagint (Swete LXX):* `καὶ νῦν ἀπέσταλκά σοι ἄνδρα σοφὸν καὶ εἰδότα σύνεσιν τὸν Χειρὰμ τὸν πατέρα μου·`
 
@@ -309,7 +309,7 @@
 
 - **Analytical (OAV):** Now therefore, the wheat and the barley, the oil and the wine, of which my lord has spoken, let him send to his servants.
 - **Literary (OLV):** So now, the wheat and barley, oil and wine of which my lord spoke—let him send them to his servants.
-- **Dynamic (ODV):** Now, therefore, let my lord send to his servants the wheat, barley, oil, and wine that he promised.
+- **Dynamic (ODV):** So let my lord send his servants the wheat, barley, oil, and wine he promised.
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:15 (EV 2:15; καὶ νῦν τὸν σῖτον καὶ τὴν κριθὴν καὶ τὸ ἔλαιον καὶ τὸν οἶνον, ἃ εἶπεν ὁ κύριός μου, ἀποστειλάτω τοῖς παισὶν αὐτοῦ). Fronted casus pendens lists all four commodities from v. 9 (reversing wine and oil to oil and wine), followed by deferential third-person diplomatic Qal jussive יִשְׁלַח (‘let him send,’ שָׁלַח H7971), with אֲדֹנִי (‘my lord,’ H113) addressing Solomon.
 - *Septuagint (Swete LXX):* `ἡ μήτηρ αὐτοῦ ἀπὸ θυγατέρων Δάν, καὶ ὁ πατὴρ αὐτοῦ ἀνὴρ Τύριος, εἰδότα ποιῆσαι ἐν χρυσίῳ καὶ ἐν ἀργυρίῳ καὶ ἐν χαλκῷ καὶ ἐν σιδήρῳ, ἐν λίθοις καὶ ξύλοις, καὶ ὑφαίνειν ἐν τῇ πορφύρᾳ καὶ ἐν τῇ ὑακίνθῳ καὶ ἐν τῇ βύσσῳ καὶ ἐν τῷ κοκκίνῳ, καὶ γλύψαι γλυφάς, καὶ διανοεῖσθαι πᾶσαν διανόησιν, ὅσα ἂν δῷς αὐτῷ μετὰ τῶν σοφῶν σου καὶ σοφῶν Δαυεὶδ κυρίου μου πατρός σου.`
 
@@ -318,7 +318,7 @@
 
 - **Analytical (OAV):** And we ourselves will cut trees from the Lebanon according-to all your need, and we will bring them to you [as] rafts upon [the] sea of Joppa, and you yourself shall bring them up [to] Jerusalem.”
 - **Literary (OLV):** And we will fell all the timber you require from Lebanon and bring it down to you as rafts over the sea to Joppa; from there you will carry it up to Jerusalem.”
-- **Dynamic (ODV):** We will cut all the timber you need from Lebanon and float it to you on rafts along the coast to Joppa, and from there you can transport it up to Jerusalem.”
+- **Dynamic (ODV):** We will cut all the timber you need from Lebanon and float it as rafts by sea to Joppa. You can haul it from there up to Jerusalem.”
 - *Exegetical Note:* Verse-numbering shift: corresponds to Swete LXX 2:16 (EV 2:16; καὶ ἡμεῖς κόψομεν ξύλα ἐκ τοῦ Λιβάνου κατὰ πᾶσαν τὴν χρείαν σου, καὶ ἄξομεν αὐτὰ σχεδίαις ἐπὶ θάλασσαν Ἰόππης). Contains two biblical hapax legomena: צֹרֶךְ (‘need,’ H6878, common in later Hebrew and Aramaic) and רַפְסֹדוֹת (‘rafts,’ H7513; Swete σχεδίαις, replacing דֹּבְרוֹת in 1 Kgs 5:23 [EV 5:9]). Unlike 1 Kings 5, Chronicles explicitly names the Mediterranean port of Joppa (יָפוֹ H3305, ~35 miles / 56 km northwest of Jerusalem; cf. Ezra 3:7), from which the logs were hauled inland up into the Judean hills (Hiphil תַּעֲלֶה ‘bring up,’ עָלָה H5927).
 - *Septuagint (Swete LXX):* `καὶ νῦν τὸν σῖτον καὶ τὴν κριθὴν καὶ τὸ ἔλαιον καὶ τὸν οἶνον, ἃ εἶπεν ὁ κύριός μου, ἀποστειλάτω τοῖς παισὶν αὐτοῦ.`
 
@@ -329,7 +329,7 @@
 
 - **Analytical (OAV):** Then Solomon counted all the men, the resident-aliens who [were] in [the] land of Israel, after the census with which David his father had counted them; and there were found a hundred and fifty thousand and three thousand and six hundred.
 - **Literary (OLV):** Then Solomon numbered all the resident aliens living in the land of Israel, following the count his father David had taken, and they totaled one hundred fifty-three thousand six hundred.
-- **Dynamic (ODV):** Solomon then conducted a census of all the resident foreigners living in the land of Israel, following the earlier census his father David had taken, and the total came to one hundred and fifty-three thousand six hundred.
+- **Dynamic (ODV):** Solomon took a census of all resident foreigners in Israel, following the earlier census his father David had taken. They numbered one hundred fifty-three thousand six hundred.
 - *Exegetical Note:* Masoretic paragraph start (4th of 4 in ch. 2). Verse-numbering shift: corresponds to Swete LXX 2:17 (EV 2:17), which renders הַגֵּירִים (plene spelling of גֵּר H1616, ‘sojourners / resident aliens’) as τοὺς προσηλύτους (‘the proselytes’), reflecting Second Temple usage. Hapax noun הַסְּפָר (‘the census / enumeration,’ H5610) refers back to David’s preparatory mobilization of resident aliens in 1 Chr 22:2 (not the sinful military census of 1 Chr 21). By identifying the entire 153,600-man workforce of v. 1 as resident aliens, the Chronicler safeguards the status of freeborn Israelites (cf. 2 Chr 8:7–9).
 - *Septuagint (Swete LXX):* `καὶ ἡμεῖς κόψομεν ξύλα ἐκ τοῦ Λιβάνου κατὰ πᾶσαν τὴν χρείαν σου, καὶ ἄξομεν αὐτὰ σχεδίαις ἐπὶ θάλασσαν Ἰόππης, καὶ σὺ ἄξεις αὐτὰ εἰς Ἰερουσαλήμ.`
 
@@ -338,7 +338,7 @@
 
 - **Analytical (OAV):** And he appointed from them seventy thousand [as] burden-bearers, and eighty thousand [as] stonecutters in the hill-country, and three thousand and six hundred [as] overseers to keep the people working.
 - **Literary (OLV):** From them he appointed seventy thousand as carriers, eighty thousand as stonecutters in the hill country, and three thousand six hundred as overseers to keep the workforce at its labor.
-- **Dynamic (ODV):** Of these, he assigned seventy thousand to carry loads, eighty thousand to quarry stone in the hill country, and three thousand six hundred to serve as foremen keeping the workforce on task.
+- **Dynamic (ODV):** He assigned seventy thousand as carriers, eighty thousand as stonecutters in the hills, and three thousand six hundred as foremen keeping the people at work.
 - *Exegetical Note:* Verse-numbering shift: MT 2:17 corresponds to Swete LXX (2 Paralipomena) 2:18 and English versions 2:18, where Codex Vaticanus reads καὶ ἐποίησεν ἐξ αὐτῶν ἑβδομήκοντα χιλιάδας νωτοφόρων, καὶ ὀγδοήκοντα χιλιάδας λατόμων, καὶ τρισχιλίους ἑξακοσίους ἐπὶ τὸν λαόν (‘and he appointed from them seventy thousand burden-bearers, and eighty thousand stonecutters, and three thousand six hundred over the people’). Completes the inclusio begun in v. 1 by clarifying that the 153,600 laborers were drawn from the registered resident aliens of v. 16. Hiphil infinitive construct לְהַעֲבִיד (עָבַד H5647) means ‘to cause to work / keep working’ (compressed in Swete to ἐπὶ τὸν λαόν ‘over the people’).
 - *Septuagint (Swete LXX):* `καὶ συνήγαγεν Σαλωμὼν πάντας τοὺς ἄνδρας τοὺς προσηλύτους ἐν γῇ Ἰσραὴλ μετὰ τὸν ἀριθμὸν ὃν ἠρίθμησεν αὐτοὺς Δαυεὶδ ὁ πατὴρ αὐτοῦ, καὶ εὑρέθησαν ἑκατὸν πεντήκοντα χιλιάδες καὶ τρισχίλιοι ἑξακόσιοι.`
 
@@ -351,7 +351,7 @@
 
 - **Analytical (OAV):** Then Solomon began to build [the] house of YHWH in Jerusalem on Mount Moriah, where he had appeared to David his father, where he had prepared [it] in [the] place of David, on [the] threshing-floor of Ornan the Jebusite.
 - **Literary (OLV):** Then Solomon began to build the house of Yahweh in Jerusalem on Mount Moriah, where he had appeared to his father David, at the site David had prepared—the threshing floor of Ornan the Jebusite.
-- **Dynamic (ODV):** Then Solomon began building the Temple of Yahweh in Jerusalem on Mount Moriah, where the divine appearance to his father David had occurred, on the very site David had designated—the threshing floor of Ornan the Jebusite.
+- **Dynamic (ODV):** Solomon began building Yahweh’s temple in Jerusalem on Mount Moriah, where Yahweh had appeared to his father David. It stood on the site David had prepared, the threshing floor of Ornan the Jebusite.
 - *Exegetical Note:* Masoretic paragraph start (1st of 5 in ch. 3: vv. 1, 8, 14, 15, 16). Divine Name: sole H3068 occurrence in ch. 3 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV; where MT leaves the 3ms subject of נִרְאָה implicit, Swete LXX supplies Κύριος, ‘the Lord’). Chapter 3 overview: 17 prose verses (238 Hebrew words), 1 occurrence of the Tetragrammaton (H3068, v. 1), 1 occurrence of Elohim (H430, v. 3), 0 occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere pair (v. 17), and 16/17 coverage in Swete LXX (exact 1:1 verse alignment between MT and Swete resumes here at 3:1, with one genuine Codex Vaticanus omission at v. 12). Hiphil wayyiqtol וַיָּחֶל (חָלַל III H2490c, ‘began’—not homograph חָלַל I ‘profane’). Landmark theological link: only here does Scripture explicitly identify Solomon’s temple mount with Mount Moriah (הַר הַמּוֹרִיָּה H4179; Swete ὄρει τοῦ Ἁμορειά), uniting Abraham’s sacrifice of Isaac in the land of Moriah (Gen 22:2) with Ornan’s threshing floor where the angel stayed the plague (1 Chr 21:15–22:1; 2 Sam 24:18–25 Araunah). For MT’s compact אֲשֶׁר הֵכִין בִּמְקוֹם דָּוִיד (‘which he prepared in the place of David’), Swete reads ἐν τῷ τόπῳ ᾧ ἡτοίμασεν Δαυείδ (‘in the place that David had prepared’).
 - *Septuagint (Swete LXX):* `Καὶ ἤρξατο Σαλωμὼν τοῦ οἰκοδομεῖν τὸν οἶκον Κυρίου ἐν Ἰερουσαλὴμ ἐν ὄρει τοῦ Ἁμορειά, οὗ ὤφθη Κύριος τῷ Δαυεὶδ πατρὶ αὐτοῦ, ἐν τῷ τόπῳ ᾧ ἡτοίμασεν Δαυεὶδ ἐν ἅλῳ Ὀρνὰ τοῦ Ἰεβουσαίου.`
 
@@ -360,7 +360,7 @@
 
 - **Analytical (OAV):** And he began to build in the second month, on the second [day], in [the] fourth year of his reign.
 - **Literary (OLV):** He began building on the second day of the second month, in the fourth year of his reign.
-- **Dynamic (ODV):** Construction began on the second day of the second month, in the fourth year of Solomon’s reign.
+- **Dynamic (ODV):** Building began on the second day of the second month, in the fourth year of his reign.
 - *Exegetical Note:* Dates the temple’s founding precisely to the second day (בַּשֵּׁנִי, literally ‘on the second’) of the second month (Ziv/Iyyar, April–May) of Solomon’s fourth regnal year (~966 BCE; cf. 1 Kgs 6:1, which omits the day of the month). Swete LXX omits the second בַּשֵּׁנִי (ἐν τῷ μηνὶ τῷ δευτέρῳ ἐν τῷ ἔτει τῷ τετάρτῳ ‘in the second month in the fourth year’), either through scribal haplography on consecutive הַשֵּׁנִי בַּשֵּׁנִי or assimilation to 1 Kgs 6:1.
 - *Septuagint (Swete LXX):* `καὶ ἤρξατο οἰκοδομὴ ἐν τῷ μηνὶ τῷ δευτέρῳ ἐν τῷ ἔτει τῷ τετάρτῳ τῆς βασιλείας αὐτοῦ.`
 
@@ -369,7 +369,7 @@
 
 - **Analytical (OAV):** And these [are] what Solomon laid-as-foundations to build [the] house of God: the length [in] cubits by the former standard [was] sixty cubits, and [the] width twenty cubits.
 - **Literary (OLV):** These are the measurements Solomon laid out for building the house of God: its length in cubits by the ancient standard was sixty cubits, and its width twenty cubits.
-- **Dynamic (ODV):** These were the foundation dimensions Solomon used to build the Temple of God: it measured sixty cubits long by the older standard and twenty cubits wide.
+- **Dynamic (ODV):** These were the foundation dimensions Solomon set for God’s temple: sixty cubits long by the older measure and twenty cubits wide.
 - *Exegetical Note:* Sole occurrence of Elohim (אֱלֹהִים H430) in ch. 3. Hophal Qatal (or infinitive construct) הוּסַד (יָסַד H3245, ‘was laid as foundation’; Swete ἤρξατο ‘began’). Crucial metrological gloss בַּמִּדָּה הָרִאשׁוֹנָה (‘by the former/ancient standard,’ מִדָּה H4060—not ‘tribute’; Swete ἡ διαμέτρησις ἡ πρώτη): clarifies for post-exilic readers that Solomon’s dimensions used the older royal long cubit (~20.4 inches / ~52 cm; cf. Ezek 40:5; 43:13) rather than a shorter later cubit (~17.5 inches). Note אַמָּה (H520) = ‘cubit’ (not ‘foundation’). The 60 × 20 cubit interior matches 1 Kgs 6:2.
 - *Septuagint (Swete LXX):* `Καὶ ταῦτα ἤρξατο Σαλωμὼν τοῦ οἰκοδομῆσαι τὸν οἶκον τοῦ θεοῦ· μῆκος πήχεων ἡ διαμέτρησις ἡ πρώτη πήχεων ἑξήκοντα, καὶ εὖρος πήχεων εἴκοσι.`
 
@@ -378,7 +378,7 @@
 
 - **Analytical (OAV):** And the vestibule which [was] across [the] front—the length across [the] front of [the] width of the house [was] twenty cubits, and the height a hundred and twenty; and he overlaid it on-the-inside [with] pure gold.
 - **Literary (OLV):** The vestibule across the front of the house spanned twenty cubits, matching the width of the house, and its height was one hundred and twenty cubits; and he overlaid its interior with pure gold.
-- **Dynamic (ODV):** The entrance vestibule spanning the front of the Temple was twenty cubits wide, matching the width of the main building, and rose one hundred and twenty cubits high; he overlaid its interior with pure gold.
+- **Dynamic (ODV):** The vestibule across the front was twenty cubits wide, matching the temple’s width, and rose one hundred twenty cubits high. He overlaid its interior with pure gold.
 - *Exegetical Note:* Architectural term אוּלָם (H197, ‘vestibule / porch’; Swete transliterates αἰλάμ) matches 1 Kgs 6:3 (which gives a 20-cubit breadth and 10-cubit depth without stating a height). Famous textual and architectural crux: MT specifies וְהַגֹּבַהּ מֵאָה וְעֶשְׂרִים (‘and the height was one hundred and twenty [cubits],’ ~180–200 feet!), supported by Codex Vaticanus (Swete ἑκατὸν εἴκοσι), whereas the Syriac Peshitta and Codex Alexandrinus read ‘twenty’ (matching the 20-cubit breadth and harmonizing with the 30-cubit Temple height of 1 Kgs 6:2—reflecting a possible early graphic confusion between אמות עשרים ‘twenty cubits’ and מאה ועשרים ‘one hundred and twenty,’ or alternatively a monumental tower-like pylon facade). The main text preserves the Masoretic reading ‘one hundred and twenty.’ Piel וַיְצַפֵּהוּ (צָפָה II H6823, ‘overlaid’) with זָהָב טָהוֹר (‘pure gold,’ H2091 + H2889).
 - *Septuagint (Swete LXX):* `καὶ αἰλὰμ κατὰ πρόσωπον τοῦ οἴκου, μῆκος ἐπὶ πρόσωπον πλάτος τοῦ οἴκου πήχεων εἴκοσι, καὶ ὕψος πήχεων ἑκατὸν εἴκοσι· καὶ κατεχρύσωσεν αὐτὸν ἔσωθεν χρυσίῳ καθαρῷ.`
 
@@ -387,7 +387,7 @@
 
 - **Analytical (OAV):** And the great house he paneled [with] wood of cypresses, and he overlaid it [with] fine gold, and he set-up upon it palm-trees and chains.
 - **Literary (OLV):** He lined the main hall with cypress wood, overlaid it with fine gold, and embossed upon it palm trees and chains.
-- **Dynamic (ODV):** He paneled the main hall with cypress wood, overlaid it with fine gold, and decorated it with carvings of palm trees and chains.
+- **Dynamic (ODV):** He paneled the main hall with cypress, overlaid it with fine gold, and decorated it with palm trees and chains.
 - *Exegetical Note:* הַבַּיִת הַגָּדוֹל (‘the great house,’ i.e., the 40-cubit main hall or nave corresponding to הֵיכָל in 1 Kgs 6:17). Chronicles specifies עֵץ בְּרוֹשִׁים (‘cypress wood,’ H1265; cf. 1 Kgs 6:15 where cypress covers the floor and cedar lines the walls), whereas Swete LXX harmonizes to ξύλοις κεδρίνοις (‘cedar wood’). Piel חִפָּה (‘covered / paneled / overlaid,’ H2645) occurs twice, paired with זָהָב טוֹב (‘good/fine gold,’ Swete χρυσίῳ καθαρῷ). Hiphil וַיַּעַל (‘brought up / set in relief,’ עָלָה H5927; Swete ἔγλυψεν ‘carved’) describes embossed Edenic palm-tree motifs (תִּמֹרִים H8561) and ornamental chain festoons (שַׁרְשְׁרוֹת H8333).
 - *Septuagint (Swete LXX):* `καὶ τὸν οἶκον τὸν μέγαν ἐξύλωσεν ξύλοις κεδρίνοις, καὶ κατεχρύσωσεν χρυσίῳ καθαρῷ, καὶ ἔγλυψεν ἐπ᾽ αὐτοῦ φοίνικας καὶ χαλαστά.`
 
@@ -396,7 +396,7 @@
 
 - **Analytical (OAV):** And he overlaid the house [with] precious stone for beauty; and the gold [was] gold of Parvaim.
 - **Literary (OLV):** He adorned the house with precious stones for splendor, and the gold was gold of Parvaim.
-- **Dynamic (ODV):** He inlaid the Temple with precious gemstones for radiant beauty, using gold from Parvaim.
+- **Dynamic (ODV):** He inlaid the temple with precious stones for beauty. The gold came from Parvaim.
 - *Exegetical Note:* Collective singular אֶבֶן יְקָרָה (‘precious stone(s),’ H68 + H3368; Swete plural λίθοις τιμίοις) לְתִפְאָרֶת (‘for beauty / splendor,’ H8597; cf. 1 Chr 29:2) recalls David’s stockpiling of gemstones for the Temple. Hapax toponym פַּרְוָיִם (Parvaim, H6516; Swete Φαρουάιμ) identifies an acclaimed source of finest gold, plausibly linked to Farwa in southern Arabia (Yemen) or an eastern Arabian gold district.
 - *Septuagint (Swete LXX):* `καὶ ἐκόσμησεν τὸν οἶκον λίθοις τιμίοις εἰς δόξαν, καὶ χρυσίῳ χρυσίου τοῦ ἐκ Φαρουάιμ,`
 
@@ -405,7 +405,7 @@
 
 - **Analytical (OAV):** And he overlaid the house—the beams, the thresholds, and its walls, and its doors—[with] gold; and he engraved cherubim upon the walls.
 - **Literary (OLV):** He overlaid the house—its beams, its thresholds, its walls, and its doors—with gold, and he carved cherubim on the walls.
-- **Dynamic (ODV):** He overlaid the Temple’s ceiling beams, thresholds, walls, and doors with gold, and carved figures of cherubim onto the walls.
+- **Dynamic (ODV):** He overlaid the temple’s beams, thresholds, walls, and doors with gold, and carved cherubim on the walls.
 - *Exegetical Note:* Lists four gilded architectural elements: הַקֹּרוֹת (‘the beams / rafters,’ H6982), הַסִּפִּים (‘the thresholds / sills,’ H5592; Swete τοὺς πυλῶνας), קִירוֹתָיו (‘its walls,’ H7023), and דַלְתוֹתָיו (‘its doors,’ H1817). Piel וּפִתַּח (פָּתַח II H6605, ‘carved / engraved’) placed guardian cherubim (כְּרוּבִים H3742) around the interior walls (parallel 1 Kgs 6:29), echoing the heavenly throne-guardians of Eden (Gen 3:24).
 - *Septuagint (Swete LXX):* `καὶ ἐχρύσωσεν τὸν οἶκον καὶ τοὺς τοίχους καὶ τοὺς πυλῶνας καὶ τὰ ὀροφώματα καὶ τὰ θυρώματα χρυσίῳ, καὶ ἔγλυψεν χερουβεὶν ἐπὶ τῶν τοίχων.`
 
@@ -416,7 +416,7 @@
 
 - **Analytical (OAV):** And he made [the] house of [the] Holy of Holies: its length across [the] front of [the] width of the house [was] twenty cubits, and its width twenty cubits; and he overlaid it [with] fine gold amounting-to six hundred talents.
 - **Literary (OLV):** Then he made the chamber of the Most Holy Place: its length across the width of the house was twenty cubits, and its width was twenty cubits; and he overlaid it with six hundred talents of fine gold.
-- **Dynamic (ODV):** Next he constructed the Most Holy Place. It formed a square twenty cubits across, matching the width of the Temple, and twenty cubits deep, and he overlaid it with six hundred talents of fine gold.
+- **Dynamic (ODV):** Next he built the Most Holy Place. It was twenty cubits square, matching the temple’s width. He overlaid it with six hundred talents of fine gold.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 5 in ch. 3). בֵּית־קֹדֶשׁ הַקֳּדָשִׁים (‘the chamber/house of the Holy of Holies / Most Holy Place,’ H6944) corresponds to the 20 × 20 × 20 cubit cubic inner sanctuary (דְּבִיר) of 1 Kgs 6:16, 20. Six hundred talents (כִּכָּרִים H3603, ~34 kg / ~75 lbs per talent) equals roughly 20 metric tons (~22 US tons) of fine gold (זָהָב טוֹב). Swete LXX inserts εἰς χερουβείν (‘for cherubim’) just before εἰς τάλαντα ἑξακόσια.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸν οἶκον τοῦ ἁγίου τῶν ἁγίων, μῆκος αὐτοῦ ἐπὶ πρόσωπον, πλάτος πήχεων εἴκοσι, καὶ τὸ μῆκος πήχεων εἴκοσι, καὶ ἐχρύσωσεν αὐτὸν χρυσίῳ καθαρῷ εἰς χερουβεὶν εἰς τάλαντα ἑξακόσια.`
 
@@ -425,7 +425,7 @@
 
 - **Analytical (OAV):** And [the] weight for the nails [was] fifty shekels of gold; and the upper-chambers he overlaid [with] gold.
 - **Literary (OLV):** The gold nails weighed fifty shekels; the upper chambers too he overlaid with gold.
-- **Dynamic (ODV):** The gold nails weighed fifty shekels, and he overlaid the upper chambers with gold as well.
+- **Dynamic (ODV):** The gold nails weighed fifty shekels. He also overlaid the upper chambers with gold.
 - *Exegetical Note:* מִסְמְרוֹת (‘nails / pegs,’ מַסְמֵר H4548) fastening the gold sheets weighed fifty shekels (~570 grams / ~20 ounces; Swete interprets ὁλκὴ τοῦ ἑνὸς πεντήκοντα σίκλοι ‘the weight of each was fifty shekels’). הָעֲלִיּוֹת (‘the upper chambers,’ עֲלִיָּה H5944; Swete singular τὸ ὑπερῷον) refers to the elevated sanctuary chambers included in David’s blueprint (1 Chr 28:11), perhaps above the 20-cubit-high inner sanctuary inside the taller 30-cubit main shell (cf. 1 Kgs 6:2, 20).
 - *Septuagint (Swete LXX):* `καὶ ὁλκὴ τῶν ἥλων, ὁλκὴ τοῦ ἑνὸς πεντήκοντα σίκλοι χρυσίου· καὶ τὸ ὑπερῷον ἐχρύσωσεν χρυσίῳ.`
 
@@ -434,7 +434,7 @@
 
 - **Analytical (OAV):** And he made in [the] house of [the] Holy of Holies two cherubim, a work of sculpted-figures, and they overlaid them [with] gold.
 - **Literary (OLV):** In the Most Holy Place he made two cherubim of sculpted work, and they overlaid them with gold.
-- **Dynamic (ODV):** Inside the Most Holy Place, he crafted two sculpted cherubim and had them overlaid with gold.
+- **Dynamic (ODV):** Inside the Most Holy Place, he sculpted two cherubim and overlaid them with gold.
 - *Exegetical Note:* Hapax noun צַעֲצֻעִים (H6816, ‘sculpted/molded figures,’ linked etymologically to Arabic ṣāġa ‘form/fashion’; compare Swete LXX ἔργον ἐκ ξύλων ‘work of wood,’ harmonizing with the olivewood cherubim of 1 Kgs 6:23). Impersonal third-person plural Piel וַיְצַפּוּ (‘and they overlaid,’ Swete singular ἐχρύσωσεν) denotes Solomon’s craftsmen gilding the massive twin figures.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ἐν τῷ οἴκῳ τῷ ἁγίῳ τῶν ἁγίων χερουβεὶν δύο, ἔργον ἐκ ξύλων, καὶ ἐχρύσωσεν αὐτὰ χρυσίῳ.`
 
@@ -443,7 +443,7 @@
 
 - **Analytical (OAV):** And [the] wings of the cherubim—their length [was] twenty cubits: [the] wing of the one [was] five cubits, reaching to [the] wall of the house, and the other wing [was] five cubits, reaching to [the] wing of the other cherub.
 - **Literary (OLV):** The wings of the cherubim together extended twenty cubits: one wing of the first cherub was five cubits long and reached the wall of the house, and its other wing, five cubits long, reached the wing of the other cherub.
-- **Dynamic (ODV):** The combined wingspan of the two cherubim measured twenty cubits. One wing of the first cherub was five cubits long and touched one wall of the room, while its other wing, also five cubits long, met the wing of the second cherub.
+- **Dynamic (ODV):** Their combined wingspan measured twenty cubits. One wing of the first cherub stretched five cubits to the wall. Its other wing, five cubits long, touched the second cherub’s wing.
 - *Exegetical Note:* The four outstretched wings (4 × 5 = 20 cubits) spanned the entire breadth of the Most Holy Place from wall to wall (parallel 1 Kgs 6:24–27). Notice internal gender fluctuation in the Hiphil participle of נָגַע (H5060, ‘touching / reaching’): feminine מַגַּעַת agrees strictly with feminine כָּנָף (‘wing,’ H3671), while masculine מַגִּיעַ follows immediately in the second clause (and again in v. 12), illustrating occasional masculine agreement with כָּנָף in Late Biblical Hebrew.
 - *Septuagint (Swete LXX):* `καὶ αἱ πτέρυγες τῶν χερουβεὶν τὸ μῆκος πήχεων εἴκοσι, καὶ ἡ μία πτέρυξ πήχεων πέντε ἁπτομένη τοῦ τοίχου τοῦ οἴκου, καὶ ἡ πτέρυξ ἡ ἑτέρα πήχεων πέντε ἁπτομένη τῆς πτέρυγος τοῦ χερουβεὶν τοῦ ἑτέρου.`
 
@@ -452,7 +452,7 @@
 
 - **Analytical (OAV):** And [the] wing of the one cherub [was] five cubits, reaching to [the] wall of the house, and the other wing [was] five cubits, joining to [the] wing of the other cherub.
 - **Literary (OLV):** And one wing of the other cherub was five cubits long, reaching the wall of the house, and its other wing was five cubits long, joining the wing of the first cherub.
-- **Dynamic (ODV):** Similarly, one wing of the second cherub was five cubits long and touched the opposite wall, while its other wing, five cubits long, joined the wing of the first cherub.
+- **Dynamic (ODV):** One wing of the second cherub stretched five cubits to the opposite wall. Its other wing, five cubits long, met the first cherub’s wing.
 - *Exegetical Note:* Genuine Codex Vaticanus (Swete LXX) omission: v. 12 is completely absent from Swete’s Codex Vaticanus text due to classic scribal homoioteleuton (eye-skip). Because both v. 11 and v. 12 terminate with the identical Hebrew phrase לִכְנַף הַכְּרוּב הָאַחֵר (‘to the wing of the other cherub’), the Greek scribe leaped directly from the closing words of v. 11 (τῆς πτέρυγος τοῦ χερουβεὶν τοῦ ἑτέρου) to v. 13. In Hebrew idiom, הַכְּרוּב הָאֶחָד (‘the one cherub’) designates the second cherub of the pair, paired symmetrically with feminine adjective דְּבֵקָה (‘clinging / joining,’ דָּבֵק H1695).
 
 ### 2 Chronicles 3:13
@@ -460,7 +460,7 @@
 
 - **Analytical (OAV):** [The] wings of these cherubim [were] spreading-out twenty cubits; and they [were] standing upon their feet, and their faces [were] toward the house.
 - **Literary (OLV):** The wings of these cherubim spread out twenty cubits. They stood on their feet, and their faces were turned toward the main hall.
-- **Dynamic (ODV):** Together the outstretched wings of these cherubim spanned twenty cubits. They stood upright on their feet, facing outward toward the main hall.
+- **Dynamic (ODV):** Their outstretched wings spanned twenty cubits. They stood on their feet, facing the main hall.
 - *Exegetical Note:* Unlike the two smaller cherubim hammered onto the ark’s mercy seat that faced one another looking downward (Exod 25:20), Solomon’s monumental ten-cubit-tall cherubim stood upright on their feet (עֹמְדִים עַל־רַגְלֵיהֶם) facing eastward toward the main hall (לַבָּיִת, literally ‘toward the house’; Swete εἰς τὸν οἶκον), serving as royal throne-guardians welcoming Yahweh’s presence over the ark (2 Chr 5:7–8).
 - *Septuagint (Swete LXX):* `καὶ αἱ πτέρυγες τῶν χερουβεὶν διαπεπετασμέναι πήχεων εἴκοσι, καὶ αὐτὰ ἑστηκότα ἐπὶ τοὺς πόδας αὐτῶν, καὶ τὰ πρόσωπα αὐτῶν εἰς τὸν οἶκον.`
 
@@ -469,7 +469,7 @@
 
 - **Analytical (OAV):** And he made the veil [of] blue and purple and crimson and fine-linen, and he worked upon it cherubim.
 - **Literary (OLV):** And he made the veil of blue, purple, and crimson fabrics and fine linen, and fashioned cherubim upon it.
-- **Dynamic (ODV):** He also made the sanctuary veil of blue, purple, and crimson fabrics and fine linen, with cherubim embroidered into it.
+- **Dynamic (ODV):** He made the veil of blue, purple, and crimson fabrics and fine linen, and worked cherubim into it.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 5 in ch. 3). הַפָּרֹכֶת (‘the veil / dividing curtain,’ H6532; Swete τὸ καταπέτασμα) is explicitly noted by Chronicles (omitted in 1 Kgs 6, which mentions olivewood doors in 6:31–32), linking Solomon’s sanctuary directly back to the Mosaic Tabernacle veil (Exod 26:31–33) and forward to the Second Temple veil (Matt 27:51). The four sacred fabrics—תְּכֵלֶת (‘blue,’ H8504), אַרְגָּמָן (‘purple,’ H713), כַּרְמִיל (‘crimson,’ H3758), and בּוּץ (‘fine linen / byssus,’ H948)—carry woven cherubim (Hiphil וַיַּעַל; Swete ὕφανεν ‘wove,’ with masculine suffix עָלָיו referring to feminine פָּרֹכֶת).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸ καταπέτασμα ὑακίνθου καὶ πορφύρας καὶ κοκκίνου καὶ βύσσου, καὶ ὕφανεν ἐν αὐτῷ χερουβείν.`
 
@@ -480,7 +480,7 @@
 
 - **Analytical (OAV):** And he made before the house two pillars, thirty and five cubits [in] length, and the capital which [was] upon its top [was] five cubits.
 - **Literary (OLV):** Before the house he fashioned two pillars thirty-five cubits in length, each crowned with a capital five cubits high.
-- **Dynamic (ODV):** In front of the Temple he erected two massive bronze pillars measuring thirty-five cubits long, each topped with a capital five cubits high.
+- **Dynamic (ODV):** In front of the temple he erected two bronze pillars, thirty-five cubits high. Each had a capital five cubits tall.
 - *Exegetical Note:* Masoretic paragraph start (4th of 5 in ch. 3). Famous synoptic numeral crux: MT (supported by Swete τριάκοντα πέντε) specifies ‘thirty-five cubits in length’ (אַמּוֹת שְׁלֹשִׁים וְחָמֵשׁ אֹרֶךְ), whereas 1 Kgs 7:15, 2 Kgs 25:17, and Jer 52:21 each state that an individual pillar stood eighteen cubits tall. Scholars explain this either as the combined length of both bronze shafts cast end-to-end (2 × 18 = 36 cubits minus roughly 1 cubit of overlap/socket = 35, noting Chronicles’ choice of אֹרֶךְ ‘length’ rather than קוֹמָה ‘height’) or as an early transcriptional confusion of Hebrew numeral signs (18 vs. 35). The main text faithfully preserves the Masoretic reading of thirty-five cubits. Hapax noun צֶפֶת (H6858, ‘plated capital / crown’) corresponds to כֹּתֶרֶת (‘capital’) in 4:12 and 1 Kgs 7:16 (with distributive singular suffix רֹאשׁוֹ ‘the top of each’).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ἔμπροσθεν τοῦ τοίχου στύλους δύο, πήχεων τριάκοντα πέντε τὸ ὕψος, καὶ τὰς κεφαλὰς αὐτῶν πήχεων πέντε.`
 
@@ -489,7 +489,7 @@
 
 - **Analytical (OAV):** And he made chains in the inner-sanctuary, and he put [them] upon [the] top of the pillars; and he made a hundred pomegranates and put [them] on the chains.
 - **Literary (OLV):** He made chains in the inner sanctuary and placed them atop the pillars; he also crafted a hundred pomegranates and fastened them to the chains.
-- **Dynamic (ODV):** He made ornamental chains in the style of the inner sanctuary and placed them on the tops of the pillars, along with a hundred bronze pomegranates attached to the chains.
+- **Dynamic (ODV):** He made chains in the style of the inner sanctuary and placed them atop the pillars. He also made a hundred pomegranates and set them on the chains.
 - *Exegetical Note:* Masoretic paragraph start (5th of 5 in ch. 3). Architectural term: דְּבִיר (H1687, ‘inner sanctuary,’ transliterated ἐν τῷ δαβείρ in Swete, alongside σερσερώθ for שַׁרְשְׁרוֹת ‘chains’). Textual crux on בַּדְּבִיר (‘in the inner sanctuary’): because chains on the exterior bronze pillars stand right after it, commentators either understand an ellipsis meaning ‘like those in the inner sanctuary’ (cf. 1 Kgs 6:21, reflected in ODV while OAV/OLV adhere strictly to MT), or suggest an early graphical metathesis from רָבִיד (‘collar / necklace’). The hundred pomegranates (רִמּוֹנִים H7416) represent one hundred per row (matching the four hundred across two rows on two capitals in 4:13 and 1 Kgs 7:20, 42).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν σερσερὼθ ἐν τῷ δαβεὶρ καὶ ἔδωκεν ἐπὶ τῶν κεφαλῶν τῶν στύλων, καὶ ἐποίησεν ῥοίσκους ἑκατὸν καὶ ἐπέθηκεν ἐπὶ τῶν χαλαστῶν.`
 
@@ -499,7 +499,7 @@
 - *Ketiv/Qere:* Ketiv `הימיני` / Qere `הַיְמָנִי`
 - **Analytical (OAV):** And he set-up the pillars before [the] face of the main-hall, one on [the] right and one on the left; and he called [the] name of the right [one] Jachin, and [the] name of the left [one] Boaz.
 - **Literary (OLV):** He erected the pillars before the main hall, one to the south and one to the north; the southern pillar he named Jachin, and the northern one Boaz.
-- **Dynamic (ODV):** He raised the two pillars in front of the Temple’s main hall, one on the south side and one on the north side. He named the pillar on the south Jachin, and the pillar on the north Boaz.
+- **Dynamic (ODV):** He set the pillars before the main hall, one on the south and one on the north. He named the south pillar Jachin and the north pillar Boaz.
 - *Exegetical Note:* Masoretic Ketiv/Qere (sole K/Q in ch. 3): Ketiv writes הימיני (plene orthographic spelling with an extra yod), whereas Qere reads הַיְמָנִי (‘the right [south] one,’ H3233); all three tiers follow the Qere. Architectural term: הֵיכָל (H1964) = ‘main hall.’ Facing east from the sanctuary, ‘right’ (מִיָּמִין / הַיְמָנִי) denotes south and ‘left’ (מֵהַשְּׂמֹאול / הַשְּׂמָאלִי) denotes north. Hiphil וַיָּקֶם (קוּם H6965, ‘he set up / erected’). Remarkably, Swete LXX translates both pillar names rather than transliterating them (contrast 1 Kgs 7:21): יָכִין (Jachin, H3199, Hiphil of כּוּן ‘He will establish’) becomes Κατόρθωσις (‘Establishment / Uprightness’), and בֹּעַז (Boaz, H1162, likely ‘In him is strength’) becomes Ἰσχύς (‘Strength’), proclaiming Yahweh’s dynastic pledge to establish and empower David’s house and Temple (1 Chr 17:11–14).
 - *Septuagint (Swete LXX):* `καὶ ἔστησεν τοὺς στύλους κατὰ πρόσωπον τοῦ ναοῦ, ἕνα ἐκ δεξιῶν καὶ τὸν ἕνα ἐξ εὐωνύμων, καὶ ἐκάλεσεν τὸ ὄνομα τοῦ ἐκ δεξιῶν Κατόρθωσις, καὶ τὸ ὄνομα τοῦ ἐξ ἀριστερῶν Ἰσχύς.`
 
@@ -512,7 +512,7 @@
 
 - **Analytical (OAV):** And he made an altar of bronze: twenty cubits [was] its length, and twenty cubits its width, and ten cubits its height.
 - **Literary (OLV):** He made an altar of bronze, twenty cubits in length, twenty cubits in width, and ten cubits in height.
-- **Dynamic (ODV):** Solomon also built a massive bronze altar measuring twenty cubits long, twenty cubits wide, and ten cubits high.
+- **Dynamic (ODV):** Solomon built a bronze altar twenty cubits long, twenty cubits wide, and ten cubits high.
 - *Exegetical Note:* Masoretic paragraph start (1st of 7 in ch. 4: vv. 1, 2, 6, 7, 8, 12, 19). Chapter 4 overview: 22 prose verses (311 Hebrew words), 1 occurrence of the Tetragrammaton (יְהוָה, H3068, at v. 16: rendered YHWH in OAV and Yahweh in OLV/ODV), 2 occurrences of Elohim (אֱלֹהִים, H430, vv. 11, 19), 0 occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere pair (v. 11), and full 22/22 coverage in Swete LXX. Unique Chronicles report: 1 Kgs 7 omits the fabrication of Solomon’s monumental courtyard bronze altar (though 1 Kgs 8:64, 9:25, and 2 Kgs 16:14–15 presuppose it). At 20 × 20 × 10 cubits (~30 × 30 × 15 feet), it had four times the length and width of Bezalel’s 5 × 5 × 3 cubit wilderness altar (Exod 27:1), matching the Temple’s expanded scale for national sacrifice.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸ θυσιαστήριον χαλκοῦν, πήχεων εἴκοσι μῆκος, καὶ τὸ εὖρος πήχεων εἴκοσι· ὕψος πήχεων δέκα.`
 
@@ -521,7 +521,7 @@
 
 - **Analytical (OAV):** And he made the Sea of cast-metal, ten cubits from its brim to its brim, round all-around, and five cubits [was] its height, and a line of thirty cubits would encircle it all-around.
 - **Literary (OLV):** Then he fashioned the Sea of cast metal, circular in shape—ten cubits across from rim to rim, five cubits high, and thirty cubits around by measuring line.
-- **Dynamic (ODV):** Then he cast the great circular bronze basin known as the Sea. It measured ten cubits from rim to rim and five cubits high, with a circumference of thirty cubits.
+- **Dynamic (ODV):** He cast the round bronze Sea. It measured ten cubits across and five cubits high, with a circumference of thirty cubits.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 7 in ch. 4). Closely parallels 1 Kgs 7:23 (note וְקָו ‘and a measuring line,’ H6957, stands without a Ketiv/Qere variant here, unlike 1 Kgs 7:23; Swete reads πήχεων τριάκοντα ‘thirty cubits,’ agreeing with MT). Hophal participle מוּצָק (יָצַק H3332, ‘cast metal’; Swete χυτήν). Geometry note: MT records rounded whole-cubit dimensions (10 cubits diameter, 30 cubits circumference), and v. 5 specifies a wall thickness of one handbreadth (~1/6 cubit); measuring outer rim-to-rim diameter (10 cubits) against inner circumference yields an inner diameter of ~9.67 cubits × π ≈ 30.37 cubits. הַיָּם (‘the Sea,’ H3220) served for priestly washings (v. 6) while evoking Yahweh’s cosmic sovereignty over the primordial waters.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὴν θάλασσαν χυτήν, πήχεων δέκα τὴν διαμέτρησιν, στρογγύλην κυκλόθεν, καὶ πήχεων πέντε τὸ ὕψος, καὶ τὸ κύκλωμα πήχεων τριάκοντα.`
 
@@ -530,7 +530,7 @@
 
 - **Analytical (OAV):** And figures of oxen [were] underneath it all-around, encircling it—ten to the cubit—encompassing the Sea all-around; [in] two rows the oxen [were] cast in its casting.
 - **Literary (OLV):** Under it were figures of oxen all around, encircling it, ten to a cubit, surrounding the Sea completely; the oxen were in two rows, cast in the same pouring as the Sea.
-- **Dynamic (ODV):** Beneath its rim, two rows of decorative bronze oxen encircled the Sea all the way around, ten to every cubit, cast in one piece with the basin itself.
+- **Dynamic (ODV):** Below its rim, two rows of bronze oxen circled the Sea, ten to a cubit. They were cast in one piece with it.
 - *Exegetical Note:* Noteworthy synoptic variant with 1 Kgs 7:24: MT Chronicles (confirmed by Swete ὁμοίωμα μόσχων ... τοὺς μόσχους ‘likeness of calves/oxen’) reads דְּמוּת בְּקָרִים (‘figures of oxen,’ H1823 + H1241) and הַבָּקָר (‘the oxen’), whereas 1 Kgs 7:24 reads פְּקָעִים (‘gourds,’ H6497)—a classic graphical and phonological alternation between consonants בקרים and פקעים (cf. the twelve load-bearing oxen immediately following in v. 4). The main text faithfully translates the Masoretic Chronicles reading (‘oxen’). Ten reliefs per cubit across the 30-cubit circumference produced roughly three hundred motifs per row, cast integrally in a single pouring (יְצוּקִים בְּמֻצַקְתּוֹ, H3332 + H4166).
 - *Septuagint (Swete LXX):* `καὶ ὁμοίωμα μόσχων ὑποκάτω αὐτῆς· κύκλῳ κυκλοῦσιν αὐτήν, πήχεις δέκα περιέχουσιν τὸν λουτῆρα κυκλόθεν· δύο γένη ἐχώνευσαν τοὺς μόσχους ἐν τῇ χωνεύσει αὐτῶν,`
 
@@ -539,7 +539,7 @@
 
 - **Analytical (OAV):** [It was] standing upon twelve oxen: three facing northward, and three facing westward, and three facing southward, and three facing eastward; and the Sea [was] upon them above, and all their hindquarters [were] inward.
 - **Literary (OLV):** It stood upon twelve oxen, three facing north, three facing west, three facing south, and three facing east. The Sea rested upon them from above, and all their rear parts were turned inward.
-- **Dynamic (ODV):** The Sea rested on the backs of twelve bronze oxen—three facing north, three facing west, three facing south, and three facing east—with all their hindquarters pointed inward beneath the basin.
+- **Dynamic (ODV):** The Sea rested on twelve oxen: three facing north, three west, three south, and three east. Their hindquarters all pointed inward.
 - *Exegetical Note:* Parallels 1 Kgs 7:25 nearly verbatim. Twelve oxen (שְׁנֵים עָשָׂר בָּקָר, H1241; Swete δώδεκα μόσχους) oriented toward the four cardinal points—north (צָפוֹנָה), west (יָמָּה, literally ‘seaward’ toward the Mediterranean), south (נֶגְבָּה), and east (מִזְרָחָה)—symbolize both the twelve tribes of Israel and universal cosmic order beneath Yahweh’s sanctuary. Adverbial בָּיְתָה (בַּיִת H1004 with directional suffix, Swete ἔσω) means ‘inward’ toward the center underneath the Sea.
 - *Septuagint (Swete LXX):* `ᾗ ἐποίησαν αὐτοὺς δώδεκα μόσχους, οἱ τρεῖς βλέποντες βορρᾶν, καὶ οἱ τρεῖς δυσμάς, καὶ οἱ τρεῖς νότον, καὶ οἱ τρεῖς κατ᾽ ἀνατολάς· καὶ ἡ θάλασσα ἐπ᾽ αὐτῶν ἄνω, ἦσαν τὰ ὀπίσθια αὐτῶν ἔσω.`
 
@@ -548,7 +548,7 @@
 
 - **Analytical (OAV):** And its thickness [was] a handbreadth, and its brim [was] like [the] workmanship of [the] brim of a cup, [a] blossom of a lily; holding three thousand baths it would contain.
 - **Literary (OLV):** Its wall was a handbreadth thick, and its rim curved outward like a cup’s rim, like a lily in bloom; it had capacity to hold three thousand baths.
-- **Dynamic (ODV):** Its bronze walls were a handbreadth thick, and its rim flared outward like the rim of a cup or a blooming lily. At full capacity it could hold three thousand baths of water.
+- **Dynamic (ODV):** Its walls were a handbreadth thick. Its rim curved like a cup or lily blossom, and it held three thousand baths.
 - *Exegetical Note:* טֶפַח (‘handbreadth,’ H2947, four fingers wide, ~3 inches / ~7.5 cm). כּוֹס (H3563a) here means ‘cup’ (not homograph ‘owl’), paired with פֶּרַח שׁוֹשַׁנָּה (‘lily blossom,’ H6525 + H7799). Capacity comparison: MT Chronicles and Swete (χωροῦσαν μετρητὰς τρισχιλίους, also appending καὶ ἐξετέλεσεν ‘and he finished’) read ‘three thousand baths’ (~66,000 liters / ~17,500 gallons; note doubled capacity verbs מַחֲזִיק ‘holding’ + יָכִיל ‘containing’), whereas 1 Kgs 7:26 reads ‘two thousand baths’ (~44,000 liters)—often explained as maximum brimming volume versus normal working fill, or a difference in bath/cubit standards.
 - *Septuagint (Swete LXX):* `καὶ τὸ πάχος αὐτῆς παλαιστής, καὶ τὸ χεῖλος αὐτῆς ὡς χεῖλος ποτηρίου, διαγεγλυμμένα βλαστοὺς κρίνου, χωροῦσαν μετρητὰς τρισχιλίους· καὶ ἐξετέλεσεν.`
 
@@ -559,7 +559,7 @@
 
 - **Analytical (OAV):** And he made ten basins, and he put five on [the] right and five on [the] left, to wash in them; [the] work of the burnt-offering they would rinse in them, whereas the Sea [was] for washing for the priests in it.
 - **Literary (OLV):** He also crafted ten basins, setting five on the south side and five on the north side for washing; the parts for the burnt offering were rinsed in them, whereas the Sea served for the priests to wash.
-- **Dynamic (ODV):** He also made ten bronze washing basins, positioning five along the south side and five along the north side for rinsing the portions of the burnt offerings, while the great Sea was reserved for the priests to wash in.
+- **Dynamic (ODV):** He made ten basins, placing five on the south and five on the north for rinsing the burnt offerings. The Sea served for the priests to wash.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 7 in ch. 4). Chronicles summarizes the ten bronze basins (כִּיּוֹרִים H3595; cf. the detailed wheeled-stand craftsmanship in 1 Kgs 7:27–39) while supplying a liturgical distinction absent from Kings: the ten basins were for rinsing the sacrificial portions of the burnt offering (Hiphil יָדִיחוּ from דּוּחַ H1740, ‘rinse / cleanse,’ cf. Ezek 40:38), whereas the massive bronze Sea replaced the Tabernacle’s single bronze laver (Exod 30:18–21) for priestly ablutions. Facing east, ‘right’ (מִיָּמִין) is south and ‘left’ (מִשְּׂמֹאול) is north.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν λουτῆρας δέκα, καὶ ἔθηκεν τοὺς πέντε ἐκ δεξιῶν καὶ τοὺς πέντε ἐξ ἀριστερῶν, τοῦ πλύνειν ἐν αὐτοῖς τὰ ἔργα τῶν ὁλοκαυτωμάτων καὶ ἀποκλύζειν ἐν αὐτοῖς· καὶ ἡ θάλασσα εἰς τὸ νίπτεσθαι τοὺς ἱερεῖς ἐν αὐτῇ.`
 
@@ -568,7 +568,7 @@
 
 - **Analytical (OAV):** And he made the ten lampstands of gold according-to their prescribed-design, and he put [them] in the main-hall, five on [the] right and five on [the] left.
 - **Literary (OLV):** He fashioned ten golden lampstands according to their prescribed pattern and arranged them inside the main hall, five on the south and five on the north.
-- **Dynamic (ODV):** He crafted ten golden lampstands according to their prescribed design and placed them inside the main hall, five along the south wall and five along the north wall.
+- **Dynamic (ODV):** He fashioned ten golden lampstands as prescribed and set them in the main hall, five on the south and five on the north.
 - *Exegetical Note:* Masoretic paragraph start (4th of 7 in ch. 4). Architectural term: הֵיכָל (H1964) = ‘main hall.’ Ten golden lampstands (מְנֹרוֹת הַזָּהָב H4501; cf. 1 Kgs 7:49) multiplied the single Tabernacle menorah tenfold, crafted כְּמִשְׁפָּטָם (‘according to their prescribed specification/ordinance,’ H4941; Swete κατὰ τὸ κρίμα αὐτῶν), referring back to Exodus 25:31–40 and David’s divinely revealed blueprint in 1 Chr 28:15.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὰς λυχνίας τὰς χρυσᾶς δέκα κατὰ τὸ κρίμα αὐτῶν καὶ ἔθηκεν ἐν τῷ ναῷ, πέντε ἐκ δεξιῶν καὶ πέντε ἐξ ἀριστερῶν.`
 
@@ -577,7 +577,7 @@
 
 - **Analytical (OAV):** And he made ten tables and placed [them] in the main-hall, five on [the] right and five on [the] left; and he made a hundred tossing-bowls of gold.
 - **Literary (OLV):** He built ten tables as well and set them in the main hall, five on the south and five on the north; he also crafted a hundred golden sprinkling bowls.
-- **Dynamic (ODV):** He also built ten tables and arranged them in the main hall, five on the south side and five on the north side, along with a hundred golden sprinkling bowls.
+- **Dynamic (ODV):** He also made ten tables for the main hall, five on the south and five on the north, and one hundred golden sprinkling bowls.
 - *Exegetical Note:* Masoretic paragraph start (5th of 7 in ch. 4). Architectural term: הֵיכָל (H1964) = ‘main hall.’ Chronicles reports ten tables (שֻׁלְחָנוֹת H7979; matching 1 Chr 28:16 and v. 19 below, whereas 1 Kgs 7:48 focuses on the single gold table holding the bread of the Presence; cf. 2 Chr 13:11) alongside a hundred golden blood-dashing or sprinkling bowls (מִזְרְקֵי זָהָב H4219; Swete φιάλας χρυσᾶς).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τραπέζας δέκα καὶ ἔθηκεν ἐν τῷ ναῷ, πέντε ἐκ δεξιῶν καὶ πέντε ἐξ εὐωνύμων· καὶ ἐποίησεν φιάλας χρυσᾶς ἑκατόν·`
 
@@ -586,7 +586,7 @@
 
 - **Analytical (OAV):** And he made [the] courtyard of the priests and the great court, and doors for the court, and their doors he overlaid [with] bronze.
 - **Literary (OLV):** He built the courtyard of the priests and the great outer court, along with doors for the court, and overlaid their doors with bronze.
-- **Dynamic (ODV):** He constructed the courtyard for the priests and the great outer court, along with doors for the court that he overlaid with bronze.
+- **Dynamic (ODV):** He built the priests’ courtyard and the great outer court, with doors overlaid in bronze.
 - *Exegetical Note:* Distinguishes two concentric sacred enclosures: חֲצַר הַכֹּהֲנִים (‘the courtyard of the priests,’ חָצֵר H2691—the inner court of 1 Kgs 6:36; 7:12) and הָעֲזָרָה הַגְּדוֹלָה (‘the great outer court,’ Late Biblical Hebrew architectural term עֲזָרָה H5835, recurring in 2 Chr 6:13 and Ezek 43:14, 17, 20; Swete renders both nouns αὐλή). Masculine plural suffix in דַלְתוֹתֵיהֶם (‘their doors’) embraces the gateways of both courts, clad in bronze (נְחֹשֶׁת H5178).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὴν αὐλήν τῶν ἱερέων καὶ τήν αὐλὴν τὴν μεγάλην, καὶ θύρας τῇ αὐλῇ, καὶ θυρώματα αὐτῶν κατακεχαλκωμένα χαλκῷ.`
 
@@ -595,7 +595,7 @@
 
 - **Analytical (OAV):** And the Sea he placed on [the] right shoulder, eastward, opposite [the] south.
 - **Literary (OLV):** He positioned the Sea at the southeast side of the house.
-- **Dynamic (ODV):** He positioned the bronze Sea at the southeast corner of the Temple.
+- **Dynamic (ODV):** He set the Sea at the southeast corner of the temple.
 - *Exegetical Note:* Parallels 1 Kgs 7:39b (where Swete 2 Chr 4:10 explicitly supplies τοῦ οἴκου ‘of the house’ after γωνίας ‘corner’). Directional chain מִכֶּתֶף הַיְמָנִית קֵדְמָה מִמּוּל נֶגְבָּה (‘from the right shoulder eastward, facing south,’ H3802 + H3233 + H6924 + H5045) pinpoints the southeastern quadrant of the courtyard, conveniently positioned between the massive bronze altar (v. 1) and the Temple entrance.
 - *Septuagint (Swete LXX):* `καὶ τήν θάλασσαν ἔθηκεν ἀπὸ γωνίας τοῦ οἴκου ἐκ δεξιῶν ὡς πρὸς ἀνατολὰς κατέναντι.`
 
@@ -607,7 +607,7 @@
 - *Ketiv/Qere:* Ketiv `חירם` / Qere `חוּרָם`
 - **Analytical (OAV):** And Huram made the pots and the shovels and the tossing-bowls; so Huram finished doing the work which he did for the king Solomon in [the] house of God:
 - **Literary (OLV):** Huram also crafted the pots, shovels, and sprinkling bowls. Thus Huram brought to completion the work he performed for King Solomon in the house of God:
-- **Dynamic (ODV):** Huram also crafted the pots, shovels, and sprinkling bowls. Thus Huram completed all the bronze work he undertook for King Solomon at the Temple of God:
+- **Dynamic (ODV):** Huram also made the pots, shovels, and sprinkling bowls. So Huram finished the work he did for King Solomon in God’s temple:
 - *Exegetical Note:* Masoretic Ketiv/Qere (sole K/Q in ch. 4): on the second occurrence of the artisan’s name (after וַיְכַל), Ketiv writes חירם (‘Hiram,’ matching the spelling in 1 Kgs 7:40), whereas Qere reads חוּרָם (‘Huram,’ matching the first occurrence in v. 11a and Chronicles’ uniform spelling); all three tiers follow the Qere. הַסִּירוֹת (סִיר I H5518a, ‘pots / ash-pails’—not homograph ‘thorns’) matches 1 Kgs 7:45 and Swete 1 Kgs 7:40 (contrast MT 1 Kgs 7:40 ‘basins’); paired with יָעִים (‘shovels,’ H3257) and מִזְרָקוֹת (‘sprinkling bowls,’ H4219). Swete LXX expands the first utensil list (‘meat-hooks, firepans, the grate of the altar, and all its vessels’) and slightly alters the word order of v. 11b (Σαλωμὼν τῷ βασιλεῖ).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν Χειρὰμ τὰς κρεάγρας καὶ τὰ πυρεῖα καὶ τὴν ἐσχάραν τοῦ θυσιαστηρίου καὶ πάντα τὰ σκεύη αὐτοῦ. καὶ συνετέλεσεν Χειρὰμ ποιῆσαι πᾶσαν τὴν ἐργασίαν ἣν ἐποίησεν Σαλωμὼν τῷ βασιλεῖ ἐν οἴκῳ τοῦ θεοῦ,`
 
@@ -616,7 +616,7 @@
 
 - **Analytical (OAV):** two pillars, and the bowls and the capitals upon [the] top of the two pillars, and the two latticeworks to cover [the] two bowls of the capitals which [were] upon [the] top of the pillars;
 - **Literary (OLV):** the two pillars, the bowls, and the capitals atop the pillars, with the two latticeworks covering the two bowls of the capitals atop the pillars;
-- **Dynamic (ODV):** the two bronze pillars, the two bowl-shaped capitals mounted atop the pillars, and the two sets of latticework covering the two bowl-shaped capitals on top of the pillars;
+- **Dynamic (ODV):** the two pillars, the bowls, and the capitals atop the pillars, with two latticeworks covering the two bowls atop the capitals,
 - *Exegetical Note:* Masoretic paragraph start (6th of 7 in ch. 4). Opens the archival summary of Huram’s bronze castings (vv. 12–16, paralleling 1 Kgs 7:41–45). Coordinate phrase וְהַגֻּלּוֹת וְהַכֹּתָרוֹת (‘the bowls and the capitals,’ H1543 + H3805) is a hendiadys clarified immediately by the construct chain שְׁתֵּי גֻּלּוֹת הַכֹּתָרוֹת (‘the two bowls of the capitals,’ cf. 1 Kgs 7:41); Swete transliterates both architectural nouns as γωλάθ and χωθαρέθ. הַשְּׂבָכוֹת (‘the latticeworks / meshwork,’ H7639; Swete δίκτυα).
 - *Septuagint (Swete LXX):* `στύλους δύο καὶ ἐπ᾽ αὐτῶν γωλὰθ τῇ χωθαρὲθ ἐπὶ τῶν κεφαλῶν τῶν στύλων δύο, καὶ δίκτυα δύο συνκαλύψαι τὰς κεφαλὰς τῶν χωθαρὲθ ἅ ἐστιν ἐπὶ τῶν κεφαλῶν τῶν στύλων,`
 
@@ -625,7 +625,7 @@
 
 - **Analytical (OAV):** and the four hundred pomegranates for the two latticeworks—two rows of pomegranates for the one latticework, to cover [the] two bowls of the capitals which [were] upon [the] face of the pillars.
 - **Literary (OLV):** and the four hundred pomegranates for the two latticeworks, two rows of pomegranates for each latticework, to cover the two bowls of the capitals that were on the pillars.
-- **Dynamic (ODV):** the four hundred bronze pomegranates for the two sets of latticework—two rows of pomegranates on each latticework to cover the two bowl-shaped capitals atop the pillars.
+- **Dynamic (ODV):** and the four hundred pomegranates for the two latticeworks. There were two rows on each latticework covering the two bowls atop the pillars.
 - *Exegetical Note:* Parallels 1 Kgs 7:42 verbatim. Four hundred pomegranates (רִמּוֹנִים H7416) divided into two rows on each of the two latticeworks equals one hundred pomegranates per row (reconciling 3:16’s ‘one hundred pomegranates’ with 1 Kgs 7:20’s ‘two hundred per capital’). Curiously, Swete LXX renders the first הָרִמּוֹנִים as κώδωνας χρυσοῦς (‘golden bells’) before rendering the second correctly as ῥοίσκων (‘pomegranates’).
 - *Septuagint (Swete LXX):* `καὶ κώδωνας χρυσοῦς τετρακοσίους εἰς τὰ δύο δίκτυα, καὶ γένη ῥοίσκων ἐν τῷ δικτύῳ τῷ ἑνὶ τοῦ συνκαλύψαι τὰς δύο γωλὰθ τῶν χωθαρὲθ ἅ ἐστιν ἐπάνω τῶν στύλων.`
 
@@ -634,7 +634,7 @@
 
 - **Analytical (OAV):** And the stands he made, and the basins he made upon the stands;
 - **Literary (OLV):** He also made the stands, and he made the basins upon the stands;
-- **Dynamic (ODV):** He also crafted the wheeled bronze stands and the washing basins set on those stands,
+- **Dynamic (ODV):** He also made the stands and the basins set on them,
 - *Exegetical Note:* MT Chronicles omits the numeral ‘ten’ before הַמְּכֹנוֹת (‘the wheeled stands,’ H4350; Swete transliterates μεχωνώθ and supplies δέκα ‘ten,’ matching 1 Kgs 7:43 and 2 Chr 4:6) and adds finite verb עָשָׂה (‘he made’) twice, converting the inventory list of vv. 12–13 into an active sentence.
 - *Septuagint (Swete LXX):* `καὶ τὰς μεχωνὼθ ἐποίησεν δέκα, καὶ τοὺς λουτῆρας ἐποίησεν ἐπὶ τῶν μεχωνώθ,`
 
@@ -643,7 +643,7 @@
 
 - **Analytical (OAV):** the one Sea, and the twelve oxen underneath it.
 - **Literary (OLV):** the one Sea, and the twelve oxen underneath it.
-- **Dynamic (ODV):** as well as the single bronze Sea and the twelve oxen standing underneath it.
+- **Dynamic (ODV):** the one Sea, and the twelve oxen underneath it.
 - *Exegetical Note:* Parallels 1 Kgs 7:44 verbatim, summarizing the bronze Sea and its twelve supporting oxen described in vv. 2–5 (Swete τὴν θάλασσαν μίαν καὶ τοὺς μόσχους τοὺς δώδεκα ὑποκάτω αὐτῆς).
 - *Septuagint (Swete LXX):* `καὶ τὴν θάλασσαν μίαν καὶ τοὺς μόσχους τοὺς δώδεκα ὑποκάτω αὐτῆς,`
 
@@ -652,7 +652,7 @@
 
 - **Analytical (OAV):** And the pots and the shovels and the forks and all their vessels Huram-abi [lit. Huram his master-father] made for the king Solomon for [the] house of YHWH, [of] burnished bronze.
 - **Literary (OLV):** Huram-abi made the pots, shovels, forks, and all their utensils out of burnished bronze for King Solomon, for the house of Yahweh.
-- **Dynamic (ODV):** Huram-abi made the pots, shovels, meat forks, and all their accompanying utensils of burnished bronze for King Solomon for the Temple of Yahweh.
+- **Dynamic (ODV):** Huram-abi made the pots, shovels, meat forks, and all their utensils of burnished bronze for King Solomon, for Yahweh’s temple.
 - *Exegetical Note:* Divine Name: sole H3068 occurrence in ch. 4 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Replaces 1 Kgs 7:45’s הַמִּזְרָקוֹת (‘sprinkling bowls,’ already listed in v. 11) with הַמִּזְלָגוֹת (‘forks / sacrificial meat-hooks,’ מַזְלֵג H4207; cf. Exod 27:3). The artisan is titled חוּרָם אָבִיו (‘Huram-abi / Huram his master-father,’ cf. 2:12 חוּרָם אָבִי; Swete misreads consonantal אביו as the verb וַיָּבֵא ‘and brought up,’ καὶ ἀνήνεγκεν). Qal passive participle מָרוּק (מָרַק H4838, ‘scoured / burnished / polished’; Swete χαλκοῦ καθαροῦ) serves as Chronicles’ synonym for מְמֹרָט in 1 Kgs 7:45.
 - *Septuagint (Swete LXX):* `καὶ τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας καὶ τὰς κρεάγρας, καὶ πάντα τὰ σκεύη αὐτῶν ἃ ἐποίησεν Χειρὰμ καὶ ἀνήνεγκεν τῷ βασιλεῖ Σαλωμὼν ἐν οἴκῳ Κυρίου χαλκοῦ καθαροῦ.`
 
@@ -661,7 +661,7 @@
 
 - **Analytical (OAV):** In [the] plain of the Jordan the king cast them, in [the] clay-mold of the ground, between Succoth and Zeredathah.
 - **Literary (OLV):** The king cast them in the clay earth of the Jordan plain, between Succoth and Zeredah.
-- **Dynamic (ODV):** The king had them cast in clay molds in the Jordan plain, between Succoth and Zeredah.
+- **Dynamic (ODV):** The king cast them in clay soil on the Jordan plain, between Succoth and Zeredah.
 - *Exegetical Note:* Parallels 1 Kgs 7:46. כִּכַּר הַיַּרְדֵּן (‘plain/valley-circle of the Jordan,’ H3603) offered both abundant clay (בַּעֲבִי הָאֲדָמָה, ‘in the compacted clay/thickness of the soil,’ H5645/H5672 + H127; Swete ἐν τῷ πάχει τῆς γῆς—not ‘dark cloud/thicket’) and prevailing winds ideal for industrial bronze foundries (corroborated archaeologically at Tell Deir Alla / Succoth). Toponym צְרֵדָתָה (Zeredah with locative ending, H6868; Swete garbled Ἀναμεσιρδάθαι) corresponds to צָרְתָן (Zarethan) in 1 Kgs 7:46.
 - *Septuagint (Swete LXX):* `ἐν τῷ περιχώρῳ τοῦ Ἰορδάνου ἐχώνευσεν αὐτὰ ὁ βασιλεὺς ἐν τῷ πάχει τῆς γῆς, ἐν οἴκῳ Σεχχὼθ καὶ Ἀναμεσιρδάθαι.`
 
@@ -670,7 +670,7 @@
 
 - **Analytical (OAV):** And Solomon made all these vessels in very great abundance, for [the] weight of the bronze was not searched-out.
 - **Literary (OLV):** Solomon made all these vessels in such great abundance that the weight of the bronze was not ascertained.
-- **Dynamic (ODV):** Solomon had all these bronze items produced in such enormous quantities that the total weight of the bronze could never be determined.
+- **Dynamic (ODV):** Solomon made these vessels in such abundance that the bronze’s weight could not be measured.
 - *Exegetical Note:* Echoes 1 Kgs 7:47, condensing the clause with Niphal Qatal לֹא נֶחְקַר (חָקַר H2713, ‘was not searched out / ascertained’). Swete LXX renders ὅτι οὐκ ἐξέλιπεν ὁλκὴ τοῦ χαλκοῦ (‘because the weight/supply of bronze did not fail’), reading a different verb sense while emphasizing Solomon’s vast bronze reserves (stockpiled by David in 1 Chr 18:8; 22:3, 14).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν Σαλωμὼν πάντα τὰ σκεύη ταῦτα εἰς πλῆθος σφόδρα, ὅτι οὐκ ἐξέλιπεν ὁλκὴ τοῦ χαλκοῦ.`
 
@@ -681,7 +681,7 @@
 
 - **Analytical (OAV):** And Solomon made all the vessels which [were in the] house of God: even the altar of gold, and the tables upon which [was the] bread of the Presence;
 - **Literary (OLV):** So Solomon made all the vessels that were in the house of God: the golden altar, the tables for the bread of the Presence,
-- **Dynamic (ODV):** Solomon also crafted all the furnishings inside the Temple of God: the golden incense altar, the tables on which the consecrated bread of the Presence was displayed,
+- **Dynamic (ODV):** Solomon also made all the furnishings for God’s temple: the golden altar, the tables for the bread of the Presence,
 - *Exegetical Note:* Masoretic paragraph start (7th of 7 in ch. 4). Parallels 1 Kgs 7:48, transitioning from courtyard bronze castings to interior gold furnishings. Note MT בֵּית הָאֱלֹהִים (‘house of God,’ H430; Swete reads οἴκου Κυρίου ‘house of the Lord’). Chronicles uses plural הַשֻּׁלְחָנוֹת (‘the tables,’ harmonizing with the ten tables in v. 8 and 1 Chr 28:16) against singular ‘the table’ in 1 Kgs 7:48. Liturgical phrase לֶחֶם הַפָּנִים (literally ‘bread of the face/presence,’ Exod 25:30; Swete ἄρτοι προθέσεως ‘loaves of presentation’).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν Σαλωμὼν πάντα τὰ σκεύη οἴκου Κυρίου, καὶ τὸ θυσιαστήριον τὸ χρυσοῦν καὶ τὰς τραπέζας, καὶ ἐπ᾽ αὐτῶν ἄρτοι προθέσεως,`
 
@@ -690,7 +690,7 @@
 
 - **Analytical (OAV):** and the lampstands and their lamps to burn them according-to the ordinance before the inner-sanctuary, [of] pure gold;
 - **Literary (OLV):** the lampstands and their lamps of pure gold to burn before the inner sanctuary, as prescribed;
-- **Dynamic (ODV):** the pure gold lampstands with their lamps, set to burn as prescribed in front of the inner sanctuary;
+- **Dynamic (ODV):** the pure gold lampstands and lamps set to burn before the inner sanctuary as prescribed,
 - *Exegetical Note:* Architectural term: דְּבִיר (H1687, ‘inner sanctuary’; Swete τοῦ δαβείρ). Piel infinitive construct לְבַעֲרָם (‘to kindle / keep them burning,’ בָּעַר I H1197a—never homograph בָּעַר II ‘be brutish’; cf. Exod 27:20–21; Lev 24:2–4). Metallurgical term זָהָב סָגוּר (‘pure / refined gold,’ literally ‘enclosed/shut-up gold,’ cognate with Akkadian ḫurāṣu sakru; Swete χρυσίου καθαροῦ; cf. 1 Kgs 6:20; 7:49).
 - *Septuagint (Swete LXX):* `καὶ τὰς λυχνίας καὶ τοὺς λύχνους τοῦ φωτὸς κατὰ τὸ κρίμα καὶ κατὰ πρόσωπον τοῦ δαβεὶρ χρυσίου καθαροῦ,`
 
@@ -699,7 +699,7 @@
 
 - **Analytical (OAV):** and the floral-work and the lamps and the tongs [of] gold—that [was] purest gold;
 - **Literary (OLV):** the flowers, the lamps, and the tongs, of purest gold;
-- **Dynamic (ODV):** the floral ornaments, the lamps, and the wick tongs, all made of the purest gold;
+- **Dynamic (ODV):** the flowers, lamps, and tongs of purest gold,
 - *Exegetical Note:* Collective singular הַפֶּרַח (‘the floral work / blossoms,’ H6525) refers to the sculpted almond-blossom ornaments of the golden lampstands (Exod 25:31–34), paired with הַנֵּרוֹת (‘the lamps,’ H5216) and dual הַמֶּלְקַחַיִם (‘the tongs,’ H4457). Emphatic apposition הוּא מִכְלוֹת זָהָב (‘that was perfection/purest of gold,’ hapax plural construct מִכְלוֹת from כָּלָה H4357 ‘completeness/perfection’) highlights the gold’s superlative purity. Swete LXX compresses vv. 21–22 by pulling the bowls, dishes, and firepans from v. 22 forward into v. 21.
 - *Septuagint (Swete LXX):* `καὶ λαβίδες αὐτῶν καὶ οἱ λύχνοι αὐτῶν, καὶ τὰς φιάλας καὶ τὰς θυὶσκας καὶ τὰ πυρεῖα χρυσίου καθαροῦ,`
 
@@ -708,7 +708,7 @@
 
 - **Analytical (OAV):** and the snuffers and the tossing-bowls and the dishes and the firepans [of] pure gold; and [as for the] entrance of the house, its inner doors for [the] Holy of Holies and [the] doors of the house for the main-hall [were] gold.
 - **Literary (OLV):** the snuffers, sprinkling bowls, dishes, and firepans of pure gold; and at the entrance of the house, both the inner doors to the Most Holy Place and the doors opening to the main hall were of gold.
-- **Dynamic (ODV):** the wick trimmers, sprinkling bowls, incense ladles, and firepans of pure gold; and as for the Temple doorways, both the inner doors leading into the Most Holy Place and the doors of the main hall were overlaid with gold.
+- **Dynamic (ODV):** and the snuffers, sprinkling bowls, dishes, and firepans of pure gold. The temple’s inner doors to the Most Holy Place and the main hall doors were also gold.
 - *Exegetical Note:* Architectural term: הֵיכָל (H1964) = ‘main hall.’ Lists four pure-gold (זָהָב סָגוּר) sanctuary implements: מְזַמְּרוֹת (‘snuffers / wick trimmers,’ H4212), מִזְרָקוֹת (‘sprinkling/tossing bowls,’ H4219), כַּפּוֹת (‘dishes / incense ladles,’ literally ‘palms,’ H3709), and מַחְתּוֹת (‘firepans / censers,’ H4289). Closing clause parallels 1 Kgs 7:50, where הַפֹּתוֹת (‘hinge sockets’) are gold, whereas Chronicles writes פֶּתַח (‘entrance,’ H6607) and highlights that both sets of temple doors themselves were gold (i.e., gold-plated; cf. 3:7). Note Swete LXX appends the opening summary clause of MT 5:1 (καὶ συνετελέσθη πᾶσα ἡ ἐργασία ἣν ἐποίησεν Σαλωμὼν ἐν οἴκῳ Κυρίου ‘and all the work that Solomon did in the house of the Lord was completed’) to the close of 4:22.
 - *Septuagint (Swete LXX):* `καὶ ἡ θύρα τοῦ οἴκου ἡ ἐσωτέρα εἰς τὰ ἅγια τῶν ἁγίων, εἰς τὰς θύρας τοῦ οἴκου τοῦ ναοῦ χρυσᾶς. καὶ συνετελέσθη πᾶσα ἡ ἐργασία ἣν ἐποίησεν Σαλωμὼν ἐν οἴκῳ Κυρίου.`
 
@@ -721,7 +721,7 @@
 
 - **Analytical (OAV):** And all the work which Solomon made for [the] house of YHWH was-completed. And Solomon brought-in the dedicated-things of David his father; and the silver and the gold and all the vessels he placed in [the] treasuries of [the] house of God.
 - **Literary (OLV):** Thus all the work that Solomon did for the house of Yahweh was finished. And Solomon brought in the things that David his father had dedicated, and stored the silver, the gold, and all the vessels in the treasuries of the house of God.
-- **Dynamic (ODV):** So all the work that Solomon carried out for the temple of Yahweh was completed. Then Solomon brought in the offerings that his father David had consecrated, placing the silver, the gold, and all the furnishings in the treasuries of the temple of God.
+- **Dynamic (ODV):** All the work Solomon did for Yahweh’s temple was finished. He brought in what his father David had consecrated, placing the silver, gold, and furnishings in the treasuries of God’s temple.
 - *Exegetical Note:* Masoretic paragraph start (1st of 3 in ch. 5: vv. 1, 2, 11). Chapter 5 overview: 14 prose verses (246 Hebrew words), 8 occurrences of the Tetragrammaton (H3068: vv. 1, 2, 7, 10, 13 [3×], 14), 2 occurrences of Elohim (H430: vv. 1, 14), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 12, 13), and complete 14/14 coverage in Swete’s Septuagint. Mid-verse Masoretic break: Codex Leningradensis preserves a rare pisqa be’emtsa pasuq (a closed paragraph divider, samekh) directly after לְבֵית יְהוָה (‘for the house of Yahweh’), separating the completion summary of the temple construction (ch. 3–4) from the transfer of David’s consecrated treasures (קָדְשֵׁי דָּוִיד, H6944). Strikingly, Swete’s Septuagint omits the entire opening clause before the pisqa, beginning v. 1 at καὶ εἰσήνεγκεν Σαλωμών (‘and Solomon brought in’), and concludes with θησαυρὸν Κυρίου (‘treasury of the Lord’), harmonizing with 1 Kgs 7:51 (בֵּית יְהוָה) against MT Chronicles’ characteristic בֵּית הָאֱלֹהִים (‘house of God’, H430).
 - *Septuagint (Swete LXX):* `καὶ εἰσήνεγκεν Σαλωμὼν τὰ ἅγια Δαυεὶδ τοῦ πατρὸς αὐτοῦ, τὸ ἀργύριον καὶ τὸ χρυσίον καὶ τὰ σκεύη· ἔδωκεν εἰς θησαυρὸν Κυρίου.`
 
@@ -732,7 +732,7 @@
 
 - **Analytical (OAV):** Then Solomon assembled the elders of Israel and all [the] heads of the tribes, [the] chieftains of the fathers’ [houses] belonging-to [the] sons of Israel, to Jerusalem, to bring-up the ark of [the] covenant of YHWH from [the] City of David, which [is] Zion.
 - **Literary (OLV):** Then Solomon assembled the elders of Israel and all the heads of the tribes, the leaders of the ancestral houses of the sons of Israel, in Jerusalem, to bring up the ark of the covenant of Yahweh out of the City of David, which is Zion.
-- **Dynamic (ODV):** Then Solomon summoned the elders of Israel, all the tribal heads, and the ancestral family leaders of the Israelites to Jerusalem to bring the ark of the covenant of Yahweh up from the City of David, which is Zion.
+- **Dynamic (ODV):** Solomon gathered Israel’s elders, all tribal heads, and the ancestral family leaders in Jerusalem. They came to bring the ark of Yahweh’s covenant up from the City of David, which is Zion.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 3 in ch. 5). Adverb אָז (‘then’, H227) followed by Hiphil yiqtol יַקְהֵיל (plene spelling of קָהַל H6950, ‘assembled’) expresses past narrative action (GKC §107c). Noun נְשִׂיאֵי (‘chieftains/leaders’, H5387, distinct from the homograph ‘rising mist/vapor’) stands in apposition to רָאשֵׁי הַמַּטּוֹת (‘heads of the tribes’, H7218 + H4294). Feminine resumptive pronoun הִיא (‘which [is]’, H1931) agrees with feminine עִיר (‘city’, H5892), equating David’s older southeastern ridge citadel (the City of David) with Zion, from which the procession ascends northward to Mount Moriah (3:1). Unlike 1 Kgs 8:1, MT 2 Chr 5:2 omits ‘to King Solomon’ before Jerusalem (Swete agrees with MT).
 - *Septuagint (Swete LXX):* `Τότε ἐξεκλησίασεν Σαλωμὼν τοὺς πρεσβυτέρους καὶ πάντας τοὺς ἄρχοντας τῶν φυλῶν τοὺς ἡγουμένους πατριῶν υἱῶν Ἰσραὴλ εἰς Ἰερουσαλήμ, τοῦ ἀνενέγκαι κιβωτὸν διαθήκης Κυρίου ἐκ πόλεως Δαυείδ, αὕτη Σειών.`
 
@@ -741,7 +741,7 @@
 
 - **Analytical (OAV):** And every man of Israel assembled to the king at the pilgrim-festival—that [is], the seventh month.
 - **Literary (OLV):** And all the men of Israel assembled before the king at the festival that is in the seventh month.
-- **Dynamic (ODV):** All the men of Israel gathered before the king during the festival in the seventh month.
+- **Dynamic (ODV):** All the men of Israel assembled before the king at the festival in the seventh month.
 - *Exegetical Note:* Collective כָּל־אִישׁ יִשְׂרָאֵל (‘every man of Israel’, Swete πᾶς Ἰσραήλ) gathers at הֶחָג (‘the pilgrim-festival’, H2282), designating the autumn Festival of Booths (Tabernacles) in the seventh month, Tishri (Lev 23:34; Deut 16:13–15; cf. 2 Chr 7:8–10). Whereas 1 Kgs 8:2 preserves the pre-exilic Canaanite agricultural month name Ethanim (יֶרַח הָאֵתָנִים), the Chronicler simplifies to the post-exilic ordinal designation הַחֹדֶשׁ הַשְּׁבִעִי (‘the seventh month’).
 - *Septuagint (Swete LXX):* `καὶ ἐξεκλησιάσθησαν πρὸς τὸν βασιλέα πᾶς Ἰσραὴλ ἐν τῇ ἑορτῇ, οὗτος ὁ μὴν ἕβδομος.`
 
@@ -750,7 +750,7 @@
 
 - **Analytical (OAV):** And all [the] elders of Israel came, and the Levites lifted-up the ark.
 - **Literary (OLV):** When all the elders of Israel had arrived, the Levites took up the ark.
-- **Dynamic (ODV):** Once all the elders of Israel had arrived, the Levites lifted up the ark.
+- **Dynamic (ODV):** When all Israel’s elders arrived, the Levites lifted the ark.
 - *Exegetical Note:* Characteristic Chronicler precision: MT reads הַלְוִיִּם (‘the Levites’, H3881; Swete adds πάντες, ‘all the Levites’), aligning the transport of the ark with Mosaic regulation (Num 4:15; 7:9; 1 Chr 15:2, 15), whereas the parallel in 1 Kgs 8:3 reads הַכֹּהֲנִים (‘the priests’). In v. 7 below, however, the Chronicler retains ‘the priests’ for the actual entry into the Most Holy Place.
 - *Septuagint (Swete LXX):* `καὶ ἦλθον πάντες οἱ πρεσβύτεροι Ἰσραήλ, καὶ ἔλαβον πάντες οἱ Λευεῖται τὴν κιβωτὸν`
 
@@ -759,7 +759,7 @@
 
 - **Analytical (OAV):** And they brought-up the ark and [the] tent of meeting and all [the] vessels of holiness which [were] in the tent; the priests, the Levites, brought them up.
 - **Literary (OLV):** And they brought up the ark, the tent of meeting, and all the holy vessels that were in the tent; the Levitical priests brought them up.
-- **Dynamic (ODV):** They carried up the ark, the tent of meeting, and all the sacred furnishings inside the tent; the Levitical priests brought all of these up.
+- **Dynamic (ODV):** They carried up the ark, the tent of meeting, and all the sacred vessels inside it. The Levitical priests brought them all up.
 - *Exegetical Note:* Unifies Israel’s two Mosaic sacred focal points: the ark from David’s tent in Zion (v. 2) and אֹהֶל מוֹעֵד (‘the tent of meeting’, H168 + H4150; Swete τὴν σκηνὴν τοῦ μαρτυρίου, ‘the tent of the testimony’) from Gibeon (1:3). MT concludes with the asyndetic Deuteronomic phrase הַכֹּהֲנִים הַלְוִיִּם (‘the priests, the Levites’, i.e., ‘the Levitical priests’; cf. Deut 17:9, 18; 18:1), lacking the conjunction ‘and’ found in 1 Kgs 8:4 and supplied by Swete’s Septuagint (οἱ ἱερεῖς καὶ οἱ Λευεῖται, ‘the priests and the Levites’, with singular object αὐτήν).
 - *Septuagint (Swete LXX):* `καὶ τὴν σκηνὴν τοῦ μαρτυρίου καὶ πάντα τὰ σκεύη τὰ ἅγια τὰ ἐν τῇ σκηνῇ, καὶ ἀνήνεγκαν αὐτὴν οἱ ἱερεῖς καὶ οἱ Λευεῖται.`
 
@@ -768,7 +768,7 @@
 
 - **Analytical (OAV):** And King Solomon and all [the] congregation of Israel—those-assembled to him before the ark—[were] sacrificing sheep-and-goats and cattle which could not be counted and could not be numbered for abundance.
 - **Literary (OLV):** And King Solomon and all the congregation of Israel, who had assembled before him, were before the ark, sacrificing so many sheep and cattle that they could not be counted or numbered.
-- **Dynamic (ODV):** King Solomon and the entire Israelite community who had gathered with him stood before the ark, offering so many sheep and cattle that no one could count or keep track of them.
+- **Dynamic (ODV):** King Solomon and all Israel gathered before the ark. They sacrificed so many sheep and cattle that no one could count them.
 - *Exegetical Note:* Preserves the Hebrew root wordplay between עֲדַת (‘congregation’, H5712) and the Niphal participle הַנּוֹעָדִים (‘those assembled by appointment’, יָעַד H3259). The Piel participle מְזַבְּחִים (זָבַח H2076) depicts continuous, abundant sacrificing, underscored by the paired Niphal imperfects לֹא־יִסָּפְרוּ וְלֹא יִמָּנוּ (‘could not be counted and could not be numbered’; cf. Gen 16:10; 32:12). Swete’s Septuagint expands הַנּוֹעָדִים into a doublet (καὶ οἱ φοβούμενοι καὶ οἱ ἐπισυνηγμένοι, ‘both those who feared and those assembled’, likely reflecting graphical confusion between נוֹעָדִים and נוֹרָאִים) and reverses the animals to ‘calves and sheep’.
 - *Septuagint (Swete LXX):* `καὶ ὁ βασιλεὺς Σαλωμὼν καὶ πᾶσα συναγωγὴ Ἰσραὴλ καὶ οἱ φοβούμενοι καὶ οἱ ἐπισυνηγμένοι αὐτῶν ἔμπροσθεν τῆς κιβωτοῦ θύοντες μόσχους καὶ πρόβατα, οἳ οὐκ ἀριθμηθήσονται καὶ οἳ οὐ λογισθήσονται ἀπὸ τοῦ πλήθους.`
 
@@ -777,7 +777,7 @@
 
 - **Analytical (OAV):** And the priests brought-in the ark of [the] covenant of YHWH to its place, into [the] inner-sanctuary of the house, into [the] Most Holy Place, to underneath [the] wings of the cherubim.
 - **Literary (OLV):** Then the priests brought the ark of the covenant of Yahweh to its place, into the inner sanctuary of the house, the Most Holy Place, beneath the wings of the cherubim.
-- **Dynamic (ODV):** Then the priests carried the ark of the covenant of Yahweh to its designated place inside the inner sanctuary of the temple, the Most Holy Place, directly beneath the wings of the cherubim.
+- **Dynamic (ODV):** The priests brought the ark of Yahweh’s covenant to its place inside the temple’s inner sanctuary, the Most Holy Place. It stood beneath the wings of the cherubim.
 - *Exegetical Note:* Four successive prepositional phrases with אֶל (‘to/into’, H413) focus progressively inward: to its place, into דְּבִיר הַבַּיִת (‘the inner sanctuary of the house’, H1687; Swete transliterates εἰς τὸ δαβείρ), into קֹדֶשׁ הַקְּדָשִׁים (‘Holy of Holies / Most Holy Place’, H6944), and under כַּנְפֵי הַכְּרוּבִים (‘the wings of the cherubim’, H3671 + H3742; cf. 3:10–13). While the Levites transported the ark outside (v. 4), only the priests (הַכֹּהֲנִים, H3548) carry it into the inner sanctuary.
 - *Septuagint (Swete LXX):* `καὶ εἰσήνεγκαν οἱ ἱερεῖς τὴν κιβωτὸν διαθήκης Κυρίου εἰς τὸν τόπον αὐτῆς, εἰς τὸ δαβεὶρ τοῦ οἴκου, εἰς τὰ ἅγια τῶν ἁγίων ὑποκάτω τῶν πτερύγων τῶν χερουβείν.`
 
@@ -786,7 +786,7 @@
 
 - **Analytical (OAV):** And the cherubim were spreading-out wings over [the] place of the ark, and the cherubim covered over the ark and over its poles from above.
 - **Literary (OLV):** For the cherubim spread out their wings over the place of the ark, so that the cherubim formed a covering over the ark and its poles from above.
-- **Dynamic (ODV):** The cherubim stretched their wings out over the resting place of the ark, forming a protective canopy over both the ark and its carrying poles.
+- **Dynamic (ODV):** The cherubim spread their wings over the ark’s place, shielding both the ark and its poles.
 - *Exegetical Note:* Periphrastic construction וַיִּהְיוּ ... פֹּרְשִׂים (‘were spreading out’, H1961 + H6566) depicts the permanent architectural posture of the two colossal gold-overlaid cherubim (3:10–13). Chronicles uses Piel וַיְכַסּוּ (‘covered’, כָּסָה H3680) in place of 1 Kgs 8:7 וַיָּסֹכּוּ (‘screened’, סָכַךְ). Noun בַּדָּיו (‘its poles’, בַּד II H905, carrying staves; distinct from the homograph ‘separation/alone’) is accurately rendered τοὺς ἀναφορεῖς αὐτῆς (‘its carrying poles’) in Swete’s Septuagint.
 - *Septuagint (Swete LXX):* `καὶ ἦν τὰ χερουβεὶν διαπεπετακότα τὰς πτέρυγας αὐτῶν ἐπὶ τὸν τόπον τῆς κιβωτοῦ, καὶ συνεκάλυπτεν τὰ χερουβεὶν τὴν κιβωτὸν καὶ ἐπὶ τοὺς ἀναφορεῖς αὐτῆς ἐπάνωθεν,`
 
@@ -795,7 +795,7 @@
 
 - **Analytical (OAV):** And the poles were-long, so that [the] tips of the poles were seen from the ark in front of the inner-sanctuary, yet they were not seen outside; and it has been there until this day.
 - **Literary (OLV):** And the poles were so long that the ends of the poles were visible from the ark in front of the inner sanctuary, though they could not be seen from outside; and they are there to this day.
-- **Dynamic (ODV):** The carrying poles were so long that their tips could be seen from the ark right outside the inner sanctuary, though not from farther out; and they are still there today.
+- **Dynamic (ODV):** The poles were so long their tips showed from the ark just outside the inner sanctuary, though not farther out. They remain there today.
 - *Exegetical Note:* Intransitive Hiphil וַיַּאֲרִיכוּ (‘were long’, אָרַךְ H748). Textual variation against Kings: MT 2 Chr 5:9 reads מִן־הָאָרוֹן (‘from the ark’, H727), whereas 1 Kgs 8:8 and Swete’s Septuagint here (ἐκ τῶν ἁγίων) read ‘from the Holy Place’ (מִן־הַקֹּדֶשׁ). At the end of the verse, MT uses singular וַיְהִי־שָׁם (‘and it has been there’, agreeing either with singular הָאָרוֹן ‘the ark’ or collectively with the poles), whereas 1 Kgs 8:8 (וַיִּהְיוּ) and Swete (καὶ ἦσαν) read plural ‘and they were there’. The etiological notice ‘until this day’ (עַד הַיּוֹם הַזֶּה) is retained verbatim by the Chronicler from the pre-exilic Kings source.
 - *Septuagint (Swete LXX):* `καὶ ὑπερεῖχον οἱ ἀναφορεῖς, καὶ ἐβλέποντο αἱ κεφαλαὶ τῶν ἀναφορέων ἐκ τῶν ἁγίων εἰς πρόσωπον τοῦ δαβείρ, οὐκ ἐβλέποντο ἔξω· καὶ ἦσαν ἐκεῖ ἕως τῆς ἡμέρας ταύτης.`
 
@@ -804,7 +804,7 @@
 
 - **Analytical (OAV):** There was nothing in the ark except [the] two tablets which Moses placed at Horeb, where YHWH cut [a covenant] with [the] sons of Israel when they came-out from Egypt.
 - **Literary (OLV):** There was nothing in the ark except the two tablets that Moses had put there at Horeb, where Yahweh made a covenant with the sons of Israel when they came out of Egypt.
-- **Dynamic (ODV):** Inside the ark there was nothing except the two stone tablets that Moses had placed in it at Mount Horeb, where Yahweh established his covenant with the Israelites after they came out of Egypt.
+- **Dynamic (ODV):** Only the two stone tablets stood inside the ark. Moses had placed them there at Horeb, where Yahweh made a covenant with Israel after they left Egypt.
 - *Exegetical Note:* Restrictive affirmative particle רַק (‘only/except’, H7535) follows אֵין (‘there was nothing’, H369). Compared with 1 Kgs 8:9, MT Chronicles condenses ‘the two tablets of stone which Moses put there’ to שְׁנֵי הַלֻּחוֹת אֲשֶׁר־נָתַן מֹשֶׁה (‘the two tablets which Moses placed’, H3871) and shortens ‘from the land of Egypt’ to מִמִּצְרָיִם (‘from Egypt’; Swete restores ἐκ γῆς Αἰγύπτου). Verb כָּרַת (H3772, literally ‘cut’) displays standard covenantal ellipsis of בְּרִית (‘a covenant’; cf. 6:11; Deut 10:1–5). Horeb (חֹרֵב, H2722) is Deuteronomy’s characteristic name for Mount Sinai.
 - *Septuagint (Swete LXX):* `οὐκ ἦν ἐν τῇ κιβωτῷ πλὴν δύο πλάκες ἃς ἔθηκεν Μωυσῆς ἐν Χωρήβ, ἃ διέθετο Κύριος μετὰ τῶν υἱῶν Ἰσραὴλ ἐν τῷ ἐξελθεῖν αὐτοὺς ἐκ γῆς Αἰγύπτου.`
 
@@ -815,7 +815,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, when the priests came-out from the Holy Place—for all the priests who-were-present had-consecrated-themselves without keeping [order] according-to divisions,
 - **Literary (OLV):** Now when the priests came out of the Holy Place—for all the priests who were present had consecrated themselves, without regard to their divisions,
-- **Dynamic (ODV):** When the priests stepped out of the Holy Place—all the priests who were present had consecrated themselves without keeping to their scheduled divisions,
+- **Dynamic (ODV):** When the priests left the Holy Place, all the priests present had consecrated themselves without keeping to their divisions.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 3 in ch. 5). Verses 11b–13a are a major liturgical expansion unique to Chronicles (absent from 1 Kgs 8:10). The opening temporal clause (וַיְהִי בְּצֵאת הַכֹּהֲנִים מִן־הַקֹּדֶשׁ) is suspended by a long parenthetical description (vv. 11b–12) before reaching its climax in v. 13. Hithpael הִתְקַדָּשׁוּ (קָדַשׁ H6942, ‘consecrated themselves’) and the phrase אֵין לִשְׁמוֹר לְמַחְלְקוֹת (literally ‘there was not to observe according to divisions’, H4256; Swete οὐκ ἦσαν διατεταγμένοι κατ᾽ ἐφημερίαν) emphasize that on this extraordinary dedication day all twenty-four priestly courses (1 Chr 24) ministered simultaneously.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ ἐξελθεῖν τοὺς ἱερεῖς ἐκ τῶν ἁγίων, ὅτι πάντες οἱ ἱερεῖς οἱ εὑρεθέντες ἡγιάσθησαν· οὐκ ἦσαν διατεταγμένοι κατ᾽ ἐφημερίαν.`
 
@@ -825,7 +825,7 @@
 - *Ketiv/Qere:* Ketiv `מחצררים` / Qere `מַחְצְרִים`
 - **Analytical (OAV):** and the Levites, the singers, all of them—belonging-to Asaph, to Heman, to Jeduthun, and to their sons and to their brothers—clothed [in] fine-linen, with cymbals and with harps and lyres, [were] standing east of the altar, and with them priests to [the number of] one-hundred and twenty, sounding with trumpets—
 - **Literary (OLV):** and all the Levitical singers—Asaph, Heman, and Jeduthun, their sons and kinsmen—arrayed in fine linen, with cymbals, harps, and lyres, stood east of the altar, and with them one hundred and twenty priests blowing trumpets—
-- **Dynamic (ODV):** and all the Levitical musicians of Asaph, Heman, and Jeduthun, together with their sons and relatives, dressed in fine linen and playing cymbals, harps, and lyres, stood east of the altar alongside one hundred and twenty priests blowing trumpets—
+- **Dynamic (ODV):** All the Levitical singers of Asaph, Heman, and Jeduthun stood east of the altar with their sons and brothers. Dressed in fine linen, they played cymbals, harps, and lyres beside one hundred twenty priests blowing trumpets.
 - *Exegetical Note:* Masoretic Ketiv/Qere (1st of 2 in ch. 5): Ketiv writes מחצררים (a reduplicated participial form), whereas Qere reads מַחְצְרִים (Hiphil active participle of חָצַר H2690, ‘sounding/blowing trumpets’; Swete σαλπίζοντες ταῖς σάλπιγξιν); the main text follows the Qere. Lists the three great Levitical musical guilds organized by David in 1 Chr 25: Asaph (אָסָף, H623), Heman (הֵימָן, H1968), and Jeduthun (יְדוּתוּן, H3038; Swete Ἰδειθούμ). Musical ensemble: מְצִלְתַּיִם (H4700, ‘cymbals’), נְבָלִים (H5035, נֵבֶל II ‘harps/lutes’, distinct from homograph נֵבֶל I ‘skin-bottle/jar’; Swete νάβλαις), כִּנֹּרוֹת (H3658, ‘lyres’), and priestly חֲצֹצְרוֹת (H2689, silver ‘trumpets’, cf. Num 10:2–10). Fabric בּוּץ (H948, ‘fine white linen’; Swete στολὰς βυσσίνας) is characteristic of late biblical Hebrew.
 - *Septuagint (Swete LXX):* `καὶ οἱ Λευεῖται οἱ ψαλτῳδοὶ πάντες τοῖς υἱοῖς Ἀσάφ, τῷ Αἱμάν, τῷ Ἰδειθοὺμ καὶ τοῖς υἱοῖς αὐτοῦ καὶ τοῖς ἀδελφοῖς αὐτοῦ, τῶν ἐνδεδυμένων στολὰς βυσσίνας ἐν κυμβάλοις καὶ ἐν νάβλαις καὶ ἐν κινύραις, ἑστηκότες κατέναντι τοῦ θυσιαστηρίου, καὶ μετ᾽ αὐτῶν ἱερεῖς ἑκατὸν εἴκοσι σαλπίζοντες ταῖς σάλπιγξιν.`
 
@@ -835,7 +835,7 @@
 - *Ketiv/Qere:* Ketiv `למחצצרים` / Qere `לַמְחַצְּרִים`
 - **Analytical (OAV):** and it came-to-pass, as one for the trumpeters and for the singers, to make-heard one voice in praising and giving-thanks to YHWH; and as [they] lifted-up [the] voice with trumpets and with cymbals and with instruments of song, and in praising YHWH, “For [he is] good, for to everlasting [is] his steadfast-love,” then the house was filled [with] a cloud, [the] house of YHWH,
 - **Literary (OLV):** trumpeters and singers joined as one, lifting a single voice in praise and thanksgiving to Yahweh; and as the sound rose with trumpets, cymbals, and other instruments of song, praising Yahweh, “For he is good, for his steadfast love endures forever,” the house—the house of Yahweh—was filled with a cloud,
-- **Dynamic (ODV):** the trumpeters and singers performed as one, sending up a single melody of praise and thanksgiving to Yahweh. As their music swelled with trumpets, cymbals, and every instrument of song in praise to Yahweh—“For he is good; his unfailing love endures forever”—the temple, the temple of Yahweh, filled with a cloud,
+- **Dynamic (ODV):** The trumpeters and singers sounded as one, praising and thanking Yahweh. As music rose with trumpets, cymbals, and song to praise Yahweh, “He is good. His unfailing love endures forever,” a cloud filled Yahweh’s temple.
 - *Exegetical Note:* Masoretic Ketiv/Qere (2nd of 2 in ch. 5): Ketiv writes למחצצרים (reduplicated stem), whereas Qere reads לַמְחַצְּרִים (Piel active participle of חָצַר H2690, ‘for the trumpeters’); the main text follows the Qere. Preserves all three occurrences of H3068 (יְהוָה): ‘to Yahweh’, ‘praising Yahweh’, and the emphatic apposition הַבַּיִת ... בֵּית יְהוָה (‘the house ... the house of Yahweh’). Embedded inline liturgical refrain כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ (‘For he is good, for his steadfast love endures forever’, H2896 + H5769 + H2617 חֶסֶד ‘steadfast love/covenant loyalty’, distinct from homograph ‘shame/reproach’) echoes 1 Chr 16:34 and Ps 136:1 (rendered in prose inline without line breaks, matching 7:3, 6). Swete’s Septuagint inserts Ἐξομολογεῖσθε τῷ κυρίῳ (‘Give thanks to the Lord’) into the refrain and compresses the closing apposition to νεφέλης δόξης Κυρίου (‘a cloud of the glory of the Lord’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο μία φωνὴ ἐν τῷ σαλπίζειν καὶ ἐν τῷ ψαλτῳδεῖν καὶ ἐν τῷ ἀναφωνεῖν φωνῇ μιᾷ τοῦ ἐξομολογεῖσθαι καὶ αἰνεῖν τῷ κυρίῳ· καὶ ὕψωσαν φωνὴν ἐν σάλπιγξιν καὶ ἐν κυμβάλοις καὶ ἐν ὀργάνοις τῶν ᾠδῶν καὶ ἔλεγον Ἐξομολογεῖσθε τῷ κυρίῳ, ὅτι ἀγαθόν· ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ. καὶ ὁ οἶκος ἐνεπλήσθη νεφέλης δόξης Κυρίου·`
 
@@ -844,7 +844,7 @@
 
 - **Analytical (OAV):** and the priests were not able to stand to minister because-of the cloud, for [the] glory of YHWH filled [the] house of God.
 - **Literary (OLV):** so that the priests were unable to stand and minister because of the cloud, for the glory of Yahweh filled the house of God.
-- **Dynamic (ODV):** and the priests could not remain standing to perform their duties because of the cloud, for the glory of Yahweh filled the temple of God.
+- **Dynamic (ODV):** The priests could not stay standing to minister because of the cloud. The glory of Yahweh filled God’s temple.
 - *Exegetical Note:* Direct thematic parallel to the Tabernacle inauguration in Exod 40:35, where Moses could not enter because כְּבוֹד יְהוָה (‘the glory of Yahweh’, H3519 + H3068) filled the dwelling. Whereas 1 Kgs 8:11 repeats ‘the house of Yahweh’ (בֵּית יְהוָה), MT 2 Chr 5:14 and Swete’s Septuagint (τὸν οἶκον τοῦ θεοῦ) conclude with בֵּית הָאֱלֹהִים (‘the house of God’, H430), forming an inclusio with v. 1.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἠδύναντο οἱ ἱερεῖς τοῦ στῆναι λειτουργεῖν ἀπὸ προσώπου τῆς νεφέλης, ὅτι ἐνέπλησεν δόξα Κυρίου τὸν οἶκον τοῦ θεοῦ.`
 
@@ -857,7 +857,7 @@
 
 - **Analytical (OAV):** Then Solomon said: / “YHWH has-said to dwell in the thick-darkness.
 - **Literary (OLV):** Then Solomon spoke: / “Yahweh said that he would dwell in thick darkness.
-- **Dynamic (ODV):** Then Solomon proclaimed, / “Yahweh has said he would dwell in a dense cloud of darkness.
+- **Dynamic (ODV):** Then Solomon proclaimed, / “Yahweh has said he would dwell in thick darkness.
 - *Exegetical Note:* Masoretic paragraph start (1st of 6 in ch. 6: vv. 1, 24, 26, 28, 32, 41). Chapter 6 overview: 42 verses (4 poetic verses at vv. 1–2 [2+2 lines] and vv. 41–42 [4+2 lines], plus 38 prose verses; 741 Hebrew words), 16 occurrences of the Tetragrammaton (H3068: vv. 1, 4, 7, 8, 10 [3×], 11, 12, 14, 16, 17, 19, 41 [2×], 42), 13 occurrences of Elohim (H430: vv. 4, 7, 10, 14 [2×], 16, 17, 18, 19, 40, 41 [2×], 42), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 42/42 coverage in Swete’s Septuagint. Opening bicolon of Solomon’s dedication couplet (vv. 1–2; parallel 1 Kgs 8:12–13). Noun עֲרָפֶל (‘thick darkness / heavy cloud’, H6205) evokes Yahweh’s veiled Sinai descent (Exod 20:21; Deut 4:11; 5:22) as the glory cloud fills the sanctuary (5:13–14). Chronicles spells the infinitive plene (לִשְׁכּוֹן vs. 1 Kgs 8:12 לִשְׁכֹּן, ‘to dwell’, H7931). Unlike Greek 3 Kingdoms (which relocates and expands 1 Kgs 8:12–13 after 8:53), Swete’s Septuagint of 2 Chronicles preserves vv. 1–2 directly here (ἐν γνόφῳ, ‘in gloom/darkness’).
 - *Septuagint (Swete LXX):* `Τότε εἶπεν Σαλωμών Κύριος εἶπεν τοῦ κατασκηνῶσαι ἐν γνόφῳ.`
 
@@ -866,7 +866,7 @@
 
 - **Analytical (OAV):** And I—I have-built a house of lofty-abode for you, / and an established-place for your sitting-enthroned forever.”
 - **Literary (OLV):** And I have built a lofty house for you, / and an established place for your dwelling forevermore.”
-- **Dynamic (ODV):** Yet I have built you a majestic temple, / an enduring place where you may dwell forever.”
+- **Dynamic (ODV):** Yet I have built you a majestic temple, / a settled place to dwell forever.”
 - *Exegetical Note:* Second bicolon of Solomon’s dedication couplet (parallel 1 Kgs 8:13). Chronicles replaces the emphatic infinitive absolute of 1 Kgs 8:13 (בָּנֹה בָנִיתִי) with the fronted personal pronoun וַאֲנִי בָּנִיתִי (‘And I have built’) and adds the conjunction on וּמָכוֹן (‘and an established place’, H4349). Construct phrase בֵית־זְבֻל (‘house of lofty abode / princely dwelling’, H2073, cognate with Ugaritic zbl ‘exalted/princely’) stands in poetic parallelism with מָכוֹן לְשִׁבְתְּךָ (‘an established place for your enthroned dwelling’, H3427, echoing Exod 15:17). Grammar note: לָךְ (‘for you’) is a pausal second-person masculine singular pronominal suffix addressing Yahweh (sharing the surface spelling of a feminine singular suffix). Intensive plural עוֹלָמִים (‘ages / forever’, H5769) heightens permanence. Swete’s Septuagint expands בֵית־זְבֻל into οἶκον τῷ ὀνόματί σου ἅγιόν σοι (‘a house for your name, holy to you’).
 - *Septuagint (Swete LXX):* `καὶ ἐγὼ οἰκοδόμηκα οἶκον τῷ ὀνόματί σου ἅγιόν σοι καὶ ἕτοιμον τοῦ κατασκηνῶσαι εἰς τοὺς αἰῶνας.`
 
@@ -877,7 +877,7 @@
 
 - **Analytical (OAV):** And the king turned-around his face and blessed all [the] assembly of Israel, while all [the] assembly of Israel [was] standing.
 - **Literary (OLV):** Then the king turned around and blessed all the assembly of Israel, while all the assembly of Israel stood.
-- **Dynamic (ODV):** Then the king turned around to face the entire assembly of Israel and blessed them as everyone stood.
+- **Dynamic (ODV):** The king turned to face the whole assembly of Israel and blessed them as everyone stood.
 - *Exegetical Note:* Having faced the dark inner sanctuary to address Yahweh (vv. 1–2), Solomon turns around (Hiphil וַיַּסֵּב אֶת־פָּנָיו, סָבַב H5437) to bless (Piel וַיְבָרֶךְ, H1288) the gathered nation. The Chronicler’s favored covenantal term קְהַל יִשְׂרָאֵל (‘assembly of Israel’, H6951; Swete ἐκκλησίαν Ἰσραήλ) is repeated in the circumstantial participial clause וְכָל־קְהַל יִשְׂרָאֵל עוֹמֵד (‘while all the assembly of Israel was standing’, H5975), portraying liturgical reverence.
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν ὁ βασιλεὺς τὸ πρόσωπον αὐτοῦ καὶ εὐλόγησεν τὴν πᾶσαν ἐκκλησίαν Ἰσραήλ, καὶ πᾶσα ἐκκλησία Ἰσραὴλ παρειστήκει.`
 
@@ -886,7 +886,7 @@
 
 - **Analytical (OAV):** And he said, “Blessed [be] YHWH, God of Israel, who spoke with his mouth with David my father, and with his hands has-fulfilled [it], saying,
 - **Literary (OLV):** And he said, “Blessed be Yahweh, the God of Israel, who spoke with his mouth to my father David, and with his hands has fulfilled it, saying,
-- **Dynamic (ODV):** He declared, “Praise be to Yahweh, the God of Israel! With his own mouth he made a promise to my father David, and with his own hands he has now fulfilled it, saying,
+- **Dynamic (ODV):** He said, “Blessed be Yahweh, the God of Israel! With his own mouth he spoke to my father David, and with his own hands he has fulfilled it:
 - *Exegetical Note:* Opening doxology of Solomon’s address (vv. 4–11), pairing divine speech (דִּבֶּר בְּפִיו, ‘spoke with his mouth’, H1696 + H6310) with concrete historical realization (וּבְיָדָיו מִלֵּא, ‘and with his hands fulfilled’, Piel מָלֵא H4390). MT 2 Chr 6:4 uses dual יָדָיו (‘his hands’, H3027, matching Swete ἐν χερσὶν αὐτοῦ; contrast singular יָדוֹ in 1 Kgs 8:15) and preposition אֵת (‘with [David]’, H854, vs. אֶל ‘to’ in 1 Kgs 8:15). Chronicles consistently writes the plene late spelling דָּוִיד for David.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Εὐλογητὸς Κύριος ὁ θεὸς Ἰσραήλ, ὃς ἐλάλησεν ἐν στόματι αὐτοῦ πρὸς Δαυεὶδ τὸν πατέρα μου καὶ ἐν χερσὶν αὐτοῦ ἐπλήρωσεν λέγων`
 
@@ -895,7 +895,7 @@
 
 - **Analytical (OAV):** ‘From the day which I brought-out my people from [the] land of Egypt, I did not choose a city out-of all [the] tribes of Israel to build a house for my name to be there, and I did not choose a man to be ruler over my people Israel;
 - **Literary (OLV):** ‘From the day I brought my people out of the land of Egypt, I chose no city among all the tribes of Israel in which to build a house where my name would remain, nor did I choose any man to be ruler over my people Israel;
-- **Dynamic (ODV):** ‘Ever since I brought my people out of Egypt, I never chose a single city from any of Israel’s tribes as the site for a temple bearing my name, nor did I choose anyone to lead my people Israel.
+- **Dynamic (ODV):** ‘Since the day I brought my people out of Egypt, I chose no city from any tribe of Israel to build a temple for my name. I chose no man to rule my people Israel.
 - *Exegetical Note:* Recalls Nathan’s dynastic oracle (1 Chr 17:5–8; 2 Sam 7:6–8) alongside Deuteronomic Name theology (לִהְיוֹת שְׁמִי שָׁם, ‘for my name to be there’, cf. Deut 12:5, 11). Expanding 1 Kgs 8:16, MT 2 Chr 6:5 reads מֵאֶרֶץ מִצְרַיִם (‘from the land of Egypt’) and adds a second parallel negation (וְלֹא־בָחַרְתִּי בְאִישׁ לִהְיוֹת נָגִיד עַל־עַמִּי יִשְׂרָאֵל, ‘nor did I choose any man to be ruler over my people Israel’), employing the royal designation נָגִיד (‘ruler / designated leader’, H5057; Swete ἡγούμενον) to set up the twin elections of Jerusalem and David in v. 6.
 - *Septuagint (Swete LXX):* `Ἀπὸ τῆς ἡμέρας ἧς ἀνήγαγον τὸν λαόν μου ἐκ γῆς Αἰγύπτου, οὐκ ἐξελεξάμην ἐν πόλει ἀπὸ πασῶν φυλῶν Ἰσραὴλ τοῦ οἰκοδομῆσαι οἶκον τοῦ εἶναι ὄνομά μου ἐκεῖ, καὶ οὐκ ἐξελεξάμην ἐν ἀνδρὶ τοῦ εἶναι εἰς ἡγούμενον ἐπὶ τὸν λαόν μου Ἰσραήλ·`
 
@@ -904,7 +904,7 @@
 
 - **Analytical (OAV):** yet I chose Jerusalem for my name to be there, and I chose David to be over my people Israel.’
 - **Literary (OLV):** yet I have chosen Jerusalem for my name to dwell there, and I have chosen David to rule over my people Israel.’
-- **Dynamic (ODV):** Instead, I chose Jerusalem to bear my name, and I chose David to reign over my people Israel.’
+- **Dynamic (ODV):** Instead, I chose Jerusalem for my name, and I chose David to rule my people Israel.’
 - *Exegetical Note:* Twin positive election clauses directly answering the twin negations of v. 5—binding together the divine choice of Jerusalem (וָאֶבְחַר בִּירוּשָׁלִַם, absent from MT 1 Kgs 8:16 though preserved in Greek 3 Kgs 8:16) and the choice of David (וָאֶבְחַר בְּדָוִיד, בָּחַר H977 with בְּ). Swete’s Septuagint omits the entire first clause through scribal eye-skip between the two occurrences of וָאֶבְחַר (ἐξελεξάμην), reading only καὶ ἐξελεξάμην ἐν Δαυεὶδ τοῦ εἶναι ἐπὶ τὸν λαόν μου Ἰσραήλ (‘and I chose David to be over my people Israel’).
 - *Septuagint (Swete LXX):* `καὶ ἐξελεξάμην ἐν Δαυεὶδ τοῦ εἶναι ἐπὶ τὸν λαόν μου Ἰσραήλ.`
 
@@ -913,7 +913,7 @@
 
 - **Analytical (OAV):** And it was with [the] heart of David my father to build a house for [the] name of YHWH, God of Israel.
 - **Literary (OLV):** Now it rested in the heart of my father David to build a house for the name of Yahweh, the God of Israel.
-- **Dynamic (ODV):** It was my father David’s heartfelt desire to build a temple in honor of the name of Yahweh, the God of Israel.
+- **Dynamic (ODV):** My father David longed to build a temple for the name of Yahweh, the God of Israel.
 - *Exegetical Note:* Idiomatic וַיְהִי עִם־לְבַב (literally ‘and it was with the heart of’, לֵבָב H3824; Swete ἐγένετο ἐπὶ καρδίαν) expresses settled inner purpose and resolve (cf. 1 Chr 22:7; 28:2). Here Solomon transitions from quoting Yahweh’s decree (vv. 5–6) back to narrating David’s intention before quoting Yahweh again in vv. 8–9.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐπὶ καρδίαν Δαυεὶδ τοῦ πατρός μου τοῦ οἰκοδομῆσαι οἶκον τῷ ὀνόματι Κυρίου θεοῦ Ἰσραήλ.`
 
@@ -922,7 +922,7 @@
 
 - **Analytical (OAV):** And YHWH said to David my father, ‘Because it was with your heart to build a house for my name, you did-well that it was with your heart.
 - **Literary (OLV):** But Yahweh said to my father David, ‘Because it was in your heart to build a house for my name, you did well that it was in your heart.
-- **Dynamic (ODV):** Yet Yahweh told my father David, ‘Because you had it in your heart to build a temple for my name, you did well to carry that desire in your heart.
+- **Dynamic (ODV):** Yet Yahweh told my father David, ‘Because you wished in your heart to build a temple for my name, you did well to hold that wish.
 - *Exegetical Note:* Compound causal conjunction יַעַן אֲשֶׁר (‘because’, H3282 + H834) introduces Yahweh’s commendation of David’s motive via Hiphil qatal הֱטִיבוֹתָ (‘you did well’, טוֹב H2895) before transferring construction to his son in v. 9 (cf. 1 Chr 22:8–10; 28:3–6). Swete’s Septuagint condenses הֱטִיבוֹתָ כִּי הָיָה into an adverbial clause: καλῶς ἐγένετο ἐπὶ καρδίαν σου (‘well did it come upon your heart’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς Δαυεὶδ πατέρα μου Διότι ἐγένετο ἐπὶ καρδίαν σου τοῦ οἰκοδομῆσαι οἶκον τῷ ὀνόματί μου, καλῶς ἐγένετο ἐπὶ καρδίαν σου·`
 
@@ -931,7 +931,7 @@
 
 - **Analytical (OAV):** Only, you shall not build the house; rather, your son who-comes-forth from your loins—he shall build the house for my name.’
 - **Literary (OLV):** Nevertheless, you will not build the house, but your son who comes forth from your own loins—he will build the house for my name.’
-- **Dynamic (ODV):** Even so, you will not be the one to build the temple; instead, your own son, born from your body, will build the temple for my name.’
+- **Dynamic (ODV):** Still, you will not build the temple. Your own son, born from your body, will build the temple for my name.’
 - *Exegetical Note:* Restrictive רַק (‘only / nevertheless’, H7535) with fronted pronoun אַתָּה (‘you’) contrasts sharply with adversative כִּי (after a negative, equivalent to כִּי אִם in 1 Kgs 8:19) and resumptive הוּא (‘he’). Participial phrase הַיּוֹצֵא מֵחֲלָצֶיךָ (‘who comes forth from your loins’, יָצָא H3318 + dual חָלָץ H2504; Swete ἐκ τῆς ὀσφύος σου) emphasizes direct biological lineage (cf. Gen 35:11; 2 Sam 7:12).
 - *Septuagint (Swete LXX):* `πλὴν σὺ οὐκ οἰκοδομήσεις τὸν οἶκον, ὅτι ὁ υἱός σου ὃς ἐξελεύσεται ἐκ τῆς ὀσφύος σου, οὗτος οἰκοδομήσει τὸν οἶκον τῷ ὀνόματί μου.`
 
@@ -940,7 +940,7 @@
 
 - **Analytical (OAV):** And YHWH has-established his word which he spoke; and I have-risen in-place-of David my father and sat upon [the] throne of Israel, just-as YHWH spoke, and I have-built the house for [the] name of YHWH, God of Israel.
 - **Literary (OLV):** Now Yahweh has fulfilled his word that he spoke; for I have risen in place of my father David and taken my seat on the throne of Israel, as Yahweh spoke, and I have built the house for the name of Yahweh, the God of Israel.
-- **Dynamic (ODV):** Now Yahweh has kept the promise he made: I have succeeded my father David and taken my seat on the throne of Israel, just as Yahweh declared, and I have built this temple for the name of Yahweh, the God of Israel.
+- **Dynamic (ODV):** Now Yahweh has kept the word he spoke. I have succeeded my father David and sit on Israel’s throne, as Yahweh promised. I have built this temple for the name of Yahweh, the God of Israel.
 - *Exegetical Note:* Preserves all three occurrences of H3068 (יְהוָה), each retained in Swete’s Septuagint as well (unlike Greek 3 Kgs 8:20, which omits the second divine name). Cognate play on קוּם (‘rise / establish’, H6965): Hiphil וַיָּקֶם (‘has established/confirmed’) his spoken word and Qal וָאָקוּם (‘I have risen’) in succession to David (תַּחַת, ‘in place of’, H8478). Swete reads τὸν λόγον τοῦτον (‘this word’) for MT דְּבָרוֹ (‘his word’).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστησεν Κύριος τὸν λόγον τοῦτον ὃν ἐλάλησεν, καὶ ἐγενήθην ἀντὶ Δαυεὶδ τοῦ πατρός μου καὶ ἐκάθισα ἐπὶ τὸν θρόνον Ἰσραὴλ καθὼς ἐλάλησεν Κύριος, καὶ οἰκοδόμησα τὸν οἶκον τῷ ὀνόματι Κυρίου θεοῦ Ἰσραήλ,`
 
@@ -949,7 +949,7 @@
 
 - **Analytical (OAV):** And I have-placed there the ark, in which [is] there [the] covenant of YHWH which he cut with [the] sons of Israel.”
 - **Literary (OLV):** And there I have placed the ark, in which is the covenant of Yahweh that he made with the sons of Israel.”
-- **Dynamic (ODV):** There I have placed the ark, which holds the covenant of Yahweh that he made with the people of Israel.”
+- **Dynamic (ODV):** There I have placed the ark holding Yahweh’s covenant, which he made with Israel.”
 - *Exegetical Note:* Metonymy: בְּרִית יְהוָה (‘the covenant of Yahweh’, H1285) stands concretely for the two Sinai stone tablets inside the ark (5:10; Deut 10:1–5), paired with the ratification verb כָּרַת (‘cut [a covenant]’, H3772). Chronicles condenses 1 Kgs 8:21 significantly, writing וָאָשִׂים שָׁם אֶת־הָאָרוֹן (‘I placed the ark there’, omitting ‘a place for’) and עִם־בְּנֵי יִשְׂרָאֵל (‘with the sons of Israel’, Swete τῷ Ἰσραήλ) instead of ‘with our fathers when he brought them out of the land of Egypt’.
 - *Septuagint (Swete LXX):* `καὶ ἔθηκα ἐκεῖ τὴν κιβωτὸν ἐν ᾗ ἐκεῖ διαθήκη Κυρίου ἣν διέθετο τῷ Ἰσραήλ.`
 
@@ -960,7 +960,7 @@
 
 - **Analytical (OAV):** And he stood before [the] altar of YHWH opposite all [the] assembly of Israel, and he spread-out his palms.
 - **Literary (OLV):** Then he stood before the altar of Yahweh in the presence of all the assembly of Israel and spread out his hands.
-- **Dynamic (ODV):** Then Solomon stood before the altar of Yahweh in full view of the entire assembly of Israel and spread out his hands.
+- **Dynamic (ODV):** Then Solomon stood before Yahweh’s altar, facing the whole assembly of Israel, and spread out his hands.
 - *Exegetical Note:* Opens Solomon’s monumental dedication prayer (vv. 12–42). Taking his stand before the bronze altar (4:1) in full view of the gathered assembly (נֶגֶד כָּל־קְהַל יִשְׂרָאֵל), Solomon assumes the classic Israelite posture of intercessory prayer by spreading out his open palms (וַיִּפְרֹשׂ כַּפָּיו, H6566 + dual כַּף H3709; cf. Exod 9:29; Ps 143:6). Unlike 1 Kgs 8:22, Chronicles defers the explicit subject ‘Solomon’ and directional ‘toward heaven’ to v. 13.
 - *Septuagint (Swete LXX):* `Καὶ ἔστη κατέναντι τοῦ θυσιαστηρίου Κυρίου ἔναντι πάσης ἐκκλησίας Ἰσραήλ, καὶ διεπέτασεν τὰς χεῖρας αὐτοῦ·`
 
@@ -969,7 +969,7 @@
 
 - **Analytical (OAV):** For Solomon had-made a platform [basin-stand] of bronze and had-placed it in [the] midst of the court—five cubits its length, and five cubits its width, and three cubits its height—and he stood upon it, and he knelt upon his knees opposite all [the] assembly of Israel, and he spread-out his palms toward-the-heavens.
 - **Literary (OLV):** For Solomon had made a bronze platform five cubits long, five cubits wide, and three cubits high, and had set it in the middle of the court; and he stood upon it, then knelt upon his knees in the presence of all the assembly of Israel and spread out his hands toward heaven.
-- **Dynamic (ODV):** Solomon had built a bronze platform—about seven and a half feet square and four and a half feet high—and placed it in the center of the courtyard. He stepped up onto it, knelt down in full view of the entire assembly of Israel, and stretched his hands toward heaven.
+- **Dynamic (ODV):** He had built a bronze platform five cubits square and three cubits high in the center of the court. He stood on it, knelt before all Israel, and spread his hands toward heaven.
 - *Exegetical Note:* Architectural parenthesis unique to Chronicles (bridging Solomon’s standing in 1 Kgs 8:22 and rising from his knees in 1 Kgs 8:54). Rare architectural sense of כִּיּוֹר (H3595, elsewhere ‘basin/laver’, here a raised ‘platform/dais’, rendered βάσιν χαλκῆν ‘bronze base/pedestal’ in Swete’s Septuagint; cf. Akkadian kiūru ‘platform’). הָעֲזָרָה (‘the court/enclosure’, H5835; cf. 4:9; Swete τῆς αὐλῆς τοῦ ἱεροῦ). Dimensions: 5 × 5 × 3 standard cubits (approximately 2.25 × 2.25 × 1.35 m, or 7.5 × 7.5 × 4.5 ft). Cognate verb-noun figure וַיִּבְרַךְ עַל־בִּרְכָּיו (Qal בָּרַךְ H1288 ‘knelt’—contrasting with Piel ‘blessed’ in v. 3—+ dual בֶּרֶךְ H1290 ‘his knees’). Directional ending on הַשָּׁמָיְמָה (‘toward heaven’, H8064).
 - *Septuagint (Swete LXX):* `ὅτι ἐποίησεν Σαλωμὼν βάσιν χαλκῆν καὶ ἔθηκεν αὐτὴν ἐν μέσῳ τῆς αὐλῆς τοῦ ἱεροῦ, πέντε πηχῶν τὸ μῆκος αὐτῆς καὶ πέντε πήχεων τὸ εὖρος αὐτῆς καὶ τριῶν πήχεων τὸ ὕψος αὐτῆς· καὶ ἔστη ἐπ᾽ αὐτῆς, καὶ ἔπεσεν ἐπὶ τὰ γόνατα ἔναντι πάσης ἐκκλησίας Ἰσραήλ, καὶ διεπέτασεν τὰς χεῖρας αὐτοῦ εἰς τὸν οὐρανὸν`
 
@@ -978,7 +978,7 @@
 
 - **Analytical (OAV):** And he said, “YHWH, God of Israel, there-is no God like you in the heavens and on the earth, keeping the covenant and the steadfast-love for your servants who-walk before you with all their heart,
 - **Literary (OLV):** And he said, “Yahweh, God of Israel, there is no God like you in heaven or on earth, keeping covenant and steadfast love for your servants who walk before you with all their heart;
-- **Dynamic (ODV):** He prayed, “Yahweh, God of Israel, there is no God like you in heaven or on earth! You keep your covenant and show unfailing love to your servants who walk before you with undivided hearts.
+- **Dynamic (ODV):** He prayed, “Yahweh, God of Israel, there is no God like you in heaven or on earth. You keep your covenant and unfailing love for your servants who walk before you wholeheartedly.
 - *Exegetical Note:* Direct echo of Deut 4:39 and 7:9 (שֹׁמֵר הַבְּרִית וְהַחֶסֶד, ‘keeping the covenant and the steadfast love’; חֶסֶד H2617, ‘steadfast love / covenant faithfulness’, distinct from the homograph ‘shame/reproach’; Swete τὸ ἔλεος). Unlike 1 Kgs 8:23 (‘in heaven above or on earth beneath’), MT 2 Chr 6:14 and Swete (ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς) read concisely ‘in heaven and on earth’. Both MT (לַעֲבָדֶיךָ) and Swete (τοῖς παισίν σου) read plural ‘for your servants’ (unlike Greek 3 Kgs 8:23, which narrows to singular ‘for your servant’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριε ὁ θεὸς Ἰσραήλ, οὐκ ἔστιν ὅμοιός σοι θεὸς ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς, φυλάσσων τὴν διαθήκην καὶ τὸ ἔλεος τοῖς παισίν σου τοῖς πορευομένοις ἐναντίον σου ἐν ὅλῃ καρδίᾳ.`
 
@@ -987,7 +987,7 @@
 
 - **Analytical (OAV):** who have-kept for your servant David my father that which you spoke to him; and you spoke with your mouth, and with your hand you have-fulfilled [it], as [at] this day.
 - **Literary (OLV):** you who have kept for your servant, my father David, what you promised him; with your own mouth you spoke it, and with your own hand you have fulfilled it, as it stands this day.
-- **Dynamic (ODV):** You have kept the promise you made to your servant, my father David; what you spoke with your own mouth, you have fulfilled with your own hand, as we see today.
+- **Dynamic (ODV):** You have kept your promise to your servant, my father David. What your mouth spoke, your hand has fulfilled today.
 - *Exegetical Note:* Second-person reprise of the mouth-and-hand fulfillment formula of v. 4 (וַתְּדַבֵּר בְּפִיךָ וּבְיָדְךָ מִלֵּאתָ), here using singular יָדְךָ (‘your hand’, H3027; Swete reads plural ἐν χερσίν σου as in v. 4, omits initial relative אֲשֶׁר, and adds λέγων after αὐτῷ). Temporal anchor כַּיּוֹם הַזֶּה (‘as at this day’, cf. Deut 2:30; 4:20) points directly to the completed sanctuary.
 - *Septuagint (Swete LXX):* `ἐφύλαξας τῷ παιδί σου Δαυεὶδ τῷ πατρί μου ἃ ἐλάλησας αὐτῷ λέγων, καὶ ἐλάλησας ἐν στόματί σου καὶ ἐν χερσίν σου ἐπλήρωσας ὡς ἡ ἡμέρα αὕτη.`
 
@@ -996,7 +996,7 @@
 
 - **Analytical (OAV):** And now, YHWH, God of Israel, keep for your servant David my father that which you spoke to him, saying, ‘There shall not be-cut-off for you a man from before me sitting upon [the] throne of Israel, if only your sons keep their way to walk in my instruction [Torah] just-as you have-walked before me.’
 - **Literary (OLV):** Now therefore, Yahweh, God of Israel, keep for your servant, my father David, what you promised him, saying, ‘No man of yours will be cut off from before me to sit upon the throne of Israel, if only your sons guard their way, walking in my law as you have walked before me.’
-- **Dynamic (ODV):** Now, Yahweh, God of Israel, continue to keep the promise you gave your servant, my father David, when you said, ‘You will never lack a descendant sitting before me on the throne of Israel, provided your descendants watch how they live and walk according to my law, just as you have walked before me.’
+- **Dynamic (ODV):** Now, Yahweh, God of Israel, keep your promise to your servant, my father David. You said, ‘You will never lack a man sitting before me on Israel’s throne. Only let your sons guard their way, walking in my law as you walked before me.’
 - *Exegetical Note:* Discourse pivot וְעַתָּה (‘And now’) turns past fulfillment (v. 15) into petition (imperative שְׁמֹר, H8104). Characteristic Chronicler theological refinement: where 1 Kgs 8:25 states the dynastic condition as walking ‘before me’ (לָלֶכֶת לְפָנַי), MT 2 Chr 6:16 specifies לָלֶכֶת בְּתוֹרָתִי (‘to walk in my instruction/law’, תּוֹרָה H8451), grounding royal continuity explicitly in obedience to Torah. Niphal לֹא־יִכָּרֵת (‘shall not be cut off’, כָּרַת H3772). Swete’s Septuagint omits אָבִי (‘my father’) and reads ἐν τῷ ὀνόματί μου (‘in my name’) in place of MT בְּתוֹרָתִי.
 - *Septuagint (Swete LXX):* `καὶ νῦν, Κύριε ὁ θεὸς Ἰσραήλ, φύλαξον τῷ παιδί σου τῷ Δαυεὶδ ἃ ἐλάλησας αὐτῷ λέγων Οὐκ ἐκλείψει σοι ἀνὴρ ἀπὸ προσώπου καθήμενος ἐπὶ θρόνου Ἰσραήλ, πλὴν ἐὰν φυλάξωσιν οἱ υἱοί σου τὴν ὁδὸν αὐτῶν τοῦ πορεύεσθαι ἐν τῷ ὀνόματί μου ὡς ἐπορεύθης ἐναντίον μου.`
 
@@ -1005,7 +1005,7 @@
 
 - **Analytical (OAV):** And now, YHWH, God of Israel, let your word be-verified which you spoke to your servant, to David.
 - **Literary (OLV):** And now, Yahweh, God of Israel, let your word be confirmed that you spoke to your servant David.
-- **Dynamic (ODV):** Now, Yahweh, God of Israel, let the promise you spoke to your servant David prove true.
+- **Dynamic (ODV):** Now, Yahweh, God of Israel, let the word you spoke to your servant David prove true.
 - *Exegetical Note:* Niphal yiqtol with jussive force יֵאָמֵן (‘be verified / confirmed / prove true’, אָמַן H539, echoing David’s prayer in 1 Chr 17:23–24). Unlike MT 1 Kgs 8:26 (which omits יְהוָה and carries a Ketiv/Qere on ‘your word[s]’), MT 2 Chr 6:17 explicitly includes יְהוָה (H3068, matching Swete Κύριε), reads unambiguously singular דְּבָרְךָ, omits ‘please’ (נָא, supplied by Swete δὴ) and ‘my father’, and repeats preposition לְ on appositional לְעַבְדְּךָ לְדָוִיד.
 - *Septuagint (Swete LXX):* `καὶ νῦν, Κύριε ὁ θεὸς Ἰσραήλ, πιστωθήτω δὴ τὸ ῥῆμά σου ὃ ἐλάλησας τῷ παιδί σου τῷ Δαυείδ.`
 
@@ -1014,7 +1014,7 @@
 
 - **Analytical (OAV):** For will God indeed dwell with humankind upon the earth? Behold, heavens and [the] heavens of the heavens cannot contain you—indeed how-much-less this house which I have-built!
 - **Literary (OLV):** Yet will God truly dwell with humankind upon the earth? Even heaven and the highest heaven cannot contain you—how much less this house that I have built!
-- **Dynamic (ODV):** Can God truly dwell with humanity on the earth? Look—even the skies and the farthest heavens cannot hold you! How much less this temple that I have built!
+- **Dynamic (ODV):** Can God truly dwell with humanity on earth? Even heaven and the highest heavens cannot contain you! How much less this temple I have built!
 - *Exegetical Note:* Theological summit of Solomon’s prayer, holding Temple immanence and cosmic transcendence in reverent tension. Interrogative הַאֻמְנָם (‘indeed / truly?’, אֻמְנָם H552) echoes יֵאָמֵן (‘prove true’) in v. 17. Chronicles adds אֶת־הָאָדָם (‘with humankind’, H854 + collective אָדָם H120; Swete μετὰ ἀνθρώπων, absent from MT 1 Kgs 8:27), sharpening the wonder of divine condescension. Superlative construct שָׁמַיִם וּשְׁמֵי הַשָּׁמַיִם (‘heaven and the heaven of heavens’, cf. Deut 10:14) governs Pilpel יְכַלְכְּלוּךָ (‘contain/encompass you’, כּוּל H3557). Genuine emphatic adverbial particle אַף כִּי (‘indeed, how much less!’, H637 + H3588, an a fortiori argument; distinct from the homograph noun אַף ‘anger’, H639). Swete recasts the final exclamation as a rhetorical question: καὶ τίς ὁ οἶκος οὗτος ὃν οἰκοδόμησα; (‘and what is this house that I have built?’).
 - *Septuagint (Swete LXX):* `ὅτι εἰ ἀληθῶς κατοικήσει θεὸς μετὰ ἀνθρώπων ἐπὶ τῆς γῆς; εἰ ὁ οὐρανὸς καὶ ὁ οὐρανὸς τοῦ οὐρανοῦ οὐκ ἀρκέσουσίν σοι, καὶ τίς ὁ οἶκος οὗτος ὃν οἰκοδόμησα;`
 
@@ -1023,7 +1023,7 @@
 
 - **Analytical (OAV):** Yet turn to [the] prayer of your servant and to his supplication, YHWH my God, to listen to the ringing-cry and to the prayer which your servant [is] praying before you,
 - **Literary (OLV):** Yet have regard to the prayer of your servant and to his plea, O Yahweh my God, listening to the cry and to the prayer that your servant prays before you,
-- **Dynamic (ODV):** Still, pay attention to the prayer and earnest plea of your servant, Yahweh my God. Listen to the outcry and the prayer that I, your servant, offer before you,
+- **Dynamic (ODV):** Yet turn to your servant’s prayer and plea, Yahweh my God. Hear the cry and prayer your servant offers before you.
 - *Exegetical Note:* Precative weqatal וּפָנִיתָ (‘yet turn / have regard’, פָּנָה H6437) stacks three overlapping nouns of petition: תְּפִלָּה (‘prayer’, H8605), תְּחִנָּה (‘supplication for favor’, H8467), and הָרִנָּה (‘ringing cry / urgent plea’, H7440; Swete renders τῆς δεήσεως). Unlike 1 Kgs 8:28, MT 2 Chr 6:19 ends at לְפָנֶיךָ (‘before you’) without ‘today’; Swete’s Septuagint inserts σήμερον (‘today’), shifts to first-person δέησίν μου (‘my supplication’), and omits the relative clause ‘which your servant prays’.
 - *Septuagint (Swete LXX):* `καὶ ἐπιβλέψῃ ἐπὶ τὴν προσευχὴν παιδός σου καὶ ἐπὶ τὴν δέησίν μου, Κύριε ὁ θεός, τοῦ ἐπακοῦσαι τῆς δεήσεως καὶ τῆς προσευχῆς ἐναντίον σου σήμερον,`
 
@@ -1032,7 +1032,7 @@
 
 - **Analytical (OAV):** for your eyes to be open toward this house by-day and by-night, toward the place of which you said to put your name there, to listen to the prayer which your servant prays toward this place.
 - **Literary (OLV):** that your eyes may be open day and night toward this house, toward the place where you have said you would set your name, to hear the prayer that your servant prays toward this place.
-- **Dynamic (ODV):** so that your eyes may stay open toward this temple day and night—toward the place where you promised to set your name—listening to the prayer that your servant directs toward this place.
+- **Dynamic (ODV):** Keep your eyes open toward this temple day and night, toward the place where you promised to set your name. Listen to the prayer your servant prays toward this place.
 - *Exegetical Note:* Resolves the transcendence tension of v. 18 through Deuteronomic Name theology (Deut 12:5, 11): the Temple does not confine God’s essence, yet serves as the consecrated focal point toward which prayer is directed (אֶל־הַמָּקוֹם הַזֶּה). Two notable differences from 1 Kgs 8:29: Chronicles orders the merism יוֹמָם וָלַיְלָה (‘by day and by night’, H3119 + H3915, matching Swete ἡμέρας καὶ νυκτός, vs. ‘night and day’ in Kings) and recasts Yahweh’s direct speech into an indirect infinitive phrase אֲשֶׁר אָמַרְתָּ לָשׂוּם שִׁמְךָ שָׁם (‘where you said you would put your name’, שׂוּם H7760; Swete passive ἐπικληθῆναι τὸ ὄνομά σου, ‘your name to be invoked’). Dual עֵינֶיךָ (‘your eyes’, H5869, distinct from the homograph ‘spring’).
 - *Septuagint (Swete LXX):* `τοῦ εἶναι ὀφθαλμούς σου ἀνεῳγμένους ἐπὶ τὸν οἶκον τοῦτον ἡμέρας καὶ νυκτός, εἰς τὸν τόπον τοῦτον ὃν εἶπας ἐπικληθῆναι τὸ ὄνομά σου ἐκεῖ, τοῦ ἀκοῦσαι τῆς προσευχῆς ἧς ὁ παῖς σου προσεύχεται εἰς τὸν τόπον τοῦτον.`
 
@@ -1041,7 +1041,7 @@
 
 - **Analytical (OAV):** And listen to [the] supplications of your servant and of your people Israel which they pray toward this place; and you—hear from [the] place of your dwelling, from the heavens; and hear and forgive.
 - **Literary (OLV):** And listen to the pleas of your servant and of your people Israel when they pray toward this place. Hear from your dwelling place, from heaven; and when you hear, forgive.
-- **Dynamic (ODV):** Pay attention to the urgent pleas of your servant and your people Israel whenever they pray facing this place. Listen from your home in heaven; hear them, and forgive.
+- **Dynamic (ODV):** Hear the pleas of your servant and your people Israel when they pray toward this place. Listen from heaven where you dwell. Hear, and forgive.
 - *Exegetical Note:* Programmatic refrain introducing the seven specific petitions (vv. 22–39). Plural construct תַּחֲנוּנֵי (‘supplications/pleas’, H8469; Swete singular τῆς δεήσεως) replaces singular תְּחִנַּת in 1 Kgs 8:30. Chronicles also clarifies the unusual double אֶל of 1 Kgs 8:30 into explicit ablative prepositions: מִמְּקוֹם שִׁבְתְּךָ מִן־הַשָּׁמַיִם (‘from the place of your dwelling, from heaven’; Swete ἐν τῷ τόπῳ ... ἐκ τοῦ οὐρανοῦ). Climactic paired weqatals וְשָׁמַעְתָּ וְסָלָחְתָּ (‘and hear and forgive’, סָלַח H5545, reserved exclusively for divine forgiveness in the Hebrew Bible).
 - *Septuagint (Swete LXX):* `καὶ ἀκούσῃ τῆς δεήσεως τοῦ παιδός σου καὶ λαοῦ Ἰσραὴλ ἃ ἂν προσεύξωνται εἰς τὸν τόπον τοῦτον· καὶ σὺ εἰσακούσῃ ἐν τῷ τόπῳ τῆς κατοικήσεώς σου ἐκ τοῦ οὐρανοῦ, καὶ ἀκούσῃ καὶ ἵλεως ἔσῃ.`
 
@@ -1050,7 +1050,7 @@
 
 - **Analytical (OAV):** If a man sins against his neighbor, and one lays upon him an oath to make-him-swear, and he comes [with] an oath before your altar in this house,
 - **Literary (OLV):** If a man sins against his neighbor and is made to take an oath, and comes and swears before your altar in this house,
-- **Dynamic (ODV):** If someone wrongs a neighbor and is required to take a solemn oath, and comes to swear that oath before your altar in this temple,
+- **Dynamic (ODV):** If a man sins against his neighbor and must take an oath, and comes to swear it before your altar in this temple,
 - *Exegetical Note:* Petition 1 (vv. 22–23): judicial oath-ordeal before the altar when human witnesses are lacking (cf. Exod 22:7–11 [EV 22:6–10]; Num 5:19–22). Orthographic variant וְנָשָׁא (spelled with shin for נָשָׂא H5375, ‘lays/imposes’). Triple play on the root אָלָה (‘oath/curse’, noun H423, and Hiphil verb לְהַאֲלֹתוֹ ‘to put him under oath’, H422). The concise clause וּבָא אָלָה places a masculine singular verb before אָלָה, readable either as ‘and he comes [with/under] an oath’ (noun of attendant circumstance) or as asyndetic paired verbs ‘and he comes [and] swears’ (the reading followed by Swete καὶ ἔλθῃ καὶ ἀράσηται, which also omits ‘your’ before τοῦ θυσιαστηρίου).
 - *Septuagint (Swete LXX):* `ἐὰν ἁμάρτῃ ἀνὴρ τῷ πλησίον αὐτοῦ καὶ λάβῃ ἐπ᾽ αὐτὸν ἀρὰν τοῦ ἀρᾶσθαι αὐτόν, καὶ ἔλθῃ καὶ ἀράσηται κατέναντι τοῦ θυσιαστηρίου ἐν τῷ οἴκῳ τούτῳ,`
 
@@ -1059,7 +1059,7 @@
 
 - **Analytical (OAV):** then you—hear from the heavens, and act, and judge your servants, to repay to [the] wicked-one by-putting his way upon his head, and to declare-righteous [the] righteous-one by-giving to him according-to his righteousness.
 - **Literary (OLV):** then hear from heaven and act and judge your servants, repaying the guilty by bringing his conduct upon his own head, and vindicating the righteous by rewarding him according to his righteousness.
-- **Dynamic (ODV):** then listen from heaven, act, and judge your servants: repay the guilty by bringing the consequences of their actions down on their own heads, and vindicate the innocent by rewarding them according to their righteousness.
+- **Dynamic (ODV):** listen from heaven, act, and judge your servants. Repay the guilty by bringing his conduct on his own head. Vindicate the righteous by rewarding him for his righteousness.
 - *Exegetical Note:* Forensic verdict verbs שָׁפַט (‘judge’, H8199) and Hiphil לְהַצְדִּיק צַדִּיק (‘declare righteous / vindicate the righteous one’, H6663 + H6662) paired with צְדָקָה (‘righteousness’, H6666). Where 1 Kgs 8:32 reads לְהַרְשִׁיעַ רָשָׁע (‘condemning the wicked’), MT 2 Chr 6:23 reads לְהָשִׁיב לְרָשָׁע (Hiphil שׁוּב H7725, ‘repaying/requiting the wicked’, supported by Swete τοῦ ἀποδοῦναι τῷ ἀνόμῳ). Idiom לָתֵת דַּרְכּוֹ בְּרֹאשׁוֹ (‘bringing his way upon his head’, רֹאשׁ H7218 ‘head’, distinct from proper name ‘Rosh’). Swete exhibits a slight dittography: ἐκ τοῦ οὐρανοῦ τοῦ οὐρανοῦ (‘from the heaven of the heaven’).
 - *Septuagint (Swete LXX):* `καὶ σὺ εἰσακούσῃ ἐκ τοῦ οὐρανοῦ τοῦ οὐρανοῦ καὶ ποιήσεις, καὶ κρινεῖς τοὺς δούλους σου τοῦ ἀποδοῦναι τῷ ἀνόμῳ καὶ ἀποδοῦναι ὁδοὺς αὐτοῦ εἰς κεφαλὴν αὐτοῦ, τοῦ δικαιῶσαι δίκαιον, τοῦ ἀποδοῦναι αὐτῷ κατὰ τὴν δικαιοσύνην αὐτοῦ.`
 
@@ -1068,7 +1068,7 @@
 
 - **Analytical (OAV):** And if your people Israel is-struck-down before an enemy because they sin against you, and they turn-back and confess your name and pray and make-supplication before you in this house,
 - **Literary (OLV):** If your people Israel are defeated before an enemy because they have sinned against you, and they turn back and acknowledge your name, and pray and plead for mercy before you in this house,
-- **Dynamic (ODV):** When your people Israel suffer defeat at an enemy’s hands because of their sin against you—if they turn back, honor your name, and pray to you for mercy in this temple,
+- **Dynamic (ODV):** When an enemy defeats your people Israel because they sinned against you, and they turn back to honor your name, praying and pleading with you in this temple,
 - *Exegetical Note:* Masoretic paragraph start (2nd of 6 in ch. 6), opening Petition 2 (vv. 24–25): military defeat following covenant infidelity (cf. Lev 26:17; Deut 28:25). Grammar note: לָךְ (‘against you’) is a pausal second-person masculine singular pronominal suffix addressing Yahweh (sharing the surface spelling of a feminine singular suffix). Hiphil וְהוֹדוּ (יָדָה H3034, ‘confess/acknowledge [your name]’, Swete ἐξομολογήσονται, distinct from the homograph ‘throw/cast’) and Hithpael וְהִתְחַנְּנוּ (חָנַן H2603, ‘plead for favor/mercy’, distinct from the homograph ‘be loathsome’). Chronicles opens conditionally (וְאִם־יִנָּגֵף, Swete καὶ ἐὰν θραυσθῇ) rather than temporally as in 1 Kgs 8:33 (בְּהִנָּגֵף).
 - *Septuagint (Swete LXX):* `καὶ ἐὰν θραυσθῇ ὁ λαός σου Ἰσραὴλ κατέναντι τοῦ ἐχθροῦ ἐὰν ἁμάρτωσίν σοι, καὶ ἐπιστρέψωσιν καὶ ἐξομολογήσονται τῷ ὀνόματί σου καὶ προσεύξονται καὶ δεηθῶσιν ἐναντίον σου ἐν τῷ οἴκῳ τούτῳ,`
 
@@ -1077,7 +1077,7 @@
 
 - **Analytical (OAV):** then you—hear from the heavens, and forgive [the] sin of your people Israel, and bring-them-back to the ground [land] which you gave to them and to their fathers.
 - **Literary (OLV):** then hear from heaven and forgive the sin of your people Israel, and bring them back to the land that you gave to them and to their fathers.
-- **Dynamic (ODV):** then listen from heaven, forgive their sin, and restore your people Israel to the land you gave them and their ancestors.
+- **Dynamic (ODV):** listen from heaven, forgive their sin, and bring your people Israel back to the land you gave them and their fathers.
 - *Exegetical Note:* Hiphil וַהֲשֵׁיבוֹתָם (‘and bring them back’, שׁוּב H7725) directly answers the people’s Qal וְשָׁבוּ (‘and they turn back’) in v. 24—a signature Hebrew repentance-and-restoration wordplay. Expanding 1 Kgs 8:34 (‘to their fathers’), MT 2 Chr 6:25 and Swete (αὐτοῖς καὶ τοῖς πατράσιν αὐτῶν) read לָהֶם וְלַאֲבֹתֵיהֶם (‘to them and to their fathers’). הָאֲדָמָה (‘the ground / arable land’, H127) underscores enduring covenant tenure.
 - *Septuagint (Swete LXX):* `καὶ σὺ εἰσακούσῃ ἐκ τοῦ οὐρανοῦ καὶ ἵλεως ἔσῃ ταῖς ἁμαρτίαις λαοῦ σου Ἰσραήλ, καὶ ἀποστρέψεις αὐτοὺς εἰς τὴν γῆν ἣν ἔδωκας αὐτοῖς καὶ τοῖς πατράσιν αὐτῶν.`
 
@@ -1086,7 +1086,7 @@
 
 - **Analytical (OAV):** When the heavens are-shut-up and there-is no rain because they sin against you, and they pray toward this place and confess your name—from their sin they turn-back when you afflict [humble] them—
 - **Literary (OLV):** When the heavens are shut up and there is no rain because they have sinned against you, if they pray toward this place and acknowledge your name, and turn from their sin when you humble them,
-- **Dynamic (ODV):** When the skies stay closed and no rain falls because they have sinned against you—if they pray facing this place, honor your name, and turn back from their sin under your discipline,
+- **Dynamic (ODV):** When the skies close and no rain falls because they sinned against you, and they pray toward this place, honoring your name and turning from their sin under your discipline,
 - *Exegetical Note:* Masoretic paragraph start (3rd of 6 in ch. 6), opening Petition 3 (vv. 26–27): covenant drought (cf. Lev 26:19; Deut 11:17; 28:23–24; echoed directly in Yahweh’s reply at 7:13). Niphal infinitive בְּהֵעָצֵר (‘when [the heavens] are shut up/restrained’, עָצַר H6113). Grammar note: לָךְ (‘against you’) is a pausal second-person masculine singular pronominal suffix addressing Yahweh (sharing the surface spelling of a feminine singular suffix). Paragogic nun on asyndetic יְשׁוּבוּן (‘they turn back’, joined with καί in Swete). Final verb תַעֲנֵם is vocalized in MT as Hiphil of עָנָה II (‘when you afflict/humble them’, H6031, matching Swete ὅτι ταπεινώσεις αὐτούς and the identical form תַעֲנֵם in 1 Kgs 8:35; distinct from homograph עָנָה I ‘answer’).
 - *Septuagint (Swete LXX):* `ἐν τῷ συσχεθῆναι τὸν οὐρανὸν καὶ μὴ γενέσθαι ὑετὸν ὅτι ἁμαρτήσονταί σοι, καὶ προσεύξονται εἰς τὸν τόπον τοῦτον καὶ αἰνέσουσιν τὸ ὄνομά σου, καὶ ἀπὸ τῶν ἁμαρτιῶν αὐτῶν ἐπιστρέψουσιν ὅτι ταπεινώσεις αὐτούς·`
 
@@ -1095,7 +1095,7 @@
 
 - **Analytical (OAV):** then you—hear [in] the heavens, and forgive [the] sin of your servants and of your people Israel—indeed, teach them toward the good way in which they should-walk—and give rain upon your land which you gave to your people for an inheritance.
 - **Literary (OLV):** then hear in heaven and forgive the sin of your servants and of your people Israel, as you teach them the good way in which they should walk, and send rain upon your land, which you have given to your people as an inheritance.
-- **Dynamic (ODV):** then listen in heaven and forgive the sin of your servants and of your people Israel. Teach them the right way to walk, and send rain upon your land, which you gave to your people as their inheritance.
+- **Dynamic (ODV):** listen in heaven and forgive the sin of your servants and your people Israel. Teach them the right path to walk, and send rain on the land you gave your people.
 - *Exegetical Note:* Adverbial accusative הַשָּׁמַיִם (‘in heaven’, rendered ἐκ τοῦ οὐρανοῦ ‘from heaven’ in Swete). Plural עֲבָדֶיךָ (‘your servants’, matching Swete τῶν παίδων σου) replaces singular ‘your servant’ in 1 Kgs 8:36. Hiphil תוֹרֵם (‘teach/direct them’, יָרָה H3384, cognate with תּוֹרָה ‘instruction/law’, distinct from the homograph ‘shoot arrows’) governs אֶל־הַדֶּרֶךְ הַטּוֹבָה (‘to/in the good way’, cf. 1 Sam 12:23; Swete δηλώσεις αὐτοῖς τὴν ὁδὸν τὴν ἀγαθήν). לְנַחֲלָה (‘as an inheritance / inalienable heritage’, H5159).
 - *Septuagint (Swete LXX):* `καὶ σὺ εἰσακούσῃ ἐκ τοῦ οὐρανοῦ καὶ ἵλεως ἔσῃ ταῖς ἁμαρτίαις τῶν παίδων σου καὶ τοῦ λαοῦ σου Ἰσραήλ, ὅτι δηλώσεις αὐτοῖς τὴν ὁδὸν τὴν ἀγαθὴν ἐν ᾗ πορεύσονται ἐν αὐτῇ, καὶ δώσεις ὑετὸν ἐπὶ τὴν γῆν σου ἣν ἔδωκας τῷ λαῷ σου εἰς κληρονομίαν.`
 
@@ -1104,7 +1104,7 @@
 
 - **Analytical (OAV):** Famine—when it-shall-be in the land; pestilence—when it-shall-be; blight and mildew, locust and devouring-locust—when it-shall-be; when its enemies besiege it in [the] land of its gates; whatever plague and whatever sickness [there may be]—
 - **Literary (OLV):** If there is famine in the land, if there is pestilence or blight or mildew or locust or devouring locust, if their enemies besiege them in the land of their gates, whatever plague or whatever sickness there may be,
-- **Dynamic (ODV):** If famine strikes the land, or if there is pestilence, blight, mildew, locusts, or caterpillars, or if their enemies lay siege to any of the cities of their land—whatever plague or disease may come—
+- **Dynamic (ODV):** When famine, plague, blight, mildew, locusts, or caterpillars strike the land, or enemies besiege any city gate, whatever plague or sickness comes,
 - *Exegetical Note:* Masoretic paragraph start (4th of 6 in ch. 6), opening Petition 4 (vv. 28–31): agricultural calamity, siege, and epidemic (echoing Lev 26:25–26; Deut 28:22, 38, 52). Paired crop blights שִׁדָּפוֹן וְיֵרָקוֹן (‘blight [scorching wind-blast] and mildew [yellowing rust]’, H7711 + H3420) and insect pair אַרְבֶּה וְחָסִיל (‘locust and devouring locust/caterpillar’, H697 + H2625; Swete ἀκρὶς καὶ βροῦχος). Verb יָצַר (צוּר / צָרַר H6696, ‘besieges/hem in’, distinct from the homograph ‘fashion/form’) stands singular before plural אוֹיְבָיו (‘its enemies’; Swete singular ὁ ἐχθρός). Idiom בְּאֶרֶץ שְׁעָרָיו (‘in the land of its gates’, i.e., its walled cities; Swete κατέναντι τῶν πόλεων αὐτῶν, ‘before their cities’).
 - *Septuagint (Swete LXX):* `λιμὸς ἐὰν γένηται ἐπὶ τῆς γῆς, θάνατος ἐὰν γένηται ἐπὶ τῆς γῆς, ἀνεμοφθορία καὶ ἴκτερος, ἀκρὶς καὶ βροῦχος ἐὰν γένηται, ἐὰν θλίψῃ αὐτὸν ὁ ἐχθρὸς κατέναντι τῶν πόλεων αὐτῶν, κατὰ πᾶσαν πληγὴν καὶ πᾶν πόνον,`
 
@@ -1113,7 +1113,7 @@
 
 - **Analytical (OAV):** whatever prayer, whatever supplication shall-be to any of humankind and to all your people Israel—who know, each man, his own affliction [plague] and his own pain, and spreads-out his palms toward this house—
 - **Literary (OLV):** whatever prayer or whatever plea is made by any person or by all your people Israel, each knowing his own affliction and his own sorrow, and spreading out his hands toward this house,
-- **Dynamic (ODV):** whatever prayer or earnest plea is offered by any individual or by all your people Israel—each recognizing their own affliction and pain, and stretching out their hands toward this temple—
+- **Dynamic (ODV):** whatever prayer or plea any person or all your people Israel offer, each knowing his own affliction and pain, stretching out his hands toward this temple,
 - *Exegetical Note:* Broadens the petition to both personal (לְכָל־הָאָדָם) and corporate (וּלְכֹל עַמְּךָ יִשְׂרָאֵל) distress. Where 1 Kgs 8:38 reads ‘the affliction of his own heart’ (נֶגַע לְבָבוֹ), MT 2 Chr 6:29 reads נִגְעוֹ וּמַכְאֹבוֹ (‘his own affliction/stroke and his own pain’, H5061 + H4341, supported by Swete τὴν ἁφὴν αὐτοῦ καὶ τὴν μαλακίαν αὐτοῦ), linking back directly to נֶגַע (‘plague’) in v. 28. Distributive singular אִישׁ (‘each one’) shifts the closing verb וּפָרַשׂ כַּפָּיו (‘and spreads out his palms’) from plural יֵדְעוּ to singular.
 - *Septuagint (Swete LXX):* `καὶ πᾶσα προσευχὴ καὶ πᾶσα δέησις ἣ ἐὰν γένηται ἀνθρώπῳ καὶ παντὶ λαῷ σου Ἰσραήλ, ἐὰν γνῷ ἄνθρωπος τὴν ἁφὴν αὐτοῦ καὶ τὴν μαλακίαν αὐτοῦ, καὶ διαπετάσῃ τὰς χεῖρας αὐτοῦ εἰς τὸν οἶκον τοῦτον,`
 
@@ -1121,8 +1121,8 @@
 > **Hebrew (WLC):** וְאַתָּה תִּשְׁמַע מִן־הַשָּׁמַיִם מְכוֹן שִׁבְתֶּךָ וְסָלַחְתָּ וְנָתַתָּה לָאִישׁ כְּכָל־דְּרָכָיו אֲשֶׁר תֵּדַע אֶת־לְבָבוֹ כִּי אַתָּה לְבַדְּךָ יָדַעְתָּ אֶת־לְבַב בְּנֵי הָאָדָם
 
 - **Analytical (OAV):** then you—hear from the heavens, [the] established-place of your dwelling, and forgive, and give to each man according-to all his ways, since you know his heart—for you, you alone, know [the] heart of [the] sons of humankind—
-- **Literary (OLV):** then hear from heaven, your dwelling place, and forgive, and render to each person according to all his ways, since you know his heart—for you, you only, know the hearts of the children of humankind—
-- **Dynamic (ODV):** then listen from heaven, your dwelling place, and forgive. Deal with each person according to all they have done, since you know their heart—for you alone know the human heart—
+- **Literary (OLV):** then hear from heaven, your dwelling place, and forgive, and render to each person according to all his ways, since you know his heart—for you, you only, know the hearts of the sons of humankind—
+- **Dynamic (ODV):** listen from heaven, your dwelling place, and forgive. Repay each person according to his ways, for you know his heart. You alone know the human heart.
 - *Exegetical Note:* Appositional מִן־הַשָּׁמַיִם מְכוֹן שִׁבְתֶּךָ (‘from heaven, the established place of your dwelling’, echoing v. 2). Relative אֲשֶׁר functions causally with resumptive suffix (‘whose heart you know / since you know his heart’). Emphatic אַתָּה לְבַדְּךָ (‘you alone’, בַּד H905) affirms Yahweh’s sole omniscience over the human לֵבָב (‘heart/mind/will’, H3824; cf. 1 Chr 28:9; Jer 17:10). Swete’s Septuagint reads καὶ ἰάσῃ (‘and you will heal’) in place of MT וְסָלַחְתָּ (‘and forgive’), harmonizing with the sickness imagery of vv. 28–29.
 - *Septuagint (Swete LXX):* `καὶ σὺ εἰσακούσῃ ἐκ τοῦ οὐρανοῦ ἐξ ἑτοίμου κατοικητηρίου σου καὶ ἰάσῃ, καὶ δώσεις ἀνδρὶ κατὰ τὰς ὁδοὺς αὐτοῦ ὡς ἂν γνῷς τὴν καρδίαν αὐτοῦ, ὃτι μόνος γινώσκεις τὴν καρδίαν υἱῶν ἀνθρώπων·`
 
@@ -1131,7 +1131,7 @@
 
 - **Analytical (OAV):** in-order-that they may-fear you, to walk in your ways, all the days that they [are] living upon [the] face of the ground [land] which you gave to our fathers.
 - **Literary (OLV):** that they may fear you and walk in your ways all the days that they live upon the face of the land that you gave to our fathers.
-- **Dynamic (ODV):** so that they may revere you and walk in your ways for as long as they live in the land you gave to our ancestors.
+- **Dynamic (ODV):** Then they will revere you and walk in your ways all the days they live in the land you gave our fathers.
 - *Exegetical Note:* Purpose clause לְמַעַן יִירָאוּךָ (‘so that they may fear/revere you’, יָרֵא H3372; cf. Deut 4:10; Ps 130:4). Chronicles adds the covenantal infinitive לָלֶכֶת בִּדְרָכֶיךָ (‘to walk in your ways’, absent from 1 Kgs 8:40), tying reverence directly to ethical conduct; Swete condenses both verbs into ὅπως φοβῶνται πάσας ὁδούς σου (‘that they may fear all your ways’). Adjective חַיִּים (‘living/alive’, H2416, distinct from the rare homograph ‘kinsfolk’).
 - *Septuagint (Swete LXX):* `ὅπως φοβῶνται πάσας ὁδούς σου πάσας τὰς ἡμέρας ἃς αὐτοὶ ζῶσιν ἐπὶ προσώπου τῆς γῆς ἧς ἔδωκας τοῖς πατράσιν ἡμῶν.`
 
@@ -1140,7 +1140,7 @@
 
 - **Analytical (OAV):** And also concerning the foreigner who [is] not from your people Israel, yet he comes from a distant land on-account-of your great name and your strong hand and your outstretched arm—when they come and pray toward this house,
 - **Literary (OLV):** Likewise concerning the foreigner who is not of your people Israel, when he comes from a distant land for the sake of your great name, your mighty hand, and your outstretched arm—when they come and pray toward this house,
-- **Dynamic (ODV):** Likewise, when foreigners who do not belong to your people Israel come from a distant land because of your great name, your mighty hand, and your outstretched arm—when they come and pray toward this temple—
+- **Dynamic (ODV):** Also consider the foreigner who does not belong to your people Israel. He comes from a distant land for your great name, mighty hand, and outstretched arm, and prays toward this temple.
 - *Exegetical Note:* Masoretic paragraph start (5th of 6 in ch. 6), opening Petition 5 (vv. 32–33): universal prayer of the foreigner (הַנָּכְרִי, H5237; Swete πᾶς ἀλλότριος; cf. Isa 56:6–7). Exodus deliverance triad שִׁמְךָ הַגָּדוֹל וְיָדְךָ הַחֲזָקָה וּזְרוֹעֲךָ הַנְּטוּיָה (‘your great name, your mighty hand, and your outstretched arm’, cf. Deut 4:34; 5:15) hangs directly on לְמַעַן (‘for the sake of / because of’, condensing 1 Kgs 8:41–42a). Grammatical number shifts mid-verse from generic singular וּבָא (‘he comes’) to collective plural וּבָאוּ וְהִתְפַּלְלוּ (‘when they come and pray’, mirrored in Swete καὶ ἔλθωσιν καὶ προσεύξωνται). Swete reads εἰς τὸν τόπον τοῦτον (‘toward this place’) for MT אֶל־הַבַּיִת הַזֶּה (‘toward this house’).
 - *Septuagint (Swete LXX):* `καὶ πᾶς ἀλλότριος ὃς οὐκ ἐκ τοῦ λαοῦ Ἰσραήλ ἐστιν αὐτός, καὶ ἔλθῃ ἐκ γῆς μακρόθεν διὰ τὸ ὄνομά σου τὸ μέγα καὶ τὴν χεῖρά σου τὴν κραταιὰν καὶ τὸν βραχίονά σου τὸν ὑψηλόν, καὶ ἔλθωσιν καὶ προσεύξωνται εἰς τὸν τόπον τοῦτον,`
 
@@ -1149,7 +1149,7 @@
 
 - **Analytical (OAV):** then you—hear from the heavens, from [the] established-place of your dwelling, and act according-to all that the foreigner calls to you, in-order-that all [the] peoples of the earth may-know your name and fear you like your people Israel, and know that your name is-called upon this house which I have-built.
 - **Literary (OLV):** then hear from heaven, your dwelling place, and do according to all for which the foreigner calls to you, so that all the peoples of the earth may know your name and fear you, as do your people Israel, and may know that this house that I have built is called by your name.
-- **Dynamic (ODV):** then listen from heaven, your dwelling place, and grant whatever the foreigner asks of you, so that all the peoples of the earth may know your name and revere you, just as your people Israel do, and may recognize that this temple I have built bears your name.
+- **Dynamic (ODV):** Listen from heaven, your dwelling place, and do all the foreigner asks. Then all peoples of the earth will know your name and revere you, just as Israel does. They will know this temple I built bears your name.
 - *Exegetical Note:* Universal missionary horizon of Solomon’s Temple: Yahweh’s answer to the foreigner leads כָל־עַמֵּי הָאָרֶץ (‘all the peoples of the earth’) to know his name, revere him alongside Israel (וּלְיִרְאָה אֹתְךָ, Qal infinitive construct יָרֵא H3372), and recognize his sovereign ownership of the sanctuary (שִׁמְךָ נִקְרָא עַל־הַבַּיִת הַזֶּה, Niphal קָרָא H7121, literally ‘your name is called upon this house’—a covenantal idiom of royal possession, cf. Deut 28:10; 2 Chr 7:14). Explicit double ablative מִן־הַשָּׁמַיִם מִמְּכוֹן שִׁבְתֶּךָ is matched in Swete.
 - *Septuagint (Swete LXX):* `καὶ εἰσακούσῃ ἐκ τοῦ οὐρανοῦ ἐξ ἑτοίμου κατοικητηρίου σου, καὶ ποιήσεις κατὰ πάντα ὅσα ἐὰν ἐπικαλέσηταί σε ὁ ἀλλότριος, ὅπως γνῶσιν πάντες οἱ λαοὶ τῆς γῆς τὸ ὄνομά σου, καὶ τοῦ φοβεῖσθαί σε ὡς ὁ λαός σου Ἰσραήλ, καὶ τοῦ γνῶναι ὃτι ἐπικέκληται τὸ ὄνομά σου ἐπὶ τὸν οἶκον τοῦτον ὃν οἰκοδόμησα.`
 
@@ -1158,7 +1158,7 @@
 
 - **Analytical (OAV):** When your people go-out to the battle against their enemies by the way which you send them, and they pray to you toward this city which you have-chosen and the house which I have-built for your name,
 - **Literary (OLV):** If your people go out to battle against their enemies, by whatever way you send them, and they pray to you toward this city that you have chosen and the house that I have built for your name,
-- **Dynamic (ODV):** When your people go out to battle against their enemies, wherever you send them, and they pray to you facing this city that you have chosen and the temple that I have built for your name,
+- **Dynamic (ODV):** When your people march to war wherever you send them and pray to you, facing this city you chose and the temple I built for your name,
 - *Exegetical Note:* Petition 6 (vv. 34–35): military campaigns undertaken under Yahweh’s commission (בַּדֶּרֶךְ אֲשֶׁר תִּשְׁלָחֵם). Unlike 1 Kgs 8:44 (‘pray to Yahweh ... the city’), MT 2 Chr 6:34 maintains direct second-person address (אֵלֶיךָ, ‘to you’, Swete πρὸς σὲ), pluralizes אוֹיְבָיו (‘its enemies’), and adds the demonstrative הָעִיר הַזֹּאת (‘this city’, Swete τῆς πόλεως ταύτης). Directional construct דֶּרֶךְ (‘toward / in the direction of’, H1870) establishes liturgical orientation toward Jerusalem and the Temple (cf. v. 38; Dan 6:11 [EV 6:10]).
 - *Septuagint (Swete LXX):* `ἐὰν δὲ ἐξέλθῃ ὁ λαός σου εἰς πόλεμον ἐπὶ τοὺς ἐχθροὺς αὐτοῦ ἐν ὁδῷ ᾗ ἀποστελεῖς αὐτούς, καὶ προσεύξονται πρὸς σὲ κατὰ τὴν ὁδὸν τῆς πόλεως ταύτης ἣν ἐξελέξω ἐν αὐτῇ καὶ οἴκου οὗ οἰκοδόμηκα τῷ ὀνόματί σου,`
 
@@ -1167,7 +1167,7 @@
 
 - **Analytical (OAV):** then hear from the heavens their prayer and their supplication, and execute their justice [uphold their cause].
 - **Literary (OLV):** then hear from heaven their prayer and their plea, and uphold their cause.
-- **Dynamic (ODV):** then listen from heaven to their prayer and plea, and uphold their cause.
+- **Dynamic (ODV):** listen from heaven to their prayer and plea, and uphold their cause.
 - *Exegetical Note:* Forensic idiom וְעָשִׂיתָ מִשְׁפָּטָם (‘execute their justice / uphold their cause’, עָשָׂה H6213 + מִשְׁפָּט H4941; Swete ποιήσεις τὸ δικαίωμα αὐτῶν, cf. v. 39; Ps 9:5 [EV 9:4]). Swete’s Septuagint inverts the noun pair to τῆς δεήσεως αὐτῶν καὶ τῆς προσευχῆς αὐτῶν (‘their plea and their prayer’).
 - *Septuagint (Swete LXX):* `καὶ ἀκούσῃ ἐκ τοῦ οὐρανοῦ τῆς δεήσεως αὐτῶν καὶ τῆς προσευχῆς αὐτῶν, καὶ ποιήσεις τὸ δικαίωμα αὐτῶν.`
 
@@ -1176,7 +1176,7 @@
 
 - **Analytical (OAV):** When they sin against you—for there-is no human who does not sin—and you are-angry with them and give them before an enemy, and their captors take-them-captive to a land far or near,
 - **Literary (OLV):** If they sin against you—for there is no one who does not sin—and you are angry with them and give them over to an enemy, so that their captors carry them away to a land far off or near,
-- **Dynamic (ODV):** When they sin against you—for no human being is without sin—and in your anger you hand them over to an enemy, so that their captors carry them away to a land either distant or nearby,
+- **Dynamic (ODV):** When they sin against you, for no human is without sin, your anger may hand them over to an enemy. Captors may carry them off to a land far or near.
 - *Exegetical Note:* Petition 7 (vv. 36–39): national exile and penitent return (echoing Deut 4:27–31; 28:36, 64; 30:1–5). Grammar note: לָךְ (‘against you’) is a pausal second-person masculine singular pronominal suffix addressing Yahweh (sharing the surface spelling of a feminine singular suffix). Universal parenthetical confession כִּי אֵין אָדָם אֲשֶׁר לֹא־יֶחֱטָא (‘for there is no human who does not sin’, cf. Eccl 7:20; Prov 20:9). Cognate exile figure וְשָׁבוּם שׁוֹבֵיהֶם (‘their captors take them captive’, שָׁבָה H7617). MT omits ‘of the enemy’ after ‘to a land’ (contrast 1 Kgs 8:46), whereas Swete’s Septuagint conflates both (εἰς γῆν ἐχθρῶν εἰς γῆν μακρὰν ἢ ἐγγύς) and renders וְאָנַפְתָּ בָם (‘you are angry with them’, אָנַף H599) as καὶ πατάξεις αὐτούς (‘and you will strike them’). Conjunction אוֹ (‘or’, H176, distinct from the homograph noun ‘desire’).
 - *Septuagint (Swete LXX):* `ὅτι ἁμαρτήσονταί σοι, ὅτι οὐκ ἔσται ἄνθρωπος ὃς οὐχ ἁμαρτήσεται, καὶ πατάξεις αὐτοὺς καὶ παραδώσεις αὐτοὺς κατὰ πρόσωπον ἐχθρῶν, καὶ αἰχμαλωτεύσουσιν οἱ αἰχμαλωτεύοντες αὐτοὺς εἰς γῆν ἐχθρῶν εἰς γῆν μακρὰν ἢ ἐγγύς,`
 
@@ -1185,7 +1185,7 @@
 
 - **Analytical (OAV):** and they turn [it] back to their heart in the land where they were-taken-captive, and they turn-back and make-supplication to you in [the] land of their captivity, saying, ‘We have-sinned, we have-acted-perversely, and we have-done-wickedly,’
 - **Literary (OLV):** yet if they take it to heart in the land where they were carried captive, and repent and plead with you in the land of their captivity, saying, ‘We have sinned, we have acted perversely, and we have done wickedly,’
-- **Dynamic (ODV):** if they come to their senses in the land where they have been taken captive, and repent and plead with you in the land of their exile, confessing, ‘We have sinned, we have done wrong, and we have acted wickedly,’
+- **Dynamic (ODV):** Suppose they come to their senses in their captivity and turn back, pleading with you, ‘We have sinned, done wrong, and acted wickedly.’
 - *Exegetical Note:* Idiom וְהֵשִׁיבוּ אֶל־לְבָבָם (‘turn [it] back to their heart’, i.e., reflect deeply / come to their senses, cf. Deut 4:39; 30:1), paired with Qal וְשָׁבוּ (‘and they turn back / repent’). בְּאֶרֶץ שִׁבְיָם (‘in the land of their captivity’, H7633; Swete ἐν τῇ αἰχμαλωσίᾳ αὐτῶν) replaces ‘in the land of their captors’ (1 Kgs 8:47). Threefold penitential confession חָטָאנוּ הֶעֱוִינוּ וְרָשָׁעְנוּ (חָטָא H2398 ‘sinned’, Hiphil עָוָה H5753 ‘acted perversely/crookedly’, רָשַׁע H7561 ‘acted wickedly’; cf. Ps 106:6; Dan 9:5), placing the conjunction before the third verb (Swete is fully asyndetic: Ἡμάρτομεν, ἠδικήσαμεν, ἠνομήσαμεν).
 - *Septuagint (Swete LXX):* `καὶ ἐπιστρέψωσιν καρδίαν αὐτῶν ἐν τῇ γῇ αὐτῶν οὗ μετήχθησαν ἐκεῖ, καί γε ἐπιστρέψωσιν καὶ δεηθῶσίν σου ἐν τῇ αἰχμαλωσίᾳ αὐτῶν λέγοντες Ἡμάρτομεν, ἠδικήσαμεν, ἠνομήσαμεν,`
 
@@ -1194,7 +1194,7 @@
 
 - **Analytical (OAV):** and they return to you with all their heart and with all their soul in [the] land of their captivity where they took them captive, and they pray toward their land which you gave to their fathers, and the city which you have-chosen, and toward the house which I have-built for your name,
 - **Literary (OLV):** if they turn back to you with all their heart and with all their soul in the land of their captivity, where they were carried captive, and pray toward their land that you gave to their fathers, the city that you have chosen, and the house that I have built for your name,
-- **Dynamic (ODV):** and if they return to you with all their heart and soul in the land of their captivity where they were taken, and pray facing the land you gave their ancestors, the city you chose, and the temple I built for your name,
+- **Dynamic (ODV):** If they return to you with all their heart and soul in exile, praying toward their fathers’ land, your chosen city, and the temple I built for your name,
 - *Exegetical Note:* Wholehearted return בְּכָל־לִבָּם וּבְכָל־נַפְשָׁם (‘with all their heart and with all their soul’, H3820 + H5315, echoing Deut 6:5; 30:2). Indefinite active plural אֲשֶׁר־שָׁבוּ אֹתָם (literally ‘where they took them captive’, equivalent to passive ‘where they were carried captive’; Swete renders ἐν γῇ αἰχμαλωτευσάντων αὐτούς, ‘in the land of those who took them captive’, aligning with 1 Kgs 8:48). Unlike 1 Kgs 8:48, MT 2 Chr 6:38 writes unambiguously first-person בָּנִיתִי (‘I have built’) with no Ketiv/Qere and prefixes directional לְ to the third object (וְלַבַּיִת, ‘and toward the house’).
 - *Septuagint (Swete LXX):* `καὶ ἐπιστρέψωσιν πρὸς σὲ ἐν ὅλῃ καρδίᾳ καὶ ἐν ὅλῃ ψυχῇ αὐτῶν ἐν γῇ αἰχμαλωτευσάντων αὐτούς, καὶ προσεύξονται ὁδὸν γῆς αὐτῶν ἧς ἔδωκας τοῖς πατράσιν αὐτῶν καὶ τῆς πόλεως ἧς ἐξελέξω καὶ τοῦ οἴκου οὗ ᾠκοδόμησα τῷ ὀνόματί σου,`
 
@@ -1203,7 +1203,7 @@
 
 - **Analytical (OAV):** then hear from the heavens, from [the] established-place of your dwelling, their prayer and their supplications, and execute their justice [uphold their cause], and forgive your people who have-sinned against you.
 - **Literary (OLV):** then hear from heaven, your dwelling place, their prayer and their pleas, and uphold their cause, and forgive your people who have sinned against you.
-- **Dynamic (ODV):** then listen from heaven where you dwell to their prayer and desperate pleas. Defend their cause, and forgive your people for sinning against you.
+- **Dynamic (ODV):** listen from heaven where you dwell to their prayer and pleas. Uphold their cause, and forgive your people who sinned against you.
 - *Exegetical Note:* Condenses 1 Kgs 8:49–50a into a single culminating response while omitting 1 Kgs 8:50b–53 (compassion before captors and the ‘iron furnace’ exodus appeal) so that Solomon’s prayer moves directly into the Chronicler’s liturgical finale (vv. 40–42). Grammar note: לָךְ (‘against you’) is a pausal second-person masculine singular pronominal suffix addressing Yahweh (sharing the surface spelling of a feminine singular suffix). Plural תְּחִנֹּתֵיהֶם (‘their supplications’, H8467; Swete singular τῆς δεήσεως αὐτῶν). Swete reads plural κρίματα (‘judgments’) without possessive suffix for MT מִשְׁפָּטָם (‘their justice/cause’).
 - *Septuagint (Swete LXX):* `καὶ ἀκούσῃ ἐκ τοῦ οὐρανοῦ ἐξ ἑτοίμου κατοικητηρίου σου τῆς προσευχῆς αὐτῶν καὶ τῆς δεήσεως αὐτῶν, καὶ ποιήσεις κρίματα καὶ ἵλεως ἔσῃ τῷ λαῷ τῷ ἁμαρτόντι σοι.`
 
@@ -1212,7 +1212,7 @@
 
 - **Analytical (OAV):** Now, my God, let, please, your eyes be open and your ears attentive to [the] prayer of this place.
 - **Literary (OLV):** Now, O my God, let your eyes be open and your ears attentive to the prayer of this place.
-- **Dynamic (ODV):** Now, my God, may your eyes be open and your ears attentive to the prayers offered in this place.
+- **Dynamic (ODV):** Now, my God, let your eyes stay open and your ears attentive to the prayer offered in this place.
 - *Exegetical Note:* Opens the Chronicler’s distinctive three-verse conclusion (vv. 40–42, replacing 1 Kgs 8:50b–53). Jussive יִהְיוּ־נָא (‘let ... please be’) pairs עֵינֶיךָ פְּתֻחוֹת (‘your eyes open’, echoing v. 20) with וְאָזְנֶיךָ קַשֻּׁבוֹת (‘and your ears attentive’, adjective קַשָּׁב H7183, characteristic of late biblical Hebrew: 2 Chr 6:40; 7:15; Neh 1:6, 11; Ps 130:2), anticipating Yahweh’s verbatim assurance in 7:15. Locative genitive לִתְפִלַּת הַמָּקוֹם הַזֶּה (‘to the prayer of [i.e., offered in] this place’). Swete’s Septuagint reads Κύριε (‘Lord’) for MT אֱלֹהַי (‘my God’, H430).
 - *Septuagint (Swete LXX):* `νῦν, Κύριε, ἔστωσαν δὴ οἱ ὀφθαλμοί σου ἀνεῳγμένοι καὶ τὰ ὦτά σου ἐπήκοα εἰς τὴν δέησιν τοῦ τόπου τούτου.`
 
@@ -1223,7 +1223,7 @@
 
 - **Analytical (OAV):** And now, arise, O YHWH God, to your resting-place, / you and [the] ark of your might; / your priests, O YHWH God, let-them-be-clothed [with] salvation, / and your faithful-ones, let-them-rejoice in goodness.
 - **Literary (OLV):** And now arise, O Yahweh God, to your resting place, / you and the ark of your might; / let your priests, O Yahweh God, be clothed with salvation, / and may your faithful ones take joy in goodness.
-- **Dynamic (ODV):** Now rise up, Yahweh God, and enter your place of rest, / you together with your mighty ark. / Dress your priests, Yahweh God, in salvation, / and fill your loyal people with joy over your goodness.
+- **Dynamic (ODV):** Now arise, Yahweh God, to your resting place, / you and the ark of your might. / Clothe your priests, Yahweh God, with salvation, / and let your faithful ones rejoice in goodness.
 - *Exegetical Note:* Masoretic paragraph start (6th of 6 in ch. 6). Poetic invocation adapting Ps 132:8–9 into two bicola (4 lines), preserving both occurrences of יְהוָה אֱלֹהִים (H3068 + H430, expanded from bare יְהוָה in Ps 132:8). Paragogic imperative קוּמָה (‘arise!’, קוּם H6965) transforms the wilderness marching call of Num 10:35 into an enthronement summons to permanent rest (לְנוּחֶךָ, H5118, ‘your resting place’, vs. לִמְנוּחָתֶךָ in Ps 132:8). Chronicles substitutes תְשׁוּעָה (‘salvation/deliverance’, H8668, resonating with Ps 132:16) for צֶדֶק (‘righteousness’) in Ps 132:9, and יִשְׂמְחוּ בַטּוֹב (‘rejoice in goodness’, H8055 + H2896) for יְרַנֵּנוּ (‘shout for joy’). Adjective חֲסִידֶיךָ (‘your faithful/loyal ones’, H2623, cognate with חֶסֶד ‘steadfast love’ in v. 42) appears in Swete’s Septuagint as οἱ υἱοί σου (‘your sons’), an inner-Greek corruption of ὅσιοί σου (‘your faithful ones’).
 - *Septuagint (Swete LXX):* `καὶ νῦν ἀνάστηθι, Κύριε ὁ θεός, εἰς τὴν κατάπαυσίν σου, σὺ καὶ ἡ κιβωτὸς τῆς ἰσχύος σου. ἱερεῖς σου, Κύριε ὁ θεός, ἐνδύσαιντο σωτηρίαν, καὶ οἱ υἱοί σου εὐφρανθήτωσαν ἐν ἀγαθοῖς.`
 
@@ -1232,7 +1232,7 @@
 
 - **Analytical (OAV):** O YHWH God, do not turn-away [the] face of your anointed-one; / remember [the] steadfast-love [acts] of David your servant.”
 - **Literary (OLV):** O Yahweh God, do not turn back the face of your anointed one; / remember your steadfast love shown to your servant David.”
-- **Dynamic (ODV):** Yahweh God, do not reject your anointed one; / remember your steadfast love pledged to your servant David.”
+- **Dynamic (ODV):** Yahweh God, do not reject your anointed one. / Remember your steadfast love for your servant David.”
 - *Exegetical Note:* Closing bicolon of Solomon’s prayer (2 lines), adapting Ps 132:10 in chiastic reversal and echoing Isa 55:3 (חַסְדֵי דָוִד). Idiom אַל־תָּשֵׁב פְּנֵי (Hiphil jussive שׁוּב H7725 + פָּנִים H6440, literally ‘do not turn back the face of’, i.e., do not refuse the plea of, cf. 1 Kgs 2:16–17). Noun מְשִׁיחֶיךָ (‘anointed one’, מָשִׁיחַ H4899) carries a plural-looking suffix form in MT—interpretable either as an orthographic singular matching Ps 132:10 (מְשִׁיחֶךָ, Solomon) or as a dynastic plural (‘your anointed ones’, David’s royal successors); notably, Swete’s Septuagint omits מְשִׁיחֶיךָ altogether (μὴ ἀποστρέψῃς τὸ πρόσωπόν σου, ‘do not turn away your face’). Plural חַסְדֵי דָּוִיד (חֶסֶד H2617, ‘steadfast love / covenant mercies’, distinct from the homograph ‘shame/reproach’; Swete τὰ ἐλέη Δαυείδ) with preposition לְ marking the object of paragogic imperative זָכְרָה (‘remember!’, H2142) functions primarily as an objective genitive—‘your steadfast love promised to David’ (cf. Isa 55:3)—while also encompassing David’s own deeds of covenant loyalty. Concludes Solomon’s prayer seamlessly before heavenly fire answers in 7:1.
 - *Septuagint (Swete LXX):* `Κύριε ὁ θεός, μὴ ἀποστρέψῃς τὸ πρόσωπόν σου, μνήσθητι τὰ ἐλέη Δαυεὶδ τοῦ δούλου σου.`
 
@@ -1245,7 +1245,7 @@
 
 - **Analytical (OAV):** And when Solomon finished praying, the fire came-down from the heavens and consumed the burnt-offering and the sacrifices, and [the] glory of YHWH filled the house.
 - **Literary (OLV):** When Solomon had finished praying, fire descended from heaven and consumed the burnt offering and the sacrifices, and the glory of Yahweh filled the house.
-- **Dynamic (ODV):** As soon as Solomon finished his prayer, fire came down from heaven and consumed the burnt offering and the sacrifices, and the glory of Yahweh filled the temple.
+- **Dynamic (ODV):** When Solomon finished praying, fire fell from heaven and consumed the burnt offering and sacrifices. Yahweh’s glory filled the temple.
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 7: vv. 1, 5, 7, 12). Chapter 7 overview: 22 prose verses (395 Hebrew words), 16 occurrences of the Tetragrammaton (H3068: vv. 1, 2 [3×], 3 [2×], 4, 6 [2×], 7, 10, 11 [2×], 12, 21, 22), 4 occurrences of Elohim (H430: vv. 5, 19, 22 [2×]), zero occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere pair (v. 6), and full 22/22 coverage in Swete’s Septuagint. Verses 1–3 are unique to Chronicles (absent from 1 Kgs 8): heavenly fire consuming the offerings links Solomon’s Temple directly to Aaron’s Tabernacle inauguration (Lev 9:24) and David’s altar at Ornan’s threshing floor on Mount Moriah (1 Chr 21:26; 2 Chr 3:1). Construction וְהָאֵשׁ יָרְדָה (vav-apodosis with fronted articular subject ‘the fire’, H784, + Qal qatal) heightens dramatic immediacy. Swete’s Septuagint renders singular הָעֹלָה (‘the burnt offering’, H5930) as plural τὰ ὁλοκαυτώματα.
 - *Septuagint (Swete LXX):* `Καὶ ὡς συνετέλεσεν Σαλωμὼν προσευχόμενος, καὶ τὸ πῦρ κατέβη ἐκ τοῦ οὐρανοῦ καὶ κατέφαγεν τὰ ὁλοκαυτώματα καὶ τὰς θυσίας, καὶ δόξα Κυρίου ἔπλησεν τὸν οἶκον.`
 
@@ -1254,7 +1254,7 @@
 
 - **Analytical (OAV):** And the priests were not able to enter into [the] house of YHWH, for [the] glory of YHWH filled [the] house of YHWH.
 - **Literary (OLV):** And the priests could not enter the house of Yahweh, because the glory of Yahweh filled the house of Yahweh.
-- **Dynamic (ODV):** The priests could not enter the temple of Yahweh because the glory of Yahweh filled the temple of Yahweh.
+- **Dynamic (ODV):** The priests could not enter Yahweh’s temple because Yahweh’s glory filled Yahweh’s temple.
 - *Exegetical Note:* Preserves all three occurrences of H3068 (יְהוָה) in MT: בֵּית יְהוָה, כְבוֹד־יְהוָה, and בֵּית יְהוָה. Echoes 5:14 and Exod 40:35, showing that Yahweh’s glory not only filled the temple at the ark’s entry (5:13–14) but blazed forth anew in divine ratification of Solomon’s dedication prayer. Swete’s Septuagint adds ἐν τῷ καιρῷ ἐκείνῳ (‘at that time’) after the first ‘house of the Lord’ and omits the third Κυρίου (‘the house’).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἠδύναντο οἱ ἱερεῖς εἰσελθεῖν εἰς τὸν οἶκον Κυρίου ἐν τῷ καιρῷ ἐκείνῳ, ὅτι ἔπλησεν δόξα Κυρίου τὸν οἶκον.`
 
@@ -1263,7 +1263,7 @@
 
 - **Analytical (OAV):** And all [the] sons of Israel [were] seeing when the fire came-down and [the] glory of YHWH [was] upon the house; and they bowed-down [with] faces to-the-ground upon the pavement, and prostrated-themselves, and gave-thanks to YHWH, “For [he is] good, for to everlasting [is] his steadfast-love.”
 - **Literary (OLV):** When all the sons of Israel saw the fire come down and the glory of Yahweh upon the temple, they bowed down with their faces to the ground on the pavement, and worshiped and gave thanks to Yahweh, saying, “For he is good, for his steadfast love endures forever.”
-- **Dynamic (ODV):** When all the Israelites saw the fire descend and the glory of Yahweh resting over the temple, they knelt with their faces to the ground on the stone pavement, worshiping and giving thanks to Yahweh: “For he is good; his unfailing love endures forever.”
+- **Dynamic (ODV):** All the Israelites saw the fire descend and Yahweh’s glory over the temple. They knelt with faces to the pavement, worshiping and thanking Yahweh: “He is good. His unfailing love endures forever.”
 - *Exegetical Note:* Preserves both occurrences of H3068 (יְהוָה). Noun הָרִצְפָה (‘the pavement / stone-paved courtyard’, רִצְפָּה II H7531; Swete τὸ λιθόστρωτον, distinct from homograph רִצְפָּה I ‘glowing stone/coal’). Idiom וַיִּכְרְעוּ אַפַּיִם אַרְצָה (‘bowed down [with] nostrils/faces earthward’, H3766 + dual אַף H639 + locative אֶרֶץ H776) expresses awe-struck prostration. Hiphil infinitive וְהוֹדוֹת (יָדָה H3034) continues the preceding wayyiqtol verbs (GKC §113z) to introduce the inline liturgical refrain כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ (H2896 + H5769 + H2617 חֶסֶד ‘steadfast love’, echoing 5:13; 1 Chr 16:34; Ps 136:1; kept prose inline without line breaks).
 - *Septuagint (Swete LXX):* `καὶ πάντες οἱ υἱοὶ Ἰσραὴλ ἑώρων καταβαῖνον τὸ πῦρ, καὶ ἡ δόξα Κυρίου ἐπὶ τὸν οἶκον· καὶ ἔπεσον ἐπὶ πρόσωπον ἐπὶ τὴν γῆν ἐπὶ τὸ λιθόστρωτον, καὶ προσεκύνησαν καὶ ᾔνουν τῷ κυρίῳ Ὅτι ἀγαθόν, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.`
 
@@ -1281,7 +1281,7 @@
 
 - **Analytical (OAV):** And King Solomon sacrificed the sacrifice of the cattle—twenty and two thousand—and sheep-and-goats—one-hundred and twenty thousand. So the king and all the people dedicated [the] house of God.
 - **Literary (OLV):** King Solomon offered as a sacrifice twenty-two thousand oxen and one hundred and twenty thousand sheep. So the king and all the people dedicated the house of God.
-- **Dynamic (ODV):** King Solomon offered a sacrifice of twenty-two thousand cattle and one hundred and twenty thousand sheep and goats. In this way the king and all the people dedicated the temple of God.
+- **Dynamic (ODV):** King Solomon sacrificed twenty-two thousand cattle and one hundred twenty thousand sheep and goats. So the king and all the people dedicated God’s temple.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 7). Parallels 1 Kgs 8:63 (which specifies זֶבַח הַשְּׁלָמִים, ‘sacrifice of peace offerings’, and ‘house of Yahweh’ rather than MT Chronicles’ בֵּית הָאֱלֹהִים, ‘house of God’, H430). Verb וַיַּחְנְכוּ (‘and they dedicated’, חָנַךְ H2596; Swete ἐνεκαίνισεν, singular) inaugurates the temple for covenantal worship. Swete’s Septuagint omits the entire clause וְצֹאן מֵאָה וְעֶשְׂרִים אָלֶף (‘and one hundred and twenty thousand sheep and goats’), retaining only the 22,000 cattle.
 - *Septuagint (Swete LXX):* `καὶ ἐθυσίασεν Σαλωμὼν τὴν θυσίαν, μόσχων εἴκοσι καὶ δύο χιλιάδες· καὶ ἐνεκαίνισεν τὸν οἶκον τοῦ θεοῦ ὁ βασιλεύς· καὶ πᾶς ὁ λαὸς`
 
@@ -1291,7 +1291,7 @@
 - *Ketiv/Qere:* Ketiv `מחצצרים` / Qere `מַחְצְרִים`
 - **Analytical (OAV):** And the priests [were] standing at their posts-of-duty, and the Levites with [the] instruments of song of YHWH which King David had made to give-thanks to YHWH—“For to everlasting [is] his steadfast-love”—when David offered-praise by their hand; and the priests [were] sounding-trumpets opposite them, while all Israel [was] standing.
 - **Literary (OLV):** The priests stood at their posts, and the Levites also, with the instruments of song of Yahweh that King David had made for giving thanks to Yahweh—“For his steadfast love endures forever”—whenever David offered praise by their ministry; opposite them the priests sounded trumpets, while all Israel stood.
-- **Dynamic (ODV):** The priests stood at their assigned posts, and the Levites stood with the musical instruments of Yahweh that King David had made for giving thanks to Yahweh—“For his unfailing love endures forever”—whenever David led praise through their ministry. Across from them the priests blew trumpets, while all Israel stood watching.
+- **Dynamic (ODV):** The priests stood at their posts. The Levites held the instruments of Yahweh that King David had made to thank Yahweh, “His unfailing love endures forever,” whenever David offered praise through them. Opposite them, priests blew trumpets while all Israel stood.
 - *Exegetical Note:* Masoretic Ketiv/Qere (sole K/Q in ch. 7): Ketiv writes מחצצרים (reduplicated stem), whereas Qere reads מַחְצְרִים (Hiphil active participle of חָצַר H2690, ‘sounding trumpets’; Swete σαλπίζοντες ταῖς σάλπιγξιν); the main text follows the Qere. Verse 6 is unique to Chronicles (absent from 1 Kgs 8), underscoring David’s liturgical legacy (cf. 1 Chr 23:5; 25:1–7). Preserves both occurrences of H3068 (יְהוָה: כְלֵי־שִׁיר יְהוָה and לְהֹדוֹת לַיהוָה). Abbreviated three-word inline refrain כִּי־לְעוֹלָם חַסְדּוֹ (‘For his steadfast love endures forever’, omitting כִּי טוֹב) stands within prose narrative without line breaks. Clause בְּהַלֵּל דָּוִיד בְּיָדָם (literally ‘in David’s praising by their hand’, Piel infinitive construct of הָלַל II H1984 + יָד H3027) depicts the Levites perpetuating David’s instituted praise.
 - *Septuagint (Swete LXX):* `καὶ οἱ ἱερεῖς ἐπὶ τὰς φυλακὰς αὐτῶν ἑστηκότες, καὶ οἱ Λευεῖται ἐν ὀργάνοις ᾠδῶν Κυρίου τοῦ Δαυεὶδ τοῦ βασιλέως τοῦ ἐξομολογεῖσθαι ἔναντι Κυρίου, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ, ἐν ὕμνοις Δαυεὶδ διὰ χειρὸς αὐτῶν· καὶ οἱ ἱερεῖς σαλπίζοντες ταῖς σάλπιγξιν ἐναντίον αὐτῶν, καὶ πᾶς Ἰσραὴλ ἑστηκώς.`
 
@@ -1300,7 +1300,7 @@
 
 - **Analytical (OAV):** And Solomon consecrated [the] middle of the court which [was] before [the] house of YHWH, for there he offered the burnt-offerings and the fat-portions of the peace-offerings, because the bronze altar which Solomon had made was not able to contain the burnt-offering and the grain-offering and the fat-portions.
 - **Literary (OLV):** And Solomon consecrated the middle of the court that was before the house of Yahweh, for there he offered the burnt offerings and the fat of the peace offerings, because the bronze altar Solomon had made could not hold the burnt offering, the grain offering, and the fat.
-- **Dynamic (ODV):** Solomon also consecrated the center of the courtyard in front of the temple of Yahweh, and there he presented the burnt offerings and the fat portions of the fellowship offerings, because the bronze altar that Solomon had built was not large enough to hold the burnt offerings, the grain offerings, and the fat portions.
+- **Dynamic (ODV):** Solomon consecrated the center of the court before Yahweh’s temple and offered burnt offerings and fat portions there. The bronze altar he had built could not hold all the burnt offerings, grain offerings, and fat portions.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 7). Parallels 1 Kgs 8:64, but Chronicles adds אֲשֶׁר עָשָׂה שְׁלֹמֹה (‘which Solomon had made’, referencing the massive 20 × 20 × 10 cubit bronze altar of 4:1) and replaces ‘was too small to hold’ with לֹא יָכוֹל לְהָכִיל (‘was not able to contain’, H3201 + Hiphil כּוּל H3557). Noun הֶחָצֵר (H2691) denotes the temple ‘court/courtyard’ (not ‘village’). Sacrificial triad: הָעֹלָה (‘burnt offering’, H5930), הַמִּנְחָה (‘grain offering’, H4503; Swete transliterates τὰ μαναά), and הַחֲלָבִים (‘fat portions’, H2459) of הַשְּׁלָמִים (‘peace/fellowship offerings’, H8002).
 - *Septuagint (Swete LXX):* `καὶ ἡγίασεν Σαλωμὼν τὸ μέσον τῆς αὐλῆς τῆς ἐν οἴκῳ Κυρίου· ὅτι ἐποίησεν ἐκεῖ τὰ ὁλοκαυτώματα καὶ τὰ στέατα τῶν σωτηρίων, ὅτι τὸ θυσιαστήριον τὸ χαλκοῦν ὃ ἐποίησεν Σαλωμὼν οὐκ ἐξεποίει δέξασθαι τὰ ὁλοκαυτώματα καὶ τὰ μαναὰ καὶ τὰ στέατα.`
 
@@ -1309,7 +1309,7 @@
 
 - **Analytical (OAV):** And Solomon kept the pilgrim-festival at that time seven days, and all Israel with him—a very great assembly—from Lebo-hamath [the entrance of Hamath] to [the] Wadi of Egypt.
 - **Literary (OLV):** At that time Solomon held the festival for seven days, and all Israel with him, a very great assembly, from Lebo-hamath to the Brook of Egypt.
-- **Dynamic (ODV):** At that time Solomon observed the festival for seven days along with all Israel—a vast assembly gathered from Lebo-hamath in the north to the Wadi of Egypt in the south.
+- **Dynamic (ODV):** Solomon observed the festival for seven days with all Israel. It was a great assembly from Lebo-hamath to the Wadi of Egypt.
 - *Exegetical Note:* Parallels 1 Kgs 8:65. The ideal boundaries of the promised land span from לְבוֹא חֲמָת (‘Lebo-hamath’, literally ‘the entrance of Hamath’, a town and northern gateway in the Beqa Valley, cf. Num 34:8; 1 Chr 13:5; Swete ἀπὸ εἰσόδου Αἱμάθ) to נַחַל מִצְרָיִם (‘the Wadi/Brook of Egypt’, H5158, traditionally identified with Wadi el-Arish on the southwestern Sinai border; Swete χειμάρρου Αἰγύπτου). Collective קָהָל גָּדוֹל מְאֹד (‘a very great assembly’, H6951) emphasizes pan-Israelite unity.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν Σαλωμὼν τὴν ἑορτὴν ἐν τῷ καιρῷ ἐκείνῳ ἑπτὰ ἡμέραις, καὶ πᾶς Ἰσραὴλ μετ᾽ αὐτοῦ, ἐκκλησία μεγάλη σφόδρα ἀπὸ εἰσόδου Αἱμὰθ καὶ ἕως χειμάρρου Αἰγύπτου.`
 
@@ -1318,7 +1318,7 @@
 
 - **Analytical (OAV):** And on the eighth day they held a solemn-assembly, for [the] dedication of the altar they had kept seven days, and the pilgrim-festival seven days.
 - **Literary (OLV):** And on the eighth day they held a solemn assembly, for they had observed the dedication of the altar for seven days and the festival for seven days.
-- **Dynamic (ODV):** On the eighth day they held a solemn assembly, because they had celebrated the dedication of the altar for seven days and the festival itself for another seven days.
+- **Dynamic (ODV):** On the eighth day they held a solemn assembly. They had celebrated the altar’s dedication for seven days and the festival for seven more.
 - *Exegetical Note:* Clarifies the festival chronology in 1 Kgs 8:65–66 to align explicitly with Lev 23:36 and Num 29:35: seven days for חֲנֻכַּת הַמִּזְבֵּחַ (‘the dedication of the altar’, H2598, Tishri 8–14), followed by seven days for the Festival of Booths (הֶחָג, Tishri 15–21), culminating in עֲצָרֶת (‘a solemn assembly / closing convocation’, H6116; Swete ἐξόδιον) on the eighth day of the festival (Tishri 22). Swete’s Septuagint condenses the second clause slightly (ἑπτὰ ἡμέρας ἑορτήν).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ἐν τῇ ἡμέρᾳ τῇ ὀγδόῃ ἐξόδιον, ὅτι ἐνκαινισμὸν τοῦ θυσιαστηρίου ἐποίησεν ἑπτὰ ἡμέρας ἑορτήν,`
 
@@ -1327,7 +1327,7 @@
 
 - **Analytical (OAV):** And on [the] twenty-third day of the seventh month he sent-away the people to their tents, joyful and glad of heart over the goodness which YHWH had done for David and for Solomon and for Israel his people.
 - **Literary (OLV):** On the twenty-third day of the seventh month he sent the people away to their tents, joyful and glad of heart for the goodness that Yahweh had shown to David and to Solomon and to Israel his people.
-- **Dynamic (ODV):** On the twenty-third day of the seventh month, Solomon sent the people home to their tents, joyful and light of heart because of all the goodness Yahweh had shown to David, to Solomon, and to his people Israel.
+- **Dynamic (ODV):** On the twenty-third day of the seventh month, Solomon sent the people home to their tents. They were joyful and glad for all the goodness Yahweh had shown David, Solomon, and his people Israel.
 - *Exegetical Note:* Explicit calendar date (Tishri 23, the day immediately following the eighth-day solemn assembly of v. 9) resolves the condensed ‘eighth day’ dismissal of 1 Kgs 8:66. Preserves Hebrew wordplay between טוֹבֵי לֵב (‘glad/good of heart’) and הַטּוֹבָה (‘the goodness’, both from טוֹב H2896). Chronicles uniquely adds וְלִשְׁלֹמֹה (‘and for Solomon’) alongside David and Israel (supported by Swete’s Septuagint).
 - *Septuagint (Swete LXX):* `καὶ ἐν τῇ τρίτῃ καὶ εἰκοστῇ τοῦ μηνὸς τοῦ ἑβδόμου ἀπέστειλεν τὸν λαὸν εἰς τὰ σκηνώματα αὐτῶν εὐφραινομένους καὶ ἀγαθῇ καρδίᾳ ἐπὶ τοῖς ἀγαθοῖς οἷς ἐποίησεν Κύριος τῷ Δαυεὶδ καὶ τῷ Σαλωμὼν καὶ τῷ Ἰσραὴλ λαῷ αὐτοῦ.`
 
@@ -1336,7 +1336,7 @@
 
 - **Analytical (OAV):** Thus Solomon finished [the] house of YHWH and [the] house of the king; and everything that came upon [the] heart of Solomon to make in [the] house of YHWH and in his own house, he successfully-accomplished.
 - **Literary (OLV):** Thus Solomon finished the house of Yahweh and the king’s house. Everything that Solomon had planned in his heart to do in the house of Yahweh and in his own house he successfully accomplished.
-- **Dynamic (ODV):** So Solomon completed both the temple of Yahweh and the royal palace, successfully accomplishing everything he had planned to build in the temple of Yahweh and in his own palace.
+- **Dynamic (ODV):** So Solomon finished Yahweh’s temple and the royal palace. Everything he planned for Yahweh’s temple and his own palace succeeded.
 - *Exegetical Note:* Preserves both occurrences of H3068 (יְהוָה: בֵּית יְהוָה and בְּבֵית־יְהוָה). Parallels 1 Kgs 9:1, replacing ‘all Solomon’s desire’ with the Chronicler’s idiom כָּל־הַבָּא עַל־לֵב שְׁלֹמֹה (‘all that came upon Solomon’s heart’, H935 + H3820) and adding the favorite Chronicler success verb הִצְלִיחַ (Hiphil of צָלַח H6743, ‘prospered / successfully accomplished’; Swete passive εὐοδώθη).
 - *Septuagint (Swete LXX):* `Καὶ συνετέλεσεν Σαλωμὼν τὸν οἶκον Κυρίου καὶ τὸν οἶκον τοῦ βασιλέως, καὶ πάντα ὅσα ἐποίησεν ἐν τῇ ψυχῇ Σαλωμὼν τοῦ ποιῆσαι ἐν οἴκῳ Κυρίου καὶ ἐν οἴκῳ αὐτοῦ εὐοδώθη.`
 
@@ -1347,7 +1347,7 @@
 
 - **Analytical (OAV):** And YHWH appeared to Solomon in the night, and said to him, “I have heard your prayer, and I have chosen this place for myself for a house of sacrifice.
 - **Literary (OLV):** Then Yahweh appeared to Solomon in the night and said to him, “I have heard your prayer and have chosen this place for myself as a house of sacrifice.
-- **Dynamic (ODV):** That night Yahweh appeared to Solomon and told him, “I have heard your prayer, and I have chosen this place as my temple of sacrifice.
+- **Dynamic (ODV):** That night Yahweh appeared to Solomon and said, “I have heard your prayer and chosen this place as my house of sacrifice.
 - *Exegetical Note:* Masoretic paragraph start (4th of 4 in ch. 7). Niphal וַיֵּרָא (‘appeared’, רָאָה H7200) בַּלָּיְלָה (‘in the night’, echoing Gibeon in 1:7; 1 Kgs 9:2 notes ‘a second time, as he had appeared to him at Gibeon’). Uniquely in Chronicles, Yahweh designates the Temple לְבֵית זָבַח (‘as a house of sacrifice’, H1004 + H2077; Swete εἰς οἶκον θυσίας), highlighting the sacrificial cultic center. Swete’s Septuagint substitutes ὁ θεός (‘God’) for MT יְהוָה (H3068).
 - *Septuagint (Swete LXX):* `καὶ ὤφθη ὁ θεὸς τῷ Σαλωμὼν τὴν νύκτα καὶ εἶπεν αὐτῷ Ἤκουσα τῆς προσευχῆς σου, καὶ ἐξελεξάμην ἐν τῷ τόπῳ τούτῳ ἐμαυτῷ εἰς οἶκον θυσίας.`
 
@@ -1356,7 +1356,7 @@
 
 - **Analytical (OAV):** If I shut-up the heavens so that there is no rain, or if I command the locust to devour the land, or if I send pestilence among my people,
 - **Literary (OLV):** When I shut up the heavens so that there is no rain, or command the locust to devour the land, or send pestilence among my people,
-- **Dynamic (ODV):** When I shut up the sky so that no rain falls, or command locusts to devour the land, or send a plague among my people,
+- **Dynamic (ODV):** When I shut the sky so no rain falls, or command locusts to devour the land, or send plague among my people,
 - *Exegetical Note:* Verses 13–15 are unique to Chronicles (absent from 1 Kgs 9:3), furnishing Yahweh’s direct covenantal response to the drought, locust, and pestilence petitions of Solomon’s prayer (6:26–28). Particle הֵן (H2005, twice, paired with אִם ‘if’ in the third clause) functions in late biblical Hebrew as a conditional conjunction (‘if/when’, paralleling Aramaic הֵן). Noun חָגָב (H2284, ‘locust/grasshopper’) and דֶּבֶר (H1698, ‘pestilence/plague’). Swete’s Septuagint reads καταφαγεῖν τὸ ξύλον (‘to devour the wood/trees’), likely reflecting a Hebrew reading עֵץ for MT הָאָרֶץ (‘the land’). Syntactically, v. 13 forms the conditional protasis directly continued in v. 14.
 - *Septuagint (Swete LXX):* `ἐὰν συσχῶ τὸν οὐρανὸν καὶ μὴ γένηται ὑετός, καὶ ἐὰν ἐντείλωμαι τῇ ἀκρίδι καταφαγεῖν τὸ ξύλον, καὶ ἐὰν ἀποστείλω θάνατον ἐν τῷ λαῷ μου,`
 
@@ -1365,7 +1365,7 @@
 
 - **Analytical (OAV):** and my people, over whom my name is called, humble-themselves and pray and seek my face and turn from their evil ways—then I—I will hear from the heavens, and I will forgive their sin, and I will heal their land.
 - **Literary (OLV):** if my people, upon whom my name is called, will humble themselves, pray, seek my face, and turn back from their evil ways—then I myself will hear from heaven, forgive their sin, and heal their land.
-- **Dynamic (ODV):** if my people who bear my name humble themselves, pray, seek my face, and turn back from their wicked ways, then I will listen from heaven, forgive their sin, and heal their land.
+- **Dynamic (ODV):** if my people who bear my name humble themselves and pray, if they seek my face and turn from their wicked ways, then I will hear from heaven. I will forgive their sin and heal their land.
 - *Exegetical Note:* Programmatic theological centerpiece of 2 Chronicles, completing the conditional sentence begun in v. 13. Anchored in Israel’s Temple-covenant relationship (7:12–16): עַמִּי אֲשֶׁר נִקְרָא־שְׁמִי עֲלֵיהֶם (‘my people over whom my name is called’, Niphal קָרָא H7121, formula of covenant ownership echoing Deut 28:10 and 2 Chr 6:33). Presents a fourfold repentance sequence led by the Chronicler’s signature verb וְיִכָּנְעוּ (Niphal of כָּנַע H3665, ‘humble themselves’, recurring across chs. 12, 30, 32, 33, 34; Swete ἐντραπῇ), followed by ‘pray’ (פָּלַל H6419), ‘seek my face’ (בָּקַשׁ H1245 + פָּנִים H6440), and ‘turn from their evil ways’ (שׁוּב H7725 + דֶּרֶךְ H1870 + רַע H7451). Emphatic pronoun וַאֲנִי (‘then I’) introduces the threefold divine pledge: hear from heaven (שָׁמַע H8085), forgive their sin (סָלַח H5545 + חַטָּאת H2403), and heal their land (רָפָא H7495 + אֶרֶץ H776, reversing the calamities of v. 13).
 - *Septuagint (Swete LXX):* `καὶ ἐὰν ἐντραπῇ ὁ λαός μου ἐφ᾽ οὓς τὸ ὄνομά μου ἐπικέκληται ἐπ᾽ αὐτούς, καὶ προσεύξωνται καὶ ζητήσωσιν τὸ πρόσωπόν μου, καὶ ἀποστρέψωσιν ἀπὸ τῶν ὁδῶν αὐτῶν τῶν πονηρῶν, καὶ ἐγὼ εἰσακούσομαι ἐκ τοῦ οὐρανοῦ καὶ ἵλεως ἔσομαι ταῖς ἁμαρτίαις αὐτῶν καὶ ἰάσομαι τὴν γῆν αὐτῶν.`
 
@@ -1374,7 +1374,7 @@
 
 - **Analytical (OAV):** Now my eyes will be open and my ears attentive to [the] prayer of this place.
 - **Literary (OLV):** Now my eyes will be open and my ears attentive to the prayer that is made in this place.
-- **Dynamic (ODV):** Now my eyes will be open and my ears attentive to every prayer offered in this place.
+- **Dynamic (ODV):** Now my eyes will stay open and my ears attentive to the prayer offered in this place.
 - *Exegetical Note:* Divine ratification repeating Solomon’s exact petition in 6:40 almost word for word (עֵינַי ... פְתֻחוֹת וְאָזְנַי קַשֻּׁבוֹת, ‘my eyes open and my ears attentive’, H6605 + H7183). Construct chain לִתְפִלַּת הַמָּקוֹם הַזֶּה (literally ‘to the prayer of this place’) functions as a genitive of location (‘prayer offered in/toward this place’).
 - *Septuagint (Swete LXX):* `νῦν οἱ ὀφθαλμοί μου ἔσονται ἀνεῳγμένοι καὶ τὰ ὦτά μου ἐπήκοα τῆς προσευχῆς τοῦ τόπου τούτου.`
 
@@ -1383,7 +1383,7 @@
 
 - **Analytical (OAV):** For now I have chosen and consecrated this house, that my name may be there until everlasting; and my eyes and my heart will be there all the days.
 - **Literary (OLV):** For now I have chosen and consecrated this house, that my name may be there forever. My eyes and my heart will be there for all time.
-- **Dynamic (ODV):** For I have now chosen and consecrated this temple so that my name may be there forever. My eyes and my heart will always be there.
+- **Dynamic (ODV):** I have chosen and consecrated this temple so my name may rest here forever. My eyes and my heart will always be here.
 - *Exegetical Note:* Rejoins 1 Kgs 9:3, prefacing Hiphil הִקְדַּשְׁתִּי (‘I have consecrated’, קָדַשׁ H6942) with the Chronicler’s election verb בָּחַרְתִּי (‘I have chosen’, בָּחַר H977; cf. 6:6; 7:12). Anthropomorphic pairing עֵינַי וְלִבִּי (‘my eyes and my heart’, H5869 + H3820) pledges perpetual divine watchfulness and affection.
 - *Septuagint (Swete LXX):* `καὶ νῦν ἐξελεξάμην καὶ ἡγίακα τὸν οἶκον τοῦτον τοῦ εἶναι ὄνομά μου ἐκεῖ ἕως αἰῶνος, καὶ ἔσονται οἱ ὀφθαλμοί μου καὶ ἡ καρδία μου ἐκεῖ πάσας τὰς ἡμέρας.`
 
@@ -1392,7 +1392,7 @@
 
 - **Analytical (OAV):** And as-for you, if you walk before me as David your father walked, even to do according-to all that I have commanded you, and you keep my statutes and my judgments,
 - **Literary (OLV):** And as for you, if you will walk before me as David your father walked, doing according to all that I have commanded you and keeping my statutes and my rules,
-- **Dynamic (ODV):** As for you, if you walk faithfully before me as your father David did, doing everything I have commanded you and keeping my statutes and ordinances,
+- **Dynamic (ODV):** As for you, walk before me as your father David did. Do all I have commanded you and keep my statutes and decrees.
 - *Exegetical Note:* Parallels 1 Kgs 9:4, omitting ‘with integrity of heart and uprightness’ while preserving the Deuteronomic covenant terms חֻקַּי (‘my statutes’, H2706) and מִשְׁפָּטַי (‘my judgments/ordinances’, H4941; Swete τὰ προστάγματά μου καὶ τὰ κρίματά μου). The conjunction וְ before infinitive לַעֲשׂוֹת (‘and to do’) links royal obedience directly to walking before Yahweh.
 - *Septuagint (Swete LXX):* `καὶ σὺ ἐὰν πορευθῇς ἐναντίον μου ὡς Δαυεὶδ ὁ πατήρ σου, καὶ ποιήσῃς κατὰ πάντα ἃ ἐνετειλάμην σοι, καὶ τὰ προστάγματά μου καὶ τὰ κρίματά μου φυλάξῃ,`
 
@@ -1401,7 +1401,7 @@
 
 - **Analytical (OAV):** then I will establish [the] throne of your kingdom, as I cut [a covenant] with David your father, saying, ‘There shall not be cut-off for you a man ruling in Israel.’
 - **Literary (OLV):** then I will establish your royal throne, as I covenanted with your father David, saying, ‘No man of yours will be cut off from ruling in Israel.’
-- **Dynamic (ODV):** then I will establish your royal throne, just as I made a covenant with your father David when I said, ‘You will never fail to have a descendant ruling in Israel.’
+- **Dynamic (ODV):** Then I will establish your royal throne, as I covenanted with your father David: ‘You will never lack a man ruling in Israel.’
 - *Exegetical Note:* Two notable Chronicler adaptations of 1 Kgs 9:5: (1) replaces ‘spoke’ (דִּבַּרְתִּי) with כָּרַתִּי (‘I cut [a covenant]’, H3772; Swete διεθέμην), forging a striking Hebrew wordplay with Niphal יִכָּרֵת (‘shall be cut off’, same root H3772) in the promise itself; (2) replaces ‘upon the throne of Israel’ with מוֹשֵׁל בְּיִשְׂרָאֵל (‘ruling in Israel’, Qal participle of מָשַׁל H4910; Swete ἡγούμενος ἐν Ἰσραήλ), echoing the messianic phrasing of Mic 5:1 [EV 5:2].
 - *Septuagint (Swete LXX):* `καὶ ἀναστήσω τὸν θρόνον τῆς βασιλείας σου ὡς διεθέμην Δαυεὶδ τῷ πατρί σου λέγων Οὐκ ἐξαρθήσεταί σοι ἀνὴρ ἡγούμενος ἐν Ἰσραήλ.`
 
@@ -1410,7 +1410,7 @@
 
 - **Analytical (OAV):** But if you [pl.] turn-away and forsake my statutes and my commandments which I have set before you, and go and serve other gods and bow-down to them,
 - **Literary (OLV):** But if you turn aside and forsake my statutes and my commandments that I have set before you, and go and serve other gods and worship them,
-- **Dynamic (ODV):** But if you turn away and abandon the statutes and commands I have set before you, and go off to serve other gods and bow down to them,
+- **Dynamic (ODV):** Yet if you turn away and abandon the statutes and commands I set before you, serving and bowing to other gods,
 - *Exegetical Note:* Shifts abruptly from singular Solomon (vv. 17–18) to emphatic plural אַתֶּם (‘you [plural]’, addressing Solomon, the dynasty, and the whole people; 1 Kgs 9:6 makes ‘you or your sons’ explicit). Verb תְּשׁוּבוּן (שׁוּב H7725, ‘turn away’) carries the archaic paragogic nun. Plural אֱלֹהִים אֲחֵרִים (‘other gods’, H430 + H312) denotes foreign deities, paired with the Deuteronomic idolatry triad: ‘go’, ‘serve’ (עָבַד H5647), and ‘bow down’ (הִשְׁתַּחֲוָה H7812).
 - *Septuagint (Swete LXX):* `καὶ ἐὰν ἀποστρέψητε ὑμεῖς, καὶ ἐνκαταλίπητε τὰ προστάγματά μου καὶ τὰς ἐντολάς μου ἃς ἔδωκα ἐναντίον ὑμῶν, καὶ πορευθῆτε καὶ λατρεύσητε θεοῖς ἑτέροις καὶ προσκυνήσητε αὐτοῖς,`
 
@@ -1419,7 +1419,7 @@
 
 - **Analytical (OAV):** then I will uproot them from upon my ground which I have given to them; and this house which I have consecrated for my name I will cast-away from before my face, and I will make it a proverb and a taunt among all the peoples.
 - **Literary (OLV):** then I will pluck them up from my land that I have given them, and this house that I have consecrated for my name I will cast out of my sight, and I will make it a proverb and a byword among all peoples.
-- **Dynamic (ODV):** then I will uproot Israel from my land that I have given them. I will reject this temple that I have consecrated for my name, and I will make it an object of ridicule and scorn among all the nations.
+- **Dynamic (ODV):** I will uproot Israel from the land I gave them. I will reject this temple I consecrated for my name and make it a proverb and taunt among all nations.
 - *Exegetical Note:* Substitutes the vivid agricultural exile verb וּנְתַשְׁתִּים (‘and I will uproot them’, נָתַשׁ H5428; cf. Deut 29:27; Jer 12:14–15) for 1 Kgs 9:7 ‘cut off Israel’, and uses the third-person plural suffix (‘them’, referring to the people; Swete harmonizes to second-person plural ὑμᾶς, ‘you’). Replaces ‘send away’ (1 Kgs 9:7) with the stronger Hiphil אַשְׁלִיךְ (‘cast away’, שָׁלַךְ H7993). Crucially, Chronicles applies ‘make it a proverb and a taunt’ (מָשָׁל H4912 + שְׁנִינָה H8148; Swete παραβολὴν καὶ εἰς διήγημα) directly to the ruined Temple itself (וְאֶתְּנֶנּוּ, ‘and I will make it’) rather than to Israel.
 - *Septuagint (Swete LXX):* `καὶ ἐξαρῶ ὑμᾶς ἀπὸ τῆς γῆς ἧς ἔδωκα αὐτοῖς, καὶ τὸν οἶκον τοῦτον ὃν ἡγίασα τῷ ὀνόματί μου ἀποστρέψω ἐκ προσώπου μου, καὶ δώσω αὐτὸν εἰς παραβολὴν καὶ εἰς διήγημα ἐν πᾶσιν τοῖς ἔθνεσιν.`
 
@@ -1428,7 +1428,7 @@
 
 - **Analytical (OAV):** And [as for] this house, which was exalted—everyone passing by it will be-appalled and will say, ‘On-account-of what has YHWH done thus to this land and to this house?’
 - **Literary (OLV):** And as for this house, which was so exalted, everyone passing by will be astonished and say, ‘Why has Yahweh done thus to this land and to this house?’
-- **Dynamic (ODV):** And though this temple is now so imposing, everyone who passes by it will be appalled and ask, ‘Why has Yahweh done such a thing to this land and to this temple?’
+- **Dynamic (ODV):** This temple now stands exalted. Yet everyone who passes by will gasp and ask, ‘Why has Yahweh done this to this land and this temple?’
 - *Exegetical Note:* Clarifies the renowned crux of 1 Kgs 9:8 (יִהְיֶה עֶלְיוֹן, ‘will become high / [a heap of ruins]’) with the retrospective relative clause אֲשֶׁר הָיָה עֶלְיוֹן (‘which was exalted/lofty’, H5945; Swete ὁ ὑψηλός). Preposition לְ before כָּל־עֹבֵר עָלָיו (‘everyone passing by it’) marks the fronted subject of יִשֹּׁם (‘will be appalled’, שָׁמֵם H8074). Chronicles omits ‘and will hiss’ from 1 Kgs 9:8 and uses interrogative בַּמֶּה (‘on account of what / why’, H4100; Swete Χάριν τίνος).
 - *Septuagint (Swete LXX):* `καὶ ὁ οἶκος οὗτος ὁ ὑψηλός, πᾶς ὁ διαπορευόμενος αὐτὸν ἐκστήσεται καὶ ἐρεῖ Χάριν τίνος ἐποίησεν Κύριος τῇ γῇ ταύτῃ καὶ τῷ οἴκῳ τούτῳ;`
 
@@ -1437,7 +1437,7 @@
 
 - **Analytical (OAV):** And they will say, ‘Because they forsook YHWH, [the] God of their fathers, who brought them out from [the] land of Egypt, and laid-hold of other gods and bowed-down to them and served them—therefore he has brought upon them all this calamity.’”
 - **Literary (OLV):** Then they will say, ‘Because they forsook Yahweh, the God of their fathers who brought them out of the land of Egypt, and laid hold on other gods and worshiped them and served them; therefore he has brought all this disaster upon them.’”
-- **Dynamic (ODV):** And people will answer, ‘It is because they abandoned Yahweh, the God of their ancestors who brought them out of the land of Egypt, and embraced other gods, bowing down to them and serving them. That is why he has brought all this disaster upon them.’”
+- **Dynamic (ODV):** People will answer, ‘Because they abandoned Yahweh, the God of their fathers who brought them out of Egypt. They embraced other gods, bowing to them and serving them. That is why he brought all this disaster on them.’”
 - *Exegetical Note:* Concludes Yahweh’s nighttime response (begun in v. 12) with the solemn Deuteronomic indictment of covenant abandonment (cf. Deut 29:24–27; 1 Kgs 9:9). Contains one occurrence of H3068 (יְהוָה, omitting the second Tetragrammaton found in 1 Kgs 9:9 before ‘brought upon them’; Swete agrees with MT) and two occurrences of H430 (אֱלֹהֵי אֲבֹתֵיהֶם, ‘God of their fathers’, and אֱלֹהִים אֲחֵרִים, ‘other gods’). Hiphil וַיַּחֲזִיקוּ (חָזַק H2388, ‘laid hold of / clung to’) contrasts starkly with עָזְבוּ (‘forsook’, H5800). Noun הָרָעָה (H7451) here denotes judicial ‘calamity/disaster’ (Swete τὴν κακίαν ταύτην).
 - *Septuagint (Swete LXX):* `καὶ ἐροῦσιν Διότι ἐνκατέλιπον Κύριον θεὸν τῶν πατέρων αὐτῶν τὸν ἐξαγαγόντα αὐτοὺς ἐκ γῆς Αἰγύπτου, καὶ ἀντελάβοντο θεῶν ἑτέρων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς· διὰ τοῦτο ἐπήγαγεν ἐπ᾽ αὐτοὺς πᾶσαν τὴν κακίαν ταύτην.`
 
@@ -1450,7 +1450,7 @@
 
 - **Analytical (OAV):** And it came-to-pass at [the] end of twenty years, in which Solomon had built [the] house of YHWH and his own house,
 - **Literary (OLV):** At the end of twenty years, in which Solomon had built the house of Yahweh and his own house,
-- **Dynamic (ODV):** At the end of twenty years—the time it took Solomon to build the temple of Yahweh and his own royal palace—
+- **Dynamic (ODV):** After twenty years, when Solomon had finished Yahweh’s temple and his own palace,
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 8: vv. 1, 10, 12, 17). Chapter 8 overview: 18 prose verses (291 Hebrew words), 6 occurrences of the Tetragrammaton (H3068: vv. 1, 11, 12 [2×], 16 [2×]), 1 occurrence of Elohim (H430: v. 14), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 10, 18), and full 18/18 coverage in Swete’s Septuagint. The twenty-year span sums the seven years spent building the temple and the thirteen years spent building the royal palace (cf. 1 Kgs 6:38; 7:1; 9:10). Temporal protasis וַיְהִי מִקֵּץ עֶשְׂרִים שָׁנָה leads directly into the main clause in v. 2. בֵּית (בַּיִת H1004) denotes ‘house / temple / palace’.
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο μετὰ εἴκοσι ἔτη ἐν οἷς οἰκοδόμησεν Σαλωμὼν τὸν οἶκον Κυρίου καὶ τὸν οἶκον αὐτοῦ,`
 
@@ -1459,7 +1459,7 @@
 
 - **Analytical (OAV):** that the cities which Huram had given to Solomon, Solomon built them, and he caused [the] sons of Israel to dwell there.
 - **Literary (OLV):** Solomon rebuilt the cities that Huram had given him, and settled the sons of Israel there.
-- **Dynamic (ODV):** Solomon rebuilt the towns that Huram had given him and settled Israelites in them.
+- **Dynamic (ODV):** he rebuilt the towns Huram had given him and settled Israelites there.
 - *Exegetical Note:* Notable Chronicler perspective compared with 1 Kgs 9:11–13: whereas Kings reports Solomon ceding twenty Galilean towns to Hiram of Tyre (who called them Cabul in displeasure), Chronicles passes over that friction and records instead that Solomon rebuilt and populated cities Huram gave to Solomon (possibly towns returned by Huram or border cities ceded in reciprocity). Hiphil וַיּוֹשֶׁב (יָשַׁב H3427) means ‘caused to dwell / settled.’ Proper name חוּרָם (H2361, Huram) is the Chronicler’s consistent spelling for the Tyrian king (Swete’s Septuagint Χειράμ).
 - *Septuagint (Swete LXX):* `καὶ τὰς πόλεις ἃς ἔδωκεν Χειρὰμ τῷ Σαλωμών, ᾠκοδόμησεν αὐτὰς Σαλωμὼν καὶ κατῴκισεν ἐκεῖ τοὺς υἱοὺς Ἰσραήλ.`
 
@@ -1477,7 +1477,7 @@
 
 - **Analytical (OAV):** And he built Tadmor in the wilderness, and all the storage cities which he built in Hamath.
 - **Literary (OLV):** He built Tadmor in the wilderness and all the storage cities that he constructed in Hamath.
-- **Dynamic (ODV):** He built Tadmor in the desert, along with all the supply centers he established in Hamath.
+- **Dynamic (ODV):** He built Tadmor in the wilderness and all the store cities in Hamath.
 - *Exegetical Note:* Tadmor (תַּדְמֹר, H8412; Swete’s Septuagint Θοεδομόρ) is the famous desert caravan oasis of Palmyra in the Syrian wilderness (contrast 1 Kgs 9:18 Ketiv תמר ‘Tamar’ / Qere תדמר ‘Tadmor’). Noun מִדְבָּר (H4057) denotes ‘wilderness / desert’ (not homograph ‘mouth’). עָרֵי הַמִּסְכְּנוֹת (‘storage cities / supply depots,’ מִסְכְּנָה H4543; Swete’s Septuagint renders πόλεις τὰς ὀχυράς ‘fortified cities’) served as royal administrative and military granaries securing northern trade routes.
 - *Septuagint (Swete LXX):* `καὶ ᾠκοδόμησεν τὴν Θοεδομὸρ ἐν τῇ ἐρήμῳ καὶ πάσας τὰς πὸλεις τὰς ὀχυρὰς ᾠκοδόμησεν ἐν Ἡμάθ.`
 
@@ -1486,7 +1486,7 @@
 
 - **Analytical (OAV):** And he built Upper Beth-horon and Lower Beth-horon, fortified cities [with] walls, double-doors, and bar;
 - **Literary (OLV):** He also built Upper Beth-horon and Lower Beth-horon, fortified cities with walls, gates, and bars;
-- **Dynamic (ODV):** He also rebuilt Upper Beth-horon and Lower Beth-horon into fortified cities with walls, double gates, and bars,
+- **Dynamic (ODV):** He rebuilt Upper Beth-horon and Lower Beth-horon as fortified cities with walls, gates, and bars.
 - *Exegetical Note:* Upper and Lower Beth-horon (בֵּית חוֹרוֹן הָעֶלְיוֹן ... הַתַּחְתּוֹן, H1032) guarded the steep strategic pass ascending from the Aijalon Valley toward Jerusalem; whereas 1 Kgs 9:15–17 names Hazor, Megiddo, Gezer, and Lower Beth-horon, Chronicles highlights both Upper and Lower Beth-horon. Phrase עָרֵי מָצוֹר (‘fortified cities / cities of defense,’ H4692) is specified by the triad חוֹמוֹת דְּלָתַיִם וּבְרִיחַ (‘walls, double doors [dual דְּלָתַיִם H1817], and locking bar [H1280],’ cf. Deut 3:5).
 - *Septuagint (Swete LXX):* `καὶ ᾠκοδόμησεν τὴν Βαιθωρὼμ τὴν ἄνω καὶ τὴν Βαιθωρὼμ τὴν κάτω, πόλεις ὀχυράς, τείχη, πύλαι καὶ μοχλοί.`
 
@@ -1495,7 +1495,7 @@
 
 - **Analytical (OAV):** and Baalath, and all the storage cities which belonged to Solomon, and all the chariot cities, and [the] cities of the horsemen, and all [the] desire of Solomon which he desired to build in Jerusalem, and in the Lebanon, and in all [the] land of his dominion.
 - **Literary (OLV):** and Baalath, and all the storage cities that Solomon had, and all the chariot cities, and the cities for his horsemen, and all that Solomon desired to build in Jerusalem, in Lebanon, and throughout all the land of his dominion.
-- **Dynamic (ODV):** as well as Baalath, all his supply centers, all his chariot cities, and the cities for his cavalry—everything Solomon wanted to build in Jerusalem, in Lebanon, and throughout the entire territory under his rule.
+- **Dynamic (ODV):** He also built Baalath and all his store cities, chariot cities, and cavalry cities. He completed everything he wished to build in Jerusalem, Lebanon, and across his realm.
 - *Exegetical Note:* Baalath (בַּעֲלָת, H1191; Swete’s Septuagint Βαλαά) was a Danite border town west of Jerusalem (Josh 19:44). Cognate phrase כָּל־חֵשֶׁק שְׁלֹמֹה אֲשֶׁר חָשַׁק לִבְנוֹת (‘all the desire of Solomon which he desired to build,’ H2837 + Qal חָשַׁק I H2836 ‘desire / take pleasure in,’ not homograph חָשַׁק II ‘band / attach’) summarizes Solomon’s imperial building program across Jerusalem, Lebanon, and his entire realm (מֶמְשַׁלְתּוֹ, H4474; Swete’s Septuagint βασιλείᾳ).
 - *Septuagint (Swete LXX):* `καὶ τὴν Βαλαά, καὶ πάσας τὰς πόλεις τὰς ὀχυρὰς αἳ ἦσαν τῷ Σαλωμών, καὶ πάσας τὰς πόλεις τῶν ἁρμάτων καὶ τὰς πὸλεις τῶν ἱππέων, καὶ ὅσα ἐπεθύμησεν Σαλωμὼν κατὰ τὴν ἐπιθυμίαν τοῦ οἰκοδομῆσαι ἐν Ἰερουσαλὴμ καὶ ἐν τῷ Λιβάνῳ καὶ ἐν πάσῃ τῇ βασιλείᾳ αὐτοῦ.`
 
@@ -1504,7 +1504,7 @@
 
 - **Analytical (OAV):** [As for] all the people who remained from the Hittite, and the Amorite, and the Perizzite, and the Hivite, and the Jebusite, who [were] not from Israel—
 - **Literary (OLV):** All the people who were left of the Hittites, the Amorites, the Perizzites, the Hivites, and the Jebusites, who were not of Israel,
-- **Dynamic (ODV):** There were still descendants of the Hittites, Amorites, Perizzites, Hivites, and Jebusites—peoples who were not Israelites—
+- **Dynamic (ODV):** Survivors remained from the Hittites, Amorites, Perizzites, Hivites, and Jebusites, who were not Israelites.
 - *Exegetical Note:* Fronted casus pendens (continuing into v. 8) enumerating five surviving pre-Israelite Canaanite populations using collective singular gentilics with the definite article (הַחִתִּי, הָאֱמֹרִי, הַפְּרִזִּי, הַחִוִּי, הַיְבוּסִי). הָעָם (H5971) denotes ‘the people / population.’ Closely parallels 1 Kgs 9:20.
 - *Septuagint (Swete LXX):* `πᾶς ὁ λαὸς ὁ καταλειφθεὶς ἀπὸ τοῦ Χετταίου καὶ τοῦ Ἀμορραίου καὶ τοῦ Φερεζαίου καὶ τοῦ Εὑαίου καὶ τοῦ Ἰεβουσαίου, οἳ οὐκ εἰσὶν ἐκ τοῦ Ἰσραήλ·`
 
@@ -1513,7 +1513,7 @@
 
 - **Analytical (OAV):** from their sons who remained after them in the land, whom [the] sons of Israel had not destroyed—Solomon raised them up for forced-labor until this day.
 - **Literary (OLV):** from their descendants who remained after them in the land, whom the sons of Israel had not destroyed, Solomon conscripted them for forced labor to this day.
-- **Dynamic (ODV):** living in the land, survivors whom the Israelites had not wiped out. Solomon conscripted them into forced labor, as they remain to this day.
+- **Dynamic (ODV):** They were descendants left in the land whom Israel had not destroyed. Solomon conscripted them into forced labor, as they remain today.
 - *Exegetical Note:* Chronicles uses Piel כִלּוּם (כָּלָה H3615, ‘finished off / destroyed’) where 1 Kgs 9:21 reads ‘were unable to devote them to destruction’ (לְהַחֲרִימָם), softening the implication of Israelite inability. Swete’s Septuagint accidentally omits the negative particle לֹא, reading οὓς ἐξωλέθρευσαν (‘whom the sons of Israel destroyed’). Hiphil וַיַּעֲלֵם ... לְמַס (‘raised them up for forced labor / corvée,’ עָלָה H5927 + מַס H4522; Swete’s Septuagint εἰς φόρον ‘for tribute’) retains the source formula עַד הַיּוֹם הַזֶּה (‘until this day’).
 - *Septuagint (Swete LXX):* `ἦσαν ἐκ τῶν υἱῶν αὐτῶν τῶν καταλειφθέντων μετ᾽ αὐτοῦ ἐν τῇ γῇ οὓς ἐξωλέθρευσαν οἱ υἱοὶ Ἰσραήλ· καὶ ἀνήγαγεν αὐτοὺς Σαλωμὼν εἰς φόρον ἕως τῆς ἡμέρας ταύτης.`
 
@@ -1522,7 +1522,7 @@
 
 - **Analytical (OAV):** But from [the] sons of Israel, Solomon did not make [any] into slaves for his work; for they [were] men of war, and commanders of his royal-officers, and commanders of his chariotry and his horsemen.
 - **Literary (OLV):** But of the sons of Israel Solomon made no slaves for his work; rather, they were men of war, commanders of his royal officers, and commanders of his chariots and horsemen.
-- **Dynamic (ODV):** Solomon, however, did not make slaves of any Israelites for his building projects. Instead, they served as his fighting men, the commanders of his adjutants, and the commanders of his chariots and cavalry.
+- **Dynamic (ODV):** Solomon made no slaves of Israelites for his work. Instead, they were his fighting men, officers, and commanders of his chariots and horsemen.
 - *Exegetical Note:* Emphasizes that native Israelites were exempt from permanent bond-slavery (לַעֲבָדִים, H5650; note Late Biblical Hebrew pleonastic אֲשֶׁר introducing the clause), serving instead in military and administrative ranks. Noun שָׁלִישָׁיו (שָׁלִישׁ H7991, ‘royal officers / chariot-officers / adjutants,’ originally the third warrior in a three-man chariot crew; not homograph ‘sistrum’; Swete’s Septuagint renders οἱ δυνατοί ‘the mighty men’). Chronicles writes שָׂרֵי שָׁלִישָׁיו (‘commanders of his royal officers’) where 1 Kgs 9:22 has ‘his servants, his commanders, and his officers.’
 - *Septuagint (Swete LXX):* `καὶ ἐκ τῶν υἱῶν Ἰσραὴλ οὐκ ἔδωκεν Σαλωμὼν εἰς παῖδας τῇ βασιλείᾳ αὐτοῦ, ὅτι ἰδοὺ ἄνδρες πολεμισταὶ καὶ ἄρχοντες, καὶ οἱ δυνατοὶ καὶ ἄρχοντες ἁρμάτων καὶ ἱππέων.`
 
@@ -1532,7 +1532,7 @@
 - *Ketiv/Qere:* Ketiv `הנציבים` / Qere `הַנִּצָּבִים`
 - **Analytical (OAV):** And these [were the] chief overseers who belonged to King Solomon: two hundred and fifty who ruled over the people.
 - **Literary (OLV):** These were the chief overseers of King Solomon—two hundred and fifty men who exercised authority over the people.
-- **Dynamic (ODV):** King Solomon had two hundred fifty chief officials stationed to supervise the workforce.
+- **Dynamic (ODV):** King Solomon had two hundred fifty chief officials supervising the people.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 8). Masoretic Ketiv/Qere (#1 of 2 in ch. 8): Ketiv הנציבים (הַנְּצִיבִים, ‘the prefects / deputies / garrisons,’ H5333, with a Yathir yod) vs. Qere הַנִּצָּבִים (Niphal participle of נָצַב H5324, ‘those stationed / overseers,’ matching 1 Kgs 9:23; Swete’s Septuagint προστατῶν); this translation follows Qere. Qal participle הָרֹדִים derives from רָדָה I (H7287, ‘rule / exercise authority over,’ not homograph ‘scrape out’). Notably, Chronicles gives 250 chief overseers (vs. 550 in 1 Kgs 9:23), which combined with the 3,600 supervisors in 2 Chr 2:17 [EV 2:18] equals 3,850—the exact combined total of 3,300 + 550 in 1 Kgs 5:30 [EV 5:16] and 9:23.
 - *Septuagint (Swete LXX):* `καὶ οὗτοι ἄρχοντες τῶν προστατῶν βασιλέως Σαλωμών, πεντήκοντα καὶ διακόσιοι ἐργοδιωκτοῦντες ἐν τῷ λαῷ.`
 
@@ -1541,7 +1541,7 @@
 
 - **Analytical (OAV):** And [the] daughter of Pharaoh Solomon brought-up from [the] City of David to the house which he had built for her; for he said, “A wife of mine shall not dwell in [the] house of David king of Israel, for holy [are] they, [the places] to which [the] ark of YHWH has come.”
 - **Literary (OLV):** Solomon brought Pharaoh’s daughter up from the City of David to the house that he had built for her, for he said, “My wife will not dwell in the house of David king of Israel, because the places to which the ark of Yahweh has come are holy.”
-- **Dynamic (ODV):** Solomon moved Pharaoh’s daughter up from the City of David to the palace he had built for her, for he declared, “My wife must not live in the palace of David king of Israel, because the places where the ark of Yahweh has entered are sacred.”
+- **Dynamic (ODV):** Solomon moved Pharaoh’s daughter from the City of David to the palace he built for her. He said, “My wife must not live in the palace of David king of Israel. The places Yahweh’s ark entered are holy.”
 - *Exegetical Note:* Distinctive Chronicler theological expansion of 1 Kgs 9:24: whereas Kings merely notes the move without explanation, Chronicles supplies Solomon’s pious scruple—a foreign Egyptian queen should not reside in spaces consecrated by the former presence of the ark of Yahweh (H3068, 2nd of 6 in ch. 8; cf. 2 Sam 6:12–17; 1 Chr 15:1). Masculine plural pronoun הֵמָּה (‘they,’ i.e., those precincts/places, אֲלֵיהֶם) refers collectively to David’s residential compound; Swete’s Septuagint simplifies both to singular (ἐν πόλει Δαυείδ ... ἅγιός ἐστιν). Verb בָּאָה (Qal qatal 3fs) treats אֲרוֹן (‘ark,’ H727) as feminine (rare, cf. 1 Sam 4:17).
 - *Septuagint (Swete LXX):* `καὶ τὴν θυγατέρα Φαραὼ Σαλωμὼν ἀνήγαγεν ἐκ πόλεως Δαυεὶδ εἰς τὸν οἶκον ὃν ᾠκοδόμησεν αὐτῇ, ὅτι εἶπεν Οὐ κατοικήσει ἡ γυνή μου ἐν πόλει Δαυεὶδ τοῦ βασιλέως Ἰσραήλ, ὅτι ἅγιός ἐστιν οὗ εἰσῆλθεν ἐκεῖ κιβωτὸς Κυρίου.`
 
@@ -1552,7 +1552,7 @@
 
 - **Analytical (OAV):** Then Solomon offered-up burnt-offerings to YHWH upon [the] altar of YHWH which he had built before the vestibule,
 - **Literary (OLV):** Then Solomon offered up burnt offerings to Yahweh upon the altar of Yahweh that he had built in front of the vestibule,
-- **Dynamic (ODV):** Then Solomon offered burnt offerings to Yahweh on the altar of Yahweh that he had built in front of the entrance vestibule,
+- **Dynamic (ODV):** Then Solomon offered burnt offerings to Yahweh on Yahweh’s altar before the vestibule.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 8). Preserves both occurrences of the Tetragrammaton (H3068, 3rd and 4th of 6 in ch. 8): לַיהוָה (‘to Yahweh’) and מִזְבַּח יְהוָה (‘the altar of Yahweh’; Swete’s Septuagint omits the second Κυρίου). Hiphil הֶעֱלָה (עָלָה H5927) paired with cognate עֹלוֹת (‘burnt offerings,’ H5930) denotes regular sacrificial presentation on the great bronze altar (4:1) standing before הָאוּלָם (‘the vestibule / porch,’ H197; Swete’s Septuagint renders τοῦ ναοῦ ‘the temple’).
 - *Septuagint (Swete LXX):* `Τότε ἀνήνεγκεν Σαλωμὼν ὁλοκαυτώματα τῷ κυρίῳ ἐπὶ τὸ θυσιαστήριον ὃ ᾠκοδόμησεν ἀπέναντι τοῦ ναοῦ,`
 
@@ -1561,7 +1561,7 @@
 
 - **Analytical (OAV):** and according-to [the] duty of a day in a day, offering-up according-to [the] commandment of Moses: for the Sabbaths, and for the new-moons, and for the appointed-times three times in the year—at [the] pilgrim-festival of Unleavened-Bread, and at [the] pilgrim-festival of Weeks, and at [the] pilgrim-festival of Booths.
 - **Literary (OLV):** as the duty of each day required, offering according to the commandment of Moses for the Sabbaths, the new moons, and the three annual appointed festivals—the Festival of Unleavened Bread, the Festival of Weeks, and the Festival of Booths.
-- **Dynamic (ODV):** observing the daily schedule commanded by Moses, along with the offerings for the Sabbaths, the New Moon celebrations, and the three annual pilgrim festivals—Unleavened Bread, Weeks, and Booths.
+- **Dynamic (ODV):** He followed Moses’ daily rule, with offerings for Sabbaths, New Moons, and the three annual feasts: Unleavened Bread, Weeks, and Booths.
 - *Exegetical Note:* Elaborates the brief summary of 1 Kgs 9:25 (‘three times a year’) into the complete Pentateuchal liturgical calendar prescribed by Moses (כְּמִצְוַת מֹשֶׁה, cf. Num 28–29; Deut 16:16): daily offerings (וּבִדְבַר־יוֹם בְּיוֹם, lit. ‘and in the matter of a day in a day’), Sabbaths (שַׁבָּתוֹת, H7676), new moons (חֳדָשִׁים, H2320), and the three great pilgrimage festivals (מוֹעֲדוֹת H4150 / חַג H2282): Unleavened Bread (הַמַּצּוֹת, H4682), Weeks (הַשָּׁבֻעוֹת, H7620), and Booths (הַסֻּכּוֹת, H5521).
 - *Septuagint (Swete LXX):* `καὶ κατὰ τὸν λόγον ἡμέρας ἐν ἡμέρᾳ, τοῦ ἀναφέρειν κατὰ τὰς ἐντολὰς Μωυσῆ ἐν τοῖς σαββάτοις καὶ ἐν τοῖς μησὶν καὶ ἐν ταῖς ἑορταῖς, τρεῖς καιροὺς τοῦ ἐνιαυτοῦ, ἐν τῇ ἑορτῇ τῶν ἀζύμων, ἐν τῇ ἑορτῇ τῶν ἑβδομάδων, ἐν τῇ ἑορτῇ τῶν σκηνῶν.`
 
@@ -1570,7 +1570,7 @@
 
 - **Analytical (OAV):** And he appointed, according-to [the] ordinance of David his father, the divisions of the priests over their service, and the Levites over their guard-posts to praise and to minister before the priests according-to [the] duty of a day in its day, and the gatekeepers by their divisions for gate and gate; for thus [was the] commandment of David [the] man of God.
 - **Literary (OLV):** Following the ordinance of his father David, he appointed the divisions of the priests for their service, and the Levites at their posts of duty to praise and to minister before the priests as each day required, and the gatekeepers in their divisions at each gate; for so David the man of God had commanded.
-- **Dynamic (ODV):** Following the regulations established by his father David, Solomon assigned the divisions of priests to their duties, stationed the Levites at their posts to lead praise and assist the priests according to each day’s requirements, and placed the gatekeepers in their divisions at every gate—just as David the man of God had commanded.
+- **Dynamic (ODV):** Following his father David’s rule, he set the priestly divisions in their posts. The Levites led praise and assisted the priests each day. Gatekeepers stood in their divisions at every gate, as David, the man of God, had commanded.
 - *Exegetical Note:* Unique to Chronicles, pairing Mosaic Torah (v. 13) with Davidic cultic organization (1 Chr 23–26). Solomon implements David’s ordinance (מִשְׁפַּט H4941) for the twenty-four priestly divisions (מַחְלְקוֹת H4256), Levitical musicians and assistants at their posts (מִשְׁמְרוֹתָם H4931), and gatekeepers (הַשּׁוֹעֲרִים H7778) at each gate (distributive לְשַׁעַר וָשָׁעַר). Contains the sole occurrence of Elohim (H430) in ch. 8 in the elevated prophetic title דָּוִיד אִישׁ־הָאֱלֹהִים (‘David the man of God,’ echoing Neh 12:24, 36 and aligning David’s liturgical authority with Moses in Deut 33:1).
 - *Septuagint (Swete LXX):* `καὶ ἔστησεν κατὰ τὴν κρίσιν Δαυεὶδ τὰς διαιρέσεις τῶν ἱερέων κατὰ τὰς λειτουργίας αὐτῶν· καὶ οἱ Λευεῖται ἐπὶ τὰς φυλακὰς αὐτῶν τοῦ λειτουργεῖν καὶ αἱνεῖν κατέναντι τῶν ἱερέων κατὰ τὸν λόγον ἡμέρας ἐν τῇ ἡμέρᾳ· καὶ οἱ πυλωροὶ κατὰ τὰς διαιρέσεις αὐτῶν εἰς πὐλην καὶ πὐλην, ὅτι οὕτως ἐντολαὶ Δαυεὶδ ἀνθρώπου τοῦ θεοῦ.`
 
@@ -1579,7 +1579,7 @@
 
 - **Analytical (OAV):** And they did not turn-aside [from the] commandment of the king concerning the priests and the Levites for any matter or concerning the treasuries.
 - **Literary (OLV):** They did not depart from the king’s command concerning the priests and the Levites in any matter, or concerning the treasuries.
-- **Dynamic (ODV):** They never departed from the king’s instructions for the priests and Levites in any matter, including the management of the temple treasuries.
+- **Dynamic (ODV):** They did not depart from the king’s command for priests and Levites in any matter, including the treasuries.
 - *Exegetical Note:* Unique to Chronicles. Verb וְלֹא סָרוּ (Qal סוּר H5493, ‘did not turn aside’) precedes מִצְוַת הַמֶּלֶךְ (‘the commandment of the king’) with elliptical preposition מִן (‘from’) elided before initial mem. Highlights total compliance across all liturgical duties and temple treasuries (אֹצָרוֹת H214, cf. 1 Chr 26:20–28).
 - *Septuagint (Swete LXX):* `οὐ παρῆλθον τὰς ἐντολὰς τοῦ βασιλέως περὶ τῶν ἱερέων καὶ τῶν Λευειτῶν εἰς πάντα λόγον καὶ εἰς τοὺς θησαυρούς.`
 
@@ -1588,7 +1588,7 @@
 
 - **Analytical (OAV):** Thus all [the] work of Solomon was established, from [lit. until] the day [of the] foundation of [the] house of YHWH and until its completion; [the] house of YHWH [was] complete.
 - **Literary (OLV):** Thus all the work of Solomon was accomplished, from the day the foundation of the house of Yahweh was laid until it was finished. So the house of Yahweh stood complete.
-- **Dynamic (ODV):** Thus all of Solomon’s work was carried through to completion, from the day the foundation of the temple of Yahweh was laid until the final stone was set; the temple of Yahweh stood complete.
+- **Dynamic (ODV):** All Solomon’s work stood ready, from the day Yahweh’s temple foundation was laid until its completion. Yahweh’s temple was finished.
 - *Exegetical Note:* Preserves both occurrences of the Tetragrammaton (H3068, 5th and 6th of 6 in ch. 8; Swete’s Septuagint condenses the double clause into a single τὸν οἶκον Κυρίου). Niphal וַתִּכֹּן (כּוּן H3559, ‘was established / carried through’) marks the culminating closure of Solomon’s temple narrative (chs. 2–8). Idiomatic preposition עַד in עַד־הַיּוֹם מוּסַד ... וְעַד־כְּלֹתוֹ (‘from [lit. up to] the day of foundation ... until its completion,’ H4143 + H3615) expresses full inclusive span (explicitly rendered ἀφ᾽ ἧς ἡμέρας ... ἕως οὗ ‘from the day ... until’ in Swete’s Septuagint). Final verbal/adjectival clause שָׁלֵם בֵּית יְהוָה (שָׁלֵם H8003, ‘complete / whole’) echoes Solomon’s own name (שְׁלֹמֹה).
 - *Septuagint (Swete LXX):* `καὶ ἡτοιμάσθη πᾶσα ἡ ἐργασία ἀφ᾽ ἧς ἡμέρας ἐθεμελιώθη ἕως οὗ ἐτελείωσεν Σαλωμὼν τὸν οἶκον Κυρίου.`
 
@@ -1599,7 +1599,7 @@
 
 - **Analytical (OAV):** Then Solomon went to Ezion-geber and to Eloth upon [the] shore [lip] of the sea, in [the] land of Edom.
 - **Literary (OLV):** Then Solomon went to Ezion-geber and to Eloth on the shore of the sea, in the land of Edom.
-- **Dynamic (ODV):** At that time Solomon traveled to Ezion-geber and Eloth on the coast of the Red Sea in the land of Edom.
+- **Dynamic (ODV):** Then Solomon went to Ezion-geber and Eloth on the Red Sea coast in Edom.
 - *Exegetical Note:* Masoretic paragraph start (4th of 4 in ch. 8). Whereas 1 Kgs 9:26 states Solomon built a fleet at Ezion-geber near Eloth, Chronicles portrays Solomon personally inspecting the twin Red Sea ports at the northern tip of the Gulf of Aqaba: Ezion-geber (עֶצְיוֹן־גֶּבֶר, H6100; Swete’s Septuagint Γασιὼν Γάβερ) and Eloth (אֵילוֹת, H359 — proper place name, not ‘grove of lofty trees’; Swete’s Septuagint Αἰλάμ). Phrase עַל־שְׂפַת הַיָּם literally means ‘upon the lip/shore of the sea.’
 - *Septuagint (Swete LXX):* `Τότε ᾤχετο Σαλωμὼν εἰς Γασιὼν Γάβερ καὶ εἰς τὴν Αἰλὰμ τὴν παραθαλασσίαν ἐν γῇ Ἰδουμαίᾳ.`
 
@@ -1609,7 +1609,7 @@
 - *Ketiv/Qere:* Ketiv `אוניות` / Qere `אֳנִיּוֹת`
 - **Analytical (OAV):** And Huram sent to him by [the] hand of his servants ships and servants knowing [the] sea; and they went with [the] servants of Solomon to Ophir, and took from there four hundred and fifty talents of gold, and brought [it] to King Solomon.
 - **Literary (OLV):** And Huram sent him ships by the hand of his servants, together with servants who knew the sea; and they went with Solomon’s servants to Ophir, and took from there four hundred and fifty talents of gold, and brought it to King Solomon.
-- **Dynamic (ODV):** Huram sent him ships under the command of his own officers along with experienced sailors. Together with Solomon’s men they sailed to Ophir, acquired four hundred fifty talents of gold from there, and brought it back to King Solomon.
+- **Dynamic (ODV):** Huram sent him ships with his officers and skilled sailors. With Solomon’s servants, they sailed to Ophir, took four hundred fifty talents of gold, and brought it to King Solomon.
 - *Exegetical Note:* Masoretic Ketiv/Qere (#2 of 2 in ch. 8): Ketiv אוניות (plene spelling ʾônîyôt) vs. Qere אֳנִיּוֹת (standard spelling ʾŏnîyôt, ‘ships,’ H591); this translation follows Qere. Whereas 1 Kgs 9:26–28 credits Solomon with building the ships and Hiram with sending sailors, Chronicles describes Huram sending ships (likely prefabricated timber vessels transported overland or Phoenician vessels deployed to the Red Sea) alongside seasoned Phoenician mariners (יוֹדְעֵי יָם, lit. ‘knowers of the sea’). Chronicles records 450 talents of gold (matching Swete’s Septuagint τετρακόσια καὶ πεντήκοντα, ~15.3 metric tons), compared with 420 talents in 1 Kgs 9:28. Ophir (אוֹפִירָה, H211 with directional he; Swete’s Septuagint Σωφείρα) was a celebrated gold-producing region reached via the Red Sea (variously located in southwestern Arabia, the Horn of Africa, or western India).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν Χειρὰμ ἐν χειρὶ παὶδων αὐτοῦ πλοῖα καὶ παῖδας εἰδότας θάλασσαν, καὶ ᾤχετο μετὰ τῶν παίδων Σαλωμὼν εἰς Σωφείρα, καὶ ἔλαβεν ἐκεῖθεν τὰ τετρακόσια καὶ πεντήκοντα τάλαντα χρυσίου, καὶ ἦλθον πρὸς τὸν βασιλέα Σαλωμών.`
 
@@ -1622,7 +1622,7 @@
 
 - **Analytical (OAV):** And [the] queen of Sheba heard [the] report of Solomon, and she came to test Solomon with riddles in Jerusalem, with a very heavy retinue [force], and camels bearing spices, and gold in abundance, and precious stone; and she came to Solomon and spoke with him all that was with her heart.
 - **Literary (OLV):** When the queen of Sheba heard of Solomon’s renown, she came to Jerusalem to test him with riddles, accompanied by a very great retinue, with camels bearing spices, gold in abundance, and precious stones. When she came to Solomon, she spoke with him about all that was in her heart.
-- **Dynamic (ODV):** When the queen of Sheba heard of Solomon’s reputation, she traveled to Jerusalem to test him with difficult questions. She arrived with an impressive caravan of camels carrying fragrant spices, vast quantities of gold, and precious gems. When she met with Solomon, she spoke with him about every matter weighing on her heart.
+- **Dynamic (ODV):** When the queen of Sheba heard of Solomon’s fame, she came to Jerusalem to test him with hard questions. She arrived with a great caravan of camels carrying spices, much gold, and precious stones. She spoke with Solomon about all that was on her mind.
 - *Exegetical Note:* Masoretic paragraph start (1st of 5 in ch. 9: vv. 1, 13, 17, 22, 25). Chapter 9 overview: 31 prose verses (486 Hebrew words), 4 occurrences of the Tetragrammaton (H3068: vv. 4, 8 [2×], 11), 4 occurrences of Elohim (H430: vv. 8 [3×], 23), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 10, 29), and full 31/31 coverage in Swete’s Septuagint. Chronicles condenses 1 Kgs 10:1–2 into a single verse, omitting ‘concerning the name of Yahweh.’ Sheba (שְׁבָא, H7614) denotes the wealthy Sabaean spice-trading realm of southwestern Arabia (modern Yemen). חִידוֹת (‘riddles / testing enigmas,’ H2420; Swete’s Septuagint αἰνίγμασιν); חַיִל כָּבֵד מְאֹד (‘a very heavy/imposing retinue,’ H2428 + H3515); collective singular אֶבֶן יְקָרָה (‘precious stone(s)’). Swete’s Septuagint renders שֵׁמַע (‘report/renown,’ H8088) as τὸ ὄνομα (‘the name’) and עִם־לְבָבָהּ (‘with her heart’) as ἐν τῇ ψυχῇ αὐτῆς (‘in her soul’).
 - *Septuagint (Swete LXX):* `Καὶ βασίλισσα Σαβὰ ἤκουσεν τὸ ὄνομα Σαλωμών, καὶ ἦλθεν τοῦ πειράσαι Σαλωμὼν ἐν αἰνίγμασιν εἰς Ἰερουσαλὴμ ἐν δυνάμει βαρείᾳ σφόδρα, καὶ κὰμηλοι αἴρουσαι ἀρώματα καὶ χρυσίον εἰς πλῆθος καὶ λίθον τίμιον· καὶ ἦλθεν πρὸς Σαλωμὼν καὶ ἐλάλησεν πρὸς αὐτὸν πάντα ὅσα ἐν τῇ ψυχῇ αὐτῆς.`
 
@@ -1631,7 +1631,7 @@
 
 - **Analytical (OAV):** And Solomon declared to her all her matters; and not a matter was hidden from Solomon which he did not declare to her.
 - **Literary (OLV):** And Solomon answered all her questions; nothing was hidden from Solomon that he did not explain to her.
-- **Dynamic (ODV):** Solomon answered every single question she asked; nothing was too obscure for him to explain to her.
+- **Dynamic (ODV):** Solomon answered all her questions. Nothing was too difficult for him to explain.
 - *Exegetical Note:* Cognate Hiphil forms of נָגַד (וַיַּגֶּד ... הִגִּיד, ‘declared / explained,’ H5046) frame Niphal qatal נֶעְלַם (‘was concealed / hidden,’ עָלַם H5956; Swete’s Septuagint παρῆλθεν ‘passed by / escaped’). Parallel 1 Kgs 10:3 substitutes ‘from the king’ for the repeated proper name ‘from Solomon.’
 - *Septuagint (Swete LXX):* `καὶ ἀνήγγειλεν αὐτῇ Σαλωμὼν πάντας τοὺς λόγους αὐτῆς, καὶ οὐ παρῆλθεν λόγος ἀπὸ Σαλωμών, λόγος ὃν οὐκ ἀπήγγειλε αὐτῇ.`
 
@@ -1640,7 +1640,7 @@
 
 - **Analytical (OAV):** And [the] queen of Sheba saw [the] wisdom of Solomon, and the house which he had built,
 - **Literary (OLV):** When the queen of Sheba saw the wisdom of Solomon, the house that he had built,
-- **Dynamic (ODV):** When the queen of Sheba witnessed Solomon’s wisdom, the palace he had built,
+- **Dynamic (ODV):** When the queen of Sheba saw Solomon’s wisdom, the palace he had built,
 - *Exegetical Note:* Introduces the grand visual inventory spanning vv. 3–4 (parallel 1 Kgs 10:4–5). הַבַּיִת (בַּיִת H1004) refers primarily to Solomon’s magnificent royal palace complex (cf. 8:1), leading immediately into the banquet table and court attendants of v. 4.
 - *Septuagint (Swete LXX):* `καὶ εἶδεν βασίλισσα Σαβά τὴν σοφίαν Σαλωμὼν καὶ τὸν οἶκον ὃν οἰκοδόμησεν,`
 
@@ -1649,7 +1649,7 @@
 
 - **Analytical (OAV):** and [the] food of his table, and [the] seating of his servants, and [the] attendance of his ministers and their attire, and his cupbearers and their attire, and his ascent [upper-stairway] by which he went-up [to the] house of YHWH—and there was no more breath [spirit] in her.
 - **Literary (OLV):** the food of his table, the seating of his officials, the attendance of his servants and their attire, his cupbearers and their attire, and his ascent by which he went up to the house of Yahweh, no breath remained in her.
-- **Dynamic (ODV):** the fare served at his table, the seating of his officials, the poised service and livery of his attendants, his cupbearers and their garments, and the grand walkway by which he went up to the temple of Yahweh, she was left utterly breathless.
+- **Dynamic (ODV):** his table’s food, his officials’ seating, and the service and dress of his attendants, she marveled. Seeing his cupbearers, their attire, and his stairway up to Yahweh’s temple took her breath away.
 - *Exegetical Note:* Contains H3068 (#1 of 4 in ch. 9: בֵּית יְהוָה). Two distinctive textual features separate MT 2 Chr 9:4 from 1 Kgs 10:5: (1) Chronicles repeats וּמַלְבּוּשֵׁיהֶם (‘and their attire,’ H4403) a second time after ‘his cupbearers’ (מַשְׁקָיו, H4945; Swete’s Septuagint οἰνοχόων αὐτοῦ, καὶ στολισμὸν αὐτῶν); (2) FAMOUS LEXICAL CRUX: MT vocalizes וַעֲלִיָּתוֹ אֲשֶׁר יַעֲלֶה בֵּית יְהוָה — feminine noun עֲלִיָּה (H5944, ‘upper chamber / royal ascent / processional stairway’) with Qal yiqtol יַעֲלֶה (‘by which he went up’ to the temple), whereas 1 Kgs 10:5 vocalizes וְעֹלָתוֹ (‘his burnt offering’ + Hiphil ‘which he offered up’) and Swete’s Septuagint here likewise reads τὰ ὁλοκαυτώματα ἃ ἀνέφερεν (‘the burnt offerings which he offered’). This translation follows MT vocalization. Idiom וְלֹא־הָיָה עוֹד בָּהּ רוּחַ (‘and there was no more breath/spirit in her,’ H7307; Swete’s Septuagint ἐξ ἑαυτῆς ἐγένετο ‘she was beside herself’) vividly conveys stunned wonder.
 - *Septuagint (Swete LXX):* `καὶ τὰ βρώματα τῶν τραπεζῶν καὶ καθέδραν παίδων αὐτοῦ, καὶ στάσιν λειτουργῶν αὐτοῦ καὶ ἱματισμὸν αὐτῶν καὶ οἰνοχόων αὐτοῦ, καὶ στολισμὸν αὐτῶν, καὶ τὰ ὁλοκαυτώματα ἃ ἀνέφερεν ἐν οἴκῳ Κυρίου, καὶ ἐξ ἑαυτῆς ἐγένετο.`
 
@@ -1658,7 +1658,7 @@
 
 - **Analytical (OAV):** And she said to the king, “True [was] the report which I heard in my land concerning your matters and concerning your wisdom.
 - **Literary (OLV):** And she said to the king, “True was the report that I heard in my own land concerning your deeds and your wisdom,
-- **Dynamic (ODV):** She told the king, “The report I heard back in my own country about your achievements and your wisdom was true!
+- **Dynamic (ODV):** She told the king, “The report I heard in my own land about your words and wisdom was true!
 - *Exegetical Note:* Fronted predicate noun אֱמֶת (‘truth / true,’ H571) stresses astonishment. Plural דְּבָרֶיךָ (דָּבָר H1697, ‘your words / deeds / affairs’) pairs with חָכְמָתֶךָ (‘your wisdom,’ H2451). Matches 1 Kgs 10:6 almost verbatim.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν πρὸς τὸν βασιλέα Ἀληθινὸς ὁ λόγος ὃν ἤκουσα ἐν τῇ γῇ μου περὶ τῶν λόγων σου καὶ περὶ τῆς σοφίας σου.`
 
@@ -1667,7 +1667,7 @@
 
 - **Analytical (OAV):** Yet I did not believe their words until I came and my eyes saw; and behold, half [the] greatness of your wisdom was not told to me! You have added beyond the report which I heard.
 - **Literary (OLV):** yet I did not believe their reports until I came and my own eyes saw it. And indeed, not half the greatness of your wisdom was told to me; you have surpassed the report that I heard.
-- **Dynamic (ODV):** Yet I did not believe what they told me until I came and saw it with my own eyes. Indeed, not even half the extent of your wisdom was reported to me—you go far beyond anything I had heard!
+- **Dynamic (ODV):** I didn’t believe it until I came and saw with my own eyes. Not even half your wisdom was told to me! You surpass everything I heard.
 - *Exegetical Note:* Hiphil הֶאֱמַנְתִּי (‘I believed / trusted,’ אָמַן H539) governs plural לְדִבְרֵיהֶם (‘their words/reports,’ vs. 1 Kgs 10:7 ‘the reports’). Chronicles writes חֲצִי מַרְבִּית חָכְמָתֶךָ (‘half the greatness/abundance of your wisdom,’ H4768; Swete’s Septuagint ἥμισυ τοῦ πλήθους τῆς σοφίας σου) and Qal יָסַפְתָּ (‘you have added / surpassed,’ יָסַף H3254), focusing praise squarely on Solomon’s unmatched wisdom rather than pairing ‘wisdom and prosperity’ as in 1 Kgs 10:7.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐπίστευσα τοῖς λόγοις ἕως οὗ ἦλθον καὶ εἶδον οἱ ὀφθαλμοί μου, καὶ ἰδοὺ οὐκ ἀπηγγέλη μοι ἥμισυ τοῦ πλήθους τῆς σοφίας σου· προσέθηκας ἐπὶ τὴν ἀκοὴν ἣν ἤκουσα.`
 
@@ -1676,7 +1676,7 @@
 
 - **Analytical (OAV):** Blessed [are] your men, and blessed [are] these your servants who stand before you continually and hear your wisdom!
 - **Literary (OLV):** How fortunate are your men, and how fortunate are these servants of yours, who stand before you continually and listen to your wisdom!
-- **Dynamic (ODV):** How fortunate your men are! How blessed these officials of yours are who stand in your presence every day and listen to your wisdom!
+- **Dynamic (ODV):** How blessed your men are! How blessed these servants who stand before you daily and hear your wisdom!
 - *Exegetical Note:* Double wisdom beatitude אַשְׁרֵי (‘blessed / fortunate / happy,’ H835, cf. Ps 1:1; Prov 3:13). Both MT and Swete’s Septuagint (οἱ ἄνδρες) read אֲנָשֶׁיךָ (‘your men,’ in contrast to Swete 3 Kgs 10:8 αἱ γυναῖκές σου ‘your wives’). Noun תָּמִיד (H8548, ‘continually’) underscores ongoing access to Solomon’s royal court.
 - *Septuagint (Swete LXX):* `μακάριοι οἱ ἄνδρες, μακάριοι οἱ παῖδές σου οὗτοι οἱ παρεστηκότες σοι διὰ παντός, καὶ ἀκούουσιν σοφίαν σου.`
 
@@ -1685,7 +1685,7 @@
 
 - **Analytical (OAV):** May YHWH your God be blessed, who delighted in you to set you upon his throne as king for YHWH your God! Because of [the] love of your God for Israel, to establish them forever, he has set you over them as king to execute justice and righteousness.”
 - **Literary (OLV):** Blessed be Yahweh your God, who has delighted in you to set you upon his throne as king for Yahweh your God! Because your God loved Israel to establish them forever, he has made you king over them to execute justice and righteousness.”
-- **Dynamic (ODV):** May Yahweh your God be praised! He delighted in you and placed you on his own throne to reign as king for Yahweh your God. Because your God loves Israel and intends to sustain them forever, he has made you king over them to administer justice and righteousness.”
+- **Dynamic (ODV):** Blessed be Yahweh your God! He delighted in you and set you on his throne to rule for Yahweh your God. Because your God loves Israel and will sustain them forever, he made you king to uphold justice and righteousness.”
 - *Exegetical Note:* Preserves both occurrences of the Tetragrammaton (H3068, #2 and #3 of 4 in ch. 9) and all three occurrences of Elohim (H430: אֱלֹהֶיךָ three times). Crucial Chronicler royal theology: whereas 1 Kgs 10:9 reads ‘to set you on the throne of Israel,’ 2 Chr 9:8 declares that God set Solomon ‘upon HIS throne as king for Yahweh your God’ (עַל־כִּסְאוֹ לְמֶלֶךְ לַיהוָה אֱלֹהֶיךָ), portraying the Davidic monarch as earthly vice-regent on Yahweh’s own throne (cf. 1 Chr 28:5; 29:23). Chronicles also adds Hiphil infinitive לְהַעֲמִידוֹ לְעוֹלָם (‘to establish it/them forever,’ עָמַד H5975) to the ground of divine love (בְּאַהֲבַת אֱלֹהֶיךָ אֶת־יִשְׂרָאֵל; Swete’s Septuagint inserts Κύριον before τὸν θεόν σου). The royal mandate remains מִשְׁפָּט וּצְדָקָה (‘justice and righteousness,’ H4941 + H6666).
 - *Septuagint (Swete LXX):* `ἔστω Κύριος ὁ θεός σου ηὐλογημένος ὃς ἠθέλησέν σοι τοῦ δοῦναί σε ἐπὶ θρόνον αὐτοῦ εἰς βασιλέα τῷ κυρίῳ θεῷ σου· ἐν τῷ ἀγαπῆσαι Κύριον τὸν θεόν σου τὸν Ἰσραὴλ τοῦ στῆσαι αὐτὸν εἰς αἰῶνα, καὶ ἔδωκέν σε ἐπ᾽ αὐτοὺς εἰς βασιλέα τοῦ ποιῆσαι κρίμα καὶ δικαιοσύνην.`
 
@@ -1694,7 +1694,7 @@
 
 - **Analytical (OAV):** And she gave to the king a hundred and twenty talents of gold, and spices in very great abundance, and precious stone; and there was not [any] like that spice which [the] queen of Sheba gave to King Solomon.
 - **Literary (OLV):** Then she gave the king one hundred and twenty talents of gold, and a very great abundance of spices, and precious stones; there had never been such spices as those that the queen of Sheba gave to King Solomon.
-- **Dynamic (ODV):** Then she presented the king with one hundred twenty talents of gold, an immense quantity of rare spices, and precious stones. There had never been spices to compare with those the queen of Sheba gave to King Solomon.
+- **Dynamic (ODV):** She gave the king one hundred twenty talents of gold, a great store of spices, and precious stones. No spices ever matched those the queen of Sheba gave King Solomon.
 - *Exegetical Note:* 120 talents of gold (~4 metric tons) matches the monumental diplomatic gift scale of ancient Near Eastern sovereigns (cf. 1 Kgs 9:14; 10:10). Collective singular בֹּשֶׂם (H1314) emphasizes the unmatched quality as well as quantity of Sabaean aromatics (frankincense, myrrh, and balsam).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκεν τῷ βασιλεῖ ἑκατὸν εἴκοσι τάλαντα χρυσίου καὶ ἀρώματα εἰς πλῆθος πολὺ καὶ λίθον τίμιον· καὶ οὐκ ἦν κατὰ τὰ ἀρώματα ἐκεῖνα ἃ ἔδωκεν βασίλισσα Σαβὰ τῷ βασιλεῖ Σαλωμών.`
 
@@ -1704,7 +1704,7 @@
 - *Ketiv/Qere:* Ketiv `חירם` / Qere `חוּרָם`
 - **Analytical (OAV):** And also [the] servants of Huram and [the] servants of Solomon, who brought gold from Ophir, brought algum timbers and precious stone.
 - **Literary (OLV):** Moreover, the servants of Huram and the servants of Solomon, who brought gold from Ophir, also brought algum wood and precious stones.
-- **Dynamic (ODV):** In addition, the crews of Huram and Solomon who transported gold from Ophir also brought back algum wood and precious stones.
+- **Dynamic (ODV):** Huram’s servants and Solomon’s servants, who brought gold from Ophir, also brought algum wood and precious stones.
 - *Exegetical Note:* Masoretic Ketiv/Qere (#1 of 2 in ch. 9): Ketiv חירם (‘Hiram,’ H2438, matching 1 Kgs 10:11) vs. Qere חוּרָם (‘Huram,’ H2361, Chronicles’ standard form; Swete’s Septuagint Χειράμ); this translation follows Qere. Unlike 1 Kgs 10:11 (‘the fleet of Hiram’), Chronicles credits both Huram’s and Solomon’s servants jointly (Swete’s Septuagint reverses the order to Solomon’s servants first). עֲצֵי אַלְגּוּמִּים (‘algum wood/timbers,’ H418, spelled by metathesis vs. אַלְמֻגִּים ‘almug’ in 1 Kgs 10:11; cf. 2 Chr 2:7; Swete’s Septuagint renders ξύλα πεύκινα ‘pine wood’) denotes a prized, dense exotic hardwood (often linked with red sandalwood or juniper).
 - *Septuagint (Swete LXX):* `καὶ οἱ παῖδες Σαλωμὼν καὶ οἱ παῖδες Χειρὰμ ἔφερον χρυσίον τῷ Σαλωμὼν ἐκ Σουφεὶρ καὶ ξύλα πεύκινα καὶ λίθον τίμιον.`
 
@@ -1713,7 +1713,7 @@
 
 - **Analytical (OAV):** And the king made [of] the algum timbers stepped-walkways for [the] house of YHWH and for [the] house of the king, and lyres and harps for the singers; and [none] like them had been seen before in [the] land of Judah.
 - **Literary (OLV):** And from the algum wood the king made stepped walkways for the house of Yahweh and for the king’s house, and lyres and harps for the singers; nothing like them had ever been seen before in the land of Judah.
-- **Dynamic (ODV):** From the algum wood the king constructed terraced walkways for the temple of Yahweh and for the royal palace, as well as lyres and harps for the musicians. Nothing comparable had ever been seen in the land of Judah.
+- **Dynamic (ODV):** From the algum wood the king made steps for Yahweh’s temple and the royal palace, plus lyres and harps for singers. Nothing like them had ever been seen in Judah.
 - *Exegetical Note:* Contains H3068 (#4 of 4 in ch. 9: לְבֵית־יְהוָה). Noun מְסִלּוֹת (‘stepped walkways / terraces / raised paths,’ H4546; Swete’s Septuagint ἀναβάσεις ‘steps / ascents’) replaces the hapax מִסְעָד (‘supports / balustrades’) of 1 Kgs 10:12. Pairs the classic temple stringed instruments כִנֹּרוֹת (‘lyres,’ H3658) and נְבָלִים (‘harps / lutes,’ נֵבֶל II H5035, not homograph ‘skin-bottle/jar’). Notice the retrospective post-exilic/Judahite horizon in the closing clause: ‘in the land of Judah’ (בְּאֶרֶץ יְהוּדָה), replacing ‘until this day’ in 1 Kgs 10:12.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ὁ βασιλεὺς τὰ ξύλα τὰ πεύκινα ἀναβάσεις τῷ οἴκῳ Κυρίου καὶ τῷ οἴκῳ τοῦ βασιλέως, καὶ κιθάρας καὶ νάβλας τοῖς ᾠδοῖς, καὶ οὐκ ὤφθησαν τοιαῦτα ἔμπροσθεν ἐν γῇ Ἰούδα.`
 
@@ -1722,7 +1722,7 @@
 
 - **Analytical (OAV):** And King Solomon gave to [the] queen of Sheba all her desire which she asked, besides what she had brought to the king; and she turned and went to her land, she and her servants.
 - **Literary (OLV):** And King Solomon gave to the queen of Sheba all that she desired, whatever she asked—more than what she had brought to the king. Then she turned and went back to her own land, she and her servants.
-- **Dynamic (ODV):** King Solomon gave the queen of Sheba everything she desired and requested, far more than what she had brought to him. Then she and her retinue departed and returned to her own country.
+- **Dynamic (ODV):** King Solomon gave the queen of Sheba all she desired and asked, beyond what she brought him. Then she and her servants returned to her land.
 - *Exegetical Note:* Phrase מִלְּבַד אֲשֶׁר־הֵבִיאָה אֶל־הַמֶּלֶךְ (‘besides / over and above what she had brought to the king,’ Swete’s Septuagint ἐκτὸς πάντων ὧν ἤνεγκεν) shifts slightly from 1 Kgs 10:13 (‘besides what he gave her according to the hand of King Solomon’), emphasizing that Solomon not only matched her lavish diplomatic gifts in reciprocal exchange but granted every additional request as well. Verb וַתַּהֲפֹךְ (הָפַךְ H2015, ‘turned around’) parallels וַתֵּפֶן in 1 Kgs 10:13; Swete’s Septuagint omits ‘she and her servants.’
 - *Septuagint (Swete LXX):* `καὶ ὁ βασιλεὺς Σαλωμὼν ἔδωκεν τῇ βασιλίσσῃ Σαβὰ πάντα τὰ θελήματα αὐτῆς ἃ ᾔτησεν, ἐκτὸς πάντων ὧν ἤνεγκεν τῷ βασιλεῖ Σαλωμών· καὶ ἀπέστρεψεν εἰς τὴν γῆν αὐτῆς.`
 
@@ -1733,7 +1733,7 @@
 
 - **Analytical (OAV):** And [the] weight of the gold which came to Solomon in one year was six hundred and sixty and six talents of gold,
 - **Literary (OLV):** Now the weight of gold that came to Solomon in one year was six hundred and sixty-six talents of gold,
-- **Dynamic (ODV):** The weight of gold that Solomon received in a single year amounted to six hundred sixty-six talents,
+- **Dynamic (ODV):** The weight of gold that came to Solomon each year was six hundred sixty-six talents,
 - *Exegetical Note:* Masoretic paragraph start (2nd of 5 in ch. 9). Mirrors 1 Kgs 10:14 verbatim: 666 talents of gold (~22.6 metric tons annually; Swete’s Septuagint ἑξακόσια ἑξήκοντα ἓξ τάλαντα). Within Chronicles’ portrait of Solomon, this colossal annual income highlights divine blessing fulfilling God’s Gibeon promise (2 Chr 1:12).
 - *Septuagint (Swete LXX):* `Καὶ ἦν ὁ σταθμὸς τοῦ χρυσίου τοῦ ἐνεχθέντος τῷ Σαλωμὼν ἐν ἐνιαυτῷ ἑνὶ ἑξακόσια ἑξήκοντα ἓξ τάλαντα χρυσίου,`
 
@@ -1742,7 +1742,7 @@
 
 - **Analytical (OAV):** besides [what came] from [the] men of the traders and the merchants bringing [it]; and all [the] kings of Arabia and [the] governors of the land [were] bringing gold and silver to Solomon.
 - **Literary (OLV):** apart from what the traveling traders and the merchants brought; and all the kings of Arabia and the governors of the land also brought gold and silver to Solomon.
-- **Dynamic (ODV):** not counting what was brought in by traveling traders and merchants. In addition, all the kings of Arabia and the provincial governors of the land brought gold and silver to Solomon.
+- **Dynamic (ODV):** besides what traders and merchants brought. All Arabia’s kings and the land’s governors also brought gold and silver to Solomon.
 - *Exegetical Note:* Chronicles clarifies the compressed syntax of 1 Kgs 10:15 by inserting Hiphil participle מְבִיאִים (‘bringing,’ בּוֹא H935) twice. אַנְשֵׁי הַתָּרִים (‘traveling traders / commercial scouts,’ תּוּר H8446; Swete’s Septuagint τῶν ἀνδρῶν τῶν ὑποτεταγμένων ‘of the subject men’); מַלְכֵי עֲרַב (‘kings of Arabia,’ H6152; Swete’s Septuagint τῆς Ἀραβίας); פַחוֹת הָאָרֶץ (‘governors of the land,’ Akkadian loanword פֶּחָה H6346, rendered ‘governors’; Swete’s Septuagint σατραπῶν ‘satraps’).
 - *Septuagint (Swete LXX):* `πλὴν τῶν ἀνδρῶν τῶν ὑποτεταγμένων καὶ τῶν ἐμπορευομένων ἔφερον, καὶ πάντων τῶν βασιλέων τῆς Ἀραβίας καὶ σατραπῶν τῆς γῆς, ἔφερον χρυσίον καὶ ἀργύριον τῷ βασιλεῖ Σαλωμών.`
 
@@ -1751,7 +1751,7 @@
 
 - **Analytical (OAV):** And King Solomon made two hundred large-shields of beaten gold; six hundred [shekels] of beaten gold went upon the one large-shield;
 - **Literary (OLV):** King Solomon made two hundred large shields of hammered gold; six hundred shekels of hammered gold went upon each large shield.
-- **Dynamic (ODV):** King Solomon crafted two hundred full-length ceremonial shields of hammered gold, using six hundred shekels of hammered gold for each shield.
+- **Dynamic (ODV):** King Solomon made two hundred large shields of hammered gold, using six hundred shekels per shield.
 - *Exegetical Note:* צִנָּה (H6793, ‘large full-body shield,’ distinct from the smaller מָגֵן in v. 16; not homograph ‘coolness’). זָהָב שָׁחוּט (‘beaten / hammered / alloyed gold,’ H7820; Swete’s Septuagint χρυσοῦς ἐλατούς). The weight unit ‘shekels’ is elliptically understood (600 shekels ≈ 6.8 kg / 15 lbs per shield). Swete’s Septuagint contains a dittography repeating the 600-gold-piece clause twice.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ὁ βασιλεὺς Σαλωμὼν διακοσίους θυρεοὺς χρυσοῦς ἐλατούς, ἑξακόσιοι χρυσοῖ καθαροὶ τῷ ἑνὶ θυρεῷ, ἑξακόσιοι χρυσοῖ ἐπῆσαν ἐπὶ τὸν ἕνα θυρεόν·`
 
@@ -1760,7 +1760,7 @@
 
 - **Analytical (OAV):** and three hundred shields of beaten gold; three hundred [shekels] of gold went upon the one shield; and the king put them in [the] House of [the] Forest of the Lebanon.
 - **Literary (OLV):** And he made three hundred shields of hammered gold; three hundred shekels of gold went upon each shield. And the king placed them in the House of the Forest of Lebanon.
-- **Dynamic (ODV):** He also made three hundred smaller shields of hammered gold, with three hundred shekels of gold going into each shield, and the king stored them in the House of the Forest of Lebanon.
+- **Dynamic (ODV):** He also made three hundred smaller shields of hammered gold, three hundred shekels each. He put them in the House of the Forest of Lebanon.
 - *Exegetical Note:* מָגִנִּים (‘smaller buckler shields,’ H4043). Notably, Chronicles specifies 300 [shekels] of gold per shield where 1 Kgs 10:17 reads ‘three minas’ (שְׁלֹשֶׁת מָנִים), indicating either a 100-shekel royal mina or a smaller half-shekel weight unit (beka). Swete’s Septuagint omits the weight clause altogether in v. 16. The House of the Forest of Lebanon (בֵּית יַעַר הַלְּבָנוֹן, cf. 1 Kgs 7:2) served as the cedar-pillared royal armory later stripped by Pharaoh Shishak (2 Chr 12:9).
 - *Septuagint (Swete LXX):* `καὶ τριακοσίας ἀσπίδας ἐλατὰς χρυσᾶς, καὶ ἔδωκεν αὐτὰς ὁ βασιλεὺς ἐν οἴκῳ δρυμοῦ τοῦ Λιβάνου.`
 
@@ -1771,7 +1771,7 @@
 
 - **Analytical (OAV):** And the king made a great throne of ivory and overlaid it [with] pure gold.
 - **Literary (OLV):** The king also made a great throne of ivory and overlaid it with pure gold.
-- **Dynamic (ODV):** The king also built a grand throne of ivory and plated it with pure gold.
+- **Dynamic (ODV):** The king built a great ivory throne and overlaid it with pure gold.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 5 in ch. 9). שֵׁן (‘tooth / ivory,’ H8127; Swete’s Septuagint pleonastically ἐλεφάντινον ὀδόντων ‘ivory of tusks’). Chronicles renders זָהָב טָהוֹר (‘pure gold,’ H2889; Swete’s Septuagint χρυσίῳ δοκίμῳ ‘tested gold’) in place of the rarer זָהָב מוּפָז (‘refined gold’) in 1 Kgs 10:18.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ὁ βασιλεὺς θρόνον ἐλεφάντινον ὀδόντων μέγαν, καὶ κατεχρύσωσεν αὐτὸν χρυσίῳ δοκίμῳ.`
 
@@ -1780,7 +1780,7 @@
 
 - **Analytical (OAV):** And six steps [belonged] to the throne, and a footstool in gold fastened to the throne, and armrests on this [side] and on that [side] beside [the] place of the seat, and two lions standing beside the armrests,
 - **Literary (OLV):** The throne had six steps and a footstool of gold attached to the throne, and armrests on either side of the seat, with two lions standing beside the armrests;
-- **Dynamic (ODV):** Six steps led up to the throne, which had a golden footstool attached to it and armrests on both sides of the seat, with a sculpted lion standing beside each armrest.
+- **Dynamic (ODV):** Six steps led to the throne, with a golden footstool attached. Armrests flanked the seat, with a lion standing beside each one.
 - *Exegetical Note:* Unique architectural detail in Chronicles: hapax noun כֶּבֶשׁ (H3534, ‘footstool / dais ramp,’ here ‘a footstool in gold,’ בַּזָּהָב) with Hophal participle מָאֳחָזִים (‘fastened / attached,’ אָחַז H270) replaces ‘a rounded top behind it’ in 1 Kgs 10:19. Swete’s Septuagint omits the footstool and condenses to ἐνδεδεμένοι χρυσίῳ (‘bound with gold’). יָדוֹת (‘hands,’ i.e., armrests, H3027); flanking lions represent Judahite royal sovereignty (Gen 49:9).
 - *Septuagint (Swete LXX):* `καὶ ἓξ ἀναβαθμοὶ τῷ θρόνῳ ἐνδεδεμένοι χρυσίῳ, καὶ ἀγκῶνες ἔνθεν καὶ ἔνθεν ἐπὶ τοῦ θρόνου τῆς καθέδρας, καὶ δύο λέοντες ἑστηκότες παρὰ τοὺς ἀγκῶνας.`
 
@@ -1789,7 +1789,7 @@
 
 - **Analytical (OAV):** and twelve lions standing there upon the six steps, on this [side] and on that [side]; it had not been made thus for any kingdom.
 - **Literary (OLV):** and twelve lions stood there on the six steps, one on either side of each step. Nothing like it had ever been made for any kingdom.
-- **Dynamic (ODV):** Twelve more lions stood along the six steps, one at each end of every step. Nothing like it had ever been crafted for any other kingdom.
+- **Dynamic (ODV):** Twelve lions stood along the six steps, one at each end. Nothing like it was ever made in any kingdom.
 - *Exegetical Note:* Twelve lions—two flanking each of the six steps—evoked the twelve tribes of Israel upholding the Davidic throne. Singular לְכָל־מַמְלָכָה (‘for any kingdom,’ H4467) matches Swete’s Septuagint ἐν πάσῃ τῇ βασιλείᾳ (vs. plural מַמְלָכוֹת in 1 Kgs 10:20).
 - *Septuagint (Swete LXX):* `καὶ δώδεκα λέοντες ἑστηκότες ἐκεῖ ἐπὶ τῶν ἓξ ἀναβαθμῶν ἔνθεν καὶ ἔνθεν· οὐκ ἐγενήθη οὕτως ἐν πάσῃ τῇ βασιλείᾳ.`
 
@@ -1798,7 +1798,7 @@
 
 - **Analytical (OAV):** And all [the] drinking-vessels of King Solomon [were] gold, and all [the] vessels of [the] House of [the] Forest of the Lebanon [were] refined [pure] gold; silver was not reckoned in [the] days of Solomon as anything.
 - **Literary (OLV):** All King Solomon’s drinking vessels were of gold, and all the vessels of the House of the Forest of Lebanon were of pure gold; silver was counted as nothing in the days of Solomon.
-- **Dynamic (ODV):** All of King Solomon’s drinking goblets were made of gold, and all the tableware in the House of the Forest of Lebanon was pure gold. Silver was counted as nothing during Solomon’s reign.
+- **Dynamic (ODV):** All King Solomon’s drinking cups were gold. All vessels in the House of the Forest of Lebanon were pure gold. Silver counted for nothing in Solomon’s days.
 - *Exegetical Note:* זָהָב סָגוּר (‘pure / refined / choice gold,’ lit. ‘shut-up gold,’ H2091 + H5462; Swete’s Septuagint χρυσίῳ κατειλημμένα ‘covered with gold’). Niphal participle נֶחְשָׁב (חָשַׁב H2803, ‘reckoned / counted’) with לִמְאוּמָה (‘as anything,’ H3972) conveys hyperbolic abundance; Chronicles slightly condenses the double negation of 1 Kgs 10:21 (‘none was silver; it was not reckoned...’).
 - *Septuagint (Swete LXX):* `καὶ πάντα τὰ σκεύη τοῦ βασιλέως Σαλωμὼν χρυσίου, καὶ πάντα τὰ σκεύη οἴκου δρυμοῦ τοῦ Λιβάνου χρυσίῳ κατειλημμένα· οὐκ ἦν ἀργύριον λογιζόμενον ἐν ἡμέραις Σαλωμὼν εἰς οὐθέν.`
 
@@ -1807,7 +1807,7 @@
 
 - **Analytical (OAV):** For ships belonging-to-the-king [were] going [to] Tarshish with [the] servants of Huram; once in three years [the] ships of Tarshish would come, bearing gold and silver, ivory, and apes, and peacocks.
 - **Literary (OLV):** For the king’s ships went to Tarshish with the servants of Huram; once every three years the ships of Tarshish came bringing gold and silver, ivory, apes, and peacocks.
-- **Dynamic (ODV):** The king’s vessels sailed to Tarshish alongside Huram’s crews, and once every three years those Tarshish ships returned loaded with gold, silver, ivory, apes, and peacocks.
+- **Dynamic (ODV):** The king’s ships sailed to Tarshish with Huram’s servants. Every three years they returned with gold, silver, ivory, apes, and peacocks.
 - *Exegetical Note:* Whereas 1 Kgs 10:22 refers to a ‘fleet of Tarshish’ (a class of large ocean-going refinery/merchant ships), Chronicles explicitly interprets Tarshish as a geographic voyage destination (אֳנִיּוֹת לַמֶּלֶךְ הֹלְכוֹת תַּרְשִׁישׁ, ‘ships of the king going to Tarshish,’ H8659; Swete’s Septuagint εἰς Θαρσείς). Exotic loanwords for luxury cargo: שֶׁנְהַבִּים (‘ivory,’ H8143, lit. ‘elephant-tooth’; Swete’s Septuagint ὀδόντων ἐλεφαντίνων), קוֹפִים (‘apes / monkeys,’ H6971; Swete’s Septuagint πιθήκων), and תוּכִּיִּים (‘peacocks’ or ‘baboons / guinea fowl,’ H8500; omitted in Swete’s Septuagint).
 - *Septuagint (Swete LXX):* `ὅτι ναῦς τῷ βασιλεῖ ἐπορεύετο εἰς Θαρσεὶς μετὰ τῶν παίδων Χειράμ· ἅπαξ διὰ τριῶν ἐτῶν ἤρχετο πλοῖα ἐκ Θαρσεὶς τῷ βασιλεῖ γέμοντα χρυσίου καὶ ἀργυρίου καὶ ὀδόντων ἐλεφαντίνων καὶ πιθήκων.`
 
@@ -1818,7 +1818,7 @@
 
 - **Analytical (OAV):** And King Solomon became-greater than all [the] kings of the earth for riches and wisdom.
 - **Literary (OLV):** Thus King Solomon surpassed all the kings of the earth in riches and in wisdom.
-- **Dynamic (ODV):** So King Solomon surpassed every other king on earth in both wealth and wisdom.
+- **Dynamic (ODV):** So King Solomon surpassed all earth’s kings in wealth and wisdom.
 - *Exegetical Note:* Masoretic paragraph start (4th of 5 in ch. 9). Directly echoes Yahweh’s promise to Solomon at Gibeon (2 Chr 1:11–12; parallel 1 Kgs 10:23). Swete’s Septuagint omits ‘king’ before Solomon and ‘of the earth.’
 - *Septuagint (Swete LXX):* `καὶ ἐμεγαλύνθη Σαλωμὼν ὑπὲρ πάντας τοὺς βασιλεῖς καὶ πλούτῳ καὶ σοφίᾳ.`
 
@@ -1827,7 +1827,7 @@
 
 - **Analytical (OAV):** And all [the] kings of the earth [were] seeking [the] face of Solomon, to hear his wisdom which God had put in his heart.
 - **Literary (OLV):** And all the kings of the earth sought the presence of Solomon to hear his wisdom, which God had put into his heart.
-- **Dynamic (ODV):** All the kings of the earth sought an audience with Solomon to listen to the wisdom God had placed in his heart.
+- **Dynamic (ODV):** All kings of the earth sought Solomon’s presence to hear the wisdom God put in his heart.
 - *Exegetical Note:* Contains the 4th and final occurrence of Elohim (H430: הָאֱלֹהִים) in ch. 9. Chronicles specifies ‘all the kings of the earth’ (כֹל מַלְכֵי הָאָרֶץ, matching Swete’s Septuagint πάντες οἱ βασιλεῖς τῆς γῆς), clarifying ‘all the earth’ in 1 Kgs 10:24. Idiom מְבַקְשִׁים אֶת־פְּנֵי (‘seeking the face/presence of,’ Piel בָּקַשׁ H1245 + פָּנִים H6440) denotes petitioning for a formal royal audience.
 - *Septuagint (Swete LXX):* `καὶ πάντες οἱ βασιλεῖς τῆς γῆς ἐζήτουν τὸ πρόσωπον Σαλωμὼν ἀκοῦσαι τῆς σοφίας αὐτοῦ ἧς ἔδωκεν ὁ θεὸς ἐν καρδίᾳ αὐτοῦ.`
 
@@ -1836,7 +1836,7 @@
 
 - **Analytical (OAV):** And they [were] bringing each man his tribute: vessels of silver and vessels of gold, and garments, weapons, and spices, horses and mules, [the] quota of a year in a year.
 - **Literary (OLV):** Each of them brought his tribute—vessels of silver and vessels of gold, garments, weapons, spices, horses, and mules—at a fixed measure year after year.
-- **Dynamic (ODV):** Year after year, each of them brought royal tribute: articles of silver and gold, fine garments, weapons, fragrant spices, horses, and mules.
+- **Dynamic (ODV):** Year after year each brought tribute: silver and gold articles, garments, weapons, spices, horses, and mules.
 - *Exegetical Note:* מִנְחָתוֹ (‘his tribute / diplomatic gift,’ H4503; Swete’s Septuagint τὰ δῶρα αὐτοῦ). Noun נֵשֶׁק (‘weapons / armor,’ H5402) stands asyndetically after שְׂלָמוֹת (‘garments,’ H8008); Swete’s Septuagint renders נֵשֶׁק as στακτήν (‘myrrh-oil / stacte’). Distributive idiom דְּבַר־שָׁנָה בְּשָׁנָה (‘the fixed quota of a year in a year’) indicates recurring annual tribute.
 - *Septuagint (Swete LXX):* `καὶ αὐτοὶ ἔφερον ἕκαστος τὰ δῶρα αὐτοῦ, σκεύη ἀργυρᾶ καὶ σκεύη χρυσᾶ καὶ ἱματισμόν, στακτὴν καὶ ἡδύσματα, ἵππους καὶ ἡμιόνους, τὸ κατ᾽ ἐνιαυτὸν ἐνιαυτόν.`
 
@@ -1845,7 +1845,7 @@
 
 - **Analytical (OAV):** And Solomon had four thousand stalls for horses and chariots, and twelve thousand horsemen; and he stationed them in the chariot cities and with the king in Jerusalem.
 - **Literary (OLV):** Solomon had four thousand stalls for horses and chariots, and twelve thousand horsemen, whom he stationed in the chariot cities and with the king in Jerusalem.
-- **Dynamic (ODV):** Solomon maintained four thousand stalls for his horses and chariots, along with twelve thousand horsemen, stationing them in the chariot cities and with him in Jerusalem.
+- **Dynamic (ODV):** Solomon had four thousand stalls for horses and chariots, and twelve thousand horsemen. He stationed them in the chariot cities and with him in Jerusalem.
 - *Exegetical Note:* Masoretic paragraph start (5th of 5 in ch. 9). FAMOUS NUMERAL CRUX: MT 2 Chr 9:25 records 4,000 stalls (אַרְבַּעַת אֲלָפִים אֻרְיוֹת, H723) for horses and chariots alongside 12,000 horsemen—a figure that accords naturally with the 1,400 chariots reported in 2 Chr 1:14 and 1 Kgs 10:26 (roughly 2–3 horses per chariot) and agrees numerically with Swete’s Septuagint here and at 3 Kgs 10:29 (τέσσαρες χιλιάδες θήλειαι ἵπποι εἰς ἅρματα, ‘four thousand mares for chariots’). By contrast, MT 1 Kgs 5:6 [EV 4:26] reads 40,000 stalls (אַרְבָּעִים אֶלֶף), widely recognized as a tenfold scribal inflation between ‘four’ (אַרְבַּעַת) and ‘forty’ (אַרְבָּעִים). Hiphil וַיַּנִּיחֵם (נוּחַ H3240, ‘stationed / settled them’).
 - *Septuagint (Swete LXX):* `καὶ ἦσαν τῷ Σαλωμὼν τέσσαρες χιλιάδες θήλειαι ἵπποι εἰς ἅρματα καὶ δώδεκα χιλιάδες ἱππέων, καὶ ἔθετο αὐτοὺς ἐν πόλεσιν τῶν ἁρμάτων καὶ μετὰ τοῦ βασιλέως ἐν Ἰερουσαλήμ.`
 
@@ -1854,7 +1854,7 @@
 
 - **Analytical (OAV):** And he was ruling over all the kings from the River and unto [the] land of [the] Philistines and unto [the] border of Egypt.
 - **Literary (OLV):** And he ruled over all the kings from the Euphrates River to the land of the Philistines and as far as the border of Egypt.
-- **Dynamic (ODV):** He ruled over all the kings from the Euphrates River to the land of the Philistines and all the way to the border of Egypt.
+- **Dynamic (ODV):** He ruled over all kings from the Euphrates to Philistia, down to Egypt’s border.
 - *Exegetical Note:* Parallels 1 Kgs 5:1 [EV 4:21], strategically relocated here to form the geopolitical apex of Solomon’s reign (fulfilling the Abrahamic territorial pledge of Gen 15:18). הַנָּהָר (‘the River,’ H5104; Swete’s Septuagint τοῦ ποταμοῦ) is the standard biblical designation for the Euphrates. Qal participle מוֹשֵׁל (מָשַׁל H4910, ‘ruling’) with וַיְהִי expresses continuous imperial sovereignty.
 - *Septuagint (Swete LXX):* `καὶ ἦν ἡγούμενος πάντων τῶν βασιλέων ἀπὸ τοῦ ποταμοῦ καὶ ἕως γῆς ἀλλοφύλων καὶ ἕως ὁρίων Αἰγύπτου.`
 
@@ -1863,7 +1863,7 @@
 
 - **Analytical (OAV):** And the king made the silver in Jerusalem like the stones, and the cedars he made like the sycamore-figs which [are] in the Shephelah for abundance.
 - **Literary (OLV):** The king made silver as common in Jerusalem as stones, and cedar as plentiful as the sycamore-figs of the Shephelah.
-- **Dynamic (ODV):** The king made silver as common as stones in Jerusalem, and cedar wood as plentiful as the sycamore-fig trees in the western foothills.
+- **Dynamic (ODV):** The king made silver as common as stones in Jerusalem, and cedar as plentiful as sycamore-fig trees in the foothills.
 - *Exegetical Note:* Repeats the proverbial wealth summary of 2 Chr 1:15 (parallel 1 Kgs 10:27). Swete’s Septuagint adds τὸ χρυσίον καί (‘gold and’ silver), assimilating to 2 Chr 1:15. שִׁקְמִים (‘sycamore-fig trees,’ Ficus sycomorus, H8256) flourished abundantly across הַשְּׁפֵלָה (‘the Shephelah,’ H8219; Swete’s Septuagint τῇ πεδινῇ ‘the lowland’), the rolling western foothills between the Judean hill country and the Philistine coastal plain.
 - *Septuagint (Swete LXX):* `καὶ ἔδωκεν ὁ βασιλεὺς τὸ χρυσίον καὶ τὸ ἀργύριον ἐν Ἰερουσαλὴμ ὡς λίθους, καὶ τὰς κέδρους ὡς συκαμίνους τὰς ἐν τῇ πεδινῇ εἰς πλῆθος.`
 
@@ -1872,7 +1872,7 @@
 
 - **Analytical (OAV):** And [they were] bringing-out horses from Egypt for Solomon and from all the lands.
 - **Literary (OLV):** And horses were imported for Solomon from Egypt and from all the lands.
-- **Dynamic (ODV):** Horses were imported for Solomon from Egypt and from all the surrounding nations.
+- **Dynamic (ODV):** Horses were imported for Solomon from Egypt and every land.
 - *Exegetical Note:* Impersonal masculine plural Hiphil participle וּמוֹצִיאִים (יָצָא H3318, ‘and [they were] bringing out / exporting’; Swete’s Septuagint renders abstractly ἡ ἔξοδος ‘the export/import’) briefly summarizes the fuller horse-trading notice already given in 2 Chr 1:16–17 (parallel 1 Kgs 10:28–29). Chronicles deliberately avoids the Deuteronomic critique of horse accumulation implied in 1 Kgs 10–11.
 - *Septuagint (Swete LXX):* `καὶ ἡ ἔξοδος τῶν ἵππων ἐξ Αἰγύπτου τῶν Σαλωμὼν καὶ ἐκ πάσης τῆς γῆς.`
 
@@ -1884,7 +1884,7 @@
 - *Ketiv/Qere:* Ketiv `יעדי` / Qere `יֶעְדּוֹ`
 - **Analytical (OAV):** Now [the] rest of [the] acts of Solomon, the first and the last, [are] they not written upon [the] records of Nathan the prophet, and upon [the] prophecy of Ahijah the Shilonite, and in [the] visions of Iddo the seer concerning Jeroboam son of Nebat?
 - **Literary (OLV):** Now the rest of the acts of Solomon, from first to last, are they not written in the records of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer concerning Jeroboam son of Nebat?
-- **Dynamic (ODV):** As for the rest of Solomon’s acts, from beginning to end, they are written in the records of Nathan the prophet, in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer concerning Jeroboam son of Nebat.
+- **Dynamic (ODV):** The rest of Solomon’s acts, first to last, are written in the records of Nathan the prophet and Ahijah the Shilonite’s prophecy. They also appear in the visions of Iddo the seer concerning Jeroboam son of Nebat.
 - *Exegetical Note:* Masoretic Ketiv/Qere (#2 of 2 in ch. 9): Ketiv יעדי (‘Yedi’) vs. Qere יֶעְדּוֹ (‘Iddo,’ H3260; Swete’s Septuagint reads Ἰωήλ ‘Joel’); this translation follows Qere. Structurally pivotal omission: Chronicles bypasses the entire apostasy narrative of 1 Kgs 11 (Solomon’s foreign wives, high places, and adversaries) to maintain its idealized temple-builder portrait, yet subtly alludes to Jeroboam’s rise via the three prophetic sources cited in place of ‘the Book of the Acts of Solomon’ (1 Kgs 11:41)—Nathan the prophet (נָבִיא H5030), Ahijah the Shilonite (נְבוּאַת H5016, ‘prophecy’; Swete’s Septuagint λόγων), and Iddo the seer (חֹזֶה H2374 + חֲזוֹת H2378, ‘visions,’ cf. 12:15; 13:22). Rhetorical interrogative הֲלֹא־הֵם כְּתוּבִים (‘are they not written?’) is the Chronicler’s standard source citation formula.
 - *Septuagint (Swete LXX):* `Καὶ οἱ κατάλοιποι λόγοι Σαλωμὼν οἱ πρῶτοι καὶ οἱ ἔσχατοι, ἰδοὺ γεγραμμένοι ἐπὶ τῶν λόγων Ναθὰν τοῦ προφήτου καὶ ἐπὶ τῶν λόγων Ἀχειὰ τοῦ Σηλωνείτου καὶ ἐν ταῖς ὁράσεσιν Ἰωὴλ τοῦ ὁρῶντος περὶ Ἰεροβοὰμ υἱοῦ Ναβάτ.`
 
@@ -1893,7 +1893,7 @@
 
 - **Analytical (OAV):** And Solomon reigned in Jerusalem over all Israel forty years.
 - **Literary (OLV):** Solomon reigned in Jerusalem over all Israel forty years.
-- **Dynamic (ODV):** Solomon reigned in Jerusalem over all Israel for forty years.
+- **Dynamic (ODV):** Solomon reigned in Jerusalem over all Israel forty years.
 - *Exegetical Note:* Mirrors 1 Kgs 11:42 (matching David’s forty-year reign, 1 Chr 29:27). Swete’s Septuagint omits ‘in Jerusalem’ and adds ὁ βασιλεύς (‘the king’) after Solomon. Preserves מָלַךְ (H4427, ‘reign’).
 - *Septuagint (Swete LXX):* `καὶ ἐβασίλευσεν Σαλωμὼν ὁ βασιλεὺς ἐπὶ πάντα Ἰσραὴλ τεσσεράκοντα ἔτη.`
 
@@ -1902,7 +1902,7 @@
 
 - **Analytical (OAV):** And Solomon lay-down with his fathers, and they buried him in [the] City of David his father; and Rehoboam his son reigned in his place.
 - **Literary (OLV):** Then Solomon slept with his fathers and was buried in the City of David his father; and Rehoboam his son reigned in his place.
-- **Dynamic (ODV):** Then Solomon rested with his ancestors and was buried in the City of David his father, and his son Rehoboam succeeded him as king.
+- **Dynamic (ODV):** Solomon rested with his fathers and was buried in the City of David his father. His son Rehoboam succeeded him.
 - *Exegetical Note:* Traditional royal death formula וַיִּשְׁכַּב ... עִם־אֲבֹתָיו (‘lay down / slept with his fathers,’ שָׁכַב H7901; Swete’s Septuagint omits ‘with his fathers’). Chronicles uses active indefinite plural וַיִּקְבְּרֻהוּ (‘and they buried him,’ קָבַר H6912) where 1 Kgs 11:43 has Niphal passive וַיִּקָּבֵר (‘and he was buried’). Rehoboam (רְחַבְעָם, H7346) inherits the united monarchy, setting the stage for the schism at Shechem in ch. 10.
 - *Septuagint (Swete LXX):* `καὶ ἐκοιμήθη Σαλωμών, καὶ ἔθαψαν αὐτὸν ἐν πόλει Δαυεὶδ τοῦ πατρὸς αὐτοῦ· καὶ ἐβασίλευσεν Ῥοβοὰμ υἱὸς αὐτοῦ ἀντ᾽ αὐτοῦ.`
 
@@ -1915,7 +1915,7 @@
 
 - **Analytical (OAV):** And Rehoboam went to Shechem, for [to] Shechem all Israel had come to make him king.
 - **Literary (OLV):** Rehoboam went to Shechem, for all Israel had come to Shechem to make him king.
-- **Dynamic (ODV):** Rehoboam traveled to Shechem, where all Israel had gathered to crown him king.
+- **Dynamic (ODV):** Rehoboam went to Shechem, where all Israel had gathered to make him king.
 - *Exegetical Note:* Masoretic paragraph start (1st of 5 in ch. 10: vv. 1, 6, 12, 17, 19). Chapter 10 overview: 19 verses (18 prose + 1 poetic verse at v. 16; 311 Hebrew words), 1 occurrence of the Tetragrammaton (H3068: v. 15), 1 occurrence of Elohim (H430: v. 15), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 19/19 coverage in Swete’s Septuagint. Shechem (שְׁכֶמָה, H7927 with directional he; Swete’s Septuagint εἰς Συχέμ) in the hill country of Ephraim was the ancient northern covenant assembly center (Josh 24:1; Judg 9:1–6). Going north to Shechem rather than receiving homage in Jerusalem signaled that the northern tribes demanded renewed royal terms before ratifying Rehoboam’s succession (Hiphil infinitive לְהַמְלִיךְ, מָלַךְ H4427).
 - *Septuagint (Swete LXX):* `Καὶ ἦλθεν Ῥοβοὰμ εἰς Συχέμ, ὅτι εἰς Συχὲμ ἤρχετο πᾶς Ἰσραὴλ βασιλεῦσαι αὐτόν.`
 
@@ -1924,7 +1924,7 @@
 
 - **Analytical (OAV):** And it came-to-pass when Jeroboam son of Nebat heard [of it]—and he [was] in Egypt, where he had fled from [the] presence of King Solomon—that Jeroboam returned from Egypt.
 - **Literary (OLV):** When Jeroboam son of Nebat heard of it—for he was in Egypt, where he had fled from King Solomon—Jeroboam returned from Egypt.
-- **Dynamic (ODV):** When Jeroboam son of Nebat heard about this—for he was still in Egypt, where he had fled to escape King Solomon—he returned from Egypt.
+- **Dynamic (ODV):** Jeroboam son of Nebat heard this while still in Egypt, where he had fled from King Solomon. So he returned from Egypt.
 - *Exegetical Note:* Crucial textual contrast with MT 1 Kgs 12:2: whereas MT 1 Kgs 12:2 reads וַיֵּשֶׁב יָרָבְעָם בְּמִצְרָיִם (‘and Jeroboam remained/dwelt in Egypt,’ יָשַׁב), MT 2 Chr 10:2 reads וַיָּשָׁב יָרָבְעָם מִמִּצְרָיִם (‘and Jeroboam returned from Egypt,’ שׁוּב H7725). Swete’s Septuagint conflates both readings side by side (καὶ κατῴκησεν Ἰεροβοὰμ ἐν Αἰγύπτῳ, καὶ ἀπέστρεψεν Ἰεροβοὰμ ἐξ Αἰγύπτου, ‘and Jeroboam dwelt in Egypt, and Jeroboam returned from Egypt’). Chronicles presupposes the reader’s familiarity with Jeroboam’s earlier flight from Solomon (1 Kgs 11:26–40), already hinted at in 2 Chr 9:29.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς ἤκουσεν Ἰεροβοὰμ υἱὸς Ναβάτ, καὶ αὐτὸς ἐν Αἰγύπτῳ, ὡς ἔφυγεν ἀπὸ προσώπου Σαλωμὼν τοῦ βασιλέως καὶ κατῴκησεν Ἰεροβοὰμ ἐν Αἰγύπτῳ, καὶ ἀπέστρεψεν Ἰεροβοὰμ ἐξ Αἰγύπτου.`
 
@@ -1933,7 +1933,7 @@
 
 - **Analytical (OAV):** And they sent and called for him; and Jeroboam and all Israel came and spoke to Rehoboam, saying,
 - **Literary (OLV):** They sent and summoned him, and Jeroboam and all Israel came and spoke to Rehoboam, saying,
-- **Dynamic (ODV):** The people sent for him, and Jeroboam came together with all Israel and spoke to Rehoboam:
+- **Dynamic (ODV):** They sent for him, and Jeroboam came with all Israel to speak with Rehoboam:
 - *Exegetical Note:* Chronicles writes ‘Jeroboam and all Israel’ (יָרָבְעָם וְכָל־יִשְׂרָאֵל) where 1 Kgs 12:3 has ‘Jeroboam and all the assembly of Israel’ (Swete’s Septuagint here reflects the Kings wording, reading πᾶσα ἡ ἐκκλησία ‘all the assembly’ and singular verbs ἀπέστειλεν καὶ ἐκάλεσεν). Singular wayyiqtol וַיָּבֹא precedes the compound subject, agreeing with the first-named leader Jeroboam.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν καὶ ἐκάλεσεν αὐτόν· καὶ ἦλθεν Ἰεροβοὰμ καὶ πᾶσα ἡ ἐκκλησία ἦλθον πρὸς Ῥοβοὰμ λέγοντες`
 
@@ -1942,7 +1942,7 @@
 
 - **Analytical (OAV):** “Your father made our yoke harsh; and now lighten [something] from [the] harsh service of your father and from his heavy yoke which he laid upon us, and we will serve you.”
 - **Literary (OLV):** “Your father made our yoke harsh. So now lighten the harsh labor of your father and the heavy yoke he laid upon us, and we will serve you.”
-- **Dynamic (ODV):** “Your father put a harsh yoke on us. Now lighten the heavy labor and the burdensome yoke your father laid on us, and we will serve you.”
+- **Dynamic (ODV):** “Your father put a harsh yoke on us. Lighten the heavy labor and yoke he laid on us, and we’ll serve you.”
 - *Exegetical Note:* Wordplay linking the root קָשָׁה (‘be harsh/severe,’ Hiphil הִקְשָׁה H7185 and adjective הַקָּשָׁה H7186) with the antithesis Hiphil imperative הָקֵל (קָלַל H7043, ‘lighten / make light’) against adjective הַכָּבֵד (כָּבֵד H3515, ‘heavy’). Note also the shift in עֲבֹדָה (‘harsh labor / forced service,’ H5656) to voluntary covenantal allegiance וְנַעַבְדֶךָּ (‘and we will serve you,’ עָבַד H5647). Parallels 1 Kgs 12:4 verbatim.
 - *Septuagint (Swete LXX):* `Ὁ πατήρ σου ἐσκλήρυνεν τὸν ζυγὸν ἡμῶν, καὶ νῦν ἄφες ἀπὸ τῆς δουλείας τοῦ πατρός σου τῆς σκληρᾶς καὶ ἀπὸ τοῦ ζυγοῦ αὐτοῦ τοῦ βαρέος οὗ ἔδωκεν ἐφ᾽ ἡμᾶς, καὶ δουλεύσομέν σοι.`
 
@@ -1951,7 +1951,7 @@
 
 - **Analytical (OAV):** And he said to them, “[Wait] yet three days and return to me.” So the people went.
 - **Literary (OLV):** He said to them, “Wait three more days, and come back to me.” So the people departed.
-- **Dynamic (ODV):** He replied, “Wait three more days and then come back to me.” So the people left.
+- **Dynamic (ODV):** He replied, “Come back to me in three days.” So the people left.
 - *Exegetical Note:* Concise idiom עוֹד שְׁלֹשֶׁת יָמִים וְשׁוּבוּ אֵלָי (‘yet three days and return to me,’ omitting the opening imperative לְכוּ ‘go’ found in 1 Kgs 12:5; Swete’s Septuagint harmonizes by supplying Πορεύεσθε ‘Go’). הָעָם (H5971) denotes ‘the people.’
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς Πορεύεσθε ἕως τριῶν ἡμερῶν, καὶ ἔρχεσθε πρὸς μέ. καὶ ἀπῆλθεν ὁ λαός.`
 
@@ -1962,7 +1962,7 @@
 
 - **Analytical (OAV):** And King Rehoboam took-counsel with the elders who had been standing before Solomon his father while he was alive, saying, “How [are] you advising to return a word to this people?”
 - **Literary (OLV):** Then King Rehoboam took counsel with the elders who had stood before his father Solomon while he was alive, saying, “How do you advise me to answer this people?”
-- **Dynamic (ODV):** King Rehoboam consulted the elders who had served his father Solomon during his lifetime and asked, “How do you advise me to answer these people?”
+- **Dynamic (ODV):** King Rehoboam consulted the elders who had served his father Solomon. He asked, “How do you advise me to answer these people?”
 - *Exegetical Note:* Masoretic paragraph start (2nd of 5 in ch. 10). Niphal וַיִּוָּעַץ and participle נוֹעָצִים (יָעַץ H3289) denote deliberative royal consultation. Adjective חַי (H2416) means ‘alive / living’ (not ‘kinsfolk’). Idiom הָשִׁיב ... דָּבָר (‘return a word / give an answer,’ Hiphil שׁוּב H7725 + דָּבָר H1697) is standard diplomatic parlance. Swete’s Septuagint renders וַיִּוָּעַץ as συνήγαγεν (‘he gathered together’).
 - *Septuagint (Swete LXX):* `καὶ συνήγαγεν ὁ βασιλεὺς Ῥοβοὰμ τοὺς πρεσβυτέρους τοὺς ἑστηκότας ἐναντίον Σαλωμὼν τοῦ πατρὸς αὐτοῦ ἐν τῷ ζῇν αὐτὸν λέγων, Πῶς ὑμεῖς βούλεσθε τοῦ ἀποκριθῆναι τῷ λαῷ τούτῳ λόγον;`
 
@@ -1971,7 +1971,7 @@
 
 - **Analytical (OAV):** And they spoke to him, saying, “If you will be for good to this people and please [show-favor-to] them, and speak good words to them, then they will be servants to you all the days.”
 - **Literary (OLV):** And they spoke to him, saying, “If you will be kind to this people and please them, and speak good words to them, then they will be your servants forever.”
-- **Dynamic (ODV):** They answered him, “If you are kind to these people, treat them with favor, and speak gracious words to them, they will serve you loyally forever.”
+- **Dynamic (ODV):** They answered, “If you’re kind to them, please them, and speak good words, they’ll serve you forever.”
 - *Exegetical Note:* Distinctive Chronicler wording compared with 1 Kgs 12:7: whereas Kings has the elders boldly counsel Rehoboam to ‘be a servant to this people today and serve them,’ Chronicles recasts the advice in gentler royal diction—אִם־תִּהְיֶה לְטוֹב לְהָעָם הַזֶּה וּרְצִיתָם (‘if you will be for good/kind to this people and please/show favor to them,’ טוֹב H2896 + Qal weqatal רָצָה H7521; Swete’s Septuagint adds ἐν τῇ σήμερον ‘today’ from Kings). Notice uncontracted preposition-plus-article לְהָעָם, a hallmark of Late Biblical Hebrew orthography.
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησαν αὐτῷ λέγοντες Ἐὰν ἐν τῇ σήμερον γένῃ εἰς ἀγαθὸν τῷ λαῷ τούτῳ, καὶ εὐδοκήσῃς καὶ λαλήσῃς αὐτοῖς λόγους ἀγαθούς, καὶ ἔσονταί σοι παῖδες πάσας τὰς ἡμέρας.`
 
@@ -1980,7 +1980,7 @@
 
 - **Analytical (OAV):** But he forsook [the] counsel of the elders which they had counseled him, and took-counsel with the young-men [boys] who had grown-up with him, who stood before him.
 - **Literary (OLV):** But he forsook the counsel that the elders had given him, and took counsel with the young men who had grown up with him and stood in his service.
-- **Dynamic (ODV):** Rehoboam, however, rejected the advice the elders gave him and consulted the young men who had grown up with him and now attended him.
+- **Dynamic (ODV):** Yet Rehoboam rejected the elders’ counsel. He consulted the young men who grew up with him and served him.
 - *Exegetical Note:* Verb וַיַּעֲזֹב derives from עָזַב I (H5800, ‘forsook / abandoned,’ not homograph עָזַב II ‘restore / repair’). Noun הַיְלָדִים (יֶלֶד H3206, literally ‘boys / youths’; Swete’s Septuagint τῶν παιδαρίων) is pointedly ironic: though Rehoboam was forty-one at accession (2 Chr 12:13), his peer counselors behave with reckless, adolescent arrogance compared with Solomon’s seasoned elders (הַזְּקֵנִים).
 - *Septuagint (Swete LXX):* `καὶ κατέλιπεν τὴν βουλὴν τῶν πρεσβυτέρων οἳ συνεβουλεύσαντο αὐτῷ, καὶ συνεβουλεύσατο μετὰ τῶν παιδαρίων τῶν συνεκτραφέντων μετ᾽ αὐτοῦ τῶν ἑστηκότων ἐναντίον αὐτοῦ.`
 
@@ -1989,7 +1989,7 @@
 
 - **Analytical (OAV):** And he said to them, “What [are] you advising that we may return a word to this people who spoke to me, saying, ‘Lighten [something] from the yoke which your father laid upon us’?”
 - **Literary (OLV):** And he said to them, “What do you advise that we answer this people who have spoken to me, saying, ‘Lighten the yoke that your father laid upon us’?”
-- **Dynamic (ODV):** He asked them, “What answer do you advise us to give these people who said to me, ‘Lighten the yoke your father put on us’?”
+- **Dynamic (ODV):** He asked, “What answer do you advise for these people who say, ‘Lighten the yoke your father put on us’?”
 - *Exegetical Note:* Subtle psychological shift from v. 6: to the elders Rehoboam asked ‘How?’ (אֵיךְ) with an impersonal infinitive, whereas to his court peers he asks ‘What?’ (מָה) with inclusive first-person plural וְנָשִׁיב (‘that we may return a word’; Swete’s Septuagint reverts to singular ἀποκριθήσομαι). Notice the double-accusative syntax marking הָעָם (‘the people’) with אֶת after הֵשִׁיב דָּבָר, and Rehoboam’s omission of the people’s adjectives ‘harsh’ and ‘heavy’ from v. 4.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτοῖς Τί ὑμεῖς βούλεσθε καὶ ἀποκριθήσομαι λόγον τῷ λαῷ τούτῳ, οἳ ἐλάλησαν πρὸς μὲ λέγοντες Ἄνες ἀπὸ τοῦ ζυγοῦ οὗ ἔδωκεν ὁ πατήρ σου ἐφ᾽ ἡμᾶς;`
 
@@ -1998,7 +1998,7 @@
 
 - **Analytical (OAV):** And the young-men [boys] who had grown-up with him spoke with him, saying, “Thus you shall say to the people who spoke to you, saying, ‘Your father made our yoke heavy, but you, lighten [it] from upon us’—thus you shall say to them: ‘My little-[finger] is thicker than [the] loins of my father.
 - **Literary (OLV):** And the young men who had grown up with him spoke to him, saying, “Thus you will say to the people who spoke to you, saying, ‘Your father made our yoke heavy, but as for you, lighten it for us’—thus you will say to them: ‘My little finger is thicker than my father’s loins.
-- **Dynamic (ODV):** The young men who had grown up with him replied, “This is what you must tell these people who said to you, ‘Your father made our yoke heavy, so make it lighter for us.’ Tell them this: ‘My little finger is thicker than my father’s waist!
+- **Dynamic (ODV):** The young men who grew up with him replied, “This is what to tell the people asking you to lighten your father’s yoke. Tell them, ‘My little finger is thicker than my father’s waist!
 - *Exegetical Note:* Famous idiomatic and anatomical crux: קָטָנִּי עָבָה מִמָּתְנֵי אָבִי pairs the rare noun קֹטֶן (H6995, literally ‘my little thing,’ explicitly rendered ‘my little finger’ in Swete’s Septuagint Ὁ μικρὸς δάκτυλός μου) with Qal stative עָבָה (H5666, ‘is thick’) and dual מָתְנַיִם (H4975, ‘loins / waist,’ Swete ὀσφύος). Alongside the conventional ‘little finger’ proverb, many Hebraists recognize a crude anatomical double entendre contrasting Rehoboam’s ‘little member’ with his father’s loins—spotlighting the juvenile bravado of his peer advisors. The nested direct quotation continues unbroken into v. 11.
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησαν αὐτῷ τὰ παιδάρια τὰ ἐκτραφέντα μετ᾽ αὐτοῦ Οὕτως λαλήσεις τῷ λαῷ τῷ λαλήσαντι πρὸς σὲ λέγων Ὁ πατήρ σου ἐβάρυνεν τὸν ζυγὸν ἡμῶν καὶ σὺ ἄφες ἀφ᾽ ἡμῶν, οὕτως ἐρεῖς Ὁ μικρὸς δάκτυλός μου παχύτερος τῆς ὀσφύος τοῦ πατρός μου.`
 
@@ -2007,7 +2007,7 @@
 
 - **Analytical (OAV):** And now, my father loaded upon you a heavy yoke, and I will add upon your yoke; my father disciplined you with whips, and I [will discipline you] with scorpions!’”
 - **Literary (OLV):** And now, whereas my father laid a heavy yoke upon you, I will add to your yoke; my father lashed you with whips, but I will lash you with scorpions!’”
-- **Dynamic (ODV):** My father loaded you down with a heavy yoke, and I will make your yoke even heavier. My father beat you with whips, and I will flog you with scorpions!’”
+- **Dynamic (ODV):** My father laid a heavy yoke on you, and I’ll make it heavier. My father beat you with whips, and I’ll whip you with scorpions!’”
 - *Exegetical Note:* Closes the nested quotation begun in v. 10. Antithetical pronouns אָבִי (‘my father’) vs. וַאֲנִי (‘and I’) escalate both burden (Hiphil הֶעְמִיס עָמַס H6006 ‘loaded’ vs. Hiphil אֹסִיף יָסַף H3254 ‘will add’) and brutality (Piel יִסַּר יָסַר H3256 ‘disciplined / scourged’). Notice the terse ellipsis in the closing clause of MT Chronicles: וַאֲנִי בָּעֲקְרַבִּים (‘and I with scorpions,’ omitting the repeated verb אֲיַסֵּר אֶתְכֶם found in 1 Kgs 12:11 and supplied in Swete’s Septuagint παιδεύσω ὑμᾶς). עַקְרַבִּים (‘scorpions,’ H6137) refers to barbed or iron-studded scourges whose lashes stung like scorpion strikes.
 - *Septuagint (Swete LXX):* `καὶ νῦν ὁ πατήρ μου ἐπαίδευσεν ὑμᾶς ζυγῷ βαρεῖ, καὶ ἐγὼ προσθήσω ἐπὶ τὸν ζυγὸν ἡμῶν· ὁ πατήρ μου ἐπαίδευσεν ὑμᾶς ἐν μάστιξιν, καὶ ἐγὼ παιδεύσω ὑμᾶς ἐν σκορπίοις.`
 
@@ -2016,7 +2016,7 @@
 
 - **Analytical (OAV):** So Jeroboam and all the people came to Rehoboam on the third day, just as the king had spoken, saying, “Return to me on the third day.”
 - **Literary (OLV):** So Jeroboam and all the people came to Rehoboam on the third day, as the king had directed, saying, “Come back to me on the third day.”
-- **Dynamic (ODV):** Three days later, Jeroboam and all the people returned to Rehoboam, just as the king had instructed when he said, “Come back to me on the third day.”
+- **Dynamic (ODV):** Three days later Jeroboam and all the people returned to Rehoboam, just as the king had said: “Come back on the third day.”
 - *Exegetical Note:* Masoretic paragraph start (3rd of 5 in ch. 10). Unlike 1 Kgs 12:12 (which carries a Ketiv/Qere on defective ויבו vs. Qere וַיָּבוֹא), MT 2 Chr 10:12 writes plene וַיָּבֹא directly with no Ketiv/Qere, and Swete’s Septuagint retains Jeroboam here (Ἰεροβοὰμ καὶ πᾶς ὁ λαός, whereas Swete 3 Kgs 12:12 omits him).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν Ἰεροβοὰμ καὶ πᾶς ὁ λαὸς πρὸς Ῥοβοὰμ τῇ ἡμέρᾳ τῇ τρίτῃ ὡς ἐλάλησεν ὁ βασιλεὺς λέγων Ἐπιστρέψατε πρὸς μὲ τῇ ἡμέρᾳ τῇ τρίτῃ.`
 
@@ -2025,7 +2025,7 @@
 
 - **Analytical (OAV):** And the king answered them harshly; and King Rehoboam forsook [the] counsel of the elders,
 - **Literary (OLV):** And the king answered them harshly; forsaking the counsel of the elders,
-- **Dynamic (ODV):** The king answered them harshly. Ignoring the advice of the elders,
+- **Dynamic (ODV):** The king answered harshly. He rejected the elders’ counsel
 - *Exegetical Note:* וַיַּעֲנֵם derives from עָנָה I (H6030, ‘answered,’ not ‘dwell’), and וַיַּעֲזֹב derives from עָזַב I (H5800, ‘forsook / abandoned,’ not ‘restore’). Feminine adjective קָשָׁה (H7186, ‘harsh,’ used adverbially; Swete’s Septuagint σκληρά) directly echoes the people’s protest against ‘harsh labor’ (v. 4). Chronicles explicitly names ‘King Rehoboam’ in the second clause and trims the relative phrase ‘which they had counseled him’ from 1 Kgs 12:13.
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη ὁ βασιλεὺς σκληρά, καὶ ἐνκατέλιπεν ὁ βασιλεὺς Ῥοβοὰμ τὴν βουλὴν τῶν πρεσβυτέρων,`
 
@@ -2034,7 +2034,7 @@
 
 - **Analytical (OAV):** and he spoke to them according-to [the] counsel of the young-men [boys], saying, “I will make your yoke heavy, and I will add upon it; my father disciplined you with whips, and I [will discipline you] with scorpions!”
 - **Literary (OLV):** he spoke to them according to the counsel of the young men, saying, “I will make your yoke heavy, and I will add to it; my father lashed you with whips, but I will lash you with scorpions!”
-- **Dynamic (ODV):** he followed the advice of the young men and told them, “I will make your yoke heavy, and I will add even more to it; my father beat you with whips, and I will flog you with scorpions!”
+- **Dynamic (ODV):** and followed the young men’s advice: “I’ll make your yoke heavy and add more to it. My father beat you with whips, and I’ll whip you with scorpions!”
 - *Exegetical Note:* NOTABLE MASORETIC READING: MT 2 Chr 10:14 reads first-person Hiphil yiqtol אַכְבִּיד אֶת־עֻלְּכֶם (‘I will make your yoke heavy,’ כָּבַד H3513), sharpening Rehoboam’s threat into a direct personal boast, whereas 1 Kgs 12:14 and Swete’s Septuagint here read ‘My father made your yoke heavy’ (אָבִי הִכְבִּיד / Ὁ πατήρ μου ἐβάρυνεν; likely an early graphic fusion of אבי הכביד into אכביד or deliberate intensification). This translation follows MT. As in v. 11, Chronicles closes with terse ellipsis וַאֲנִי בָּעֲקְרַבִּים (‘and I with scorpions,’ Swete supplies παιδεύσω ὑμᾶς).
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν πρὸς αὐτοὺς κατὰ τὴν βουλὴν τῶν νεωτέρων λέγων Ὁ πατήρ μου ἐβάρυνεν τὸν ζυγὸν ἡμῶν, καὶ ἐγὼ προσθήσω ἐπ᾽ αὐτόν· ὁ πατήρ μου ἐπαίδευσεν ὑμᾶς ἐν μάστιξιν, καὶ ἐγὼ παιδεύσω ὑμᾶς ἐν σκορπίοις.`
 
@@ -2043,7 +2043,7 @@
 
 - **Analytical (OAV):** And the king did not listen to the people, for [there] was a turn-of-affairs from with God, in-order that YHWH might establish his word which he had spoken by [the] hand of Ahijah the Shilonite to Jeroboam son of Nebat.
 - **Literary (OLV):** So the king did not listen to the people, for this turn of events came from God, so that Yahweh might fulfill the word he had spoken through Ahijah the Shilonite to Jeroboam son of Nebat.
-- **Dynamic (ODV):** So the king refused to listen to the people, because this turn of events was brought about by God so that Yahweh would fulfill the word he had spoken through Ahijah the Shilonite to Jeroboam son of Nebat.
+- **Dynamic (ODV):** The king refused to listen to the people. God brought this about to fulfill the word Yahweh spoke through Ahijah the Shilonite to Jeroboam son of Nebat.
 - *Exegetical Note:* Contains the sole occurrences in ch. 10 of both Elohim (H430: הָאֱלֹהִים, ‘God,’ replacing the first יְהוָה of 1 Kgs 12:15) and the Tetragrammaton (H3068: יְהוָה, ‘Yahweh’). Hapax noun נְסִבָּה (H5252, ‘turn of affairs / sovereign reversal,’ variant of סִבָּה in 1 Kgs 12:15; Swete’s Septuagint μεταστροφὴ παρὰ τοῦ θεοῦ) expresses dual causality: Rehoboam’s culpably foolish refusal simultaneously fulfills Yahweh’s prophetic decree delivered by Ahijah the Shilonite (אֲחִיָּהוּ, H281; cf. 1 Kgs 11:29–39). Hiphil infinitive הָקִים (קוּם H6965, ‘establish / fulfill’). Note Swete’s Septuagint runs the end of v. 15 directly into the opening phrase of v. 16 (περὶ Ἰεροβοὰμ υἱοῦ Ναβὰτ καὶ παντὸς Ἰσραήλ).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἤκουσεν ὁ βασιλεὺς τοῦ λαοῦ, ὅτι ἦν μεταστροφὴ παρὰ τοῦ θεοῦ λέγων Ἀνέστησεν Κύριος τὸν λόγον αὐτοῦ ὃν ἐλάλησεν ἐν χειρὶ Ἀχειὰ τοῦ Σηλωνείτου περὶ Ἰεροβοὰμ υἱοῦ Ναβὰτ`
 
@@ -2054,7 +2054,7 @@
 
 - **Analytical (OAV):** And [when] all Israel [saw] that the king did not listen to them, the people answered the king, saying, / “What portion [is] for us in David? / And [there is] no inheritance in [the] son of Jesse! / Each-man to your tents, O Israel! / Now see [to] your house, David!” / And all Israel went to its tents.
 - **Literary (OLV):** When all Israel saw that the king did not listen to them, the people answered the king, saying, / “What portion have we in David? / We hold no inheritance in the son of Jesse! / Each man to your tents, O Israel! / Now look to your own house, David!” / So all Israel departed to their tents.
-- **Dynamic (ODV):** When all Israel realized the king refused to listen to them, they gave him their answer: / “What stake do we have in David? / We claim no heritage in the son of Jesse! / Back to your tents, every man of Israel! / Now tend to your own house, David!” / So all the Israelites returned to their tents.
+- **Dynamic (ODV):** When all Israel saw the king would not listen, they answered him: / “What share do we have in David? / No inheritance in the son of Jesse! / To your tents, every man of Israel! / Now look to your own house, David!” / So all Israel returned to their tents.
 - *Exegetical Note:* POETIC SECESSION CRY (6 lines: prose intro + 4 poetic cola + closing prose frame, matching parallel 1 Kgs 12:16). Echoes Sheba’s revolt chant (2 Sam 20:1) sharpened into a stinging four-colon dismissal of the Davidic house. Four subtle textual distinctions mark MT 2 Chr 10:16 against 1 Kgs 12:16: (1) MT opens elliptically with וְכָל־יִשְׂרָאֵל כִּי לֹא־שָׁמַע (‘and all Israel, that the king did not listen’), omitting the verb וַיַּרְא (‘saw’) found in 1 Kgs 12:16 (Swete’s Septuagint likewise lacks εἶδεν here, attaching καὶ παντὸς Ἰσραήλ to v. 15); (2) MT omits דָּבָר after וַיָּשִׁיבוּ (‘answered’); (3) L4 adds אִישׁ (‘each/every man’) before לְאֹהָלֶיךָ יִשְׂרָאֵל (blending 2 Sam 20:1 with 1 Kgs 12:16; omitted in Swete); and (4) L6 adds כָּל־ (‘all Israel’). חֵלֶק derives from חֵלֶק I (H2506, ‘portion / share,’ not ‘smoothness’); נַחֲלָה (H5159, ‘inheritance’); בֵיתְךָ (בַּיִת H1004, ‘your house / dynasty’). Unlike Swete 3 Kgs 12:16 (βόσκε ‘shepherd’), Swete 2 Chr 10:16 renders רְאֵה directly as βλέπε (‘look to’).
 - *Septuagint (Swete LXX):* `καὶ παντὸς Ἰσραήλ, ὅτι οὐκ ἤκουσεν ὁ βασιλεὺς αὐτῶν. καὶ ἀπεκρίθη ὁ λαὸς πρὸς τὸν βασιλέα λέγων Τίς ἡμῶν μερὶς ἐν Δαυεὶδ καὶ κληρονομία ἐν υἱῷ Ἰεσσαί; εἰς τὰ σκηνώματά σου, Ἰσραήλ· νῦν βλέπε τὸν οἶκόν σου, Δαυείδ. καὶ ἐπορεύθη πᾶς Ἰσραὴλ εἰς τὰ σκηνώματα αὐτοῦ.`
 
@@ -2063,7 +2063,7 @@
 
 - **Analytical (OAV):** But [as for the] sons of Israel who were dwelling in [the] cities of Judah, Rehoboam reigned over them.
 - **Literary (OLV):** But Rehoboam reigned over the sons of Israel who dwelt in the cities of Judah.
-- **Dynamic (ODV):** Rehoboam, however, still ruled over the Israelites who lived in the towns of Judah.
+- **Dynamic (ODV):** Rehoboam still ruled the Israelites living in Judah’s towns.
 - *Exegetical Note:* Masoretic paragraph start (4th of 5 in ch. 10). Casus pendens fronts וּבְנֵי יִשְׂרָאֵל הַיֹּשְׁבִים בְּעָרֵי יְהוּדָה before resuming with wayyiqtol וַיִּמְלֹךְ עֲלֵיהֶם רְחַבְעָם (preserving מָלַךְ H4427). Remarkably, Swete’s Septuagint suffers a scribal name-confusion here (and again in v. 18), writing ἐβασίλευσεν ἐπ᾽ αὐτῶν Ἰεροβοάμ (‘Jeroboam reigned over them’) instead of Rehoboam.
 - *Septuagint (Swete LXX):* `καὶ ἄνδρες Ἰσραὴλ καὶ οἱ κατοικοῦντες ἐν πόλεσιν Ἰούδα καὶ ἐβασίλευσεν ἐπ᾽ αὐτῶν Ἰεροβοάμ.`
 
@@ -2072,7 +2072,7 @@
 
 - **Analytical (OAV):** Then King Rehoboam sent Hadoram, who [was] over the forced-labor, and [the] sons of Israel stoned him [with] stone, and he died. And King Rehoboam exerted-himself [made-haste] to go-up into the chariot to flee [to] Jerusalem.
 - **Literary (OLV):** Then King Rehoboam sent Hadoram, who was over the forced labor, and the sons of Israel stoned him with stones, and he died. And King Rehoboam hastily mounted his chariot to flee to Jerusalem.
-- **Dynamic (ODV):** King Rehoboam then sent out Hadoram, the official in charge of forced labor, but the Israelites stoned him to death. At that, King Rehoboam hurried into his chariot and fled to Jerusalem.
+- **Dynamic (ODV):** King Rehoboam sent Hadoram, who oversaw forced labor, but the Israelites stoned him to death. King Rehoboam quickly climbed into his chariot and fled to Jerusalem.
 - *Exegetical Note:* הֲדֹרָם (Hadoram, H1913) is Chronicles’ spelling of Solomon’s longtime forced-labor director Adoram / Adoniram (cf. 1 Kgs 4:6; 12:18; Swete’s Septuagint Ἁδωνειράμ). Sending the chief enforcer of the corvée (עַל־הַמַּס, H4522) into a tax-and-labor revolt provoked immediate lethal violence (collective singular אֶבֶן ‘stone[s]’). Hithpael הִתְאַמֵּץ (אָמַץ H553, ‘exerted himself / summoned his strength’; Swete’s Septuagint ἔσπευσεν ‘hurried’) vividly pictures Rehoboam scrambling into his chariot (מֶרְכָּבָה H4818). Note Swete’s Septuagint repeats its v. 17 slip by naming ‘King Jeroboam’ as the one fleeing to Jerusalem.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν ἐπ᾽ αὐτοὺς Ῥοβοὰμ τὸν Ἁδωνειρὰμ τὸν ἐπὶ τοῦ φόρου, καὶ ἐλιθοβόλησαν οἱ υἱοὶ Ἰσραὴλ αὐτὸν λίθοις καὶ ἀπέθανεν· καὶ ὁ βασιλεὺς Ἰεροβοὰμ ἔσπευσεν τοῦ ἀναβῆναι εἰς τὸ ἅρμα τοῦ φυγεῖν εἰς Ἰερουσαλήμ.`
 
@@ -2081,7 +2081,7 @@
 
 - **Analytical (OAV):** So Israel rebelled against [the] house of David until this day.
 - **Literary (OLV):** So Israel has been in rebellion against the house of David to this day.
-- **Dynamic (ODV):** And Israel has remained in rebellion against the dynasty of David to this day.
+- **Dynamic (ODV):** Israel has rebelled against David’s house to this day.
 - *Exegetical Note:* Masoretic paragraph start (5th of 5 in ch. 10). Verb וַיִּפְשְׁעוּ (פָּשַׁע H6586, ‘rebelled / broke covenant allegiance’; Swete’s Septuagint ἠθέτησεν) is standard ancient Near Eastern treaty vocabulary for political secession (cf. 1 Kgs 12:19; 2 Kgs 1:1). בְּבֵית (בַּיִת H1004) denotes ‘against the house/dynasty.’ The Chronicler retains his Kings source’s etiological refrain עַד הַיּוֹם הַזֶּה (‘until this day’).
 - *Septuagint (Swete LXX):* `καὶ ἠθέτησεν Ἰσραὴλ ἐν τῷ οἴκῳ Δαυεὶδ ἕως τῆς ἡμέρας ταύτης.`
 
@@ -2094,7 +2094,7 @@
 
 - **Analytical (OAV):** And Rehoboam came [to] Jerusalem, and he assembled [the] house of Judah and Benjamin—a hundred and eighty thousand chosen [men] making war—to fight against Israel, to restore the kingdom to Rehoboam.
 - **Literary (OLV):** When Rehoboam arrived in Jerusalem, he assembled the house of Judah and Benjamin, one hundred and eighty thousand chosen warriors, to fight against Israel in order to restore the kingdom to Rehoboam.
-- **Dynamic (ODV):** When Rehoboam reached Jerusalem, he mobilized the house of Judah and Benjamin—one hundred eighty thousand select fighting men—to wage war against Israel and restore the kingdom to himself.
+- **Dynamic (ODV):** When Rehoboam reached Jerusalem, he gathered Judah and Benjamin: one hundred eighty thousand choice warriors. He planned to fight Israel and win back the kingdom.
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 11: vv. 1, 2, 5, 13). Chapter 11 overview: 23 prose verses (293 Hebrew words), 6 occurrences of the Tetragrammaton (H3068: vv. 2, 4 [2×], 14, 16 [2×]), 3 occurrences of Elohim (H430: vv. 2, 16 [2×]), zero occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere pair (v. 18), and full 23/23 coverage in Swete’s Septuagint. Verses 1–4 parallel 1 Kgs 12:21–24, after which vv. 5–23 are entirely unique to Chronicles. Hiphil וַיַּקְהֵל (קָהַל H6950, ‘assembled’); Niphal infinitive לְהִלָּחֵם derives from לָחַם II (H3898, ‘fight / wage war,’ not homograph ‘eat’). Singular collective בָּחוּר עֹשֵׂה מִלְחָמָה (‘chosen [men] making war’) follows the high numeral 180,000. Preserves מַמְלָכָה (H4467, ‘kingdom’).
 - *Septuagint (Swete LXX):* `Καὶ ἦλθεν Ῥοβοὰμ εἰς Ἰερουσαλήμ, καὶ ἐξεκκλησίασεν τὸν Ἰούδαν καὶ Βενιαμείν, ἑκατὸν ὀγδοήκοντα χιλιάδες νεανίσκων ποιούντων πόλεμον· καὶ ἐπολέμει πρὸς Ἰσραὴλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ῥοβοάμ.`
 
@@ -2103,7 +2103,7 @@
 
 - **Analytical (OAV):** And [the] word of YHWH came to Shemaiah [the] man of God, saying,
 - **Literary (OLV):** But the word of Yahweh came to Shemaiah the man of God, saying,
-- **Dynamic (ODV):** But the word of Yahweh came to Shemaiah the man of God:
+- **Dynamic (ODV):** Yet the word of Yahweh came to Shemaiah the man of God:
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 11). Contains H3068 (#1 of 6 in ch. 11: דְּבַר־יְהוָה, whereas 1 Kgs 12:22 reads דְּבַר הָאֱלֹהִים ‘the word of God’) and H430 (#1 of 3 in ch. 11: אִישׁ־הָאֱלֹהִים ‘the man of God’). Shemaiah (שְׁמַעְיָהוּ, H8098; Swete’s Septuagint Σαμαίαν) reappears during Shishak’s invasion (12:5–8) and authored a prophetic record of Rehoboam’s reign (12:15).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο λόγος Κυρίου πρὸς Σαμαίαν ἄνθρωπον τοῦ θεοῦ λέγων`
 
@@ -2112,7 +2112,7 @@
 
 - **Analytical (OAV):** “Say to Rehoboam son of Solomon, king of Judah, and to all Israel in Judah and Benjamin, saying,
 - **Literary (OLV):** “Say to Rehoboam son of Solomon, king of Judah, and to all Israel in Judah and Benjamin,
-- **Dynamic (ODV):** “Give this message to Rehoboam son of Solomon, king of Judah, and to all the Israelites living in Judah and Benjamin:
+- **Dynamic (ODV):** “Speak to Rehoboam son of Solomon, king of Judah, and all Israel in Judah and Benjamin:
 - *Exegetical Note:* Signature Chronicler theological phrasing: Chronicles replaces ‘all the house of Judah and Benjamin and the rest of the people’ (1 Kgs 12:23) with כָּל־יִשְׂרָאֵל בִּיהוּדָה וּבִנְיָמִן (‘all Israel in Judah and Benjamin’), asserting that the true covenant community ‘all Israel’ endures in the faithful southern tribes loyal to the Davidic throne and Jerusalem Temple. Swete’s Septuagint omits both ‘king of Judah’ and ‘all Israel,’ reading simply πάντα Ἰούδαν καὶ Βενιαμείν.
 - *Septuagint (Swete LXX):* `Εἰπὸν πρὸς Ῥοβοὰμ τὸν τοῦ Σαλωμὼν καὶ πάντα Ἰούδαν καὶ Βενιαμεὶν λέγων`
 
@@ -2121,7 +2121,7 @@
 
 - **Analytical (OAV):** ‘Thus says YHWH: You shall not go-up, and you shall not fight against your brothers. Return each-man to his house, for from with me this thing has come-to-be.’” And they listened to [the] words of YHWH and turned-back from going against Jeroboam.
 - **Literary (OLV):** ‘Thus says Yahweh: You will not go up or fight against your brothers. Return every man to his house, for this matter is from me.’” So they obeyed the words of Yahweh and turned back from marching against Jeroboam.
-- **Dynamic (ODV):** ‘This is what Yahweh says: Do not march out or fight against your own relatives. Every one of you must return home, because this turn of events has come from me.’” So they obeyed the words of Yahweh and called off their march against Jeroboam.
+- **Dynamic (ODV):** ‘This is what Yahweh says: Do not go up or fight against your brothers. Every man must return home, because this has come from me.’” They obeyed Yahweh’s words and turned back from marching against Jeroboam.
 - *Exegetical Note:* Preserves both occurrences of the Tetragrammaton (H3068, #2 and #3 of 6 in ch. 11): כֹּה אָמַר יְהוָה (‘Thus says Yahweh’) and אֶת־דִּבְרֵי יְהוָה (‘the words of Yahweh’ — plural in MT vs. singular in 1 Kgs 12:24 and Swete’s Septuagint τοῦ λόγου Κυρίου). Niphal qatal נִהְיָה (הָיָה H1961, ‘has come to pass / been brought about’) reinforces Yahweh’s sovereign agency over the schism (10:15). Chronicles sharpens the closing obedience clause by specifying ‘turned back from going against Jeroboam’ (וַיָּשֻׁבוּ מִלֶּכֶת אֶל־יָרָבְעָם).
 - *Septuagint (Swete LXX):* `Τάδε λέγει Κύριος Οὐκ ἀναβήσεσθε καὶ οὐ πολεμήσετε πρὸς τοὺς ἀδελφοὺς ὑμῶν· ἀποστρέφετε ἕκαστος εἰς τὸν οἶκον αὐτοῦ, ὅτι παρ᾽ ἐμοῦ ἐγένετο τὸ ῥῆμα τοῦτο. καὶ ἐπήκουσαν τοῦ λόγου Κυρίου, καὶ ἀπεστράφησαν τοῦ μὴ πορευθῆναι ἐπὶ Ἰεροβοάμ.`
 
@@ -2132,7 +2132,7 @@
 
 - **Analytical (OAV):** And Rehoboam dwelt in Jerusalem, and he built cities for defense in Judah.
 - **Literary (OLV):** Rehoboam lived in Jerusalem, and he built cities for defense in Judah.
-- **Dynamic (ODV):** Rehoboam remained in Jerusalem and built a network of fortified cities across Judah.
+- **Dynamic (ODV):** Rehoboam lived in Jerusalem and built fortified cities across Judah.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 11), opening a major section (vv. 5–23) unique to Chronicles. Phrase עָרִים לְמָצוֹר (‘cities for siege-defense / fortified cities,’ מָצוֹר H4692; Swete’s Septuagint πόλεις τειχήρεις ‘walled cities’) introduces the fifteen-city defensive network cataloged in vv. 6–10.
 - *Septuagint (Swete LXX):* `καὶ κατῴκησεν Ῥοβοὰμ εἰς Ἰερουσαλήμ, καὶ ᾠκοδόμησεν πόλεις τειχήρεις ἐν τῇ Ἰουδαίᾳ.`
 
@@ -2141,7 +2141,7 @@
 
 - **Analytical (OAV):** And he built Bethlehem, and Etam, and Tekoa,
 - **Literary (OLV):** He built up Bethlehem, and Etam, and Tekoa,
-- **Dynamic (ODV):** He fortified the towns of Bethlehem, Etam, and Tekoa,
+- **Dynamic (ODV):** He built up Bethlehem, Etam, and Tekoa,
 - *Exegetical Note:* First triad of Rehoboam’s fifteen Judean fortresses (vv. 6–10), guarding the central ridge immediately south of Jerusalem: Bethlehem (בֵּית־לֶחֶם, H1035; Swete’s Septuagint Βαιθσέεμ), Etam (עֵיטָם, H5862, near the Solomon’s Pools water source south of Bethlehem; Swete Ἀπάν), and Tekoa (תְּקוֹעַ, H8620, commanding the Judean wilderness approach). Notice the strategic geography across vv. 6–10: the fortresses shield Judah’s southern, western, and Shephelah approaches (especially against Egypt and Philistia, anticipating Shishak in ch. 12) rather than the northern border with Israel.
 - *Septuagint (Swete LXX):* `καὶ ᾠκοδόμησεν τὴν Βαιθσέεμ καὶ Ἀπὰν καὶ Θεκῶε,`
 
@@ -2177,7 +2177,7 @@
 
 - **Analytical (OAV):** and Zorah, and Aijalon, and Hebron, which [are] in Judah and in Benjamin, cities of fortifications.
 - **Literary (OLV):** and Zorah, and Aijalon, and Hebron—fortified cities that are in Judah and in Benjamin.
-- **Dynamic (ODV):** and Zorah, Aijalon, and Hebron—all of them fortified cities located in Judah and Benjamin.
+- **Dynamic (ODV):** and Zorah, Aijalon, and Hebron. All were fortified cities in Judah and Benjamin.
 - *Exegetical Note:* Final triad completing the fifteen-fortress ring: Zorah (צָרְעָה, H6881, overseeing the Sorek Valley) and Aijalon (אַיָּלוֹן, H357; Swete’s Septuagint Ἀλδών, guarding the northwest ascent toward Beth-horon and Jerusalem), plus Hebron (חֶבְרוֹן, H2275, anchoring the southern Judean highlands). Closing appositive עָרֵי מְצֻרוֹת (‘cities of fortifications / fortified cities,’ מְצוּרָה H4694) forms an inclusio with v. 5.
 - *Septuagint (Swete LXX):* `καὶ τὴν Σαραὰ καὶ τὴν Ἀλδὼν καὶ τὴν Χεβρὼν ἥ ἐστιν τοῦ Ἰούδα καὶ Βενιαμείν, πόλεις τειχήρεις.`
 
@@ -2186,7 +2186,7 @@
 
 - **Analytical (OAV):** And he strengthened the fortresses, and put in them commanders [rulers], and stores of food, and oil, and wine.
 - **Literary (OLV):** He strengthened the fortresses and placed commanders in them, along with stores of food, oil, and wine.
-- **Dynamic (ODV):** He reinforced these fortresses, appointed military commanders over them, and stocked them with supplies of food, olive oil, and wine.
+- **Dynamic (ODV):** He strengthened the fortresses, placed commanders in them, and stored food, olive oil, and wine.
 - *Exegetical Note:* Piel וַיְחַזֵּק (חָזַק H2388, ‘strengthened / reinforced’) pairs with נְגִידִים (‘commanders / rulers / garrison officers,’ H5057, cf. v. 22) and siege provisions—אֹצְרוֹת מַאֲכָל וְשֶׁמֶן וָיָיִן (‘stores of food, oil, and wine,’ H214 + H3978 + H8081 + H3196).
 - *Septuagint (Swete LXX):* `καὶ ὠχύρωσεν αὐτὰς τειχήρεις, καὶ ἔδωκεν ἐν αὐτοῖς ἡγουμένους καὶ παραθέσεις βρωμάτων, ἔλαιον καὶ οἶνον,`
 
@@ -2195,7 +2195,7 @@
 
 - **Analytical (OAV):** And in every single city [he put] large-shields and spears, and he made them exceedingly strong; and Judah and Benjamin belonged to him.
 - **Literary (OLV):** And in every city he put large shields and spears, and made them exceedingly strong. So Judah and Benjamin belonged to him.
-- **Dynamic (ODV):** In every single fortress he stockpiled large shields and spears, making them extraordinarily strong. Thus Judah and Benjamin remained under his control.
+- **Dynamic (ODV):** In each city he put shields and spears, making them very strong. Judah and Benjamin remained his.
 - *Exegetical Note:* Distributive וּבְכָל־עִיר וָעִיר (‘and in every single city’) continues the verb ‘he put’ (וַיִּתֵּן) from v. 11. Pairs צִנּוֹת (‘large shields,’ H6793, not ‘coolness’) and רְמָחִים (‘spears / lances,’ H7420). Emphatic adverbial phrase לְהַרְבֵּה מְאֹד (Hiphil infinitive absolute of רָבָה H7235 + מְאֹד, ‘to an exceedingly great degree’). Closing summary וַיְהִי־לוֹ יְהוּדָה וּבִנְיָמִן (‘and Judah and Benjamin were his’) confirms consolidated territorial security.
 - *Septuagint (Swete LXX):* `κατὰ πόλιν καὶ κατὰ πόλιν θυρεοὺς καὶ δόρατα, καὶ κατίσχυσεν αὐτὰς εἰς πλῆθος σφόδρα· καὶ ἦσαν αὐτῷ Ἰουδὰ καὶ Βενιαμείν.`
 
@@ -2206,7 +2206,7 @@
 
 - **Analytical (OAV):** And the priests and the Levites who [were] in all Israel took-their-stand with him from all their territory.
 - **Literary (OLV):** The priests and the Levites who were throughout all Israel came over to him from all their territories.
-- **Dynamic (ODV):** Meanwhile, the priests and Levites from across all Israel left their districts and rallied to Rehoboam’s side.
+- **Dynamic (ODV):** Priests and Levites across all Israel left their districts and sided with Rehoboam.
 - *Exegetical Note:* Masoretic paragraph start (4th of 4 in ch. 11), introducing the pivotal southward religious migration of priests, Levites, and faithful northern Israelites (vv. 13–17), unique to Chronicles. Hithpael הִתְיַצְּבוּ עָלָיו (יָצַב H3320 + עַל, ‘presented themselves / took their stand beside him’; Swete’s Septuagint συνήχθησαν πρὸς αὐτόν ‘gathered to him,’ reversing the pair to ‘Levites and priests’) expresses formal covenantal allegiance. Singular collective גְּבוּלָם (H1366, ‘their territory / border districts’).
 - *Septuagint (Swete LXX):* `καὶ οἱ Λευεῖται καὶ οἱ ἱερεῖς οἳ ἦσαν ἐν παντὶ Ἰσραὴλ συνήχθησαν πρὸς αὐτὸν ἐκ πάντων τῶν ὁρίων·`
 
@@ -2215,7 +2215,7 @@
 
 - **Analytical (OAV):** For the Levites left their pasturelands and their holdings and went to Judah and to Jerusalem, because Jeroboam and his sons had cast them off from serving-as-priests to YHWH,
 - **Literary (OLV):** For the Levites left their pasturelands and their property and came to Judah and Jerusalem, because Jeroboam and his sons had cast them out from serving as priests to Yahweh,
-- **Dynamic (ODV):** The Levites abandoned their pasturelands and property and moved to Judah and Jerusalem because Jeroboam and his sons had barred them from serving as priests to Yahweh.
+- **Dynamic (ODV):** The Levites left their pasturelands and property for Judah and Jerusalem. Jeroboam and his sons had barred them from serving as Yahweh’s priests.
 - *Exegetical Note:* Contains H3068 (#4 of 6 in ch. 11: לַיהוָה). Verb עָזְבוּ derives from עָזַב I (H5800, ‘left / abandoned,’ not ‘restore’). The Levitical towns throughout the northern tribes possessed allotted pasturelands (מִגְרְשֵׁיהֶם, H4054) and ancestral property (אֲחֻזָּתָם, H272; cf. Num 35:1–8; Josh 21; 1 Chr 6:54–81). Hiphil הִזְנִיחָם (זָנַח H2186, ‘rejected / cast them off’; Swete’s Septuagint ἐξέβαλλεν ‘drove them out’) with Piel infinitive מִכַּהֵן (כָּהַן H3547, ‘from acting as priests’) explains how Jeroboam’s state cult expelled the legitimate Aaronic-Levitical ministry (cf. 1 Kgs 12:31; 2 Chr 13:9).
 - *Septuagint (Swete LXX):* `ὅτι ἐνκατέλιπον οἱ Λευεῖται τὰ σκηνώματα τῆς κατασχέσεως αὐτῶν καὶ ἐπορεύθησαν πρὸς Ἰουδὰ εἰς Ἰερουσαλήμ, ὅτι ἐξέβαλλεν αὐτοὺς Ἰεροβοὰμ καὶ οἱ υἱοὶ αὐτοῦ μὴ λειτουργεῖν Κυρίῳ.`
 
@@ -2224,7 +2224,7 @@
 
 - **Analytical (OAV):** and he appointed for himself priests for the high-places, and for the goat-demons, and for the calves which he had made.
 - **Literary (OLV):** and he appointed his own priests for the high places, and for the goat-idols, and for the calves that he had made.
-- **Dynamic (ODV):** Instead, Jeroboam appointed his own priests for the high places and for the goat-idols and the golden calves he had made.
+- **Dynamic (ODV):** Jeroboam appointed his own priests for the high places, the goat-idols, and the calves he made.
 - *Exegetical Note:* Summarizes Jeroboam’s apostate northern cultus (cf. 1 Kgs 12:28–32) with three objects: הַבָּמוֹת (‘the high places,’ H1116), הַשְּׂעִירִים (‘the goat-demons / goat-idols,’ שָׂעִיר H8163, echoing the desert goat-deities forbidden in Lev 17:7; Swete’s Septuagint expands to τοῖς εἰδώλοις καὶ τοῖς ματαίοις ‘idols and vain things’), and הָעֲגָלִים (‘the calves,’ H5695, the golden calves set at Bethel and Dan). Notice the reflexive לוֹ (‘for himself’): self-appointed priests serving self-made gods.
 - *Septuagint (Swete LXX):* `καὶ κατέστησεν αὐτῷ ἱερεῖς τῶν ὑψηλῶν καὶ τοῖς εἰδώλοις καὶ τοῖς ματαίοις καὶ τοῖς μόσχοις, ἃ ἐποίησεν Ἰεροβοάμ·`
 
@@ -2233,7 +2233,7 @@
 
 - **Analytical (OAV):** And after them, from all [the] tribes of Israel, those setting their heart to seek YHWH [the] God of Israel came [to] Jerusalem to sacrifice to YHWH [the] God of their fathers.
 - **Literary (OLV):** And after them, from all the tribes of Israel, those who set their hearts to seek Yahweh the God of Israel came to Jerusalem to sacrifice to Yahweh the God of their fathers.
-- **Dynamic (ODV):** Following the Levites, people from every tribe of Israel who set their hearts on seeking Yahweh, the God of Israel, also moved to Jerusalem to sacrifice to Yahweh, the God of their ancestors.
+- **Dynamic (ODV):** From every tribe of Israel, those who set their hearts to seek Yahweh, Israel’s God, followed them. They came to Jerusalem to sacrifice to Yahweh, the God of their fathers.
 - *Exegetical Note:* Preserves both occurrences of the Tetragrammaton (H3068, #5 and #6 of 6 in ch. 11) and both occurrences of Elohim (H430, #2 and #3 of 3 in ch. 11): יְהוָה אֱלֹהֵי יִשְׂרָאֵל (‘Yahweh the God of Israel’) and יְהוָה אֱלֹהֵי אֲבוֹתֵיהֶם (‘Yahweh the God of their fathers’). Classic Chronicler piety vocabulary: הַנֹּתְנִים אֶת־לְבָבָם לְבַקֵּשׁ (‘those who set their hearts to seek,’ Piel בָּקַשׁ H1245; cf. 1 Chr 22:19; 2 Chr 15:12). Notably, Swete’s Septuagint misreads opening וְאַחֲרֵיהֶם (‘and after them’) as καὶ ἐξέβαλεν αὐτούς (‘and he drove them out’), assimilating to v. 14. The influx of faithful northerners from all tribes explains why Chronicles continues viewing Judah as representative of ‘all Israel.’
 - *Septuagint (Swete LXX):* `καὶ ἐξέβαλεν αὐτοὺς ἀπὸ φυλῶν Ἰσραὴλ οἳ ἔδωκαν καρδίαν αὐτῶν τοῦ ζητῆσαι Κύριον θεὸν Ἰσραήλ, καὶ ἦλθον εἰς Ἰερουσαλὴμ θῦσαι Κυρίῳ θεῷ τῶν πατέρων αὐτῶν.`
 
@@ -2242,7 +2242,7 @@
 
 - **Analytical (OAV):** And they strengthened [the] kingdom of Judah and made-firm Rehoboam son of Solomon for three years; for they walked in [the] way of David and Solomon for three years.
 - **Literary (OLV):** They strengthened the kingdom of Judah and supported Rehoboam son of Solomon for three years, for they walked in the way of David and Solomon for three years.
-- **Dynamic (ODV):** They strengthened the kingdom of Judah and stood firmly behind Rehoboam son of Solomon for three years, because during those three years they followed the ways of David and Solomon.
+- **Dynamic (ODV):** They strengthened Judah’s kingdom and supported Rehoboam son of Solomon for three years. During those years they walked in David and Solomon’s ways.
 - *Exegetical Note:* Paired Piel verbs וַיְחַזְּקוּ (‘strengthened,’ חָזַק H2388) and וַיְאַמְּצוּ (‘made firm / braced,’ אָמַץ H553) link political stability directly to covenant fidelity, preparing the stark contrast of Rehoboam’s apostasy once his rule was secure (12:1–2). Remarkably, Chronicles pairs Solomon alongside David as the positive standard of faithfulness (‘in the way of David and Solomon,’ בְּדֶרֶךְ דָּוִיד וּשְׁלֹמֹה; plural הָלְכוּ ‘they walked,’ whereas Swete’s Septuagint reads singular ἐπορεύθη ‘he walked’).
 - *Septuagint (Swete LXX):* `καὶ κατίσχυσαν τὴν βασιλείαν Ἰούδα· καὶ κατίσχυσεν Ῥοβοὰμ τὸν τοῦ Σαλωμὼν εἰς ἔτη τρία, ὅτι ἐπορεύθη ἐν ταῖς ὁδοῖς Δαυεὶς καὶ Σαλωμὼν ἔτη τρία.`
 
@@ -2254,7 +2254,7 @@
 - *Ketiv/Qere:* Ketiv `בן` / Qere `בַּת`
 - **Analytical (OAV):** And Rehoboam took for himself [as] a wife Mahalath daughter of Jerimoth son of David, [and of] Abihail daughter of Eliab son of Jesse;
 - **Literary (OLV):** Rehoboam took as his wife Mahalath the daughter of Jerimoth son of David, and of Abihail the daughter of Eliab son of Jesse;
-- **Dynamic (ODV):** Rehoboam married Mahalath, the daughter of David’s son Jerimoth and of Abihail, the daughter of Jesse’s son Eliab.
+- **Dynamic (ODV):** Rehoboam married Mahalath, daughter of David’s son Jerimoth and of Abihail, daughter of Jesse’s son Eliab.
 - *Exegetical Note:* SUBSTANTIVE MASORETIC KETIV/QERE (sole K/Q in ch. 11): Ketiv בן (‘son,’ H1121, an evident scribal slip anticipating the following בֶּן־דָּוִיד) vs. Qere בַּת (‘daughter,’ H1323, supported by Swete’s Septuagint θυγατέρα and required by female Mahalath as אִשָּׁה ‘wife’); this translation follows Qere. Jerimoth (יְרִימוֹת, H3406) is an otherwise unlisted son of David (probably by a concubine, cf. 1 Chr 3:9), while Eliab (אֱלִיאָב, H446) was David’s eldest brother (1 Sam 16:6)—giving Mahalath double Jesse-line royal pedigree. Because MT places אֲבִיהַיִל (‘Abihail,’ H32; Swete Βαίαν) without the conjunction ‘and’ following singular אִשָּׁה (‘a wife’), and v. 19 uses singular וַתֵּלֶד (‘she bore’) followed by singular וְאַחֲרֶיהָ (‘and after her’) in v. 20, Abihail is best understood as Mahalath’s mother (though the asyndeton has also been read as naming Abihail a second wife).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν ἑαυτῷ Ῥοβοὰμ γυναῖκα τὴν Μολλὰθ θυγατέρα Ἰεριμοὺθ υἱοῦ Δαυείδ, Βαίαν θυγατέρα Ἐλιὰν τοῦ Ἰεσσαί.`
 
@@ -2263,7 +2263,7 @@
 
 - **Analytical (OAV):** and she bore to him sons: Jeush, and Shemariah, and Zaham.
 - **Literary (OLV):** and she bore him sons: Jeush, Shemariah, and Zaham.
-- **Dynamic (ODV):** She bore him three sons: Jeush, Shemariah, and Zaham.
+- **Dynamic (ODV):** She bore him sons: Jeush, Shemariah, and Zaham.
 - *Exegetical Note:* Singular feminine verb וַתֵּלֶד (‘and she bore,’ יָלַד H3205) lists Mahalath’s three sons: Jeush (יְעוּשׁ, H3266; Swete’s Septuagint Ἰαούθ), Shemariah (שְׁמַרְיָה, H8114; Swete Σαμαρίαν), and Zaham (זָהַם, H2093, occurring only here in Scripture; Swete Ῥοολλάμ).
 - *Septuagint (Swete LXX):* `καὶ ἔτεκεν αὐτῷ υἱοὺς τὸν Ἰαοὺθ καὶ τὸν Σαμαρίαν καὶ τὸν Ῥοολλάμ.`
 
@@ -2272,7 +2272,7 @@
 
 - **Analytical (OAV):** And after her he took Maacah daughter of Absalom; and she bore to him Abijah, and Attai, and Ziza, and Shelomith.
 - **Literary (OLV):** After her he took Maacah the daughter of Absalom, and she bore him Abijah, Attai, Ziza, and Shelomith.
-- **Dynamic (ODV):** After her he married Maacah, the daughter of Absalom, and she bore him Abijah, Attai, Ziza, and Shelomith.
+- **Dynamic (ODV):** After her he married Maacah, Absalom’s daughter. She bore him Abijah, Attai, Ziza, and Shelomith.
 - *Exegetical Note:* Maacah (מַעֲכָה, H4601) is styled ‘daughter of Absalom’ (בַּת־אַבְשָׁלוֹם, echoing 1 Kgs 15:2 ‘daughter of Abishalom’; since Absalom’s only recorded daughter was Tamar [2 Sam 14:27] and 2 Chr 13:2 names Abijah’s mother ‘Micaiah daughter of Uriel of Gibeah,’ ‘daughter’ likely carries the broader Hebrew sense ‘granddaughter,’ via Tamar and Uriel). Her firstborn Abijah (אֲבִיָּה, H29) became Rehoboam’s chosen heir (v. 22; ch. 13); Attai (עַתַּי, H6262; Swete Ἰεθθεί), Ziza (זִיזָא, H2124), and Shelomith (שְׁלֹמִית, H8019; Swete Ἐμμώθ).
 - *Septuagint (Swete LXX):* `καὶ μετὰ ταῦτα ἔλαβεν ἑαυτῷ τὴν Μααχὰ θυγατέρα Ἀβεσσαλώμ, καὶ ἔτεκεν αὐτῷ τὸν Ἀβιὰ καὶ τὸν Ἰεθθεὶ καὶ τὸν Ζειζὰ καὶ τὸν Ἐμμώθ.`
 
@@ -2281,7 +2281,7 @@
 
 - **Analytical (OAV):** And Rehoboam loved Maacah daughter of Absalom more than all his wives and his concubines—for he took eighteen wives and sixty concubines, and he fathered twenty-eight sons and sixty daughters.
 - **Literary (OLV):** Rehoboam loved Maacah the daughter of Absalom above all his wives and concubines—for he took eighteen wives and sixty concubines, and fathered twenty-eight sons and sixty daughters.
-- **Dynamic (ODV):** Rehoboam loved Maacah, the daughter of Absalom, more than all his other wives and concubines. In all, he married eighteen wives and had sixty concubines, and he fathered twenty-eight sons and sixty daughters.
+- **Dynamic (ODV):** Rehoboam loved Maacah daughter of Absalom above all his wives and concubines. He took eighteen wives and sixty concubines, fathering twenty-eight sons and sixty daughters.
 - *Exegetical Note:* Uses Late Biblical Hebrew idiom נָשָׂא נָשִׁים (‘took/married wives,’ נָשָׂא H5375, cf. 13:21; Ezra 9:2; Neh 13:25). Rehoboam’s large harem—18 wives and 60 concubines (פִילַגְשִׁים, H6370), producing 28 sons and 60 daughters—projects royal fertility and political alliances (though Swete’s Septuagint reduces the concubines to 30, παλλακὰς τριάκοντα). Rehoboam’s preference for Maacah echoes Jacob’s love for Rachel (Gen 29:30) and anticipates his succession decision in v. 22.
 - *Septuagint (Swete LXX):* `καὶ ἠγάπησεν Ῥοβοὰμ τὴν Μαάχαν θυγατέρα Ἀβεσσαλὼμ ὑπὲρ πάσας τὰς γυναῖκας αὐτοῦ καὶ τὰς παλλακὰς αὐτοῦ, ὅτι γυναῖκας δέκα ὀκτὼ εἶχεν καὶ παλλακὰς τριάκοντα· καὶ ἐγέννησεν υἱοὺς εἴκοσι ὀκτὼ καὶ θυγατέρας ἑξήκοντα.`
 
@@ -2290,7 +2290,7 @@
 
 - **Analytical (OAV):** And Rehoboam appointed Abijah son of Maacah as head, as ruler [prince] among his brothers, for [he intended] to make him king.
 - **Literary (OLV):** And Rehoboam appointed Abijah the son of Maacah as chief, as prince among his brothers, for he intended to make him king.
-- **Dynamic (ODV):** Rehoboam appointed Abijah, the son of Maacah, as chief leader and crown prince among his brothers, because he intended to make him king.
+- **Dynamic (ODV):** Rehoboam made Abijah son of Maacah chief leader and prince among his brothers, intending to make him king.
 - *Exegetical Note:* Hiphil וַיַּעֲמֵד (עָמַד H5975, ‘appointed’) elevates Abijah both לָרֹאשׁ (‘as head / chief,’ רֹאשׁ H7218, not proper name ‘Rosh’) and לְנָגִיד (‘as ruler / crown prince,’ H5057, the royal-designate title used for Solomon in 1 Kgs 1:35 and 1 Chr 29:22). Terse final purpose clause כִּי לְהַמְלִיכוֹ (literally ‘for to make him king,’ Hiphil infinitive of מָלַךְ H4427) leaves ‘he intended’ understood (explicitly supplied in Swete’s Septuagint ὅτι βασιλεῦσαι διενοεῖτο αὐτόν).
 - *Septuagint (Swete LXX):* `καὶ κατέστησεν εἰς ἄρχοντα Ἀβιὰ τὸν τῆς Μααχὰ εἰς ἡγούμενον ἐν τοῖς ἀδελφοῖς αὐτοῦ, ὅτι βασιλεῦσαι διενοεῖτο αὐτόν.`
 
@@ -2299,7 +2299,7 @@
 
 - **Analytical (OAV):** And he acted-with-discernment and distributed [some] of all his sons throughout all [the] lands of Judah and Benjamin, to all the fortified cities, and gave them the provisions in abundance, and sought a multitude of wives [for them].
 - **Literary (OLV):** And he acted wisely and distributed some of his sons throughout all the districts of Judah and Benjamin, to all the fortified cities; and he gave them abundant provisions and procured many wives for them.
-- **Dynamic (ODV):** He acted shrewdly by dispersing his other sons throughout all the districts of Judah and Benjamin, placing them in all the fortified cities. He provided generously for them and arranged many wives for them.
+- **Dynamic (ODV):** He acted wisely, dispersing his sons across all Judah and Benjamin in every fortified city. He gave them generous provisions and arranged many wives for them.
 - *Exegetical Note:* Verb וַיָּבֶן derives from בִּין (H995, ‘acted wisely / with discernment’; Swete’s Septuagint reads ηὐξήθη ‘grew great’), paired with וַיִּפְרֹץ (פָּרַץ H6555, literally ‘broke out / spread abroad,’ i.e., shrewdly dispersed his other sons across the provincial fortresses to both strengthen loyal family command over Judah’s garrisons and prevent a fraternal succession dispute in Jerusalem against Abijah). Rare Aramaizing noun הַמָּזוֹן (‘the provisions / food supply,’ H4202, elsewhere in OT only Gen 45:23 and Aramaic Dan 4:9, 18 [EV 4:12, 21]). Closing idiom וַיִּשְׁאַל הֲמוֹן נָשִׁים (‘and he sought/requested a multitude of wives,’ i.e., arranged prestigious marriages for his sons; Swete’s Septuagint ᾐτήσατο πλῆθος γυναικῶν).
 - *Septuagint (Swete LXX):* `καὶ ηὐξήθη παρὰ πάντας τοὺς υἱοὺς αὐτοῦ ἐν πᾶσιν τοῖς ὁρίοις Ἰούδα καὶ Βενιαμεὶν καὶ ἐν ταῖς πόλεσιν ταῖς ὀχυραῖς, καὶ ἔδωκεν αὐταῖς τροφὰς πλῆθος πολύ, καὶ ᾐτήσατο πλῆθος γυναικῶν.`
 
@@ -2312,7 +2312,7 @@
 
 - **Analytical (OAV):** And it came-to-be when [the] kingdom of Rehoboam was-established and when he had-grown-strong, he forsook the law of YHWH, and all Israel with him.
 - **Literary (OLV):** When the rule of Rehoboam was established and he had grown strong, he abandoned the law of Yahweh, and all Israel with him.
-- **Dynamic (ODV):** Once Rehoboam’s royal authority was firmly established and he had grown strong, he abandoned the law of Yahweh, and all Israel followed him.
+- **Dynamic (ODV):** Once Rehoboam’s rule was established and strong, he abandoned Yahweh’s law, and all Israel with him.
 - *Exegetical Note:* Masoretic paragraph start (1st of 6 in ch. 12: vv. 1, 2, 5, 9, 13, 15). Chapter 12 overview: 16 prose verses (253 Hebrew words), 11 occurrences of the Tetragrammaton (H3068: vv. 1, 2, 5, 6, 7 [2×], 9, 11, 12, 13, 14), zero occurrences of Elohim (H430), H3069, H3050, or H136, zero Ketiv/Qere variants, and full 16/16 coverage in Swete’s Septuagint. Infinitive כְּהָכִין (Hiphil of כּוּן H3559) functions intransitively or passively (‘when [the kingdom] was established’; Swete ὡς ἡτοιμάσθη), paired with nominalized וּכְחֶזְקָתוֹ (‘and at his growing strong’, חֶזְקָה H2393). Verb עָזַב (H5800, ‘forsook/abandoned’) introduces the chapter’s keynote theme (cf. v. 5). Swete’s Septuagint renders singular תּוֹרַת יְהוָה (‘law/instruction of Yahweh’, H8451) as plural τὰς ἐντολὰς Κυρίου (‘the commandments of the Lord’). Chronicles designates the southern realm ‘all Israel’ to underscore its covenantal continuity.
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο ὡς ἡτοιμάσθη ἡ βασιλεία Ῥοβοὰμ καὶ ὡς κατεκρατήθη, ἐνκατέλιπεν τὰς ἐντολὰς Κυρίου καὶ πᾶς Ἰσραὴλ μετ᾽ αὐτοῦ.`
 
@@ -2321,7 +2321,7 @@
 
 - **Analytical (OAV):** And it came-to-be in the fifth year of King Rehoboam, Shishak king of Egypt came-up against Jerusalem, because they had acted-unfaithfully against YHWH,
 - **Literary (OLV):** In the fifth year of King Rehoboam, Shishak king of Egypt marched up against Jerusalem, because they had been unfaithful to Yahweh,
-- **Dynamic (ODV):** In the fifth year of King Rehoboam’s reign, Shishak king of Egypt marched against Jerusalem because the people had been unfaithful to Yahweh.
+- **Dynamic (ODV):** In King Rehoboam’s fifth year, Shishak king of Egypt marched against Jerusalem. They had been unfaithful to Yahweh.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 6 in ch. 12). Parallels 1 Kgs 14:25 while supplying the Chronicler’s characteristic theological explanation כִּי מָעֲלוּ בַּיהוָה (‘because they had acted unfaithfully/treacherously against Yahweh’, מָעַל H4603; Swete ὅτι ἥμαρτον ἐναντίον Κυρίου, ‘because they sinned before the Lord’). Shishak (שִׁישַׁק H7895; Swete Σουσακείμ) is identified with Pharaoh Shoshenq I of Egypt’s Twenty-Second Dynasty (c. 925 BCE), whose triumphal relief at Karnak records his campaign across Judah and Israel.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ πέμπτῳ ἔτει τῆς βασιλείας Ῥοβοὰμ ἀνέβη Σουσακεὶμ βασιλεὺς Αἰγύπτου ἐπὶ Ἰερουσαλήμ, ὅτι ἥμαρτον ἐναντίον Κυρίου,`
 
@@ -2330,7 +2330,7 @@
 
 - **Analytical (OAV):** with a thousand and two-hundred chariots and with sixty thousand horsemen; and there was no number to the people who came with him from Egypt: Libyans, Sukkiim, and Cushites.
 - **Literary (OLV):** with twelve hundred chariots and sixty thousand horsemen. The people who came with him from Egypt were without number—Libyans, Sukkiim, and Cushites.
-- **Dynamic (ODV):** He came with twelve hundred chariots, sixty thousand horsemen, and a countless force of troops who marched with him from Egypt—Libyans, Sukkiim, and Cushites.
+- **Dynamic (ODV):** He came with twelve hundred chariots, sixty thousand horsemen, and countless troops from Egypt: Libyans, Sukkiim, and Cushites.
 - *Exegetical Note:* Verses 3–8 are unique to Chronicles (absent from 1 Kgs 14). Collective רֶכֶב (H7393, ‘chariots/chariotry’) pairs with פָּרָשִׁים (H6571, ‘horsemen/chariot-warriors’; Swete ἵππων, ‘horses’). Three African allied contingents accompany Shishak: לוּבִים (‘Libyans’, H3864; Shoshenq I himself came of Libyan ancestry), hapax סֻכִּיִּים (‘Sukkiim’, H5525; Swete interprets as Τρωγλοδύται, ‘Troglodytes’ along the Red Sea coast, possibly linked to Egyptian Tkt desert scouts), and כוּשִׁים (‘Cushites’, H3569; Nubians/Ethiopians, Swete Αἰθίοπες).
 - *Septuagint (Swete LXX):* `ἐν χιλίοις καὶ διακοσίοις ἅρμασιν καὶ ἑξήκοντα χιλιάσιν ἵππων, καὶ οὐκ ἦν ἀριθμὸς τοῦ πλήθους τοῦ ἐλθόντος μετ᾽ αὐτοῦ ἐξ Αἰγύπτου, Λίβυες, Τρωγλοδύται καὶ Αἰθίοπες.`
 
@@ -2339,7 +2339,7 @@
 
 - **Analytical (OAV):** And he captured the cities of fortifications which belonged to Judah, and came as-far-as Jerusalem.
 - **Literary (OLV):** He captured the fortified cities of Judah and came as far as Jerusalem.
-- **Dynamic (ODV):** He captured the fortified cities of Judah and advanced all the way to Jerusalem.
+- **Dynamic (ODV):** He captured Judah’s fortified cities and reached Jerusalem.
 - *Exegetical Note:* Construct phrase עָרֵי הַמְּצֻרוֹת (‘the fortified cities’, literally ‘cities of the fortifications’, מְצוּרָה H4694) poignantly recalls Rehoboam’s recently built network of fifteen Judahite fortresses in 11:5–12, showing that fortifications alone cannot defend a king who abandons Yahweh. Swete’s Septuagint reads plural κατεκράτησαν (‘they took control of’) before shifting back to singular ἦλθεν (‘he came’).
 - *Septuagint (Swete LXX):* `καὶ κατεκράτησαν τῶν πόλεων τῶν ὀχυρῶν αἳ ἦσαν ἐν Ἰούδᾳ· καὶ ἦλθεν εἰς Ἰερουσαλήμ.`
 
@@ -2348,7 +2348,7 @@
 
 - **Analytical (OAV):** Now Shemaiah the prophet came to Rehoboam and [the] officials of Judah who had gathered-themselves to Jerusalem from before Shishak, and he said to them, “Thus has said YHWH: ‘You have forsaken me, and also I have forsaken you into [the] hand of Shishak.’”
 - **Literary (OLV):** Then Shemaiah the prophet came to Rehoboam and to the officials of Judah who had gathered at Jerusalem because of Shishak, and said to them, “Thus says Yahweh: ‘You have abandoned me, so I also have abandoned you to the hand of Shishak.’”
-- **Dynamic (ODV):** Then the prophet Shemaiah came to Rehoboam and the leaders of Judah, who had assembled in Jerusalem to escape Shishak, and said to them, “This is what Yahweh says: ‘You have abandoned me, so I also have abandoned you into the hands of Shishak.’”
+- **Dynamic (ODV):** The prophet Shemaiah came to Rehoboam and Judah’s leaders, gathered in Jerusalem because of Shishak. He told them, “This is what Yahweh says: ‘You have abandoned me, so I have abandoned you to Shishak.’”
 - *Exegetical Note:* Masoretic paragraph start (3rd of 6 in ch. 12). Shemaiah the prophet (שְׁמַעְיָה הַנָּבִיא H8098 + H5030, previously active in 11:2) delivers a classic measure-for-measure prophetic indictment built on emphatic pronouns and the repeated verb עָזַב (H5800): אַתֶּם עֲזַבְתֶּם אֹתִי וְאַף־אֲנִי עָזַבְתִּי אֶתְכֶם (‘You have forsaken me, so I also have forsaken you’). Here וְאַף carries genuine adverbial force (אַף H637, ‘also/indeed’, contrasting with the homonymous noun אַף H639 ‘anger’ in v. 12). Swete’s Septuagint shifts the second Qal qatal into future tense (κἀγὼ ἐνκαταλείψω ὑμᾶς, ‘and I will abandon you’).
 - *Septuagint (Swete LXX):* `καὶ Σαμμαίας ὁ προφήτης ἦλθεν πρὸς Ῥοβοὰμ καὶ πρὸς τοὺς ἄρχοντας Ἰούδα τοὺς συναχθέντας εἰς Ἰερουσαλὴμ ἀπὸ προσώπου Σουσακεὶμ καὶ εἶπεν αὐτοῖς Οὕτως εἶπεν Κύριος Ὑμεῖς ἐνκατελίπετέ με, κἀγὼ ἐνκαταλείψω ὑμᾶς ἐν χειρὶ Σουσακείμ.`
 
@@ -2357,7 +2357,7 @@
 
 - **Analytical (OAV):** Then [the] officials of Israel and the king humbled-themselves, and they said, “Righteous [is] YHWH.”
 - **Literary (OLV):** Then the officials of Israel and the king humbled themselves and said, “Yahweh is righteous.”
-- **Dynamic (ODV):** Then the leaders of Israel and the king humbled themselves and declared, “Yahweh is in the right.”
+- **Dynamic (ODV):** Then Israel’s leaders and the king humbled themselves and said, “Yahweh is righteous.”
 - *Exegetical Note:* Immediate response enacting the covenantal principle of 7:14 through the Chronicler’s signature Niphal verb וַיִּכָּנְעוּ (‘humbled themselves’, כָּנַע H3665; Swete ᾐσχύνθησαν, ‘were put to shame’). Their brief judicial confession צַדִּיק יְהוָה (‘Yahweh is righteous’, צַדִּיק H6662) acknowledges the justice of Yahweh’s covenant discipline (cf. Exod 9:27; Neh 9:33).
 - *Septuagint (Swete LXX):* `καὶ ᾐσχύνθησαν οἱ ἄρχοντες Ἰσραὴλ καὶ ὁ βασιλεύς, καὶ εἶπαν Δίκαιος ὁ κύριος.`
 
@@ -2366,7 +2366,7 @@
 
 - **Analytical (OAV):** And when YHWH saw that they had humbled-themselves, [the] word of YHWH came to Shemaiah, saying, “They have humbled-themselves; I will not destroy them, and I will give to them [as] a little for deliverance, and my wrath shall not be-poured-out on Jerusalem by [the] hand of Shishak.
 - **Literary (OLV):** When Yahweh saw that they had humbled themselves, the word of Yahweh came to Shemaiah, saying, “They have humbled themselves. I will not destroy them, but I will grant them a small measure of deliverance, and my wrath will not be poured out upon Jerusalem by the hand of Shishak.
-- **Dynamic (ODV):** When Yahweh saw that they had humbled themselves, the word of Yahweh came to Shemaiah: “Because they have humbled themselves, I will not destroy them. I will grant them a limited measure of deliverance, and my fury will not be poured out on Jerusalem through Shishak.
+- **Dynamic (ODV):** When Yahweh saw they had humbled themselves, the word of Yahweh came to Shemaiah: “Since they humbled themselves, I will not destroy them. I will grant them a little deliverance. My wrath will not pour out on Jerusalem through Shishak.
 - *Exegetical Note:* Preserves both occurrences of H3068 (יְהוָה: וּבִרְאוֹת יְהוָה and דְבַר־יְהוָה). Idiomatic כִּמְעַט לִפְלֵיטָה (מְעַט H4592 + פְּלֵיטָה H6413, ‘escape/deliverance’) admits two nuances: quantitative (‘some measure of / a partial deliverance’, matching Swete ὡς μικρὸν εἰς σωτηρίαν and the vassalage qualified in v. 8) or temporal (‘shortly / in a little while’). Verb תִתַּךְ (Qal yiqtol of נָתַךְ H5413, ‘be poured out’) with חֲמָתִי (‘my wrath/heat’, H2534) recurs in 34:21, 25. Swete’s Septuagint omits the final phrase בְּיַד־שִׁישָׁק (‘by the hand of Shishak’).
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ ἰδεῖν Κύριον ὅτι ἐνετράπησαν, καὶ ἐγένετο λόγος Κυρίου πρὸς Σαμμαίαν λέγων Ἐνετράπησαν· οὐ καταφθερῶ αὐτούς, καὶ δώσω αὐτοὺς ὡς μικρὸν εἰς σωτηρίαν, καὶ οὐ μὴ στάξῃ ὁ θυμός μου ἐν Ἰερουσαλήμ,`
 
@@ -2375,7 +2375,7 @@
 
 - **Analytical (OAV):** Nevertheless they shall become servants to him, so that they may know my service and [the] service of [the] kingdoms of the lands.”
 - **Literary (OLV):** Nevertheless, they will become his servants, so that they may know my service and the service of the kingdoms of the lands.”
-- **Dynamic (ODV):** Even so, they will become his subjects so that they may discover what it means to serve me compared with serving the kingdoms of other lands.”
+- **Dynamic (ODV):** Yet they will become his servants. Then they will learn what it means to serve me compared with serving the kingdoms of other lands.”
 - *Exegetical Note:* Initial כִּי (H3588) after the negative promises of v. 7 carries adversative force (‘nevertheless/however’). Sharp pedagogical wordplay links לַעֲבָדִים (‘as servants/vassals’, עֶבֶד H5650) with repeated עֲבוֹדָה (H5656, ‘service’): contrasting the liberating covenant service of Yahweh with oppressive foreign vassalage (cf. Deut 28:47–48). Swete’s Septuagint renders plural מַמְלְכוֹת הָאֲרָצוֹת (‘kingdoms of the lands’) in the singular (τῆς βασιλείας τῆς γῆς).
 - *Septuagint (Swete LXX):* `ὅτι ἔσονται εἰς παῖδας, καὶ γνώσονται τὴν δουλείαν μου καὶ τὴν δουλείαν τῆς βασιλείας τῆς γῆς.`
 
@@ -2384,7 +2384,7 @@
 
 - **Analytical (OAV):** So Shishak king of Egypt came-up against Jerusalem, and he took the treasures of [the] house of YHWH and the treasures of [the] house of the king—everything he took! And he took the shields of gold which Solomon had made.
 - **Literary (OLV):** So Shishak king of Egypt marched up against Jerusalem and took away the treasures of the house of Yahweh and the treasures of the king’s house. He took away everything. He also took away the shields of gold that Solomon had made.
-- **Dynamic (ODV):** So Shishak king of Egypt marched on Jerusalem and carried off the treasures of the temple of Yahweh and the treasures of the royal palace. He took everything, including the gold shields that Solomon had made.
+- **Dynamic (ODV):** Shishak king of Egypt marched against Jerusalem and seized the treasures of Yahweh’s temple and the royal palace. He took everything, including the gold shields Solomon had made.
 - *Exegetical Note:* Masoretic paragraph start (4th of 6 in ch. 12). Rejoins the parallel account of 1 Kgs 14:25–26. Fronted accusative אֶת־הַכֹּל לָקָח (‘everything he took!’) emphasizes the total depletion of Solomonic wealth (the 300 golden shields of 9:16; מָגֵן H4043, Swete θυρεούς). Swete’s Septuagint omits עַל־יְרוּשָׁלִַם (‘against Jerusalem’) at the start of the verse.
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη Σουσακεὶμ βασιλεὺς Αἰγύπτου, καὶ ἔλαβεν τοὺς θησαυροὺς τοὺς ἐν οἴκῳ Κυρίου καὶ τοὺς θησαυροὺς τοὺς ἐν οἴκῳ τοῦ βασιλέως, τὰ πάντα ἔλαβεν· καὶ ἔλαβεν τοὺς θυρεοὺς τοὺς χρυσοῦς οὓς ἐποίησεν Σαλωμών.`
 
@@ -2393,7 +2393,7 @@
 
 - **Analytical (OAV):** And King Rehoboam made in their place shields of bronze, and he committed [them] into [the] hand of [the] commanders of the runners who guarded [the] doorway of [the] house of the king.
 - **Literary (OLV):** King Rehoboam made shields of bronze in their place and entrusted them to the commanders of the royal guard who watched over the doorway of the king’s house.
-- **Dynamic (ODV):** In their place King Rehoboam made bronze shields and entrusted them to the commanders of the royal guard stationed at the entrance of the palace.
+- **Dynamic (ODV):** King Rehoboam made bronze shields in their place and entrusted them to the guard officers at the palace entrance.
 - *Exegetical Note:* Parallels 1 Kgs 14:27. Bronze (נְחֹשֶׁת H5178) replacing Solomonic gold visually symbolizes Judah’s diminished splendor. Participle הָרָצִים (Qal active participle of רוּץ H7323, literally ‘the runners’; Swete παρατρεχόντων) denotes the elite royal bodyguard who escorted the king’s chariot and guarded the palace entrance. Remarkably, Swete’s Septuagint inserts Σουσακείμ as the subject of the second verb (κατέστησεν ἐπ᾽ αὐτὸν Σουσακεὶμ ἄρχοντας παρατρεχόντων, ‘Shishak appointed over him commanders of the guards’), reinterpreting the guards as an Egyptian garrison.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν Ῥοβοὰμ θυρεοὺς χαλκοῦς ἀντ᾽ αὐτῶν· καὶ κατέστησεν ἐπ᾽ αὐτὸν Σουσακεὶμ ἄρχοντας παρατρεχόντων τοὺς φυλάσσοντας τὸν πυλῶνα τοῦ βασιλέως.`
 
@@ -2402,7 +2402,7 @@
 
 - **Analytical (OAV):** And it came-to-be as-often-as the king entered [the] house of YHWH, the runners came and carried them, and brought them back to [the] guardroom of the runners.
 - **Literary (OLV):** Whenever the king went into the house of Yahweh, the guards came and carried them, and afterward returned them to the guardroom.
-- **Dynamic (ODV):** Whenever the king went to the temple of Yahweh, the guards would come out carrying the shields and afterward return them to the guardroom.
+- **Dynamic (ODV):** Whenever the king entered Yahweh’s temple, the guards carried them in and returned them to the guardroom.
 - *Exegetical Note:* Parallels 1 Kgs 14:28. Temporal idiom מִדֵּי־בוֹא (literally ‘from the sufficiency of entering’, דַּי H1767) expresses habitual repetition (‘as often as / whenever’). Noun תָּא (H8372, ‘chamber/guardroom’) designates the secure alcove where the ceremonial shields were stored. Swete’s Septuagint markedly paraphrases the second half (εἰσεπορεύοντο οἱ φυλάσσοντες καὶ οἱ παρατρέχοντες καὶ οἱ ἐπιστρέφοντες εἰς ἀπάντησιν τῶν παρατρεχόντων).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ εἰσελθεῖν τὸν βασιλέα εἰς οἶκον Κυρίου, εἰσεπορεύοντο οἱ φυλάσσοντες καὶ οἱ παρατρέχοντες καὶ οἱ ἐπιστρέφοντες εἰς ἀπάντησιν τῶν παρατρεχόντων.`
 
@@ -2411,7 +2411,7 @@
 
 - **Analytical (OAV):** And when he humbled-himself, [the] anger of YHWH turned-back from him, so as not to destroy [him] completely; and moreover in Judah there were good things.
 - **Literary (OLV):** And when he humbled himself, the anger of Yahweh turned away from him, so as not to bring complete destruction. Moreover, there were good things in Judah.
-- **Dynamic (ODV):** Because Rehoboam humbled himself, Yahweh turned his anger away from him and withheld complete destruction. Indeed, there were still good things in Judah.
+- **Dynamic (ODV):** Because he humbled himself, Yahweh turned his anger from him and withheld total ruin. Good things still remained in Judah.
 - *Exegetical Note:* Unique to Chronicles. The word אַף here is unmistakably the masculine noun ‘anger’ (H639, construct with יְהוָה: אַף־יְהוָה, ‘the anger of Yahweh’; corroborated by Swete ἀπεστράφη ἀπ᾽ αὐτοῦ ὀργὴ Κυρίου, ‘the wrath of the Lord turned away from him’), not the homonymous adverb ‘also/indeed’ (H637, as in v. 5). Preposition מִמֶּנּוּ is third-person masculine singular (‘from him’, referring to Rehoboam), matching Swete ἀπ᾽ αὐτοῦ. Adverbial לְכָלָה (‘to complete destruction/annihilation’, כָּלָה H3617) confirms the sparing of Jerusalem. Singular verb הָיָה precedes its plural subject דְּבָרִים טוֹבִים (‘good things/conditions’, H1697 + H2896; Swete plural ἦσαν λόγοι ἀγαθοί), reflecting standard Hebrew verb-initial agreement.
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ ἐντραπῆναι αὐτὸν ἀπεστράφη ἀπ᾽ αὐτοῦ ὀργὴ Κυρίου, καὶ οὐκ εἰς καταφθορὰν εἰς τέλος· καὶ γὰρ ἐν Ἰούδᾳ ἦσαν λόγοι ἀγαθοί.`
 
@@ -2422,7 +2422,7 @@
 
 - **Analytical (OAV):** So King Rehoboam strengthened-himself in Jerusalem and reigned. For Rehoboam [was] a son of forty and one years when he became-king, and seventeen years he reigned in Jerusalem, the city which YHWH had chosen to put his name there out-of all [the] tribes of Israel. And [the] name of his mother [was] Naamah the Ammonitess.
 - **Literary (OLV):** So King Rehoboam established himself in Jerusalem and reigned. Rehoboam was forty-one years old when he began to reign, and he reigned seventeen years in Jerusalem, the city that Yahweh had chosen out of all the tribes of Israel to put his name there. His mother’s name was Naamah the Ammonite.
-- **Dynamic (ODV):** King Rehoboam consolidated his rule in Jerusalem and continued to reign. He was forty-one years old when he became king, and he reigned seventeen years in Jerusalem, the city Yahweh had chosen from all the tribes of Israel as the place for his name. His mother’s name was Naamah, an Ammonite woman.
+- **Dynamic (ODV):** King Rehoboam secured his rule in Jerusalem and reigned on. He was forty-one when he became king and ruled seventeen years in Jerusalem. Yahweh chose that city from all Israel’s tribes for his name. His mother was Naamah, an Ammonite.
 - *Exegetical Note:* Masoretic paragraph start (5th of 6 in ch. 12). Parallels 1 Kgs 14:21, opening with the Chronicler’s transitional Hithpael וַיִּתְחַזֵּק (‘strengthened/established himself’, חָזַק H2388). Preserves the Deuteronomic election formula of Jerusalem as the city chosen by Yahweh לָשׂוּם אֶת־שְׁמוֹ שָׁם (‘to set his name there’, cf. Deut 12:5; 2 Chr 6:6) and notes Rehoboam’s foreign maternal lineage (נַעֲמָה הָעַמֹּנִית, H5279 + H5985).
 - *Septuagint (Swete LXX):* `καὶ κατίσχυσεν Ῥοβοὰμ ἐν Ἰερουσαλὴμ καὶ ἐβασίλευσεν· καὶ τεσσεράκοντα καὶ ἑνὸς ἐτῶν Ῥοβοὰμ ἐν τῷ βασιλεῦσαι αὐτόν, καὶ ἑπτὰ καὶ δέκα ἔτη ἐβασίλευσεν ἐν Ἰερουσαλήμ, ἐν τῇ πόλει ᾗ ἐξελέξατο Κύριος ἐπονομάσαι τὸ ὄνομα αὐτοῦ ἐκεῖ ἐκ πασῶν φυλῶν υἱῶν Ἰσραήλ· καὶ ὄνομα τῆς μητρὸς αὐτοῦ Νοομμὰ ἡ Ἀμμανεῖτις.`
 
@@ -2431,7 +2431,7 @@
 
 - **Analytical (OAV):** And he did the evil, because he did not fix his heart to seek YHWH.
 - **Literary (OLV):** And he did evil, for he did not set his heart to seek Yahweh.
-- **Dynamic (ODV):** He did what was evil because he did not commit his heart to seeking Yahweh.
+- **Dynamic (ODV):** He did evil because he did not set his heart to seek Yahweh.
 - *Exegetical Note:* Concise theological verdict summing up Rehoboam’s reign through two signature Chronicler verbs: Hiphil הֵכִין (‘fix/prepare/set’, כּוּן H3559; Swete κατεύθυνεν, ‘directed’) and לִדְרוֹשׁ (‘to seek’, דָּרַשׁ H1875; cf. 19:3; 30:19; Ezra 7:10). Unlike 1 Kgs 14:22–24, which details Judah’s high places and cultic sins, Chronicles traces apostasy directly to an unsteadfast heart.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸ πονηρόν, ὅτι οὐ κατεύθυνεν τὴν καρδίαν αὐτοῦ ἐκζητῆσαι τὸν κύριον.`
 
@@ -2440,7 +2440,7 @@
 
 - **Analytical (OAV):** Now [the] acts of Rehoboam, the first and the last, are they not written in [the] records of Shemaiah the prophet and of Iddo the seer, for genealogical-enrollment? And [there were] wars of Rehoboam and Jeroboam all the days.
 - **Literary (OLV):** Now the acts of Rehoboam, from first to last, are they not written in the chronicles of Shemaiah the prophet and of Iddo the seer, by genealogies? And there were continual wars between Rehoboam and Jeroboam.
-- **Dynamic (ODV):** As for the other events of Rehoboam’s reign, from beginning to end, are they not written in the records of the prophet Shemaiah and the seer Iddo, arranged by genealogies? There was continual warfare between Rehoboam and Jeroboam throughout Rehoboam’s reign.
+- **Dynamic (ODV):** The rest of Rehoboam’s acts, first to last, are written in the records of Shemaiah the prophet and Iddo the seer, by genealogies. War continued between Rehoboam and Jeroboam all their days.
 - *Exegetical Note:* Masoretic paragraph start (6th of 6 in ch. 12). Replaces the ‘Book of the Chronicles of the Kings of Judah’ (1 Kgs 14:29) with prophetic archives: Shemaiah the prophet (הַנָּבִיא H5030) and Iddo the seer (עִדּוֹ הַחֹזֶה H5714 + H2374; Swete Ἀδώ). Rare Hithpael infinitive לְהִתְיַחֵשׂ (‘for genealogical enrollment/by genealogies’, יָחַשׂ H3187) describes the archival format; Swete paraphrases with καὶ πράξεις αὐτοῦ (‘and his deeds’). Nominal clause וּמִלְחֲמוֹת רְחַבְעָם וְיָרָבְעָם כָּל־הַיָּמִים summarizes ongoing border hostilities (cf. 1 Kgs 14:30).
 - *Septuagint (Swete LXX):* `καὶ λόγοι Ῥοβοὰμ οἱ πρῶτοι καὶ οἱ ἔσχατοι οὐκ ἰδοὺ γεγραμμένοι ἐν τοῖς λόγοις Σαμμαία τοῦ προφήτου καὶ Ἀδὼ τοῦ ὁρῶντος, καὶ πράξεις αὐτοῦ; καὶ ἐπολέμει Ῥοβοὰμ τὸν Ἰεροβοὰμ πάσας τὰς ἡμέρας.`
 
@@ -2449,7 +2449,7 @@
 
 - **Analytical (OAV):** And Rehoboam lay-down with his fathers and was buried in [the] City of David, and Abijah his son reigned in his place.
 - **Literary (OLV):** And Rehoboam slept with his fathers and was buried in the City of David, and Abijah his son reigned in his place.
-- **Dynamic (ODV):** Rehoboam rested with his ancestors and was buried in the City of David, and his son Abijah succeeded him as king.
+- **Dynamic (ODV):** Rehoboam rested with his fathers and was buried in the City of David. His son Abijah succeeded him.
 - *Exegetical Note:* Parallels 1 Kgs 14:31, substituting the full theophoric name אֲבִיָּה (‘Abijah’, H29, ‘Yah[weh] is my father’) for the shorter form אֲבִיָּם (‘Abijam’) used in Kings. Idiom וַיִּשְׁכַּב עִם־אֲבֹתָיו (‘lay down/slept with his fathers’, שָׁכַב H7901) is the standard royal death formula; Swete’s Septuagint expands it to ἀπέθανεν ... καὶ ἐτάφη (‘died and was buried’).
 - *Septuagint (Swete LXX):* `καὶ ἀπέθανεν Ῥοβοὰμ καὶ ἐτάφη μετὰ τῶν πατέρων αὐτοῦ, καὶ ἐτάφη ἐν πόλει Δαυείδ· καὶ ἐβασίλευσεν Ἀβιὰ υἱὸς αὐτοῦ ἀντ᾽ αὐτοῦ.`
 
@@ -2471,7 +2471,7 @@
 
 - **Analytical (OAV):** Three years he reigned in Jerusalem, and [the] name of his mother [was] Micaiah daughter of Uriel from Gibeah. And war was between Abijah and Jeroboam.
 - **Literary (OLV):** He reigned for three years in Jerusalem. His mother’s name was Micaiah the daughter of Uriel of Gibeah. Now there was war between Abijah and Jeroboam.
-- **Dynamic (ODV):** He reigned in Jerusalem for three years. His mother’s name was Micaiah daughter of Uriel from Gibeah. And war broke out between Abijah and Jeroboam.
+- **Dynamic (ODV):** He reigned in Jerusalem for three years. His mother was Micaiah daughter of Uriel from Gibeah. War broke out between Abijah and Jeroboam.
 - *Exegetical Note:* Parallels 1 Kgs 15:2, 7. MT uniquely names Abijah’s mother מִיכָיָהוּ בַת־אוּרִיאֵל מִן־גִּבְעָה (‘Micaiah daughter of Uriel of Gibeah’, H4322 + H222 + H1390), whereas 11:20 and 1 Kgs 15:2 call her Maacah daughter of Absalom (perhaps reflecting Tamar’s marriage to Uriel of Gibeah, making Maacah/Micaiah Absalom’s granddaughter). Swete’s Septuagint harmonizes the personal name to Μααχά while keeping Οὐριήλ and reading Γαβαών (‘Gibeon’) for Gibeah.
 - *Septuagint (Swete LXX):* `ἔτη τρία ἐβασίλευσεν ἐν Ἰερουσαλήμ, καὶ ὄνομα τῇ μητρὶ αὐτοῦ Μααχὰ θυγάτηρ Οὐριὴλ ἀπὸ Γαβαών· καὶ πόλεμος ἦν ἀνὰ μέσον Ἀβιὰ καὶ ἀνὰ μέσον Ἰεροβοάμ.`
 
@@ -2480,7 +2480,7 @@
 
 - **Analytical (OAV):** And Abijah joined the battle with a force of mighty-men of war, four-hundred thousand chosen men; and Jeroboam drew-up battle with him with eight-hundred thousand chosen men, mighty-men of valor.
 - **Literary (OLV):** Abijah engaged in battle with an army of mighty warriors, four hundred thousand chosen men, while Jeroboam drew up his battle line against him with eight hundred thousand chosen men, mighty men of valor.
-- **Dynamic (ODV):** Abijah marched into battle with an army of four hundred thousand select fighting men, while Jeroboam drew up his battle lines against him with eight hundred thousand elite warriors.
+- **Dynamic (ODV):** Abijah marched out with four hundred thousand select fighting men. Jeroboam drew up battle lines against him with eight hundred thousand elite warriors.
 - *Exegetical Note:* Verses 3–21 are unique to Chronicles, expanding the brief notice of war in 1 Kgs 15:7 into a full theological confrontation. Idiom וַיֶּאְסֹר אֶת־הַמִּלְחָמָה (literally ‘bound the battle’, אָסַר H631; cf. 1 Kgs 20:14) means ‘engaged/joined battle’. Notably, the Masoretic Text marks a rare mid-verse paragraph break (pisqa beʾemtsaʿ pasuq) immediately after the first אִישׁ בָּחוּר (‘chosen men’), creating a dramatic pause between Judah’s 400,000 and Israel’s two-to-one numerical superiority of 800,000 (on אֶלֶף H505 in Chronicles’ military tallies, denoting either literal thousands or large tactical units).
 - *Septuagint (Swete LXX):* `καὶ παρετάξατο Ἀβιὰ ἐν δυνάμει πολεμισταῖς δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν· καὶ Ἰεροβοὰμ παρετάξατο πρὸς αὐτὸν πόλεμον ἐν ὀκτακοσίαις χιλιάσιν, δυνατοὶ πολεμισταὶ δυνάμεως.`
 
@@ -2500,7 +2500,7 @@
 
 - **Analytical (OAV):** Is it not for you to know that YHWH, God of Israel, gave kingship to David over Israel forever—to him and to his sons—[by] a covenant of salt?
 - **Literary (OLV):** Should you not know that Yahweh, the God of Israel, granted the kingship over Israel to David and his sons forever by a covenant of salt?
-- **Dynamic (ODV):** Do you not know that Yahweh, the God of Israel, gave the kingship over Israel to David and his descendants forever by a covenant of salt?
+- **Dynamic (ODV):** Do you not know that Yahweh, the God of Israel, gave kingship over Israel to David and his sons forever by a covenant of salt?
 - *Exegetical Note:* Rhetorical idiom הֲלֹא לָכֶם לָדַעַת (‘Is it not incumbent upon you to know?’) appeals to the perpetual Davidic covenant of 2 Sam 7 and 1 Chr 17. Phrase בְּרִית מֶלַח (‘a covenant of salt’, H1285 + H4417; Swete διαθήκῃ ἁλός) denotes an incorruptible, permanent pledge sealed by the preservative symbol of salt (cf. Lev 2:13; Num 18:19). Swete’s Septuagint reads βασιλέα (‘a king’) for MT מַמְלָכָה (‘kingship/kingdom’, H4467).
 - *Septuagint (Swete LXX):* `οὐχ ὑμῖν γνῶναι ὅτι Κύριος ὁ θεὸς Ἰσραὴλ ἔδωκεν βασιλέα ἐπὶ τὸν Ἰσραὴλ εἰς τὸν αἰῶνα τῷ Δαυεὶδ καὶ τοῖς υἱοῖς αὐτοῦ διαθήκῃ ἁλός;`
 
@@ -2509,7 +2509,7 @@
 
 - **Analytical (OAV):** Yet Jeroboam son of Nebat, servant of Solomon son of David, rose-up and rebelled against his lord.
 - **Literary (OLV):** Yet Jeroboam the son of Nebat, a servant of Solomon the son of David, rose up and rebelled against his lord,
-- **Dynamic (ODV):** Yet Jeroboam son of Nebat, an official of David’s son Solomon, rose up and rebelled against his master.
+- **Dynamic (ODV):** Yet Jeroboam son of Nebat, a servant of David’s son Solomon, rebelled against his master.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 6 in ch. 13). Abijah frames the northern secession not as Yahweh’s judgment (contrast 10:15; 11:4) but as treason by a royal subordinate (עֶבֶד H5650, ‘servant/official’; מָרַד H4775, ‘rebelled’). Form אֲדֹנָיו (plural of majesty of אָדוֹן H113) is singular in reference (‘his lord/master’; Swete τοῦ κυρίου αὐτοῦ).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη Ἰεροβοὰμ ὁ τοῦ Ναβὰτ ὁ παῖς Σαλωμὼν τοῦ Δαυεὶδ καὶ ἀνέστη ἀπὸ τοῦ κυρίου αὐτοῦ.`
 
@@ -2518,7 +2518,7 @@
 
 - **Analytical (OAV):** And there gathered to him empty men, sons of worthlessness, and they proved-themselves-strong against Rehoboam son of Solomon, when Rehoboam was young and soft of heart and could not strengthen-himself before them.
 - **Literary (OLV):** and worthless scoundrels gathered around him and defied Rehoboam the son of Solomon, when Rehoboam was young and irresolute and could not withstand them.
-- **Dynamic (ODV):** Worthless scoundrels rallied around him and overpowered Solomon’s son Rehoboam when he was inexperienced and fainthearted and could not stand up to them.
+- **Dynamic (ODV):** Worthless scoundrels rallied around him and defied Solomon’s son Rehoboam. He was young and timid, unable to resist them.
 - *Exegetical Note:* Pairs אֲנָשִׁים רֵקִים (‘empty/worthless men’, רֵיק H7386; cf. Judg 9:4; 11:3) with בְּנֵי בְלִיַּעַל (‘sons of worthlessness / scoundrels’, בְּלִיַּעַל H1100; Swete ἄνδρες λοιμοὶ υἱοὶ παράνομοι). Describing Rehoboam as נַעַר וְרַךְ־לֵבָב (‘young and soft/timid of heart’, H5288 + H7390 + H3824; Swete νεώτερος καὶ δειλὸς τῇ καρδίᾳ) rhetorically excuses his political inexperience despite his age of forty-one at accession (12:13; cf. David’s similar language for Solomon in 1 Chr 22:5; 29:1). Hithpael verbs וַיִּתְאַמְּצוּ (אָמַץ H553) and הִתְחַזַּק (חָזַק H2388) contrast aggressive defiance with failed resistance.
 - *Septuagint (Swete LXX):* `καὶ συνήχθησαν πρὸς αὐτὸν ἄνδρες λοιμοὶ υἱοὶ παράνομοι, καὶ ἀνέστη πρὸς Ῥοβοὰμ τὸν τοῦ Σαλωμών, καὶ Ῥοβοὰμ ἦν νεώτερος καὶ δειλὸς τῇ καρδίᾳ, καὶ οὐκ ἀντέστη κατὰ πρόσωπον αὐτοῦ.`
 
@@ -2527,7 +2527,7 @@
 
 - **Analytical (OAV):** And now you [are] saying to strengthen-yourselves before [the] kingdom of YHWH in [the] hand of [the] sons of David, since you [are] a great multitude and with you [are] calves of gold which Jeroboam made for you for gods.
 - **Literary (OLV):** And now you think to resist the kingdom of Yahweh in the hand of the sons of David, because you are a vast throng and have with you the golden calves that Jeroboam made as gods for you.
-- **Dynamic (ODV):** And now you think you can withstand the kingdom of Yahweh entrusted to the descendants of David, simply because you are a massive crowd and have with you the golden calves that Jeroboam made to be your gods.
+- **Dynamic (ODV):** Now you think you can resist the kingdom of Yahweh entrusted to David’s sons. You have a large crowd and the golden calves Jeroboam made as your gods.
 - *Exegetical Note:* Participle אֹמְרִים with לְ + infinitive expresses intention (‘intend/think to withstand’). Phrase מַמְלֶכֶת יְהוָה בְּיַד בְּנֵי דָוִיד (‘the kingdom of Yahweh in the hand of the sons of David’) articulates the Chronicler’s core royal theology that David’s throne is Yahweh’s own earthly reign (cf. 1 Chr 28:5; 29:23). Plural אֱלֹהִים (H430) with preposition לְ (‘for/as gods’; Swete εἰς θεούς) refers scathingly to Jeroboam’s Bethel and Dan shrines (1 Kgs 12:28–29).
 - *Septuagint (Swete LXX):* `καὶ νῦν λέγετε ὑμεῖς ἀντιστῆναι κατὰ πρόσωπον βασιλείας Κυρίου διὰ χειρὸς υἱῶν Δαυείδ· καὶ ὑμεῖς πλῆθος πολύ, καὶ μεθ᾽ ὑμῶν μόσχοι χρυσοῖ οὓς ἐποίησεν ὑμῖν Ἰεροβοὰμ εἰς θεούς.`
 
@@ -2536,7 +2536,7 @@
 
 - **Analytical (OAV):** Have you not driven-out the priests of YHWH, the sons of Aaron, and the Levites, and made for yourselves priests like [the] peoples of the lands? Whoever comes to fill his hand with a young bull of [the] herd and seven rams, he becomes a priest to no-gods.
 - **Literary (OLV):** Have you not expelled the priests of Yahweh—the sons of Aaron—and the Levites, and appointed priests for yourselves after the manner of the peoples of other lands? Whoever comes to be consecrated with a young bull and seven rams becomes a priest to what are not gods.
-- **Dynamic (ODV):** Have you not driven out the priests of Yahweh—the descendants of Aaron—and the Levites, and appointed your own priests just like the peoples of other lands? Anyone who comes to consecrate himself with a young bull and seven rams can become a priest of things that are not gods at all.
+- **Dynamic (ODV):** Have you not driven out the priests of Yahweh, the sons of Aaron, and the Levites? You appointed your own priests like the peoples of other lands. Anyone who comes to be consecrated with a young bull and seven rams becomes a priest to things that are not gods.
 - *Exegetical Note:* Recalls the exodus of Aaronic priests and Levites to Judah under Rehoboam (11:13–15; Hiphil הִדַּחְתֶּם, נָדַח H5080, ‘driven out/banished’). Idiom לְמַלֵּא יָדוֹ (‘to fill his hand’, Piel מָלֵא H4390 + יָד H3027) is the technical Pentateuchal term for priestly ordination (cf. Exod 28:41; 29:9; 1 Kgs 13:33). Noun אֵילִם (plural of אַיִל H352) means sacrificial ‘rams’ (Swete κριοῖς), not ‘leaders’. Striking negated noun phrase לְלֹא אֱלֹהִים (‘to no-gods / non-gods’, H3808 + H430; Swete singular τῷ μὴ ὄντι θεῷ) echoes Deut 32:21 and Jer 2:11.
 - *Septuagint (Swete LXX):* `ἢ οὐκ ἐξεβάλετε τοὺς ἱερεῖς Κυρίου τοὺς υἱοὺς Ἀαρὼν καὶ τοὺς Λευείτας, καὶ ἐποιήσατε ἑαυτοῖς ἱερεῖς ἐκ τοῦ λαοῦ τῆς γῆς πάσης; ὁ προσπορευόμενος πληρῶσαι τὰς χεῖρας ἐκ μόσχων ἐκ βοῶν καὶ κριοῖς ἑπτά, καὶ ἐγίνετο εἰς ἱερέα τῷ μὴ ὄντι θεῷ.`
 
@@ -2545,7 +2545,7 @@
 
 - **Analytical (OAV):** But as-for us, YHWH [is] our God, and we have not forsaken him; and priests [are] ministering to YHWH, [the] sons of Aaron, and the Levites [are] at the work,
 - **Literary (OLV):** But as for us, Yahweh is our God, and we have not forsaken him. We have priests ministering to Yahweh who are sons of Aaron, and Levites for their service.
-- **Dynamic (ODV):** But as for us, Yahweh is our God, and we have not abandoned him. The priests who minister to Yahweh are descendants of Aaron, and the Levites attend to their duties.
+- **Dynamic (ODV):** As for us, Yahweh is our God, and we have not abandoned him. Our priests serving Yahweh are sons of Aaron, and the Levites attend to their work.
 - *Exegetical Note:* Masoretic paragraph start (4th of 6 in ch. 13). Preserves both occurrences of H3068 (יְהוָה: יְהוָה אֱלֹהֵינוּ and מְשָׁרְתִים לַיהוָה). Emphatic pronoun וַאֲנַחְנוּ (‘But as for us’) pivots from northern apostasy to Judah’s legitimate cultic order. Piel participle מְשָׁרְתִים (שָׁרַת H8334, ‘ministering’) pairs with בַּמְלָאכֶת (‘at the work/service’, מְלָאכָה H4399; Swete translates ἐν ταῖς ἐφημερίαις αὐτῶν, ‘in their priestly divisions’).
 - *Septuagint (Swete LXX):* `καὶ ἡμεῖς Κύριον τὸν θεὸν ἡμῶν οὐκ ἐνκατελίπομεν, καὶ οἱ ἱερεῖς αὐτοῦ λειτουργοῦσιν τῷ κυρίῳ οἱ υἱοὶ Ἀαρὼν καὶ οἱ Λευεῖται ἐν ταῖς ἐφημερίαις αὐτῶν·`
 
@@ -2554,7 +2554,7 @@
 
 - **Analytical (OAV):** and offering-up-in-smoke to YHWH burnt-offerings morning by morning and evening by evening, and incense of spices, and [the] row of bread upon the pure table, and the lampstand of gold and its lamps to burn evening by evening; for we [are] keeping the charge of YHWH our God, whereas you have forsaken him.
 - **Literary (OLV):** Every morning and every evening they offer up to Yahweh burnt offerings and fragrant incense, arrange the rows of bread on the pure table, and tend the golden lampstand so that its lamps burn every evening; for we keep the charge of Yahweh our God, whereas you have forsaken him.
-- **Dynamic (ODV):** Morning by morning and evening by evening they present burnt offerings and fragrant incense to Yahweh. They arrange the rows of sacred bread on the ceremonially pure table and light the lamps on the gold lampstand every evening. We are faithfully carrying out the duties required by Yahweh our God, whereas you have abandoned him.
+- **Dynamic (ODV):** Every morning and evening they present burnt offerings and fragrant incense to Yahweh. They set the rows of bread on the pure table and light the gold lampstand each evening. We keep the charge of Yahweh our God, while you have abandoned him.
 - *Exegetical Note:* Preserves both occurrences of H3068 (יְהוָה: לַיהוָה and מִשְׁמֶרֶת יְהוָה אֱלֹהֵינוּ). Summarizes the daily Aaronic sanctuary liturgy ordained in Exodus and Leviticus: morning and evening burnt offerings (עֹלוֹת H5930, Exod 29:38–42; distributive doubling בַּבֹּקֶר־בַּבֹּקֶר וּבָעֶרֶב־בָּעֶרֶב), fragrant incense (קְטֹרֶת־סַמִּים H7004 + H5561, Exod 30:7–8), rows of sacred bread (מַעֲרֶכֶת לֶחֶם H4635 + H3899) on the pure table (הַשֻּׁלְחָן הַטָּהוֹר H7979 + H2889, Lev 24:6), and lighting the golden lampstand (לְבָעֵר, Piel infinitive of בָּעַר I H1197, ‘to kindle/burn’, Exod 27:20–21). Swete’s Septuagint expands ‘our God’ to τοῦ θεοῦ τῶν πατέρων ἡμῶν (‘the God of our fathers’).
 - *Septuagint (Swete LXX):* `θυμιῶσιν τῷ κυρίῳ ὁλοκαύτωμα πρωὶ καὶ δείλης καὶ θυμίαμα συνθέσεως, καὶ προθέσεις ἄρτων ἐπὶ τῆς τραπέζης τῆς καθαρᾶς, καὶ ἡ λυχνία ἡ χρυσῆ καὶ οἱ λυχνοὶ τῆς καύσεως ἀνάψαι δείλης· ὅτι φυλάσσομεν ἡμεῖς τὰς φυλακὰς Κυρίου τοῦ θεοῦ τῶν πατέρων ἡμῶν, καὶ ὑμεῖς ἐνκατελίπετε αὐτόν.`
 
@@ -2563,7 +2563,7 @@
 
 - **Analytical (OAV):** And behold, with us at [our] head [is] God, and his priests and [the] trumpets of the war-blast to sound-an-alarm against you. Sons of Israel, do not fight against YHWH, God of your fathers, for you will not succeed.”
 - **Literary (OLV):** See, God is with us at our head, and his priests carry the battle trumpets to sound the alarm against you. Sons of Israel, do not fight against Yahweh, the God of your fathers, for you will not succeed.”
-- **Dynamic (ODV):** Look! God himself is with us at our head, along with his priests and their battle trumpets ready to sound the alarm against you. People of Israel, do not fight against Yahweh, the God of your ancestors, for you will not succeed.”
+- **Dynamic (ODV):** Look, God is with us at our head, and his priests carry battle trumpets to sound the alarm against you. Sons of Israel, do not fight Yahweh, the God of your fathers. You will not succeed.”
 - *Exegetical Note:* Climax of Abijah’s address (begun in v. 4), uniting holy-war imagery with Numbers 10:9: God stands with Judah בָרֹאשׁ (‘at the head’, רֹאשׁ H7218; Swete ἐν ἀρχῇ Κύριος, substituting ‘the Lord’ for MT הָאֱלֹהִים, H430), accompanied by the priestly silver clarions (חֲצֹצְרוֹת הַתְּרוּעָה H2689 + H8643) to sound the alarm (לְהָרִיעַ, Hiphil of רוּעַ H7321). Jussive אַל־תִּלָּחֲמוּ (Niphal of לָחַם I H3898, ‘fight’) warns against opposing Yahweh (H3068); Swete drops the negative particle, reading πολεμήσετε (‘you will fight’), and renders ‘against you’ as ἐφ᾽ ἡμᾶς (‘over us’). Closing verb תַצְלִיחוּ (Hiphil of צָלַח H6743) is a favorite Chronicler verb for divinely granted success.
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ μεθ᾽ ἡμῶν ἐν ἀρχῇ Κύριος καὶ οἱ ἱερεῖς αὐτοῦ καὶ αἱ σάλπιγγες τῆς σημασίας τοῦ σημαίνειν ἐφ᾽ ἡμᾶς· οἱ υἱοὶ τοῦ Ἰσραήλ, πολεμήσετε πρὸς Κύριον θεὸν τῶν πατέρων ἡμῶν, ὅτι οὐκ εὐοδώσεται ὑμῖν.`
 
@@ -2574,7 +2574,7 @@
 
 - **Analytical (OAV):** Now Jeroboam had sent-around the ambush to come from behind them; so they were in-front-of Judah, and the ambush [was] from behind them.
 - **Literary (OLV):** Jeroboam had sent an ambush around to come upon them from behind. Thus his troops were in front of Judah, and the ambush was behind them.
-- **Dynamic (ODV):** Meanwhile, Jeroboam had sent troops around to set an ambush from behind, so while his main army stood in front of Judah, the ambush lay behind them.
+- **Dynamic (ODV):** Jeroboam had sent an ambush around behind them. His main army stood in front of Judah, with the ambush behind.
 - *Exegetical Note:* Vav-disjunctive clause with fronted subject וְיָרָבְעָם + Hiphil qatal הֵסֵב (סָבַב H5437, ‘had brought/sent around’) supplies pluperfect tactical background concurrent with Abijah’s speech: Jeroboam answered theological rhetoric with a classic pincer maneuver (מַאֲרָב H3993, ‘ambush’; Swete τὸ ἔνεδρον).
 - *Septuagint (Swete LXX):* `καὶ Ἰεροβοὰμ ἀπέστρεψεν τὸ ἔνεδρον ἐλθεῖν αὐτῶν ἐκ τῶν ὄπισθεν, καὶ ἐγένετο ἔμπροσθεν Ἰούδα, καὶ τὸ ἔνεδρον ἐκ τῶν ὄπισθεν.`
 
@@ -2584,7 +2584,7 @@
 - *Ketiv/Qere:* Ketiv `מחצצרים` / Qere `מַחְצְרִים`
 - **Analytical (OAV):** And Judah turned, and behold, [for] them the battle [was] front and rear! And they cried-out to YHWH, and the priests [were] sounding-trumpets with the trumpets.
 - **Literary (OLV):** When Judah turned, the battle stood both before them and behind them. They cried out to Yahweh, and the priests sounded the trumpets.
-- **Dynamic (ODV):** When the men of Judah turned around and saw that the battle was both in front of them and behind them, they cried out to Yahweh, and the priests blew their trumpets.
+- **Dynamic (ODV):** When the men of Judah turned around, the battle was both ahead and behind them. They cried out to Yahweh, and the priests blew the trumpets.
 - *Exegetical Note:* Masoretic Ketiv/Qere (1st of 2 in ch. 13): Ketiv writes מחצצרים (reduplicated stem), whereas Qere reads מַחְצְרִים (Hiphil active participle of חָצַר H2690, ‘sounding trumpets’; Swete ἐσάλπισαν ταῖς σάλπιγξιν); the translation follows the Qere. Adverbial pair פָּנִים וְאָחוֹר (‘front and rear’, H6440 + H268) depicts complete encirclement, answered not by tactical counter-maneuver but by crying out to Yahweh (וַיִּצְעֲקוּ לַיהוָה, צָעַק H6817) and sounding the priestly trumpets (Num 10:9).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστρεψεν Ἰούδας, καὶ ἰδοὺ αὐτοῖς ὁ πόλεμος ἐκ τῶν ἔμπροσθεν καὶ ἐκ τῶν ὄπισθεν, καὶ ἐβόησαν πρὸς Κύριον, καὶ οἱ ἱερεῖς ἐσάλπισαν ταῖς σάλπιγξιν.`
 
@@ -2593,7 +2593,7 @@
 
 - **Analytical (OAV):** Then [the] men of Judah raised-a-battle-shout; and it came-to-be when [the] men of Judah raised-a-battle-shout, God struck-down Jeroboam and all Israel before Abijah and Judah.
 - **Literary (OLV):** Then the men of Judah raised the battle shout. And when the men of Judah shouted, God defeated Jeroboam and all Israel before Abijah and Judah.
-- **Dynamic (ODV):** Then the soldiers of Judah gave the battle cry, and at the sound of their shout, God routed Jeroboam and all Israel before Abijah and Judah.
+- **Dynamic (ODV):** Then the men of Judah raised the battle cry. As they shouted, God routed Jeroboam and all Israel before Abijah and Judah.
 - *Exegetical Note:* Collective singular אִישׁ יְהוּדָה (‘the men of Judah’) takes plural verb וַיָּרִיעוּ (Hiphil of רוּעַ H7321, ‘raised a battle shout’, echoing Josh 6:16, 20). Fronted subject in the vav-apodosis וְהָאֱלֹהִים נָגַף (‘God struck down/routed’, articular הָאֱלֹהִים H430 + Qal qatal of נָגַף H5062) highlights immediate divine intervention; Swete’s Septuagint renders הָאֱלֹהִים as Κύριος (‘the Lord’).
 - *Septuagint (Swete LXX):* `καὶ ἐβόησαν ἄνδρες Ἰούδα· καὶ ἐγένετο ἐν τῷ βοᾷν ἄνδρας Ἰουδά, καὶ Κύριος ἐπάταξεν τὸν Ἰεροβοὰμ καὶ τὸν Ἰσραὴλ ἐναντίον Ἀβιὰ καὶ Ἰούδα.`
 
@@ -2602,7 +2602,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel fled from before Judah, and God gave them into their hand.
 - **Literary (OLV):** The men of Israel fled before Judah, and God gave them into their hand.
-- **Dynamic (ODV):** The Israelites fled before Judah, and God handed them over to Judah.
+- **Dynamic (ODV):** The Israelites fled before Judah, and God handed them over.
 - *Exegetical Note:* Standard holy-war delivery formula וַיִּתְּנֵם אֱלֹהִים בְּיָדָם (‘and God gave them into their hand’, נָתַן H5414 + אֱלֹהִים H430 + יָד H3027). As in v. 15, Swete’s Septuagint substitutes Κύριος (‘the Lord’) for MT אֱלֹהִים.
 - *Septuagint (Swete LXX):* `καὶ ἔφυγον οἱ υἱοὶ Ἰσραὴλ ἀπὸ προσώπου Ἰούδα, καὶ παρέδωκεν αὐτοὺς Κύριος εἰς τὰς χεῖρας αὐτῶν.`
 
@@ -2611,7 +2611,7 @@
 
 - **Analytical (OAV):** And Abijah and his people struck among them a great slaughter; and there fell slain from Israel five-hundred thousand chosen men.
 - **Literary (OLV):** Abijah and his people dealt them a great slaughter, so that five hundred thousand chosen men of Israel fell slain.
-- **Dynamic (ODV):** Abijah and his troops inflicted a crushing blow on them, and five hundred thousand select men of Israel fell dead on the battlefield.
+- **Dynamic (ODV):** Abijah and his troops inflicted a heavy slaughter. Five hundred thousand select men of Israel fell dead.
 - *Exegetical Note:* Cognate construction וַיַּכּוּ ... מַכָּה רַבָּה (Hiphil of נָכָה H5221 + מַכָּה H4347, ‘struck a great blow/slaughter’). Plural adjective חֲלָלִים (חָלָל I H2491) denotes those ‘slain/pierced’ in combat (Swete τραυματίαι), distinct from homograph חָלָל II (‘profaned’).
 - *Septuagint (Swete LXX):* `καὶ ἐπάταξεν ἐν αὐτοῖς Ἀβιὰ καὶ ὁ λαὸς αὐτοῦ πληγὴν μεγάλην, καὶ ἔπεσον τραυματίαι ἀπὸ Ἰσραὴλ πεντακόσιαι χιλιάδες ἄνδρες δυνατοί.`
 
@@ -2620,7 +2620,7 @@
 
 - **Analytical (OAV):** Thus [the] sons of Israel were subdued at that time, and [the] sons of Judah prevailed, because they had relied upon YHWH, God of their fathers.
 - **Literary (OLV):** So the people of Israel were subdued at that time, while the people of Judah prevailed because they relied upon Yahweh, the God of their fathers.
-- **Dynamic (ODV):** In this way the Israelites were subdued at that time, while the people of Judah prevailed because they relied on Yahweh, the God of their ancestors.
+- **Dynamic (ODV):** So Israel was subdued at that time. Judah prevailed because they relied on Yahweh, the God of their fathers.
 - *Exegetical Note:* Summarizes the battle’s theological moral using two antithetical Chronicler verbs: Niphal וַיִּכָּנְעוּ (‘were subdued/humbled’, כָּנַע H3665; Swete ἐταπεινώθησαν) vs. Qal וַיֶּאֶמְצוּ (‘prevailed/grew strong’, אָמַץ H553). Causal clause כִּי נִשְׁעֲנוּ עַל־יְהוָה (Niphal of שָׁעַן H8172, literally ‘leaned/relied upon Yahweh’; Swete ἤλπισαν, ‘hoped’) introduces a hallmark faith verb that will anchor Asa’s victory (14:10) and later rebuke (16:7–8).
 - *Septuagint (Swete LXX):* `καὶ ἐταπεινώθησαν οἱ υἱοὶ Ἰσραὴλ ἐν τῇ ἡμέρᾳ ἐκείνῃ, καὶ κατίσχυσαν οἱ υἱοὶ Ἰούδα, ὅτι ἤλπισαν ἐπὶ Κύριον θεὸν τῶν πατέρων αὐτῶν.`
 
@@ -2630,7 +2630,7 @@
 - *Ketiv/Qere:* Ketiv `עפרון` / Qere `עֶפְרַיִן`
 - **Analytical (OAV):** And Abijah pursued after Jeroboam and captured from him cities: Bethel and its daughters, and Jeshanah and its daughters, and Ephrain and its daughters.
 - **Literary (OLV):** And Abijah pursued Jeroboam and took cities from him: Bethel with its villages, and Jeshanah with its villages, and Ephrain with its villages.
-- **Dynamic (ODV):** Abijah pursued Jeroboam and captured several cities from him: Bethel, Jeshanah, and Ephrain, together with their surrounding villages.
+- **Dynamic (ODV):** Abijah pursued Jeroboam and captured these cities from him: Bethel and its villages, Jeshanah and its villages, and Ephrain and its villages.
 - *Exegetical Note:* Masoretic Ketiv/Qere (2nd of 2 in ch. 13): Ketiv writes עפרון (‘Ephron’, supported by Swete Ἐφρών), whereas Qere reads עֶפְרַיִן (‘Ephrain’, H6085, linked to Ophrah/Ephraim northeast of Bethel, cf. John 11:54); the translation follows the Qere. Note that Bethel (בֵּית־אֵל H1008) was the southern seat of Jeroboam’s calf shrine (1 Kgs 12:29). Idiom בְּנוֹתֶיהָ (literally ‘its daughters’, בַּת H1323; Swete τὰς κώμας αὐτῆς) denotes dependent outlying villages. Swete’s Septuagint reads Κανά for MT יְשָׁנָה (‘Jeshanah’, H3466). Preposition מִמֶּנּוּ is third-person masculine singular (‘from him’, Jeroboam).
 - *Septuagint (Swete LXX):* `καὶ κατεδίωξεν Ἀβιὰ ὀπίσω Ἰεροβοὰμ καὶ προκατελάβετο παρ᾽ αὐτοῦ πόλεις, τὴν Βαιθὴλ καὶ τὰς κώμας αὐτῆς, καὶ τὴν Κανὰ καὶ τὰς κώμας αὐτῆς, καὶ τὴν Ἐφρὼν καὶ τὰς κώμας αὐτῆς.`
 
@@ -2639,7 +2639,7 @@
 
 - **Analytical (OAV):** And Jeroboam did not recover strength again in [the] days of Abijah; and YHWH struck him, and he died.
 - **Literary (OLV):** Jeroboam did not recover his power in the days of Abijah. And Yahweh struck him down, and he died.
-- **Dynamic (ODV):** Jeroboam never regained his strength during the rest of Abijah’s reign, and Yahweh struck him down so that he died.
+- **Dynamic (ODV):** Jeroboam never regained his power in Abijah’s lifetime. Yahweh struck him down, and he died.
 - *Exegetical Note:* Late biblical Hebrew idiom עָצַר כֹּחַ (‘retain/recover strength’, עָצַר H6113 + כֹּחַ H3581, ‘strength/power’; cf. 14:10; 22:9; Dan 10:8). MT uses the longer theophoric spelling אֲבִיָּהוּ (‘Abijah/Abijahu’, H29) here and in v. 21. Verb וַיִּגְּפֵהוּ (נָגַף H5062, ‘struck him down’) attributes Jeroboam’s eventual death (which occurred in Asa’s second year, 1 Kgs 15:25) directly to Yahweh’s judgment.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἔσχεν ἰσχὺν Ἰεροβοὰμ ἔτι πάσας τὰς ἡμέρας Ἀβιά, καὶ ἐπάταξεν αὐτὸν Κύριος, καὶ ἐτελεύτησεν.`
 
@@ -2648,7 +2648,7 @@
 
 - **Analytical (OAV):** But Abijah grew-strong, and he took for himself fourteen wives and fathered twenty-two sons and sixteen daughters.
 - **Literary (OLV):** But Abijah grew mighty. And he took fourteen wives and had twenty-two sons and sixteen daughters.
-- **Dynamic (ODV):** Meanwhile, Abijah grew powerful. He married fourteen wives and became the father of twenty-two sons and sixteen daughters.
+- **Dynamic (ODV):** Abijah grew powerful. He married fourteen wives and fathered twenty-two sons and sixteen daughters.
 - *Exegetical Note:* Masoretic paragraph start (5th of 6 in ch. 13). Hithpael וַיִּתְחַזֵּק (‘grew strong/powerful’, חָזַק H2388) and large royal family (thirty-eight children) serve in Chronicles as concrete markers of divine blessing (cf. 11:21; 1 Chr 25:5; 26:5). Idiom וַיִּשָּׂא־לוֹ נָשִׁים (‘took wives for himself’, נָשָׂא H5375) is characteristic of late biblical Hebrew (cf. 11:21; Ezra 9:2; Neh 13:25).
 - *Septuagint (Swete LXX):* `καὶ κατίσχυσεν Ἀβιά, καὶ ἔλαβεν ἑαυτῷ γυναῖκας δέκα τέσσαρας, καὶ ἐγέννησεν υἱοὺς εἴκοσι δύο καὶ θυγατέρας δέκα ἕξ.`
 
@@ -2657,7 +2657,7 @@
 
 - **Analytical (OAV):** Now [the] rest of [the] acts of Abijah, and his ways and his words, are written in [the] treatise [midrash] of the prophet Iddo.
 - **Literary (OLV):** The rest of the acts of Abijah, his ways and his sayings, are written in the treatise of the prophet Iddo.
-- **Dynamic (ODV):** The rest of the events of Abijah’s reign, including his deeds and his speeches, are recorded in the commentary of the prophet Iddo.
+- **Dynamic (ODV):** Abijah’s other acts, deeds, and sayings are recorded in the commentary of the prophet Iddo.
 - *Exegetical Note:* Masoretic paragraph start (6th of 6 in ch. 13). Contains the earliest canonical occurrence of מִדְרָשׁ (‘treatise/commentary/inquiry’, H4097, derived from דָּרַשׁ ‘inquire/investigate’; recurring in the Old Testament only at 24:27; Swete renders ἐπὶ βιβλίῳ, ‘in the book’). Here the term denotes an interpretive historical record or prophetic chronicle rather than the later rabbinic homiletic genre. Pairing וּדְרָכָיו וּדְבָרָיו (‘his ways and his words/sayings’) highlights Abijah’s memorable speech on Mount Zemaraim (vv. 4–12).
 - *Septuagint (Swete LXX):* `καὶ οἱ λοιποὶ λόγοι Ἀβιὰ καὶ αἱ πράξεις αὐτοῦ καὶ οἱ λόγοι αὐτοῦ γεγραμμένοι ἐπὶ βιβλίῳ τοῦ προφήτου Ἀδώ.`
 
@@ -2666,7 +2666,7 @@
 
 - **Analytical (OAV):** And Abijah lay-down with his fathers, and they buried him in [the] City of David, and Asa his son reigned in his place. In his days the land was-quiet ten years.
 - **Literary (OLV):** So Abijah slept with his fathers, and they buried him in the City of David. And Asa his son reigned in his place. In his days the land had rest for ten years.
-- **Dynamic (ODV):** Then Abijah rested with his ancestors and was buried in the City of David, and his son Asa succeeded him as king. During Asa’s reign, the land enjoyed peace for ten years.
+- **Dynamic (ODV):** Abijah rested with his ancestors and was buried in the City of David. His son Asa succeeded him. During Asa’s reign, the land had peace for ten years.
 - *Exegetical Note:* Corresponds to 14:1 in Swete’s Septuagint and traditional English versification (whereas Hebrew versification closes ch. 13 here, with a Masoretic open paragraph break following). Parallels 1 Kgs 15:8 while adding the Chronicler’s peace notice בְּיָמָיו שָׁקְטָה הָאָרֶץ עֶשֶׂר שָׁנִים (‘in his days the land was quiet ten years’, שָׁקַט H8252). Swete’s Septuagint (14:1) renders וַיִּשְׁכַּב as ἀπέθανεν (‘died’) and removes any ambiguity in ‘his days’ by explicitly naming Asa and Judah: ἐν ταῖς ἡμέραις Ἀσὰ ἡσύχασεν ἡ γῆ Ἰούδα ἔτη δέκα (‘in the days of Asa the land of Judah was quiet ten years’).
 
 # 2 Chronicles — Chapter 14
@@ -2687,7 +2687,7 @@
 
 - **Analytical (OAV):** And he removed the altars of foreignness and the high-places, and shattered the sacred-pillars, and hewed-down the Asherah-poles,
 - **Literary (OLV):** He removed the foreign altars and the high places, shattered the sacred pillars, and cut down the Asherah poles,
-- **Dynamic (ODV):** He tore away the foreign altars and the high places, smashed the sacred stone pillars, and chopped down the Asherah poles.
+- **Dynamic (ODV):** He removed the foreign altars and high places, smashed the sacred pillars, and cut down the Asherah poles.
 - *Exegetical Note:* Corresponds to 14:3 in Swete’s Septuagint and English versification. Verses 2–14 are unique to Chronicles, portraying Asa as a Deuteronomic reformer executing the purge commanded in Deut 7:5 and 12:3: removing מִזְבְּחוֹת הַנֵּכָר (‘foreign altars’, H4196 + H5236) and הַבָּמוֹת (‘the high places’, H1116), shattering הַמַּצֵּבוֹת (‘the standing stone pillars’, Piel שָׁבַר H7665 + H4676; Swete 14:3 τὰς στήλας), and hewing down הָאֲשֵׁרִים (‘the Asherah poles’, Piel גָּדַע H1438 + H842; Swete τὰ ἄλση, ‘the sacred groves’).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸ καλὸν καὶ τὸ εὐθὲς ἐνώπιον Κυρίου θεοῦ αὐτοῦ.`
 
@@ -2696,7 +2696,7 @@
 
 - **Analytical (OAV):** and he commanded Judah to seek YHWH, God of their fathers, and to do the law and the commandment.
 - **Literary (OLV):** and commanded Judah to seek Yahweh, the God of their fathers, and to observe the law and the commandment.
-- **Dynamic (ODV):** He commanded the people of Judah to seek Yahweh, the God of their ancestors, and to obey the law and its commands.
+- **Dynamic (ODV):** He ordered Judah to seek Yahweh, the God of their fathers, and to obey the law and its commands.
 - *Exegetical Note:* Corresponds to 14:4 in Swete’s Septuagint and English versification. Verb וַיֹּאמֶר followed by לְ + infinitive (‘said to Judah to seek’) is standard late biblical Hebrew for issuing a royal decree. Pairs the Chronicler’s core devotion verb לִדְרוֹשׁ (‘to seek’, דָּרַשׁ H1875) with comprehensive covenant obedience to הַתּוֹרָה וְהַמִּצְוָה (‘the law and the commandment’, collective singular H8451 + H4687; Swete 14:4 pluralizes the second noun as τὰς ἐντολάς).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστησεν τὰ θυσιαστήρια τῶν ἀλλοτρίων καὶ τὰ ὑψηλά, καὶ συνέτριψεν τὰς στήλας καὶ ἐξέκοψεν τὰ ἄλση,`
 
@@ -2705,7 +2705,7 @@
 
 - **Analytical (OAV):** And he removed from all [the] cities of Judah the high-places and the incense-altars; and the kingdom was-quiet before him.
 - **Literary (OLV):** He also removed the high places and the incense altars from all the cities of Judah, and the kingdom had rest under him.
-- **Dynamic (ODV):** He removed the high places and the incense altars from every city in Judah, and the kingdom enjoyed peace under his rule.
+- **Dynamic (ODV):** He removed the high places and incense altars from every town in Judah. The kingdom had peace under him.
 - *Exegetical Note:* Corresponds to 14:5 in Swete’s Septuagint and English versification. Plural הַחַמָּנִים (חַמָּן H2553, occurring in 2 Chronicles here and in 34:4, 7) is confirmed by Palmyrene and Nabataean epigraphy to denote ‘incense altars’ rather than the older etymological gloss ‘sun-pillars’. Swete’s Septuagint (14:5) renders הַבָּמוֹת as τὰ θυσιαστήρια (‘the altars’), הַחַמָּנִים as τὰ εἴδωλα (‘the idols’), and condenses וַתִּשְׁקֹט הַמַּמְלָכָה לְפָנָיו to καὶ εἰρήνευσεν (‘and had peace’). Compare 15:17, where Chronicles notes that high places remained ‘out of Israel’ rather than Judah.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τῷ Ἰούδᾳ ἐκζητῆσαι τὸν κύριον θεὸν τῶν πατέρων αὐτῶν καὶ ποιῆσαι τὸν νόμον καὶ τὰς ἐντολάς.`
 
@@ -2714,7 +2714,7 @@
 
 - **Analytical (OAV):** And he built cities of fortification in Judah, for the land was-quiet and there was no war with him in those years, because YHWH had given-rest to him.
 - **Literary (OLV):** He built fortified cities in Judah, for the land had rest. He had no war in those years, because Yahweh had given him rest.
-- **Dynamic (ODV):** Because the land was at peace, he built fortified cities throughout Judah. No one made war against him during those years, for Yahweh had given him rest.
+- **Dynamic (ODV):** Because the land was at peace, he built fortified towns in Judah. No one fought him in those years, because Yahweh had given him rest.
 - *Exegetical Note:* Corresponds to 14:6 in Swete’s Septuagint and English versification. Links faithful cultic reform directly to the Chronicler’s peace-and-building reward motif: שָׁקְטָה הָאָרֶץ (‘the land was quiet’, שָׁקַט H8252) and Hiphil הֵנִיחַ יְהוָה לוֹ (‘Yahweh had given him rest’, נוּחַ H5117, echoing Deut 12:10; 1 Chr 22:9). Swete’s Septuagint (14:6) omits the opening verb וַיִּבֶן (‘and he built’), leaving πόλεις τειχήρεις (‘walled cities’) syntactically attached to the preceding verse.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστησεν ἀπὸ πασῶν τῶν πόλεων Ἰούδα τὰ θυσιαστήρια καὶ τὰ εἴδωλα, καὶ εἰρήνευσεν.`
 
@@ -2723,7 +2723,7 @@
 
 - **Analytical (OAV):** And he said to Judah, “Let us build these cities and surround [them with] wall and towers, double-doors and bars; still the land [is] before us, because we have sought YHWH our God—we have sought [him], and he has given-rest to us from all-around.” So they built and prospered.
 - **Literary (OLV):** And he said to Judah, “Let us build these cities and surround them with walls and towers, gates and bars. The land is still open before us, because we have sought Yahweh our God; we have sought him, and he has given us rest on every side.” So they built and prospered.
-- **Dynamic (ODV):** He said to the people of Judah, “Let us fortify these cities and surround them with walls, towers, gates, and bars. The land is still securely ours because we have sought Yahweh our God. We have sought him, and he has given us peace on every side.” So they built and succeeded.
+- **Dynamic (ODV):** He told Judah, “Let us build these cities with walls, towers, gates, and bars. The land is still ours because we sought Yahweh our God. We sought him, and he has given us rest on every side.” So they built and succeeded.
 - *Exegetical Note:* Corresponds to 14:7 in Swete’s Septuagint and English versification. Hiphil וְנָסֵב (סָבַב H5437, ‘let us bring around / surround’) pairs with standard Iron Age defensive architecture: חוֹמָה (‘wall’, H2346), מִגְדָּלִים (‘towers’, H4026), dual דְּלָתַיִם (‘double-leafed gates/doors’, H1817), and בְּרִיחִים (‘locking bars’, H1280). Masculine suffix in עוֹדֶנּוּ הָאָרֶץ לְפָנֵינוּ (‘the land is still before us / at our disposal’) occurs with normally feminine אֶרֶץ (cf. Gen 13:6). Emphatic repetition כִּי דָרַשְׁנוּ אֶת־יְהוָה אֱלֹהֵינוּ דָּרַשְׁנוּ (‘because we have sought Yahweh our God, we have sought [him]’) reinforces covenant faithfulness; Swete (14:7) vocalizes the second verb with a suffix (דְּרָשָׁנוּ, ἐξεζήτησεν ἡμᾶς, ‘he sought us out’) and renders וַיִּבְנוּ וַיַּצְלִיחוּ (‘so they built and prospered’, צָלַח H6743) as καὶ εὐόδωσεν ἡμῖν (‘and he prospered us’).
 - *Septuagint (Swete LXX):* `πόλεις τειχήρεις ἐν γῇ Ἰούδα, ὅτι εἰρήνευσεν ἡ γῆ· καὶ οὐκ ἦν αὐτῷ πόλεμος ἐν τοῖς ἔτεσιν τούτοις, ὅτι κατέπαυσεν αὐτῷ Κύριος.`
 
@@ -2732,7 +2732,7 @@
 
 - **Analytical (OAV):** And Asa had an army bearing large-shield and spear from Judah, three hundred thousand, and from Benjamin, bearers of small-shield and drawers of [the] bow, two-hundred and eighty thousand; all these [were] mighty-men of valor.
 - **Literary (OLV):** Asa had an army of three hundred thousand from Judah, armed with large shields and spears, and two hundred and eighty thousand from Benjamin, carrying shields and drawing the bow; all of these were mighty men of valor.
-- **Dynamic (ODV):** Asa had an army of three hundred thousand men from Judah armed with large shields and spears, and two hundred and eighty thousand from Benjamin equipped with light shields and bows. All of them were skilled warriors.
+- **Dynamic (ODV):** Asa fielded three hundred thousand men from Judah with large shields and spears, and two hundred eighty thousand from Benjamin with light shields and bows. All were valiant warriors.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 14). Corresponds to 14:8 in Swete’s Septuagint and English versification. Distinguishes Judah’s heavy infantry carrying צִנָּה (‘large body-shield’, H6793; Swete θυρεούς) and רֹמַח (‘spear/lance’, H7420) from Benjamin’s renowned light archers carrying the smaller buckler מָגֵן (H4043; Swete πελτασταί) and drawing the bow (דֹרְכֵי קֶשֶׁת, literally ‘treaders of the bow’, bracing the bow with the foot to string it, דָּרַךְ H1869; cf. 1 Chr 8:40; 12:2). Swete’s Septuagint (14:8) records Benjamin’s contingent as 250,000 (διακόσιαι καὶ πεντήκοντα χιλιάδες) rather than MT’s 280,000.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τῷ Ἰούδᾳ Οἰκοδομήσωμεν τάς πόλεις ταύτας, καὶ ποιήσωμεν τείχη καὶ πύργους καὶ πύλας καὶ μοχλούς, ἐνώπιον τῆς γῆς κυριεύσομεν· ὅτι καθὼς ἐζητήσαμεν Κύριον θεὸν ἡμῶν, ἐξεζήτησεν ἡμᾶς, καὶ κατέπαυσεν ἡμᾶς κυκλόθεν καὶ εὐόδωσεν ἡμῖν.`
 
@@ -2743,7 +2743,7 @@
 
 - **Analytical (OAV):** Then Zerah the Cushite came-out against them with an army of a thousand thousands and three hundred chariots, and he came as-far-as Mareshah.
 - **Literary (OLV):** Then Zerah the Cushite came out against them with an army of a million men and three hundred chariots, and reached Mareshah.
-- **Dynamic (ODV):** Then Zerah the Cushite marched out against them with a vast army of a million men and three hundred chariots, advancing as far as Mareshah.
+- **Dynamic (ODV):** Zerah the Cushite marched out against them with an army of a million men and three hundred chariots, reaching Mareshah.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 14). Corresponds to 14:9 in Swete’s Septuagint and English versification. Zerah the Cushite (זֶרַח הַכּוּשִׁי H2226 + H3569; Swete Ζάρε ὁ Αἰθίοψ) was likely a Nubian military commander serving Egyptian interests or an Arabian/southern desert Cushite chieftain. Phrase אֶלֶף אֲלָפִים (‘a thousand thousands’, i.e., one million, the largest force named in the Old Testament) stresses humanly impossible odds; Swete (14:9) abbreviates to ἐν χιλιάσιν (‘in thousands’). Mareshah (מָרֵשָׁה H4762; Swete Μαρισήλ) guarded the southwestern Shephelah corridor (fortified by Rehoboam in 11:8).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο τῷ Ἀσὰ δύναμις ὁπλοφόρων αἰρόντων θυρεοὺς καὶ δόρατα ἐν γῇ Ἰούδα τριακόσιαι χιλιάδες, καὶ ἐν γῇ Βενιαμεὶν πελτασταὶ καὶ τοξόται διακόσιαι καὶ πεντήκοντα χιλιάδες, πάντες οὗτοι πολεμισταὶ δυνάμεως.`
 
@@ -2752,7 +2752,7 @@
 
 - **Analytical (OAV):** And Asa went-out before him, and they drew-up battle in [the] Valley of Zephathah at Mareshah.
 - **Literary (OLV):** Asa went out to meet him, and they drew up their lines of battle in the Valley of Zephathah at Mareshah.
-- **Dynamic (ODV):** Asa marched out to meet him, and they took up battle positions in the Valley of Zephathah near Mareshah.
+- **Dynamic (ODV):** Asa marched out to meet him, and they drew up battle lines in the Valley of Zephathah near Mareshah.
 - *Exegetical Note:* Corresponds to 14:10 in Swete’s Septuagint and English versification. Place name גֵיא צְפַתָה לְמָרֵשָׁה (‘the Valley of Zephathah at Mareshah’, H1516 + H6859) occurs only here in the Old Testament. Swete’s Septuagint (14:10) reads ἐν τῇ φάραγγι κατὰ βορρᾶν Μαρείσης (‘in the valley north of Mareshah’), reflecting a Vorlage or reading צָפוֹנָה (‘northward’) in place of MT צְפַתָה.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν ἐπ᾽ αὐτοὺς Ζάρε ὁ Αἰθίοψ ἐν δυνάμει, ἐν χιλιάσιν καὶ ἅρμασιν τριακοσίοις, καὶ ἦλθεν ἕως Μαρισήλ.`
 
@@ -2761,7 +2761,7 @@
 
 - **Analytical (OAV):** And Asa cried to YHWH his God and said, “YHWH, there is none beside you to help between [the] mighty and [him who has] no strength. Help us, YHWH our God, for upon you we rely, and in your name we have come against this multitude. YHWH, you [are] our God; let not mortal-man prevail against you.”
 - **Literary (OLV):** Then Asa cried out to Yahweh his God and said, “Yahweh, there is none besides you to help the powerless against the mighty. Help us, Yahweh our God, for we rely on you, and in your name we have come against this multitude. Yahweh, you are our God; let not mortal man prevail against you.”
-- **Dynamic (ODV):** Then Asa cried out to Yahweh his God, “Yahweh, no one besides you can help the powerless against the mighty. Help us, Yahweh our God, for we rely on you, and in your name we have marched out against this vast army. Yahweh, you are our God; do not let mere mortals prevail against you.”
+- **Dynamic (ODV):** Asa cried out to Yahweh his God, “Yahweh, no one besides you can help the weak against the strong. Help us, Yahweh our God, because we rely on you. In your name we have come against this army. Yahweh, you are our God. Do not let mortal man prevail against you.”
 - *Exegetical Note:* Corresponds to 14:11 in Swete’s Septuagint and English versification. Preserves all four occurrences of H3068 (יְהוָה) and all three occurrences of H430 (אֱלֹהִים) in MT. Compact confession אֵין־עִמְּךָ לַעְזוֹר בֵּין רַב לְאֵין כֹּחַ (literally ‘there is nothing/none with you to help between mighty and without strength’, כֹּחַ H3581) conveys either ‘there is none besides you to help the weak against the strong’ or ‘it makes no difference to you to help whether the strong or the weak’ (Swete 14:11 οὐκ ἀδυνατεῖ παρὰ σοὶ σώζειν ἐν πολλοῖς καὶ ἐν ὀλίγοις, echoing Jonathan in 1 Sam 14:6). Niphal נִשְׁעַנּוּ (שָׁעַן H8172, ‘we rely/lean upon’) echoes 13:18, and jussive אַל־יַעְצֹר עִמְּךָ אֱנוֹשׁ (עָצַר H6113, ‘prevail against’, + אֱנוֹשׁ H582, ‘frail mortal man’) contrasts human mortality with Yahweh’s sovereignty.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν Ἀσὰ εἰς συνάντησιν αὐτῷ, καὶ παρετάξατο πόλεμον ἐν τῇ φάραγγι κατὰ βορρᾶν Μαρείσης.`
 
@@ -2779,7 +2779,7 @@
 
 - **Analytical (OAV):** And Asa and the people who [were] with him pursued them as-far-as Gerar; and there fell from [the] Cushites so-that there was no survival for them, for they were shattered before YHWH and before his camp. And they carried-off very much spoil.
 - **Literary (OLV):** Asa and the people with him pursued them as far as Gerar, and the Cushites fell until they could not recover, for they were shattered before Yahweh and before his army. The men of Judah carried away very much spoil.
-- **Dynamic (ODV):** Asa and his troops pursued them all the way to Gerar, and so many Cushites fell that they could not recover; they were shattered before Yahweh and his army. Judah’s forces carried off a massive amount of plunder.
+- **Dynamic (ODV):** Asa and his troops pursued them to Gerar. So many Cushites fell that they could not recover. They were shattered before Yahweh and his army, and Judah carried off much plunder.
 - *Exegetical Note:* Corresponds to 14:13 in Swete’s Septuagint and English versification. Noun מִחְיָה (H4241, ‘preservation of life / recovery’) in לְאֵין לָהֶם מִחְיָה signifies total military collapse with no capacity to rally (Swete 14:13 ὥστε μὴ εἶναι ἐν αὐτοῖς περιποίησιν). Phrase לִפְנֵי־יְהוָה וְלִפְנֵי מַחֲנֵהוּ (‘before Yahweh and before his camp/army’, מַחֲנֶה H4264) presents Judah’s troops (or Yahweh’s heavenly host) as fighting under divine command. Gerar (גְּרָר H1642) lay on the southwestern Philistine-Negeb frontier; Swete reads Γεδώρ (‘Gedor’) through classic Hebrew dalet/resh confusion.
 - *Septuagint (Swete LXX):* `καὶ ἐπάταξεν Κύριος τοὺς Αἰθίοπας ἐναντίον Ἰούδα, καὶ ἔφυγον Αἰθίοπες,`
 
@@ -2788,7 +2788,7 @@
 
 - **Analytical (OAV):** And they struck all the cities around Gerar, for [the] dread of YHWH was upon them; and they plundered all the cities, for much plunder was in them.
 - **Literary (OLV):** And they struck all the cities around Gerar, for the dread of Yahweh fell upon them. They plundered all the cities, for there was great plunder in them.
-- **Dynamic (ODV):** They also attacked all the towns surrounding Gerar, because the terror of Yahweh had fallen on them, and they looted all those towns, for they held a wealth of plunder.
+- **Dynamic (ODV):** They struck all the towns around Gerar because the dread of Yahweh had fallen on them. They looted every town, finding abundant plunder.
 - *Exegetical Note:* Corresponds to 14:14 in Swete’s Septuagint and English versification. Phrase פַחַד־יְהוָה (‘the dread/terror of Yahweh’, H6343; Swete 14:14 ἔκστασις Κυρίου) is a recurring Chronicler holy-war motif paralyzing surrounding peoples (cf. 17:10; 20:29; 1 Sam 11:7). Preserves the Hebrew cognate wordplay וַיָּבֹזּוּ ... כִּי־בִזָּה רַבָּה (בָּזַז H962, ‘plundered’, + בִּזָּה H961, ‘plunder’). Swete again reads Γεδώρ for Gerar.
 - *Septuagint (Swete LXX):* `καὶ κατεδίωξεν Ἀσὰ καὶ ὁ λαὸς αὐτοῦ ἕως Γεδώρ· καὶ ἔπεσον Αἰθίοπες ὥστε μὴ εἶναι ἐν αὐτοῖς περιποίησιν, ὅτι συνετρίβησαν ἐνώπιον Κυρίου καὶ ἐναντίον τῆς δυνάμεως αὐτοῦ· καὶ ἐσκύλευσαν σκῦλα πολλά.`
 
@@ -2797,7 +2797,7 @@
 
 - **Analytical (OAV):** And also [the] tents of livestock they struck, and they captured sheep-and-goats in abundance and camels, and returned to Jerusalem.
 - **Literary (OLV):** They also struck the tents of those who had livestock and carried away sheep and goats in abundance, as well as camels. Then they returned to Jerusalem.
-- **Dynamic (ODV):** They also raided the camps of the herdsmen, capturing large flocks of sheep and goats along with camels, and then returned to Jerusalem.
+- **Dynamic (ODV):** They also raided the herdsmen’s camps, taking many sheep, goats, and camels before returning to Jerusalem.
 - *Exegetical Note:* Corresponds to 14:15 in Swete’s Septuagint and English versification. Construct אָהֳלֵי מִקְנֶה (‘tents of livestock’, H168 + H4735) refers to pastoral nomadic encampments allied with the Cushites along the southern desert rim, confirmed by the capture of גְמַלִּים (‘camels’, H1581). Remarkably, Swete’s Septuagint (14:15: καί γε σκηνὰς κτήσεων, τοὺς Ἀμαζονεῖς, ἐξέκοψαν, καὶ ἔλαβον πρόβατα πολλὰ καὶ καμήλους, καὶ ἐπέστρεψαν εἰς Ἰερουσαλήμ) inserts the intriguing appositional gloss τοὺς Ἀμαζονεῖς (‘the Amazons’ or Alimazoneis), most likely an early Greek textual corruption of the nomadic Meunites (הַמְּעוּנִים, cf. 20:1; 26:7).
 - *Septuagint (Swete LXX):* `καὶ ἐξέκοψαν τὰς κώμας αὐτῶν κύκλῳ Γεδώρ, ὅτι ἐγενήθη ἔκστασις Κυρίου ἐπ᾽ αὐτούς, καὶ ἐσκύλευσαν πάσας τὰς πόλεις αὐτοῦ, ὅτι πολλὰ σκῦλα ἐγενήθη αὐτοῖς·`
 
@@ -2810,7 +2810,7 @@
 
 - **Analytical (OAV):** Now Azariah son of Oded—[the] Spirit of God came upon him,
 - **Literary (OLV):** The Spirit of God came upon Azariah the son of Oded,
-- **Dynamic (ODV):** Then the Spirit of God came upon Azariah son of Oded,
+- **Dynamic (ODV):** The Spirit of God came upon Azariah son of Oded,
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 15: vv. 1, 3, 8, 10). Chapter 15 overview: 19 prose verses (252 Hebrew words), 10 occurrences of the Tetragrammaton (H3068: vv. 2, 4, 8 [2×], 9, 11, 12, 13, 14, 15), 8 occurrences of Elohim (H430: vv. 1, 3, 4, 6, 9, 12, 13, 18), zero occurrences of H3069, H3050, or H136, zero Ketiv/Qere variants, and full 19/19 coverage in Swete’s Septuagint. Verses 1–15 are unique to Chronicles. Fronted subject וַעֲזַרְיָהוּ בֶּן־עוֹדֵד (‘Azariah son of Oded’, H5838 + H5752) introduces an otherwise unattested prophet empowered by רוּחַ אֱלֹהִים (‘the Spirit of God’, H7307 + H430; Swete renders πνεῦμα Κυρίου, ‘Spirit of the Lord’). On the textual relationship with v. 8 (‘Oded the prophet’), see note at 15:8.
 - *Septuagint (Swete LXX):* `Καὶ Ἀζαρίας υἱὸς Ὠδήδ, ἐγένετο ἐπ᾽ αὐτὸν πνεῦμα Κυρίου.`
 
@@ -2819,7 +2819,7 @@
 
 - **Analytical (OAV):** and he went-out before Asa and said to him, “Hear me, Asa and all Judah and Benjamin! YHWH [is] with you while you are with him; and if you seek him, he will be-found by you, but if you forsake him, he will forsake you.
 - **Literary (OLV):** and he went out to meet Asa and said to him, “Hear me, Asa, and all Judah and Benjamin: Yahweh is with you as long as you are with him. If you seek him, he will be found by you; yet if you forsake him, he will forsake you.
-- **Dynamic (ODV):** and he went out to meet Asa and said to him, “Listen to me, Asa, and all Judah and Benjamin! Yahweh is with you as long as you stay with him. If you seek him, he will let himself be found by you, but if you abandon him, he will abandon you.
+- **Dynamic (ODV):** who went out to meet Asa and said, “Listen to me, Asa, and all Judah and Benjamin! Yahweh is with you while you are with him. If you seek him, he will be found by you. If you abandon him, he will abandon you.
 - *Exegetical Note:* Programmatic summary of the Chronicler’s theology of immediate reciprocity (echoing David’s charge to Solomon in 1 Chr 28:9), opening Azariah’s oracle (vv. 2–7). Balances three rhythmic clauses: mutual presence (יְהוָה עִמָּכֶם בִּהְיוֹתְכֶם עִמּוֹ), seeking and finding (דָּרַשׁ H1875 + Niphal יִמָּצֵא, מָצָא H4672, ‘will be found / let himself be found’), and mutual abandonment (עָזַב H5800). Swete’s Septuagint compresses the opening address to εἰς ἀπάντησιν αὐτῶν ἐν παντὶ Ἰούδᾳ καὶ Βενιαμείν and shifts ‘while you are with him’ to first-person plural (ἡμᾶς).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν εἰς ἀπάντησιν αὐτῶν ἐν παντὶ Ἰούδᾳ καὶ Βενιαμείν, καὶ εἶπεν Κύριος μεθ᾽ ὑμῶν ἐν τῷ εἶναι ἡμᾶς μετ᾽ αὐτοῦ· καὶ ἐὰν ἐκζητήσητε αὐτόν, εὑρεθήσεται ὑμῖν· καὶ ἐὰν καταλίπητε αὐτόν, ἐνκαταλείψει ὑμᾶς.`
 
@@ -2828,7 +2828,7 @@
 
 - **Analytical (OAV):** And for many days Israel [was] without [the] true God, and without a teaching priest, and without law.
 - **Literary (OLV):** For a long time Israel was without the true God, and without a teaching priest, and without law.
-- **Dynamic (ODV):** For a long time Israel lived without the true God, without a priest to teach them, and without the law.
+- **Dynamic (ODV):** Israel lived a long time without the true God, without a teaching priest, and without law.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 15). Verbless opening וְיָמִים רַבִּים לְיִשְׂרָאֵל (‘and many days [were/belong] to Israel’) carries deliberate temporal resonance—recalling the chaotic era of the Judges (cf. Judg 21:25), mirroring northern Israel’s contemporary apostasy, and echoing prophetic exile warnings (Hos 3:4). Phrase אֱלֹהֵי אֱמֶת (‘God of truth / true God’, H430 + H571) pairs with כֹּהֵן מוֹרֶה (‘a teaching priest’, Hiphil active participle of יָרָה III H3384, ‘teach/instruct’, cognate with תוֹרָה H8451, ‘law/instruction’; cf. Deut 33:10; Mic 3:11). Swete’s Septuagint omits וּלְלֹא כֹּהֵן מוֹרֶה (‘and without a teaching priest’) entirely.
 - *Septuagint (Swete LXX):* `καὶ ἡμέραι πολλαὶ τῷ Ἰσραὴλ ἐν οὐ θεῷ ἀληθινῷ καὶ ἐν οὐ νόμῳ.`
 
@@ -2837,7 +2837,7 @@
 
 - **Analytical (OAV):** Yet in its distress it turned to YHWH, God of Israel, and they sought him, and he was found by them.
 - **Literary (OLV):** But when in their distress they turned to Yahweh, the God of Israel, and sought him, he was found by them.
-- **Dynamic (ODV):** Yet whenever they turned in their distress to Yahweh, the God of Israel, and sought him, he let himself be found by them.
+- **Dynamic (ODV):** Yet when they turned in distress to Yahweh, the God of Israel, and sought him, he was found by them.
 - *Exegetical Note:* Noun צַר (צַר II H6862, ‘distress/straits’, distinct from homograph ‘flint’) in בַּצַּר־לוֹ (‘in its/their distress’) echoes Deut 4:30. MT shifts naturally from collective singular Israel (וַיָּשָׁב ... לוֹ) to plural verbs and suffixes (וַיְבַקְשֻׁהוּ ... לָהֶם, Piel בָּקַשׁ H1245 + Niphal מָצָא H4672). Swete’s Septuagint interprets vv. 3–6 prospectively as future prophecy, reading ἐπιστρέψει αὐτοὺς (‘he will turn them’) while omitting בַּצַּר־לוֹ and וַיְבַקְשֻׁהוּ.
 - *Septuagint (Swete LXX):* `καὶ ἐπιστρέψει αὐτοὺς ἐπὶ Κύριον θεὸν Ἰσραήλ, καὶ εὑρεθήσεται αὐτοῖς.`
 
@@ -2846,7 +2846,7 @@
 
 - **Analytical (OAV):** And in those times there was no peace for the one going-out or for the one coming-in, for great tumults [were] upon all [the] inhabitants of the lands.
 - **Literary (OLV):** In those times there was no peace for those who went out or for those who came in, for great disturbances afflicted all the inhabitants of the lands.
-- **Dynamic (ODV):** In those days it was not safe to travel about, for widespread turmoil afflicted all the inhabitants of the surrounding lands.
+- **Dynamic (ODV):** In those times travel was unsafe, because great turmoil afflicted everyone in the lands.
 - *Exegetical Note:* Merism לַיּוֹצֵא וְלַבָּא (‘for the one going out and for the one coming in’, Qal participles of יָצָא H3318 and בּוֹא H935) denotes safe daily travel and commerce (echoing Judg 5:6 and Zech 8:10). Plural מְהוּמֹת רַבּוֹת (‘great tumults/disturbances’, מְהוּמָה H4103) prepares for its cognate verb הֲמָמָם in v. 6; Swete’s Septuagint renders the phrase as ἔκστασις Κυρίου (‘panic of the Lord’, echoing 14:13).
 - *Septuagint (Swete LXX):* `καὶ ἐν ἐκείνῳ τῷ καιρῷ οὐκ ἔστιν εἰρήνη τῷ εἰσπορευομένῳ καὶ τῷ ἐκπορευομένῳ, ὅτι ἔκστασις Κυρίου ἐπὶ πάντας τοὺς κατοικοῦντας χώρας.`
 
@@ -2855,7 +2855,7 @@
 
 - **Analytical (OAV):** And they were crushed, nation by nation and city by city, for God threw-them-into-panic with every distress.
 - **Literary (OLV):** Nation was shattered against nation and city against city, for God troubled them with every sort of distress.
-- **Dynamic (ODV):** Nation was crushed by nation and city by city, because God threw them into confusion with every kind of calamity.
+- **Dynamic (ODV):** Nation crushed nation and city crushed city, because God troubled them with every kind of distress.
 - *Exegetical Note:* Pual qatal וְכֻתְּתוּ (כָּתַת H3807, ‘were beaten/crushed to pieces’; Swete renders prospectively πολεμήσει, ‘will make war’) depicts social fragmentation, attributed to God’s holy-war verb הֲמָמָם (הָמַם H2000, ‘threw into confusion/panic’, cognate with מְהוּמֹת in v. 5; cf. Exod 14:24; Josh 10:10) בְּכָל־צָרָה (‘with every distress’, צָרָה H6869).
 - *Septuagint (Swete LXX):* `καὶ πολεμήσει ἔθνος πρὸς ἔθνος καὶ πόλις πρὸς πόλιν, ὅτι ὁ θεὸς ἐξέστησεν αὐτοὺς ἐν πάσῃ θλίψει.`
 
@@ -2864,7 +2864,7 @@
 
 - **Analytical (OAV):** But as-for you, be-strong and let not your hands drop-limp, for there is a reward for your work.”
 - **Literary (OLV):** But as for you, take courage, and do not let your hands grow limp, for your work will be rewarded.”
-- **Dynamic (ODV):** But as for you, stay strong and do not lose heart, for your labor will be rewarded.”
+- **Dynamic (ODV):** As for you, stay strong and do not lose heart. Your work will be rewarded.”
 - *Exegetical Note:* Concludes Azariah’s oracle (begun in v. 2) with emphatic pronoun וְאַתֶּם (‘But as for you’) and covenant encouragement: imperative חִזְקוּ (חָזַק H2388, ‘be strong’) + idiom אַל־יִרְפּוּ יְדֵיכֶם (‘let not your hands drop limp / lose heart’, רָפָה H7503; cf. Zeph 3:16; Neh 6:9). Promise כִּי יֵשׁ שָׂכָר לִפְעֻלַּתְכֶם (‘for there is a reward for your work’, שָׂכָר H7939 + פְּעֻלָּה H6468) directly echoes Jer 31:16.
 - *Septuagint (Swete LXX):* `καὶ ὑμεῖς ἰσχύσατε καὶ μὴ ἐκλυέσθωσαν αἱ χεῖρες ὑμῶν, ὅτι ἔστιν μισθὸς τῇ ἐργασίᾳ ὑμῶν.`
 
@@ -2875,7 +2875,7 @@
 
 - **Analytical (OAV):** And when Asa heard these words and the prophecy [of] Oded the prophet, he strengthened-himself and removed the detestable-idols from all [the] land of Judah and Benjamin and from the cities which he had captured from [the] hill-country of Ephraim, and he renewed the altar of YHWH which [was] before [the] vestibule of YHWH.
 - **Literary (OLV):** As soon as Asa heard these words, the prophecy of Oded the prophet, he took courage and put away the detestable idols from all the land of Judah and Benjamin and from the cities that he had taken in the hill country of Ephraim, and he repaired the altar of Yahweh that stood before the vestibule of Yahweh.
-- **Dynamic (ODV):** When Asa heard these words and the prophecy of the prophet Oded, he took courage and swept away the detestable idols from all the land of Judah and Benjamin and from the cities he had captured in the hill country of Ephraim. He also restored the altar of Yahweh in front of the vestibule of Yahweh’s temple.
+- **Dynamic (ODV):** When Asa heard these words, the prophecy of Oded the prophet, he took courage. He removed the detestable idols from all Judah and Benjamin and from the towns captured in Ephraim’s hill country. He also repaired Yahweh’s altar in front of the vestibule of Yahweh’s temple.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 15). Preserves both occurrences of H3068 (יְהוָה: מִזְבַּח יְהוָה and אוּלָם יְהוָה). Textual crux: MT reads וְהַנְּבוּאָה עֹדֵד הַנָּבִיא (absolute articular ‘and the prophecy’ followed abruptly by ‘Oded the prophet’, matching Swete τὴν προφητείαν Ἀδὰδ τοῦ προφήτου), contrasting with v. 1 (‘Azariah son of Oded’); this reflects either an ancient scribal omission of ‘Azariah son of’ or a shortened attribution to the prophetic household of Oded. Hithpael הִתְחַזַּק (‘strengthened himself / took courage’, חָזַק H2388) directly answers חִזְקוּ in v. 7. Noun הַשִּׁקּוּצִים (‘the detestable things/idols’, H8251; Swete τὰ βδελύγματα) and Piel וַיְחַדֵּשׁ (‘renewed/repaired’, חָדַשׁ H2318) describe restoring the bronze burnt-offering altar before אוּלָם יְהוָה (‘the vestibule/porch of Yahweh’, H197; Swete τοῦ ναοῦ Κυρίου).
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ ἀκοῦσαι τοὺς λόγους τούτους καὶ τὴν προφητείαν Ἀδὰδ τοῦ προφήτου, καὶ κατίσχυσεν καὶ ἐξέβαλεν τὰ βδελύγματα ἀπὸ πάσης τῆς γῆς Ἰούδα καὶ Βενιαμεὶν καὶ ἀπὸ τῶν πόλεων ὧν κατέσχεν ἐν ὄρει Ἐφράιμ, καὶ ἀνεκαίνισεν τὸ θυσιαστήριον Κυρίου ὃ ἦν ἔμπροσθεν τοῦ ναοῦ Κυρίου.`
 
@@ -2884,7 +2884,7 @@
 
 - **Analytical (OAV):** And he gathered all Judah and Benjamin and those sojourning with them from Ephraim and Manasseh and from Simeon, for they had defected to him from Israel in abundance when they saw that YHWH his God [was] with him.
 - **Literary (OLV):** And he gathered all Judah and Benjamin, and those from Ephraim, Manasseh, and Simeon who were residing with them, for great numbers had deserted to him from Israel when they saw that Yahweh his God was with him.
-- **Dynamic (ODV):** Then he assembled all Judah and Benjamin, together with the people from Ephraim, Manasseh, and Simeon who were living among them, for large numbers from Israel had come over to his side when they saw that Yahweh his God was with him.
+- **Dynamic (ODV):** He gathered all Judah and Benjamin, plus those from Ephraim, Manasseh, and Simeon living among them. Many Israelites had defected to him when they saw that Yahweh his God was with him.
 - *Exegetical Note:* Participle הַגָּרִים (Qal active participle of גּוּר I H1481, ‘those sojourning/residing’, distinct from homograph גּוּר III ‘dread’; Swete τοὺς προσηλύτους τοὺς παροικοῦντας) designates northern Israelites who relocated south. Military-political idiom נָפְלוּ עָלָיו (literally ‘fell to him’, נָפַל H5307; cf. 1 Chr 12:19–20; Jer 21:9; Swete προσετέθησαν πρὸς αὐτόν) means ‘defected/rallied to his allegiance’. Including Simeon (geographically embedded in southern Judah yet often aligned with northern traditions, cf. 34:6) highlights pan-Israelite unity drawn by visible divine favor.
 - *Septuagint (Swete LXX):* `καὶ ἐξεκκλησίασεν τὸν Ἰούδαν καὶ Βενιαμεὶν καὶ τοὺς προσηλύτους τοὺς παροικοῦντας μετ᾽ αὐτοῦ ἀπὸ Ἐφράιμ καὶ ἀπὸ Μανασσὴ καὶ ἀπὸ Συμεών, ὅτι προσετέθησαν πρὸς αὐτὸν πολλοὶ τοῦ Ἰσραὴλ ἐν τῷ ἰδεῖν αὐτοὺς ὅτι Κύριος ὁ θεὸς αὐτοῦ μετ᾽ αὐτοῦ.`
 
@@ -2902,7 +2902,7 @@
 
 - **Analytical (OAV):** And they sacrificed to YHWH on that day from the spoil [which] they had brought: seven hundred cattle and seven thousand sheep-and-goats.
 - **Literary (OLV):** They sacrificed to Yahweh on that day from the spoil that they had brought seven hundred oxen and seven thousand sheep and goats.
-- **Dynamic (ODV):** On that day they sacrificed to Yahweh from the plunder they had brought back seven hundred cattle and seven thousand sheep and goats.
+- **Dynamic (ODV):** That day they sacrificed to Yahweh from their plunder: seven hundred cattle and seven thousand sheep and goats.
 - *Exegetical Note:* Asyndetic relative clause מִן־הַשָּׁלָל הֵבִיאוּ (‘from the spoil [which] they had brought’, linking directly back to the Cushite plunder of 14:12–14). Offerings in multiples of seven—700 cattle (בָּקָר H1241) and 7,000 sheep and goats (צֹאן H6629)—resonate symbolically with the Hebrew root for ‘swear an oath’ (שָׁבַע H7650 in v. 14). Swete’s Septuagint reads singular verbs (ἔθυσεν ... ἤνεγκεν), attributing the offering directly to Asa.
 - *Septuagint (Swete LXX):* `καὶ ἔθυσεν τῷ κυρίῳ ἐν ἐκείνῃ τῇ ἡμέρᾳ ὧν ἤνεγκεν, μόσχους ἑπτακοσίους καὶ πρόβατα ἑπτακισχίλια.`
 
@@ -2911,7 +2911,7 @@
 
 - **Analytical (OAV):** And they entered into the covenant to seek YHWH, God of their fathers, with all their heart and with all their soul,
 - **Literary (OLV):** And they entered into a covenant to seek Yahweh, the God of their fathers, with all their heart and with all their soul,
-- **Dynamic (ODV):** They entered into a solemn covenant to seek Yahweh, the God of their ancestors, with all their heart and with all their soul,
+- **Dynamic (ODV):** They made a covenant to seek Yahweh, the God of their fathers, with all their heart and soul.
 - *Exegetical Note:* Idiom וַיָּבֹאוּ בַבְּרִית (‘entered into the covenant’, בּוֹא H935 + בְּרִית H1285; cf. Deut 29:11 [EV 29:12]; Jer 34:10; Swete singular διῆλθεν ἐν διαθήκῃ) adapts the Shema devotion formula of Deut 6:5 (בְּכָל־לְבָבָם וּבְכָל־נַפְשָׁם, ‘with all their heart and with all their soul’, H3824 + H5315) to the Chronicler’s motif of seeking Yahweh (דָּרַשׁ H1875).
 - *Septuagint (Swete LXX):* `καὶ διῆλθεν ἐν διαθήκῃ ζητῆσαι Κύριον θεὸν τῶν πατέρων αὐτῶν ἐξ ὅλης τῆς καρδίας καὶ ἐξ ὅλης τῆς ψυχῆς.`
 
@@ -2920,7 +2920,7 @@
 
 - **Analytical (OAV):** and [that] whoever would not seek YHWH, God of Israel, should be put-to-death, whether small or great, whether man or woman.
 - **Literary (OLV):** and that whoever would not seek Yahweh, the God of Israel, should be put to death, whether young or old, man or woman.
-- **Dynamic (ODV):** and agreed that anyone who refused to seek Yahweh, the God of Israel, was to be put to death, whether small or great, man or woman.
+- **Dynamic (ODV):** Anyone who would not seek Yahweh, the God of Israel, would be put to death, young or old, man or woman.
 - *Exegetical Note:* Hophal יוּמָת (מוּת H4191, ‘shall/should be put to death’) echoes the Deuteronomic capital sanction against apostasy and idolatry (Deut 13:6–16; 17:2–7), enforced impartially across two inclusive merisms: לְמִן־קָטֹן וְעַד־גָּדוֹל (‘from small/young to great/old’, H6996 + H1419; Swete ἀπὸ νεωτέρου ἕως πρεσβυτέρου) and לְמֵאִישׁ וְעַד־אִשָּׁה (‘from man to woman’, H376 + H802).
 - *Septuagint (Swete LXX):* `καὶ πᾶς ὃς ἐὰν μὴ ἐκζητήσῃ Κύριον θεὸν Ἰσραήλ, ἀποθανειται ἀπὸ νεωτέρου ἕως πρεσβυτέρου, ἀπὸ ἀνδρὸς ἕως γυναικός.`
 
@@ -2929,7 +2929,7 @@
 
 - **Analytical (OAV):** And they swore to YHWH with a loud voice, and with shouting, and with trumpets, and with ram’s-horns.
 - **Literary (OLV):** They took an oath to Yahweh with a loud voice and with shouting, with trumpets and with ram’s horns.
-- **Dynamic (ODV):** They swore their oath to Yahweh with a loud voice, with joyful shouts, and with the sound of trumpets and ram’s horns.
+- **Dynamic (ODV):** They swore their oath to Yahweh loudly, with shouting, trumpets, and ram’s horns.
 - *Exegetical Note:* Niphal וַיִּשָּׁבְעוּ (‘swore an oath’, שָׁבַע H7650) is accompanied by celebratory acclamation (תְּרוּעָה H8643) and both distinct Hebrew wind instruments: the hammered metal priestly trumpets (חֲצֹצְרוֹת H2689) and curved ram’s horns (שׁוֹפָרוֹת H7782). Swete’s Septuagint collapses the last three nouns into a single phrase, καὶ ἐν σάλπιγξιν (‘and with trumpets’).
 - *Septuagint (Swete LXX):* `καὶ ὤμοσαν ἐν Κυρίῳ ἐν φωνῇ μεγάλῃ καὶ ἐν σάλπιγξιν.`
 
@@ -2938,7 +2938,7 @@
 
 - **Analytical (OAV):** And all Judah rejoiced over the oath, for with all their heart they had sworn, and with all their desire they had sought him, and he was found by them; and YHWH gave-rest to them from all-around.
 - **Literary (OLV):** And all Judah rejoiced over the oath, for they had sworn with all their heart and had sought him with their whole desire, and he was found by them, and Yahweh gave them rest all around.
-- **Dynamic (ODV):** All Judah rejoiced over the oath, because they had sworn it wholeheartedly and had sought him with eager devotion. He let himself be found by them, and Yahweh gave them peace on every side.
+- **Dynamic (ODV):** All Judah rejoiced over the oath. They had sworn wholeheartedly and sought him eagerly. He was found by them, and Yahweh gave them rest all around.
 - *Exegetical Note:* Preserves the Hebrew root pairing of הַשְּׁבוּעָה (‘the oath’, H7621) and נִשְׁבָּעוּ (‘they had sworn’, H7650), joined with רְצוֹנָם (‘their desire/willingness’, רָצוֹן H7522; Swete ἐν πάσῃ θελήσει) and Piel בִּקְשֻׁהוּ (‘sought him’, H1245). Closing clauses וַיִּמָּצֵא לָהֶם (‘and he was found by them’) and וַיָּנַח יְהוָה לָהֶם מִסָּבִיב (‘and Yahweh gave them rest all around’) directly fulfill Azariah’s promise in v. 2 and echo 14:6.
 - *Septuagint (Swete LXX):* `καὶ ηὐφράνθησαν πᾶς Ἰουδὰ περὶ τοῦ ὅρκου, ὅτι ἐξ ὅλης τῆς ψυχῆς ὤμοσαν, καὶ ἐν πάσῃ θελήσει ἐζήτησαν αὐτόν, καὶ εὑρέθη αὐτοῖς, καὶ κατέπαυσεν αὐτοῖς Κύριος κυκλόθεν.`
 
@@ -2949,7 +2949,7 @@
 
 - **Analytical (OAV):** And also Maacah, mother of King Asa, he removed her from [being] queen-mother, because she had made for Asherah a repulsive-image; and Asa cut-down her repulsive-image and crushed [it] fine and burned [it] in [the] Wadi Kidron.
 - **Literary (OLV):** Even Maacah, the mother of King Asa, he removed from being queen mother because she had made a repulsive image for Asherah. Asa cut down her repulsive image, crushed it to dust, and burned it at the Brook Kidron.
-- **Dynamic (ODV):** King Asa even removed his grandmother Maacah from her position as queen mother because she had made a repulsive idol for Asherah. Asa chopped down her idol, crushed it to powder, and burned it in the Kidron Valley.
+- **Dynamic (ODV):** King Asa even removed his grandmother Maacah as queen mother because she had made a repulsive Asherah idol. He cut it down, crushed it to dust, and burned it in the Kidron Valley.
 - *Exegetical Note:* Rejoins the parallel narrative of 1 Kgs 15:13. Title גְּבִירָה (H1377, ‘queen mother / great lady’) designated an influential official court office; here אֵם (‘mother’, H517) covers grandmother/ancestress (Maacah was Abijah’s mother and Rehoboam’s wife, 11:20–22). Rare noun מִפְלֶצֶת (H4656, from פָּלַץ ‘shudder’, occurring only here and 1 Kgs 15:13) denotes a horrifying or repulsive cult object for Asherah (H842; Swete renders τῇ Ἀστάρτῃ, ‘Astarte’). Chronicles uniquely adds Hiphil וַיָּדֶק (‘and crushed fine / pulverized’, דָּקַק H1854), echoing Moses’ destruction of the golden calf in Exod 32:20 and Deut 9:21. The Kidron Valley (נַחַל קִדְרוֹן H5158 + H6939) east of Jerusalem served as the dumping ground for destroyed idols (cf. 29:16; 30:14).
 - *Septuagint (Swete LXX):* `καὶ τὴν Μααχὰ τὴν μητέρα αὐτοῦ μετέστησεν τοῦ μὴ εἶναι τῇ Ἀστάρτῃ λειτουργοῦσαν, καὶ κατέκοψεν τὸ εἴδωλον καὶ κατέκαυσεν ἐν χειμάρρῳ Κεδρών.`
 
@@ -2958,7 +2958,7 @@
 
 - **Analytical (OAV):** Yet the high-places were not removed from Israel; only [the] heart of Asa was whole all his days.
 - **Literary (OLV):** Yet the high places were not removed from Israel. Nevertheless, the heart of Asa was wholly devoted all his days.
-- **Dynamic (ODV):** Although the high places were not removed from Israel, Asa’s heart remained wholly devoted throughout his life.
+- **Dynamic (ODV):** Though the high places were not removed from Israel, Asa’s heart was wholly devoted all his days.
 - *Exegetical Note:* Parallels 1 Kgs 15:14 while adding מִיִּשְׂרָאֵל (‘from Israel’), harmonizing the traditional Kings notice with Asa’s earlier purge of Judah’s foreign shrines in 14:2, 4 by situating the surviving high places in the northern/Israelite districts (or noting that popular hill-shrines persisted). Adjective שָׁלֵם (‘whole/complete/blameless’, H8003; Swete πλήρης) characterizes Asa’s lifelong loyalty to Yahweh alone (free of idolatry), even in view of his later political failings in ch. 16 (contrast 16:9).
 - *Septuagint (Swete LXX):* `πλὴν τὰ ὑψηλὰ οὐκ ἀπέστησαν, ἔτι ὑπῆρχεν ἐν τῷ Ἰσραήλ· ἀλλ᾽ ἡ καρδία Ἀσὰ ἐγένετο πλήρης πάσας τὰς ἡμέρας αὐτοῦ.`
 
@@ -2967,7 +2967,7 @@
 
 - **Analytical (OAV):** And he brought the consecrated-gifts of his father and his own consecrated-gifts into [the] house of God: silver and gold and vessels.
 - **Literary (OLV):** And he brought into the house of God the dedicated gifts of his father and his own dedicated gifts—silver, and gold, and vessels.
-- **Dynamic (ODV):** He brought into the temple of God the dedicated gifts of his father along with his own dedicated offerings—silver, gold, and sacred vessels.
+- **Dynamic (ODV):** He brought his father’s dedicated gifts and his own into God’s temple: silver, gold, and sacred vessels.
 - *Exegetical Note:* Parallels 1 Kgs 15:15, replacing ‘house of Yahweh’ with בֵּית הָאֱלֹהִים (‘the house of God’, H430; Swete blends both as οἴκου Κυρίου τοῦ θεοῦ and inserts Δαυείδ before ‘his father’). Plural קָדְשֵׁי ... וְקָדָשָׁיו (H6944 / H6942, ‘consecrated/dedicated gifts’) refers to votive treasures set apart for the sanctuary from royal tribute and war spoil.
 - *Septuagint (Swete LXX):* `καὶ εἰσήνεγκεν τὰ ἅγια Δαυεὶδ τοῦ πατρὸς αὐτοῦ καὶ τὰ ἅγια οἴκου Κυρίου τοῦ θεοῦ, ἀργύριον καὶ χρυσίον καὶ σκεύη.`
 
@@ -2989,7 +2989,7 @@
 
 - **Analytical (OAV):** In [the] thirty-sixth year of [the] reign of Asa, Baasha king of Israel came-up against Judah and built Ramah, so-as not to allow anyone going-out or coming-in to Asa king of Judah.
 - **Literary (OLV):** In the thirty-sixth year of the reign of Asa, Baasha king of Israel went up against Judah and fortified Ramah, so that he might permit no one to go out or come in to Asa king of Judah.
-- **Dynamic (ODV):** In the thirty-sixth year of Asa’s reign, Baasha king of Israel marched against Judah and fortified Ramah to prevent anyone from leaving or entering the territory of Asa king of Judah.
+- **Dynamic (ODV):** In the thirty-sixth year of Asa’s reign, King Baasha of Israel marched against Judah. He fortified Ramah to block anyone from leaving or entering King Asa’s territory.
 - *Exegetical Note:* Masoretic paragraph start (1st of 3 in ch. 16: vv. 1, 6, 7). Chapter 16 overview: 14 prose verses (259 Hebrew words), 5 occurrences of the Tetragrammaton (H3068: vv. 2, 7, 8, 9, 12), 1 occurrence of Elohim (H430: v. 7), zero occurrences of H3069, H3050, or H136, zero Ketiv/Qere variants, and full 14/14 coverage in Swete’s Septuagint. Parallels 1 Kgs 15:17 while adding the date ‘thirty-sixth year’ (see chronological note at 15:19; Swete’s Septuagint reads the thirty-eighth year, ἐν τῷ ὀγδόῳ καὶ τριακοστῷ ἔτει). Ramah (הָרָמָה H7414, modern er-Ram) commanded the main central ridge road five miles north of Jerusalem, enabling Baasha to impose an economic and military blockade (‘not allowing anyone going out or coming in’, יוֹצֵא וָבָא).
 - *Septuagint (Swete LXX):* `Καὶ ἐν τῷ ὀγδόῳ καὶ τριακοστῷ ἔτει τῆς βασιλείας Ἀσὰ ἀνέβη Βαασὰ βασιλεὺς Ἰσραὴλ ἐπὶ Ἰούδαν, καὶ ᾠκοδόμησεν τὴν Ῥαμὰ τοῦ μὴ δοῦναι ἔξοδον καὶ εἴσοδον τῷ Ἀσὰ βασιλεῖ Ἰούδα.`
 
@@ -2998,7 +2998,7 @@
 
 - **Analytical (OAV):** Then Asa brought-out silver and gold from [the] treasuries of [the] house of YHWH and [the] house of the king, and sent [them] to Ben-hadad king of Aram, who dwelt in Damascus, saying,
 - **Literary (OLV):** Then Asa took silver and gold from the treasuries of the house of Yahweh and the king’s house and sent them to Ben-hadad king of Aram, who lived in Damascus, saying,
-- **Dynamic (ODV):** Asa then took silver and gold from the treasuries of the temple of Yahweh and the royal palace and sent them to Ben-hadad king of Aram, who ruled in Damascus, with this message:
+- **Dynamic (ODV):** Asa took silver and gold from the treasuries of Yahweh’s temple and the royal palace. He sent them to Ben-hadad king of Aram in Damascus with this message:
 - *Exegetical Note:* Parallels 1 Kgs 15:18, compressing the patronymic of Ben-hadad (‘son of Tabrimmon son of Hezion’) and using the Chronicler’s late Aramaizing spelling דַרְמֶשֶׂק (‘Damascus’, H1834, with intrusive resh; cf. 1 Chr 18:5–6). Whereas Asa had recently brought dedicated silver and gold into God’s temple (15:18), he now strips both temple and royal treasuries to purchase a foreign alliance. Swete’s Septuagint reverses ‘silver and gold’ to χρυσίον καὶ ἀργύριον (‘gold and silver’) and renders אֲרָם (‘Aram’, H758) as Συρίας (‘Syria’).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Ἀσὰ χρυσίον καὶ ἀργύριον ἐκ θησαυρῶν οἴκου Κυρίου καὶ οἴκου τοῦ βασιλέως, καὶ ἀπέστειλεν πρὸς τὸν υἱὸν τοῦ Ἁδὲρ βασιλέως Συρίας τὸν κατοικοῦντα ἐν Δαμασκῷ λέγων`
 
@@ -3007,7 +3007,7 @@
 
 - **Analytical (OAV):** “[Let there be] a covenant between me and you, as [there was] between my father and your father. Behold, I have sent to you silver and gold; go, break your covenant with Baasha king of Israel, so that he may withdraw from upon me.”
 - **Literary (OLV):** “Let there be a treaty between me and you, as there was between my father and your father. See, I am sending you silver and gold. Go, break your treaty with Baasha king of Israel, so that he will withdraw from me.”
-- **Dynamic (ODV):** “Let there be a treaty between you and me, just as there was between my father and your father. Look, I have sent you silver and gold. Now go and break your treaty with Baasha king of Israel so that he will withdraw from attacking me.”
+- **Dynamic (ODV):** “Let us make a treaty, as my father and your father did. Look, I have sent you silver and gold. Break your treaty with King Baasha of Israel so he will withdraw from me.”
 - *Exegetical Note:* Parallels 1 Kgs 15:19. Verbless diplomatic proposal בְּרִית בֵּינִי וּבֵינֶךָ (‘a covenant/treaty between me and you’, H1285; Swete supplies imperative Διάθου διαθήκην, ‘Make a covenant’) appeals to a prior Judean–Aramean accord under Abijah. Hiphil imperative הָפֵר (פָּרַר H6565, ‘annul/break’) urges Ben-hadad to repudiate his pact with Baasha so Baasha will lift his pressure (וְיַעֲלֶה מֵעָלָי, literally ‘go up from upon me’). Swete again reverses ‘silver and gold’ to χρυσίον καὶ ἀργύριον.
 - *Septuagint (Swete LXX):* `Διάθου διαθήκην ἀνὰ μέσον ἐμοῦ καὶ σοῦ, καὶ ἀνὰ μέσον τοῦ πατρὸς μοῦ καὶ ἀνὰ μέσον τοῦ πατρὸς σοῦ· ἰδοὺ ἀπέσταλκά σοι χρυσίον καὶ ἀργύριον, δεῦρο καὶ διασκέδασον ἀπ᾽ ἐμοῦ τόν Βαασὰ βασιλέα Ἰσραήλ, καὶ ἀπελθέτω ἀπ᾽ ἐμοῦ.`
 
@@ -3016,7 +3016,7 @@
 
 - **Analytical (OAV):** And Ben-hadad listened to King Asa, and sent the commanders of the armies which belonged to him against [the] cities of Israel; and they struck Ijon, and Dan, and Abel-maim, and all [the] store-cities of Naphtali.
 - **Literary (OLV):** And Ben-hadad listened to King Asa and sent the commanders of his armies against the cities of Israel, and they struck Ijon, Dan, Abel-maim, and all the store cities of Naphtali.
-- **Dynamic (ODV):** Ben-hadad agreed to King Asa’s request and sent the commanders of his armies against the towns of Israel. They attacked Ijon, Dan, Abel-maim, and all the supply centers of Naphtali.
+- **Dynamic (ODV):** Ben-hadad listened to King Asa and sent the commanders of his armies against the towns of Israel. They attacked Ijon, Dan, Abel-maim, and all the store cities of Naphtali.
 - *Exegetical Note:* Parallels 1 Kgs 15:20 with two distinctive Chronicler geographic details: אָבֵל מָיִם (‘Abel-maim’, H66, replacing Kings’ ‘Abel-beth-maacah’) and כָּל־מִסְכְּנוֹת עָרֵי נַפְתָּלִי (‘all the store cities of Naphtali’, מִסְכְּנָה H4543, replacing Kings’ ‘all Chinneroth with all the land of Naphtali’; Swete renders πάσας τὰς περιχώρους Νεφθαλεί, ‘all the surrounding districts of Naphtali’). In Codex Leningradensis, בֶּן הֲדַד is written here without a joining maqqef (unlike בֶּן־הֲדַד in v. 2).
 - *Septuagint (Swete LXX):* `καὶ ἤκουσεν υἱὸς Ἁδὲρ τοῦ βασιλέως Ἀσά, καὶ ἀπέστειλεν πρὸς τοὺς ἄρχοντας τῆς δυνάμεως αὐτοῦ ἐπὶ τὰς πόλεις Ἰσραήλ, καὶ ἐπάταξεν τὴν Ἰὼ καὶ τὴν Δανὼ καὶ τὴν Ἀβελμὰν καὶ πάσας τὰς περιχώρους Νεφθαλεί.`
 
@@ -3025,7 +3025,7 @@
 
 - **Analytical (OAV):** And it came-to-be when Baasha heard [it], he ceased from building Ramah and brought-to-an-end his work.
 - **Literary (OLV):** When Baasha heard of it, he stopped fortifying Ramah and brought his work to an end.
-- **Dynamic (ODV):** When Baasha heard what had happened, he stopped fortifying Ramah and abandoned the project.
+- **Dynamic (ODV):** When Baasha heard this, he stopped fortifying Ramah and quit the project.
 - *Exegetical Note:* Parallels 1 Kgs 15:21, where the closing clause reads וַיֵּשֶׁב בְּתִרְצָה (‘and stayed in Tirzah’); Chronicles reads instead וַיַּשְׁבֵּת אֶת־מְלַאכְתּוֹ (‘and brought his work to an end’, Hiphil of שָׁבַת H7673 + מְלָאכָה H4399; corroborated by Swete καὶ κατέπαυσεν τὸ ἔργον αὐτοῦ), highlighting the immediate halt of Baasha’s blockade.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ ἀκοῦσαι Βαασά, ἀπέλιπεν τοῦ μηκέτι οἰκοδομεῖν τὴν Ῥαμὰ καὶ κατέπαυσεν τὸ ἔργον αὐτοῦ.`
 
@@ -3034,7 +3034,7 @@
 
 - **Analytical (OAV):** Then King Asa took all Judah, and they carried-away the stones of Ramah and its timbers with which Baasha had built, and he built with them Geba and Mizpah.
 - **Literary (OLV):** Then King Asa took all Judah, and they carried away the stones of Ramah and its timber, with which Baasha had been building, and with them he fortified Geba and Mizpah.
-- **Dynamic (ODV):** Then King Asa mobilized all Judah, and they hauled away the stones and timber that Baasha had been using to fortify Ramah, and with those materials Asa fortified Geba and Mizpah.
+- **Dynamic (ODV):** Then King Asa mobilized all Judah. They hauled away the stones and timber Baasha had used at Ramah, and Asa fortified Geba and Mizpah with them.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 3 in ch. 16). Parallels 1 Kgs 15:22 (omitting ‘none was exempt’). Asa dismantled Baasha’s unfinished fortress at Ramah and reused the stone and timber to secure Judah’s northern defensive frontier at Geba (גֶּבַע H1387, northeast of Ramah) and Mizpah (הַמִּצְפָּה H4709, Tell en-Nasbeh, guarding the northern approach).
 - *Septuagint (Swete LXX):* `καὶ Ἀσὰ ὁ βασιλεὺς ἔλαβεν πάντα τὸν Ἰουδά, καὶ ἔλαβεν τοὺς λίθους τῆς Ῥαμὰ καὶ τὰ ξύλα αὐτῆς ἃ ᾠκοδόμησεν Βαασά, καὶ ᾠκοδόμησεν ἐν αὐτοῖς τὴν Γάβαε καὶ τὴν Μασφά.`
 
@@ -3045,7 +3045,7 @@
 
 - **Analytical (OAV):** And at that time Hanani the seer came to Asa king of Judah and said to him, “Because you relied upon [the] king of Aram and did not rely upon YHWH your God, therefore [the] army of [the] king of Aram has escaped from your hand.
 - **Literary (OLV):** At that time Hanani the seer came to Asa king of Judah and said to him, “Because you relied on the king of Aram, and did not rely on Yahweh your God, the army of the king of Aram has escaped from your hand.
-- **Dynamic (ODV):** At that time Hanani the seer came to Asa king of Judah and told him, “Because you relied on the king of Aram instead of relying on Yahweh your God, the army of the king of Aram has slipped from your grasp.
+- **Dynamic (ODV):** Then Hanani the seer came to King Asa of Judah. He said, “Because you relied on the king of Aram instead of Yahweh your God, Aram’s army has escaped your grasp.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 3 in ch. 16). Verses 7–10 are unique to Chronicles, exposing the spiritual failure behind Asa’s apparent diplomatic triumph. Hanani the seer (חֲנָנִי הָרֹאֶה H2607 + archaic prophetic title רֹאֶה H7200/H7203, cf. 1 Sam 9:9; Swete Ἁναμεὶ ὁ προφήτης) was the father of the prophet Jehu (19:2; 1 Kgs 16:1). Opening Hanani’s rebuke (vv. 7–9), repeated Niphal שָׁעַן (H8172, ‘rely/lean upon’) indicts Asa for transferring his trust from Yahweh to Aram. Construct חֵיל (‘army/force’, חַיִל H2428; Swete δύναμις Συρίας) denotes the Aramean army that Yahweh would otherwise have delivered into Asa’s hand.
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ καιρῷ ἐκείνῳ ἦλθεν Ἁναμεὶ ὁ προφήτης πρὸς Ἀσὰ βασιλέα Ἰούδα καὶ εἶπεν αὐτῷ Ἐν τῷ πεποιθέναι σε ἐπὶ βασιλέα Συρίας καὶ μὴ πεποιθέναι σε ἐπὶ Κύριον θεόν σου, διὰ τοῦτο ἐσώθη δύναμις Συρίας ἀπὸ τῆς χειρός σου.`
 
@@ -3054,7 +3054,7 @@
 
 - **Analytical (OAV):** Were not the Cushites and the Libyans a mighty army with chariots and with horsemen in exceeding abundance? Yet when you relied upon YHWH, he gave them into your hand.
 - **Literary (OLV):** Were not the Cushites and the Libyans a vast army, with chariots and horsemen in great abundance? Yet because you relied on Yahweh, he gave them into your hand.
-- **Dynamic (ODV):** Were not the Cushites and the Libyans a massive army with vast numbers of chariots and horsemen? Yet because you relied on Yahweh, he handed them over to you.
+- **Dynamic (ODV):** Were not the Cushites and Libyans a huge army with many chariots and horsemen? Yet because you relied on Yahweh, he handed them over to you.
 - *Exegetical Note:* Recalls Asa’s earlier triumph over Zerah (14:8–14), supplementing that narrative by mentioning allied Libyans (הַלּוּבִים H3864, cf. 12:3) and horsemen (פָּרָשִׁים H6571) alongside chariots (רֶכֶב H7393). Swete’s Septuagint inadvertently renders לְרֶכֶב (‘with chariots’) as εἰς θάρσος (‘for boldness’). Adverbial infinitive לְהַרְבֵּה מְאֹד (Hiphil רָבָה H7235 + H3966) intensifies the scale of the defeated host.
 - *Septuagint (Swete LXX):* `οὐχ οἱ Αἰθίοπες καὶ Λίβυες ἦσαν εἰς δύναμιν πολλὴν εἰς θάρσος, εἰς ἱππεῖς εἰς πλῆθος σφόδρα; καὶ ἐν τῷ πεποιθέναι σε ἐπὶ Κύριον παρέδωκεν εἰς τὰς χεῖράς σου.`
 
@@ -3063,7 +3063,7 @@
 
 - **Analytical (OAV):** For [as for] YHWH, his eyes [are] ranging-to-and-fro throughout all the earth to show-himself-strong on-behalf-of [those whose] heart [is] whole toward him. You have acted-foolishly concerning this, for from now on there will be wars with you.”
 - **Literary (OLV):** For the eyes of Yahweh range throughout the whole earth to show himself strong on behalf of those whose heart is wholly devoted to him. You have acted foolishly in this; for from now on there will be wars against you.”
-- **Dynamic (ODV):** For the eyes of Yahweh range throughout the whole earth to lend his strength to those whose hearts are wholeheartedly loyal to him. You have acted foolishly in this matter, and from now on you will face wars.”
+- **Dynamic (ODV):** The eyes of Yahweh range throughout the earth to show himself strong for those whose heart is wholly devoted to him. You have acted foolishly in this. From now on you will face wars.”
 - *Exegetical Note:* Concludes Hanani’s rebuke (begun in v. 7) with one of the most celebrated theological axioms of Chronicles. Fronted casus pendens יְהוָה עֵינָיו (‘as for Yahweh, his eyes’) pairs with feminine plural Polel participle מְשֹׁטְטוֹת (שׁוּט I H7751, ‘ranging to and fro / roving’, distinct from homograph שׁוּט II ‘row’; directly echoing Zech 4:10; Swete ἐπιβλέπουσιν). Hithpael לְהִתְחַזֵּק (חָזַק H2388, ‘to show himself strong / display his power’) acts on behalf of those whose heart is שָׁלֵם אֵלָיו (‘whole/undivided toward him’, H8003, with elliptical relative pronoun). Niphal נִסְכַּלְתָּ (‘you have acted foolishly’, סָכַל H5528; Swete ἠγνόηκας) recalls Samuel’s verdict on Saul (1 Sam 13:13). Swete renders plural מִלְחָמוֹת (‘wars’) in the singular (πόλεμος).
 - *Septuagint (Swete LXX):* `ὅτι οἱ ὀφθαλμοὶ Κυρίου ἐπιβλέπουσιν ἐν πάσῃ τῇ γῇ κατισχῦσαι ἐν πάσῃ καρδίᾳ πλήρει ἐπὶ τοῦ πρὸς αὐτόν. ἠγνόηκας ἐπὶ τούτῳ· ἀπὸ τοῦ νῦν ἔστιν μετὰ σοῦ πόλεμος.`
 
@@ -3072,7 +3072,7 @@
 
 - **Analytical (OAV):** Then Asa was angry with the seer and put him in [the] house of the stocks, for [he was] in a rage against him over this. And Asa oppressed some of the people at that time.
 - **Literary (OLV):** Then Asa was angry with the seer and put him in the stocks, for he was in a rage with him because of this. And Asa inflicted cruelties upon some of the people at the same time.
-- **Dynamic (ODV):** Asa became furious with the seer and had him locked in the stocks, because he was enraged over this message. At that same time, Asa also brutally oppressed some of the people.
+- **Dynamic (ODV):** Asa was furious with the seer and locked him in the stocks, enraged over this message. At that same time, Asa oppressed some of the people.
 - *Exegetical Note:* Marks a tragic deterioration in Asa’s final years: instead of humbling himself as Rehoboam had (12:6), Asa vents his anger (וַיִּכְעַס, כָּעַס H3707; בְזַעַף, זַעַף H2197, ‘in a rage’, omitted in Swete) by imprisoning God’s messenger in בֵּית הַמַּהְפֶּכֶת (‘the house of the stocks’, מַהְפֶּכֶת H4115, a wooden restraint frame twisting the prisoner’s posture, cf. Jer 20:2–3; 29:26; Swete εἰς φυλακήν). Piel וַיְרַצֵּץ (רָצַץ H7533, ‘crushed/oppressed’) with partitive מִן־הָעָם (‘some of the people’) indicates harsh repression of internal dissent.
 - *Septuagint (Swete LXX):* `καὶ ἐθυμώθη Ἀσὰ τῷ προφήτῃ, καὶ παρέθετο αὐτὸν εἰς φυλακὴν ἐπὶ τούτῳ· καὶ ἐλυμήνατο Ἀσὰ ἐν τῷ λαῷ ἐν τῷ καιρῷ ἐκείνῳ.`
 
@@ -3083,7 +3083,7 @@
 
 - **Analytical (OAV):** Now behold, [the] acts of Asa, the first and the last, behold, they are written in [the] Book of the Kings of Judah and Israel.
 - **Literary (OLV):** Now the acts of Asa, from first to last, are written in the Book of the Kings of Judah and Israel.
-- **Dynamic (ODV):** The events of Asa’s reign, from beginning to end, are recorded in the Book of the Kings of Judah and Israel.
+- **Dynamic (ODV):** Asa’s acts, from first to last, are recorded in the Book of the Kings of Judah and Israel.
 - *Exegetical Note:* Standard Chronicler closing source citation (replacing ‘the Book of the Chronicles of the Kings of Judah’ in 1 Kgs 15:23 with סֵפֶר הַמְּלָכִים לִיהוּדָה וְיִשְׂרָאֵל, ‘the Book of the Kings of Judah and Israel’, cf. 25:26; 28:26; 32:32).
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ οἱ λόγοι Ἀσὰ οἱ πρῶτοι καὶ οἱ ἔσχατοι γεγραμμένοι ἐν βιβλίῳ βασιλέων Ἰούδα καὶ Ἰσραήλ.`
 
@@ -3092,7 +3092,7 @@
 
 - **Analytical (OAV):** And Asa became-diseased in [the] thirty-ninth year of his reign in his feet; exceedingly severe [was] his disease; yet even in his disease he did not seek YHWH, but rather [sought] the physicians.
 - **Literary (OLV):** In the thirty-ninth year of his reign Asa became diseased in his feet, and his disease grew exceedingly severe; yet even in his disease he did not seek Yahweh, but sought help from physicians.
-- **Dynamic (ODV):** In the thirty-ninth year of his reign, Asa developed a severe disease in his feet. Though his illness became critical, even in his affliction he did not seek Yahweh, turning instead to physicians.
+- **Dynamic (ODV):** In the thirty-ninth year of his reign, Asa suffered a severe foot disease. Yet even then he did not seek Yahweh, turning instead to physicians.
 - *Exegetical Note:* Expands the brief notice of 1 Kgs 15:23 (‘in his old age he was diseased in his feet’) with pointed Chronicler irony built on a bilingual wordplay: Asa’s own name (אָסָא H609, corresponding to Aramaic ʾāsāʾ, ‘healer/physician’) resonates against בָּרֹפְאִים (‘the physicians/healers’, Qal participle of רָפָא H7495)—the king named ‘Healer’ sought human healers rather than Yahweh, the true Healer (cf. Exod 15:26; 2 Chr 7:14). Rare by-form וַיֶּחֱלֶא (חָלָא H2456, variant of חָלָה ‘be sick’) pairs with the intensive Chronicles idiom עַד־לְמַעְלָה (‘exceedingly/to the utmost’, literally ‘upward’, H4605). Adversative כִּי after a negative means ‘but rather’ (Swete ἀλλὰ τοὺς ἰατρούς).
 - *Septuagint (Swete LXX):* `καὶ ἐμαλακίσθη Ἀσὰ ἐν τῷ ἐνάτῳ καὶ τριακοστῷ ἔτει τῆς βασιλείας αὐτοῦ τοὺς πόδας, ἕως σφόδρα ἐμαλακίσθη· καὶ ἐν τῇ μαλακίᾳ αὐτοῦ οὐκ ἐζήτησεν Κύριον ἀλλὰ τοὺς ἰατρούς.`
 
@@ -3110,7 +3110,7 @@
 
 - **Analytical (OAV):** And they buried him in his tombs which he had hewn for himself in [the] City of David, and they laid him down on the bier which had been filled with spices and various-kinds blended by [the] ointment-maker’s art; and they burned for him an exceedingly great burning.
 - **Literary (OLV):** They buried him in the tomb that he had hewn out for himself in the City of David. They laid him on a bier filled with spices and diverse ointments prepared by the perfumer’s art, and they made a very great fire in his honor.
-- **Dynamic (ODV):** They buried him in the tomb he had carved out for himself in the City of David. They laid him on a burial bier packed with spices and various fragrant ointments skillfully blended by perfumers, and they kindled a massive aromatic fire in his honor.
+- **Dynamic (ODV):** They buried him in the tomb he had cut for himself in the City of David. They laid him on a bier filled with spices and blended ointments. They also lit a great fire in his honor.
 - *Exegetical Note:* Elaborates 1 Kgs 15:24 with an honorable royal funeral reflecting the people’s lasting esteem for Asa’s forty-one-year reign. Plural קִבְרֹתָיו (‘his tombs / multi-chambered burial complex’, H6913; Swete singular τῷ μνήματι) hewn out (כָּרָה H3738) in rock pairs with wordplay between Hiphil וַיַּשְׁכִּיבֻהוּ (‘they laid him down’, שָׁכַב H7901) and בַּמִּשְׁכָּב (‘on the bier/resting-couch’, H4904). Impersonal Piel מִלֵּא (‘had filled / was filled’; Swete plural ἔπλησαν) introduces בְּשָׂמִים (‘spices/balsam’, H1314), the Persian loanword זְנִים (‘various kinds’, זַן H2177, cf. Ps 144:13), and Pual participle מְרֻקָּחִים בְּמִרְקַחַת מַעֲשֶׂה (‘compounded by the perfumer’s art’, H7543 + H4842 + H4639, cf. Exod 30:25). Closing cognate clause וַיִּשְׂרְפוּ־לוֹ שְׂרֵפָה גְּדוֹלָה עַד־לִמְאֹד (‘burned for him an exceedingly great burning’, H8313 + H8316) describes a royal funerary bonfire of fragrant spices in his honor (cf. 21:19; Jer 34:5), not cremation of the corpse; Swete translates ἐκφορὰν μεγάλην σφόδρα (‘an exceedingly grand funeral procession’).
 - *Septuagint (Swete LXX):* `καὶ ἔθαψαν αὐτὸν ἐν τῷ μνήματι ᾧ ὤρυξεν ἑαυτῷ ἐν πόλει Δαυεἰδ, καὶ ἐκοίμισαν αὐτὸν ἐπὶ τῆς κλίνης, καὶ ἔπλησαν ἀρωμάτων καὶ γένη μύρων μυρεψῶν, καὶ ἐποίησαν αὐτῷ ἐκφορὰν μεγάλην σφόδρα.`
 
@@ -3132,7 +3132,7 @@
 
 - **Analytical (OAV):** And he put a force in all the fortified cities of Judah, and he put garrisons in the land of Judah and in the cities of Ephraim which Asa his father had-captured.
 - **Literary (OLV):** He placed troops in all the fortified cities of Judah, and he stationed garrisons in the land of Judah and in the cities of Ephraim that his father Asa had captured.
-- **Dynamic (ODV):** He stationed soldiers in every fortified city of Judah and posted garrisons throughout Judah and in the Ephraimite towns that his father Asa had captured.
+- **Dynamic (ODV):** He stationed troops in all of Judah’s fortified towns and placed garrisons in Judah and the Ephraimite towns his father Asa had captured.
 - *Exegetical Note:* Noun חַיִל (H2428) here denotes an armed military force; נְצִיבִים (‘garrisons / military posts’, H5333; Swete LXX ἡγουμένους, ‘governors/commanders’) refers to permanent border outposts securing Judah’s northern frontier, including the hill-country towns of Ephraim taken by Asa (15:8). Swete LXX expands ‘in the land of Judah’ to ‘in all the cities of Judah’ (ἐν πάσαις ταῖς πόλεσιν Ἰούδα).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκεν δύναμιν ἐν πάσαις ταῖς πόλεσιν Ἰούδα ταῖς ὀχυραῖς, καὶ κατέστησεν ἡγουμένους ἐν πάσαις ταῖς πόλεσιν Ἰούδα καὶ ἐν πόλεσιν Ἐφράιμ ἃς προκατελάβετο Ἀσὰ ὁ πατὴρ αὐτοῦ.`
 
@@ -3141,7 +3141,7 @@
 
 - **Analytical (OAV):** And YHWH was with Jehoshaphat, because he walked in the earlier ways of David his father and did not seek the Baals,
 - **Literary (OLV):** And Yahweh was with Jehoshaphat, because he walked in the earlier ways of his father David and did not seek the Baals,
-- **Dynamic (ODV):** Yahweh was with Jehoshaphat because he followed the earlier example of his ancestor David and did not consult the Baals.
+- **Dynamic (ODV):** Yahweh was with Jehoshaphat because he followed the earlier ways of his father David and did not seek the Baals.
 - *Exegetical Note:* MT בְּדַרְכֵי דָּוִיד אָבִיו הָרִאשֹׁנִים (‘in the earlier/first ways of David his father’) presents a notable textual contrast with Swete LXX, which omits ‘David’ and reads ἐν ὁδοῖς τοῦ πατρὸς αὐτοῦ ταῖς πρώταις (‘in the earlier ways of his father’, i.e., Asa’s faithful early reign prior to ch. 16). Following MT, ‘his father David’ uses אָב (‘father’, H1) for dynastic forefather, praising the fidelity of David’s earlier years (before the Bathsheba and census episodes). Verb דָּרַשׁ (‘seek / inquire of’, H1875) is a signature Chronicler leitmotif; Swete LXX renders לַבְּעָלִים (‘the Baals’, H1168) generally as τὰ εἴδωλα (‘the idols’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο Κύριος μετὰ Ἰωσαφάτ, ὅτι ἐπορεύθη ἐν ὁδοῖς τοῦ πατρὸς αὐτοῦ ταῖς πρώταις· καὶ οὐκ ἐξεζήτησεν τὰ εἴδωλα,`
 
@@ -3150,7 +3150,7 @@
 
 - **Analytical (OAV):** but [rather] he sought the God of his father and walked in his commandments, and not according-to the deeds of Israel.
 - **Literary (OLV):** but sought the God of his father and walked in his commandments, and not after the practices of Israel.
-- **Dynamic (ODV):** Instead, he sought the God of his father and obeyed his commands, refusing to imitate the practices of Israel.
+- **Dynamic (ODV):** He sought his father’s God and obeyed his commands, rather than following Israel’s practices.
 - *Exegetical Note:* Following the negation in v. 3, כִּי (H3588) has strong adversative force (‘but rather’). The fronted prepositional phrases לֵאלֹהֵי אָבִיו (‘the God of his father’) and וּבְמִצְוֺתָיו (‘in his commandments’) underscore Jehoshaphat’s exclusive covenant devotion in contrast with the northern kingdom’s cultic apostasy (מַעֲשֵׂה יִשְׂרָאֵל, singular collective ‘deed/practice of Israel’, H4639). Swete LXX expands to ‘the Lord the God of his father’ (Κύριον τὸν θεὸν τοῦ πατρὸς αὐτοῦ) and explicitly repeats ‘of his father’ after ‘commandments’.
 - *Septuagint (Swete LXX):* `ἀλλὰ Κύριον τὸν θεὸν τοῦ πατρὸς αὐτοῦ ἐξεζήτησεν, καὶ ἐν ταῖς ἐντολαῖς τοῦ πατρὸς αὐτοῦ ἐπορεύθη, καὶ οὐχ ὡς τοῦ Ἰσραὴλ τὰ ἔργα.`
 
@@ -3159,7 +3159,7 @@
 
 - **Analytical (OAV):** And YHWH established the kingdom in his hand; and all Judah gave tribute to Jehoshaphat, and there-was to him riches and honor in abundance.
 - **Literary (OLV):** Therefore Yahweh established the kingdom in his hand. All Judah brought tribute to Jehoshaphat, and he had great riches and honor.
-- **Dynamic (ODV):** So Yahweh firmly established the kingdom under his control. All Judah brought tribute to Jehoshaphat, and he enjoyed immense wealth and honor.
+- **Dynamic (ODV):** So Yahweh established the kingdom under his control. All Judah brought him tribute, and he gained great wealth and honor.
 - *Exegetical Note:* Hiphil וַיָּכֶן (from כּוּן, ‘establish / make firm’, H3559) paired with בְּיָדוֹ (‘in his hand’) signifies secure royal authority granted by Yahweh. Noun מִנְחָה (‘gift / tribute’, H4503; Swete LXX δῶρα, ‘gifts’) here denotes royal homage or voluntary accession gifts from his subjects. The pair עֹשֶׁר וְכָבוֹד לָרֹב (‘riches and honor in abundance’, H6239 + H3519 + H7230) deliberately echoes Solomon’s blessing (1:11–12) and David’s legacy (1 Chr 29:28).
 - *Septuagint (Swete LXX):* `καὶ κατηύθυνεν Κύριος τὴν βασιλείαν ἐν χειρὶ αὐτοῦ, καὶ ἔδωκεν πᾶς Ἰουδὰ δῶρα τῷ Ἰωσαφάτ, καὶ ἐγένετο αὐτῷ πλοῦτος καὶ δόξα πολλή.`
 
@@ -3168,7 +3168,7 @@
 
 - **Analytical (OAV):** And his heart grew-high in the ways of YHWH, and furthermore he removed the high-places and the Asherah-poles from Judah.
 - **Literary (OLV):** His heart was emboldened in the ways of Yahweh, and furthermore he removed the high places and the Asherah poles from Judah.
-- **Dynamic (ODV):** His heart took courage in following the ways of Yahweh, and he also removed the high places and the Asherah poles from Judah.
+- **Dynamic (ODV):** His heart grew bold in Yahweh’s ways. He also removed the high places and Asherah poles from Judah.
 - *Exegetical Note:* Hebrew וַיִּגְבַּהּ לִבּוֹ (‘his heart was lifted up / grew high’, H1361 + H3820; Swete LXX ὑψώθη καρδία αὐτοῦ) is a rare positive occurrence of an idiom that elsewhere in Chronicles signals pride (26:16; 32:25); qualified by בְּדַרְכֵי יְהוָה (‘in the ways of Yahweh’), it conveys wholehearted courage and devotion. The removal of הַבָּמוֹת (‘the high places’, H1116) and הָאֲשֵׁרִים (‘the Asherah poles’, H842; Swete LXX τὰ ἄλση, ‘the sacred groves’) reflects royal suppression of illicit shrines, whereas 20:33 (cf. 1 Kgs 22:44) notes that popular local high places were not permanently eradicated.
 - *Septuagint (Swete LXX):* `καὶ ὑψώθη καρδία αὐτοῦ ἐν ὁδῷ Κυρίου, καὶ ἐξῆρεν τὰ ὑψηλὰ καὶ τὰ ἄλση ἀπὸ τῆς γῆς Ἰούδα.`
 
@@ -3179,7 +3179,7 @@
 
 - **Analytical (OAV):** And in the third year of his reigning he sent [word] to his officials—to Ben-hail, and to Obadiah, and to Zechariah, and to Nethanel, and to Micaiah—to teach in the cities of Judah.
 - **Literary (OLV):** In the third year of his reign he sent his officials—Ben-hail, Obadiah, Zechariah, Nethanel, and Micaiah—to teach in the cities of Judah.
-- **Dynamic (ODV):** In the third year of his reign, Jehoshaphat commissioned his officials—Ben-hail, Obadiah, Zechariah, Nethanel, and Micaiah—to teach throughout the towns of Judah.
+- **Dynamic (ODV):** In the third year of his reign, he sent his officials Ben-hail, Obadiah, Zechariah, Nethanel, and Micaiah to teach in Judah’s towns.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 8 in ch. 17). The preposition לְ prefixed to שָׂרָיו (‘his officials’, H8269) and each name reflects Late Biblical Hebrew marking of the direct object (or ‘sent word to’ commissioning them). Proper name בֶּן־חַיִל (‘Ben-hail’, literally ‘son of valor’, H1134) is read by Swete LXX as a common plural phrase τοὺς υἱοὺς τῶν δυνατῶν (‘the sons of the mighty men’), leaving four named officials (with Ἀβίαν for Obadiah). Jehoshaphat’s nationwide instructional commission uniquely combines lay officials (v. 7), Levites, and priests (v. 8).
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ τρίτῳ ἔτει τῆς βασιλείας αὐτοῦ ἀπέστειλεν τοὺς ἡγουμένους αὐτοῦ καὶ τοὺς υἱοὺς τῶν δυνατῶν, τὸν Ἀβίαν καὶ Ζαχαρίαν καὶ Ναθαναὴλ καὶ Μειχαίαν, διδάσκειν ἐν πόλεσιν Ἰούδα.`
 
@@ -3189,7 +3189,7 @@
 - *Ketiv/Qere:* Ketiv `ושמרימות` / Qere `וּשְׁמִירָמוֹת`
 - **Analytical (OAV):** And with them [were] the Levites: Shemaiah, and Nethaniah, and Zebadiah, and Asahel, and Shemiramoth, and Jehonathan, and Adonijah, and Tobijah, and Tob-adonijah, the Levites; and with them [were] Elishama and Jehoram, the priests.
 - **Literary (OLV):** With them were the Levites—Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah, and Tob-adonijah, the Levites—and with them were Elishama and Jehoram, the priests.
-- **Dynamic (ODV):** Accompanying them were the Levites Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah, and Tob-adonijah, along with the priests Elishama and Jehoram.
+- **Dynamic (ODV):** With them went the Levites Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah, and Tob-adonijah, along with the priests Elishama and Jehoram.
 - *Exegetical Note:* Masoretic Ketiv/Qere variant on the fifth Levite’s name: Ketiv reads ושמרימות (unvocalized Shemarimoth), while Qere reads וּשְׁמִירָמוֹת (‘and Shemiramoth’, H8070; Swete LXX Σαμειραμώθ); the translation follows the Qere. The inclusio of הַלְוִיִּם (‘the Levites’) frames the nine Levitical teachers before introducing the two priests. The final Levitical name, טוֹב אֲדוֹנִיָּה (‘Tob-adonijah’, H2899), is a compound name (‘Good is my Lord Yah’), which Swete LXX merges with the preceding Tobijah into a single name Τωβαδωβειά.
 - *Septuagint (Swete LXX):* `καὶ μετ᾽ αὐτῶν οἱ Λευεῖται Σαμούας καὶ Μανθανίας καὶ Ζαβδείας καὶ Ἰασειὴλ καὶ Σαμειραμὼθ καὶ Ἰωναθὰν καὶ Ἀδωνιὰν καὶ Τωβαδωβειά, Λευεῖται· οἱ μετ᾽ αὐτῶν, Ἐλεισαμὰ καὶ Ἰωρὰν οἱ ἱερεῖς.`
 
@@ -3198,7 +3198,7 @@
 
 - **Analytical (OAV):** And they taught in Judah, and with them [was] the book of the law of YHWH; and they went-around through all the cities of Judah and taught among the people.
 - **Literary (OLV):** And they taught in Judah, having the book of the law of Yahweh with them; they went about through all the cities of Judah and taught among the people.
-- **Dynamic (ODV):** They taught throughout Judah, carrying the scroll of the law of Yahweh with them. They traveled from town to town across Judah, instructing the people.
+- **Dynamic (ODV):** They taught across Judah, carrying the book of the law of Yahweh. They went through every town, teaching the people.
 - *Exegetical Note:* Piel וַיְלַמְּדוּ (‘they taught’, H3925) frames the verse, emphasizing systematic public instruction centered on סֵפֶר תּוֹרַת יְהוָה (‘the scroll/book of the instruction/law of Yahweh’, H5612 + H8451; Swete LXX βύβλος νόμου Κυρίου). The itinerant circuit (וַיָּסֹבּוּ, ‘they went around’, H5437) exemplifies the Chronicler’s ideal of Levitical Torah pedagogy (cf. Deut 33:10; Neh 8:7–8).
 - *Septuagint (Swete LXX):* `καὶ ἐδίδασκον ἐν Ἰούδᾳ, καὶ μετ᾽ αὐτῶν βύβλος νόμου Κυρίου, καὶ διῆλθον ἐν ταῖς πόλεσιν Ἰούδα καὶ ἐδίδασκον τὸν λαόν.`
 
@@ -3207,7 +3207,7 @@
 
 - **Analytical (OAV):** And the dread of YHWH was upon all the kingdoms of the lands that [were] round-about Judah, and they did not make-war with Jehoshaphat.
 - **Literary (OLV):** And the dread of Yahweh fell upon all the kingdoms of the lands surrounding Judah, so that they made no war against Jehoshaphat.
-- **Dynamic (ODV):** The dread of Yahweh fell over all the kingdoms of the lands surrounding Judah, so none of them went to war against Jehoshaphat.
+- **Dynamic (ODV):** The dread of Yahweh fell on all the kingdoms around Judah, so none went to war against Jehoshaphat.
 - *Exegetical Note:* Construct phrase פַּחַד יְהוָה (‘the dread/terror of Yahweh’, H6343; Swete LXX ἔκστασις Κυρίου, ‘awe/consternation from the Lord’) recalls Asa’s victory (14:13) and anticipates the aftermath of the Valley of Beracah (20:29). Niphal נִלְחֲמוּ (from לָחַם, ‘fight / wage war’, H3898) with עִם (‘with’) idiomatically denotes waging war against someone.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἔκστασις Κυρίου ἐπὶ πάσαις ταῖς βασιλείαις τῆς γῆς κύκλῳ Ἰούδα, καὶ οὐκ ἐπολέμουν πρὸς Ἰωσαφάτ.`
 
@@ -3216,7 +3216,7 @@
 
 - **Analytical (OAV):** And [some] from the Philistines were-bringing to Jehoshaphat tribute and silver [as] a tax; also the Arabians were-bringing to him flocks: seven thousand and seven hundred rams, and seven thousand and seven hundred male-goats.
 - **Literary (OLV):** Some of the Philistines brought Jehoshaphat tribute and silver as a tax, and the Arabians also brought him flocks: seven thousand seven hundred rams and seven thousand seven hundred male goats.
-- **Dynamic (ODV):** Some of the Philistines brought Jehoshaphat gifts and silver as tribute, and the Arabians brought him flocks of seven thousand seven hundred rams and seven thousand seven hundred male goats.
+- **Dynamic (ODV):** Philistines brought Jehoshaphat gifts and silver tribute. Arabians brought him flocks: seven thousand seven hundred rams and seven thousand seven hundred male goats.
 - *Exegetical Note:* Partitive מִן (‘some of’) governs פְּלִשְׁתִּים (‘Philistines’, H6430; Swete LXX ἀλλοφύλων, ‘foreigners’). Active participles מְבִיאִים (Hiphil of בּוֹא, ‘bringing’, H935) convey ongoing, repeated tribute deliveries. Noun מַשָּׂא (H4853, literally ‘load / burden’) denotes an assessed tax or tribute (Swete LXX δόματα, ‘gifts’). Note אֵילִים (H352) here clearly means sacrificial/pastoral ‘rams’ (not the homonymous gloss ‘leaders’) paired with תְיָשִׁים (‘he-goats’, H8495). Swete LXX omits the second clause (‘and 7,700 male goats’) through eye-skip on the repeated numeral.
 - *Septuagint (Swete LXX):* `καὶ ἀπὸ τῶν ἀλλοφύλων ἔφερον πρὸς Ἰωσαφὰτ δῶρα καὶ ἀργύριον καὶ δόματα, καὶ οἱ Ἄραβες ἔφερον αὐτῷ κριοὺς προβάτων ἑπτακισχιλίους ἑπτακοσίους.`
 
@@ -3227,7 +3227,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat was going and growing-great up-to exceedingly-high, and he built in Judah fortresses and store cities.
 - **Literary (OLV):** And Jehoshaphat grew steadily greater and greater, and he built fortresses and store cities in Judah.
-- **Dynamic (ODV):** Jehoshaphat continued to grow more and more powerful, and he built fortresses and supply cities throughout Judah.
+- **Dynamic (ODV):** Jehoshaphat grew steadily more powerful. He built fortresses and store cities in Judah.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 8 in ch. 17). The periphrastic participial chain וַיְהִי ... הֹלֵךְ וְגָדֵל (‘kept growing ever greater’, H1980 + H1432) intensified by עַד־לְמָעְלָה (‘up to the very top / exceedingly’, H4605) marks royal flourishing (cf. 1 Chr 11:9; 29:25). Noun בִּירָנִיּוֹת (‘fortresses / citadels’, H1003; Swete LXX οἰκήσεις) is a Late Biblical Hebrew plural occurring only here and 27:4 (cognate with Aramaic בִּירְתָא), paired with עָרֵי מִסְכְּנוֹת (‘store cities / supply depots’, H4543; Swete LXX πόλεις ὀχυράς).
 - *Septuagint (Swete LXX):* `καὶ ἦν Ιωσαφὰτ πορευόμενος μείζων ἕως εἰς ὕψος, καὶ ᾠκοδόμησεν οἰκήσεις ἐν τῇ Ἰουδαίᾳ καὶ πόλεις ὀχυράς.`
 
@@ -3236,7 +3236,7 @@
 
 - **Analytical (OAV):** And great work [stores] was to him in the cities of Judah, and men of war, mighty-men of valor, in Jerusalem.
 - **Literary (OLV):** He had vast supplies in the cities of Judah, and soldiers, mighty warriors of valor, in Jerusalem.
-- **Dynamic (ODV):** He maintained vast supplies in the cities of Judah and kept seasoned fighting men, valiant warriors, stationed in Jerusalem.
+- **Dynamic (ODV):** He kept abundant supplies in Judah’s towns and stationed valiant warriors in Jerusalem.
 - *Exegetical Note:* Feminine noun מְלָאכָה (H4399) with masculine verb הָיָה (frequent when the verb precedes or in later prose) carries a wide semantic range: ‘works / building enterprises’ (as in Swete LXX ἔργα πολλά, ‘many works’) or ‘property / supplies / military stores’ (BDB, matching the store cities of v. 12). The appositional pair אַנְשֵׁי מִלְחָמָה גִּבּוֹרֵי חַיִל (‘men of war, mighty warriors of valor’, H1368 + H2428) introduces the Jerusalem-based standing corps detailed in vv. 14–19.
 - *Septuagint (Swete LXX):* `καὶ ἔργα πολλὰ ἐγένετο ἐν τῇ Ἰουδαίᾳ, καὶ ἄνδρες πολεμισταὶ δυνατοὶ ἰσχύοντες ἐν Ἰερουσαλήμ.`
 
@@ -3245,7 +3245,7 @@
 
 - **Analytical (OAV):** And these [were] their mustering by the house of their fathers: for Judah, the commanders of thousands—Adnah the commander, and with him three hundred thousand mighty-men of valor;
 - **Literary (OLV):** This was their muster by their ancestral houses—of Judah, the commanders of thousands: Adnah the commander, with three hundred thousand mighty warriors of valor;
-- **Dynamic (ODV):** This was their enrollment according to their ancestral clans: From Judah, the commanders of thousands were Adnah the chief commander, leading three hundred thousand valiant warriors;
+- **Dynamic (ODV):** Here is their muster by ancestral houses. From Judah’s commanders of thousands: Adnah led three hundred thousand valiant warriors.
 - *Exegetical Note:* Noun פְּקֻדָּה (‘muster / enrollment / oversight’, H6486; Swete LXX ἀριθμός, ‘number’) introduces the five regional commands—three from Judah (vv. 14–16) and two from Benjamin (vv. 17–18)—totaling 1,160,000 men. As elsewhere in Chronicles (e.g., 13:3; 14:7), אֶלֶף (H505) can signify both the numeral ‘thousand’ and a traditional military clan-division, and Chronicles employs expansive idealized figures to depict the divinely blessed strength of faithful kings.
 - *Septuagint (Swete LXX):* `καὶ οὗτος ἀριθμὸς αὐτῶν κατ᾽ οἴκους πατριῶν αὐτῶν· καὶ τῷ Ἰούδᾳ χιλίαρχοι, Ἐδνάας ὁ ἄρχων, καὶ μετ᾽ αὐτοῦ υἱοὶ δυνατοὶ δυνάμεως τριακόσιαι χιλιάδες·`
 
@@ -3254,7 +3254,7 @@
 
 - **Analytical (OAV):** and at his hand [next to him], Jehohanan the commander, and with him two hundred and eighty thousand;
 - **Literary (OLV):** and next to him Jehohanan the commander, with two hundred and eighty thousand;
-- **Dynamic (ODV):** next to him was Jehohanan the commander, leading two hundred and eighty thousand men;
+- **Dynamic (ODV):** Next to him was commander Jehohanan, leading two hundred eighty thousand.
 - *Exegetical Note:* Masoretic paragraph start (4th of 8 in ch. 17; vv. 15–19 each begin a Masoretic closed section marking the roster entries). Idiom עַל־יָדוֹ (literally ‘upon/at his hand’, H3027; Swete LXX μετ᾽ αὐτόν, ‘after him’) signifies ‘next in rank / at his side’ (cf. Neh 3:2). Proper name יְהוֹחָנָן (‘Jehohanan’, H3076) means ‘Yahweh has shown favor’.
 - *Septuagint (Swete LXX):* `καὶ μετ᾽ αὐτὸν Ἰωανὰν ὁ ἡγούμενος, καὶ μετ᾽ αὐτοῦ διακόσιαι ὀγδοήκοντα χιλιάδες·`
 
@@ -3263,7 +3263,7 @@
 
 - **Analytical (OAV):** and at his hand, Amasiah son of Zichri, the one volunteering-himself to YHWH, and with him two hundred thousand mighty-men of valor.
 - **Literary (OLV):** and next to him Amasiah son of Zichri, who willingly offered himself to Yahweh, with two hundred thousand mighty warriors of valor.
-- **Dynamic (ODV):** and next to him was Amasiah son of Zichri, who freely volunteered for the service of Yahweh, leading two hundred thousand valiant warriors.
+- **Dynamic (ODV):** Next to him was Amasiah son of Zichri, who volunteered for Yahweh’s service, leading two hundred thousand valiant warriors.
 - *Exegetical Note:* Masoretic paragraph start (5th of 8 in ch. 17). Hithpael participle הַמִּתְנַדֵּב (‘who volunteered himself’, from נָדַב, H5068; Swete LXX ὁ προθυμούμενος τῷ κυρίῳ) echoes the eager wartime volunteers of Judg 5:2, 9 and the freewill offerings of 1 Chr 29:6–17, highlighting pious zeal alongside military duty. Note collective singular construct גִּבּוֹר חָיִל (‘mighty warrior[s] of valor’) following the large numeral.
 - *Septuagint (Swete LXX):* `καὶ μετ᾽ αὐτὸν Μασαίας τοῦ Ζαρεὶ ὁ προθυμούμενος τῷ κυρίῳ, καὶ μετ᾽ αὐτοῦ διακόσιαι χιλιάδες δυνατοὶ δυνάμεως.`
 
@@ -3272,7 +3272,7 @@
 
 - **Analytical (OAV):** And from Benjamin: Eliada, a mighty-man of valor, and with him two hundred thousand armed-with bow and shield;
 - **Literary (OLV):** Of Benjamin: Eliada, a mighty warrior of valor, with two hundred thousand men armed with bow and shield;
-- **Dynamic (ODV):** From Benjamin came Eliada, a valiant warrior, leading two hundred thousand men armed with bows and shields;
+- **Dynamic (ODV):** From Benjamin: Eliada, a valiant warrior, led two hundred thousand men armed with bows and shields.
 - *Exegetical Note:* Masoretic paragraph start (6th of 8 in ch. 17). Qal active participle construct נֹשְׁקֵי (from נָשַׁק II, ‘handle / be armed with’, H5401; cf. 1 Chr 12:2; Ps 78:9) governs קֶשֶׁת וּמָגֵן (‘bow and shield’; Swete LXX τοξόται καὶ πελτασταί, ‘archers and shield-bearers’), reflecting Benjamin’s historic renown as elite archers (1 Chr 8:40; 12:2).
 - *Septuagint (Swete LXX):* `καὶ ἐκ τοῦ Βενιαμεὶν δυνατὸς δυνάμεως καὶ Ἐλειδά, καὶ μετ᾽ αὐτοῦ τοξόται καὶ πελτασταὶ διακόσιαι χιλιάδες·`
 
@@ -3281,7 +3281,7 @@
 
 - **Analytical (OAV):** and at his hand, Jehozabad, and with him one hundred and eighty thousand equipped-for the host [war].
 - **Literary (OLV):** and next to him Jehozabad, with one hundred and eighty thousand men armed for war.
-- **Dynamic (ODV):** and next to him was Jehozabad, leading one hundred and eighty thousand troops equipped for battle.
+- **Dynamic (ODV):** Next to him was Jehozabad, leading one hundred eighty thousand troops equipped for war.
 - *Exegetical Note:* Masoretic paragraph start (7th of 8 in ch. 17). Qal passive participle construct חֲלוּצֵי (from חָלַץ II, ‘equip / arm for war’, H2502) with צָבָא (‘army / warfare’, H6635; Swete LXX δυνατοὶ πολέμου) denotes battle-ready combat soldiers (cf. Num 31:5; 1 Chr 12:24–25).
 - *Septuagint (Swete LXX):* `καὶ μετ᾽ αὐτὸν Ἰωζαβάδ, καὶ μετ᾽ αὐτοῦ ἑκατὸν ὀγδοήκοντα χιλιάδες δυνατοὶ πολέμου.`
 
@@ -3290,7 +3290,7 @@
 
 - **Analytical (OAV):** These [were] the ones serving the king, besides [those] whom the king put in the cities of fortification in all Judah.
 - **Literary (OLV):** These were the men who served the king, besides those whom the king had stationed in the fortified cities throughout all Judah.
-- **Dynamic (ODV):** These were the troops who served the king directly, in addition to the garrisons he had stationed in the fortified cities throughout Judah.
+- **Dynamic (ODV):** These men served the king directly, besides those he stationed in Judah’s fortified towns.
 - *Exegetical Note:* Masoretic paragraph start (8th of 8 in ch. 17). Piel participle הַמְשָׁרְתִים (‘those serving / attending’, H8334; Swete LXX οἱ λειτουργοῦντες) distinguishes this Jerusalem royal army under the five commanders from the provincial fortress garrisons mentioned in v. 2 (עָרֵי הַמִּבְצָר, ‘cities of fortification’, H4013).
 - *Septuagint (Swete LXX):* `οὗτοι οἱ λειτουργοῦντες τῷ βασιλεῖ, ἐκτὸς ὧν ἔδωκεν ὁ βασιλεὺς ἐν ταῖς πόλεσιν ταῖς ὀχυραῖς ἐν πάσῃ τῇ Ἰουδαίᾳ.`
 
@@ -3303,7 +3303,7 @@
 
 - **Analytical (OAV):** And there-was to Jehoshaphat riches and honor in abundance, and he allied-himself-by-marriage to Ahab.
 - **Literary (OLV):** Now Jehoshaphat had great riches and honor, and he allied himself by marriage with Ahab.
-- **Dynamic (ODV):** Jehoshaphat possessed immense wealth and honor, and he formed a marriage alliance with Ahab.
+- **Dynamic (ODV):** Jehoshaphat had great wealth and honor, and he made a marriage alliance with Ahab.
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 18: vv. 1, 18, 23, 28). Chapter 18 overview: 34 prose verses (558 Hebrew words), 18 occurrences of the Tetragrammaton (H3068: vv. 4, 6, 7, 10, 11, 13, 15, 16, 18 [2×], 19, 20 [2×], 22 [2×], 23, 27, 31), 3 occurrences of Elohim (H430: vv. 5, 13, 31), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 8, 33), and full 34/34 coverage in Swete’s Septuagint. Verses 1–2 are the Chronicler’s distinctive introduction to the Ramoth-gilead narrative (parallel 1 Kgs 22:1–35a). Hithpael וַיִּתְחַתֵּן (‘made himself a relative by marriage’, H2859; Swete LXX ἐπεγαμβρεύσατο ἐν οἴκῳ Ἀχαάβ) refers to the marriage of Jehoshaphat’s son Jehoram to Athaliah of Ahab’s house (21:6), which later drew Jehu’s rebuke (19:2) and nearly destroyed the Davidic line (22:10).
 - *Septuagint (Swete LXX):* `Καὶ ἐγενήθη τῷ Ἰωσαφὰτ ἔτι πλοῦτος καὶ δόξα πολλή, καὶ ἐπεγαμβρεύσατο ἐν οἴκῳ Ἀχαάβ.`
 
@@ -3312,7 +3312,7 @@
 
 - **Analytical (OAV):** And he went-down at the end of [some] years to Ahab to Samaria; and Ahab slaughtered for him sheep and cattle in abundance, and for the people who [were] with him, and he incited him to go-up to Ramoth-gilead.
 - **Literary (OLV):** After some years he went down to Ahab in Samaria. And Ahab slaughtered an abundance of sheep and cattle for him and for the people who were with him, and urged him to go up against Ramoth-gilead.
-- **Dynamic (ODV):** Some years later, he went down to visit Ahab in Samaria. Ahab slaughtered vast numbers of sheep and cattle for him and his companions and persuaded him to join an attack on Ramoth-gilead.
+- **Dynamic (ODV):** Years later, he visited Ahab in Samaria. Ahab slaughtered many sheep and cattle for him and his companions and urged him to attack Ramoth-gilead.
 - *Exegetical Note:* Verb וַיֵּרֶד (‘went down’, H3381) reflects Jerusalem’s higher elevation relative to Samaria. Verb וַיִּזְבַּח (‘slaughtered’, H2076) denotes lavish royal feasting rather than cultic sacrifice. Hiphil וַיְסִיתֵהוּ (‘incited / enticed / urged him’, from סוּת, H5496; softened in Swete LXX to ἠγάπα αὐτόν, ‘welcomed/loved him’) forms a subtle verbal inclusio with v. 31, where God uses the exact same verb (וַיְסִיתֵם) to draw the Arameans away from Jehoshaphat. Ramoth-gilead was a strategic Transjordanian fortress city east of the Jordan.
 - *Septuagint (Swete LXX):* `καὶ κατέβη διὰ τέλους ἐτῶν πρὸς Ἀχαὰβ εἰς Σαμάρειαν, καὶ ἔθυσεν αὐτῷ Ἀχαὰβ πρόβατα καὶ μόσχους πολλοὺς καὶ τῷ λαῷ τῷ μετ᾽ αὐτοῦ, καὶ ἠγάπα αὐτὸν τοῦ συναναβῆναι μετ᾽ αὐτοῦ εἰς Ῥαμὼθ τῆς Γαλααδείτιδος.`
 
@@ -3321,7 +3321,7 @@
 
 - **Analytical (OAV):** And Ahab king of Israel said to Jehoshaphat king of Judah, “Will you go with me [to] Ramoth-gilead?” And he said to him, “As I [am], so [are] you, and as your people, [so is] my people, and [I will be] with you in the war.”
 - **Literary (OLV):** Ahab king of Israel said to Jehoshaphat king of Judah, “Will you go with me to Ramoth-gilead?” And he answered him, “I am as you are, my people as your people; we will be with you in the war.”
-- **Dynamic (ODV):** Ahab king of Israel asked Jehoshaphat king of Judah, “Will you go with me to attack Ramoth-gilead?” Jehoshaphat replied, “I am one with you, and my people are one with your people. We will join you in the battle.”
+- **Dynamic (ODV):** King Ahab of Israel asked King Jehoshaphat of Judah, “Will you go with me against Ramoth-gilead?” Jehoshaphat replied, “I am as you are, my people as your people. We will join you in battle.”
 - *Exegetical Note:* Parallel 1 Kgs 22:4. The covenant-solidarity formula כָּמוֹנִי כָמוֹךָ (‘like me, like you’) matches 1 Kgs 22:4 verbatim, while the second clause reverses the order—וּכְעַמְּךָ עַמִּי (‘and as your people, so is my people’) vs. 1 Kgs 22:4 כְּעַמִּי כְעַמֶּךָ (‘like my people, like your people’). Whereas 1 Kgs 22:4 ends with ‘my horses as your horses’, Chronicles substitutes וְעִמְּךָ בַּמִּלְחָמָה (‘and with you in the war’), highlighting Jehoshaphat’s direct military commitment.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἀχαὰβ βασιλεὺς Ἰσραὴλ πρὸς Ἰωσαφὰτ βασιλέα Ἰούδα Πορεύσῃ μετ᾽ ἐμοῦ εἰς Ῥαμὼθ τῆς Γαλααδείτιδος; καὶ εἶπεν αὐτῷ Ὡς ἐγώ, οὕτως καὶ σύ· ὡς ὁ λαός μου, καὶ ὁ λαός σου μετὰ σοῦ εἰς πόλεμον.`
 
@@ -3330,7 +3330,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat said to the king of Israel, “Inquire, please, this-day for the word of YHWH.”
 - **Literary (OLV):** And Jehoshaphat said to the king of Israel, “Inquire first, please, for the word of Yahweh.”
-- **Dynamic (ODV):** Jehoshaphat then said to the king of Israel, “First, please seek the word of Yahweh.”
+- **Dynamic (ODV):** Jehoshaphat added, “First, please inquire for the word of Yahweh.”
 - *Exegetical Note:* Parallel 1 Kgs 22:5. Imperative דְּרָשׁ־נָא (‘inquire, please’, H1875 + H4994) paired with temporal idiom כַיּוֹם (literally ‘as the day’, H3117; Swete LXX σήμερον, ‘today’) carries the idiomatic sense ‘first of all / right away’ (cf. Gen 25:31; 1 Sam 2:16). Swete LXX shortens אֶת־דְּבַר יְהוָה (‘the word of Yahweh’) to τὸν κύριον (‘the Lord’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰωσαφὰτ πρὸς βασιλέα Ἰσραήλ Ζήτησον δὴ σήμερον τὸν κύριον.`
 
@@ -3339,7 +3339,7 @@
 
 - **Analytical (OAV):** And the king of Israel gathered the prophets, four hundred men, and he said to them, “Shall we go to Ramoth-gilead for battle, or shall I refrain?” And they said, “Go-up, and God will give [it] into the hand of the king.”
 - **Literary (OLV):** Then the king of Israel assembled the prophets, four hundred men, and said to them, “Should we go to battle against Ramoth-gilead, or should I refrain?” And they said, “Go up, for God will give it into the hand of the king.”
-- **Dynamic (ODV):** So the king of Israel summoned four hundred prophets and asked them, “Should we march to war against Ramoth-gilead, or should I hold back?” They answered, “Go up, for God will hand it over to the king.”
+- **Dynamic (ODV):** So the king of Israel gathered four hundred prophets and asked, “Should we attack Ramoth-gilead, or hold back?” They replied, “Go up. God will hand it over to the king.”
 - *Exegetical Note:* Parallel 1 Kgs 22:6. MT mixes first-person plural הֲנֵלֵךְ (‘shall we go?’) and first-person singular אִם־אֶחְדָּל (‘or shall I refrain?’, H2308), reflecting Ahab’s joint campaign under his own decision; Swete LXX levels both verbs to singular (πορευθῶ ... ἐπίσχω, as in 1 Kgs 22:6). Where 1 Kgs 22:6 reads אֲדֹנָי (‘Lord’), Chronicles reads הָאֱלֹהִים (‘God’, H430). The direct object of וְיִתֵּן (‘will give’) is deliberately omitted in Hebrew—creating an ominous ambiguity regarding who will be handed over.
 - *Septuagint (Swete LXX):* `καὶ συνήγαγεν ὁ βασιλεὺς Ἰσραὴλ τοὺς προφήτας τετρακοσίους ἄνδρας καὶ εἶπεν αὐτοῖς Εἰ πορευθῶ εἰς Ῥαμὼθ Γαλαὰδ εἰς πόλεμον ἢ ἐπίσχω; καὶ εἶπαν Ἀνάβαινε, καὶ δώσει ὁ θεὸς εἰς τὰς χεῖρας τοῦ βασιλέως.`
 
@@ -3348,7 +3348,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat said, “Is there not here a prophet of YHWH besides, that we may inquire from him?”
 - **Literary (OLV):** But Jehoshaphat said, “Is there not here another prophet of Yahweh of whom we may inquire?”
-- **Dynamic (ODV):** But Jehoshaphat asked, “Is there not another prophet of Yahweh here whom we can consult?”
+- **Dynamic (ODV):** But Jehoshaphat asked, “Isn’t there another prophet of Yahweh here whom we can consult?”
 - *Exegetical Note:* Parallel 1 Kgs 22:7. Cohortative וְנִדְרְשָׁה (‘that we may inquire’, H1875) with מֵאֹתוֹ (‘from him’, מִן + preposition אֵת) signals Jehoshaphat’s unease with Ahab’s court prophets, who had spoken only of ‘God’ rather than the covenant name Yahweh (v. 5; contrast vv. 10–11).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἰωσαφάτ Οὐκ ἔστιν ὧδε προφήτης τοῦ κυρίου ἔτι καὶ ἐπιζητήσομεν παρ᾽ αὐτοῦ;`
 
@@ -3357,7 +3357,7 @@
 
 - **Analytical (OAV):** And the king of Israel said to Jehoshaphat, “[There is] yet one man to inquire-of YHWH from him, but I hate him, for he is not prophesying concerning me for good, but all his days for evil; he [is] Micaiah son of Imlah.” And Jehoshaphat said, “Let not the king say so.”
 - **Literary (OLV):** And the king of Israel said to Jehoshaphat, “There is still one man through whom we may inquire of Yahweh—Micaiah son of Imlah—but I hate him, for he never prophesies good concerning me, only evil.” Jehoshaphat replied, “May the king not say such a thing.”
-- **Dynamic (ODV):** The king of Israel answered Jehoshaphat, “There is still one man through whom we can consult Yahweh—Micaiah son of Imlah. But I hate him, because he never prophesies anything good about me, only disaster, every single time.” Jehoshaphat replied, “The king should not speak that way.”
+- **Dynamic (ODV):** The king of Israel answered, “There’s still one man through whom we can consult Yahweh: Micaiah son of Imlah. But I hate him. He never prophesies good about me, only disaster, always.” Jehoshaphat replied, “The king shouldn’t speak like that.”
 - *Exegetical Note:* Parallel 1 Kgs 22:8. Chronicles uniquely adds כָל־יָמָיו (‘all his days’, i.e., always; Swete LXX πᾶσαι αἱ ἡμέραι αὐτοῦ) to sharpen Ahab’s exasperation, and spells the patronymic יִמְלָא (‘Imlah’, H3229) with final aleph (vs. יִמְלָה with he in 1 Kgs 22:8). Hithpael participle מִתְנַבֵּא (‘prophesying’, H5012) expresses habitual action. Jehoshaphat’s jussive protest אַל־יֹאמַר הַמֶּלֶךְ כֵּן (‘let not the king say so’) respectfully rebukes Ahab’s hostility toward Yahweh’s prophet.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν βασιλεὺς Ἰσραὴλ πρὸς Ἰωσαφάτ Ἔτι ἀνὴρ εἷς τοῦ ζητῆσαι τὸν κύριον δι᾽ αὐτοῦ, καὶ ἐγὼ ἐμίσησα αὐτόν, ὅτι οὐκ ἔστιν προφητεύων περί ἐμοῦ εἰς ἀγαθά, ὅτι πᾶσαι αἱ ἡμέραι αὐτοῦ εἰς κακά, οὗτος Μειχαίας υἱὸς Ἰεμαάς. καὶ εἶπεν Ἰωσαφάτ Μὴ λαλείτω ὁ βασιλεὺς οὕτως.`
 
@@ -3367,7 +3367,7 @@
 - *Ketiv/Qere:* Ketiv `מיכהו` / Qere `מִיכָיְהוּ`
 - **Analytical (OAV):** And the king of Israel called to one court-officer and said, “Bring-quickly Micaiah son of Imlah.”
 - **Literary (OLV):** Then the king of Israel summoned an officer and said, “Bring Micaiah son of Imlah quickly.”
-- **Dynamic (ODV):** So the king of Israel called one of his court officials and ordered, “Bring Micaiah son of Imlah at once.”
+- **Dynamic (ODV):** So the king of Israel summoned an officer and ordered, “Bring Micaiah son of Imlah quickly.”
 - *Exegetical Note:* Parallel 1 Kgs 22:9. Masoretic Ketiv/Qere variant on the prophet’s name: Ketiv reads defective מיכהו (Micahu), while Qere reads מִיכָיְהוּ (‘Micaiah’, H4321, matching vv. 7, 12, 13, 23–25, 27; Swete LXX Μειχαίαν); the translation follows the Qere. Noun סָרִיס (H5631; Swete LXX εὐνοῦχον, ‘eunuch’) denotes a royal court official. Transitive Piel imperative מַהֵר (‘hasten / bring quickly’, H4116) conveys peremptory royal urgency.
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσεν ὁ βασιλεὺς εὐνοῦχον ἕνα καὶ εἶπεν Τάχος Μειχαίαν υἱὸν Ἰεμαά.`
 
@@ -3376,7 +3376,7 @@
 
 - **Analytical (OAV):** Now the king of Israel and Jehoshaphat king of Judah [were] sitting each on his throne, clothed in [royal] garments, and sitting at the threshing-floor [at] the entrance of the gate of Samaria; and all the prophets [were] prophesying before them.
 - **Literary (OLV):** Now the king of Israel and Jehoshaphat king of Judah were sitting each on his throne, arrayed in their robes, at the threshing floor by the entrance of the gate of Samaria, and all the prophets were prophesying before them.
-- **Dynamic (ODV):** Meanwhile, the king of Israel and King Jehoshaphat of Judah, dressed in their royal robes, were sitting on their thrones at the threshing floor outside the gate of Samaria, with all the prophets prophesying before them.
+- **Dynamic (ODV):** The king of Israel and King Jehoshaphat of Judah sat on their thrones in royal robes. They were at the threshing floor by Samaria’s gate, with all the prophets prophesying before them.
 - *Exegetical Note:* Parallel 1 Kgs 22:10. Circumstantial participial clauses (יוֹשְׁבִים ... מְלֻבָּשִׁים ... מִתְנַבְּאִים) set the vivid royal stage. Bare plural בְּגָדִים (‘garments’, H899; Swete LXX στολάς, ‘robes’) idiomatically signifies full royal regalia (contrast Ahab’s disguise in v. 29). The open גֹּרֶן (‘threshing floor’, H1637; rendered in Swete LXX as ἐν τῷ εὐρυχώρῳ, ‘in the broad plaza’) outside the city gate served as a spacious public forum for royal assemblies and war councils.
 - *Septuagint (Swete LXX):* `καὶ βασιλεὺς Ἰσραὴλ καὶ Ἰωσαφὰτ βασιλεὺς Ἰούδα καθήμενοι ἕκαστος ἐπὶ θρόνου αὐτοῦ καὶ ἐνδεδυμένοι στολάς, καθήμενοι ἐν τῷ εὐρυχώρῳ θύρας πύλης Σαμαρείας, καὶ πάντες οἱ προφῆται ἐπροφήτευον ἐναντίον αὐτῶν.`
 
@@ -3385,7 +3385,7 @@
 
 - **Analytical (OAV):** And Zedekiah son of Chenaanah made for himself horns of iron, and he said, “Thus has-said YHWH: ‘With these you shall gore Aram until finishing them.’”
 - **Literary (OLV):** And Zedekiah son of Chenaanah made for himself horns of iron and declared, “Thus says Yahweh: ‘With these you will gore the Arameans until they are consumed.’”
-- **Dynamic (ODV):** Zedekiah son of Chenaanah had fashioned iron horns for himself, and he declared, “This is what Yahweh says: ‘With these horns you will gore the Arameans until they are completely wiped out.’”
+- **Dynamic (ODV):** Zedekiah son of Chenaanah made iron horns for himself. He declared, “Yahweh says: ‘With these you will gore the Arameans until they are wiped out.’”
 - *Exegetical Note:* Parallel 1 Kgs 22:11. Dual construct קַרְנֵי בַרְזֶל (‘horns of iron’, H7161 + H1270) paired with Piel תְּנַגַּח (‘you will gore/thrust’, from נָגַח, H5055; Swete LXX κερατιεῖς) is a dramatic prophetic sign-act echoing Moses’s blessing on Joseph (Deut 33:17), the dominant tribe of northern Israel. Infinitive construct כַּלּוֹתָם (‘finishing them’, H3615) expresses total annihilation.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ἑαυτῷ Σεδεκίας υἱὸς Χανάαν κέρατα σιδηρᾶ καὶ εἶπεν Τάδε λέγει Κύριος Ἐν τούτοις κερατιεῖς τὴν Συρίαν ἕως ἂν συντελεσθῇ.`
 
@@ -3394,7 +3394,7 @@
 
 - **Analytical (OAV):** And all the prophets [were] prophesying thus, saying, “Go-up [to] Ramoth-gilead and succeed, and YHWH will give [it] into the hand of the king.”
 - **Literary (OLV):** And all the prophets prophesied the same, saying, “Go up to Ramoth-gilead and triumph; Yahweh will give it into the hand of the king.”
-- **Dynamic (ODV):** All the other prophets joined in with the same message: “March up to Ramoth-gilead and succeed! Yahweh will hand it over to the king.”
+- **Dynamic (ODV):** All the other prophets agreed: “Go up to Ramoth-gilead and succeed! Yahweh will hand it over to the king.”
 - *Exegetical Note:* Parallel 1 Kgs 22:12. Niphal participle נִבְּאִים (H5012, alternating stylistically with Hithpael in v. 9) depicts the chorus of four hundred prophets echoing Zedekiah’s assurance, now invoking the covenant name יְהוָה (H3068) rather than generic הָאֱלֹהִים (v. 5). Hiphil imperative הַצְלַח (‘succeed / prosper’, H6743; Swete LXX εὐοδωθήσῃ) is a double-imperative promise of victory.
 - *Septuagint (Swete LXX):* `καὶ πάντες οἱ προφῆται ἐπροφήτευον οὕτως λέγοντες Ἀνάβαινε εἰς Ῥαμὼθ Γαλαάδ, καὶ εὐοδωθήσῃ, καὶ δώσει Κύριος εἰς χεῖρας τοῦ βασιλέως.`
 
@@ -3403,7 +3403,7 @@
 
 - **Analytical (OAV):** And the messenger who went to call to Micaiah spoke to him, saying, “Behold, the words of the prophets [with] one mouth [are] good toward the king; and let your word, please, be like one of them, and you shall speak good.”
 - **Literary (OLV):** And the messenger who went to summon Micaiah spoke to him, saying, “See now, the prophets speak with one voice in favor of the king. Let your word be like one of theirs, and speak favorably.”
-- **Dynamic (ODV):** The messenger who had gone to summon Micaiah warned him, “Look, the prophets are unanimous in predicting success for the king. Let your message agree with theirs and speak favorably.”
+- **Dynamic (ODV):** The messenger who summoned Micaiah warned him, “Look, the prophets all predict success for the king. Make your message match theirs and speak favorably.”
 - *Exegetical Note:* Parallel 1 Kgs 22:13. Adverbial accusative פֶּה־אֶחָד (‘one mouth’, H6310 + H259; Swete LXX ἐν στόματι ἑνί) is a vivid Hebrew idiom for unanimity. Note the brachylogy כְּאַחַד מֵהֶם (‘like [the word of] one of them’), subtly differing from 1 Kgs 22:13 (‘like the word of one of them’ with explicit כִּדְבַר). The messenger urges Micaiah to conform his oracle to the court consensus.
 - *Septuagint (Swete LXX):* `καὶ ὁ ἄγγελος ὁ πορευθεὶς τοῦ καλέσαι τὸν Μειχαίαν ἐλάλησεν αὐτῷ λέγων Ἰδοὺ ἐλάλησαν οἱ προφῆται ἐν στόματι ἑνὶ ἀγαθὰ περὶ τοῦ βασιλέως, καὶ ἔστωσαν δὴ οἱ λόγοι σου ὡς ἑνὸς αὐτῶν, καὶ λαλήσεις ἀγαθά.`
 
@@ -3412,7 +3412,7 @@
 
 - **Analytical (OAV):** And Micaiah said, “[As] YHWH lives, surely that which my God says, it I will speak.”
 - **Literary (OLV):** But Micaiah said, “As Yahweh lives, whatever my God says, that I will speak.”
-- **Dynamic (ODV):** But Micaiah replied, “As surely as Yahweh lives, I will speak only what my God tells me.”
+- **Dynamic (ODV):** Micaiah replied, “As Yahweh lives, I will speak only what my God tells me.”
 - *Exegetical Note:* Parallel 1 Kgs 22:14. Solemn oath formula חַי־יְהוָה (‘as Yahweh lives’, H2416 + H3068; Swete LXX Ζῇ Κύριος) introduces an emphatic casus pendens (אֶת־אֲשֶׁר־יֹאמַר אֱלֹהַי אֹתוֹ אֲדַבֵּר, ‘that which my God says, it I will speak’). Where 1 Kgs 22:14 repeats יְהוָה, Chronicles writes אֱלֹהַי (‘my God’, H430; Swete LXX ὁ θεὸς πρὸς μέ, ‘God to me’), underscoring Micaiah’s personal fidelity to God above royal pressure.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μειχαίας Ζῇ Κύριος ὅτι ὃ ἐὰν εἴπῃ ὁ θεὸς πρὸς μέ, αὐτὸ λαλήσω.`
 
@@ -3421,7 +3421,7 @@
 
 - **Analytical (OAV):** And he came to the king, and the king said to him, “Micah [Micaiah], shall we go to Ramoth-gilead for battle, or shall I refrain?” And he said, “Go-up [pl.] and succeed [pl.], and they will be given into your [pl.] hand.”
 - **Literary (OLV):** When he had come to the king, the king said to him, “Micaiah, should we go to battle against Ramoth-gilead, or should I refrain?” And he answered, “Go up and triumph; they will be given into your hand.”
-- **Dynamic (ODV):** When Micaiah arrived before the king, the king asked him, “Micaiah, should we march to war against Ramoth-gilead, or should I hold back?” He answered, “Go up and triumph! They will be handed over to you.”
+- **Dynamic (ODV):** When he arrived, the king asked, “Micaiah, should we attack Ramoth-gilead, or hold back?” He answered, “Go up and triumph! They will be handed over to you.”
 - *Exegetical Note:* Parallel 1 Kgs 22:15. Ahab addresses the prophet with the shortened hypocoristic form מִיכָה (‘Micah’, H4318, instead of מִיכָיְהוּ; Swete LXX retains Μειχαία). Unlike 1 Kgs 22:15 (singular imperatives and active verb with Yahweh as subject), Chronicles uses plural imperatives (עֲלוּ וְהַצְלִיחוּ, ‘go up and succeed’, addressing both kings; Swete LXX keeps singular Ἀνάβαινε and εὐοδώσεις, while ending with plural ὑμῶν) and passive Niphal וְיִנָּתְנוּ (‘and they will be given’, omitting the divine name). Micaiah’s biting irony—mimicking the court prophets’ slogan without invoking Yahweh’s authority—is immediately recognized by Ahab (v. 15).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν πρὸς τὸν βασιλέα· καὶ εἶπεν αὐτῷ ὁ βασιλεύς Μειχαία, εἰ πορευθῶ εἰς Ῥαμὼθ Γαλαὰδ εἰς πόλεμον ἢ ἐπίσχω; καὶ εἶπεν Ἀνάβαινε, καὶ εὐοδώσεις· καὶ δοθήσονται εἰς χεῖρας ὑμῶν.`
 
@@ -3430,7 +3430,7 @@
 
 - **Analytical (OAV):** And the king said to him, “Until how-many times [am] I adjuring you that you shall not speak to me except truth in the name of YHWH?”
 - **Literary (OLV):** But the king said to him, “How many times must I make you swear to speak to me nothing but the truth in the name of Yahweh?”
-- **Dynamic (ODV):** The king snapped at him, “How many times must I make you swear to tell me nothing but the truth in the name of Yahweh?”
+- **Dynamic (ODV):** The king snapped, “How many times must I make you swear to tell me only the truth in Yahweh’s name?”
 - *Exegetical Note:* Parallel 1 Kgs 22:16. Hiphil participle מַשְׁבִּיעֶךָ (from שָׁבַע, ‘make someone swear / adjure’, H7650; Swete LXX ὁρκίζω σε) expresses Ahab’s exasperated realization that Micaiah is mocking him. Ironically, Ahab demands ‘only truth in the name of Yahweh’ (רַק־אֱמֶת בְּשֵׁם יְהוָה, H571), only to reject and imprison Micaiah the moment he hears it.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν αὐτῷ ὁ βασιλεύς Ποσάκις ὁρκίζω σε ἵνα μὴ λαλήσῃς πρὸς μὲ πλὴν τὴν ἀλήθειαν ἐν ὀνόματι Κυρίου;`
 
@@ -3439,7 +3439,7 @@
 
 - **Analytical (OAV):** And he said, “I saw all Israel scattered upon the mountains like sheep that have no shepherd; and YHWH said, ‘[There are] no masters to these; let them return, each to his house in peace.’”
 - **Literary (OLV):** And he said, “I saw all Israel scattered upon the mountains like sheep without a shepherd. And Yahweh said, ‘These have no master; let every man return to his house in peace.’”
-- **Dynamic (ODV):** So Micaiah replied, “I saw all Israel scattered across the hills like sheep without a shepherd. And Yahweh said, ‘These people have no master; let each of them return home in peace.’”
+- **Dynamic (ODV):** Micaiah answered, “I saw all Israel scattered on the hills like sheep without a shepherd. Yahweh said, ‘These have no master. Let each man return home in peace.’”
 - *Exegetical Note:* Parallel 1 Kgs 22:17. Micaiah’s first vision employs the classic biblical metaphor of leaderless Israel as sheep without a shepherd (Num 27:17; cf. Ezek 34:5; Matt 9:36; Mark 6:34). Plural-of-majesty אֲדֹנִים (‘master / lord’, H113; Swete LXX singular ἡγούμενον, ‘leader’) announces Ahab’s impending death in battle, while בְּשָׁלוֹם (‘in peace’, H7965) foreshadows Israel’s dispersal and Jehoshaphat’s own safe return in 19:1.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Εἶδον τὸν Ἰσραὴλ διεσπαρμένους ἐν τοῖς ὄρεσιν ὡς πρόβατα οἷς οὐκ ἔστιν ποιμήν· καὶ εἶπεν Κύριος Οὐκ ἔχουσιν ἡγούμενον, ἀναστρεφέτωσαν ἕκαστος εἰς τὸν οἶκον αὐτοῦ ἐν εἰρήνῃ.`
 
@@ -3448,7 +3448,7 @@
 
 - **Analytical (OAV):** And the king of Israel said to Jehoshaphat, “Did I not say to you, ‘He will not prophesy concerning me good, except for evil’?”
 - **Literary (OLV):** Then the king of Israel said to Jehoshaphat, “Did I not tell you that he would not prophesy good concerning me, but only evil?”
-- **Dynamic (ODV):** The king of Israel turned to Jehoshaphat and said, “Did I not tell you that he never prophesies anything good about me, only disaster?”
+- **Dynamic (ODV):** The king of Israel told Jehoshaphat, “Didn’t I tell you he never prophesies good about me, only disaster?”
 - *Exegetical Note:* Parallel 1 Kgs 22:18. Rhetorical הֲלֹא (‘did I not?’) invites Jehoshaphat to dismiss Micaiah’s oracle as mere personal animus (echoing v. 7). The compound restrictive particle כִּי אִם (‘except / but only’) intensifies Ahab’s complaint.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ βασιλεὺν Ἰσραὴλ πρὸς Ἰωσαφάτ Οὐκ εἶπά σοι ὅτι οὐ προφητεύει περὶ ἐμοῦ ἀγαθὰ ἀλλ᾽ ἢ κακά;`
 
@@ -3459,7 +3459,7 @@
 
 - **Analytical (OAV):** And he said, “Therefore hear [pl.] the word of YHWH: I saw YHWH sitting upon his throne, and all the host of the heavens standing on his right and his left.
 - **Literary (OLV):** And Micaiah said, “Therefore hear the word of Yahweh: I saw Yahweh sitting on his throne, and all the host of heaven standing on his right hand and on his left.
-- **Dynamic (ODV):** Micaiah continued, “Therefore, hear the word of Yahweh! I saw Yahweh seated on his throne, with the entire heavenly host standing at his right and at his left.
+- **Dynamic (ODV):** Micaiah said, “Hear the word of Yahweh! I saw Yahweh seated on his throne, with all heaven’s host standing at his right and left.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 18); parallel 1 Kgs 22:19. Chronicles uses plural imperative שִׁמְעוּ (‘hear [pl.]’, addressing both kings and the court, vs. singular שְׁמַע in 1 Kgs 22:19). Swete LXX reads Οὐχ οὕτως (‘not so’, reflecting לֹא כֵן instead of MT לָכֵן, ‘therefore’). Micaiah’s second vision unveils the heavenly divine council (צְבָא הַשָּׁמַיִם, ‘host of heaven’, H6635 + H8064), contrasting Yahweh’s sovereign throne room with the two earthly kings enthroned at Samaria’s gate (v. 9).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Οὐχ οὕτως· ἀκούσατε λόγον Κυρίου. εἶδον τὸν κύριον καθήμενον ἐπὶ θρόνου αὐτοῦ, καὶ πᾶσα δύναμις τοῦ οὐρανοῦ εἱστήκει ἐκ δεξιῶν αὐτοῦ καὶ ἐξ ἀριστερῶν αὐτοῦ.`
 
@@ -3468,7 +3468,7 @@
 
 - **Analytical (OAV):** And YHWH said, ‘Who will entice Ahab king of Israel that he may go-up and fall at Ramoth-gilead?’ And one was saying thus, and another was saying thus.
 - **Literary (OLV):** And Yahweh said, ‘Who will entice Ahab king of Israel, that he may go up and fall at Ramoth-gilead?’ One proposed this course, and another proposed that.
-- **Dynamic (ODV):** And Yahweh asked, ‘Who will entice King Ahab of Israel to march up and fall at Ramoth-gilead?’ One member of the council suggested this, and another suggested that.
+- **Dynamic (ODV):** Yahweh asked, ‘Who will entice King Ahab of Israel to attack and fall at Ramoth-gilead?’ One suggested this, another that.
 - *Exegetical Note:* Parallel 1 Kgs 22:20. Piel יְפַתֶּה (from פָּתָה, ‘entice / persuade / deceive’, H6601; Swete LXX ἀπατήσει) portrays Yahweh’s sovereign judicial decree against Ahab (cf. 1 Kgs 21:19). Chronicles explicitly adds the full title מֶלֶךְ־יִשְׂרָאֵל (‘king of Israel’) to Ahab’s name. The repeated demonstrative idiom זֶה אֹמֵר כָּכָה וְזֶה אֹמֵר כָּכָה (‘this one saying thus and that one saying thus’) conveys deliberation in the heavenly assembly.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος Τίς ἀπατήσει τὸν Ἀχαὰβ βασιλέα Ἰσραήλ, καὶ ἀναβήσεται καὶ πεσεῖται ἐν Ῥαμὼθ Γαλαάδ; καὶ εἶπεν οὗτος οὕτως, καὶ οὗτος εἶπεν οὕτως.`
 
@@ -3477,7 +3477,7 @@
 
 - **Analytical (OAV):** Then the spirit came-forward and stood before YHWH and said, ‘I will entice him.’ And YHWH said to him, ‘By what?’
 - **Literary (OLV):** Then a spirit came forward and stood before Yahweh, saying, ‘I will entice him.’ And Yahweh said to him, ‘By what means?’
-- **Dynamic (ODV):** Finally, a spirit stepped forward, stood before Yahweh, and said, ‘I will entice him.’ ‘How will you do it?’ Yahweh asked.
+- **Dynamic (ODV):** Finally, a spirit stepped forward before Yahweh and said, ‘I will entice him.’ ‘How?’ Yahweh asked.
 - *Exegetical Note:* Parallel 1 Kgs 22:21. Hebrew הָרוּחַ (H7307; Swete LXX τὸ πνεῦμα) carries the definite article, either denoting a specific member of the heavenly host—the spirit of prophecy personified—or serving as the classical Hebrew narrative article introducing a newly prominent actor (‘a [certain] spirit’). Interrogative בַּמָּה (‘by what?’) invites the spirit’s plan.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν τὸ πνεῦμα καὶ ἔστη ἐνώπιον Κυρίου καὶ εἶπεν Ἐγὼ ἀπατήσω αὐτόν. καὶ εἶπεν Κύριος Ἐν τίνι;`
 
@@ -3486,7 +3486,7 @@
 
 - **Analytical (OAV):** And he said, ‘I will go-out and I will be a spirit of falsehood in the mouth of all his prophets.’ And he said, ‘You shall entice [him], and also you shall prevail; go-out and do so.’
 - **Literary (OLV):** And he said, ‘I will go out and be a lying spirit in the mouth of all his prophets.’ And he said, ‘You are to entice him, and you will prevail; go out and do so.’
-- **Dynamic (ODV):** The spirit replied, ‘I will go out and become a lying spirit in the mouths of all his prophets.’ ‘You will succeed in enticing him,’ came the answer. ‘Go out and do it.’
+- **Dynamic (ODV):** The spirit replied, ‘I will go out as a lying spirit in the mouths of all his prophets.’ Yahweh said, ‘You will succeed in enticing him. Go and do it.’
 - *Exegetical Note:* Parallel 1 Kgs 22:22. Construct phrase רוּחַ שֶׁקֶר (‘a spirit of falsehood / lying spirit’, H7307 + H8267; Swete LXX πνεῦμα ψευδές) explains the astonishing unanimity of Ahab’s four hundred court prophets (vv. 5, 11). Verb תּוּכָל (Qal of יָכֹל, ‘be able / prevail’, H3201) confirms that Ahab’s hardened refusal to hear truth has become the very instrument of his judgment.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἐξελεύσομαι καὶ ἔσομαι πνεῦμα ψευδὲς ἐν στόματι πάντων τῶν προφητῶν αὐτοῦ. καὶ εἶπεν Ἀπατήσεις, δυνήσῃ· ἔξελθε καὶ ποίησον οὕτως.`
 
@@ -3495,7 +3495,7 @@
 
 - **Analytical (OAV):** And now, behold, YHWH has-put a spirit of falsehood in the mouth of these prophets of yours, and YHWH has-spoken disaster concerning you.”
 - **Literary (OLV):** So now, see for yourself: Yahweh has placed a lying spirit in the mouth of these prophets of yours, and Yahweh has decreed disaster against you.”
-- **Dynamic (ODV):** So now you see that Yahweh has put a lying spirit in the mouths of these prophets of yours, for Yahweh has decreed disaster against you.”
+- **Dynamic (ODV):** So now look: Yahweh has put a lying spirit in the mouths of your prophets. Yahweh has decreed disaster against you.”
 - *Exegetical Note:* Parallel 1 Kgs 22:23. Discourse transition וְעַתָּה הִנֵּה (‘and now, behold’) applies the heavenly council vision directly to the earthly court. Micaiah’s fearless disclosure actually gives Ahab one final warning—stripping away the deception if Ahab were willing to heed Yahweh’s word—yet Ahab persists in his folly (cf. v. 26). Noun רָעָה (‘disaster / calamity / evil’, H7451) echoes and confirms Ahab’s complaint in vv. 7 and 17.
 - *Septuagint (Swete LXX):* `καὶ νῦν ἰδοὺ ἔδωκεν Κύριος πνεῦμα ψευδὲς ἐν στόματι τῶν προφητῶν σου τούτων, καὶ Κύριος ἐλάλησεν ἐπὶ σὲ κακά.`
 
@@ -3506,7 +3506,7 @@
 
 - **Analytical (OAV):** And Zedekiah son of Chenaanah drew-near and struck Micaiah upon the cheek, and he said, “Which [is] this way the Spirit of YHWH passed from me to speak with you?”
 - **Literary (OLV):** Then Zedekiah son of Chenaanah stepped forward and struck Micaiah on the cheek and said, “Which way did the Spirit of Yahweh go from me to speak to you?”
-- **Dynamic (ODV):** Then Zedekiah son of Chenaanah stepped up, slapped Micaiah on the cheek, and demanded, “Which way did the Spirit of Yahweh go when he left me to speak to you?”
+- **Dynamic (ODV):** Zedekiah son of Chenaanah stepped up, slapped Micaiah on the cheek, and asked, “Which way did the Spirit of Yahweh leave me to speak to you?”
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 18); parallel 1 Kgs 22:24. Striking a prophet on the cheek (עַל־הַלֶּחִי, H3895) was a public act of humiliation (cf. Job 16:10; Mic 4:14 [EV 5:1]). Final form אֹתָךְ (‘with you / to you’, defective spelling of preposition אֵת vs. plene אוֹתָךְ in 1 Kgs 22:24) is a pausal second-person masculine singular form addressed to the male prophet Micaiah (the pausal qamets-kaph ending -āk belongs to masculine singular pause, not feminine). Swete LXX preserves a conflated doublet in Zedekiah’s taunt: πνεῦμα παρ᾽ ἐμοῦ πνεῦμα πρὸς σέ, πνεῦμα Κυρίου παρ᾽ ἐμοῦ τοῦ λαλῆσαι πρὸς σέ.
 - *Septuagint (Swete LXX):* `καὶ ἤγγισεν Σεδεκίας υἱὸς Χανάαν καὶ ἐπάταξεν τὸν Μειχαίαν ἐπὶ τὴν σιαγόνα καὶ εἶπεν αὐτῷ Ποίᾳ τῇ ὁδῷ πνεῦμα παρ᾽ ἐμοῦ πνεῦμα πρὸς σέ, πνεῦμα Κυρίου παρ᾽ ἐμοῦ τοῦ λαλῆσαι πρὸς σέ;`
 
@@ -3515,7 +3515,7 @@
 
 - **Analytical (OAV):** And Micaiah said, “Behold, you [are] seeing on that day when you shall enter a chamber within a chamber to hide-yourself.”
 - **Literary (OLV):** And Micaiah said, “You will see for yourself on the day you flee into an inner chamber to hide.”
-- **Dynamic (ODV):** Micaiah answered, “You will find out on the day you go fleeing from room to room trying to hide.”
+- **Dynamic (ODV):** Micaiah replied, “You’ll see on the day you flee into an inner room to hide.”
 - *Exegetical Note:* Parallel 1 Kgs 22:25. Participle הִנְּךָ רֹאֶה (‘behold, you are about to see’) expresses imminent certainty. Idiom חֶדֶר בְּחֶדֶר (‘chamber within a chamber’, H2315; Swete LXX ταμεῖον ἐκ ταμείου) denotes either the innermost hiding room of a house or frantic flight from room to room once news of Ahab’s death reaches Samaria (cf. 1 Kgs 20:30).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μειχαίας Ἰδοὺ ὄψῃ ἐν τῇ ἡμέρᾳ ἐκείνῃ· εἰσελεύσεται ταμεῖον ἐκ ταμείου τοῦ κατακρυβῆναι.`
 
@@ -3524,7 +3524,7 @@
 
 - **Analytical (OAV):** And the king of Israel said, “Take [pl.] Micaiah and return [pl.] him to Amon the commander of the city and to Joash the son of the king,
 - **Literary (OLV):** And the king of Israel said, “Seize Micaiah and take him back to Amon the governor of the city and to Joash the king’s son,
-- **Dynamic (ODV):** Then the king of Israel ordered, “Arrest Micaiah and send him back to Amon, the governor of the city, and to Joash, the king’s son.
+- **Dynamic (ODV):** The king of Israel ordered, “Arrest Micaiah. Take him back to Amon the city governor and Joash the king’s son.
 - *Exegetical Note:* Parallel 1 Kgs 22:26. Hiphil imperative וַהֲשִׁיבֻהוּ (‘return him / take him back’, H7725) suggests Micaiah may already have been held in custody prior to this summons. Title שַׂר־הָעִיר (‘commander/governor of the city’, H8269 + H5892) designates Samaria’s municipal governor (Swete LXX renders Amon as Ἐμήρ and adds ἄρχοντα, ‘ruler’, to Joash).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν βασιλεὺς Ἰσραήλ Λάβετε τὸν Μειχαίαν καὶ ἀποστρέψατε πρὸς Ἐμὴρ ἄρχοντα τῆς πόλεως καὶ πρὸς Ἰωασὰ ἄρχοντα υἱὸν τοῦ βασιλέως,`
 
@@ -3533,7 +3533,7 @@
 
 - **Analytical (OAV):** and you [pl.] shall say, ‘Thus has-said the king: Put [pl.] this-one [in] the house of confinement, and feed [pl.] him bread of affliction and water of affliction until my returning in peace.’”
 - **Literary (OLV):** and say, ‘Thus says the king: Place this man in prison and feed him scant bread and scant water until I return in peace.’”
-- **Dynamic (ODV):** Tell them, ‘This is the king’s command: Lock this man in prison and give him nothing but meager rations of bread and water until I return safely.’”
+- **Dynamic (ODV):** Tell them, ‘The king orders: Lock this man in prison and feed him scarce bread and water until I return safely.’”
 - *Exegetical Note:* Parallel 1 Kgs 22:27. Contemptuous demonstrative זֶה (‘this one / this fellow’, H2088) dismisses Micaiah without naming him. Noun בֵּית הַכֶּלֶא (‘house of confinement / prison’, H1004 + H3608) paired with appositional לֶחֶם לַחַץ וּמַיִם לַחַץ (‘bread of oppression/privation and water of oppression/privation’, H3906; Swete LXX ἄρτον θλίψεως καὶ ὕδωρ θλίψεως) denotes starvation prison rations (cf. Isa 30:20). Ahab’s confident boast ‘until I return in peace’ (עַד שׁוּבִי בְשָׁלוֹם) directly challenges Micaiah’s oracle of v. 16.
 - *Septuagint (Swete LXX):* `καὶ ἐρεῖς Οὕτως εἶπεν ὁ βασιλεύς Ἀποθέσθαι τοῦτον εἰς οἶκον φυλακῆς, καὶ ἐσθιέτω ἄρτον θλίψεως καὶ ὕδωρ θλίψεως ἕως τοῦ ἐπιστρέψαι με ἐν εἰρήνῃ.`
 
@@ -3542,7 +3542,7 @@
 
 - **Analytical (OAV):** And Micaiah said, “If returning you return in peace, YHWH has not spoken by me.” And he said, “Hear [pl.], peoples, all of them!”
 - **Literary (OLV):** And Micaiah said, “If you indeed return in peace, Yahweh has not spoken by me.” And he said, “Hear, all you peoples!”
-- **Dynamic (ODV):** Micaiah replied, “If you ever return safely, then Yahweh has not spoken through me.” Then he added, “Take note of this, all you peoples!”
+- **Dynamic (ODV):** Micaiah answered, “If you return safely, Yahweh has not spoken through me.” Then he added, “Hear this, all peoples!”
 - *Exegetical Note:* Parallel 1 Kgs 22:28. Infinitive absolute plus finite verb שׁוֹב תָּשׁוּב (‘returning you return’, H7725) emphatically stakes Micaiah’s prophetic authenticity on the Deuteronomic test of fulfillment (Deut 18:21–22). His final summons שִׁמְעוּ עַמִּים כֻּלָּם (‘Hear, all you peoples!’, literally ‘peoples, all of them’) is identical word-for-word to the opening call of Mic 1:2, summoning the assembled court and all hearers as witnesses.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Μειχαίας Ἐὰν ἐπιστρέφων ἐπιστρέψῃς ἐν εἰρήνῃ, οὐκ ἐλάλησεν Κύριος ἐν ἐμοί· ἀκούσατε λαοὶ πάντες.`
 
@@ -3562,7 +3562,7 @@
 
 - **Analytical (OAV):** And the king of Israel said to Jehoshaphat, “Disguising-myself and entering into the battle, and you—wear your garments!” So the king of Israel disguised-himself, and they entered into the battle.
 - **Literary (OLV):** And the king of Israel said to Jehoshaphat, “I will disguise myself and go into battle, but you wear your robes.” So the king of Israel disguised himself, and they went into battle.
-- **Dynamic (ODV):** The king of Israel told Jehoshaphat, “I will go into battle in disguise, while you wear your royal robes.” So the king of Israel disguised himself, and both kings went into the battle.
+- **Dynamic (ODV):** The king of Israel told Jehoshaphat, “I’ll go into battle in disguise, while you wear your royal robes.” So he disguised himself, and they entered the battle.
 - *Exegetical Note:* Parallel 1 Kgs 22:30. Two infinitives absolute (הִתְחַפֵּשׂ וָבוֹא, H2664 + H935) function with cohortative first-person force (‘I will disguise myself and enter’), contrasting with imperative לְבַשׁ (‘wear’, H3847). While MT reads בְּגָדֶיךָ (‘your robes’), Swete LXX reads τὸν ἱματισμόν μου (‘my robes’). Chronicles writes plural וַיָּבֹאוּ (‘and they went into battle’) where 1 Kgs 22:30 and Swete LXX have singular (‘and he went’). Ahab’s disguise betrays lingering dread of Micaiah’s prophecy—a motif later echoed fatally in Josiah’s disguise at Megiddo (35:22).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν βασιλεὺς Ἰσραὴλ πρὸς Ἰωσαφάτ Κατακάλυψόν με καὶ εἰσελεύσομαι εἰς τὸν πόλεμον, καὶ σὺ ἔνδυσαι τὸν ἱματισμόν μου· καὶ συνεκαλύψατο βασιλεὺς Ἰσραὴλ καὶ εἰσῆλθεν εἰς τὸν πόλεμον.`
 
@@ -3571,7 +3571,7 @@
 
 - **Analytical (OAV):** Now the king of Aram had-commanded the commanders of the chariotry that [belonged] to him, saying, “You shall not fight with the small [or] with the great, except with the king of Israel alone.”
 - **Literary (OLV):** Now the king of Aram had commanded the commanders of his chariots, “Fight with neither small nor great, but only with the king of Israel.”
-- **Dynamic (ODV):** Meanwhile, the king of Aram had ordered his chariot commanders, “Do not attack anyone, high or low, except the king of Israel himself.”
+- **Dynamic (ODV):** The king of Aram had ordered his chariot commanders, “Fight no one, small or great, except the king of Israel.”
 - *Exegetical Note:* Parallel 1 Kgs 22:31 (which specifies ‘thirty-two’ chariot commanders; Chronicles omits the number). Asyndetic merism אֶת־הַקָּטֹן אֶת־הַגָּדוֹל (‘with the small, with the great’, H6996 + H1419) means ‘anyone of any rank whatsoever’. Preposition אֵת (H854) with Niphal לָחַם (‘fight with/against’) marks the target of attack.
 - *Septuagint (Swete LXX):* `καὶ βασιλεὺς Συρίας ἐνετείλατο τοῖς ἄρχουσιν τῶν ἁρμάτων τοῖς μετ᾽ αὐτοῦ λέγων Μὴ πολεμεῖτε τὸν μικρὸν καὶ τὸν μέγαν ἀλλ᾽ ἢ τὸν βασιλέα Ἰσραὴλ μόνον.`
 
@@ -3580,7 +3580,7 @@
 
 - **Analytical (OAV):** And it came-to-pass when the commanders of the chariotry saw Jehoshaphat, then they said, “He [is] the king of Israel!” And they turned-about against him to fight; and Jehoshaphat cried-out, and YHWH helped him, and God drew them away from him.
 - **Literary (OLV):** And when the commanders of the chariots saw Jehoshaphat, they said, “It is the king of Israel!” So they turned to fight against him. And Jehoshaphat cried out, and Yahweh helped him; God drew them away from him.
-- **Dynamic (ODV):** When the chariot commanders saw Jehoshaphat, they shouted, “That must be the king of Israel!” and wheeled around to attack him. But Jehoshaphat cried out, and Yahweh came to his aid; God diverted them away from him.
+- **Dynamic (ODV):** When they saw Jehoshaphat, they shouted, “That’s the king of Israel!” and turned to attack him. Jehoshaphat cried out, and Yahweh helped him. God drew them away.
 - *Exegetical Note:* Parallel 1 Kgs 22:32, with a major Chronicler theological addition: וַיהוָה עֲזָרוֹ וַיְסִיתֵם אֱלֹהִים מִמֶּנּוּ (‘and Yahweh helped him, and God drew them away from him’; Swete LXX ἔσωσεν αὐτόν ... ἀπέστρεψεν αὐτοὺς ὁ θεός). While 1 Kgs 22:32–33 simply notes that Jehoshaphat cried out and the Arameans realized their mistake, Chronicles explicitly attributes his deliverance to Yahweh’s intervention—using the exact verb סוּת (H5496, ‘entice / divert’) that Ahab had used to lure Jehoshaphat into danger in v. 2.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς εἶδον οἱ ἄρχοντες τῶν ἁρμάτων τὸν Ἰωσαφάτ, καὶ αὐτοὶ εἶπαν Βασιλεὺς Ἰσραήλ ἐστιν, καὶ ἐκύκλωσαν αὐτὸν τοῦ πολεμεῖν· καὶ ἐβόησεν Ἰωσαφάτ, καὶ Κύριος ἔσωσεν αὐτόν, καὶ ἀπέστρεψεν αὐτοὺς ὁ θεὸς ἀπ᾽ αὐτοῦ.`
 
@@ -3589,7 +3589,7 @@
 
 - **Analytical (OAV):** And it came-to-pass when the commanders of the chariotry saw that he was not the king of Israel, then they turned-back from after him.
 - **Literary (OLV):** For when the commanders of the chariots saw that it was not the king of Israel, they turned back from pursuing him.
-- **Dynamic (ODV):** Once the chariot commanders realized he was not the king of Israel, they broke off their pursuit of him.
+- **Dynamic (ODV):** Once the commanders saw he was not the king of Israel, they stopped pursuing him.
 - *Exegetical Note:* Parallel 1 Kgs 22:33. Temporal infinitive כִּרְאוֹת (‘upon seeing’, H7200) coupled with וַיָּשֻׁבוּ מֵאַחֲרָיו (‘they turned back from behind him’) records the immediate human outcome of God’s intervention in v. 31.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς εἶδον οἱ ἄρχοντες τῶν ἁρμάτων ὅτι οὐκ ἦν βασιλεὺς Ἰσραήλ, καὶ ἀπέστρεψαν ἀπ᾽ αὐτοῦ.`
 
@@ -3599,7 +3599,7 @@
 - *Ketiv/Qere:* Ketiv `ידיך` / Qere `יָדְךָ`
 - **Analytical (OAV):** And a certain man drew the bow in his innocence [at random], and he struck the king of Israel between the joints and between the breastplate; and he said to the charioteer, “Turn your hand and bring me out from the army, for I have-been-wounded.”
 - **Literary (OLV):** Yet a certain man drew his bow at random and struck the king of Israel between the joints and the breastplate. So he said to his charioteer, “Turn your hand and bring me out of the host, for I am gravely wounded.”
-- **Dynamic (ODV):** However, a soldier drew his bow at random and hit the king of Israel right between the joints of his armor. The king told his chariot driver, “Wheel around and get me out of the fighting, for I have been badly wounded.”
+- **Dynamic (ODV):** But a man drew his bow at random and hit the king of Israel between the joints of his armor. The king told his driver, “Turn around and get me out of the fighting. I’m badly wounded.”
 - *Exegetical Note:* Parallel 1 Kgs 22:34. Masoretic Ketiv/Qere variant on the charioteer’s command: Ketiv reads dual/plural ידיך (‘your hands’), whereas Qere reads singular יָדְךָ (‘your hand’, H3027, matching 1 Kgs 22:34 and Swete LXX τὴν χεῖρά σου); the translation follows the Qere (‘turn your hand’ = idiom for wheeling the chariot reins around). Phrase לְתֻמּוֹ (‘in his simplicity/innocence’, H8537; contrast Swete LXX εὐστόχως, ‘with good aim’) stresses divine providence guiding an unguided arrow past Ahab’s disguise straight through the seam between הַדְּבָקִים (‘the joints / lower appendages’, H1694) and הַשִּׁרְיָן (‘the breastplate / coat of mail’, H8302; Swete LXX τοῦ πνεύμονος ... τοῦ θώρακος). Noun מַחֲנֶה (‘camp / army / battle-line’, H4264; Swete LXX τοῦ πολέμου) here means the fighting host, and Hophal הָחֳלֵיתִי (from חָלָה, H2470) means ‘I am severely wounded’.
 - *Septuagint (Swete LXX):* `καὶ ἀνὴρ ἔτεινεν τόξον εὐστόχως καὶ ἐπάταξεν τὸν βασιλέα Ἰσραὴλ ἀνὰ μέσον τοῦ πνεύμονος καὶ ἀνὰ μέσον τοῦ θώρακος· καὶ εἶπεν τῷ ἡνιόχῳ Ἐπίστρεφε τὴν χεῖρά σου καὶ ἐξάγαγέ με ἐκ τοῦ πολέμου, ὅτι ἐπόνεσα.`
 
@@ -3608,7 +3608,7 @@
 
 - **Analytical (OAV):** And the battle went-up on that day, and the king of Israel was propping-himself-up in the chariot opposite Aram until the evening; and he died at the time of the going-down of the sun.
 - **Literary (OLV):** And the battle grew fierce that day, and the king of Israel propped himself up in his chariot facing the Arameans until evening; then at sunset he died.
-- **Dynamic (ODV):** The fighting raged fiercely all that day, and the king of Israel held himself upright in his chariot facing the Arameans until evening. Then, as the sun went down, he died.
+- **Dynamic (ODV):** The battle raged all day. The king of Israel propped himself up in his chariot facing the Arameans until evening, then died at sunset.
 - *Exegetical Note:* Parallel 1 Kgs 22:35a. Idiom וַתַּעַל הַמִּלְחָמָה (‘the battle went up / escalated’, H5927; Swete LXX ἐτροπώθη, ‘was turned/routed’) captures the intensifying combat. Chronicles uses Hiphil active participle מַעֲמִיד (‘holding himself upright’, H5975) where 1 Kgs 22:35 reads Hophal passive מָעֳמָד (‘propped up’). Chronicles omits the washing of Ahab’s chariot and the dogs licking his blood (1 Kgs 22:37–38), keeping narrative focus squarely on Jehoshaphat (19:1) while confirming the complete fulfillment of Micaiah’s word.
 - *Septuagint (Swete LXX):* `καὶ ἐτροπώθη ὁ πόλεμος ἐν τῇ ἡμέρᾳ ἐκείνῃ· καὶ ὁ βασιλεὺς Ἰσραὴλ ἦν ἑστηκὼς ἐπὶ τοῦ ἅρματος ἕως ἑσπέρας ἐξ ἐναντίας Συρίας, καὶ ἀπέθανεν δύναντος τοῦ ἡλίου.`
 
@@ -3630,7 +3630,7 @@
 
 - **Analytical (OAV):** And Jehu son of Hanani the seer went-out to meet him and said to King Jehoshaphat, “Should-one help the wicked, and those hating YHWH should you love? And because-of this, wrath [is] upon you from before YHWH.
 - **Literary (OLV):** But Jehu son of Hanani the seer went out to meet him and said to King Jehoshaphat, “Should you help the wicked and love those who hate Yahweh? Because of this, wrath is upon you from Yahweh.
-- **Dynamic (ODV):** There, Jehu son of Hanani the seer went out to confront him and said to King Jehoshaphat, “Should you help the wicked and show loyalty to those who hate Yahweh? Because of what you have done, the wrath of Yahweh hangs over you.
+- **Dynamic (ODV):** Jehu son of Hanani the seer went out to meet him and said, “Should you help the wicked and love those who hate Yahweh? Because of this, Yahweh’s wrath is upon you.
 - *Exegetical Note:* Jehu son of Hanani הַחֹזֶה (‘the seer’, H2374; Swete LXX ὁ προφήτης) was the son of Hanani who rebuked Asa (16:7) and himself prophesied against Baasha (1 Kgs 16:1, 7) and authored Jehoshaphat’s court annals (20:34). The rhetorical question pairs infinitive construct לַעְזֹר (‘to help’, H5826, used modally) with imperfect תֶּאֱהָב (‘you love’, H157, carrying covenantal-treaty resonance of political alliance; Swete LXX takes שֹׂנְאֵי passively as μισουμένῳ ὑπὸ Κυρίου, ‘one hated by the Lord’). Noun קֶצֶף (‘wrath / indignation’, H7110; Swete LXX ὀργή) warns of impending judgment—soon manifested in the eastern coalition invasion (ch. 20).
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν εἰς ἀπάντησιν αὐτοῦ Ἰοὺ ὁ τοῦ Ἁνανεὶ ὁ προφήτης καὶ εἶπεν αὐτῷ Βασιλεὺς Ἰωσαφάτ, εἰ ἁμαρτωλῷ σὺ βοηθεῖς ἢ μισουμένῳ ὑπὸ Κυρίου φιλιάζεις; διὰ τοῦτο ἐγένετο ἐπὶ σὲ ὀργὴ παρὰ Κυρίου·`
 
@@ -3639,7 +3639,7 @@
 
 - **Analytical (OAV):** Nevertheless, good things have-been-found with you, because you have-burned-away [purged] the Asherah-poles from the land and have-set your heart to seek God.”
 - **Literary (OLV):** Nevertheless, some good is found in you, for you swept away the Asherah poles from the land and have set your heart to seek God.”
-- **Dynamic (ODV):** Yet there is good to be found in you, because you purged the Asherah poles from the land and committed your heart to seeking God.”
+- **Dynamic (ODV):** Still, some good is found in you. You removed the Asherah poles from the land and set your heart to seek God.”
 - *Exegetical Note:* Adversative אֲבָל (‘nevertheless / yet’, H61) tempers Jehu’s rebuke with commendation. Form עִמָּךְ (‘with you / in you’) is a pausal second-person masculine singular pronominal suffix addressed to King Jehoshaphat (pausal -āk marks masculine singular in pause, not feminine). Piel בִעַרְתָּ (from בָּעַר I, ‘burn / sweep away / purge’, H1197; Swete LXX ἐξῆρας, ‘removed’) commends his cultic reform (17:6), while וַהֲכִינוֹתָ לְבָבְךָ לִדְרֹשׁ הָאֱלֹהִים (‘you have set/prepared your heart to seek God’, H3559 + H3824 + H1875) voices a signature Chronicler formula of genuine covenant devotion (cf. 12:14; 30:19; Ezra 7:10).
 - *Septuagint (Swete LXX):* `ἀλλ᾽ ἢ λόγοι ἀγαθοὶ ηὑρέθησαν ἐν σοί, ὅτι ἐξῆρας τὰ ἄλση ἀπὸ τῆς γῆς Ἰούδα, καὶ κατηύθυνας τὴν καρδίαν σου ἐκζητῆσαι τὸν κύριον.`
 
@@ -3648,7 +3648,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat dwelt in Jerusalem, and he returned and went-out [went out again] among the people from Beersheba as-far-as the hill-country of Ephraim, and he brought them back to YHWH, the God of their fathers.
 - **Literary (OLV):** Jehoshaphat lived in Jerusalem; and he went out again among the people, from Beersheba to the hill country of Ephraim, and brought them back to Yahweh, the God of their fathers.
-- **Dynamic (ODV):** Jehoshaphat remained in Jerusalem, and he went out again among the people, traveling from Beersheba all the way to the hill country of Ephraim, and turned them back to Yahweh, the God of their ancestors.
+- **Dynamic (ODV):** Jehoshaphat lived in Jerusalem. He went out again among the people from Beersheba to Ephraim’s hill country and turned them back to Yahweh, the God of their fathers.
 - *Exegetical Note:* Verb pair וַיָּשָׁב וַיֵּצֵא (literally ‘returned and went out’, H7725 + H3318; Swete LXX πάλιν ἐξῆλθεν) uses שׁוּב adverbially (‘again’), resuming Jehoshaphat’s domestic spiritual leadership after his northern misstep, while Hiphil וַיְשִׁיבֵם (‘brought them back’, also from שׁוּב) creates a purposeful wordplay on covenant return. The geographical merism ‘from Beersheba to the hill country of Ephraim’ marks the full north-south span of Judah’s territory including the Ephraimite towns secured in 17:2.
 - *Septuagint (Swete LXX):* `καὶ κατῴκησεν Ἰωσαφάτ, καὶ πάλιν ἐξῆλθεν εἰς τὸν λαὸν ἀπὸ Βεηρσάβεε ἕως ὄρους Ἐφράιμ, καὶ ἐπέστρεψεν αὐτοὺς ἐπὶ Κύριον θεὸν τῶν πατέρων αὐτῶν.`
 
@@ -3659,7 +3659,7 @@
 
 - **Analytical (OAV):** And he appointed judges in the land, in all the fortified cities of Judah, city by city.
 - **Literary (OLV):** He appointed judges in the land in all the fortified cities of Judah, city by city,
-- **Dynamic (ODV):** He appointed judges throughout the land, stationing them in every fortified city of Judah, town by town.
+- **Dynamic (ODV):** He appointed judges across the land, in every fortified town of Judah, town by town.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 2 in ch. 19). Hiphil וַיַּעֲמֵד (‘he stationed / appointed’, H5975) with שֹׁפְטִים (‘judges’, H8199) deliberately plays on the king’s own name יְהוֹשָׁפָט (‘Yahweh judges’), grounding Judah’s local judicial network in Deut 16:18. Distributive לְעִיר וָעִיר (‘for city and city’) emphasizes comprehensive coverage across every regional administrative center.
 - *Septuagint (Swete LXX):* `καὶ κατέστησεν κριτὰς πάσαις ταῖς πόλεσιν Ἰούδα ταῖς ὀχυραῖς ἐν πόλει καὶ πόλει.`
 
@@ -3668,7 +3668,7 @@
 
 - **Analytical (OAV):** And he said to the judges, “See what you [are] doing, for not for man [do] you judge, but for YHWH; and [he is] with you in the matter of judgment.
 - **Literary (OLV):** and he said to the judges, “Watch what you are doing, for you do not judge for man, but for Yahweh, and he is with you in the rendering of justice.
-- **Dynamic (ODV):** He charged the judges, “Consider carefully what you are doing, because you are not judging on behalf of mortals, but on behalf of Yahweh, and he is present with you whenever you render a verdict.
+- **Dynamic (ODV):** He told the judges, “Watch what you do. You do not judge for man, but for Yahweh. He is with you when you render justice.
 - *Exegetical Note:* Jehoshaphat’s charge (vv. 6–7) anchors judicial ethics directly in divine presence. Clause וְעִמָּכֶם בִּדְבַר מִשְׁפָּט (‘and [he is] with you in the matter of judgment’, H5973 + H1697 + H4941) omits the overt pronoun ‘he’, implying Yahweh’s active presence as Supreme Judge beside every bench (cf. Deut 1:17; Ps 82:1). Swete LXX reads καὶ μεθ᾽ ὑμῶν λόγοι τῆς κρίσεως (‘and with you are the words of judgment’), vocalizing דִּבְרֵי without preposition בְּ.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τοῖς κριταῖς Ἴδετε τί ὑμεῖς ποιεῖτε, ὅτι οὐκ ἀνθρώπῳ ὑμεῖς κρίνετε ἀλλ᾽ ἤ τῷ κυρίῳ, καὶ μεθ᾽ ὑμῶν λόγοι τῆς κρίσεως.`
 
@@ -3677,7 +3677,7 @@
 
 - **Analytical (OAV):** And now, let the dread of YHWH be upon you; watch and act, for [there is] no injustice with YHWH our God, nor lifting of faces [partiality], nor taking of a bribe.”
 - **Literary (OLV):** Now therefore, let the dread of Yahweh be upon you; take heed and act, for with Yahweh our God there is neither injustice, nor partiality, nor the taking of a bribe.”
-- **Dynamic (ODV):** So now, let the fear of Yahweh guide you. Act with utmost care, for with Yahweh our God there is no injustice, no favoritism, and no acceptance of bribes.”
+- **Dynamic (ODV):** Now let the fear of Yahweh be on you. Act carefully. With Yahweh our God there is no injustice, no favoritism, and no taking of bribes.”
 - *Exegetical Note:* Phrase פַחַד־יְהוָה (‘dread/fear of Yahweh’, H6343; Swete LXX φόβος Κυρίου), previously directed outward upon surrounding nations (17:10), is here turned inward as moral accountability for Judah’s judges. The triad עַוְלָה (‘injustice’, H5766), מַשֹּׂא פָנִים (‘lifting of faces / partiality’, H4856 + H6440; Swete LXX θαυμάσαι πρόσωπον), and מִקַּח־שֹׁחַד (‘taking of a bribe’, H4727 + H7810) directly echoes Deut 10:17 and 16:19.
 - *Septuagint (Swete LXX):* `καὶ νῦν γενέσθω φόβος Κυρίου ἐφ᾽ ὑμᾶς· φυλάσσετε καὶ ποιήσετε, ὅτι οὐκ ἔστιν μετὰ Κυρίου θεοῦ ἡμῶν ἀδικία οὐδὲ θαυμάσαι πρόσωπον οὐδὲ λαβεῖν δῶρα.`
 
@@ -3686,7 +3686,7 @@
 
 - **Analytical (OAV):** And also in Jerusalem Jehoshaphat appointed [some] from the Levites and the priests and from the heads of the fathers for Israel, for the judgment of YHWH and for dispute; and they returned [to] Jerusalem.
 - **Literary (OLV):** In Jerusalem as well, Jehoshaphat appointed Levites, priests, and heads of ancestral houses of Israel to administer the justice of Yahweh and settle disputed cases. And they returned to Jerusalem.
-- **Dynamic (ODV):** In Jerusalem as well, Jehoshaphat appointed Levites, priests, and heads of Israelite ancestral families to administer the justice of Yahweh and settle disputed cases. Then they returned to Jerusalem.
+- **Dynamic (ODV):** In Jerusalem, Jehoshaphat also appointed Levites, priests, and Israelite family heads to administer Yahweh’s justice and settle disputes. Then they returned to Jerusalem.
 - *Exegetical Note:* This central appellate tribunal in Jerusalem implements Deut 17:8–13, combining Levites, priests, and lay ancestral heads (רָאשֵׁי הָאָבוֹת) for both sacred adjudication (מִשְׁפַּט יְהוָה, ‘judgment of Yahweh’) and civil litigation (רִיב, ‘dispute’, H7379). The closing clause וַיָּשֻׁבוּ יְרוּשָׁלִָם (‘and they returned to Jerusalem’, Qal of שׁוּב, H7725) refers back to Jehoshaphat’s circuit in v. 4 (or the court’s convening there); Swete LXX instead reads καὶ κρίνειν τοὺς κατοικοῦντας ἐν Ἰερουσαλήμ (‘and to judge the inhabitants of Jerusalem’), reflecting a consonantal reading וְיֹשְׁבֵי (‘and the inhabitants of’, from יָשַׁב) similar to the variant in 34:9.
 - *Septuagint (Swete LXX):* `καὶ γὰρ ἐν Ἰεπουσαλὴμ κατέστησεν Ἰωσαφὰτ τῶν ἱερέων καὶ τῶν Λευειτῶν καὶ τῶν πατριαρχῶν Ἰσραὴλ εἰς κρίσιν Κυρίου καὶ κρίνειν τοὺς κατοικοῦντας ἐν Ἰερουσαλήμ.`
 
@@ -3695,7 +3695,7 @@
 
 - **Analytical (OAV):** And he commanded over them, saying, “Thus you shall do in the fear of YHWH, in faithfulness, and with a whole heart.
 - **Literary (OLV):** And he charged them: “Thus you are to act: in the fear of Yahweh, in faithfulness, and with an undivided heart.
-- **Dynamic (ODV):** He gave them this charge: “You must serve in the fear of Yahweh, with faithfulness and complete devotion.
+- **Dynamic (ODV):** He charged them, “Act in the fear of Yahweh, with faithfulness and an undivided heart.
 - *Exegetical Note:* Verb תַעֲשׂוּן (‘you shall do’, H6213) bears the archaic/solemn paragogic nun ending (repeated in v. 10), lending formal legal gravity to the royal charter. The triad יִרְאַת יְהוָה (‘fear of Yahweh’, H3374), אֱמוּנָה (‘faithfulness / integrity’, H530; Swete LXX ἀληθείᾳ, ‘truth’), and לֵבָב שָׁלֵם (‘a whole/undivided heart’, H3824 + H8003) summarizes the Chronicler’s ethical ideal (cf. 15:17; 16:9).
 - *Septuagint (Swete LXX):* `καὶ ἐνετείλατο πρὸς αὐτοὺς λέγων Οὕτως ποιήσετε ἐν φόβῳ Κυρίου, ἐν ἀληθείᾳ καὶ ἐν πλήρει καρδίᾳ·`
 
@@ -3704,7 +3704,7 @@
 
 - **Analytical (OAV):** And [in] every dispute that comes upon you from your brothers the ones dwelling in their cities—between blood and blood, between law and commandment, [concerning] statutes and ordinances—then you shall warn them, and they shall not incur-guilt toward YHWH, lest wrath be upon you and upon your brothers; thus you shall do, and you shall not incur-guilt.
 - **Literary (OLV):** In every dispute that comes before you from your kinsmen dwelling in their cities—between bloodshed and bloodshed, between instruction and commandment, statutes and judgments—you are to warn them so that they do not incur guilt before Yahweh and wrath fall upon you and your kinsmen. Act thus, and you will not incur guilt.
-- **Dynamic (ODV):** Whenever any case is brought before you by your fellow citizens living in their towns—whether it involves bloodshed or questions of law, command, statutes, or ordinances—you must warn them so they do not become guilty before Yahweh; otherwise, wrath will fall on you and your people. Carry this out faithfully, and you will not incur guilt.
+- **Dynamic (ODV):** Whenever your brothers in their towns bring a dispute involving bloodshed, law, command, statute, or ordinance, warn them so they do not incur guilt before Yahweh. Otherwise wrath will fall on you and your brothers. Do this, and you will not incur guilt.
 - *Exegetical Note:* Echoing Deut 17:8, the jurisdiction encompasses capital homicide distinctions (בֵּין־דָּם לְדָם, ‘between blood and blood’, H1818) and every category of covenant jurisprudence (תּוֹרָה, מִצְוָה, חֻקִּים, מִשְׁפָּטִים). Hiphil וְהִזְהַרְתֶּם (from זָהַר II, ‘warn / instruct / admonish’, H2094; Swete LXX διαστελεῖσθε, ‘clearly define/instruct’) charges the judges with preventative instruction so litigants avoid covenant guilt (אָשַׁם, H816) and collective wrath (קֶצֶף, H7110; cf. v. 2). Notice how the final clause shifts the warning to the judges themselves (‘and you will not incur guilt’).
 - *Septuagint (Swete LXX):* `πᾶς ἀνὴρ κρίσιν τὴν ἐλθοῦσαν ἐφ᾽ ὑμᾶς τῶν ἀδελφῶν ἡμῶν τῶν κατοικούντων ἀνὰ μέσον αἵματος, καὶ ἀνὰ μέσον προστάγματος καὶ ἐντολῆς, καὶ δικαιώματα καὶ κρίματα· καὶ διαστελεῖσθε αὐτοῖς, καὶ οὐχ ἁμαρτήσονται τῷ κυρίῳ, καὶ οὐκ ἔσται ἐφ᾽ ὑμᾶς ὀργὴ καὶ ἐπὶ τοὺς ἀδελφοὺς ὑμῶν· οὕτως ποιήσετε, καὶ οὐχ ἁμαρτήσεσθε.`
 
@@ -3713,7 +3713,7 @@
 
 - **Analytical (OAV):** And behold, Amariah the chief priest [is] over you for every matter of YHWH; and Zebadiah son of Ishmael, the ruler of the house of Judah, for every matter of the king; and officers, the Levites, [are] before you. Be-strong and act, and may YHWH be with the good.”
 - **Literary (OLV):** Now take note: Amariah the chief priest stands over you in every matter of Yahweh, and Zebadiah son of Ishmael, the ruler of the house of Judah, in every matter of the king, while the Levites serve before you as officers. Take courage and act, and may Yahweh be with the upright.”
-- **Dynamic (ODV):** Amariah the chief priest will preside over you in every matter concerning Yahweh, while Zebadiah son of Ishmael, the leader of the house of Judah, will oversee every royal matter, and the Levites will serve before you as court officers. Act with courage, and may Yahweh be with those who do what is right.”
+- **Dynamic (ODV):** Amariah the chief priest is over you in every matter of Yahweh. Zebadiah son of Ishmael, ruler of Judah’s house, handles every royal matter. The Levites serve you as officers. Act courageously, and may Yahweh be with the upright.”
 - *Exegetical Note:* The Jerusalem high court is structured under dual presidency: sacral and cultic cases (דְּבַר־יְהוָה, ‘every matter of Yahweh’) fall under Amariah כֹהֵן הָרֹאשׁ (‘the chief priest’, H3548 + H7218; cf. 1 Chr 5:37 [EV 6:11]), while civil and fiscal affairs (דְּבַר־הַמֶּלֶךְ, ‘every matter of the king’) fall under Zebadiah הַנָּגִיד (‘the ruler/governor’, H5057) of the house of Judah, supported by Levitical שֹׁטְרִים (‘officers / clerks / bailiffs’, H7860; Swete LXX γραμματεῖς, ‘scribes’). The closing benediction חִזְקוּ וַעֲשׂוּ (‘be strong and act’, cf. 1 Chr 28:10) concludes with וִיהִי יְהוָה עִם־הַטּוֹב (‘may Yahweh be with the good/upright’, H2896, singular collective for the person who acts rightly).
 - *Septuagint (Swete LXX):* `καὶ ἰδοὺ Ἀμαρίας ὁ ἱερεὺς ἡγούμενος ἐφ᾽ ὑμᾶς εἰς πᾶν λόγον Κυρίου, καὶ Ζαβδείας ὁ ἡγούμενος εἰς οἶκον Ἰούδα πρὸς πᾶν λόγον βασιλέως, καὶ οἱ γραμματεῖς καὶ οἱ Λευεῖται πρὸ προσώπου ὑμῶν· ἰσχύσατε καὶ ποιήσατε, καὶ ἔσται κύριος μετὰ τοῦ ἀγαθοῦ.`
 
@@ -3726,7 +3726,7 @@
 
 - **Analytical (OAV):** And it came-to-pass after this, the sons of Moab and the sons of Ammon, and with them [some] of the Ammonites, came against Jehoshaphat for battle.
 - **Literary (OLV):** After this the Moabites and Ammonites, and with them some of the Ammonites, came against Jehoshaphat for battle.
-- **Dynamic (ODV):** After this, the Moabites and Ammonites, joined by some of the Ammonites, marched to wage war against Jehoshaphat.
+- **Dynamic (ODV):** After this, the Moabites and Ammonites, joined by some of the Ammonites, marched to fight Jehoshaphat.
 - *Exegetical Note:* Masoretic paragraph start (1st of 3 in ch. 20: vv. 1, 14, 31). Chapter 20 overview: 37 prose verses (580 Hebrew words), 23 occurrences of the Tetragrammaton (H3068: vv. 3, 4 [2×], 5, 6, 13, 14, 15, 17 [2×], 18 [2×], 19, 20, 21 [2×], 22, 26, 27, 28, 29, 32, 37), 10 occurrences of Elohim (H430: vv. 6 [2×], 7, 12, 15, 19, 20, 29, 30, 33), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 37/37 coverage in Swete’s Septuagint. Two textual features merit special note: (1) In Codex Leningradensis, אַחֲרֵי כֵן (‘after this’) is written as a single continuous word (אחריכן) and divided into two words for reading and exegesis (as also in v. 35); (2) Following בְנֵי־מוֹאָב וּבְנֵי עַמּוֹן (‘sons of Moab and sons of Ammon’), MT reads the seemingly redundant מֵהָעַמּוֹנִים (‘some of the Ammonites’, H5984), whereas Swete LXX reads ἐκ τῶν Μειναίων (‘some of the Meunites’), pointing to Hebrew מֵהַמְּעוּנִים (a transposition of ayin and mem; cf. 26:7; 1 Chr 4:41)—an Arabo-Edomite people near Maon and Mount Seir who fit the third coalition member named in vv. 10, 22–23. The translation follows the MT reading transparently.
 - *Septuagint (Swete LXX):* `Καὶ μετὰ ταῦτα ἦλθον οἱ υἱοὶ Μωὰβ καὶ οἱ υἱοὶ Ἀμμὼν καὶ μετ᾽ αὐτῶν ἐκ τῶν Μειναίων πρὸς Ἰωσαφὰτ εἰς πόλεμον.`
 
@@ -3735,7 +3735,7 @@
 
 - **Analytical (OAV):** And [messengers] came and told Jehoshaphat, saying, “A great multitude has-come against you from beyond the sea, from Aram; and behold, they [are] in Hazazon-tamar (that [is], En-gedi).”
 - **Literary (OLV):** Some men came and told Jehoshaphat, “A great multitude is advancing against you from beyond the sea, from Aram; even now they are in Hazazon-tamar” (that is, En-gedi).
-- **Dynamic (ODV):** Messengers came and reported to Jehoshaphat, “A vast army is marching against you from beyond the Salt Sea, from Aram; they are already at Hazazon-tamar” (that is, En-gedi).
+- **Dynamic (ODV):** Messengers told Jehoshaphat, “A great horde is advancing against you from beyond the Salt Sea, from Aram. They are already at Hazazon-tamar” (that is, En-gedi).
 - *Exegetical Note:* Impersonal third-person plural וַיָּבֹאוּ וַיַּגִּידוּ (‘they came and told’) introduces urgent reconnaissance. Noun הָמוֹן רָב (‘a great multitude/horde’, H1995 + H7227) becomes a keynote of the crisis (vv. 12, 15, 24). MT reads מֵאֲרָם (‘from Aram’, H758; Swete LXX ἀπὸ Συρίας, ‘from Syria’), though geographically the coalition from beyond the Salt Sea (לַיָּם) advanced around its southern tip from Edom (אֱדוֹם, differing by a single dalet/resh graphic swap); the translation retains MT ‘from Aram’. Hazazon-tamar (cf. Gen 14:7) is glossed as En-gedi, the oasis on the western shore of the Salt Sea about twenty-five miles southeast of Jerusalem.
 - *Septuagint (Swete LXX):* `καὶ ἦλθον καὶ ὑπέδειξαν τῷ Ἰωσαφὰτ λέγοντες Ἥκει ἐπὶ σὲ πλῆθος πολὺ ἐκ πέραν τῆς θαλάσσης ἀπὸ Συρίας, καὶ ἰδού εἰσιν ἐν Ἁσὰμ Θαμαρά, αὕτη ἐστὶν Ἐνγάδει.`
 
@@ -3744,7 +3744,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat was-afraid, and he set his face to seek YHWH, and he proclaimed a fast over all Judah.
 - **Literary (OLV):** Then Jehoshaphat was afraid and set his face to seek Yahweh, and proclaimed a fast throughout all Judah.
-- **Dynamic (ODV):** Alarmed by this news, Jehoshaphat resolved to seek Yahweh and proclaimed a fast throughout all Judah.
+- **Dynamic (ODV):** Alarmed, Jehoshaphat resolved to seek Yahweh and proclaimed a fast throughout Judah.
 - *Exegetical Note:* Idiom וַיִּתֵּן ... אֶת־פָּנָיו לִדְרוֹשׁ לַיהוָה (‘set his face to seek Yahweh’, H5414 + H6440 + H1875; cf. Dan 9:3) models the Chronicler’s ideal response to national threat: turning fear immediately into prayerful seeking rather than foreign alliances. Proclaiming a nationwide fast (צוֹם, H6685; Swete LXX plural ἐκήρυξαν νηστείαν) mobilizes the entire covenant community in repentance and petition (cf. Joel 1:14; Jonah 3:5).
 - *Septuagint (Swete LXX):* `καὶ ἐφοβήθη, καὶ ἔδωκεν Ἰωσαφὰτ τὸ πρόσωπον αὐτοῦ ἐκζητῆσαι τὸν κύριον, καὶ ἐκήρυξαν νηστείαν.`
 
@@ -3753,7 +3753,7 @@
 
 - **Analytical (OAV):** And Judah assembled to seek [help] from YHWH; indeed, from all the cities of Judah they came to seek YHWH.
 - **Literary (OLV):** And Judah assembled to seek help from Yahweh; from all the cities of Judah they came to seek Yahweh.
-- **Dynamic (ODV):** The people of Judah gathered together to seek help from Yahweh; indeed, people came from every town in Judah to seek Yahweh.
+- **Dynamic (ODV):** Judah gathered to seek help from Yahweh. People came from every town in Judah to seek Yahweh.
 - *Exegetical Note:* Piel infinitive לְבַקֵּשׁ (‘to seek’, H1245) appears twice, first with מֵיְהוָה (‘from Yahweh’, i.e., seeking help from him) and then with direct object אֶת־יְהוָה (‘Yahweh’ himself)—reinforcing the spiritual unity of king and people across every town in Judah (cf. 7:14; 15:12).
 - *Septuagint (Swete LXX):* `καὶ συνήχθη Ἰούδας ἐκζητῆσαι τὸν κύριον, καὶ ἀπὸ πασῶν τῶν πόλεων Ἰούδας ἦλθον ζητῆσαι τὸν κύριον.`
 
@@ -3762,7 +3762,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat stood in the assembly of Judah and Jerusalem, in the house of YHWH, before the new court,
 - **Literary (OLV):** And Jehoshaphat stood in the assembly of Judah and Jerusalem, in the house of Yahweh, before the new court,
-- **Dynamic (ODV):** Then Jehoshaphat stood before the assembly of Judah and Jerusalem in the temple of Yahweh, in front of the new courtyard,
+- **Dynamic (ODV):** Jehoshaphat stood in the assembly of Judah and Jerusalem at Yahweh’s temple, before the new courtyard,
 - *Exegetical Note:* Noun קָהָל (‘assembly / congregation’, H6951; Swete LXX ἐκκλησίᾳ) designates the gathered covenant nation at worship. The ‘new court’ (הֶחָצֵר הַחֲדָשָׁה, H2691 + H2319) is mentioned only here in the Old Testament, likely referring to a recently enlarged or renovated outer temple courtyard (perhaps tied to Asa’s temple renewal in 15:8).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη Ἰωσαφὰτ ἐν ἐκκλησίᾳ Ἰούδα ἐν Ἰερουσαλὴμ ἐν οἴκῳ κυρίου κατὰ πρόσωπον τῆς αὐλῆς τῆς καινῆς,`
 
@@ -3771,7 +3771,7 @@
 
 - **Analytical (OAV):** and he said, “O YHWH, God of our fathers, [are] you not he, God in the heavens? And you [are] ruling over all the kingdoms of the nations, and in your hand [are] power and might, and [there is] none to take-a-stand with [against] you.
 - **Literary (OLV):** and said, “O Yahweh, God of our fathers, are you not God in the heavens? You govern all the kingdoms of the nations; in your hand lie power and might, and none can stand against you.
-- **Dynamic (ODV):** and prayed, “Yahweh, God of our ancestors, are you not the God who rules in heaven? You reign over all the kingdoms of the nations. Power and might belong to you, and no one can stand against you.
+- **Dynamic (ODV):** and prayed, “Yahweh, God of our fathers, are you not God in heaven? You rule every kingdom of the nations. Power and might are in your hand, and none can withstand you.
 - *Exegetical Note:* Jehoshaphat’s prayer (vv. 6–12) is one of the great liturgical compositions of Chronicles, moving from universal sovereignty (v. 6) to covenant history (vv. 7–9) and urgent plea (vv. 10–12). Emphatic pronoun pair אַתָּה־הוּא (‘you are he’) affirms Yahweh’s sole deity (cf. Deut 4:39; 2 Sam 7:28). Pair כֹּחַ וּגְבוּרָה (‘power and might’, H3581 + H1369; Swete LXX ἰσχὺς δυναστείας) echoes David’s doxology in 1 Chr 29:12, and Hithpael לְהִתְיַצֵּב (‘to station oneself / withstand’, H3320) contrasts human inability to stand against God with Judah’s call to ‘stand firm’ in v. 17.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν κύριε ὁ θεὸς τῶν πατέρων ἡμῶν, οὐχὶ σὺ εἶ θεὸς ἐν οὐρανῷ ἄνω, καὶ σὺ κυριεύεις πασῶν τῶν βασιλειῶν τῶν ἐθνῶν, καὶ ἐν τῇ χειρί σου ἰσχὺς δυναστείας, καὶ οὐκ ἔστιν πρὸς σὲ ἀντιστῆναι;`
 
@@ -3780,7 +3780,7 @@
 
 - **Analytical (OAV):** Did not you, our God, drive-out the inhabitants of this land from before your people Israel, and give it to the seed of Abraham your friend [the one loving you] forever?
 - **Literary (OLV):** Did you not, our God, drive out the inhabitants of this land before your people Israel, and give it forever to the offspring of Abraham your friend?
-- **Dynamic (ODV):** Did you not, our God, drive out the inhabitants of this land before your people Israel and give it forever to the descendants of your friend Abraham?
+- **Dynamic (ODV):** Our God, did you not drive out this land’s inhabitants before your people Israel? You gave it forever to the offspring of your friend Abraham.
 - *Exegetical Note:* Hiphil הוֹרַשְׁתָּ (‘you dispossessed / drove out’, from יָרַשׁ, H3423) appeals to the Abrahamic land grant (Gen 13:15; 17:8). Active participle אֹהַבְךָ (literally ‘your lover / the one who loves you’, H157; rendered passively in Swete LXX as τῷ ἠγαπημένῳ σου, ‘your beloved’) is the canonical fountainhead of Abraham’s title ‘friend of God’ (cf. Isa 41:8; Jas 2:23). Note Swete LXX substitutes ὁ κύριος (‘the Lord’) for MT אֱלֹהֵינוּ (‘our God’).
 - *Septuagint (Swete LXX):* `οὐχὶ σὺ ὁ κύριος ἐξωλέθρευσας τοὺς κατοικοῦντας τὴν γῆν ταύτην ἀπὸ προσώπου Ἰσραήλ, καὶ ἔδωκας αὐτὴν σπέρματι Ἀβραὰμ τῷ ἠγαπημένῳ σου εἰς τὸν αἰῶνα;`
 
@@ -3789,7 +3789,7 @@
 
 - **Analytical (OAV):** And they dwelt in it, and they built for you in it a sanctuary for your name, saying,
 - **Literary (OLV):** And they have lived in it and have built for you in it a sanctuary for your name, saying,
-- **Dynamic (ODV):** They settled here and built a sanctuary in this land to honor your name, declaring,
+- **Dynamic (ODV):** They settled in it and built a sanctuary there for your name, saying,
 - *Exegetical Note:* Noun מִקְדָּשׁ (‘sanctuary’, H4720; Swete LXX ἁγίασμα) paired with לְשִׁמְךָ (‘for your name’, H8034) invokes the theology of Solomon’s temple dedication (ch. 6), preparing the explicit citation in v. 9.
 - *Septuagint (Swete LXX):* `καὶ κατῴκησαν ἐν αὐτῇ καὶ ᾠκοδόμησαν ἐν αὐτῇ ἁγίασμα τῷ ὀνόματί σου λέγοντες`
 
@@ -3798,7 +3798,7 @@
 
 - **Analytical (OAV):** ‘If disaster comes upon us—sword, judgment, or pestilence, or famine—let us stand before this house and before you, for your name [is] in this house, and we will cry-out to you from our distress, and you will hear and save.’
 - **Literary (OLV):** ‘Should calamity come upon us—sword, judgment, pestilence, or famine—we will stand before this house and before you, for your name dwells in this house, and we will cry to you out of our distress, and you will hear and deliver.’
-- **Dynamic (ODV):** ‘If calamity strikes us—whether sword, judgment, plague, or famine—we will stand before this temple and before you, for your name dwells in this temple, and we will cry out to you in our distress, and you will hear and rescue us.’
+- **Dynamic (ODV):** ‘If disaster strikes us by sword, judgment, plague, or famine, we will stand before this temple and before you, since your name dwells here. We will cry out in our distress, and you will hear and save us.’
 - *Exegetical Note:* Jehoshaphat distills Solomon’s temple dedication prayer (6:28–30) and Yahweh’s promise (7:12–16) into a covenant pledge. Sequence חֶרֶב שְׁפוֹט וְדֶבֶר וְרָעָב (‘sword, judgment, pestilence, and famine’, H2719 + H8196 + H1698 + H7458) may be read either as four calamities (as in Swete LXX ῥομφαία, κρίσις, θάνατος, λιμός) or with appositional שְׁפוֹט (‘sword of judgment’). Cohortative נַעַמְדָה (‘let us stand / we will stand’) corresponds directly to Judah’s present posture in vv. 5 and 13.
 - *Septuagint (Swete LXX):* `Ἐὰν ἐπέλθῃ ἐφ᾽ ἡμᾶς κακά, ῥομφαία, κρίσις, θάνατος, λιμός, στησόμεθα ἐναντίον τοῦ οἴκου τοῦ καὶ ἐναντίον σου, ὅτι τὸ ὄνομά σου ἐπὶ τῷ οἴκῳ τούτῳ, καὶ βοησόμεθα πρὸς σὲ ἀπὸ τῆς θλίψεως, καὶ ἀκούσῃ καὶ σώσεις.`
 
@@ -3807,7 +3807,7 @@
 
 - **Analytical (OAV):** And now, behold, the sons of Ammon and Moab and Mount Seir, whom you did not permit Israel to enter into when they came from the land of Egypt, for they turned-aside from them and did not destroy them—
 - **Literary (OLV):** And now look upon the people of Ammon, Moab, and Mount Seir, whose territory you did not permit Israel to enter when they came out of the land of Egypt, so that they turned aside from them and did not destroy them—
-- **Dynamic (ODV):** And now look at the Ammonites, the Moabites, and the people of Mount Seir! You did not allow Israel to invade their territory when our ancestors came out of Egypt, so they turned aside from them and did not destroy them.
+- **Dynamic (ODV):** Look now at the people of Ammon, Moab, and Mount Seir. You did not let Israel invade their land when leaving Egypt, so Israel turned away and did not destroy them.
 - *Exegetical Note:* Jehoshaphat invokes Deut 2:4–19, where Yahweh strictly forbade Israel during the wilderness march to attack Edom (Mount Seir), Moab, or Ammon. Verb נָתַתָּה (‘you gave / permitted’, H5414) with infinitive לָבוֹא בָהֶם (‘to enter against them / invade them’) underscores Israel’s past obedience, heightening the moral injustice of the coalition’s invasion. Note that Swete LXX accidentally drops ‘and Moab’ (reading only υἱοὶ Ἀμμὼν καὶ ὄρος Σηείρ).
 - *Septuagint (Swete LXX):* `καὶ νῦν ἰδοὺ υἱοὶ Ἀμμὼν καὶ ὄρος Σηείρ, εἰς οὓς οὐκ ἔδωκας τῷ Ἰσραὴλ διελθεῖν δι᾽ αὐτῶν, ἐξελθόντων αὐτῶν ἐκ γῆς Αἰγύπτου, ὅτι ἐξέκλιναν ἀπ᾽ αὐτῶν καὶ οὐκ ἐξωλέθρευσαν αὐτούς·`
 
@@ -3816,7 +3816,7 @@
 
 - **Analytical (OAV):** behold, they [are] repaying us by coming to drive us out from your possession which you caused us to possess.
 - **Literary (OLV):** see how they repay us by coming to drive us out from your possession, which you granted us to possess.
-- **Dynamic (ODV):** Yet now see how they are repaying us—coming to drive us out of the land that belongs to you, which you gave us as our inheritance!
+- **Dynamic (ODV):** See how they repay us! They are coming to drive us from your possession, which you gave us as our inheritance.
 - *Exegetical Note:* Participle גֹּמְלִים (from גָּמַל, ‘repay / deal with’, H1580; Swete LXX ἐπιχειροῦσιν, ‘attempt/undertake’) highlights bitter ingratitude. Wordplay unites יְרֻשָּׁתְךָ (‘your possession’, H3425) with Hiphil הוֹרַשְׁתָּנוּ (‘you caused us to possess’, H3423)—reversing the sense of the same Hiphil verb in v. 7 (‘you dispossessed’ the former inhabitants) and affirming that the land remains fundamentally Yahweh’s own possession.
 - *Septuagint (Swete LXX):* `καὶ νῦν ἰδοὺ αὐτοὶ ἐπιχειροῦσιν ἐφ᾽ ἡμᾶς ἐξελθεῖν ἐκβαλεῖν ἡμᾶς ἀπὸ τῆς κληρονομίας ἡμῶν ἧς ἔδωκας ἡμῖν,`
 
@@ -3825,7 +3825,7 @@
 
 - **Analytical (OAV):** O our God, will you not judge against them? For [there is] no power in us before this great multitude that [is] coming against us; and we do not know what we shall do, but upon you [are] our eyes.”
 - **Literary (OLV):** Our God, will you not judge them? For we have no strength before this vast multitude advancing against us; we do not know what to do, but our eyes are on you.”
-- **Dynamic (ODV):** Our God, will you not judge them? We have no power to face this vast army advancing against us. We do not know what to do, but our eyes are fixed on you.”
+- **Dynamic (ODV):** Our God, will you not judge them? We have no strength against this horde advancing on us. We do not know what to do, but our eyes are on you.”
 - *Exegetical Note:* The climax of Jehoshaphat’s prayer opens with a striking play on his own name (יְהוֹשָׁפָט, ‘Yahweh judges’): הֲלֹא תִשְׁפָּט־בָּם (‘will you not judge them?’, H8199; Swete LXX adds Κύριε before ὁ θεὸς ἡμῶν). Following the confession of helplessness (אֵין בָּנוּ כֹּחַ, ‘there is no strength in us’, H3581, contrasting with God’s כֹּחַ in v. 6), adversative כִּי introduces the classic utterance of dependent faith: וַאֲנַחְנוּ לֹא נֵדַע מַה־נַּעֲשֶׂה כִּי עָלֶיךָ עֵינֵינוּ (‘we do not know what to do, but our eyes are on you’; cf. Ps 25:15; 123:2; 141:8).
 - *Septuagint (Swete LXX):* `Κύριε ὁ θεὸς ἡμῶν· οὐ κρινεῖς ἐν αὐτοῖς; ὅτι οὐκ ἔστιν ἡμῖν ἰσχὺς τοῦ ἀντιστῆναι πρὸς τὸ πλῆθος τὸ πολὺ τοῦτο τὸ ἐλθὸν ἐφ᾽ ἡμᾶς, καὶ οὐκ οἴδαμεν τί ποιήσωμεν αὐτοῖς· ἀλλ᾽ ἢ ἐπὶ σοὶ οἱ ὀφθαλμοὶ ἡμῶν.`
 
@@ -3834,7 +3834,7 @@
 
 - **Analytical (OAV):** And all Judah [were] standing before YHWH, also their little-ones, their wives, and their children.
 - **Literary (OLV):** Meanwhile all Judah stood before Yahweh, with their little ones, their wives, and their children.
-- **Dynamic (ODV):** All the people of Judah stood there before Yahweh, together with their little ones, their wives, and their children.
+- **Dynamic (ODV):** All Judah stood before Yahweh with their little ones, wives, and children.
 - *Exegetical Note:* Circumstantial participial clause וְכָל־יְהוּדָה עֹמְדִים (‘all Judah standing’) paints a solemn tableau of silent expectancy immediately following the king’s prayer. The explicit inclusion of טַפָּם נְשֵׁיהֶם וּבְנֵיהֶם (‘their little ones, their wives, and their sons/children’, H2945 + H802 + H1121; Swete LXX omits ‘and their children’) recalls national covenant assemblies (Deut 29:10 [EV 29:11]; Josh 8:35).
 - *Septuagint (Swete LXX):* `καὶ πᾶς Ἰουδὰ ἑστηκὼς ἔναντι Κυρίου, καὶ τὰ παιδία αὐτῶν καὶ αἱ γυναῖκες.`
 
@@ -3845,7 +3845,7 @@
 
 - **Analytical (OAV):** Then upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, the Levite from the sons of Asaph—the Spirit of YHWH came upon him in the midst of the assembly.
 - **Literary (OLV):** Then the Spirit of Yahweh came upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, a Levite of the sons of Asaph, in the midst of the assembly.
-- **Dynamic (ODV):** Then, right there in the middle of the assembly, the Spirit of Yahweh came upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, a Levite from the descendants of Asaph.
+- **Dynamic (ODV):** In the assembly, the Spirit of Yahweh came upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah. He was a Levite descended from Asaph.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 3 in ch. 20). Syntactically, Jahaziel’s full five-generation Levitical pedigree stands as a fronted casus pendens resumed by עָלָיו (‘upon him’). As a descendant of Asaph (David’s chief musician and prophetic seer, 1 Chr 25:1–2; 2 Chr 29:30), Jahaziel embodies the Chronicler’s link between Levitical temple musicianship and Spirit-inspired prophecy (רוּחַ יְהוָה, H7307; Swete LXX renders his name Ὀζειήλ).
 - *Septuagint (Swete LXX):* `καὶ τῷ Ὀζειὴλ τῷ τοῦ Ζαχαρίου τῶν υἱῶν Ἐλεαὴλ τοῦ Μανθανίου τοῦ Λευείτου ἀπὸ τῶν υἱῶν Ἀσάφ, ἐγένετο ἐπ᾽ αὐτὸν πνεῦμα Κυρίου ἐν τῇ ἐκκλησίᾳ,`
 
@@ -3854,7 +3854,7 @@
 
 - **Analytical (OAV):** And he said, “Give-attention, all Judah and inhabitants of Jerusalem and King Jehoshaphat! Thus has-said YHWH to you: ‘You—do not fear and do not be-dismayed because-of this great multitude, for the battle [is] not yours, but God’s.
 - **Literary (OLV):** And he said, “Pay heed, all Judah, inhabitants of Jerusalem, and King Jehoshaphat! Thus says Yahweh to you: ‘Do not fear and do not be dismayed before this vast multitude, for the battle is not yours, but God’s.
-- **Dynamic (ODV):** He declared, “Listen closely, all Judah, everyone living in Jerusalem, and King Jehoshaphat! This is what Yahweh tells you: ‘Do not be afraid or lose heart at this immense force, for the battle belongs not to you, but to God.
+- **Dynamic (ODV):** He said, “Listen, all Judah, Jerusalem’s residents, and King Jehoshaphat! Yahweh says: ‘Do not fear or lose heart before this great horde. The battle is not yours, but God’s.
 - *Exegetical Note:* Jahaziel’s prophetic oracle (vv. 15–17) opens with classic holy-war reassurance: אַל־תִּירְאוּ וְאַל־תֵּחַתּוּ (‘do not fear and do not be dismayed’, H3372 + H2865; echoing Deut 1:21; 31:8; Josh 1:9; 1 Chr 22:13). Emphatic pronoun אַתֶּם (‘you’, reflected in Swete LXX ὑμῖν αὐτοῖς) sharpens the contrast with God’s agency in כִּי לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים (‘for the battle is not yours, but God’s’, echoing David before Goliath in 1 Sam 17:47).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἀκούσατε, πᾶς Ἰουδὰ καὶ οἱ κατοικοῦντες Ἰερουσαλὴμ καὶ ὁ βασιλεὺς Ἰωσαφάτ. τάδε λέγει Κύριος ὑμῖν αὐτοῖς Μὴ φοβεῖσθε μηδὲ πτοηθῆτε ἀπὸ προσώπου τοῦ ὄχλου τοῦ πολλοῦ τούτου, ὅτι οὐχ ὑμῖν ἐστὶν ἡ παράταξις ἀλλ᾽ ἢ τῷ θεῷ.`
 
@@ -3863,7 +3863,7 @@
 
 - **Analytical (OAV):** Tomorrow go-down against them; behold, they [are] coming-up by the Ascent of Ziz, and you shall find them at the end of the wadi, facing the wilderness of Jeruel.
 - **Literary (OLV):** Tomorrow go down against them. They will be coming up by the ascent of Ziz, and you will find them at the end of the valley, facing the wilderness of Jeruel.
-- **Dynamic (ODV):** Tomorrow march down against them. They will be climbing up by the Pass of Ziz, and you will come upon them at the end of the gorge, facing the wilderness of Jeruel.
+- **Dynamic (ODV):** Tomorrow go down against them. They will climb the Pass of Ziz, and you will find them at the end of the gorge facing the wilderness of Jeruel.
 - *Exegetical Note:* Exact tactical topography authenticates the prophetic oracle: מַעֲלֵה הַצִּיץ (‘the Ascent of Ziz’, H4608 + H6732; Swete LXX Ἁσᾶε) denotes the steep trail climbing northwest from En-gedi onto the Judean plateau toward Tekoa (cf. v. 20), and נַחַל (H5158) is a desert wadi or gorge bordering מִדְבַּר יְרוּאֵל (‘the wilderness of Jeruel’, H4057 + H3385, mentioned only here). Note פְּנֵי (‘in front of / facing’, often ‘east of’ in Hebrew geographical orientation).
 - *Septuagint (Swete LXX):* `αὔριον κατάβητε ἐπ᾽ αὐτούς· ἰδοὺ ἀναβαίνουσιν κατὰ τὴν ἀνάβασιν Ἁσᾶε, καὶ εὑρήσετε αὐτοὺς ἐπ᾽ ἄκρου ποταμοῦ τῆς ἐρήμου Ἰεριήλ.`
 
@@ -3872,7 +3872,7 @@
 
 - **Analytical (OAV):** [It is] not for you to fight in this [battle]; station-yourselves, stand-firm, and see the salvation of YHWH with you, O Judah and Jerusalem! Do not fear and do not be-dismayed; tomorrow go-out before them, and YHWH [is] with you.’”
 - **Literary (OLV):** It is not for you to fight in this conflict; take your stand, hold firm, and witness the salvation of Yahweh for you, O Judah and Jerusalem! Do not fear and do not be dismayed; tomorrow march out to face them, for Yahweh is with you.’”
-- **Dynamic (ODV):** You will not have to fight in this battle. Take your positions, stand still, and watch the deliverance of Yahweh on your behalf, Judah and Jerusalem. Do not be afraid or lose heart. Tomorrow march out to face them, for Yahweh is with you.’”
+- **Dynamic (ODV):** You will not fight in this battle. Take your stand, hold firm, and watch Yahweh’s deliverance for you, Judah and Jerusalem. Do not fear or lose heart. Tomorrow go out to face them. Yahweh is with you.’”
 - *Exegetical Note:* The imperative triad הִתְיַצְּבוּ עִמְדוּ וּרְאוּ אֶת־יְשׁוּעַת יְהוָה (‘take your stand, stand firm, and see the salvation of Yahweh’, H3320 + H5975 + H7200 + H3444) directly recalls Moses’s words at the Red Sea (Exod 14:13), framing Judah’s deliverance as a new Exodus wonder. Preposition עִמָּכֶם (‘with you’) brackets the second half of the verse: Yahweh’s deliverance is ‘with/for you’, because Yahweh himself is ‘with you’.
 - *Septuagint (Swete LXX):* `οὐχ ὑμῖν ἐστὶν πολεμῆσαι· ταῦτα σύνετε καὶ ἴδετε τὴν σωτηρίαν Κυρίου μεθ᾽ ὑμῶν· ἰδοὺ καὶ Ἰερουσαλήμ· μὴ πτοηθῆτε μηδὲ φοβηθῆτε αὐτόν, ἐξελθεῖν εἰς ἀπάντησιν αὐτοῖς, καὶ Κύριος μεθ᾽ ὑμῶν.`
 
@@ -3881,7 +3881,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat bowed [with] face to the ground, and all Judah and the inhabitants of Jerusalem fell before YHWH to worship YHWH.
 - **Literary (OLV):** Then Jehoshaphat bowed his head with his face to the ground, and all Judah and the inhabitants of Jerusalem fell down before Yahweh, worshiping Yahweh.
-- **Dynamic (ODV):** Then Jehoshaphat bowed low with his face to the ground, and all the people of Judah and Jerusalem fell down before Yahweh to worship Yahweh.
+- **Dynamic (ODV):** Jehoshaphat bowed face down to the ground. All Judah and Jerusalem fell before Yahweh, worshiping Yahweh.
 - *Exegetical Note:* Dual אַפַּיִם (literally ‘nostrils / face’, H639) with locative אָרְצָה (‘to the ground’) describes full royal prostration (קָדַד, H6915), immediately echoed by the whole nation falling before Yahweh (לִפְנֵי יְהוָה) to bow down in worship to Yahweh (לְהִשְׁתַּחֲוֺת לַיהוָה, H7812)—expressing faith in the victory before a single enemy falls.
 - *Septuagint (Swete LXX):* `καὶ κύψας Ἰωσαφὰτ ἐπὶ πρόσωπον αὐτοῦ καὶ πᾶς Ἰουδὰ καὶ οἱ κατοικοῦντες Ἰερουσαλὴμ ἔπεσαν ἔναντι Κυρίου προσκυνῆσαι Κυρίῳ.`
 
@@ -3890,7 +3890,7 @@
 
 - **Analytical (OAV):** And the Levites, from the sons of the Kohathites and from the sons of the Korahites, rose-up to praise YHWH, the God of Israel, with a loud voice exceedingly-high.
 - **Literary (OLV):** And the Levites, of the Kohathites and the Korahites, stood up to praise Yahweh, the God of Israel, with a very loud voice.
-- **Dynamic (ODV):** Then the Levites from the Kohathite and Korahite clans stood up and praised Yahweh, the God of Israel, at the top of their voices.
+- **Dynamic (ODV):** The Levites from the Kohathite and Korahite clans stood up to praise Yahweh, the God of Israel, very loudly.
 - *Exegetical Note:* While the people prostrate themselves (v. 18), the Levitical temple singers of the Kohathites (הַקְּהָתִים, H6956) and their sub-clan the Korahites (הַקָּרְחִים, H7145; famed in the superscriptions of Pss 42–49, 84–88) rise (וַיָּקֻמוּ, H6965) to lead Piel praise (לְהַלֵּל, H1984) בְּקוֹל גָּדוֹל לְמָעְלָה (‘with a loud voice to the highest’, H6963 + H1419 + H4605; Swete LXX ἐν φωνῇ μεγάλῃ εἰς ὕψος).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστησαν οἱ Λευεῖται ἀπὸ τῶν υἱῶν Καὰθ καὶ ἀπὸ τῶν υἱῶν Κόρε αἰνεῖν Κυρίῳ θεῷ Ἰσραὴλ ἐν φωνῇ μεγάλῃ εἰς ὕψος.`
 
@@ -3899,7 +3899,7 @@
 
 - **Analytical (OAV):** And they rose-early in the morning and went-out to the wilderness of Tekoa; and as they went-out, Jehoshaphat stood and said, “Hear me, O Judah and inhabitants of Jerusalem! Believe in YHWH your God, and you will be established; believe in his prophets, and succeed!”
 - **Literary (OLV):** Early in the morning they rose and marched out to the wilderness of Tekoa. As they went forth, Jehoshaphat stood and cried, “Hear me, Judah and inhabitants of Jerusalem! Have faith in Yahweh your God, and you will stand firm; have faith in his prophets, and you will prosper!”
-- **Dynamic (ODV):** Early the next morning they set out for the wilderness of Tekoa. As they marched out, Jehoshaphat stood and addressed them: “Listen to me, Judah and citizens of Jerusalem! Trust in Yahweh your God, and you will stand secure; trust his prophets, and you will succeed!”
+- **Dynamic (ODV):** Early next morning they marched out to the wilderness of Tekoa. Jehoshaphat stood and cried, “Listen, Judah and citizens of Jerusalem! Trust Yahweh your God, and you will stand firm. Trust his prophets, and you will succeed!”
 - *Exegetical Note:* Tekoa lay about ten miles south of Jerusalem overlooking the Judean wilderness (מִדְבַּר תְּקוֹעַ, H4057 + H8620). Jehoshaphat’s famous exhortation features deliberate paronomasia on the root אָמַן (H539): Hiphil imperative הַאֲמִינוּ (‘believe / trust / hold firm’) paired with Niphal imperfect וְתֵאָמֵנוּ (‘and you will be established / made firm’), directly echoing Isa 7:9 (Swete LXX preserves the wordplay with ἐνπιστεύσατε ... καὶ ἐνπιστευθήσεσθε, and renders ‘his prophets’ as singular προφήτῃ, pointing specifically to Jahaziel). Hiphil imperative וְהַצְלִיחוּ (‘and succeed’, H6743) expresses promised result.
 - *Septuagint (Swete LXX):* `καὶ ὤρθρισαν πρωὶ καὶ ἐξῆλθον εἰς τὴν ἔρημον Θεκῶε· καὶ ἐν τῷ ἐξελθεῖν ἔστη Ἰωσαφὰτ καὶ ἐβόησεν Ἀκούσατέ μου, Ἰουδὰ καὶ οἱ κατοικοῦντες ἐν Ἰερουσαλήμ· ἐνπιστεύσατε ἐν Κυρίῳ θεῷ ὑμῶν, καὶ ἐνπιστευθήσεσθε· ἐνπιστεύσατε ἐν προφήτῃ αὐτοῦ, καὶ εὐοδωθήσεσθε.`
 
@@ -3908,7 +3908,7 @@
 
 - **Analytical (OAV):** And he took-counsel with the people, and he appointed singers to YHWH and ones praising in holy splendor as [they] went-out before the armed-vanguard, and saying, “Give-thanks to YHWH, for forever [is] his steadfast-love!”
 - **Literary (OLV):** After consulting with the people, he appointed singers to Yahweh to offer praise in holy splendor as they marched ahead of the armed vanguard, saying, “Give thanks to Yahweh, for his steadfast love endures forever.”
-- **Dynamic (ODV):** After consulting with the people, Jehoshaphat appointed singers to Yahweh to march ahead of the armed troops, offering praise in holy splendor and singing, “Give thanks to Yahweh, for his unfailing love endures forever!”
+- **Dynamic (ODV):** After consulting the people, he appointed singers to Yahweh in holy splendor ahead of the armed troops. They sang, “Give thanks to Yahweh, for his unfailing love endures forever!”
 - *Exegetical Note:* Niphal וַיִּוָּעַץ (‘consulted with’, H3289) highlights collaborative royal leadership. Polel participle מְשֹׁרֲרִים (‘singers’, H7891) and Piel מְהַלְלִים (‘praisers’, H1984) precede הֶחָלוּץ (‘the armed vanguard’, H2502), turning a military march into a temple liturgy. Phrase לְהַדְרַת־קֹדֶשׁ (‘for/in holy splendor’, H1927 + H6944; cf. 1 Chr 16:29; Ps 29:2; 96:9) can denote either praising Yahweh’s majestic holiness or wearing sacred liturgical attire (Swete LXX αἰνεῖν τὰ ἅγια). The five-word inline prose refrain הוֹדוּ לַיהוָה כִּי לְעוֹלָם חַסְדּוֹ (‘Give thanks to Yahweh, for his steadfast love [חֶסֶד, H2617] endures forever’) echoes 1 Chr 16:34 and Ps 136:1, omitting ‘for he is good’ just as in 7:6.
 - *Septuagint (Swete LXX):* `καὶ ἐβουλεύσατο μετὰ τοῦ λαοῦ, καὶ ἔστησεν ψαλτῳδοὺς καὶ αἰνοῦντας ἐξομολογεῖσθαι καὶ αἰνεῖν τὰ ἅγια ἐν τῷ ἐξελθεῖν ἔμπροσθεν τῆς δυνάμεως· καὶ ἔλεγεν Ἐξομολογεῖσθε τῷ κυρίῳ, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.`
 
@@ -3917,7 +3917,7 @@
 
 - **Analytical (OAV):** And at the time they began with a ringing-shout and praise, YHWH set ambushers against the sons of Ammon, Moab, and Mount Seir who were coming against Judah, and they were routed.
 - **Literary (OLV):** At the moment they raised their shout and song of praise, Yahweh set ambushes against the forces of Ammon, Moab, and Mount Seir who had marched against Judah, and they were routed.
-- **Dynamic (ODV):** At the very moment they began to shout and sing praises, Yahweh set ambushes against the forces of Ammon, Moab, and Mount Seir who had invaded Judah, and they were defeated.
+- **Dynamic (ODV):** As soon as they began shouting and praising, Yahweh set ambushes against Ammon, Moab, and Mount Seir who had invaded Judah. They were routed.
 - *Exegetical Note:* Hiphil הֵחֵלּוּ (from חָלַל III, ‘begin’, H2490) synchronizes Yahweh’s intervention with the very onset of Judah’s רִנָּה וּתְהִלָּה (‘ringing cry and praise’, H7440 + H8416). Piel participle מְאָרְבִים (‘ambushers / liers-in-wait’, H693) leaves the agents mysterious—whether heavenly hosts or confused coalition detachments turning on their own allies (v. 23; Swete LXX interprets it dynamically as ἔδωκεν Κύριος πολεμεῖν τοὺς υἱοὺς Ἀμμὼν ἐπὶ Μωάβ, ‘the Lord caused the Ammonites to fight against Moab’). Niphal וַיִּנָּגֵפוּ (‘they were struck down / routed’, H5062) summarizes the divine victory.
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ ἄρξασθαι τῆς αἰνέσεως αὐτοῦ τῆς ἐξομολογήσεως ἔδωκεν Κύριος πολεμεῖν τοὺς υἱοὺς Ἀμμὼν ἐπὶ Μωὰβ καὶ ὄρος Σηεὶρ τοὺς ἐξελθόντας ἐπὶ Ἰουδά, καὶ ἐτροπώθησαν.`
 
@@ -3926,7 +3926,7 @@
 
 - **Analytical (OAV):** For the sons of Ammon and Moab stood-up against the inhabitants of Mount Seir to devote-to-destruction and to annihilate [them]; and when they had-finished with the inhabitants of Seir, they helped, each against his neighbor, to destruction.
 - **Literary (OLV):** For the men of Ammon and Moab rose against the inhabitants of Mount Seir, devoting them to destruction, and when they had made an end of the inhabitants of Seir, they all helped to destroy one another.
-- **Dynamic (ODV):** The Ammonites and Moabites turned on the forces from Mount Seir and completely wiped them out. Then, once they had finished off the men of Seir, they turned on one another and helped destroy each other.
+- **Dynamic (ODV):** Ammon and Moab turned on Mount Seir’s men and wiped them out. Once they finished off Seir, they helped destroy one another.
 - *Exegetical Note:* Infinitives לְהַחֲרִים וּלְהַשְׁמִיד (‘to devote to destruction [חָרַם, H2763] and annihilate [שָׁמַד, H8045]’) depict total internecine panic reminiscent of Gideon’s Midianite victory (Judg 7:22) and Jonathan’s raid (1 Sam 14:20). The closing clause עָזְרוּ אִישׁ־בְּרֵעֵהוּ לְמַשְׁחִית (‘each helped against his neighbor to destruction’, H5826 + H4889) employs biting irony on the verb עָזַר (‘help’, cf. 18:31; 19:2): the invaders ‘helped’ one another only into mutual ruin.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστησαν οἱ υἱοὶ Ἀμμὼν καὶ Μωὰβ ἐπὶ τοὺς κατοικοῦντας ὄρος Σηεὶρ ἐξολεθρεῦσαι καὶ ἐκτρίψαι· καὶ ὡς συνετέλεσαν τοὺς κατοικοῦντας Σηείρ, ἀνέστησαν εἰς ἀλλήλους τοῦ ἐξολοθρευθῆναι.`
 
@@ -3935,7 +3935,7 @@
 
 - **Analytical (OAV):** And Judah came to the watchtower of the wilderness, and they turned toward the multitude, and behold, they [were] corpses fallen to the ground, and [there was] no survivor.
 - **Literary (OLV):** When Judah came to the watchtower of the wilderness, they looked toward the horde, and there were dead bodies fallen on the ground; none had escaped.
-- **Dynamic (ODV):** When the forces of Judah reached the lookout overlooking the wilderness, they looked out toward the vast army—and saw only corpses lying strewn across the ground; not a single enemy had escaped.
+- **Dynamic (ODV):** When Judah reached the desert lookout, they looked toward the horde. Only corpses lay on the ground. Not one had escaped.
 - *Exegetical Note:* Noun הַמִּצְפֶּה (‘the watchtower / lookout point’, H4707; Swete LXX τὴν σκοπιάν) was an elevated ridge vantage point overlooking the desert descent. Singular collective Judah shifts smoothly to plural וַיִּפְנוּ (‘they turned/looked’, H6437). Dramatic particle וְהִנָּם (‘and behold, they were!’) unveils פְּגָרִים נֹפְלִים אַרְצָה (‘corpses fallen to the earth’, H6297) with אֵין פְּלֵיטָה (‘no escaped remnant / survivor’, H6413; Swete LXX οὐκ ἦν σωζόμενος).
 - *Septuagint (Swete LXX):* `καὶ Ἰούδας ἦλθεν ἐπὶ τὴν σκοπιὰν τῆς ἐρήμου, καὶ ἐπέβλεψεν καὶ εἶδεν τὸ πλῆθος· καὶ ἰδοὺ πάντες νεκροὶ πεπτωκότες ἐπὶ τῆς γῆς, οὐκ ἦν σωζόμενος.`
 
@@ -3944,7 +3944,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat and his people came to plunder their spoil, and they found among them in abundance both goods and corpses and precious articles; and they stripped for themselves until [there was] no carrying; and they were three days plundering the spoil, for it [was] vast.
 - **Literary (OLV):** When Jehoshaphat and his people came to gather their plunder, they found among them an abundance of supplies, fallen bodies, and precious treasures, and they stripped for themselves more than they could carry. For three days they gathered the spoil, so vast was it.
-- **Dynamic (ODV):** Jehoshaphat and his people went down to gather the plunder and found vast amounts of supplies, valuables on the corpses, and precious articles—more than they could carry away. It took them three full days to collect the plunder, because there was so much.
+- **Dynamic (ODV):** Jehoshaphat and his people went to collect the plunder. They found supplies, valuables, and precious articles, more than they could carry. Collecting it took three days because there was so much.
 - *Exegetical Note:* In MT, the list וּרְכוּשׁ וּפְגָרִים וּכְלֵי חֲמֻדוֹת (‘goods and corpses and precious articles’, H7399 + H6297 + H3627 + H2530) includes ‘corpses’ (perhaps signifying possessions found upon the bodies). Several ancient witnesses reflect an easier variant: Swete LXX reads κτήνη πολλὰ καὶ ἀποσκευὴν καὶ σκῦλα καὶ σκεύη ἐπιθυμητά (‘much livestock, baggage, spoils, and precious vessels’), and some later Hebrew manuscripts read וּבְגָדִים (‘and garments’, differing from וּפְגָרִים by graphic similarity of bet/pe and dalet/resh). The translation follows the MT. Idiom לְאֵין מַשָּׂא (‘to no carrying’, H4853) vividly conveys an overwhelming haul requiring three days to strip (Piel וַיְנַצְּלוּ, H5337, recalling Exod 12:36).
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν Ἰωσαφὰτ καὶ ὁ λαὸς αὐτοῦ σκυλεῦσαι τὰ σκῦλα αὐτῶν, καὶ εὗρον κτήνη πολλὰ καὶ ἀποσκευὴν καὶ σκῦλα καὶ σκεύη ἐπιθυμητά, καὶ ἐσκύλευσεν ἐν αὐτοῖς· καὶ ἐγένοντο ἡμέραι τρεῖς σκυλευόντων αὐτῶν τὰ σκῦλα, ὅτι πολλὰ ἦν.`
 
@@ -3953,7 +3953,7 @@
 
 - **Analytical (OAV):** And on the fourth day they assembled at the Valley of Beracah, for there they blessed YHWH; therefore they called the name of that place the Valley of Beracah until this day.
 - **Literary (OLV):** On the fourth day they convened in the Valley of Beracah, for there they blessed Yahweh; therefore that place has been named the Valley of Beracah to this day.
-- **Dynamic (ODV):** On the fourth day, they gathered in the Valley of Beracah, because there they blessed Yahweh. That is why the place is still called the Valley of Beracah to this day.
+- **Dynamic (ODV):** On the fourth day they gathered in the Valley of Beracah, where they blessed Yahweh. That is why it is called the Valley of Beracah to this day.
 - *Exegetical Note:* Explicit etiological wordplay links עֵמֶק בְּרָכָה (‘Valley of Beracah’, H6010 + H1294, literally ‘Valley of Blessing’; Swete LXX Κοιλὰς εὐλογίας) to Piel בֵּרֲכוּ (‘they blessed’, H1288). Located along the route between Tekoa and Hebron (modern Khirbet Bereikut), the valley memorialized Judah’s bloodless triumph. Niphal נִקְהֲלוּ (‘they assembled’, H6950) frames the victory with the opening assembly (קָהָל) in v. 5.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο τῇ ἡμέρᾳ τῇ τετάρτῃ ἐπισυνήχθησαν εἰς τὸν αὐλῶνα τῆς εὐλογίας, ἐκεῖ γὰρ ηὐλόγησαν τὸν κύριον· διὰ τοῦτο ἐκάλεσαν τὸ ὄνομα τοῦ τόπου ἐκείνου Κοιλὰς εὐλογίας ἕως τῆς ἡμέρας ταύτης.`
 
@@ -3962,7 +3962,7 @@
 
 - **Analytical (OAV):** Then every man of Judah and Jerusalem returned, with Jehoshaphat at their head, to return to Jerusalem with joy, for YHWH had-made them rejoice over their enemies.
 - **Literary (OLV):** Then they returned, every man of Judah and Jerusalem, and Jehoshaphat at their head, returning to Jerusalem with joy, for Yahweh had made them rejoice over their enemies.
-- **Dynamic (ODV):** Then all the men of Judah and Jerusalem marched back to Jerusalem with Jehoshaphat at their head, filled with joy because Yahweh had given them reason to rejoice over their enemies.
+- **Dynamic (ODV):** Every man of Judah and Jerusalem marched back joyfully with Jehoshaphat leading them. Yahweh had given them joy over their enemies.
 - *Exegetical Note:* Cognate wordplay pairs בְּשִׂמְחָה (‘with joy’, H8057) and Piel שִׂמְּחָם (‘had made them rejoice’, H8055; Swete LXX ἐν εὐφροσύνῃ μεγάλῃ, ὅτι εὔφραινεν αὐτούς), highlighting exuberant liturgical celebration (cf. Neh 12:43). Preposition מִן in מֵאוֹיְבֵיהֶם carries comparative/triumphal force (‘over/because of their enemies’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν πᾶς ἀνὴρ Ἰούδα εἰς Ἰερουσαλὴμ καὶ Ἰωσαφὰτ ἡγούμενος αὐτῶν ἐν εὐφροσύνῃ μεγάλῃ, ὅτι εὔφραινεν αὐτοὺς Κύριος ἀπὸ τῶν ἐχθρῶν αὐτῶν.`
 
@@ -3971,7 +3971,7 @@
 
 - **Analytical (OAV):** And they came [to] Jerusalem with harps and with lyres and with trumpets, to the house of YHWH.
 - **Literary (OLV):** They came to Jerusalem with harps and lyres and trumpets, to the house of Yahweh.
-- **Dynamic (ODV):** They entered Jerusalem to the music of harps, lyres, and trumpets, marching straight to the temple of Yahweh.
+- **Dynamic (ODV):** They entered Jerusalem to harps, lyres, and trumpets, heading to Yahweh’s temple.
 - *Exegetical Note:* The victory procession returns to the exact sanctuary where the crisis began (v. 5), accompanied by the classic Levitical temple orchestra: נְבָלִים (‘harps / lutes’, H5035, distinct from the homograph ‘skin-bottle’; Swete LXX νάβλαις), כִּנֹּרוֹת (‘lyres’, H3658; κινύραις), and חֲצֹצְרוֹת (‘trumpets’, H2689; σάλπιγξιν; cf. 5:12; 1 Chr 15:28).
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθον ἐν Ἰερουσαλὴμν ἐν νάβλαις καὶ ἐν κινύραις καὶ ἐν σάλπιγξιν εἰς οἶκον Κυρίου.`
 
@@ -3980,7 +3980,7 @@
 
 - **Analytical (OAV):** And the dread of God was upon all the kingdoms of the lands when they heard that YHWH had-fought against the enemies of Israel.
 - **Literary (OLV):** And the dread of God fell upon all the kingdoms of the lands when they heard that Yahweh had fought against the enemies of Israel.
-- **Dynamic (ODV):** The dread of God fell over all the surrounding kingdoms when they heard how Yahweh had fought against the enemies of Israel.
+- **Dynamic (ODV):** The dread of God fell on every surrounding kingdom when they heard Yahweh had fought Israel’s enemies.
 - *Exegetical Note:* Phrase פַּחַד אֱלֹהִים (‘dread of God’, H6343 + H430; Swete LXX ἔκστασις Κυρίου) forms an exact literary inclusio with 17:10 (‘dread of Yahweh’), framing Jehoshaphat’s reign with divinely granted international security. Notice that the Chronicler refers to Judah here as ‘Israel’ (אוֹיְבֵי יִשְׂרָאֵל), reflecting Judah’s role as true bearer of the covenant heritage.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἔκστασις Κυρίου ἐπὶ πάσας τὰς βασιλείας τῆς γῆς ἐν τῷ ἀκοῦσαι αὐτοὺς ὅτι ἐπολέμησεν Κύριος πρὸς τοὺς ὑπεναντίους Ἰσραήλ.`
 
@@ -3989,7 +3989,7 @@
 
 - **Analytical (OAV):** So the kingdom of Jehoshaphat was-quiet, and his God gave-rest to him from round-about.
 - **Literary (OLV):** Thus the kingdom of Jehoshaphat lay in quietness, and his God granted him rest on every side.
-- **Dynamic (ODV):** So Jehoshaphat’s kingdom enjoyed peace, for his God granted him rest on every side.
+- **Dynamic (ODV):** So Jehoshaphat’s kingdom was quiet, for his God gave him rest on every side.
 - *Exegetical Note:* Verbs וַתִּשְׁקֹט (‘was quiet / undisturbed’, H8252; Swete LXX εἰρήνευσεν) and Hiphil וַיָּנַח (‘gave rest’, from נוּחַ, H5117) express the Chronicler’s crowning covenant blessing of rest from surrounding enemies (cf. 14:5–6; 15:15; 1 Chr 22:9, 18).
 - *Septuagint (Swete LXX):* `καὶ εἰρήνευσεν ἡ βασιλεία Ἰωσαφάτ, καὶ κατέπαυσεν αὐτῷ ὁ θεὸς αὐτοῦ κυκλόθεν.`
 
@@ -4000,7 +4000,7 @@
 
 - **Analytical (OAV):** Thus Jehoshaphat reigned over Judah; [he was] a son of thirty-five years when he became-king, and twenty-five years he reigned in Jerusalem; and the name of his mother [was] Azubah daughter of Shilhi.
 - **Literary (OLV):** Thus Jehoshaphat reigned over Judah. He was thirty-five years old when he began to reign, and he reigned twenty-five years in Jerusalem. His mother’s name was Azubah daughter of Shilhi.
-- **Dynamic (ODV):** So Jehoshaphat reigned over Judah. He was thirty-five years old when he became king, and he reigned in Jerusalem for twenty-five years. His mother’s name was Azubah daughter of Shilhi.
+- **Dynamic (ODV):** Jehoshaphat reigned over Judah. He became king at thirty-five and reigned twenty-five years in Jerusalem. His mother was Azubah daughter of Shilhi.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 3 in ch. 20); parallel 1 Kgs 22:41–42. Chronicles places Jehoshaphat’s regnal summary at the end of his narrative (omitting the northern-kingdom synchronism ‘in the fourth year of Ahab’ found in 1 Kgs 22:41). Idiom בֶּן־שְׁלֹשִׁים וְחָמֵשׁ שָׁנָה (‘son of thirty-five years’) is standard Hebrew syntax for age. The queen mother’s name עֲזוּבָה (‘Azubah’, H5806) means ‘forsaken’ (cf. Isa 62:4).
 - *Septuagint (Swete LXX):* `Καὶ ἐβασίλευσεν Ἰωσαφὰτ ἐπὶ τὸν Ἰουδά, ἐτῶν τριάκοντα πέντε ἐν τῷ βασιλεῦσαι αὐτόν, καὶ εἴκοσι πέντε ἔτη ἐβασίλευσεν ἐν Ἰερουσαλήμ, καὶ ὄνομα τῇ μητρὶ αὐτοῦ Ἀζουβὰ θυγάτηρ Σαλεί.`
 
@@ -4009,7 +4009,7 @@
 
 - **Analytical (OAV):** And he walked in the way of his father Asa and did not turn-aside from it, doing what-was-right in the eyes of YHWH.
 - **Literary (OLV):** He walked in the path of his father Asa and did not turn aside from it, doing what was upright in the eyes of Yahweh.
-- **Dynamic (ODV):** He followed the path of his father Asa and did not stray from it, doing what was right in the eyes of Yahweh.
+- **Dynamic (ODV):** He walked in his father Asa’s path without straying, doing what was right in Yahweh’s eyes.
 - *Exegetical Note:* Parallel 1 Kgs 22:43a. Singular בְּדֶרֶךְ (‘in the way’, H1870; Swete LXX plural ἐν ταῖς ὁδοῖς) is referred back to by feminine singular suffix מִמֶּנָּה (‘from it’). Infinitive construct לַעֲשׂוֹת (‘doing / to do’) specifies the nature of his fidelity: הַיָּשָׁר בְּעֵינֵי יְהוָה (‘what is straight/right in the eyes of Yahweh’, H3477 + H5869).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη ἐν ταῖς ὁδοῖς τοῦ πατρὸς αὐτοῦ Ἀσά, καὶ οὐκ ἐξέκλινεν τοῦ ποιῆσαι τὸ εὐθὲς ἐνώπιον Κυρίου.`
 
@@ -4018,7 +4018,7 @@
 
 - **Analytical (OAV):** Only, the high-places were not removed; and still the people had not set their heart toward the God of their fathers.
 - **Literary (OLV):** The high places, however, were not taken away; the people had not yet set their hearts upon the God of their fathers.
-- **Dynamic (ODV):** However, the high places were not eliminated, because the people had still not devoted their hearts to the God of their ancestors.
+- **Dynamic (ODV):** Yet the high places remained. The people still had not devoted their hearts to the God of their fathers.
 - *Exegetical Note:* Parallel 1 Kgs 22:44 [EV 22:43b]. Restrictive אַךְ (‘only / however’, H389) introduces the Chronicler’s explanation reconciling 17:6 (where Jehoshaphat removed pagan high places) with 1 Kgs 22:44 (where high places endured): instead of Kings’ note that the people continued sacrificing there, Chronicles diagnoses the root cause—וְעוֹד הָעָם לֹא־הֵכִינוּ לְבָבָם (‘the people had not yet set their heart’, H3559 + H3824), contrasting popular wavering with Jehoshaphat’s own steadfast heart (19:3).
 - *Septuagint (Swete LXX):* `ἀλλὰ τὰ ὑψηλὰ ἔτι ὑπῆρχεν, καὶ ἔτι ὁ λαὸς οὐ κατεύθυνεν τὴν καρδίαν πρὸς κύριον θεὸν τῶν πατέρων αὐτοῦ.`
 
@@ -4027,7 +4027,7 @@
 
 - **Analytical (OAV):** Now the rest of the acts of Jehoshaphat, the first and the last, behold, they [are] written in the chronicles of Jehu son of Hanani, which was brought-up [recorded] upon the Book of the Kings of Israel.
 - **Literary (OLV):** Now the rest of the acts of Jehoshaphat, from first to last, are written in the chronicles of Jehu son of Hanani, which are recorded in the Book of the Kings of Israel.
-- **Dynamic (ODV):** The rest of the events of Jehoshaphat’s reign, from beginning to end, are recorded in the annals of Jehu son of Hanani, which are included in the Book of the Kings of Israel.
+- **Dynamic (ODV):** Jehoshaphat’s other acts, from first to last, are recorded in the annals of Jehu son of Hanani. They are included in the Book of the Kings of Israel.
 - *Exegetical Note:* Parallel 1 Kgs 22:46 [EV 22:45]. Chronicles cites a prophetic source—דִּבְרֵי יֵהוּא בֶן־חֲנָנִי (‘the chronicles/words of Jehu son of Hanani’, the same seer of 19:2; corrupted in Swete LXX to Ἰησοῦ τοῦ Ἁνανεί)—and specifies via Hophal הֹעֲלָה (from עָלָה, literally ‘was brought up / entered’, H5927) that this monograph was incorporated into ‘the Book of the Kings of Israel’ (the Chronicler’s broader royal archive covering both kingdoms).
 - *Septuagint (Swete LXX):* `καὶ οἱ λοιποὶ λόγοι Ἰωσαφὰτ οἱ πρῶτοι καὶ οἱ ἔσχατοι ἰδοὺ γεγραμμένοι ἐν λόγοις Ἰησοῦ τοῦ Ἁνανεί, ὃς κατέγραψεν βιβλίου βασιλέως Ἰσραήλ.`
 
@@ -4036,7 +4036,7 @@
 
 - **Analytical (OAV):** And after this Jehoshaphat king of Judah joined-himself with Ahaziah king of Israel—he acted-wickedly to do [so]—
 - **Literary (OLV):** After this Jehoshaphat king of Judah joined with Ahaziah king of Israel, who acted wickedly.
-- **Dynamic (ODV):** Later, King Jehoshaphat of Judah entered into an alliance with King Ahaziah of Israel, who was deeply wicked.
+- **Dynamic (ODV):** Later, King Jehoshaphat of Judah allied with King Ahaziah of Israel, who acted wickedly.
 - *Exegetical Note:* Compare 1 Kgs 22:49–50 [EV 22:48–49]. As in v. 1, Codex Leningradensis writes וְאַחֲרֵי כֵן (‘and after this’) as one continuous word (ואחריכן), divided into two words for reading and exegesis. Verb אֶתְחַבַּר (‘joined/allied himself’, H2266) exhibits an Aramaising Hithpael prefix with aleph rather than Hebrew he (contrast regular Hebrew הִתְחַבֶּרְךָ in v. 37). Clause הוּא הִרְשִׁיעַ לַעֲשׂוֹת (‘he acted wickedly in doing’, H7561) characterizes Ahab’s son Ahaziah (cf. 1 Kgs 22:53–54 [EV 22:52–53]); Swete LXX splits the closing infinitive ‘in doing’ (ἐν τῷ ποιῆσαι) onto the start of v. 36.
 - *Septuagint (Swete LXX):* `Καὶ μετὰ ταῦτα ἐκοινώνησεν Ἰωσαφὰτ πρὸς Ὀχοζείαν βασιλέα Ἰσραήλ, καὶ οὗτος ἠνόμησεν`
 
@@ -4045,7 +4045,7 @@
 
 - **Analytical (OAV):** and he joined him with himself to make ships to go [to] Tarshish; and they made the ships in Ezion-geber.
 - **Literary (OLV):** He joined him in building ships to go to Tarshish, and they built the ships in Ezion-geber.
-- **Dynamic (ODV):** Jehoshaphat partnered with him to build ships to sail to Tarshish, and they constructed the fleet at Ezion-geber.
+- **Dynamic (ODV):** He partnered with him to build Tarshish ships at Ezion-geber.
 - *Exegetical Note:* Piel וַיְחַבְּרֵהוּ (‘he joined him [as partner]’, H2266) resumes the joint maritime venture. Whereas 1 Kgs 22:49 [EV 22:48] describes building ‘ships of Tarshish’ (large ocean-going merchant vessels) to sail to Ophir for gold—with Jehoshaphat subsequently refusing Ahaziah’s crew (1 Kgs 22:50)—Chronicles interprets Tarshish itself as the destination (cf. 9:21) and portrays the venture as a sinful joint enterprise built at the Red Sea port of Ezion-geber (עֶצְיוֹן גָּבֶר, H6100, at the northern tip of the Gulf of Aqaba).
 - *Septuagint (Swete LXX):* `ἐν τῷ ποιῆσαι καὶ πορευθῆναι πρὸς αὐτὸν τοῦ ποιῆσαι πλοῖα τοῦ πορευθῆναι εἰς Θαρσείς· καὶ ἐποίησεν πλοῖα ἐν Γασιὼν Γάβερ.`
 
@@ -4054,7 +4054,7 @@
 
 - **Analytical (OAV):** Then Eliezer son of Dodavahu of Mareshah prophesied against Jehoshaphat, saying, “Because-of your joining-yourself with Ahaziah, YHWH has-broken-down your works.” And the ships were shattered and were not able to go to Tarshish.
 - **Literary (OLV):** Then Eliezer son of Dodavahu of Mareshah prophesied against Jehoshaphat, saying, “Because you have partnered with Ahaziah, Yahweh has shattered your works.” And the ships were broken to pieces and could not sail to Tarshish.
-- **Dynamic (ODV):** Then Eliezer son of Dodavahu from Mareshah prophesied against Jehoshaphat, declaring, “Because you have allied yourself with Ahaziah, Yahweh will shatter what you have built.” So the ships were wrecked and could never sail to Tarshish.
+- **Dynamic (ODV):** Eliezer son of Dodavahu from Mareshah prophesied against Jehoshaphat: “Because you allied with Ahaziah, Yahweh will shatter your work.” The ships were wrecked and could not sail to Tarshish.
 - *Exegetical Note:* Unique to Chronicles (explaining the shipwreck reported briefly in 1 Kgs 22:49 [EV 22:48]). Eliezer son of Dodavahu (Swete LXX Ἐλειαδὰ ὁ τοῦ Ὠδειά) hailed from Mareshah in the Judean Shephelah (cf. 11:8; 14:8–9). Prophetic perfect פָּרַץ (‘has broken/shattered’, H6555) pronounces inevitable judgment upon the alliance with Ahab’s house, immediately fulfilled in Niphal וַיִּשָּׁבְרוּ (‘were shattered/wrecked’, H7665). Verb עָצְרוּ (literally ‘retained [strength]’, H6113; Swete LXX singular οὐκ ἐδυνάσθη) is a distinctive Late Biblical Hebrew idiom meaning ‘were able’ (cf. 13:20; 14:10; 22:9).
 - *Septuagint (Swete LXX):* `καὶ ἐπροφήτευσεν Ἐλειαδὰ ὁ τοῦ Ὠδειὰ ἀπὸ Μαρείσης ἐπὶ Ἰωσαφὰτ λέγων Ὡς ἐφιλίασας τῷ Ὀχοζείᾳ, ἔθραυσεν Κύριος τὸ ἔργον σου, καὶ συνετρίβη τὰ πλοῖά σου. καὶ οὐκ ἐδυνάσθη τοῦ πορευθῆναι εἰς Θαρσείς.`
 
@@ -4067,7 +4067,7 @@
 
 - **Analytical (OAV):** And Jehoshaphat lay-down with his fathers, and was buried with his fathers in [the] city of David; and Jehoram his son became-king in-his-place.
 - **Literary (OLV):** And Jehoshaphat slept with his fathers and was buried with his fathers in the city of David, and Jehoram his son reigned in his place.
-- **Dynamic (ODV):** Jehoshaphat rested with his ancestors and was buried with them in the City of David, and his son Jehoram succeeded him as king.
+- **Dynamic (ODV):** Jehoshaphat rested with his ancestors and was buried with them in the City of David. His son Jehoram succeeded him.
 - *Exegetical Note:* Masoretic paragraph start (1st of 3 in ch. 21: vv. 1, 4, 12). Chapter 21 overview: 20 prose verses (321 Hebrew words), 7 occurrences of the Tetragrammaton (H3068: vv. 6, 7, 10, 12, 14, 16, 18), 2 occurrences of Elohim (H430: vv. 10, 12), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 20/20 alignment in Swete’s Septuagint. Verse 1 parallels 1 Kgs 22:51 (EV 22:50); Swete’s Septuagint omits the second ‘with his fathers’ (reading simply καὶ ἐτάφη ἐν πόλει Δαυείδ). Standard royal death idiom שָׁכַב עִם־אֲבֹתָיו (שָׁכַב H7901, ‘lay down / slept with his fathers’) pairs with Niphal וַיִּקָּבֵר (קָבַר H6912, ‘was buried’) and מָלַךְ (H4427).
 - *Septuagint (Swete LXX):* `Καὶ ἐκοιμήθη Ἰωσαφὰτ μετὰ τῶν πατέρων αὐτοῦ, καὶ ἐτάφη ἐν πόλει Δαυείδ· καὶ ἐβασίλευσεν Ἰωρὰμ υἱὸς αὐτοῦ ἀντ᾽ αὐτοῦ.`
 
@@ -4076,7 +4076,7 @@
 
 - **Analytical (OAV):** And to him [were] brothers, sons of Jehoshaphat: Azariah, and Jehiel, and Zechariah, and Azariah, and Michael, and Shephatiah; all these [were] sons of Jehoshaphat, king of Israel.
 - **Literary (OLV):** He had brothers, the sons of Jehoshaphat: Azariah, Jehiel, Zechariah, Azariah, Michael, and Shephatiah; all these were the sons of Jehoshaphat king of Israel.
-- **Dynamic (ODV):** Jehoram had brothers, sons of Jehoshaphat: Azariah, Jehiel, Zechariah, Azariah, Michael, and Shephatiah—all of them sons of Jehoshaphat king of Israel.
+- **Dynamic (ODV):** Jehoram’s brothers, sons of Jehoshaphat, were Azariah, Jehiel, Zechariah, Azariah, Michael, and Shephatiah. All were sons of Jehoshaphat king of Israel.
 - *Exegetical Note:* Verses 2–4 are unique to Chronicles. MT lists six brothers, two bearing the name Azariah (first in short spelling עֲזַרְיָה and fourth in long spelling עֲזַרְיָהוּ, H5838; perhaps born to different wives). Swete’s Septuagint explicitly writes ἕξ (‘six’) yet lists only four names (omitting both Azariahs) and harmonizes the closing title to βασιλέως Ἰούδα (‘king of Judah’). MT’s closing epithet מֶלֶךְ־יִשְׂרָאֵל (‘king of Israel’) exemplifies the Chronicler’s deliberate theological usage applying ‘Israel’ to the legitimate Davidic kingdom of Judah (compare v. 4; 12:6; 28:19).
 - *Septuagint (Swete LXX):* `καὶ αὐτῷ ἀδελφοὶ υἱοὶ Ἰωσαφὰτ ἕξ, καὶ Ἰὴλ καὶ Ζαχαρίας καὶ Μεισαὴλ καὶ Σαφατείας· πάντες οὗτοι υἱοὶ Ἰωσαφὰτ βασιλέως Ἰούδα.`
 
@@ -4085,7 +4085,7 @@
 
 - **Analytical (OAV):** And their father gave to them many gifts of silver and of gold and of precious-things, with cities of fortifications in Judah; but the kingdom he gave to Jehoram, because he [was] the firstborn.
 - **Literary (OLV):** Their father gave them great gifts of silver, gold, and precious things, together with fortified cities in Judah; but the kingdom he gave to Jehoram, because he was the firstborn.
-- **Dynamic (ODV):** Their father had given them generous gifts of silver, gold, and valuables, along with fortified cities in Judah, but he gave the kingdom to Jehoram because he was the firstborn.
+- **Dynamic (ODV):** Their father gave them generous gifts of silver, gold, and valuables, plus fortified towns in Judah. But he gave the kingdom to Jehoram, the firstborn.
 - *Exegetical Note:* Rare plural noun מִגְדָּנוֹת (H4030, ‘choice / precious things’; compare Gen 24:53; Ezra 1:6; Swete’s Septuagint unexpectedly renders ὅπλα ‘weapons / equipment’) stands beside עָרֵי מְצֻרוֹת (‘fortified cities,’ מְצוּרָה H4694). Like Rehoboam’s dispersal of his younger sons (11:23), Jehoshaphat provided generous appanages to forestall succession rivalry while honoring primogeniture (הַבְּכוֹר, H1060) with מַמְלָכָה (H4467, ‘kingdom’).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκεν αὐτοῖς ὁ πατὴρ αὐτῶν δόματα πολλά, ἀργύριον καὶ χρυσίον καὶ ὅπλα μετὰ πόλεων τετειχισμένων ἐν Ἰούδᾳ· καὶ τὴν βασιλείαν ἔδωκεν τῷ Ἰωράμ, ὅτι οὗτος πρωτότοκος.`
 
@@ -4096,7 +4096,7 @@
 
 - **Analytical (OAV):** And Jehoram rose-up over [the] kingdom of his father and strengthened-himself, and he killed all his brothers with the sword, and also [some] of [the] officials of Israel.
 - **Literary (OLV):** When Jehoram took charge of his father’s kingdom and established himself firmly, he killed all his brothers with the sword, and also some of the officials of Israel.
-- **Dynamic (ODV):** Once Jehoram assumed his father’s throne and secured his power, he put all his brothers to the sword, along with some of the officials of Israel.
+- **Dynamic (ODV):** Once Jehoram took his father’s throne and secured power, he killed all his brothers with the sword, along with some Israelite officials.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 3 in ch. 21). Verb וַיָּקָם derives from קוּם (H6965, ‘arose / ascended’) with עַל (H5921, ‘over’); Hithpael וַיִּתְחַזַּק (חָזַק H2388, ‘strengthened himself / consolidated his grip’) recurs throughout Chronicles for royal consolidation (1:1; 12:13; 13:21). Partitive מִשָּׂרֵי יִשְׂרָאֵל (‘some of the officials of Israel,’ שַׂר H8269) again uses ‘Israel’ for Judah’s royal realm (compare v. 2), indicating a bloody dynastic purge aimed at eliminating every rival loyal to Jehoshaphat’s policies.
 - *Septuagint (Swete LXX):* `καὶ ἀνέστη Ἰωρὰμ ἐπὶ τὴν βασιλείαν αὐτοῦ καὶ ἐκραταιώθη, καὶ ἀπέκτεινεν πάντας τοὺς ἀδελφοὺς αὐτοῦ ἐν ῥομφαίᾳ καὶ ἀπὸ τῶν ἀρχόντων Ἰσραήλ.`
 
@@ -4105,7 +4105,7 @@
 
 - **Analytical (OAV):** A son of thirty and two years [was] Jehoram at his becoming-king, and eight years he reigned in Jerusalem.
 - **Literary (OLV):** Jehoram was thirty-two years old when he became king, and he reigned eight years in Jerusalem.
-- **Dynamic (ODV):** Jehoram was thirty-two years old when he became king, and he reigned in Jerusalem for eight years.
+- **Dynamic (ODV):** Jehoram became king at thirty-two and reigned eight years in Jerusalem.
 - *Exegetical Note:* Verses 5–10a parallel 2 Kgs 8:17–22. Standard Hebrew age idiom בֶּן־שְׁלֹשִׁים וּשְׁתַּיִם שָׁנָה (literally ‘a son of thirty-two years’) with infinitive construct בְּמָלְכוֹ (מָלַךְ H4427, ‘when he became king’). Jehoram’s accession age of 32 and 8-year reign (repeated in v. 20, making him 40 at death) create the well-known numerical tension with MT’s age of 42 for his youngest son Ahaziah in 22:2.
 - *Septuagint (Swete LXX):* `ὄντος αὐτοῦ τριάκοντα καὶ δύο ἐτῶν, κατέστη Ἰωρὰμ ἐπὶ τὴν βασιλείαν αὐτοῦ, καὶ ὀκτὼ ἔτη ἐβασίλευσεν ἐν Ἰερουσαλήμ.`
 
@@ -4114,7 +4114,7 @@
 
 - **Analytical (OAV):** And he walked in [the] way of [the] kings of Israel, just-as [the] house of Ahab had done, for a daughter of Ahab had become a wife to him; and he did the evil in [the] eyes of YHWH.
 - **Literary (OLV):** And he walked in the way of the kings of Israel, as the house of Ahab had done, for the daughter of Ahab was his wife; and he did what was evil in the eyes of Yahweh.
-- **Dynamic (ODV):** He followed the ways of the kings of Israel, just as the house of Ahab had done, because he had married a daughter of Ahab. He did what was evil in the sight of Yahweh.
+- **Dynamic (ODV):** He walked in the ways of Israel’s kings, like Ahab’s house, because Ahab’s daughter was his wife. He did evil in Yahweh’s sight.
 - *Exegetical Note:* Divine-name idiom בְּעֵינֵי יְהוָה (‘in the eyes of Yahweh,’ H3068). Parallel 2 Kgs 8:18; Swete’s Septuagint reads singular βασιλέως Ἰσραήλ (‘king of Israel’) against MT plural מַלְכֵי יִשְׂרָאֵל. Construct בֵּית אַחְאָב (‘house of Ahab,’ בַּיִת H1004) takes plural verb עָשׂוּ as a collective dynasty. The ‘daughter of Ahab’ is Athaliah (compare 22:2 ‘daughter [granddaughter] of Omri’), whose political marriage cemented Jehoshaphat’s fateful alliance with the northern Omrides (18:1).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη ἐν ὁδῷ βασιλέως Ἰσραήλ, ὡς ἐποίησεν οἶκος Ἀχαάβ, ὅτι θυγάτηρ Ἀχαὰβ ἦν αὐτοῦ γυνή, καὶ ἐποίησεν τὸ πονηρὸν ἐναντίον Κυρίου.`
 
@@ -4123,7 +4123,7 @@
 
 - **Analytical (OAV):** Yet YHWH was not willing to destroy [the] house of David, for [the] sake of the covenant which he had cut [made] with David, and just-as he had spoken to give to him a lamp and to his sons all the days.
 - **Literary (OLV):** Yet Yahweh refused to destroy the house of David, for the sake of the covenant he had forged with David, and as he had promised to grant a lamp to him and to his sons for all time.
-- **Dynamic (ODV):** Yet Yahweh was unwilling to destroy the house of David because of the covenant he had made with David, and because he had promised to leave a lamp burning for him and his descendants forever.
+- **Dynamic (ODV):** Yet Yahweh refused to destroy David’s house because of the covenant he made with him. He had promised to keep a lamp burning for David and his sons forever.
 - *Exegetical Note:* Significantly adapts parallel 2 Kgs 8:19: whereas Kings writes ‘destroy Judah for the sake of David his servant,’ Chronicles sharpens the dynastic focus to ‘the house of David’ (בֵּית דָּוִיד) and explicitly cites ‘the covenant that he had cut with David’ (הַבְּרִית אֲשֶׁר כָּרַת לְדָוִיד, כָּרַת H3772 + בְּרִית H1285; compare 13:5). Noun נִיר (H5216, ‘lamp,’ Swete’s Septuagint λύχνον) is the classic royal metaphor for an unbroken dynastic line (1 Kgs 11:36; 15:4; Ps 132:17).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐβούλετο Κύριος ἐξολεθρεῦσαι τὸν οἶκον Δαυείδ, διὰ τὴν διαθήκην ἣν διέθετο τῷ Δαυείδ, καὶ ὡς εἶπεν αὐτῷ δοῦναι αὐτῷ λύχνον καὶ τοῖς υἱοῖς αὐτοῦ πάσας τὰς ἡμέρας.`
 
@@ -4132,7 +4132,7 @@
 
 - **Analytical (OAV):** In his days Edom rebelled from under [the] hand of Judah, and they made-king over themselves a king.
 - **Literary (OLV):** In his days Edom rebelled against Judah’s dominion and set a king over themselves.
-- **Dynamic (ODV):** During his reign, Edom rebelled against the authority of Judah and set up a king of their own.
+- **Dynamic (ODV):** During his reign, Edom rebelled against Judah and installed its own king.
 - *Exegetical Note:* Parallel 2 Kgs 8:20. Verb פָּשַׁע (H6586, ‘rebelled / revolted’) expresses formal political secession from vassalage (מִתַּחַת יַד־יְהוּדָה ‘from under the hand [dominion] of Judah’; Swete’s Septuagint ἀπέστη Ἐδὼμ ἀπὸ τοῦ Ἰούδα). Under Jehoshaphat, Edom had no native king but was governed by a deputy (1 Kgs 22:48 [EV 22:47]); Hiphil וַיַּמְלִיכוּ (מָלַךְ H4427) marks Edom’s restoration of an independent monarchy.
 - *Septuagint (Swete LXX):* `ἐν ταῖς ἡμέραις ἐκείναις ἀπέστη Ἐδὼμ ἀπὸ τοῦ Ἰούδα, καὶ ἐβασίλευσαν ἐφ᾽ αὑτοὺς βασιλέα.`
 
@@ -4141,7 +4141,7 @@
 
 - **Analytical (OAV):** Then Jehoram crossed-over with his commanders and all the chariotry with him; and he arose [by] night and struck Edom, which was surrounding him, and [the] commanders of the chariotry.
 - **Literary (OLV):** So Jehoram crossed over with his commanders and all his chariot force. He rose by night and struck the Edomites who had encircled him, along with the commanders of the chariots.
-- **Dynamic (ODV):** So Jehoram marched out with his commanders and all his chariots. Rising up by night, he broke through and struck the Edomites who had surrounded him and the chariot commanders.
+- **Dynamic (ODV):** So Jehoram marched out with his commanders and chariots. He struck by night, breaking through the Edomites surrounding him and their chariot commanders.
 - *Exegetical Note:* Parallel 2 Kgs 8:21, where Jehoram crosses over to Zair (צָעִירָה); Chronicles reads עִם־שָׂרָיו (‘with his commanders,’ שַׂר H8269) and omits the closing notice ‘and the people fled to their tents’ (which Swete’s Septuagint restores from Kings: καὶ ἔφυγεν ὁ λαὸς εἰς τὰ σκηνώματα αὐτῶν). Periphrastic וַיְהִי קָם לַיְלָה (הָיָה + Qal participle of קוּם H6965, ‘arose by night’) depicts a nocturnal breakout from encirclement; collective הָרֶכֶב (H7393, ‘chariotry / chariot force’) is rendered first as ἡ ἵππος (‘cavalry’) and then as τῶν ἁρμάτων (‘of the chariots’) in Swete’s Septuagint.
 - *Septuagint (Swete LXX):* `καὶ ᾤχετο Ἰωρὰμ μετὰ τῶν ἀρχόντων, καὶ πᾶσα ἡ ἵππος μετ᾽ αὐτοῦ· καὶ ἐγένετο καὶ ἠγέρθη νυκτός, καὶ ἐπάταξεν Ἐδὼμ τὸν κυκλοῦντα αὐτὸν καὶ τοὺς ἄρχοντας τῶν ἁρμάτων, καὶ ἔφυγεν ὁ λαὸς εἰς τὰ σκηνώματα αὐτῶν.`
 
@@ -4150,7 +4150,7 @@
 
 - **Analytical (OAV):** So Edom has rebelled from under [the] hand of Judah until this day. Then Libnah rebelled at that time from under his hand, because he had forsaken YHWH, God of his fathers.
 - **Literary (OLV):** Thus Edom remained in rebellion against Judah’s hand down to this day. At that same time, Libnah also broke away from his rule, for he had abandoned Yahweh, the God of his fathers.
-- **Dynamic (ODV):** So Edom stayed independent of Judah’s control to this day. At that same time Libnah also broke free from his authority, because he had abandoned Yahweh, the God of his ancestors.
+- **Dynamic (ODV):** Edom stayed independent of Judah to this day. At that same time Libnah broke away from his rule, because he had abandoned Yahweh, the God of his fathers.
 - *Exegetical Note:* Classical construction אָז + Yiqtol (תִּפְשַׁע, פָּשַׁע H6586) narrates a past event (‘then Libnah revolted’). Libnah (לִבְנָה, H3841; Swete’s Septuagint Λομνά) was a strategic Shephelah fortress city on Judah’s Philistine frontier (Josh 10:29; 21:13). Chronicles appends the signature theological verdict absent from 2 Kgs 8:22: כִּי עָזַב אֶת־יְהוָה אֱלֹהֵי אֲבֹתָיו (‘because he had forsaken Yahweh, the God of his fathers,’ עָזַב I H5800 ‘forsake / abandon’).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστη ἀπὸ Ἰούδα Ἐδὼμ ἕως τῆς ἡμέρας ταύτης· τότε ἀπέστη Λομνὰ ἐν τῷ καιρῷ ἐκείνῳ ἀπὸ χειρὸς αὐτοῦ, ὅτι ἐνκατέλιπεν Κύριον θεὸν τῶν πατέρων αὐτοῦ.`
 
@@ -4159,7 +4159,7 @@
 
 - **Analytical (OAV):** Moreover he made high-places in [the] hills of Judah, and caused [the] inhabitants of Jerusalem to play-the-harlot, and led Judah astray.
 - **Literary (OLV):** Moreover, he built high places in the hill country of Judah, drew the inhabitants of Jerusalem into unfaithfulness, and led Judah astray.
-- **Dynamic (ODV):** Moreover, he built high places in the hill country of Judah, lured the inhabitants of Jerusalem into spiritual unfaithfulness, and led Judah astray.
+- **Dynamic (ODV):** He also built high places in Judah’s hills, leading Jerusalem’s people into unfaithfulness and driving Judah astray.
 - *Exegetical Note:* Unique to Chronicles (vv. 11–19). Noun בָּמָה (H1116, ‘high places,’ illicit local shrines); MT בְּהָרֵי יְהוּדָה (‘in the hill country / mountains of Judah,’ הַר H2022) contrasts with Swete’s Septuagint ἐν πόλεσιν Ἰούδα (‘in the cities of Judah,’ reflecting a graphic interchange of ר/ע between הָרֵי and עָרֵי). Two potent causative Hiphil verbs indict Jehoram’s religious policy: וַיֶּזֶן (זָנָה H2181, ‘caused to commit spiritual harlotry / covenant unfaithfulness,’ Swete ἐξεπόρνευσαν) and וַיַּדַּח (נָדַח H5080, ‘drove / led astray,’ echoing Deut 13:6, 11, 14).
 - *Septuagint (Swete LXX):* `καὶ γὰρ αὐτὸς ἐποίησεν ὑψηλὰ ἐν πόλεσιν Ἰούδα, καὶ ἐξεπόρνευσαν τοὺς κατοικοῦντας ἐν Ἰερουσαλήμ, καὶ ἀπεπλάνησεν τὸν Ἰουδά.`
 
@@ -4170,7 +4170,7 @@
 
 - **Analytical (OAV):** And a writing came to him from Elijah the prophet, saying, “Thus says YHWH, God of David your father: Because you have not walked in [the] ways of Jehoshaphat your father and in [the] ways of Asa king of Judah,
 - **Literary (OLV):** Then a letter reached him from Elijah the prophet, reading: “Thus declares Yahweh, the God of your father David: Because you have not walked in the paths of your father Jehoshaphat or of Asa king of Judah,
-- **Dynamic (ODV):** Then a letter arrived for him from the prophet Elijah. It read: “Here is the declaration of Yahweh, the God of your ancestor David: Because you have not followed the example of your father Jehoshaphat or of Asa king of Judah,
+- **Dynamic (ODV):** A letter arrived from the prophet Elijah: “Yahweh, the God of your ancestor David, says: You did not follow your father Jehoshaphat or King Asa of Judah.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 3 in ch. 21). Elijah’s letter (מִכְתָּב, H4385, ‘writing / letter,’ Swete’s Septuagint ἐν γραφῇ) is unique to Chronicles and constitutes Elijah’s sole appearance in 1–2 Chronicles (vv. 12–15). Because 2 Kgs 2 narrates Elijah’s ascent to heaven prior to Elisha’s ministry during Jehoshaphat’s lifetime (2 Kgs 3:11), interpreters have long noted the chronological question, proposing either that 2 Kgs 2 is arranged thematically rather than strictly chronologically, that Elijah wrote during Jehoram’s coregency with Jehoshaphat (2 Kgs 8:16), or that a prophetic document composed earlier by Elijah was delivered posthumously when Jehoram’s apostasy matured. Causal conjunction תַּחַת אֲשֶׁר (‘because / in return for the fact that’) opens the covenant indictment.
 - *Septuagint (Swete LXX):* `καὶ ἦλθεν αὐτῷ ἐν γραφῇ παρὰ Ἠλειοὺ τοῦ προφήτου λέγων Τάδε λέγει Κύριος θεὸς πατρός σου Δαυείδ Ἀνθ᾽ ὧν οὐκ ἐπορεύθης ἐν ὁδῷ Ἰωσαφὰτ τοῦ πατρός σου καὶ ἐν ὁδοῖς Ἀσὰ βασιλέως Ἰούδα,`
 
@@ -4179,7 +4179,7 @@
 
 - **Analytical (OAV):** but have walked in [the] way of [the] kings of Israel, and have caused Judah and [the] inhabitants of Jerusalem to play-the-harlot, like [the] harlotry of [the] house of Ahab, and have also killed your brothers—[the] house of your father—who [were] better than you,
 - **Literary (OLV):** but have walked in the path of Israel’s kings, seducing Judah and Jerusalem’s inhabitants into unfaithfulness just as the house of Ahab did—and have even murdered your own brothers from your father’s house, men better than yourself—
-- **Dynamic (ODV):** but instead have followed the ways of the kings of Israel, leading Judah and the inhabitants of Jerusalem into spiritual unfaithfulness just as the house of Ahab did, and have even murdered your own brothers from your father’s household—men who were better than you—
+- **Dynamic (ODV):** Instead, you followed Israel’s kings and led Judah and Jerusalem into unfaithfulness like Ahab’s house. You even murdered your brothers from your father’s house, men better than you.
 - *Exegetical Note:* Continues Elijah’s letter (vv. 12–15). Pairs Hiphil wayyiqtol וַתַּזְנֶה with Hiphil infinitive construct כְּהַזְנוֹת (both from זָנָה H2181, ‘cause to play the harlot / seduce into idolatry’), linking Jehoram’s cultic corruption directly to Ahab’s Baal cult. Appositive אֶת־אַחֶיךָ בֵית־אָבִיךָ (‘your brothers, the house of your father’; Swete’s Septuagint υἱοὺς πατρός σου ‘sons of your father’) refers back to the fratricide of v. 4; comparative הַטּוֹבִים מִמְּךָ (טוֹב H2896, ‘better than you’) delivers a stinging moral verdict.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθης ἐν ὁδοῖς βασιλέως Ἰσραήλ, καὶ ἐξεπόρνευσας τὸν Ἰούδαν καὶ τοὺς κατοικοῦντας ἐν Ἰερουσαλὴμ ὡς ἐξεπόρνευσεν οἶκος Ἀχαάβ, καὶ τοὺς ἀδελφούς σου υἱοὺς πατρός σου τοὺς ἀγαθοὺς ὑπὲρ σὲ ἀπέκτεινας·`
 
@@ -4188,7 +4188,7 @@
 
 - **Analytical (OAV):** behold, YHWH [is] striking a great blow against your people, and against your sons, and against your wives, and against all your possessions;
 - **Literary (OLV):** see now: Yahweh is about to strike a heavy blow against your people, your sons, your wives, and all your possessions,
-- **Dynamic (ODV):** mark this: Yahweh is about to strike a devastating blow against your people, your sons, your wives, and all your possessions.
+- **Dynamic (ODV):** Now Yahweh will strike a heavy blow against your people, sons, wives, and possessions.
 - *Exegetical Note:* Futuristic participle construction הִנֵּה יְהוָה נֹגֵף (‘behold, Yahweh is about to strike’) with cognate accusative מַגֵּפָה גְדוֹלָה (נָגַף H5062 + מַגֵּפָה H4046, ‘a great blow / plague / devastating stroke’; Swete’s Septuagint πατάξει σε πληγὴν μεγάλην). The fourfold target—people, sons, wives, and possessions (רְכוּשׁ H7399)—is fulfilled point by point in the Philistine-Arabian raid of vv. 16–17.
 - *Septuagint (Swete LXX):* `ἰδοὺ Κύριος πατάξει σε πληγὴν μεγάλην ἐν τῷ λαῷ σου καὶ ἐν τοῖς υἱοῖς σου καὶ ἐν γυναιξίν σου καὶ ἐν πάσῃ τῇ ἀποσκευῇ σου·`
 
@@ -4197,7 +4197,7 @@
 
 - **Analytical (OAV):** and you [shall be afflicted] with many sicknesses, with a disease of your bowels, until your bowels come-out because-of the sickness, days upon days.”
 - **Literary (OLV):** and you yourself will be afflicted with severe sicknesses, with a disease of your bowels, until your bowels come out because of that sickness, day after day.”
-- **Dynamic (ODV):** And you yourself will suffer from a severe sickness in your intestines, until day after day the illness forces them out.”
+- **Dynamic (ODV):** You will suffer severe bowel disease until, day after day, the sickness forces them out.”
 - *Exegetical Note:* Closes Elijah’s prophetic letter (vv. 12–15). Emphatic fronted pronoun וְאַתָּה (‘and you yourself’) turns from household ruin to personal bodily judgment, piling up three cognate sickness terms from חָלָה: plural חֳלָיִים רַבִּים (H2483, ‘many/severe sicknesses’), construct מַחֲלֵה (H4245, ‘disease’), and articular הַחֹלִי (H2483, ‘the sickness’). Anatomical plural מֵעֶיךָ (מֵעֶה H4578, ‘internal organs / bowels / intestines’; Swete’s Septuagint κοιλία) and distributive idiom יָמִים עַל־יָמִים (‘days upon days,’ i.e., day after day / year after year) foreshadow the two-year ordeal of vv. 18–19.
 - *Septuagint (Swete LXX):* `καὶ σὺ ἐν μαλακίᾳ πονηρᾷ, ἐν νόσῳ κοιλίας, ἕως οὗ ἐξέλθῃ ἡ κοιλία σου μετὰ τῆς μαλακίας ἐξ ἡμερῶν εἰς ἡμέρας.`
 
@@ -4208,7 +4208,7 @@
 
 - **Analytical (OAV):** And YHWH stirred-up against Jehoram [the] spirit of the Philistines and of the Arabians who [were] beside [the] hand of [the] Cushites;
 - **Literary (OLV):** Then Yahweh roused against Jehoram the spirit of the Philistines and of the Arabians living beside the Cushites.
-- **Dynamic (ODV):** Then Yahweh stirred up against Jehoram the hostility of the Philistines and of the Arabs living near the Cushites.
+- **Dynamic (ODV):** Yahweh stirred up the Philistines and the Arabs near the Cushites against Jehoram.
 - *Exegetical Note:* Hiphil וַיָּעַר (עוּר H5782, ‘stirred up / roused’) with רוּחַ (H7307, ‘spirit’) is a favorite Chronicler expression for Yahweh’s sovereign direction of foreign powers (compare 1 Chr 5:26; 2 Chr 36:22; Ezra 1:1; Swete’s Septuagint omits רוּחַ, reading simply ἐπήγειρεν Κύριος ... τοὺς ἀλλοφύλους). Spatial idiom עַל־יַד כּוּשִׁים (literally ‘at the hand/side of the Cushites,’ Swete τοὺς ὁμόρους τῶν Αἰθιόπων ‘those bordering the Ethiopians’) designates southern Arabian steppe tribes settled along the Red Sea or Sinai-Negev corridor adjacent to Cushite groups (compare 14:8–14; 17:11).
 - *Septuagint (Swete LXX):* `καὶ ἐπήγειρεν Κύριος ἐπὶ Ἰωρὰμ τοὺς ἀλλοφύλους καὶ τοὺς Ἄραβας καὶ τοὺς ὁμόρους τῶν Αἰθιόπων·`
 
@@ -4217,7 +4217,7 @@
 
 - **Analytical (OAV):** And they went-up against Judah and broke-into it, and carried-away-captive all the possessions found belonging-to [the] house of the king, and also his sons and his wives; and there was not left to him a son, except Jehoahaz, [the] youngest of his sons.
 - **Literary (OLV):** They marched up against Judah, broke into it, and carried off all the possessions found in the royal palace, along with his sons and his wives; not a single son remained to him except Jehoahaz, his youngest.
-- **Dynamic (ODV):** They invaded Judah, broke through its defenses, and carried off all the wealth found in the royal palace, along with his sons and his wives. Not a single son was left to him except Jehoahaz, the youngest of his sons.
+- **Dynamic (ODV):** They invaded Judah, broke through, and looted all the palace wealth, plus his sons and wives. Only Jehoahaz, his youngest son, was left.
 - *Exegetical Note:* Verb וַיִּבְקָעוּהָ (בָּקַע H1234, ‘split open / breached / broke into it’) depicts forcing Judah’s defenses. The surviving youngest son is called יְהוֹאָחָז (‘Jehoahaz,’ H3059) here and אֲחַזְיָהוּ (‘Ahaziah,’ H274) in 22:1—two inverted forms of the same theophoric name meaning ‘Yahweh has grasped’ (Swete’s Septuagint harmonizes directly to Ὀχοζείας ‘Ahaziah’ and reads τὰς θυγατέρας αὐτοῦ ‘his daughters’ for MT וְנָשָׁיו ‘and his wives’). Leaving a single son fulfills both Elijah’s judgment (v. 14) and Yahweh’s Davidic lamp covenant (v. 7).
 - *Septuagint (Swete LXX):* `καὶ ἀνέβησαν ἐπὶ Ἰούδαν καὶ κατεδυνάστευον, καὶ ἀπέστρεψαν πᾶσαν τὴν ἀποσκευὴν ἣν εὗρον ἐν οἴκῳ τοῦ βασιλέως καὶ τοὺς υἱοὺς αὐτοῦ καὶ τὰς θυγατέρας αὐτοῦ, καὶ οὐ κατελείφθη αὐτῷ υἱὸς ἀλλ᾽ ἢ Ὀχοζείας ὁ μικρότατος τῶν υἱῶν αὐτοῦ.`
 
@@ -4226,7 +4226,7 @@
 
 - **Analytical (OAV):** And after all this, YHWH struck him in his bowels with a sickness for which [there was] no healing.
 - **Literary (OLV):** And after all this, Yahweh struck him in his bowels with a sickness beyond all healing.
-- **Dynamic (ODV):** After all this, Yahweh struck him in his intestines with an incurable disease.
+- **Dynamic (ODV):** After all this, Yahweh struck his bowels with an incurable disease.
 - *Exegetical Note:* Verb נְגָפוֹ (נָגַף H5062, ‘struck him’) directly echoes Elijah’s oracle נֹגֵף מַגֵּפָה (v. 14). Phrase לָחֳלִי לְאֵין מַרְפֵּא (‘with a sickness for no healing,’ מַרְפֵּא H4832; Swete’s Septuagint μαλακίαν ᾗ οὐκ ἔστιν ἰατρεία) uses the Chronicler’s stark idiom לְאֵין מַרְפֵּא (‘beyond remedy / incurable,’ recurring at 36:16 for Jerusalem’s final judgment).
 - *Septuagint (Swete LXX):* `καὶ μετὰ ταῦτα πάντα ἐπάταξεν αὐτὸν Κύριος εἰς τὴν κοιλίαν μαλακίαν ᾗ οὐκ ἔστιν ἰατρεία.`
 
@@ -4235,7 +4235,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, after days upon days, about [the] time of [the] going-out of the end of two years, [that] his bowels came-out with his sickness, and he died in severe diseases; and his people did not make for him a burning like [the] burning of his fathers.
 - **Literary (OLV):** In the course of time, as the second year drew to its close, his bowels came out from his sickness, and he died in grievous afflictions. His people kindled no funerary fire in his honor as they had for his fathers.
-- **Dynamic (ODV):** As time went on, at the end of two years, his intestines came out because of his illness, and he died in terrible agony. His people did not kindle a ceremonial fire in his honor as they had done for his ancestors.
+- **Dynamic (ODV):** After two years, his bowels came out from the illness, and he died in agony. His people lit no fire in his honor, unlike for his fathers.
 - *Exegetical Note:* Idiomatic temporal expression לְיָמִים מִיָּמִים (‘in the course of time’) leads into לְיָמִים שְׁנַיִם (‘of two years,’ using plural יָמִים in its established idiomatic sense of ‘years,’ compare Judg 17:10; 2 Sam 14:26; Amos 4:4; Swete’s Septuagint translates mechanically as ἡμέρας δύο ‘two days’). Noun תַּחֲלֻאִים רָעִים (H8463 + H7451, ‘severe/grievous diseases / agonizing afflictions’) conveys excruciating illness. Ceremonial royal שְׂרֵפָה (H8316, ‘burning’) refers to the aromatic funerary spice-fire lit in honor of esteemed Judean kings (compare Asa in 16:14; Jer 34:5), not cremation of the body (v. 20 explicitly states he was buried); Swete’s Septuagint renders ἐκφοράν (‘funeral procession / honors’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐξ ἡμερῶν εἰς ἡμέρας· καὶ ὡς ἦλθεν καιρὸς τῶν ἡμερῶν ἡμέρας δύο, ἐξῆλθεν ἡ κοιλία αὐτοῦ μετὰ τῆς νόσου, καὶ ἀπέθανεν ἐν μαλακίᾳ πονηρᾷ· καὶ οὐκ ἐποίησεν ὁ λαὸς αὐτοῦ ἐκφορὰν καθὼς ἐκφορὰν πατέρων αὐτοῦ.`
 
@@ -4244,7 +4244,7 @@
 
 - **Analytical (OAV):** A son of thirty and two [years] he was at his becoming-king, and eight years he reigned in Jerusalem; and he departed without desire [regret], and they buried him in [the] city of David, but not in [the] tombs of the kings.
 - **Literary (OLV):** He was thirty-two years old when he became king, and he reigned eight years in Jerusalem. He passed away unlamented; they buried him in the city of David, yet not in the tombs of the kings.
-- **Dynamic (ODV):** He was thirty-two years old when he became king, and he reigned in Jerusalem for eight years. He passed away with no one mourning him, and they buried him in the City of David, though not in the royal tombs.
+- **Dynamic (ODV):** He became king at thirty-two and reigned eight years in Jerusalem. He died unlamented and was buried in the City of David, not in the royal tombs.
 - *Exegetical Note:* Summarizes Jehoram’s accession age (32, elliptically omitting שָׁנָה ‘year’ after the numeral; compare v. 5) and 8-year reign, placing his death at age 40. The hauntingly terse epitaph וַיֵּלֶךְ בְּלֹא חֶמְדָּה (literally ‘and he went/departed without desire,’ חֶמְדָּה H2532; Swete’s Septuagint καὶ ἐπορεύθη οὐκ ἐν ἐπαίνῳ ‘and he departed not with praise’) means he died unlamented and unregretted. Whereas 2 Kgs 8:24 writes simply that he was buried with his fathers in the city of David, Chronicles explicitly notes his exclusion from ‘the tombs of the kings’ (קִבְרוֹת הַמְּלָכִים)—a dishonor reserved for apostate rulers (compare Joash in 24:25 and Ahaz in 28:27).
 - *Septuagint (Swete LXX):* `ἦν τριάκοντα καὶ δύο ἐτῶν ὅτε ἐβασίλευσεν, καὶ ὀκτὼ ἔτη ἐβασίλευσεν ἐν Ἰερουσαλήμ· καὶ ἐπορεύθη οὐκ ἐν ἐπαίνῳ, καὶ ἐτάφη ἐν πόλει Δαυείδ, καὶ οὐκ ἐν τάφοις τῶν βασιλέων.`
 
@@ -4257,7 +4257,7 @@
 
 - **Analytical (OAV):** And [the] inhabitants of Jerusalem made Ahaziah his youngest son king in-his-place, for the raiding-band that came with the Arabians to the camp had killed all the older-[sons]; so Ahaziah son of Jehoram king of Judah became-king.
 - **Literary (OLV):** And the inhabitants of Jerusalem made Ahaziah his youngest son king in his place, for the band of raiders that came with the Arabians to the camp had killed all the older sons. Thus Ahaziah son of Jehoram, king of Judah, became king.
-- **Dynamic (ODV):** The inhabitants of Jerusalem made Ahaziah, Jehoram’s youngest son, king in his place, because the raiding band that had come to the camp with the Arabs had killed all his older brothers. So Ahaziah son of Jehoram became king of Judah.
+- **Dynamic (ODV):** Jerusalem’s residents made Ahaziah, Jehoram’s youngest son, king. Raiders who came with the Arabs had killed all the older sons. So Ahaziah son of Jehoram became king of Judah.
 - *Exegetical Note:* Masoretic paragraph start (1st of 2 in ch. 22: vv. 1, 2). Chapter 22 overview: 12 prose verses (243 Hebrew words), 3 occurrences of the Tetragrammaton (H3068: vv. 4, 7, 9), 2 occurrences of Elohim (H430: vv. 7, 12), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 12/12 alignment in Swete’s Septuagint. Identifies Ahaziah (אֲחַזְיָהוּ, H274) with Jehoahaz of 21:17, explaining why the youngest son succeeded: the raiding band (הַגְּדוּד, H1416) that came with the Arabians to the camp (לַמַּחֲנֶה, H4264) had slain all the older sons (הָרִאשֹׁנִים, H7223). Notably, Swete’s Septuagint renders בָעַרְבִים לַמַּחֲנֶה as οἱ Ἄραβες οἱ Ἀλειμαζονεῖς (‘the Arabs, the Alimazoneis’—an obscure Greek corruption possibly reflecting the Meunites, compare 14:15 LXX Ἀμαζονεῖς).
 - *Septuagint (Swete LXX):* `Καὶ ἐβασίλευσαν οἱ κατοικοῦντες ἐν Ἰερουσαλὴμ τὸν Ὀχοζείαν τὸν υἱὸν αὐτοῦ τὸν μικρὸν ἀντ᾽ αὐτοῦ, ὅτι πάντας τοὺς πρεσβυτέρους ἀπέκτεινεν τὸ λῃστήριον τὸ ἐπελθὸν ἐπ᾽ αὐτούς, οἱ Ἄραβες οἱ Ἀλειμαζονεῖς· καὶ ἐβασίλευσεν Ὀχοζείας υἱὸς Ἰωρὰμ βασιλέως Ἰούδα.`
 
@@ -4266,7 +4266,7 @@
 
 - **Analytical (OAV):** A son of forty and two years [was] Ahaziah at his becoming-king, and one year he reigned in Jerusalem; and [the] name of his mother [was] Athaliah, daughter of Omri.
 - **Literary (OLV):** Ahaziah was forty-two years old when he became king, and he reigned one year in Jerusalem. His mother’s name was Athaliah, the daughter of Omri.
-- **Dynamic (ODV):** Ahaziah was forty-two years old when he became king, and he reigned in Jerusalem for one year. His mother was Athaliah, a granddaughter of Omri.
+- **Dynamic (ODV):** Ahaziah became king at forty-two and reigned one year in Jerusalem. His mother was Athaliah, Omri’s granddaughter.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 2 in ch. 22). Famous numerical textual crux: MT reads בֶּן־אַרְבָּעִים וּשְׁתַּיִם שָׁנָה (‘forty-two years old’), which this translation faithfully renders without silently harmonizing. Because Ahaziah’s father Jehoram began reigning at 32 and died after 8 years at age 40 (21:5, 20), an accession age of 42 would make Ahaziah two years older than his own father. Parallel 2 Kgs 8:26 reads עֶשְׂרִים וּשְׁתַּיִם (‘twenty-two years old’), which fits Jehoram’s lifespan and is widely recognized as the historically original figure (attested also in Syriac and some Greek manuscripts), while Swete’s Septuagint (Codex Vaticanus) reads ὢν εἴκοσι ἐτῶν (‘twenty years old,’ omitting ‘two’). The MT figure 42 likely arose either from an early scribal confusion of Hebrew numeral signs for 20 (כ) and 40 (מ) or from a copyist counting the 42-year dynastic span of the house of Omri from Omri’s accession to Ahaziah’s death (a traditional rabbinic explanation). Athaliah is called בַּת־עָמְרִי (‘daughter of Omri’) in the broad dynastic sense of ‘granddaughter / female descendant’ of the dynasty’s founder (21:6 identifies her as Ahab’s daughter; compare 2 Kgs 8:26).
 - *Septuagint (Swete LXX):* `ὢν εἴκοσι ἐτῶν Ὀχοζείας ἐβασίλευσεν, καὶ ἐνιαυτὸν ἕνα ἐβασίλευσεν ἐν Ἰερουσαλήμ, καὶ ὄνομα τῇ μητρὶ αὐτοῦ Γοθολία θυγάτηρ Ἀμβρεί.`
 
@@ -4275,7 +4275,7 @@
 
 - **Analytical (OAV):** He also walked in [the] ways of [the] house of Ahab, for his mother was his counselor to act-wickedly.
 - **Literary (OLV):** He also walked in the ways of the house of Ahab, for his mother was his counselor in doing wickedly.
-- **Dynamic (ODV):** He also followed the ways of the house of Ahab, because his mother advised him to do wicked things.
+- **Dynamic (ODV):** He followed Ahab’s house, because his mother counseled him to do evil.
 - *Exegetical Note:* Parallel 2 Kgs 8:27, expanded uniquely by Chronicles with the causal indictment כִּי אִמּוֹ הָיְתָה יוֹעַצְתּוֹ לְהַרְשִׁיעַ (‘for his mother was his counselor to act wickedly’). Feminine active participle יוֹעַצְתּוֹ (יָעַץ H3289, ‘his adviser / counselor’) pairs with Hiphil infinitive לְהַרְשִׁיעַ (רָשַׁע H7561, ‘to act wickedly’; Swete’s Septuagint σύμβουλος τοῦ ἁμαρτάνειν), spotlighting the queen mother Athaliah’s dominant political and religious influence at court.
 - *Septuagint (Swete LXX):* `καὶ οὗτος ἐπορεύθη ἐν ὁδῷ οἴκου Ἀχαάβ, ὅτι μήτηρ αὐτοῦ ἦν σύμβουλος τοῦ ἁμαρτάνειν.`
 
@@ -4284,7 +4284,7 @@
 
 - **Analytical (OAV):** And he did the evil in [the] eyes of YHWH, like [the] house of Ahab, for they were counselors to him after [the] death of his father, to his destruction.
 - **Literary (OLV):** He did what was evil in the eyes of Yahweh, just like the house of Ahab; for after his father’s death they served as his counselors, bringing about his ruin.
-- **Dynamic (ODV):** He did what was evil in the sight of Yahweh, just like the house of Ahab; for after his father’s death they became his advisers, leading to his ruin.
+- **Dynamic (ODV):** He did evil in Yahweh’s sight like Ahab’s house. After his father’s death, they advised him to his ruin.
 - *Exegetical Note:* Covenant-evaluation idiom בְּעֵינֵי יְהוָה (‘in the eyes of Yahweh,’ H3068). Phrase לְמַשְׁחִית לוֹ (מַשְׁחִית H4889, ‘to his ruin / destruction’; Swete’s Septuagint τοῦ ἐξολεθρεῦσαι αὐτόν) foreshadows Ahaziah’s imminent demise alongside the house of Ahab in vv. 7–9. Notice the emphatic independent pronoun הֵמָּה (‘they,’ referring to the Omride relatives) repeating the counsel motif of v. 3 and v. 5.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸ πονηρὸν ἐναντίον Κυρίου ὡς οἶκος Ἀχαάβ, ὅτι αὐτοὶ ἦσαν αὐτῷ μετὰ τὸ ἀποθανεῖν τὸν πατέρα αὐτοῦ σύμβουλοι τοῦ ἐξολεθρεῦσαι αὐτόν,`
 
@@ -4293,7 +4293,7 @@
 
 - **Analytical (OAV):** He also walked in their counsel, and he went with Jehoram son of Ahab, king of Israel, to the battle against Hazael king of Aram at Ramoth-gilead; and the Arameans struck Joram.
 - **Literary (OLV):** He also followed their counsel and went with Jehoram the son of Ahab, king of Israel, to make war against Hazael king of Aram at Ramoth-gilead. And the Arameans wounded Joram.
-- **Dynamic (ODV):** He followed their advice as well and joined Joram son of Ahab, king of Israel, in going to war against Hazael king of Aram at Ramoth-gilead. There the Arameans wounded Joram,
+- **Dynamic (ODV):** Taking their advice, he joined King Joram son of Ahab of Israel against King Hazael of Aram at Ramoth-gilead. The Arameans wounded Joram,
 - *Exegetical Note:* Parallel 2 Kgs 8:28. Particle אֶת before יְהוֹרָם is the preposition ‘with’ (H854), not the direct-object marker. MT alternates in the very same verse between the full form יְהוֹרָם (‘Jehoram,’ H3088) and contracted יוֹרָם (‘Joram,’ H3141) for Ahab’s son (retained literally in the formal renderings and standardized to ‘Joram’ in the dynamic rendering to distinguish Israel’s king from Ahaziah’s father Jehoram of Judah). Gentilic הָרַמִּים (H7421) is an apheretic shortened spelling of הָאֲרַמִּים (‘the Arameans’; compare anarthrous אֲרַמִּים in 2 Kgs 8:28); Swete’s Septuagint mistakes it for a participle of רָמָה (‘shoot’) and renders οἱ τοξόται (‘the archers’).
 - *Septuagint (Swete LXX):* `καὶ ἐν ταῖς βουλαῖς αὐτῶν ἐπορεύθη. καὶ ἐπορεύθη μετὰ Ἰωρὰμ υἱοῦ Ἀχαὰβ εἰς πόλεμον ἐπὶ Ἀζαὴλ βασιλέα Συρίας εἰς Ῥαμὰ Γαλαάδ· καὶ ἐπάταξαν οἱ τοξόται τὸν Ἰωράμ.`
 
@@ -4302,7 +4302,7 @@
 
 - **Analytical (OAV):** And he returned to be-healed in Jezreel because-of the wounds which they had struck him in Ramah when he fought with Hazael king of Aram. And Azariah [Ahaziah] son of Jehoram king of Judah went-down to see Jehoram son of Ahab in Jezreel, because he [was] sick.
 - **Literary (OLV):** So he returned to Jezreel to recover from the wounds struck upon him at Ramah while fighting Hazael king of Aram. And Azariah son of Jehoram, king of Judah, went down to visit Jehoram son of Ahab in Jezreel, because he was sick.
-- **Dynamic (ODV):** and he returned to Jezreel to recover from the wounds they had inflicted on him at Ramah while fighting Hazael king of Aram. Then Ahaziah son of Jehoram, king of Judah, went down to Jezreel to visit Joram son of Ahab, because he was incapacitated by his wounds.
+- **Dynamic (ODV):** and he returned to Jezreel to recover from the wounds he took at Ramah fighting King Hazael of Aram. Ahaziah son of Jehoram, king of Judah, went to Jezreel to visit Joram, who was incapacitated.
 - *Exegetical Note:* Parallel 2 Kgs 8:29, containing three notable textual features: (1) MT reads כִּי הַמַּכִּים (‘because of the wounds,’ with masculine-ending plural of מַכָּה H4347), whereas 2 Kgs 8:29 and Swete’s Septuagint (ἀπὸ τῶν πληγῶν) read מִן־הַמַּכִּים (‘from the wounds’); (2) MT writes the plene spelling חֲזָהאֵל for Hazael (H2371) and shortened הָרָמָה (‘Ramah,’ H7414) for Ramoth-gilead; (3) most remarkably, MT writes וַעֲזַרְיָהוּ (‘and Azariah,’ H5838) instead of אֲחַזְיָהוּ (‘Ahaziah,’ H274)—a well-known scribal interchange of visually similar consonants (or assimilation to the brother named Azariah in 21:2), whereas Swete’s Septuagint (Ὀχοζείας), Syriac, Vulgate, 2 Kgs 8:29, and the surrounding verses (vv. 1–2, 7–11) all read ‘Ahaziah.’ The formal renderings faithfully retain MT ‘Azariah’ (with bracketed clarification in the analytical rendering), while the dynamic rendering clarifies to ‘Ahaziah’ for narrative continuity. Niphal infinitive בְּהִלָּחֲמוֹ derives from לָחַם II (H3898, ‘fight,’ not ‘eat’). Notice also that Swete’s Septuagint twice misreads ‘Jezreel’ (יִזְרְעֶאל) as Ἰσραήλ (‘Israel’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν Ἰωρὰμ τοῦ ἰατρευθῆναι εἰς Ἰσραὴλ ἀπὸ τῶν πληγῶν ὧν ἐπάταξαν αὐτὸν οἱ Σύροι ἐν Ῥαμὰ ἐν τῷ πολεμεῖν αὐτὸν πρὸς Ἀζαὴλ βασιλέα Συρίας· καὶ Ὀχοζείας υἱὸς Ἰωρὰμ βασιλεὺς Ἰούδα κατέβη θεᾶσθαι τὸν Ἰωρὰμ υἱὸν Ἀχαὰβ εἰς Ἰσραήλ, ὅτι ἠρρώστει.`
 
@@ -4311,7 +4311,7 @@
 
 - **Analytical (OAV):** And from God was [the] downfall of Ahaziah in coming to Joram; for when he came, he went-out with Jehoram to [meet] Jehu son of Nimshi, whom YHWH had anointed to cut-off [the] house of Ahab.
 - **Literary (OLV):** Now Ahaziah’s downfall came from God through his visit to Joram; for upon arriving, he went out with Jehoram to meet Jehu son of Nimshi, whom Yahweh had anointed to cut off the house of Ahab.
-- **Dynamic (ODV):** It was God who brought about Ahaziah’s downfall through his visit to Joram. When Ahaziah arrived, he went out with Joram to meet Jehu son of Nimshi, whom Yahweh had anointed to wipe out the house of Ahab.
+- **Dynamic (ODV):** God brought about Ahaziah’s downfall through this visit. Arriving, he went out with Joram to meet Jehu son of Nimshi, whom Yahweh had anointed to cut off Ahab’s house.
 - *Exegetical Note:* Hapax legomenon תְּבוּסָה (H8395, from בּוּס ‘trample down,’ hence ‘down-treading / ruin / downfall’; Swete’s Septuagint καταστροφή) expresses the Chronicler’s explicit theology of divine providence governing Ahaziah’s fateful visit (compare 10:15; 25:20). MT again alternates יוֹרָם and יְהוֹרָם in one verse. Jehu is termed ‘son [i.e., grandson] of Nimshi’ (compare 2 Kgs 9:2 ‘son of Jehoshaphat son of Nimshi’); כָּרַת (H3772, Hiphil לְהַכְרִית ‘to cut off’) echoes Elijah’s doom oracle against Ahab (1 Kgs 21:21).
 - *Septuagint (Swete LXX):* `καὶ παρὰ τοῦ θεοῦ ἐγένετο καταστροφὴ Ὀχοζείᾳ ἐλθεῖν πρὸς Ἰωράμ· καὶ ἐν τῷ ἐξελθεῖν ἐξῆλθεν μετ᾽ αὐτοῦ Ἰωρὰμ πρὸς υἱὸν Ναμεσσεὶ χριστὸν Κυρίου τὸν οἶκον Ἀχαάβ.`
 
@@ -4320,7 +4320,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, as Jehu was executing-judgment with [the] house of Ahab, that he found [the] officials of Judah and [the] sons of [the] brothers of Ahaziah, ministering to Ahaziah, and he killed them.
 - **Literary (OLV):** And while Jehu was executing judgment on the house of Ahab, he found the officials of Judah and the sons of Ahaziah’s brothers, who attended Ahaziah, and he killed them.
-- **Dynamic (ODV):** While Jehu was carrying out judgment against the house of Ahab, he encountered the officials of Judah and the nephews of Ahaziah who were serving Ahaziah, and he put them to death.
+- **Dynamic (ODV):** While judging Ahab’s house, Jehu found Judah’s officials and Ahaziah’s nephews serving him. He put them to death.
 - *Exegetical Note:* Niphal infinitive construct כְּהִשָּׁפֵט (שָׁפַט H8199, ‘entering into / executing judgment’; Swete’s Septuagint ὡς ἐξεδίκησεν ‘as he avenged / executed vengeance’) interprets Jehu’s bloody coup (2 Kgs 9–10) as divine judicial retribution. Because Ahaziah’s own brothers had already been killed in the Arabian raid (21:17; 22:1), Chronicles carefully specifies בְּנֵי אֲחֵי אֲחַזְיָהוּ (‘the sons of Ahaziah’s brothers,’ i.e., his nephews; contrast 2 Kgs 10:13 ‘brothers/kinsmen of Ahaziah’ and Swete’s Septuagint τοὺς ἀδελφοὺς Ὀχοζεία). Piel participle מְשָׁרְתִים (שָׁרַת H8334, ‘attending / serving’) describes their royal court entourage.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς ἐξεδίκησεν Ἰοὺ τὸν οἶκον Ἀχαάβ, καὶ εὗρον τοὺς Ἰούδα ἄρχοντας καὶ τοὺς ἀδελφοὺς Ὀχοζεία λειτουργοῦντας τῷ Ὀχοζείᾳ καὶ ἀπέκτεινεν αὐτούς.`
 
@@ -4329,7 +4329,7 @@
 
 - **Analytical (OAV):** And he sought Ahaziah, and they captured him while he [was] hiding-himself in Samaria, and brought him to Jehu and put him to death; and they buried him, for they said, “He [is the] son of Jehoshaphat, who sought YHWH with all his heart.” And [there was] no [one] for [the] house of Ahaziah to retain strength for [the] kingdom.
 - **Literary (OLV):** He searched for Ahaziah, and they captured him while he was hiding in Samaria, and brought him to Jehu and put him to death. They buried him, for they said, “He is the son of Jehoshaphat, who sought Yahweh with all his heart.” And the house of Ahaziah had no one with the strength to hold the kingdom.
-- **Dynamic (ODV):** Then Jehu searched for Ahaziah, and his men captured him while he was hiding in Samaria. They brought him to Jehu and executed him. Still, they gave him a burial, saying, “He is the grandson of Jehoshaphat, who sought Yahweh with all his heart.” After this, no one in the house of Ahaziah had the strength to hold on to the kingdom.
+- **Dynamic (ODV):** Jehu searched for Ahaziah. His men captured him hiding in Samaria, brought him to Jehu, and killed him. They buried him, saying, “He is the grandson of Jehoshaphat, who sought Yahweh with all his heart.” No one in Ahaziah’s house had strength left to hold the kingdom.
 - *Exegetical Note:* Summarizes Ahaziah’s capture and death concisely compared with 2 Kgs 9:27–28 (where Ahaziah flees via Beth-haggan, is struck at the ascent of Gur, dies at Megiddo, and is carried to Jerusalem for burial); ‘Samaria’ (שֹׁמְרוֹן, H8111) here may denote the northern kingdom’s territory as a whole (Swete’s Septuagint unexpectedly reads ἰατρευόμενον ‘being treated / healed’ for MT Hithpael participle מִתְחַבֵּא ‘hiding himself’). Notice the signature Chronicler tribute to Jehoshaphat using דָּרַשׁ (H1875, ‘seek [Yahweh] with all his heart’) and the distinctive Late Biblical Hebrew idiom עָצַר כֹּחַ (עָצַר H6113 + כֹּחַ H3581 ‘strength,’ meaning ‘retain power / have capacity’; compare 1 Chr 29:14; 2 Chr 13:20; 20:37).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν τοῦ ζητῆσαι τὸν Ὀχοζείαν· καὶ κατέλαβον αὐτὸν ἰατρευόμενον ἐν Σαμαρείᾳ καὶ ἤγαγον αὐτὸν πρὸς Ἰού, καὶ ἀπέκτεινεν αὐτόν. καὶ ἔθαψαν αὐτόν, ὅτι εἶπαν Υἱὸς Ἰωσαφάτ ἐστιν, ὃς ἐζήτησεν τὸν κύριον ἐν ὅλῃ τῇ καρδίᾳ αὐτοῦ· καὶ οὐκ ἦν ἐν οἴκῳ Ὀχοζεία κατισχῦσαι δύναμιν περὶ τῆς βασιλείας.`
 
@@ -4340,7 +4340,7 @@
 
 - **Analytical (OAV):** Now Athaliah, mother of Ahaziah, saw that her son was-dead, and she arose and destroyed all [the] seed [offspring] of the kingdom belonging-to [the] house of Judah.
 - **Literary (OLV):** Now when Athaliah the mother of Ahaziah saw that her son was dead, she rose up and wiped out all the royal offspring of the house of Judah.
-- **Dynamic (ODV):** When Athaliah, the mother of Ahaziah, saw that her son was dead, she immediately set out to destroy the entire royal line of the house of Judah.
+- **Dynamic (ODV):** When Ahaziah’s mother Athaliah saw her son was dead, she set out to destroy all the royal line of Judah.
 - *Exegetical Note:* Parallel 2 Kgs 11:1. Critical lexical note on וַתְּדַבֵּר: rather than the common verb דָּבַר II (‘speak’), this Piel form is דָּבַר I (H1696, ‘subdue / destroy / wipe out,’ cognate with דֶּבֶר ‘pestilence’ and matching the semantic parallel וַתְּאַבֵּד ‘and she destroyed’ in 2 Kgs 11:1 as well as Swete’s Septuagint καὶ ἀπώλεσεν ‘and she destroyed’). Preserves זֶרַע (H2233, ‘seed / offspring’) and מַמְלָכָה (H4467, ‘kingdom / royal’). Chronicles adds לְבֵית יְהוּדָה (‘of the house of Judah’), heightening the existential threat to the Davidic covenant promise (21:7).
 - *Septuagint (Swete LXX):* `Καὶ Γοθολία ἡ μήτηρ Ὀχοζεία εἶδεν ὅτι τέθνηκεν αὐτῆς ὁ υἱός, καὶ ἠγέρθη καὶ ἀπώλεσεν πᾶν τὸ σπέρμα τῆς βασιλείας ἐν οἴκῳ Ἰούδα.`
 
@@ -4349,7 +4349,7 @@
 
 - **Analytical (OAV):** But Jehoshabeath, daughter of the king, took Joash son of Ahaziah and stole him from [the] midst of [the] sons of the king who were being-put-to-death, and put him and his nurse in [the] chamber of the beds. Thus Jehoshabeath, daughter of King Jehoram, wife of Jehoiada the priest—for she was [the] sister of Ahaziah—hid him from [the] face of Athaliah, so that she did not put him to death.
 - **Literary (OLV):** But Jehoshabeath, the daughter of the king, took Joash the son of Ahaziah and stole him away from among the king’s sons who were about to be put to death, and put him and his nurse in a bedchamber. Thus Jehoshabeath, the daughter of King Jehoram and wife of Jehoiada the priest—for she was the sister of Ahaziah—hid him from Athaliah, so that she did not put him to death.
-- **Dynamic (ODV):** But Jehoshabeath, the daughter of King Jehoram, took Ahaziah’s young son Joash and secretly rescued him from among the royal princes who were about to be slaughtered, placing him and his nurse in a bedroom storeroom. Because Jehoshabeath—who was the wife of Jehoiada the priest—was Ahaziah’s sister, she kept Joash hidden from Athaliah, so Athaliah could not kill him.
+- **Dynamic (ODV):** But King Jehoram’s daughter Jehoshabeath secretly rescued Ahaziah’s son Joash from the princes marked for death. She put him and his nurse in a bedroom storeroom. Because Jehoshabeath, wife of Jehoiada the priest, was Ahaziah’s sister, she hid Joash from Athaliah so he would not be killed.
 - *Exegetical Note:* Parallel 2 Kgs 11:2. Chronicles spells the princess’s name יְהוֹשַׁבְעַת (‘Jehoshabeath,’ H3090, vs. יְהוֹשֶׁבַע ‘Jehosheba’ in 2 Kgs 11:2) and uniquely reveals that she was אֵשֶׁת יְהוֹיָדָע הַכֹּהֵן (‘the wife of Jehoiada the priest’), explaining how she had direct access to shelter the infant prince inside the temple complex. Hophal participle הַמּוּמָתִים (מוּת H4191, ‘those being put to death / marked for slaughter’) captures the desperate urgency of the rescue. Phrase חֲדַר הַמִּטּוֹת (‘chamber of the beds,’ Swete’s Septuagint ταμεῖον κλινῶν) likely denotes an interior palace or temple storeroom for bedding and mattresses. Note the long parenthetical identification interrupting וַתַּסְתִּירֵהוּ (‘and she hid him’) and its complement מִפְּנֵי עֲתַלְיָהוּ (‘from the face of Athaliah’; Swete’s Septuagint repeats καὶ ἔκρυψεν αὐτόν to resume the syntax).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Ἰωσαβεὲ τὸν Ἰωὰς υἱὸν Ὀχοζεία, καὶ ἔκλεψεν αὐτὸν ἐκ μέσου υἱῶν τοῦ βασιλέως τῶν θανατουμένων, καὶ ἔδωκεν αὐτὸν καὶ τὴν τροφὸν αὐτοῦ εἰς ταμεῖον κλινῶν· καὶ ἔκρυψεν αὐτὸν Ἰωσαβεὲ θυγάτηρ τοῦ βασιλέως Ἰωράμ, ἀδελφὴ Ὀχοζείου καὶ γυνὴ Ἰωδᾶε· καὶ ἔκρυψεν αὐτὸν ἀπὸ προσώπου Γοθολίας, καὶ οὐκ ἀπέκτεινεν αὐτόν.`
 
@@ -4358,7 +4358,7 @@
 
 - **Analytical (OAV):** And he was with them in [the] house of God, hiding-himself six years, while Athaliah [was] reigning over the land.
 - **Literary (OLV):** And he remained with them six years, hidden in the house of God, while Athaliah reigned over the land.
-- **Dynamic (ODV):** Joash stayed hidden with them in the temple of God for six years, while Athaliah ruled over the land.
+- **Dynamic (ODV):** Joash stayed hidden with them in God’s temple six years, while Athaliah ruled the land.
 - *Exegetical Note:* Reads בְּבֵית הָאֱלֹהִים (‘in the house of God,’ replacing בֵּית יְהוָה of 2 Kgs 11:3). MT plural אִתָּם (‘with them,’ i.e., Jehoshabeath and Jehoiada; contrast 2 Kgs 11:3 singular אִתָּהּ ‘with her’ and Swete’s Septuagint μετ᾽ αὐτοῦ ‘with him’) underscores the priestly couple’s joint guardianship. Feminine active participle מֹלֶכֶת (מָלַךְ H4427, ‘reigning’) marks the six-year usurpation of Athaliah, the only woman to rule Judah, while the sole surviving heir of David grew safely inside the sanctuary.
 - *Septuagint (Swete LXX):* `καὶ ἦν μετ᾽ αὐτοῦ ἐν οἴκῳ τοῦ θεοῦ κατακεκρυμμένος ἓξ ἔτη, καὶ Γοθολία ἐβασίλευσεν ἐπὶ τῆς γῆς.`
 
@@ -4371,7 +4371,7 @@
 
 - **Analytical (OAV):** And in the seventh year Jehoiada strengthened-himself and took [the] commanders of the hundreds—Azariah son of Jeroham, and Ishmael son of Jehohanan, and Azariah son of Obed, and Maaseiah son of Adaiah, and Elishaphat son of Zichri—with him into the covenant.
 - **Literary (OLV):** But in the seventh year Jehoiada steeled himself and entered into a covenant with the commanders of hundreds: Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah, and Elishaphat son of Zichri.
-- **Dynamic (ODV):** In the seventh year, Jehoiada took decisive action and entered into a solemn pact with the commanders of hundreds: Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah, and Elishaphat son of Zichri.
+- **Dynamic (ODV):** In the seventh year, Jehoiada took action and made a covenant with the commanders of hundreds. They were Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah, and Elishaphat son of Zichri.
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 23: vv. 1, 12, 14, 16). Chapter 23 overview: 21 prose verses (385 Hebrew words), 12 occurrences of the Tetragrammaton (H3068: vv. 3, 5, 6 [2×], 12, 14, 16, 18 [3×], 19, 20), 2 occurrences of Elohim (H430: vv. 3, 9), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 21/21 alignment in Swete’s Septuagint. Parallels 2 Kgs 11:4–20, reshaped by Chronicles to emphasize temple sanctity and Levitical leadership rather than foreign Carite mercenaries. Chronicles uniquely names five commanders of hundreds (שָׂרֵי הַמֵּאוֹת, שַׂר H8269), introducing the first three with the Late Biblical Hebrew direct-object preposition לְ and the last two with אֶת. Hithpael הִתְחַזַּק (חָזַק H2388, ‘took courage / braced himself’). Swete’s Septuagint diverges notably, reading τῷ ὀγδόῳ (‘in the eighth year’) for MT הַשְּׁבִעִית (‘seventh’) and εἰς οἶκον (‘into the house’) for MT בַבְּרִית (‘into the covenant’).
 - *Septuagint (Swete LXX):* `Καὶ ἐν τῷ ἔτει τῷ ὀγδόῳ ἐκραταίωσεν Ἰωδᾶε καὶ ἔλαβεν τοὺς ἑκατοντάρχους, τὸν Ἀζαρίαν υἱὸν Ἰωρὰμ καὶ τὸν Ἰσμαὴλ υἱὸν Ἰωανὰν καὶ τὸν Ἀζαρίαν υἱὸν Ὠβὴδ καὶ τὸν Μασσαίαν υἱὸν Ἀζειὰ καὶ τὸν Ἐλεισαφὰν υἱὸν Ζαχαριά, μετ᾽ αὐτοῦ εἰς οἶκον.`
 
@@ -4380,7 +4380,7 @@
 
 - **Analytical (OAV):** And they went-around through Judah and gathered the Levites from all [the] cities of Judah, and [the] heads of the fathers’-[houses] of Israel; and they came to Jerusalem.
 - **Literary (OLV):** And they went throughout Judah and gathered the Levites from all the cities of Judah, and the heads of the fathers’ houses of Israel, and they came to Jerusalem.
-- **Dynamic (ODV):** They traveled throughout Judah, gathering the Levites from all the towns of Judah along with the heads of the ancestral families of Israel, and brought them to Jerusalem.
+- **Dynamic (ODV):** They traveled across Judah, gathering Levites from every town and Israel’s family heads, and came to Jerusalem.
 - *Exegetical Note:* Unique to Chronicles, showing how Jehoiada mobilized a nationwide coalition of Levites from the Levitical cities of Judah and ancestral clan heads (רָאשֵׁי הָאָבוֹת לְיִשְׂרָאֵל, H7218 ‘heads,’ not proper name ‘Rosh’). Once again Chronicles applies ‘Israel’ to the faithful southern covenant community loyal to the Davidic throne and Jerusalem temple (compare 21:2, 4).
 - *Septuagint (Swete LXX):* `καὶ ἐκύκλωσαν τὸν Ἰούδαν, καὶ συνήγαγεν τοὺς Λευείτας ἐκ πασῶν τῶν πόλεων Ἰούδα καὶ ἄρχοντες πατριῶν τοῦ Ἰσραήλ, καὶ ἦλθον εἰς Ἰερουσαλήμ.`
 
@@ -4389,7 +4389,7 @@
 
 - **Analytical (OAV):** And all the assembly cut [made] a covenant in [the] house of God with the king. And he said to them, “Behold, [the] son of the king shall reign, just-as YHWH has spoken concerning [the] sons of David.
 - **Literary (OLV):** And the whole assembly made a covenant with the king in the house of God. Then Jehoiada said to them, “See now, the king’s son will reign, just as Yahweh promised concerning the sons of David.
-- **Dynamic (ODV):** The whole assembly made a covenant with the king in the temple of God. Jehoiada said to them, “Look, the king’s son must reign, just as Yahweh promised concerning the descendants of David.
+- **Dynamic (ODV):** The whole assembly made a covenant with the king in God’s temple. Jehoiada told them, “Look, the king’s son must reign, just as Yahweh promised about David’s sons.
 - *Exegetical Note:* Preserves קָהָל (H6951, ‘assembly’) and כָּרַת בְּרִית (H3772 + H1285, ‘cut / made a covenant’). Jehoiada’s direct speech opens here and continues uninterrupted through v. 7, explicitly grounding the counter-coup in the Davidic covenant promise (1 Chr 17:11–14; 2 Chr 21:7). Swete’s Septuagint harmonizes with 2 Kgs 11:4 by inserting καὶ ἔδειξεν αὐτοῖς τὸν υἱὸν τοῦ βασιλέως (‘and he showed them the king’s son’).
 - *Septuagint (Swete LXX):* `καὶ διέθεντο πᾶσα ἐκκλησία Ἰούδα διαθήκην ἐν οἴκῳ τοῦ θεοῦ μετὰ τοῦ βασιλέως· καὶ ἔδειξεν αὐτοῖς τὸν υἱὸν τοῦ βασιλέως καὶ εἶπεν αὐτοῖς Ἰδοὺ ὁ υἱὸς τοῦ βασιλέως βασιλευσάτω, καθὼς ἐλάλησεν Κύριος ἐπὶ τὸν οἶκον Δαυείδ.`
 
@@ -4398,7 +4398,7 @@
 
 - **Analytical (OAV):** This [is] the thing which you shall do: the third of you who come-in [on] the Sabbath, of the priests and of the Levites, [shall be] as gatekeepers of the thresholds,
 - **Literary (OLV):** This is what you are to do: a third of you—from the priests and Levites coming on duty for the Sabbath—will stand as gatekeepers at the thresholds,
-- **Dynamic (ODV):** Here is what you must do: one third of the priests and Levites who come on duty on the Sabbath will stand guard as gatekeepers at the thresholds,
+- **Dynamic (ODV):** Do this: one third of the priests and Levites coming on Sabbath duty will guard the thresholds.
 - *Exegetical Note:* Parallel 2 Kgs 11:5. Phrase בָּאֵי הַשַּׁבָּת (‘those coming in on the Sabbath’) refers to the incoming weekly priestly and Levitical courses arriving for their Sabbath rotation (compare v. 8). Chronicles assigns this first third specifically from the priests and Levites to serve as שֹׁעֲרֵי הַסִּפִּים (‘gatekeepers of the thresholds,’ שׁוֹעֵר H7778 + סַף H5592; Swete’s Septuagint εἰς τὰς πύλας τῶν εἰσόδων ‘at the gates of the entrances’).
 - *Septuagint (Swete LXX):* `νῦν ὁ λόγος οὗτος ὃν ποιήσετε· τὸ τρίτον ἐξ ὑμῶν εἰσπορευέσθωσαν τὸ σάββατον, τῶν ἱερέων καὶ τῶν Λευειτῶν, καὶ εἰς τὰς πύλας τῶν εἰσόδων,`
 
@@ -4407,7 +4407,7 @@
 
 - **Analytical (OAV):** and the [second] third at [the] house of the king, and the [final] third at [the] Gate of the Foundation; and all the people [shall be] in [the] courts of [the] house of YHWH.
 - **Literary (OLV):** another third will be at the king’s house, and the remaining third at the Gate of the Foundation; meanwhile, all the people will remain in the courts of the house of Yahweh.
-- **Dynamic (ODV):** another third will be stationed at the royal palace, and the final third at the Foundation Gate, while all the people remain in the courtyards of the temple of Yahweh.
+- **Dynamic (ODV):** Another third will guard the royal palace, and the last third the Foundation Gate. All the people will stay in the courts of Yahweh’s temple.
 - *Exegetical Note:* Compare 2 Kgs 11:6, which calls this portal שַׁעַר סוּר (‘Gate of Sur’); Chronicles reads שַׁעַר הַיְסוֹד (‘Gate of the Foundation,’ יְסוֹד H3247), while Swete’s Septuagint renders ἐν τῇ πύλῃ τῇ μέσῃ (‘at the Middle Gate’). Noun חַצְרוֹת (חָצֵר H2691) denotes the temple courtyards where the lay assembly stood outside the inner sanctuary building.
 - *Septuagint (Swete LXX):* `καὶ τρίτον ἐν οἴκῳ τοῦ βασιλέως, καὶ τὸ τρίτον ἐν τῇ πύλῃ τῇ μέσῃ, καὶ πᾶς ὁ λαὸς ἐν αὐλαῖς οἴκου Κυρίου.`
 
@@ -4416,7 +4416,7 @@
 
 - **Analytical (OAV):** And let no-[one] enter [the] house of YHWH except the priests and those-ministering of the Levites; they may enter, for they [are] holiness [consecrated], while all the people shall keep [the] watch [charge] of YHWH.
 - **Literary (OLV):** Let no one enter the house of Yahweh except the priests and the ministering Levites; they may go in, because they are holy, while all the people are to keep the watch of Yahweh.
-- **Dynamic (ODV):** No one may enter the temple of Yahweh except the priests and the Levites who are on duty; they may go inside because they are consecrated, while all the rest of the people must observe the regulations of Yahweh from the courts.
+- **Dynamic (ODV):** No one may enter Yahweh’s temple except the priests and on-duty Levites. They may enter because they are holy. Everyone else must keep Yahweh’s watch from the courts.
 - *Exegetical Note:* Unique to Chronicles, enforcing strict Torah boundary sanctity during the coup: only priests and ministering Levites (הַמְשָׁרְתִים לַלְוִיִּם, שָׁרַת H8334) may cross into the temple proper, כִּי־קֹדֶשׁ הֵמָּה (‘for they are holiness / consecrated,’ קֹדֶשׁ H6944; Swete’s Septuagint ὅτι ἅγιοί εἰσιν). Meanwhile, all the lay people observe מִשְׁמֶרֶת יְהוָה (‘the watch / sacred charge of Yahweh,’ H4931) from the outer courts.
 - *Septuagint (Swete LXX):* `καὶ μὴ εἰσελθέτω εἰς οἶκον Κυρίου ἐὰν μὴ οἱ ἱερεῖς καὶ οἱ Λευεῖται καὶ οἱ λειτουργοῦντες τῶν Λευειτῶν· αὐτοὶ εἰσελεύσονται, ὅτι ἅγιοί εἰσιν· καὶ πᾶς ὁ λαὸς φυλασσέτω φυλακὰς Κυρίῳ.`
 
@@ -4425,7 +4425,7 @@
 
 - **Analytical (OAV):** And the Levites shall surround the king all-around, each-man with his weapons in his hand; and whoever enters into the house shall be put-to-death. And be with the king in his coming-in and in his going-out.”
 - **Literary (OLV):** The Levites will surround the king on every side, each man with his weapons in hand; anyone who enters the house will be put to death. Remain with the king whenever he comes in and goes out.”
-- **Dynamic (ODV):** The Levites must form a ring around the king on every side, each man with his weapons in hand. Anyone who tries to enter the temple must be put to death. Stay close to the king wherever he goes.”
+- **Dynamic (ODV):** The Levites must surround the king, each man weapon in hand. Anyone who enters the temple must die. Stay with the king wherever he goes.”
 - *Exegetical Note:* Closes Jehoiada’s operational orders (vv. 3–7; parallel 2 Kgs 11:8). Hiphil weqatal וְהִקִּיפוּ (נָקַף H5362, ‘shall surround’) places the armed Levites (כֵלָיו, כְּלִי H3627, ‘his weapons’) as the young king’s personal guard inside the sacred precinct. Hophal יוּמָת (מוּת H4191, ‘shall be put to death’) bars unauthorized intrusion into the temple (replacing ‘within the ranks’ of 2 Kgs 11:8). Closing merism בְּבֹאוֹ וּבְצֵאתוֹ (‘in his coming in and in his going out’) commands constant escort.
 - *Septuagint (Swete LXX):* `καὶ κυκλώσουσιν τὸν βασιλέα οἱ Λευεῖται κύκλῳ ἀνδρὸς σκεῦος σκεῦος ἐν χειρὶ αὐτοῦ, καὶ ὁ εἰσπορευόμενος εἰς τὸν οἶκον ἀποθανεῖται· καὶ ἔσονται μετὰ τοῦ βασιλέως εἰσπορευομένου καὶ ἐκπορευομένου.`
 
@@ -4434,7 +4434,7 @@
 
 - **Analytical (OAV):** So the Levites and all Judah did according-to all that Jehoiada the priest had commanded; and each-man took his men, those-coming-in [on] the Sabbath with those-going-out [on] the Sabbath, for Jehoiada the priest had not dismissed the divisions.
 - **Literary (OLV):** So the Levites and all Judah did according to all that Jehoiada the priest commanded. Each took his men, both those who were coming on duty on the Sabbath and those who were going off duty on the Sabbath, for Jehoiada the priest did not dismiss the divisions.
-- **Dynamic (ODV):** The Levites and all the people of Judah carried out everything Jehoiada the priest ordered. Each commander took his men—both those coming on duty on the Sabbath and those going off duty—because Jehoiada the priest had not dismissed the outgoing divisions.
+- **Dynamic (ODV):** The Levites and all Judah obeyed everything Jehoiada ordered. Each commander took his men, both incoming and outgoing Sabbath shifts, because Jehoiada had not dismissed the divisions.
 - *Exegetical Note:* Parallel 2 Kgs 11:9, uniquely explained by Chronicles’ closing clause כִּי לֹא פָטַר יְהוֹיָדָע הַכֹּהֵן אֶת־הַמַּחְלְקוֹת (‘for Jehoiada the priest had not dismissed the divisions,’ פָּטַר H6362 + מַחֲלֹקֶת H4256; Swete’s Septuagint τὰς ἐφημερίας ‘the courses’). Retaining the outgoing Sabbath division alongside the incoming shift doubled the temple guard without arousing Athaliah’s suspicion.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησαν οἱ Λευεῖται καὶ πᾶς Ἰουδὰ κατὰ πάντα ὅσα ἐνετείλατο Ἰωδᾶε ὁ ἱερεύς· καὶ ἔλαβον ἕκαστος τοὺς ἄνδρας αὐτοῦ ἀπ᾽ ἀρχῆς τοῦ σαββάτου ἕως ἐξόδου τοῦ σαββάτου, ὅτι οὐ κατέλυσεν Ἰωδᾶε τὰς ἐφημερίας.`
 
@@ -4443,7 +4443,7 @@
 
 - **Analytical (OAV):** And Jehoiada the priest gave to [the] commanders of the hundreds the spears, and the shields, and the bucklers that belonged to King David, which [were in the] house of God.
 - **Literary (OLV):** Then Jehoiada the priest delivered to the commanders of hundreds the spears, shields, and bucklers that had belonged to King David and were kept in the house of God.
-- **Dynamic (ODV):** Then Jehoiada the priest issued to the commanders of hundreds the spears, shields, and bucklers that had belonged to King David and were stored in the temple of God.
+- **Dynamic (ODV):** Then Jehoiada the priest gave the commanders of hundreds King David’s spears, shields, and bucklers stored in God’s temple.
 - *Exegetical Note:* Reads בֵּית הָאֱלֹהִים (‘house of God,’ whereas 2 Kgs 11:10 reads בְּבֵית יְהוָה). Lists three classes of historic Davidic arms preserved as trophy weaponry in the sanctuary: הַחֲנִיתִים (‘spears,’ rare masculine-form plural of חֲנִית H2595; Swete’s Septuagint τὰς μαχαίρας ‘the swords’), הַמָּגִנּוֹת (‘shields,’ unique feminine plural of מָגֵן H4043, added by Chronicles), and הַשְּׁלָטִים (‘bucklers / round shields / quivers,’ שֶׁלֶט H7982, compare 2 Sam 8:7; 1 Chr 18:7).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκεν τὰς μαχαίρας καὶ τοὺς θυρεοὺς καὶ τὰ ὅπλα ἃ ἦν τοῦ βασιλέως Δαυεὶδ ἐν οἴκῳ τοῦ θεοῦ.`
 
@@ -4452,7 +4452,7 @@
 
 - **Analytical (OAV):** And he stationed all the people, each-man [with] his weapon in his hand, from [the] right shoulder [side] of the house to [the] left shoulder [side] of the house, along the altar and along the house, around the king.
 - **Literary (OLV):** And he stationed all the people, every man with his weapon in his hand, from the right side of the house to the left side of the house, by the altar and by the house, all around the king.
-- **Dynamic (ODV):** He positioned all the people, each man with his weapon in hand, stretching from the south side of the temple to the north side, around the altar and the temple building, forming a protective ring around the king.
+- **Dynamic (ODV):** He stationed all the people, each man weapon in hand, around the altar and temple to guard the king. They stretched from the south side of the temple to the north.
 - *Exegetical Note:* Parallel 2 Kgs 11:11, replacing ‘the guards’ (הָרָצִים) with ‘all the people’ (כָּל־הָעָם). Noun שִׁלְחוֹ (שֶׁלַח H7973, ‘missile / javelin / weapon’) replaces כֵּלָיו of 2 Kgs 11:11. Architectural expression מִכֶּתֶף הַבַּיִת הַיְמָנִית עַד־כֶּתֶף הַבַּיִת הַשְּׂמָאלִית (literally ‘from the right shoulder of the house to the left shoulder of the house’; Swete’s Septuagint ἀπὸ τῆς ὠμίας ... τῆς δεξιᾶς ἕως τῆς ὠμίας τῆς ἀριστερᾶς) corresponds geographically to south and north because Solomon’s temple faced east (retained literally in the formal renderings and clarified to south/north in the dynamic rendering).
 - *Septuagint (Swete LXX):* `καὶ ἔστησεν πάντα τὸν λαόν, ἕκαστον ἐν τοῖς ὅπλοις αὐτοῦ, ἀπὸ τῆς ὠμίας τοῦ οἴκου τῆς δεξιᾶς ἕως τῆς ὠμίας τῆς ἀριστερᾶς τοῦ θυσιαστηρίου καὶ τοῦ οἴκου ἐπὶ τὸν βασιλέα κύκλῳ.`
 
@@ -4461,7 +4461,7 @@
 
 - **Analytical (OAV):** Then they brought-out [the] son of the king and put upon him the crown and the testimony, and they made him king; and Jehoiada and his sons anointed him, and they said, “May the king live!”
 - **Literary (OLV):** Then they brought out the king’s son and put the crown on him and gave him the testimony, and they made him king. Jehoiada and his sons anointed him, and they cried, “Long live the king!”
-- **Dynamic (ODV):** Then they brought out the king’s son, placed the crown on his head, and presented him with the covenant testimony. They proclaimed him king, and Jehoiada and his sons anointed him, shouting, “Long live the king!”
+- **Dynamic (ODV):** They brought out the king’s son, crowned him, and gave him the covenant testimony. Jehoiada and his sons anointed him king, shouting, “Long live the king!”
 - *Exegetical Note:* Parallel 2 Kgs 11:12. Coronation insignia combine הַנֵּזֶר (H5145, ‘crown / diadem of consecration,’ Swete’s Septuagint τὸ βασίλειον) and הָעֵדוּת (H5715, ‘the testimony,’ Swete τὰ μαρτύρια)—understood primarily as the covenant document or copy of the Torah law entrusted to the Davidic monarch (compare Deut 17:18–20; Ps 132:12), though some compare ancient Near Eastern royal protocol scrolls or armlets. Chronicles uniquely names ‘Jehoiada and his sons’ (יְהוֹיָדָע וּבָנָיו) as performing the royal anointing (מָשַׁח H4886), poignantly foreshadowing Joash’s later betrayal and murder of Jehoiada’s son Zechariah (24:20–22). Closing jussive יְחִי הַמֶּלֶךְ (‘May the king live!’) is the traditional Israelite coronation acclamation (1 Sam 10:24; 1 Kgs 1:25, 34).
 - *Septuagint (Swete LXX):* `καὶ ἐξήγαγεν τὸν υἱὸν τοῦ βασιλέως, καὶ ἔδωκεν ἐπ᾽ αὐτὸν τὸ βασίλειον καὶ τὰ μαρτύρια· καὶ ἐβασίλευσαν καὶ ἔχρισαν αὐτὸν Ἰωδᾶε καὶ οἱ υἱοὶ αὐτοῦ, καὶ εἶπαν Ζήτω ὁ βασιλεύς.`
 
@@ -4472,7 +4472,7 @@
 
 - **Analytical (OAV):** When Athaliah heard [the] sound of the people running and praising the king, she came to the people [in the] house of YHWH.
 - **Literary (OLV):** When Athaliah heard the noise of the people running and praising the king, she went into the house of Yahweh to the people.
-- **Dynamic (ODV):** When Athaliah heard the uproar of the people running and cheering the king, she went into the temple of Yahweh to see the crowd.
+- **Dynamic (ODV):** Hearing the people running and praising the king, Athaliah entered Yahweh’s temple to join the crowd.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 4 in ch. 23). Compare 2 Kgs 11:13 (‘the noise of the guards and of the people’): Chronicles reinterprets הָרָצִים as an active participle modifying הָעָם (‘the people running,’ רוּץ H7323) paired with Piel participle הַמְהַלְלִים (הָלַל II H1984, ‘praising / acclaiming,’ not ‘shine’; Swete’s Septuagint τρεχόντων καὶ ἐξομολογουμένων καὶ αἰνούντων).
 - *Septuagint (Swete LXX):* `καὶ ἤκουσεν Γοθολία τὴν φωνὴν τοῦ λαοῦ τρεχόντων καὶ ἐξομολογουμένων καὶ αἰνούντων τὸν βασιλέα, καὶ εἰσῆλθεν πρὸς τὸν βασιλέα εἰς οἶκον Κυρίου.`
 
@@ -4481,7 +4481,7 @@
 
 - **Analytical (OAV):** And she looked, and behold, the king [was] standing by his pillar at the entrance, and the commanders and the trumpets [trumpeters] beside the king, and all [the] people of the land rejoicing and blowing the trumpets, and the singers with instruments of song, directing [the] praise. Then Athaliah tore her garments and cried, “Conspiracy! Conspiracy!”
 - **Literary (OLV):** She looked, and there stood the king by his pillar at the entrance, with the commanders and trumpeters beside him, and all the people of the land rejoicing and sounding trumpets, while singers with instruments of song led the praise. At that, Athaliah tore her garments and cried, “Treason! Treason!”
-- **Dynamic (ODV):** She looked and saw the king standing by his pillar at the entrance, surrounded by the commanders and the trumpeters. All the people of the land were celebrating and blowing trumpets, while the singers with musical instruments led the praise. Athaliah tore her royal robes and shouted, “Treason! Treason!”
+- **Dynamic (ODV):** She saw the king by his pillar at the entrance, flanked by commanders and trumpeters. All the people of the land rejoiced, blowing trumpets, while singers with instruments led the praise. Athaliah tore her robes and shouted, “Treason! Treason!”
 - *Exegetical Note:* Parallel 2 Kgs 11:14, enriched with Chronicles’ characteristic liturgical music: הַמְשׁוֹרֲרִים בִּכְלֵי הַשִּׁיר וּמוֹדִיעִים לְהַלֵּל (‘the singers with instruments of song, directing the praise’; Hiphil participle מוֹדִיעִים from יָדַע H3045, literally ‘making known / cueing’ the choral praise, Swete’s Septuagint ᾠδοὶ καὶ ὑμνοῦντες αἶνον). Phrase עַל־עַמּוּדוֹ בַּמָּבוֹא (‘by his pillar at the entrance,’ compare 2 Kgs 11:14 ‘by the pillar according to custom’) marks the traditional royal coronation station. Metonymic הַחֲצֹצְרוֹת (H2689, ‘silver trumpets’) designates the trumpeters beside the king. Athaliah’s desperate doubled cry קֶשֶׁר קָשֶׁר (H7195, ‘Conspiracy! Conspiracy! / Treason! Treason!’) shifts vowel into pausal form on the second word.
 - *Septuagint (Swete LXX):* `καὶ εἶδεν, καὶ ἰδοὺ ὁ βασιλεὺς ἐπὶ τῆς στάσεως αὐτοῦ, καὶ ἐπὶ τῆς εἰσόδου οἱ ἄρχοντες καὶ αἱ σάλπιγγες, ἄρχοντες περὶ τὸν βασιλέα, καὶ πᾶς ὁ λαὸς ηὐφράνθη καὶ ἐσάλπισαν ταῖς σάλπιγξιν, καὶ οἱ ᾄδοντες ἐν τοῖς ὀργάνοις, ᾠδοὶ καὶ ὑμνοῦντες αἶνον· καὶ διέρρηξεν Γοθολία τὴν στολὴν αὐτῆς, καὶ ἐβόησεν Ἐπιτιθέμενοι ἐπιτίθεσθε.`
 
@@ -4490,7 +4490,7 @@
 
 - **Analytical (OAV):** Then Jehoiada the priest brought-out [the] commanders of the hundreds, those-appointed-over the army, and said to them, “Bring her out between the ranks, and whoever comes after her shall be put-to-death by the sword!” For the priest had said, “You shall not put her to death [in the] house of YHWH.”
 - **Literary (OLV):** Then Jehoiada the priest brought out the commanders of hundreds appointed over the army and ordered them, “Lead her out between the ranks; anyone who follows her is to be put to death by the sword.” For the priest had said, “Do not put her to death in the house of Yahweh.”
-- **Dynamic (ODV):** Then Jehoiada the priest sent out the commanders of hundreds who were in charge of the troops and ordered them, “Take her out between the ranks, and put anyone who follows her to the sword.” For the priest had instructed, “Do not execute her in the temple of Yahweh.”
+- **Dynamic (ODV):** Jehoiada sent out the army commanders of hundreds. “Bring her out between the ranks,” he ordered, “and kill anyone who follows her with the sword.” He had warned, “Do not execute her in Yahweh’s temple.”
 - *Exegetical Note:* Masoretic paragraph start (3rd of 4 in ch. 23). Hiphil וַיּוֹצֵא (יָצָא H3318, ‘brought out / sent forth,’ contrasting with Piel וַיְצַו ‘commanded’ in 2 Kgs 11:15; Swete’s Septuagint conflates both with καὶ ἐξῆλθεν ... καὶ ἐνετείλατο). Compound prepositional phrase אֶל־מִבֵּית הַשְּׂדֵרוֹת (‘out from between the ranks,’ מִבֵּית standing for מִבֵּין ‘from between,’ שְׂדֵרָה H7713 ‘row / rank,’ compare 2 Kgs 11:15) ensures Athaliah is escorted under armed guard out of the temple precinct so her blood will not defile Yahweh’s sanctuary.
 - *Septuagint (Swete LXX):* `καὶ ἐξῆλθεν Ἰωδᾶε ὁ ἱερεύς· καὶ ἐνετείλατο Ἰωδᾶε ὁ ἱερεὺς τοῖς ἑκατοντάρχοις καὶ τοῖς ἀρχηγοῖς τῆς δυνάμεως καὶ εἶπεν αὐτοῖς Ἐκβάλετε αὐτὴν ἐκτὸς τοῦ οἴκου, καὶ εἰσέλθατε ὀπίσω αὐτῆς, καὶ ἀποθανέτω μαχαίρᾳ· ὅτι εἶπεν ὁ ἱερεύς Μὴ ἀποθανέτω ἐν οἴκῳ Κυρίου.`
 
@@ -4499,7 +4499,7 @@
 
 - **Analytical (OAV):** So they laid hands on her; and she came to [the] entrance of [the] Horse Gate of [the] house of the king, and they put her to death there.
 - **Literary (OLV):** So they laid hands on her; and when she reached the entrance of the Horse Gate of the king’s house, they put her to death there.
-- **Dynamic (ODV):** So they seized her, and as she reached the entrance of the Horse Gate at the royal palace, they executed her there.
+- **Dynamic (ODV):** So they seized her and executed her at the entrance to the palace’s Horse Gate.
 - *Exegetical Note:* Parallel 2 Kgs 11:16. Idiom וַיָּשִׂימוּ לָהּ יָדַיִם (literally ‘and they set hands to/for her’) is widely understood as ‘they laid hands on her / seized her,’ though Swete’s Septuagint (ἔδωκαν αὐτῇ ἄνεσιν ‘they gave her space / passage’) reflects the alternate sense of making room on both sides (יָד ‘side / space’) to let her pass outside the sacred grounds before execution. The Horse Gate (שַׁעַר־הַסּוּסִים, compare Neh 3:28; Jer 31:40) led directly from the temple mount down to the royal palace complex.
 - *Septuagint (Swete LXX):* `καὶ ἔδωκαν αὐτῇ ἄνεσιν, καὶ διῆλθεν διὰ τῆς πύλης τῶν ἱππέων τοῦ οἴκου τοῦ βασιλέως, καὶ ἐθανάτωσαν αὐτὴν ἐκεῖ.`
 
@@ -4510,7 +4510,7 @@
 
 - **Analytical (OAV):** And Jehoiada cut [made] a covenant between himself and all the people and the king, to be a people for YHWH.
 - **Literary (OLV):** And Jehoiada made a covenant between himself and all the people and the king that they should be Yahweh’s people.
-- **Dynamic (ODV):** Then Jehoiada made a covenant binding himself, all the people, and the king together, pledging that they would be the people of Yahweh.
+- **Dynamic (ODV):** Jehoiada made a covenant between himself, all the people, and the king, pledging they would be Yahweh’s people.
 - *Exegetical Note:* Masoretic paragraph start (4th of 4 in ch. 23). Preserves כָּרַת בְּרִית (H3772 + H1285, ‘cut / made a covenant’). Whereas 2 Kgs 11:17 depicts two covenants (between Yahweh and king/people, and between king and people), Chronicles condenses this into a single covenant mediated by Jehoiada as Yahweh’s priestly representative (בֵּינוֹ וּבֵין כָּל־הָעָם וּבֵין הַמֶּלֶךְ ‘between himself, all the people, and the king’) to restore Judah as Yahweh’s covenant people (לִהְיוֹת לְעָם לַיהוָה; compare Deut 26:18; 29:12).
 - *Septuagint (Swete LXX):* `Καὶ διέθετο Ἰωδᾶε διαθήκην ἀνὰ μέσον αὐτοῦ καὶ τοῦ λαοῦ καὶ τοῦ βασιλέως, εἶναι λαὸν τῷ κυρίῳ.`
 
@@ -4519,7 +4519,7 @@
 
 - **Analytical (OAV):** Then all the people went [to the] house of Baal and tore it down, and his altars and his images they smashed-in-pieces; and Mattan, [the] priest of Baal, they killed before the altars.
 - **Literary (OLV):** Then all the people went to the house of Baal and tore it down; his altars and his images they smashed in pieces, and they killed Mattan the priest of Baal before the altars.
-- **Dynamic (ODV):** All the people went to the temple of Baal and tore it down. They smashed its altars and idols to pieces, and killed Mattan, the priest of Baal, right in front of the altars.
+- **Dynamic (ODV):** All the people went to Baal’s temple and tore it down. They smashed its altars and idols and killed Mattan, Baal’s priest, before the altars.
 - *Exegetical Note:* Parallel 2 Kgs 11:18a. Preserves בַּעַל (H1168) and צֶלֶם (H6754, ‘images / statues’). Piel שִׁבֵּרוּ (שָׁבַר H7665, ‘smashed completely’) and Qal וַיִּתְּצֻהוּ (נָתַץ H5422, ‘pulled / tore down’) purge the Tyrian-Omride Baal temple that Athaliah had patronized in Jerusalem. Notice Swete’s Septuagint feminine article τῆς Βάαλ (anticipating the later substitution of feminine αἰσχύνη ‘shame’ for Baal).
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθεν πᾶς ὁ λαὸς τῆς γῆς εἰς οἶκον Βάαλ, καὶ κατέσπασαν αὐτὸν καὶ τὰ θυσιαστήρια καὶ τὰ εἴδωλα αὐτοῦ καὶ ἐλέπτυναν, καὶ τὸν Ματθὰν ἱερέα τῆς Βάαλ ἐθανάτωσαν ἐναντίον τῶν θυσιαστηρίων αὐτοῦ.`
 
@@ -4528,7 +4528,7 @@
 
 - **Analytical (OAV):** And Jehoiada placed [the] offices [oversight] of [the] house of YHWH in [the] hand of the priests, the Levites, whom David had assigned over [the] house of YHWH to offer-up burnt-offerings of YHWH, as it is written in [the] law [Torah] of Moses, with rejoicing and with song according-to [the] order [hands] of David.
 - **Literary (OLV):** Then Jehoiada placed the administration of the house of Yahweh under the Levitical priests whom David had divided for service in the house of Yahweh, to offer the burnt offerings of Yahweh as written in the Law of Moses, with joy and song as David had directed.
-- **Dynamic (ODV):** Jehoiada placed the administration of the temple of Yahweh under the care of the Levitical priests whom David had organized for the temple of Yahweh, so they would present the burnt offerings of Yahweh as written in the Law of Moses, with joy and singing just as David had directed.
+- **Dynamic (ODV):** Jehoiada placed Yahweh’s temple under the Levitical priests whom David had assigned to Yahweh’s temple. They were to offer Yahweh’s burnt offerings as written in Moses’ Law. They did so with joy and singing, as David directed.
 - *Exegetical Note:* Greatly expands the brief notice of 2 Kgs 11:18b (‘the priest appointed watchmen over the house of Yahweh’) to highlight the Chronicler’s dual liturgical norm: sacrifice according to ‘the Law [Torah] of Moses’ (תּוֹרַת מֹשֶׁה, H8451) and joyful temple music according to ‘the order [literally hands] of David’ (עַל יְדֵי דָוִיד; compare 1 Chr 23–25). Verb חָלַק derives from חָלַק I (H2505, ‘divided / assigned into courses,’ not ‘be smooth’). Apposition הַכֹּהֲנִים הַלְוִיִּם (‘the Levitical priests’) mirrors Deuteronomic usage; Swete’s Septuagint inserts καί (‘priests and Levites’) and expands the clause.
 - *Septuagint (Swete LXX):* `καὶ ἐνεχείρησεν Ἰωδᾶε ὁ ἱερεὺς τὰ ἔργα οἴκου Κυρίου διὰ χειρὸς ἱερέων καὶ Λευειτῶν, καὶ ἀνέστησεν τὰς ἐφημερίας τῶν ἱερέων καὶ τῶν λευειτῶν, ἃς διέστειλεν Δαυεὶδ ἐπὶ τὸν οἶκον Κυρίου καὶ ἀνενέγκαι ὁλοκαυτώματα Κυρίῳ, καθὼς γέγραπται ἐν νόμῳ Μωυσῆ, ἐν εὐφροσύνῃ καὶ ἐν ᾠδαῖς διὰ χειρὸς Δαυείδ.`
 
@@ -4537,7 +4537,7 @@
 
 - **Analytical (OAV):** And he stationed the gatekeepers at [the] gates of [the] house of YHWH, so that [one who was] unclean in any matter should not enter.
 - **Literary (OLV):** He stationed the gatekeepers at the gates of the house of Yahweh so that no one who was in any way unclean should enter.
-- **Dynamic (ODV):** He also stationed gatekeepers at the gates of the temple of Yahweh so that no one who was ceremonially unclean in any way could enter.
+- **Dynamic (ODV):** He posted gatekeepers at Yahweh’s temple gates so no one ceremonially unclean could enter.
 - *Exegetical Note:* Unique to Chronicles, underscoring Levitical gatekeeping as the guardian of sanctuary purity (compare 1 Chr 9:17–27; 26:1–19). Preserves טָמֵא (H2931, ‘unclean / ceremonially impure’); comprehensive phrase לְכָל־דָּבָר (‘in any matter / respect,’ Swete’s Septuagint εἰς πᾶν πρᾶγμα) covers every category of ritual defilement prescribed in Leviticus and Numbers.
 - *Septuagint (Swete LXX):* `καὶ ἔστησαν οἱ πυλωροὶ ἐπὶ τὰς πύλας οἴκου Κυρίου, καὶ οὐκ εἰσελεύσεται ἀκάθαρτος εἰς πᾶν πρᾶγμα.`
 
@@ -4546,7 +4546,7 @@
 
 - **Analytical (OAV):** And he took [the] commanders of the hundreds, and the nobles, and the rulers of the people, and all [the] people of the land, and brought the king down from [the] house of YHWH; and they came through the Upper Gate [into the] house of the king, and seated the king upon [the] throne of the kingdom.
 - **Literary (OLV):** And he took the commanders of hundreds, the nobles, the governors of the people, and all the people of the land, and brought the king down from the house of Yahweh; marching through the Upper Gate to the king’s house, they seated the king upon the royal throne.
-- **Dynamic (ODV):** Then he gathered the commanders of hundreds, the nobles, the rulers of the people, and all the people of the land, and escorted the king down from the temple of Yahweh. Entering the royal palace through the Upper Gate, they seated the king on the throne of the kingdom.
+- **Dynamic (ODV):** He gathered the commanders of hundreds, nobles, governors, and all the people of the land, and brought the king down from Yahweh’s temple. Passing through the Upper Gate into the palace, they seated him on the royal throne.
 - *Exegetical Note:* Parallel 2 Kgs 11:19, replacing the Carites and palace guards with Judah’s civic leadership: ‘the nobles’ (הָאַדִּירִים, H117) and ‘the rulers of the people’ (הַמּוֹשְׁלִים בָּעָם, מָשַׁל H4910). Chronicles names the portal שַׁעַר הָעֶלְיוֹן (‘the Upper Gate,’ compare 27:3; Ezek 9:2; parallel 2 Kgs 11:19 reads ‘Gate of the Guards,’ while Swete’s Septuagint reads τῆς πύλης τῆς ἐσωτέρας ‘the Inner Gate’ and inaccurately writes εἰς οἶκον Κυρίου ‘into the house of the Lord’ instead of MT ‘down from the house of Yahweh’). Preserves כִּסֵּא (H3678, ‘throne’) and מַמְלָכָה (H4467, ‘kingdom’).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν τοὺς πατριάρχας καὶ τοὺς δυνατοὺς καὶ τοὺς ἄρχοντας τοῦ λαοῦ καὶ πάντα τὸν λαὸν τῆς γῆς, καὶ ἐπεβίβασαν τὸν βασιλέα εἰς οἶκον Κυρίου, καὶ εἰσῆλθεν διὰ τῆς πύλης τῆς ἐσωτέρας εἰς τὸν οἰκον τοῦ βασιλέως, καὶ ἐκάθισαν τὸν βασιλέα ἐπὶ τὸν θρόνον τῆς βασιλείας.`
 
@@ -4555,7 +4555,7 @@
 
 - **Analytical (OAV):** So all [the] people of the land rejoiced, and the city was quiet; and Athaliah they had put-to-death with the sword.
 - **Literary (OLV):** All the people of the land rejoiced, and the city remained at rest; Athaliah had been slain with the sword.
-- **Dynamic (ODV):** All the people of the land rejoiced, and the city grew calm, because Athaliah had been put to death by the sword.
+- **Dynamic (ODV):** All the people rejoiced, and the city was quiet, because Athaliah had been slain by the sword.
 - *Exegetical Note:* Parallel 2 Kgs 11:20. Verb שָׁקָטָה (שָׁקַט H8252, ‘was quiet / at rest / undisturbed,’ Swete’s Septuagint ἡσύχασεν) signals civic peace and broad popular consent for the restored Davidic monarchy (עַם־הָאָרֶץ ‘the people of the land’—the free landed citizenry of Judah). Final disjunctive clause וְאֶת־עֲתַלְיָהוּ הֵמִיתוּ בֶחָרֶב (‘and Athaliah they had put to death with the sword’; Swete omits ‘with the sword’) provides the retrospective reason for Jerusalem’s tranquility.
 - *Septuagint (Swete LXX):* `καὶ ηὐφράνθη πᾶς ὁ λαὸς τῆς γῆς, καὶ ἡ πόλις ἡσύχασεν· καὶ τὴν Γοθολιὰ ἐθανάτωσαν.`
 
@@ -4568,7 +4568,7 @@
 
 - **Analytical (OAV):** A son of seven years [was] Joash at his becoming-king, and forty years he reigned in Jerusalem; and [the] name of his mother [was] Zibiah from Beersheba.
 - **Literary (OLV):** Joash was seven years old when he became king, and he reigned forty years in Jerusalem. His mother’s name was Zibiah of Beersheba.
-- **Dynamic (ODV):** Joash was seven years old when he became king, and he reigned in Jerusalem for forty years. His mother was Zibiah from Beersheba.
+- **Dynamic (ODV):** Joash became king at seven and reigned forty years in Jerusalem. His mother was Zibiah from Beersheba.
 - *Exegetical Note:* Masoretic paragraph start (1st of 6 in ch. 24: vv. 1, 15, 17, 20, 23, 26). Chapter 24 overview: 27 prose verses (455 Hebrew words), 19 occurrences of the Tetragrammaton (H3068: vv. 2, 4, 6, 7, 8, 9, 12 [3×], 14 [2×], 18, 19, 20 [2×], 21, 22, 24 [2×]), 10 occurrences of Elohim (H430: vv. 5, 7, 9, 13, 16, 18, 20 [2×], 24, 27), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 25, 27), and full 27/27 alignment in Swete’s Septuagint. Parallels 2 Kgs 12:1–2 (EV 11:21–12:1). Defective spelling יֹאָשׁ (‘Joash,’ H3101; spelled plene יוֹאָשׁ from v. 2 onward) reflects the boy-king hidden for six years (22:12). His mother’s name צִבְיָה (‘Zibiah,’ H6645, ‘gazelle’) is corrupted to Ἀβιά in Swete’s Septuagint.
 - *Septuagint (Swete LXX):* `Ὢν ἑπτὰ ἐτῶν Ἰωὰς ἐν τῷ βασιλεῦσαι αὐτόν, καὶ τεσσεράκοντα ἔτη ἐβασίλευσεν ἐν Ἰερουσαλήμ, καὶ ὄνομα τῇ μητρὶ αὐτοῦ Ἀβιὰ ἐκ Βηρσάβεε.`
 
@@ -4577,7 +4577,7 @@
 
 - **Analytical (OAV):** And Joash did what-[was]-right in [the] eyes of YHWH all [the] days of Jehoiada the priest.
 - **Literary (OLV):** And Joash did what was right in the eyes of Yahweh all the days of Jehoiada the priest.
-- **Dynamic (ODV):** Joash did what was right in the sight of Yahweh throughout the lifetime of Jehoiada the priest.
+- **Dynamic (ODV):** Joash did what was right in Yahweh’s sight throughout Jehoiada the priest’s lifetime.
 - *Exegetical Note:* Crucially modifies 2 Kgs 12:3 (EV 12:2, ‘all his days, because Jehoiada the priest instructed him’) to כָּל־יְמֵי יְהוֹיָדָע הַכֹּהֵן (‘all the days of Jehoiada the priest’), framing the sharp two-period structure of Joash’s reign: faithfulness during Jehoiada’s lifetime (vv. 1–16) followed by sudden apostasy and judgment after Jehoiada’s death (vv. 17–25).
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν Ἰωὰς τὸ εὐθὲς ἐνώπιον Κυρίου πάσας τὰς ἡμέρας Ἰωδᾶε τοῦ ἱερέως.`
 
@@ -4586,7 +4586,7 @@
 
 - **Analytical (OAV):** And Jehoiada took for him two wives, and he fathered sons and daughters.
 - **Literary (OLV):** And Jehoiada got two wives for him, and he had sons and daughters.
-- **Dynamic (ODV):** Jehoiada chose two wives for Joash, and he had sons and daughters.
+- **Dynamic (ODV):** Jehoiada chose two wives for him, and Joash had sons and daughters.
 - *Exegetical Note:* Unique to Chronicles. Late Biblical Hebrew marriage idiom נָשָׂא אִשָּׁה (‘take a wife / marry,’ compare 11:21; 13:21; Ezra 9:2; Neh 13:25). Prepositional suffix לוֹ (‘for him’) refers contextually to the young king Joash—Jehoiada as regent arranged two royal marriages to rebuild the nearly extinguished Davidic line after Athaliah’s massacre (22:10)—and Joash fathered sons and daughters (contrast Swete’s Septuagint reflexive ἑαυτῷ ‘for himself,’ which reads Jehoiada as taking the wives).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν ἑαυτῷ Ἰωδᾶε γυναῖκας δύο, καὶ ἐγέννησεν υἱοὺς καὶ θυγατέρας.`
 
@@ -4595,7 +4595,7 @@
 
 - **Analytical (OAV):** And it came-to-pass after this [that] it was with [the] heart of Joash to renew [restore] [the] house of YHWH.
 - **Literary (OLV):** After this, Joash set his heart on restoring the house of Yahweh.
-- **Dynamic (ODV):** Some time later, Joash decided to restore the temple of Yahweh.
+- **Dynamic (ODV):** Some time later, Joash set his heart on restoring Yahweh’s temple.
 - *Exegetical Note:* In Codex Leningradensis, the temporal phrase אַחֲרֵיכֵן (‘afterward / after this’) is written together as a single word and divided in standard Masoretic editions as אַחֲרֵי כֵן for reading and grammatical analysis. Signature Chronicler idiom הָיָה עִם־לֵב (‘it was with the heart of,’ compare 1 Chr 22:7; 28:2; 2 Chr 6:7–8) expresses settled royal resolve; Piel infinitive לְחַדֵּשׁ (חָדַשׁ H2318, ‘to renew / restore,’ compare 15:8) introduces Chronicles’ distinctive retelling of Joash’s temple restoration (vv. 4–14; compare 2 Kgs 12:5–17 [EV 12:4–16]).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο μετὰ ταῦτα, καὶ ἐγένετο ἐπὶ καρδίαν Ἰωὰς ἐπισκευάσαι τὸν οἶκον Κυρίου.`
 
@@ -4604,7 +4604,7 @@
 
 - **Analytical (OAV):** And he gathered the priests and the Levites, and said to them, “Go-out to [the] cities of Judah and gather from all Israel silver to repair [strengthen] [the] house of your God from year to year; and you shall hasten in the matter.” But the Levites did not hasten.
 - **Literary (OLV):** He assembled the priests and the Levites and said to them, “Go out to the cities of Judah and collect silver from all Israel to repair the house of your God from year to year, and see that you act quickly in the matter.” But the Levites did not act quickly.
-- **Dynamic (ODV):** He summoned the priests and Levites and instructed them, “Go out to the towns of Judah and collect silver from all Israel every year to repair the temple of your God, and act quickly on this matter.” But the Levites did not act promptly.
+- **Dynamic (ODV):** He gathered the priests and Levites: “Go to Judah’s towns and collect silver from all Israel each year to repair your God’s temple. Act quickly.” But the Levites delayed.
 - *Exegetical Note:* Swete’s Septuagint reads Κυρίου for MT אֱלֹהֵיכֶם (‘your God’). Distributive idiom מִדֵּי שָׁנָה בְּשָׁנָה (‘from year to year / annually,’ דַּי H1767) and Piel לְחַזֵּק (חָזַק H2388, ‘to strengthen / repair’). Notice Swete’s Septuagint renders the closing verb וְלֹא מִהֲרוּ (‘and they did not hurry,’ מָהַר H4116) as καὶ οὐκ ἐπίστευσαν (‘and they did not believe / trust’).
 - *Septuagint (Swete LXX):* `καὶ συνήγαγεν τοὺς ἱερεῖς καὶ τοὺς Λευείτας καὶ εἶπεν αὐτοῖς Ἐξέλθατε εἰς τὰς πόλεις Ἰούδα καὶ συναγάγετε ἀπὸ παντὸς Ἰσραὴλ ἀργύριον κατισχῦσαι τὸν οἶκον Κυρίου ἐνιαυτὸν κατ᾽ ἐνιαυτόν, καὶ σπεύσατε λαλῆσαι· καὶ οὐκ ἐπίστευσαν οἱ Λευεῖται.`
 
@@ -4613,7 +4613,7 @@
 
 - **Analytical (OAV):** So the king called for Jehoiada the chief [priest] and said to him, “Why have you not required of the Levites to bring in from Judah and from Jerusalem [the] tax [levy] of Moses, servant of YHWH, and of the assembly of Israel, for [the] tent of the testimony?”
 - **Literary (OLV):** So the king summoned Jehoiada the chief priest and said to him, “Why have you not required the Levites to bring in from Judah and Jerusalem the tax levied by Moses, the servant of Yahweh, and the assembly of Israel for the tent of the testimony?”
-- **Dynamic (ODV):** So the king called in Jehoiada the chief priest and asked him, “Why have you not required the Levites to collect from Judah and Jerusalem the tax assessed by Moses, the servant of Yahweh, and by the assembly of Israel for the Tent of the Testimony?”
+- **Dynamic (ODV):** So the king summoned chief priest Jehoiada. “Why haven’t you required the Levites to collect the tax from Judah and Jerusalem? That’s the tax Moses, Yahweh’s servant, and Israel’s assembly set for the Tent of the Testimony.”
 - *Exegetical Note:* Swete’s Septuagint reads ἀνθρώπου θεοῦ (‘man of God’) for MT עֶבֶד־יְהוָה (‘servant of Yahweh’). Title הָרֹאשׁ (רֹאשׁ H7218, ‘the chief [priest],’ not proper name ‘Rosh’; compare v. 11 כֹּהֵן הָרֹאשׁ). Noun מַשְׂאַת (מַשְׂאֵת H4864, ‘assessment / levy / tax’) refers specifically to the half-shekel sanctuary tax legislated in Exod 30:11–16 and collected in Exod 38:25–26 for ‘the tent of the testimony’ (אֹהֶל הָעֵדוּת, compare Num 17:22–23; 18:2), grounding Joash’s funding plan directly in Mosaic Torah. Preserves קָהָל (H6951, ‘assembly’).
 - *Septuagint (Swete LXX):* `καὶ ἐκάλεσεν ὁ βασιλεὺς Ἰωὰς τὸν Ἰωδᾶε τὸν ἄρχοντα καὶ εἶπεν αὐτῷ Διὰ τί οὐκ ἐπεσκέψω περὶ τῶν Λευειτῶν τοῦ εἰσενέγκαι ἀπὸ Ἰούδα καὶ Ἰερουσαλὴμ τὸ κεκριμένον ὑπὸ Μωυσῆ ἀνθρώπου θεοῦ, ὅτι ἐξεκλησίασεν τὸν Ἰσραὴλ εἰς τὴν σκηνὴν τοῦ μαρτυρίου;`
 
@@ -4622,7 +4622,7 @@
 
 - **Analytical (OAV):** For [the] sons of Athaliah, that wicked-woman [wickedness], had broken-into [the] house of God, and also all [the] holy-things of [the] house of YHWH they had used for the Baals.
 - **Literary (OLV):** For the sons of that wicked woman Athaliah had broken into the house of God and even given all the consecrated things of the house of Yahweh over to the Baals.
-- **Dynamic (ODV):** For the sons of that wicked woman Athaliah had broken into the temple of God and had even taken all the sacred items of the temple of Yahweh to use for the Baals.
+- **Dynamic (ODV):** The sons of wicked Athaliah had broken into God’s temple. They even used all the sacred items of Yahweh’s temple for the Baals.
 - *Exegetical Note:* Unique to Chronicles, explaining why the temple stood in disrepair. Hapax legomenon הַמִּרְשַׁעַת (H4849, abstract feminine ‘wickedness’ used concretely as an emphatic epithet for Athaliah—‘that wicked woman / embodiment of wickedness’; Swete’s Septuagint ἡ ἄνομος ‘the lawless one’) stands in casus pendens before בָּנֶיהָ (‘her sons,’ i.e., Ahaziah and his brothers during Jehoram’s reign or Athaliah’s royal adherents). Verb פָרְצוּ (פָּרַץ H6555, ‘broke into / breached / damaged’) and קֹדֶשׁ (H6944, ‘holy / dedicated things’) + בַּעַל (H1168, ‘the Baals’) record the sacrilegious plunder of Yahweh’s sanctuary to furnish Jerusalem’s Baal temple (23:17).
 - *Septuagint (Swete LXX):* `ὅτι Γοθολία ἦν ἡ ἄνομος, καὶ οἱ υἱοὶ αὐτῆς κατέσπασαν τὸν οἶκον τοῦ θεοῦ, καὶ γὰρ τὰ ἅγια οἴκου Κυρίου ἐποίησαν ταῖς Βααλείμ.`
 
@@ -4631,7 +4631,7 @@
 
 - **Analytical (OAV):** So the king commanded [spoke], and they made one chest and set it at [the] gate of [the] house of YHWH outside.
 - **Literary (OLV):** So the king commanded, and they made a chest and set it outside the gate of the house of Yahweh.
-- **Dynamic (ODV):** At the king’s command, they made a chest and placed it outside at the gate of the temple of Yahweh.
+- **Dynamic (ODV):** At the king’s order, they made a chest and placed it outside the gate of Yahweh’s temple.
 - *Exegetical Note:* Noun אֲרוֹן (H727, ‘chest / box’; Swete’s Septuagint γλωσσόκομον ‘money-box,’ the same Greek word used for Judas’s purse in John 12:6; 13:29) is the identical Hebrew noun used for the Ark of the Covenant, here denoting a wooden collection chest. Whereas 2 Kgs 12:10 (EV 12:9) places the chest inside beside the altar, Chronicles places it בְּשַׁעַר בֵּית־יְהוָה חוּצָה (‘outside at the gate of the house of Yahweh’), maintaining the strict lay/sacred boundary highlighted in 23:6, 19.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν ὁ βασιλεύς Γενηθήτω γλωσσόκομον καὶ τεθήτω ἐν πύλῃ οἴκου Κυρίου ἔξω.`
 
@@ -4640,7 +4640,7 @@
 
 - **Analytical (OAV):** And they issued a proclamation [gave a voice] in Judah and in Jerusalem to bring to YHWH [the] tax [levy] of Moses, servant of God, [laid] upon Israel in the wilderness.
 - **Literary (OLV):** And a proclamation was made throughout Judah and Jerusalem to bring in for Yahweh the tax that Moses the servant of God laid on Israel in the wilderness.
-- **Dynamic (ODV):** Then a proclamation was sent out across Judah and Jerusalem, calling on everyone to bring to Yahweh the tax that Moses the servant of God had required of Israel in the wilderness.
+- **Dynamic (ODV):** A proclamation went out across Judah and Jerusalem. Everyone was to bring Yahweh the tax Moses, God’s servant, had required in the wilderness.
 - *Exegetical Note:* Late Biblical Hebrew idiom וַיִּתְּנוּ־קוֹל (literally ‘they gave a voice,’ meaning ‘they issued a public proclamation,’ compare 30:5; Ezra 1:1; 10:7; Swete’s Septuagint κηρυξάτωσαν). Noun בַּמִּדְבָּר derives from מִדְבָּר I (H4057, ‘wilderness / desert,’ not homograph ‘mouth’), recalling the wilderness Tabernacle census tax of Exod 30:11–16.
 - *Septuagint (Swete LXX):* `καὶ κηρυξάτωσαν ἐν Ἰούδᾳ καὶ ἐν Ἰερουσαλὴμ εἰσενέγκαι Κυρίῳ, καθὼς εἶπεν Μωυσῆς παῖς τοῦ θεοῦ ἐπὶ τὸν Ἰσραὴλ ἐν τῇ ἐρήμῳ.`
 
@@ -4649,7 +4649,7 @@
 
 - **Analytical (OAV):** And all the officials and all the people rejoiced, and they brought [it] and cast [it] into the chest until [they] finished.
 - **Literary (OLV):** And all the officials and all the people rejoiced and brought their tax and dropped it into the chest until it was full.
-- **Dynamic (ODV):** All the officials and all the people gladly brought their contributions and dropped them into the chest until it was full.
+- **Dynamic (ODV):** All the officials and people gladly brought their tax and dropped it into the chest until it was full.
 - *Exegetical Note:* Unique to Chronicles, highlighting the joyful generosity of both officials (הַשָּׂרִים, שַׂר H8269) and citizenry (compare 1 Chr 29:9; Swete’s Septuagint substitutes ἔδωκαν ‘gave’ for MT וַיִּשְׂמְחוּ ‘rejoiced’). Concluding idiom עַד־לְכַלֵּה (Piel infinitive of כָּלָה H3615, literally ‘until completing / finishing,’ hence ‘until it was completely full / until all had given’; Swete ἕως οὗ ἐπληρώθη ‘until it was filled’).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκαν πάντες ἄρχοντες καὶ πᾶς ὁ λαός, καὶ εἰσέφερον καὶ ἐνέβαλλον εἰς τὸ γλωσσόκομον ἕως οὗ ἐπληρώθη.`
 
@@ -4658,7 +4658,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, at [the] time [one] would bring the chest to [the] royal oversight [office] by [the] hand of the Levites, and when they saw that the silver [was] abundant, [the] king’s scribe and [the] officer of [the] chief priest would come and empty the chest, and lift it and return it to its place. Thus they did day by day, and gathered silver in abundance.
 - **Literary (OLV):** And whenever the chest was brought to the king’s officers by the Levites, when they saw that there was much silver in it, the king’s secretary and the officer of the chief priest would come and empty the chest and take it and return it to its place. Thus they did day after day, and collected silver in abundance.
-- **Dynamic (ODV):** Whenever the Levites brought the chest to the king’s officials and they saw that a large amount of silver had accumulated, the royal secretary and the representative of the chief priest would come, empty the chest, and carry it back to its place. They did this day after day and gathered a great sum of silver.
+- **Dynamic (ODV):** Whenever the Levites brought the chest to the king’s officials and saw much silver inside, the royal secretary and the chief priest’s officer came. They emptied the chest and carried it back to its place. Day after day they collected much silver.
 - *Exegetical Note:* Parallel 2 Kgs 12:11 (EV 12:10). Iterative verbal chain (impersonal Hiphil yiqtol יָבִיא ‘whenever one brought,’ weqatal וּבָא ‘would come,’ and iterative yiqtols וִיעָרוּ ... וְיִשָּׂאֻהוּ וִישִׁיבֻהוּ ‘would empty ... lift ... return’) depicts repeated daily collections (לְיוֹם בְּיוֹם ‘day by day’). Piel עָרָה (H6168, ‘empty out / pour out,’ Swete’s Septuagint ἐξεκένωσεν). Joint oversight by סוֹפֵר הַמֶּלֶךְ (‘the king’s scribe / secretary’) and פְקִיד כֹּהֵן הָרֹאשׁ (‘the officer / deputy of the chief priest,’ פָּקִיד H6496) ensured transparent dual accountability over temple funds.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς εἰσέφερον τὸ γλωσσόκομον πρὸς τοὺς προστάτας τοῦ βασιλέως διὰ χειρὸς τῶν Λευειτῶν, καὶ ὡς εἶδον ὅτι ἐπλεόνασεν τὸ ἀργύριον, καὶ ἦλθεν ὁ γραμματεὺς τοῦ βασιλέως καὶ ὁ προστάτης τοῦ ἱερέως τοῦ μεγάλου καὶ ἐξεκένωσεν τὸ γλωσσόκομον, καὶ κατέστησαν εἰς τὸν τόπον αὐτοῦ· οὕτως ἐποίουν ἡμέραν ἐξ ἡμέρας, καὶ συνήγαγον ἀργύριον πολύ.`
 
@@ -4667,7 +4667,7 @@
 
 - **Analytical (OAV):** And the king and Jehoiada gave it to those-doing [the] work of [the] service of [the] house of YHWH, and they were hiring stonecutters and artisans to renew [the] house of YHWH, and also workers of iron and bronze to repair [strengthen] [the] house of YHWH.
 - **Literary (OLV):** And the king and Jehoiada gave it to those who had charge of the work of the service of the house of Yahweh, and they hired masons and carpenters to restore the house of Yahweh, and also workers in iron and bronze to repair the house of Yahweh.
-- **Dynamic (ODV):** The king and Jehoiada handed the money over to the men supervising the work on the temple of Yahweh. They hired stonemasons and carpenters to restore the temple of Yahweh, as well as metalworkers in iron and bronze to repair the temple of Yahweh.
+- **Dynamic (ODV):** The king and Jehoiada gave the money to the men supervising work on Yahweh’s temple. They hired masons and carpenters to restore Yahweh’s temple, plus iron and bronze workers to repair Yahweh’s temple.
 - *Exegetical Note:* Parallel 2 Kgs 12:12–13 (EV 12:11–12). Collective singular participle עוֹשֵׂה מְלֶאכֶת (‘those carrying out / supervising the work,’ Swete’s Septuagint plural τοῖς ποιοῦσιν τὰ ἔργα) oversees three skilled trades: חֹצְבִים (‘stonecutters / masons,’ H2672), חָרָשִׁים (‘artisans / carpenters,’ H2796), and חָרָשֵׁי בַרְזֶל וּנְחֹשֶׁת (‘workers in iron and bronze,’ Swete χαλκεῖς σιδήρου καὶ χαλκοῦ), balancing Piel verbs לְחַדֵּשׁ (‘to renew / restore’) and לְחַזֵּק (‘to strengthen / repair’).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκεν αὐτὸ ὁ βασιλεὺς καὶ Ἰωδᾶε ὁ ἱερεὺς τοῖς ποιοῦσιν τὰ ἔργα εἰς τὴν ἐργασίαν οἴκου Κυρίου· καὶ ἐμισθοῦντο λατόμους καὶ τέκτονας ἐπισκευάσαι τὸν οἶκον Κυρίου, καὶ χαλκεῖς σιδήρου καὶ χαλκοῦ ἐπισκευάσαι τὸν οἶκον Κυρίου.`
 
@@ -4676,7 +4676,7 @@
 
 - **Analytical (OAV):** So those-doing the work labored, and restoration [healing] went-up for the work by their hand; and they set [the] house of God upon its [proper] measurement [design] and strengthened it.
 - **Literary (OLV):** So those who were engaged in the work labored, and the repair made progress in their hands; they restored the house of God to its proper design and strengthened it.
-- **Dynamic (ODV):** The workers carried out the work diligently, and the restoration moved steadily forward under their care. They rebuilt the temple of God according to its original specifications and reinforced it.
+- **Dynamic (ODV):** The workers labored diligently, and repairs moved forward. They restored God’s temple to its original design and strengthened it.
 - *Exegetical Note:* Swete’s Septuagint reads τὸν οἶκον Κυρίου for MT בֵּית הָאֱלֹהִים (‘the house of God’). Vivid medical-architectural idiom וַתַּעַל אֲרוּכָה לַמְּלָאכָה (literally ‘and healing / new tissue grew over the work,’ אֲרוּכָה H724, recurring for Nehemiah’s wall repairs in Neh 4:1 [EV 4:7]; compare Isa 58:8; Jer 8:22; Swete’s Septuagint misreads אֲרוּכָה as אֹרֶךְ ‘length’ and renders μῆκος). Rare noun מַתְכֻּנְתּוֹ (מַתְכֹנֶת H4971, ‘its measurement / original proportions / specification,’ compare Exod 5:8; 30:32) confirms restoration to Solomon’s exact architectural plan, capped by Piel וַיְאַמְּצֻהוּ (אָמַץ H553, ‘reinforced / made it firm’).
 - *Septuagint (Swete LXX):* `καὶ ἐποίουν οἱ ποιοῦντες τὰ ἔργα, καὶ ἀνέβη μῆκος τῶν ἔργων ἐν χερσὶν αὐτῶν, καὶ ἀνέστησαν τὸν οἶκον Κυρίου ἐπὶ τὴν στάσιν αὐτοῦ καὶ ἐνίσχυσαν.`
 
@@ -4685,7 +4685,7 @@
 
 - **Analytical (OAV):** And when they had finished, they brought before the king and Jehoiada [the] remainder of the silver; and he made it [into] vessels for [the] house of YHWH—vessels of ministry and for offering-up, and dishes, and vessels of gold and silver. And they were offering-up burnt-offerings in [the] house of YHWH continually all [the] days of Jehoiada.
 - **Literary (OLV):** And when they had finished, they brought the rest of the silver before the king and Jehoiada, and with it were made utensils for the house of Yahweh, both for the service and for the burnt offerings, and dishes and vessels of gold and silver. And they offered burnt offerings in the house of Yahweh continually all the days of Jehoiada.
-- **Dynamic (ODV):** When they finished, they brought the remaining silver to the king and Jehoiada, and it was used to make utensils for the temple of Yahweh—articles for temple service and for the burnt offerings, along with dishes and other vessels of gold and silver. And throughout Jehoiada’s lifetime, burnt offerings were continually presented in the temple of Yahweh.
+- **Dynamic (ODV):** With the leftover silver brought to the king and Jehoiada, they made vessels for Yahweh’s temple: service articles, burnt-offering gear, dishes, and gold and silver utensils. Burnt offerings were continually presented in Yahweh’s temple throughout Jehoiada’s life.
 - *Exegetical Note:* Resolves an apparent tension with 2 Kgs 12:14 (EV 12:13, which notes that initial funds paid only structural repairs and not gold or silver utensils) by specifying that it was שְׁאָר הַכֶּסֶף (‘the surplus / remainder of the silver’) after completing the repairs that funded liturgical vessels: כְּלֵי שָׁרֵת וְהַעֲלוֹת (‘vessels of ministry and of offering up,’ Hiphil infinitive of עָלָה H5927, Swete’s Septuagint σκεύη λειτουργικὰ ὁλοκαυτωμάτων) and כַפּוֹת (כַּף H3709, ‘dishes / incense pans’). The closing inclusio כֹּל יְמֵי יְהוֹיָדָע (‘all the days of Jehoiada’) mirrors v. 2 and prepares for the tragic pivot in v. 15.
 - *Septuagint (Swete LXX):* `καὶ ὡς συνετέλεσαν, ἤνεγκαν πρὸς τὸν βασιλέα καὶ πρὸς Ἰωδᾶε τὸ κατάλοιπον τοῦ ἀργυρίου, καὶ ἐποίησαν σκεύη εἰς οἶκον Κυρίου, σκεύη λειτουργικὰ ὁλοκαυτωμάτων καὶ θυίσκας χρυσᾶς καὶ ἀργυρᾶς, καὶ ἀνήνεγκαν ὁλοκαυτώσεις ἐν οἴκῳ Κυρίου διὰ παντὸς πὰσας τὰς ἡμέρας Ἰωδᾶε.`
 
@@ -4696,7 +4696,7 @@
 
 - **Analytical (OAV):** Now Jehoiada grew-old and was full of days, and he died; a son of a hundred and thirty years [was he] at his death.
 - **Literary (OLV):** When Jehoiada had grown old and full of days, he died; he was one hundred and thirty years old when he died.
-- **Dynamic (ODV):** Now Jehoiada grew old and lived a full life, and he died at the age of one hundred thirty.
+- **Dynamic (ODV):** Jehoiada grew old and lived a full life, dying at one hundred thirty.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 6 in ch. 24), opening the unique Chronicler account of Jehoiada’s death, Judah’s apostasy, and Zechariah’s martyrdom (vv. 15–22). Patriarchal death formula וַיִּזְקַן ... וַיִּשְׂבַּע יָמִים (‘grew old and was satisfied / full of days,’ שָׂבַע H7646) places Jehoiada alongside Abraham (Gen 25:8), Isaac (Gen 35:29), David (1 Chr 23:1; 29:28), and Job (Job 42:17), while his lifespan of 130 years exceeds even Moses’ 120 years (Deut 34:7) as a mark of extraordinary divine blessing.
 - *Septuagint (Swete LXX):* `Καὶ ἐγήρασεν Ἰωδᾶε πλήρης ἡμερῶν, καὶ ἐτελεύτησεν ὢν ἑκατὸν καὶ τριάκοντα ἐτῶν ἐν τῷ τελευτᾷν αὐτόν.`
 
@@ -4705,7 +4705,7 @@
 
 - **Analytical (OAV):** And they buried him in [the] city of David with the kings, because he had done good in Israel, and toward God and his house.
 - **Literary (OLV):** And they buried him in the city of David with the kings, for he had done good in Israel—both for God and for his house.
-- **Dynamic (ODV):** They buried him in the City of David among the kings, because of the good he had done in Israel for God and his temple.
+- **Dynamic (ODV):** They buried him with the kings in the City of David because he had done good in Israel for God and his temple.
 - *Exegetical Note:* Unparalleled posthumous honor for a non-monarch: Jehoiada is buried עִם־הַמְּלָכִים (‘with the kings’) in the City of David, creating a stark narrative contrast with both Jehoram (21:20) and Joash himself (24:25), who were kings by blood yet barred from the royal tombs. Preserves טוֹב (H2896, feminine noun טוֹבָה ‘good / benefaction’).
 - *Septuagint (Swete LXX):* `καὶ ἔθαψαν αὐτὸν ἐν πόλει Δαυεὶδ μετὰ τῶν βασιλέων, ὅτι ἐποίησεν ἀγαθωσύνην μετὰ Ἰσραὴλ καὶ μετὰ τοῦ θεοῦ καὶ τοῦ οἴκου αὐτοῦ.`
 
@@ -4714,7 +4714,7 @@
 
 - **Analytical (OAV):** Now after [the] death of Jehoiada, [the] officials of Judah came and bowed-down to the king; then the king listened to them.
 - **Literary (OLV):** Now after the death of Jehoiada the officials of Judah came and paid homage to the king; then the king listened to them.
-- **Dynamic (ODV):** After Jehoiada’s death, the officials of Judah came and paid homage to the king, and the king listened to their advice.
+- **Dynamic (ODV):** After Jehoiada’s death, Judah’s officials paid homage to the king, and he listened to them.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 6 in ch. 24), marking the catastrophic moral collapse of Joash’s second period. Verb וַיִּשְׁתַּחֲווּ (שָׁחָה H7812, ‘bowed low / paid courtly homage,’ Swete’s Septuagint προσεκύνησαν) shows the Judean aristocracy (שָׂרֵי יְהוּדָה, שַׂר H8269) flattering the monarch once Jehoiada’s restraining influence was removed. Idiom שָׁמַע אֶל (‘listened to / heeded’) signifies formal royal assent to their idolatrous petitions.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο μετὰ τὴν τελευτὴν Ἰωδᾶε εἰσῆλθον οἱ ἄρχοντες Ἰούδα καὶ προσεκύνησαν τὸν βασιλέα· τότε ἐπήκουσεν αὐτοῖς ὁ βασιλεύς.`
 
@@ -4723,7 +4723,7 @@
 
 - **Analytical (OAV):** And they forsook [the] house of YHWH, God of their fathers, and served the Asherah-poles and the idols; and wrath came upon Judah and Jerusalem because-of this their guilt.
 - **Literary (OLV):** And they abandoned the house of Yahweh, the God of their fathers, and served the Asherah poles and the idols. And wrath came upon Judah and Jerusalem for this guilt of theirs.
-- **Dynamic (ODV):** They abandoned the temple of Yahweh, the God of their ancestors, and worshiped Asherah poles and idols. Because of this guilt of theirs, wrath fell upon Judah and Jerusalem.
+- **Dynamic (ODV):** They abandoned the temple of Yahweh, the God of their fathers, and worshiped Asherah poles and idols. Wrath fell on Judah and Jerusalem for their guilt.
 - *Exegetical Note:* Swete’s Septuagint drops ‘house of’ from MT בֵּית יְהוָה, reading simply τὸν Κύριον. Verb וַיַּעַזְבוּ derives from עָזַב I (H5800, ‘forsook / abandoned,’ not ‘restore’). Preserves אֲשֵׁרָה (H842, plural הָאֲשֵׁרִים ‘Asherah poles,’ Swete ταῖς Ἀστάρταις) alongside הָעֲצַבִּים (עָצָב H6091, ‘idols’). Noun קֶצֶף (H7110, ‘divine wrath,’ compare 19:2, 10; 29:8; 32:25) responds to בְּאַשְׁמָתָם זֹאת (אַשְׁמָה H819, ‘this guilt / trespass of theirs’; Swete misreads אַשְׁמָתָם and renders ἐν τῇ ἡμέρᾳ ταύτῃ ‘on that day’).
 - *Septuagint (Swete LXX):* `καὶ ἐνκατέλιπον τὸν Κύριον θεὸν τῶν πατέρων αὐτῶν, καὶ ἐδούλευον ταῖς Ἀστάρταις καὶ τοῖς εἰδώλοις· καὶ ἐγένετο ὀργὴ ἐπὶ Ἰουδὰ καὶ Ἰερουσαλὴμ ἐν τῇ ἡμέρᾳ ταύτῃ.`
 
@@ -4732,7 +4732,7 @@
 
 - **Analytical (OAV):** Yet he sent prophets among them to bring them back to YHWH; and they testified against them, but they did not give-ear.
 - **Literary (OLV):** Yet he sent prophets among them to bring them back to Yahweh; these testified against them, but they would not pay attention.
-- **Dynamic (ODV):** Although he sent prophets to bring them back to Yahweh, and the prophets solemnly warned them, they refused to listen.
+- **Dynamic (ODV):** He sent prophets to turn them back to Yahweh. They warned them, but the people refused to listen.
 - *Exegetical Note:* Exhibits the Chronicler’s consistent theology of prophetic warning prior to judgment (compare 36:15–16): Hiphil infinitive לַהֲשִׁיבָם (שׁוּב H7725, ‘to turn them back / restore them’) pairs with forensic Hiphil וַיָּעִידוּ בָם (עוּד H5749, ‘testified / warned solemnly against them,’ Swete’s Septuagint διεμαρτύραντο) and negated Hiphil הֶאֱזִינוּ (אָזַן H238, ‘gave ear / paid heed’).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν πρὸς αὐτοὺς προφήτας, ἐπιστρέψαι πρὸς Κύριον, καὶ οὐκ ἤκουσαν· καὶ διεμαρτύραντο αὐτοῖς, καὶ οὐχ ὑπήκουσαν.`
 
@@ -4741,7 +4741,7 @@
 
 - **Analytical (OAV):** Then [the] Spirit of God clothed Zechariah son of Jehoiada the priest, and he stood above the people and said to them, “Thus says God: Why [are] you transgressing [the] commandments of YHWH, so that you will not prosper? Because you have forsaken YHWH, he has also forsaken you.”
 - **Literary (OLV):** Then the Spirit of God clothed Zechariah son of Jehoiada the priest; he took his stand above the people and declared, “Thus says God: Why do you break the commandments of Yahweh, so that you will not prosper? Because you have abandoned Yahweh, he has abandoned you.”
-- **Dynamic (ODV):** Then the Spirit of God enveloped Zechariah son of Jehoiada the priest. He stood above the people and declared, “Here is God’s message: Why are you breaking Yahweh’s commands? You will not succeed! Because you have abandoned Yahweh, he has abandoned you.”
+- **Dynamic (ODV):** The Spirit of God clothed Zechariah son of Jehoiada the priest. Standing above the people, he declared, “God says: Why are you breaking Yahweh’s commands? You will not succeed! Because you abandoned Yahweh, he has abandoned you.”
 - *Exegetical Note:* Masoretic paragraph start (4th of 6 in ch. 24). Swete’s Septuagint renders MT הָאֱלֹהִים (‘God’) as Κύριος (‘Lord’). Striking garment metaphor וְרוּחַ אֱלֹהִים לָבְשָׁה אֶת־זְכַרְיָה (‘and the Spirit of God clothed Zechariah,’ רוּחַ H7307 + לָבַשׁ H3847; Swete ἐνέδυσεν, substituting the name Ἀζαρίαν ‘Azariah’) occurs only twice elsewhere in the Hebrew Bible (Gideon in Judg 6:34 and Amasai in 1 Chr 12:19 [EV 12:18]). Standing מֵעַל לָעָם (‘above the people’) pictures Zechariah addressing the crowd from the elevated inner priests’ court or temple steps. His closing verdict כִּי־עֲזַבְתֶּם אֶת־יְהוָה וַיַּעֲזֹב אֶתְכֶם (‘because you have forsaken Yahweh, he has forsaken you,’ עָזַב I H5800) articulates the Chronicler’s core covenant reciprocity principle (compare 1 Chr 28:9; 2 Chr 12:5; 15:2; Swete translates the resulting wayyiqtol as future ἐνκαταλείψει).
 - *Septuagint (Swete LXX):* `καὶ πνεῦμα θεοῦ ἐνέδυσεν τὸν Ἀζαρίαν τὸν τοῦ Ἰωδᾶε τὸν ἱερέα, καὶ ἀνέστη ἐπάνω τοῦ λαοῦ καὶ εἶπεν Τάδε λέγει Κύριος Τί παραπορεύεσθε τὰς ἐντολὰς Κυρίου; καὶ οὐκ εὐοδωθήσεσθε· ὅτι ἐνκατελίπετε τὸν κύριον, καὶ ἐνκαταλείψει ὑμᾶς.`
 
@@ -4750,7 +4750,7 @@
 
 - **Analytical (OAV):** But they conspired against him, and by [the] command of the king they stoned him [with] stones in [the] court of [the] house of YHWH.
 - **Literary (OLV):** But they conspired against him, and by command of the king they stoned him with stones in the court of the house of Yahweh.
-- **Dynamic (ODV):** But they plotted against him, and at the king’s command they stoned him to death in the courtyard of the temple of Yahweh.
+- **Dynamic (ODV):** They plotted against him, and on the king’s order they stoned him to death in the courtyard of Yahweh’s temple.
 - *Exegetical Note:* Piercing lexical irony: in v. 20 the people transgress ‘the commandments of Yahweh’ (מִצְוֺת יְהוָה), and here they murder God’s messenger ‘by the command of the king’ (בְּמִצְוַת הַמֶּלֶךְ, מִצְוָה H4687) inside the very courtyard of Yahweh’s house (בַּחֲצַר בֵּית יְהוָה)—the exact sanctuary Joash had earlier repaired and where Jehoiada had safeguarded him as an infant. Because 2 Chronicles stands last in the traditional Hebrew Tanakh order, Zechariah’s murder in the temple court became the canonical closing counterpart to Abel’s murder in Genesis (compare Matt 23:35; Luke 11:51).
 - *Septuagint (Swete LXX):* `καὶ ἐπέθεντο αὐτῷ, καὶ ἐλιθοβόλησαν αὐτὸν δι᾽ ἐντολῆς Ἰωὰς τοῦ βασιλέως ἐν αὐλῇ οἴκου Κυρίου.`
 
@@ -4759,7 +4759,7 @@
 
 - **Analytical (OAV):** Thus Joash the king did not remember the steadfast-love [kindness] which Jehoiada his father had done with him, but killed his son; and as he died, he said, “May YHWH see and require-[an-accounting]!”
 - **Literary (OLV):** King Joash forgot the steadfast love that Jehoiada, Zechariah’s father, had shown him, and murdered his son. As Zechariah died, he said, “May Yahweh look on this and demand a reckoning!”
-- **Dynamic (ODV):** King Joash did not remember the loyal kindness that Zechariah’s father Jehoiada had shown him, but murdered his son. As Zechariah was dying, he cried out, “May Yahweh see this and call you to account!”
+- **Dynamic (ODV):** King Joash forgot the loyal kindness Zechariah’s father Jehoiada had shown him and murdered his son. As Zechariah died, he cried, “May Yahweh see this and require a reckoning!”
 - *Exegetical Note:* Preserves חֶסֶד (H2617, ‘steadfast love / covenant loyalty / loyal kindness,’ not homograph ‘reproach’; Swete’s Septuagint τοῦ ἐλέους), recalling Jehoiada’s lifelong devotion in rescuing and crowning Joash. Suffix אָבִיו (‘his father’) refers to Zechariah’s father (clarified in the literary and dynamic renderings so English readers do not mistake Jehoiada for Joash’s biological father). Zechariah’s dying judicial appeal יֵרֶא יְהוָה וְיִדְרֹשׁ (jussive of רָאָה H7200 + forensic דָּרַשׁ H1875 ‘require an accounting / avenge shed blood,’ echoing Gen 9:5 and Ps 9:13 [EV 9:12]; Swete Ἴδοι Κύριος καὶ κρινάτω ‘May the Lord see and judge!’) is answered immediately in vv. 23–25.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐμνήσθη Ἰωὰς τοῦ ἐλέους οὗ ἐποίησεν μετ᾽ αὐτοῦ Ἰεδᾶε ὁ πατὴρ αὐτοῦ, καὶ ἐθανάτωσεν τὸν υἱὸν αὐτοῦ. καὶ ὡς ἀπέθνησκεν, εἶπεν Ἴδοι Κύριος καὶ κρινάτω.`
 
@@ -4770,7 +4770,7 @@
 
 - **Analytical (OAV):** And it came-to-pass, at [the] turn of the year, [that the] army of Aram went-up against him; and they came to Judah and Jerusalem, and destroyed all [the] officials of the people from among [the] people, and all their spoil they sent to [the] king of Damascus.
 - **Literary (OLV):** At the turn of the year the army of Aram marched up against him. They came to Judah and Jerusalem and destroyed all the officials of the people from among the people, and sent all their spoil to the king of Damascus.
-- **Dynamic (ODV):** At the turn of the year, the Aramean army marched against Joash. They invaded Judah and Jerusalem, wiped out all the leaders of the people, and sent all their plunder back to the king of Damascus.
+- **Dynamic (ODV):** At the turn of the year, Aram’s army marched against Joash. They invaded Judah and Jerusalem, killed every leader of the people, and sent all their plunder to the king of Damascus.
 - *Exegetical Note:* Masoretic paragraph start (5th of 6 in ch. 24). Parallels Hazael’s campaign in 2 Kgs 12:18–19 (EV 12:17–18), framed directly as the divine answer to Zechariah’s dying cry (v. 22). Phrase לִתְקוּפַת הַשָּׁנָה (תְּקוּפָה H8622, ‘at the circuit / turn of the year,’ i.e., the spring military campaigning season; compare 1 Kgs 20:22; Swete’s Septuagint μετὰ τὴν συντέλειαν τοῦ ἐνιαυτοῦ). Construct חֵיל אֲרָם derives from חַיִל (H2428, ‘army / military force,’ not ‘rampart’). Poetic justice strikes כָּל־שָׂרֵי הָעָם (‘all the officials of the people’)—the very aristocracy that seduced Joash into apostasy (v. 17). Chronicles uses the Aramaized spelling דַּרְמָשֶׂק for Damascus (H1834, compare 16:2; 28:5).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο μετὰ τὴν συντέλειαν τοῦ ἐνιαυτοῦ ἀνέβη ἐπ᾽ αὐτὸν δύναμις Συρίας, καὶ ἦλθεν ἐπὶ Ἰουδὰ καὶ ἐπὶ Ἰερουσαλήμ· καὶ κατέφθειραν πὰντας τοὺς ἄρχοντας τοῦ λαοῦ ἐν τῷ λαῷ, καὶ πάντα τὰ σκῦλα αὐτῶν ἀπέστειλαν τῷ βασιλεῖ Δαμασκοῦ.`
 
@@ -4779,7 +4779,7 @@
 
 - **Analytical (OAV):** For with a small-company of men [the] army of Aram had come, yet YHWH gave into their hand an exceedingly great army, because they had forsaken YHWH, God of their fathers; thus upon Joash they executed judgments.
 - **Literary (OLV):** Though the army of Aram had come with only a small company of men, Yahweh delivered a very great army into their hand, because they had forsaken Yahweh, the God of their fathers. Thus they executed judgment on Joash.
-- **Dynamic (ODV):** Although the Aramean force had arrived with only a small band of men, Yahweh handed a much larger army over to them, because Judah had abandoned Yahweh, the God of their ancestors. In this way they carried out judgment against Joash.
+- **Dynamic (ODV):** Though Aram came with a small band of men, Yahweh handed a much larger army over to them. Judah had abandoned Yahweh, the God of their fathers. So they executed judgment on Joash.
 - *Exegetical Note:* Swete’s Septuagint substitutes ὁ θεός for MT וַיהוָה. Reverses the Chronicler’s holy-war motif (compare 14:10 [EV 14:11], where Yahweh empowers a small faithful force against a vast horde): here מִצְעַר אֲנָשִׁים (‘a small company of men,’ מִצְעָר H4705) defeats Judah’s חַיִל לָרֹב מְאֹד (‘exceedingly great army,’ חַיִל H2428) because Judah forsook Yahweh (עָזַב I H5800). Forensic idiom וְאֶת־יוֹאָשׁ עָשׂוּ שְׁפָטִים (‘and upon Joash they executed judgments,’ preposition אֶת H854 + שֶׁפֶט H8201, echoing Exod 12:12 and Ezek 5:10; Swete singular ἐποίησεν) casts the Arameans as instruments of Yahweh’s justice.
 - *Septuagint (Swete LXX):* `ὅτι ἐν ὀλίγοις ἀνδράσιν παρεγένετο δύναμις Συρίας, καὶ ὁ θεὸς παρέδωκεν εἰς τὰς χεῖρας αὐτῶν δύναμιν πολλὴν σφόδρα, ὅτι ἐνκατέλιπον Κύριον θεὸν τῶν πατέρων αὐτῶν· καὶ μετὰ Ἰωὰς ἐποίησεν κρίματα.`
 
@@ -4789,7 +4789,7 @@
 - *Ketiv/Qere:* Ketiv `במחליים` / Qere `בְּמַחֲלוּיִם`
 - **Analytical (OAV):** And when they departed from him—for they left him in severe afflictions [wounds]—his servants conspired against him because-of [the] blood of [the] sons of Jehoiada the priest, and killed him upon his bed, and he died. And they buried him in [the] city of David, but they did not bury him in [the] tombs of the kings.
 - **Literary (OLV):** When they had departed from him, leaving him severely wounded, his servants conspired against him because of the blood of the sons of Jehoiada the priest, and killed him on his bed, and he died. They buried him in the city of David, yet not in the tombs of the kings.
-- **Dynamic (ODV):** When the Arameans withdrew, leaving Joash severely wounded, his own officials conspired against him to avenge the murder of the sons of Jehoiada the priest. They assassinated him in his bed, and he died. They buried him in the City of David, though not in the royal tombs.
+- **Dynamic (ODV):** When the Arameans withdrew, leaving Joash badly wounded, his officials conspired against him for the blood of the sons of Jehoiada the priest. They killed him in his bed. They buried him in the City of David, not in the royal tombs.
 - *Exegetical Note:* Parallel 2 Kgs 12:21–22 (EV 12:20–21). Masoretic Ketiv/Qere pair: Ketiv writes במחליים (with double yod), whereas Qere vocalizes בְּמַחֲלוּיִם (hapax plural of מַחְלֻי H4251, ‘severe wounds / diseases / afflictions’; Swete’s Septuagint ἐν μαλακίαις μεγάλαις); the translation follows Qere. Form מִמֶּנּוּ (‘from him,’ i.e., Joash; Swete ἀπ᾽ αὐτοῦ) is 3ms despite sharing identical pointing with 1cp ‘from us.’ Notably, MT reads plural בְּנֵי יְהוֹיָדָע (‘the sons of Jehoiada’—perhaps indicating other sons perished alongside Zechariah or serving as a collective plural of bloodguilt), whereas Swete’s Septuagint (υἱοῦ Ἰωδᾶε), Vulgate, and Syriac read singular ‘son’ (matching Zechariah in vv. 20–22); the translation faithfully reflects MT plural ‘sons.’ Denial of burial in ‘the tombs of the kings’ stands in biting irony against Jehoiada’s burial among the kings (v. 16; contrast 2 Kgs 12:22 ‘buried with his fathers’).
 - *Septuagint (Swete LXX):* `καὶ μετὰ τὸ ἀπελθεῖν αὐτοὺς ἀπ᾽ αὐτοῦ ἐν τῷ ἐνκαταλιπεῖν αὐτὸν ἐν μαλακίαις μεγάλαις, καὶ ἐπέθεντο αὐτῷ οἱ παῖδες αὐτοῦ ἐν αἵμασιν υἱοῦ Ἰωδᾶε τοῦ ἱερέως, καὶ ἐθανάτωσαν αὐτὸν ἐπὶ τῆς κλίνης αὐτοῦ, καὶ ἀπέθανεν· καὶ ἔθαψαν αὐτὸν ἐν πόλει Δαυείδ, καὶ οὐκ ἔθαψαν αὐτὸν ἐν τῷ τάφῳ τῶν βασιλέων.`
 
@@ -4798,7 +4798,7 @@
 
 - **Analytical (OAV):** And these [are] those-who-conspired against him: Zabad son of Shimeath the Ammonite-woman, and Jehozabad son of Shimrith the Moabite-woman.
 - **Literary (OLV):** Those who conspired against him were Zabad the son of Shimeath the Ammonitess, and Jehozabad the son of Shimrith the Moabitess.
-- **Dynamic (ODV):** The conspirators against him were Zabad, son of Shimeath the Ammonite woman, and Jehozabad, son of Shimrith the Moabite woman.
+- **Dynamic (ODV):** The conspirators were Zabad son of Shimeath the Ammonite woman, and Jehozabad son of Shimrith the Moabite woman.
 - *Exegetical Note:* Masoretic paragraph start (6th of 6 in ch. 24). Parallel 2 Kgs 12:22 (EV 12:21), which names the assassins Jozabad (יוֹזָבָד) son of Shimeath and Jehozabad son of Shomer. Here Chronicles gives the name forms זָבָד (‘Zabad,’ H2066; Swete’s Septuagint Ζαβέλ) and שִׁמְרִית (‘Shimrith,’ H8116, feminine form corresponding to Shomer) and uniquely records that both mothers were foreigners—an Ammonite woman (הָעַמּוֹנִית, H5985) and a Moabite woman (הַמּוֹאָבִית, H4125).
 - *Septuagint (Swete LXX):* `καὶ οἱ ἐπιθέμενοι ἐπ᾽ αὐτὸν Ζαβὲλ ὁ τοῦ Σαμὰ ὁ Ἀμμανείτης καὶ Ζωζαβὲδ ὁ τοῦ Σομαιὼθ ὁ Μωαβείτης`
 
@@ -4808,7 +4808,7 @@
 - *Ketiv/Qere:* Ketiv `ורב` / Qere `יִרֶב`
 - **Analytical (OAV):** Now [concerning] his sons, and [how] great-became the oracle [burden] against him, and [the] rebuilding [founding] of [the] house of God—behold, they [are] written in [the] commentary [midrash] of [the] book of the kings. And Amaziah his son became-king in-his-place.
 - **Literary (OLV):** As for his sons, how weighty the oracle against him became, and the rebuilding of the house of God—all these are written in the commentary on the book of the kings. And Amaziah his son reigned in his place.
-- **Dynamic (ODV):** The record of his sons, how heavy the oracle against him grew, and the rebuilding of God’s temple are all recorded in the commentary on the book of the kings. And his son Amaziah succeeded him as king.
+- **Dynamic (ODV):** His sons, the heavy oracle against him, and the rebuilding of God’s temple are recorded in the commentary on the book of the kings. His son Amaziah succeeded him.
 - *Exegetical Note:* Substantive Masoretic Ketiv/Qere pair: Ketiv writes ורב (וְרֹב, conjunction + construct noun רֹב H7230, ‘and the multitude / greatness of the oracle [or levy] against him’), whereas Qere reads verb יִרֶב (Qal yiqtol/jussive 3ms of רָבָה H7235, ‘became great / multiplied,’ framing ‘how great / weighty the oracle against him became’); the translation follows the Masoretic Qere while preserving the sense of הַמַּשָּׂא עָלָיו (מַשָּׂא H4853, ‘the prophetic oracle / pronouncement / burden against him,’ though some also note the sense ‘tribute / levy imposed upon him’). Infinitive construct וִיסוֹד (יָסַד / יְסוֹד H3247) denotes the structural rebuilding/restoration of the temple. Source citation מִדְרַשׁ סֵפֶר הַמְּלָכִים (‘the commentary [midrash] on the book of the kings,’ מִדְרָשׁ H4097, from דָּרַשׁ ‘inquire / expound’) marks only the second and final appearance of the word midrash in the entire Hebrew Bible (after 13:22). Swete’s Septuagint diverges sharply here, misreading הַמַּשָּׂא as חֲמִשָּׁה (‘five’) to produce καὶ προσῆλθον αὐτῷ οἱ πέντε (‘and the five came to him’) and simplifying the source title to τὴν γραφὴν τῶν βασιλέων (‘the writing of the kings’).
 - *Septuagint (Swete LXX):* `καὶ οἱ υἱοὶ αὐτοῦ πάντες, καὶ προσῆλθον αὐτῷ οἱ πέντε. καὶ τὰ λοιπὰ ἰδοὺ γεγραμμένα ἐπὶ τὴν γραφὴν τῶν βασιλέων· καὶ ἐβασίλευσεν Ἀμασίας υἱὸς αὐτοῦ ἀντ᾽ αὐτοῦ.`
 
@@ -4830,7 +4830,7 @@
 
 - **Analytical (OAV):** And he did the right [thing] in [the] eyes of YHWH, only not with [a] whole heart.
 - **Literary (OLV):** And he did what was right in the eyes of Yahweh, yet not with an undivided heart.
-- **Dynamic (ODV):** He did what was right in the sight of Yahweh, though not with complete devotion.
+- **Dynamic (ODV):** He did what was right in the sight of Yahweh, though not with an undivided heart.
 - *Exegetical Note:* Parallels 2 Kgs 14:3, where the qualification reads ‘yet not like David his father.’ The Chronicler recasts that verdict into his signature theological theme: רַק לֹא בְּלֵבָב שָׁלֵם (‘only not with a whole/undivided heart’, H3824 + H8003; Swete ἀλλ᾽ οὐκ ἐν καρδίᾳ πλήρει, cf. 16:9; 19:9), foreshadowing Amaziah’s later apostasy in vv. 14–16.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν τὸ εὐθὲς ἐνώπιον Κυρίου, ἀλλ᾽ οὐκ ἐν καρδίᾳ πλήρει.`
 
@@ -4839,7 +4839,7 @@
 
 - **Analytical (OAV):** And it came-to-be, as-soon-as the kingdom grew-strong upon him, that he killed his servants who had struck the king his father.
 - **Literary (OLV):** Now as soon as the royal power was firmly secured to him, he killed the servants who had struck down the king his father.
-- **Dynamic (ODV):** Once Amaziah had firmly consolidated his rule over the kingdom, he executed the officials who had assassinated his father the king.
+- **Dynamic (ODV):** Once Amaziah secured his rule over the kingdom, he executed the officials who had assassinated his father, the king.
 - *Exegetical Note:* Parallels 2 Kgs 14:5. Hebrew חָזְקָה הַמַּמְלָכָה עָלָיו (literally ‘the kingdom became strong upon him’, H2388 + H4467) corresponds to ‘in his hand’ (בְּיָדוֹ) in 2 Kgs 14:5 and Swete’s Septuagint (ἐν χειρὶ αὐτοῦ). The conspirators who had murdered King Joash were introduced in 24:25–26.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς κατέστη ἡ βασιλεία ἐν χειρὶ αὐτοῦ, καὶ ἐθανάτωσεν τοὺς παῖδας αὐτοῦ τοὺς φονεύσαντας τὸν βασιλέα πατέρα αὐτοῦ.`
 
@@ -4848,7 +4848,7 @@
 
 - **Analytical (OAV):** But their sons he did not put-to-death, for [he acted] according-to what-is-written in the instruction, in [the] book of Moses, which YHWH commanded, saying, “Fathers shall not die on-account-of sons, and sons shall not die on-account-of fathers; rather, each-man shall die for his [own] sin.”
 - **Literary (OLV):** But he did not put their children to death, acting according to what is written in the law, in the book of Moses, where Yahweh commanded, “Fathers will not die for their children, nor will children die for their fathers; rather, each one will die for his own sin.”
-- **Dynamic (ODV):** However, he did not execute their children, obeying what is written in the law, in the book of Moses, where Yahweh commanded: “Parents must not be put to death for their children, nor children for their parents; each person will die only for his own sin.”
+- **Dynamic (ODV):** However, he did not execute their children. He obeyed what is written in the law, in the book of Moses, where Yahweh commanded, “Parents must not be put to death for their children, nor children for their parents. Each man will die for his own sin.”
 - *Exegetical Note:* Parallels 2 Kgs 14:6, citing the Mosaic principle of individual judicial accountability from Deut 24:16. Elliptical כִּי כַכָּתוּב (‘for [it was] according to what is written’) pairs בַּתּוֹרָה (‘in the law/instruction’, H8451) with בְּסֵפֶר מֹשֶׁה (‘in the book of Moses’, H5612). Notice the three active Qal forms of מוּת (‘die’, H4191: יָמוּתוּ; contrast the passive Hophal in Deut 24:16), with plural יָמוּתוּ (‘they shall die’; Swete ἀποθανοῦνται) agreeing ad sensum with distributive singular אִישׁ (‘each man’, matching the Ketiv of 2 Kgs 14:6).
 - *Septuagint (Swete LXX):* `καὶ τοὺς υἱοὺς αὐτῶν οὐκ ἀπέκτεινεν, κατὰ τὴν διαθήκην τοῦ νόμου Κυρίου καθὼς γέγραπται, ὡς ἐνετείλατο Κύριος λέγων Οὐκ ἀποθανοῦνται πατέρες ὑπὲρ τέκνων, καὶ υἱοὶ οὐκ ἀποθανοῦνται ὑπὲρ πατέρων, ἀλλ᾽ ἢ ἕκαστος τῇ ἑαυτοῦ ἁμαρτίᾳ ἀποθανοῦνται.`
 
@@ -4857,7 +4857,7 @@
 
 - **Analytical (OAV):** And Amaziah assembled Judah and stationed them by ancestral houses, under commanders of thousands and commanders of hundreds, for all Judah and Benjamin; and he mustered them from twenty years old and upward, and found them [to be] three hundred thousand chosen [men] going-forth [to] war, grasping spear and large-shield.
 - **Literary (OLV):** Then Amaziah assembled Judah and organized them by ancestral houses under commanders of thousands and commanders of hundreds for all Judah and Benjamin. He mustered those twenty years old and upward and found them to be three hundred thousand chosen men, fit to go out to war, able to handle spear and large shield.
-- **Dynamic (ODV):** Amaziah then gathered the people of Judah and organized them by ancestral clans under commanders of thousands and commanders of hundreds across all Judah and Benjamin. He registered everyone twenty years old and older and counted three hundred thousand elite troops ready for military service, skilled with spear and large shield.
+- **Dynamic (ODV):** Amaziah gathered the people of Judah and organized them by ancestral clans under commanders of thousands and hundreds across Judah and Benjamin. He registered men twenty years old and older, counting three hundred thousand elite troops ready for war, skilled with spear and large shield.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 7 in ch. 25). Verses 5–10 are unique to Chronicles, expanding the brief Edom campaign notice of 2 Kgs 14:7 into a theological test of trust in Yahweh. Hebrew לְבֵית־אָבוֹת (‘by ancestral houses’, literally ‘houses of fathers’) reflects Israel’s clan-based military levy from age twenty upward (cf. Num 1:3; 2 Chr 17:14–19). The paired weapons רֹמַח (‘spear/lance’, H7420) and צִנָּה (‘large body-shield’, H6793, distinct from homograph ‘coolness’; Swete δόρυ καὶ θυρεόν) signify heavy infantry. Swete’s Septuagint reads ‘Judah and Jerusalem’ (Ἰούδᾳ καὶ Ἰερουσαλήμ) in place of MT ‘Judah and Benjamin.’
 - *Septuagint (Swete LXX):* `Καὶ συνήγαγεν Ἀμασείας τὸν οἶκον Ἰούδα, καὶ ἀνέστησεν αὐτοὺς κατ᾽ οἴκους πατριῶν αὐτῶν εἰς χιλιάρχους καὶ ἑκατοντάρχους παντὶ Ἰούδᾳ καὶ Ἰερουσαλήμ· καὶ ἠρίθμησεν αὐτοὺς ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω, καὶ εὗρεν αὐτοὺς τριακοσίας χιλιάδας, δυνατοὺς ἐξελθεῖν εἰς πόλεμον, κρατοῦντας δόρυ καὶ θυρεόν.`
 
@@ -4866,7 +4866,7 @@
 
 - **Analytical (OAV):** And he hired from Israel one hundred thousand mighty-men of valor for one hundred talents of silver.
 - **Literary (OLV):** He also hired from Israel one hundred thousand mighty warriors of valor for one hundred talents of silver.
-- **Dynamic (ODV):** He also hired one hundred thousand seasoned warriors from Israel for one hundred talents of silver.
+- **Dynamic (ODV):** He also hired one hundred thousand fighting men from Israel for one hundred talents of silver.
 - *Exegetical Note:* Hebrew שָׂכַר (H7936, ‘hire’) introduces mercenaries from the northern kingdom of Israel (specified as Ephraim in v. 7). One hundred talents (כִּכַּר, H3603) of silver weighed roughly 3,400 kilograms (about 3.75 tons). In Chronicles, buying northern military aid repeats the same compromised policy for which Asa (16:7) and Jehoshaphat (19:2; 20:37) were rebuked.
 - *Septuagint (Swete LXX):* `καὶ ἐμισθώσατο ἀπὸ Ἰσραὴλ ἑκατὸν χιλιάδας, δυνατοὺς ἰσχύι, ἑκατὸν ταλάντων ἀργυρίου.`
 
@@ -4875,7 +4875,7 @@
 
 - **Analytical (OAV):** But [a] man of God came to him, saying, “O king, let not [the] army of Israel go with you, for YHWH is not with Israel—[with] all [the] sons of Ephraim.
 - **Literary (OLV):** But a man of God came to him and said, “O king, do not let the army of Israel go with you, for Yahweh is not with Israel—not with any of the people of Ephraim.
-- **Dynamic (ODV):** But a man of God came to him and warned, “Your Majesty, do not let the army of Israel march with you, because Yahweh is not with Israel—not with any of the Ephraimites.
+- **Dynamic (ODV):** But a man of God came to him and warned, “Your Majesty, do not let Israel’s army march with you. Yahweh is not with Israel, nor with any of the Ephraimites.
 - *Exegetical Note:* Opens the unnamed prophet’s warning (vv. 7–8). The title אִישׁ הָאֱלֹהִים (‘man of God’, H376 + H430) is an established prophetic designation (cf. 11:2; 1 Kgs 13:1). Vocative הַמֶּלֶךְ (‘O king’) uses the definite article. The closing appositive כֹּל בְּנֵי אֶפְרָיִם (‘all the sons of Ephraim’) defines ‘Israel’ specifically as the idolatrous northern kingdom.
 - *Septuagint (Swete LXX):* `καὶ ἄνθρωπος τοῦ θεοῦ ἦλθεν πρὸς αὐτὸν λέγων Βασιλεῦ, οὐ πορεύσεται μετὰ σοῦ δύναμις Ἰσραήλ, ὅτι οὐκ ἔστιν Κύριος μετὰ Ἰσραὴλ πάντων τῶν υἱῶν Ἐφράιμ.`
 
@@ -4884,7 +4884,7 @@
 
 - **Analytical (OAV):** Rather, go [by] yourself, act, be-strong for the battle; [otherwise] God will cause-you-to-stumble before [an] enemy, for there-is power in God to help and to cause-to-stumble.”
 - **Literary (OLV):** Even if you go, act boldly, and be strong for battle, God will still cast you down before the enemy; for God has power to help and to cast down.”
-- **Dynamic (ODV):** Even if you march out with them and fight courageously in battle, God will bring you down before your enemies, for God has the power both to help and to overthrow.”
+- **Dynamic (ODV):** Even if you go with them and fight bravely, God will bring you down before your enemies. God has the power both to help and to overthrow.”
 - *Exegetical Note:* Concludes the prophet’s warning (begun in v. 7). The terse Hebrew syntax כִּי אִם־בֹּא אַתָּה עֲשֵׂה חֲזַק לַמִּלְחָמָה יַכְשִׁילְךָ הָאֱלֹהִים poses a well-known interpretive crux. Taken ironically and concessively (‘Even if you go [with them], act, and be strong for battle, God will make you stumble,’ matching Swete’s Septuagint ὅτι ἐὰν ὑπολάβῃς κατισχῦσαι ἐν τούτοις, καὶ τροπώσεταί σε Κύριος, ‘for if you suppose you will prevail with these, the Lord will rout you’), it underscores the futility of northern mercenaries. Alternatively, taking כִּי אִם as strongly adversative (‘Rather, go alone, act, be strong for battle; [otherwise] God will make you stumble’) yields a positive command to fight without Israel. Noun כֹּחַ (H3581) means ‘power/strength.’ Hiphil כָּשַׁל (H3782, ‘cause to stumble / bring down’) anticipates the spiritual downfall theme of 28:23.
 - *Septuagint (Swete LXX):* `ὅτι ἐὰν ὑπολάβῃς κατισχῦσαι ἐν τούτοις, καὶ τροπώσεταί σε Κύριος ἐναντίον τῶν ἐχθρῶν, ὅτι ἐστὶν παρὰ Κυρίου καὶ ἰσχῦσαι καὶ τροπώσασθαι.`
 
@@ -4893,7 +4893,7 @@
 
 - **Analytical (OAV):** And Amaziah said to [the] man of God, “And what [is] to-be-done concerning the hundred talents which I have given to [the] troop of Israel?” And [the] man of God said, “YHWH has [it in his power] to give to you much more than this.”
 - **Literary (OLV):** And Amaziah said to the man of God, “But what are we to do about the hundred talents that I have given to the army of Israel?” The man of God answered, “Yahweh is able to give you much more than this.”
-- **Dynamic (ODV):** Amaziah asked the man of God, “What about the hundred talents of silver I already paid to the Israelite troops?” The man of God replied, “Yahweh is able to give you far more than that.”
+- **Dynamic (ODV):** Amaziah asked the man of God, “What about the hundred talents of silver I paid Israel’s troops?” The prophet replied, “Yahweh can give you far more than that.”
 - *Exegetical Note:* Amaziah’s pragmatic objection וּמַה־לַּעֲשׂוֹת (literally ‘and what [is there] to do?’) focuses on the sunk financial cost of the mercenaries (לִגְדוּד יִשְׂרָאֵל, ‘to the troop of Israel’, H1416). The prophet’s concise reply יֵשׁ לַיהוָה לָתֶת (existential particle יֵשׁ H3426 + לְ + infinitive construct, literally ‘there is to Yahweh to give’ = ‘Yahweh has it within his power/resources to give’) employs Hiphil infinitive absolute הַרְבֵּה (רָבָה H7235) adverbially for ‘much more.’
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἀμασίας τῷ ἀνθρώπῳ τοῦ θεοῦ Καὶ τί ποιήσω τὰ ἑκατὸν τάλαντα ἃ ἔδωκα τῇ δυνάμει Ἰσραήλ; καὶ εἶπεν ὁ ἄνθρωπος τοῦ θεοῦ Ἔστιν τῷ κυρίῳ δοῦναί σοι πλεῖστα τούτων.`
 
@@ -4902,7 +4902,7 @@
 
 - **Analytical (OAV):** So Amaziah separated them—[namely] the troop that had come to him from Ephraim—to go to their [own] place; and their anger burned exceedingly against Judah, and they returned to their [own] place in fierceness of anger.
 - **Literary (OLV):** Then Amaziah dismissed the troop that had come to him from Ephraim, sending them home. Their anger burned fiercely against Judah, and they returned home in blazing wrath.
-- **Dynamic (ODV):** So Amaziah dismissed the troops who had come to him from Ephraim and sent them home. They became furious with Judah and marched back home in a blazing rage.
+- **Dynamic (ODV):** So Amaziah dismissed the troops from Ephraim and sent them home. Furious with Judah, they marched back home in fierce anger.
 - *Exegetical Note:* Hiphil וַיַּבְדִּילֵם (בָּדַל H914, ‘separated/dismissed them’) is followed by a Late Biblical Hebrew uncontracted definite article after a preposition, לְהַגְּדוּד (‘namely, the troop’), marking the appositional direct object. The double wrath expression וַיִּחַר אַפָּם מְאֹד (‘their anger burned exceedingly’, H2734 + H639) and בָּחֳרִי־אָף (‘in burning anger’, H2750 + H639) explains their vengeful raid in v. 13.
 - *Septuagint (Swete LXX):* `καὶ διεχώρισεν Ἀμασείας τῇ δυνάμει τῇ ἐλθούσῃ πρὸς αὐτὸν ἀπὸ Ἐφράιμ ἀπελθεῖν εἰς τὸν τόπον αὐτῶν· καὶ ἐθυμώθησαν σφόδρα ἐπὶ Ἰούδαν, καὶ ἐπέστρεψαν εἰς τὸν τόπον αὐτῶν ἐν ὀργῇ θυμοῦ.`
 
@@ -4911,7 +4911,7 @@
 
 - **Analytical (OAV):** And Amaziah strengthened-himself and led his people, and he went [to the] Valley of Salt and struck [the] sons of Seir, ten thousand.
 - **Literary (OLV):** Then Amaziah took courage and led out his people, and he went to the Valley of Salt and struck down ten thousand men of Seir.
-- **Dynamic (ODV):** Amaziah then gathered his courage and led his own troops to the Valley of Salt, where he struck down ten thousand men of Seir.
+- **Dynamic (ODV):** Amaziah took courage and led his troops to the Valley of Salt, where he struck down ten thousand men of Seir.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 7 in ch. 25). Parallels 2 Kgs 14:7a, substituting בְּנֵי־שֵׂעִיר (‘sons/people of Seir’, H8165, the mountainous Edomite heartland) for ‘Edom’ in Kings. Hithpael הִתְחַזַּק (חָזַק H2388, ‘strengthened himself / took courage’) shows Amaziah obeying the prophet’s charge to trust Yahweh without northern aid. The Valley of Salt (גֵּיא הַמֶּלַח, H1516 + H4417) lies south of the Salt Sea along the northern edge of the Arabah.
 - *Septuagint (Swete LXX):* `καὶ Ἀμασείας κατίσχυσεν καὶ παρέλαβεν τὸν λαὸν αὐτοῦ, καὶ ἐπορεύθη εἰς τὴν κοιλάδα τῶν ἁλῶν, καὶ ἐπάταξεν ἐκεῖ τοὺς υἱοὺς Σηεὶρ δέκα χιλιάδας.`
 
@@ -4920,7 +4920,7 @@
 
 - **Analytical (OAV):** And ten thousand alive [the] sons of Judah took-captive, and they brought them to [the] top of the crag and cast them down from [the] top of the crag, so that all of them were dashed-open.
 - **Literary (OLV):** The people of Judah also captured ten thousand alive, brought them to the top of the cliff, and hurled them down from the top of the cliff, so that all of them were dashed to pieces.
-- **Dynamic (ODV):** The Judeans captured another ten thousand men alive, marched them to the top of a steep cliff, and threw them off so that every one of them was dashed to pieces.
+- **Dynamic (ODV):** The Judeans captured ten thousand more alive, marched them to the top of a steep cliff, and threw them off, dashing them all to pieces.
 - *Exegetical Note:* Unique to Chronicles, elaborating the notice in 2 Kgs 14:7 that Amaziah captured Sela (הַסֶּלַע, ‘the rock/crag’, H5553; here treated as a cliff-top precipice, Swete τοῦ κρημνοῦ). Adjective חַיִּים (חַי H2416) means ‘alive’ (Swete ἐζώγρησαν, ‘captured alive’). Niphal נִבְקָעוּ (בָּקַע H1234, ‘split/burst open’) vividly depicts the fatal impact.
 - *Septuagint (Swete LXX):* `καὶ δέκα χιλιάδας ἐζώγρησαν οἱ υἱοὶ Ἰούδα, καὶ ἔφερον αὐτοὺς ἐπὶ τὸ ἄκρον τοῦ κρημνοῦ, καὶ κατεκρήμνιζον αὐτοὺς ἀπὸ τοῦ ἄκρου τοῦ κρημνοῦ, καὶ πάντες διερρήγνυντο.`
 
@@ -4929,7 +4929,7 @@
 
 - **Analytical (OAV):** Now [the] men of the troop whom Amaziah had sent-back from going with him to the battle raided against [the] cities of Judah, from Samaria even to Beth-horon, and struck of them three thousand and plundered great spoil.
 - **Literary (OLV):** Meanwhile, the men of the troop whom Amaziah had sent back from going with him to battle raided the cities of Judah, from Samaria to Beth-horon; they struck down three thousand people and carried off much plunder.
-- **Dynamic (ODV):** Meanwhile, the Israelite troops whom Amaziah had dismissed from joining him in battle raided the towns of Judah from Samaria to Beth-horon, killing three thousand people and carrying off huge amounts of plunder.
+- **Dynamic (ODV):** Meanwhile, the Israelite troops Amaziah had dismissed raided Judah’s towns from Samaria to Beth-horon. They killed three thousand people and carried off heavy plunder.
 - *Exegetical Note:* Masoretic paragraph start (4th of 7 in ch. 25). Unique to Chronicles. While Amaziah’s army campaigned far to the south in Edom, the furious dismissed northern mercenaries (בְנֵי הַגְּדוּד, literally ‘sons of the troop’) swept from Samaria down to Beth-horon (בֵּית חוֹרוֹן, H1032, guarding the strategic ascent toward Jerusalem along the Ephraim–Benjamin border). Verb פָּשַׁט (H6584) denotes a sudden military raid.
 - *Septuagint (Swete LXX):* `καὶ υἱοὶ τῆς δυνάμεως οὓς ἀπέστρεψεν Ἀμασείας τοῦ μὴ εὑρεθῆναι μετ᾽ αὐτοῦ εἰς πόλεμον, καὶ ἐπέθεντο ἐπὶ τὰς πόλεις Ἰούδα ἀπὸ Σαμαρείας ἕως Βαιθωρών, καὶ ἐπάταξεν ἐν αὐτοῖς τρεῖς χιλιάδας καὶ ἐσκύλευσεν σκῦλα πολλά.`
 
@@ -4940,7 +4940,7 @@
 
 - **Analytical (OAV):** And it came-to-be, after Amaziah’s coming from striking the Edomites, that he brought the gods of [the] sons of Seir and set them up for himself as gods, and before them he would bow-down, and to them he would burn-incense.
 - **Literary (OLV):** After Amaziah came back from slaughtering the Edomites, he brought the gods of the people of Seir, set them up as his own gods, bowed down before them, and made offerings to them.
-- **Dynamic (ODV):** When Amaziah returned from defeating the Edomites, he brought back the gods of the people of Seir and set them up as his own gods, bowing down before them and burning offerings to them.
+- **Dynamic (ODV):** When Amaziah returned from defeating the Edomites, he brought back the gods of Seir. He set them up as his own gods, bowing down and burning offerings to them.
 - *Exegetical Note:* Masoretic paragraph start (5th of 7 in ch. 25). Verses 14–16 are unique to Chronicles, supplying the theological cause behind Amaziah’s subsequent disastrous war with Joash (2 Kgs 14:8–14). Although conquering kings in the ancient Near East routinely carried off defeated nations’ divine statues as trophies of triumph, Amaziah absurdly enthrones them as his own deities. The closing yiqtol verbs יִשְׁתַּחֲוֶה (שָׁחָה H7812, ‘bow down’) and יְקַטֵּר (קָטַר H6999, ‘make offerings / burn incense’) convey ongoing, habitual veneration.
 - *Septuagint (Swete LXX):* `Καὶ ἐγένετο μετὰ τὸ ἐλθεῖν Ἀμασείαν πατάξαντος τὴν Ἰδουμαίαν, καὶ ἤνεγκεν πρὸς αὐτοὺς τοὺς θεὺς υἱῶν Σηείρ, καὶ ἔστησεν αὐτοὺς αὑτῷ εἰς θεούς, καὶ ἔστησεν ἐναντίον αὐτῶν προσκυνεῖν, καὶ αὐτὸς αὐτοῖς ἔθυεν.`
 
@@ -4949,7 +4949,7 @@
 
 - **Analytical (OAV):** Therefore [the] anger of YHWH burned against Amaziah, and he sent to him [a] prophet, who said to him, “Why have you sought the gods of the people who did not deliver their [own] people from your hand?”
 - **Literary (OLV):** Therefore the anger of Yahweh burned against Amaziah, and he sent him a prophet, who said, “Why have you sought the gods of a people who could not deliver their own people from your hand?”
-- **Dynamic (ODV):** Therefore the anger of Yahweh burned against Amaziah, and he sent a prophet to ask him, “Why have you turned to the gods of a people who could not even rescue their own people from your hand?”
+- **Dynamic (ODV):** Yahweh’s anger burned against Amaziah. He sent a prophet to ask him, “Why turn to the gods of a nation that could not rescue its own people from your hand?”
 - *Exegetical Note:* Hebrew וַיִּחַר־אַף יְהוָה (חָרָה H2734 + noun אַף H639, ‘anger/nostril’) is the classic covenant idiom ‘the anger of Yahweh burned’ (corroborated by Swete ἐγένετο ὀργὴ Κυρίου). The prophet’s incisive irony exposes the folly of seeking (דָּרַשׁ H1875, Chronicles’ key verb of religious allegiance) conquered deities unable to rescue (הִצִּילוּ, Hiphil נָצַל H5337) their own worshipers. Swete’s Septuagint reads plural ‘prophets’ (προφήτας) in place of MT singular נָבִיא.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὀργὴ Κυρίου ἐπὶ Ἀμασείαν, καὶ ἀπέστειλεν αὐτῷ προφήτας καὶ εἶπαν αὐτῷ Τί ἐζήτησας τοὺς θεοὺς τοῦ λαοῦ οἳ οὐκ ἐξείλαντο τὸν λαὸν αὐτῶν ἐκ χειρός σου;`
 
@@ -4958,7 +4958,7 @@
 
 - **Analytical (OAV):** And it came-to-be, as he was speaking to him, that he said to him, “Have we appointed you as [a] counselor to the king? Cease for yourself! Why should they strike you down?” So the prophet ceased and said, “I know that God has counseled to destroy you, because you have done this and have not listened to my counsel.”
 - **Literary (OLV):** As he was speaking to him, the king said to him, “Have we made you a royal counselor? Stop! Why should you be put to death?” So the prophet stopped, saying, “I know that God has determined to destroy you, because you have done this and have not listened to my counsel.”
-- **Dynamic (ODV):** While the prophet was still speaking, the king interrupted him: “Have we appointed you as a royal adviser? Stop talking, or you will be struck down!” So the prophet stopped, adding, “I know that God has decided to destroy you, because you have done this and refused to listen to my advice.”
+- **Dynamic (ODV):** While the prophet was still speaking, the king interrupted him. “Have we appointed you a royal adviser? Stop talking, or you’ll be struck down!” The prophet stopped, adding, “I know God has decided to destroy you, because you did this and refused my advice.”
 - *Exegetical Note:* Constructed around an incisive three-part Hebrew wordplay on the root יָעַץ (‘counsel/advise/determine’, H3289/H6098): Amaziah sarcastically asks whether the court made the prophet a יוֹעֵץ (‘counselor’), and the silenced prophet replies that God himself has יָעַץ (‘counseled/determined’) to destroy him because he rejected the prophet’s עֵצָה (‘counsel’)—a pun extending into v. 17 when Amaziah ‘took counsel’ (וַיִּוָּעַץ) with human advisers instead. Verb חָדַל (H2308, ‘cease/stop’) is likewise echoed from the king’s threat (‘Stop!’) to the prophet’s response (‘So the prophet stopped’). First-person plural נְתַנּוּךָ (‘have we appointed you’) reflects royal speech (Swete singular δέδωκά σε), and indefinite plural יַכּוּךָ (‘why should they strike you down?’) threatens immediate execution by the royal guard. A Masoretic paseq vertical divider highlights the pause in this confrontation.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ἐν τῷ λαλῆσαι αὐτῷ, καὶ εἶπεν αὐτῷ Μὴ σύμβουλον τοῦ βασιλέως δέδωκά σε; πρόσεχε μὴ μαστιγωθῇς. καὶ ἐσιώπησεν ὁ προφήτης, καὶ εἶπεν ὅτι Γινώσκω ὅτι ἐβούλετο ἐπὶ σοὶ τοῦ καταφθεῖραί σε, ὅτι ἐποίησας τοῦτο καὶ οὐκ ἐπήκουσας τῆς συμβουλίας μου.`
 
@@ -4970,7 +4970,7 @@
 - *Ketiv/Qere:* Ketiv `לך` / Qere `לְכָה`
 - **Analytical (OAV):** Then Amaziah king of Judah took-counsel and sent to Joash son of Jehoahaz, son of Jehu, king of Israel, saying, “Come, let us look [one another in the] face.”
 - **Literary (OLV):** Then Amaziah king of Judah took counsel and sent word to Joash son of Jehoahaz, son of Jehu, king of Israel, saying, “Come, let us face one another in battle.”
-- **Dynamic (ODV):** After consulting his advisers, Amaziah king of Judah sent a message to Joash son of Jehoahaz, grandson of Jehu, king of Israel: “Come out, and let us meet face to face in battle.”
+- **Dynamic (ODV):** After consulting his advisers, King Amaziah of Judah challenged King Joash of Israel, son of Jehoahaz and grandson of Jehu. “Come out, and let’s meet face to face in battle.”
 - *Exegetical Note:* Masoretic paragraph start (6th of 7 in ch. 25). Parallels 2 Kgs 14:8, adding the ironic Niphal opening וַיִּוָּעַץ (‘took counsel’, יָעַץ H3289) right after Amaziah spurned God’s counsel in v. 16. Masoretic Ketiv/Qere: Ketiv לך (‘come’, standard imperative) vs. Qere לְכָה (lengthened emphatic imperative with paragogic he, matching 2 Kgs 14:8; the translation follows the Qere). The reciprocal Hithpael idiom נִתְרָאֶה פָנִים (literally ‘let us look at one another’s faces’, רָאָה H7200) is a formal military challenge. Notably, Codex Vaticanus (Swete’s Septuagint) preserves only the opening clause Καὶ ἐβουλεύσατο Ἀμασείας (‘And Amaziah took counsel’), omitting the rest of the verse.
 - *Septuagint (Swete LXX):* `Καὶ ἐβουλεύσατο Ἀμασείας.`
 
@@ -4979,7 +4979,7 @@
 
 - **Analytical (OAV):** And Joash king of Israel sent to Amaziah king of Judah, saying, “The thistle that [was] in Lebanon sent to the cedar that [was] in Lebanon, saying, ‘Give your daughter to my son as [a] wife’; and [a] wild-beast of the field that [was] in Lebanon passed-by and trampled the thistle.
 - **Literary (OLV):** Then Joash king of Israel replied to Amaziah king of Judah: “A thistle in Lebanon sent a message to a cedar in Lebanon, ‘Give your daughter to my son as a wife.’ Just then a wild beast of Lebanon came through and trampled the thistle.
-- **Dynamic (ODV):** Joash king of Israel sent this reply to Amaziah king of Judah: “A thistle growing in Lebanon once sent a message to a cedar in Lebanon: ‘Give your daughter to my son in marriage.’ Right then a wild animal in Lebanon came past and crushed the thistle underfoot.
+- **Dynamic (ODV):** King Joash of Israel sent this reply to King Amaziah of Judah. “A thistle in Lebanon told a cedar in Lebanon, ‘Give your daughter to my son.’ A wild animal in Lebanon then passed by and trampled the thistle.
 - *Exegetical Note:* Parallels 2 Kgs 14:9, opening Joash’s scornful reply (vv. 18–19) with a prose political fable contrasting Judah as a lowly thistle (הַחוֹחַ, H2336, ‘thistle/bramble’; Swete transliterates it twice as χοζεὶ and ἁχούχ) with northern Israel as a towering cedar of Lebanon (הָאֶרֶז, H730). Construct חַיַּת הַשָּׂדֶה (H2416 + H7704) denotes a ‘wild beast of the field’ (Swete plural τὰ θηρία τοῦ ἀγροῦ).
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν Ἰωὰς βασιλεὺς Ἰσραὴλ πρὸς Ἀμασείαν βασιλέα Ἰούδα λέγων Ὁ χοζεὶ ἐν τῷ Λιβάνῳ ἀπέστειλεν πρὸς τὴν κέδρον τὴν ἐν τῷ Λιβάνῳ λέγων Δὸς τὴν θυγατέρα σου τῷ υἱῷ μου εἰς γυναῖκα, καὶ ἰδοὺ ἐλεύσεται τὰ θηρία τοῦ ἀγροῦ τὰ ἐν τῷ Λιβάνῳ· καὶ ἦλθαν τὰ θηρία καὶ κατεπάτησαν τὸν ἁχούχ.`
 
@@ -4988,7 +4988,7 @@
 
 - **Analytical (OAV):** You have said, ‘Behold, you have struck Edom,’ and your heart has lifted you up to boast. Now stay in your house! Why should you stir-up-strife with disaster, so that you fall—you and Judah with you?”
 - **Literary (OLV):** You say, ‘See, you have struck down Edom,’ and your heart has lifted you up in pride to boast. Now stay at home! Why provoke disaster so that you fall, both you and Judah with you?”
-- **Dynamic (ODV):** You keep telling yourself that you defeated Edom, and your pride has carried you away to boast. Stay at home! Why invite disaster that will bring down both you and Judah with you?”
+- **Dynamic (ODV):** You tell yourself you defeated Edom, and your pride pushes you to boast. Stay home! Why invite disaster that will bring down both you and Judah?”
 - *Exegetical Note:* Concludes Joash’s reply (begun in v. 18), paralleling 2 Kgs 14:10. Hebrew אָמַרְתָּ הִנֵּה הִכִּיתָ אֶת־אֱדוֹם blends direct and indirect quotation by keeping second-person הִכִּיתָ (‘you have struck’) inside Amaziah’s imagined boast (contrast the infinitive absolute הַכֵּה הִכִּיתָ in 2 Kgs 14:10). Hiphil infinitive לְהַכְבִּיד (כָּבַד H3513, ‘to boast / seek glory’, replacing Kings’ Niphal imperative ‘enjoy your glory’) is rendered by Swete as ἡ καρδία ἡ βαρεῖα (‘the heavy/arrogant heart’). Hithpael תִתְגָּרֶה (גָּרָה H1624) means ‘provoke/engage in strife.’ Final עִמָּךְ (‘with you’) carries pausal second-person masculine singular vocalization addressed to King Amaziah.
 - *Septuagint (Swete LXX):* `εἶπας Ἰδοὺ ἐπάταξας τὴν Ἰδουμαίαν, καὶ ἐπαίρει σε ἡ καρδία ἡ βαρεῖα· νῦν κάθησο ἐν οἴκῳ σου, καὶ ἵνα τί συμβάλλεις ἐν κακίᾳ, καὶ πεσῇ σὺ καὶ Ἰούδας μετὰ σοῦ;`
 
@@ -4997,7 +4997,7 @@
 
 - **Analytical (OAV):** But Amaziah would not listen, for it [was] from God, in-order to give them into [the enemy’s] hand, because they had sought the gods of Edom.
 - **Literary (OLV):** But Amaziah would not listen, for it was of God’s doing, in order to hand them over to their enemies, because they had sought the gods of Edom.
-- **Dynamic (ODV):** Yet Amaziah refused to listen, because God had ordained this turn of events to hand them over to defeat, since they had turned to the gods of Edom.
+- **Dynamic (ODV):** Yet Amaziah refused to listen. God had ordained this turn of events to hand them over to defeat, because they had turned to the gods of Edom.
 - *Exegetical Note:* Parallels 2 Kgs 14:11a, adding the Chronicler’s explicit theological explanation: כִּי מֵהָאֱלֹהִים הִיא (‘for it was from God’, feminine pronoun הִיא referring to the turn of events, echoing 10:15). The elliptical phrase לְמַעַן תִּתָּם בְּיָד (literally ‘in order to give them into [a] hand’, Swete εἰς χεῖρας) implies delivery into the enemy’s power as covenant judgment for seeking (דָרְשׁוּ, H1875) Edom’s deities.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἤκουσεν Ἀμασείας, ὅτι παρὰ Κυρίου ἐγένετο τοῦ παραδοῦναι αὐτὸν εἰς χεῖρας, ὅτι ἐξεζήτησεν τοὺς θεοὺς τῶν Ἰδουμαίων.`
 
@@ -5024,7 +5024,7 @@
 
 - **Analytical (OAV):** And Amaziah king of Judah, son of Joash, son of Jehoahaz, Joash king of Israel captured at Beth-shemesh; and he brought him [to] Jerusalem and broke-down [a section] in [the] wall of Jerusalem from [the] Gate of Ephraim to [the] Turning Gate, four hundred cubits.
 - **Literary (OLV):** And Joash king of Israel captured Amaziah king of Judah, son of Joash, son of Jehoahaz, at Beth-shemesh. He brought him to Jerusalem and broke down the wall of Jerusalem from the Ephraim Gate to the Corner Gate, four hundred cubits.
-- **Dynamic (ODV):** Joash king of Israel captured Amaziah king of Judah, son of Joash and grandson of Jehoahaz, at Beth-shemesh. He brought him to Jerusalem and tore down a four-hundred-cubit section of Jerusalem’s wall, stretching from the Ephraim Gate to the Corner Gate.
+- **Dynamic (ODV):** King Joash of Israel captured King Amaziah of Judah, son of Joash and grandson of Jehoahaz, at Beth-shemesh. He brought him to Jerusalem and tore down four hundred cubits of its wall, from the Ephraim Gate to the Corner Gate.
 - *Exegetical Note:* Parallels 2 Kgs 14:13 with two distinctive textual details: (1) Amaziah’s grandfather Ahaziah (אֲחַזְיָהוּ in 2 Kgs 14:13) is called by the Chronicler’s inverted synonymous name יְהוֹאָחָז (‘Jehoahaz’, cf. 21:17; 22:1; Swete omits the grandfather’s name here); (2) the northwest gate is written שַׁעַר הַפּוֹנֶה (‘the Turning Gate’, Qal participle of פָּנָה H6437), a variant of שַׁעַר הַפִּנָּה (‘the Corner Gate’, 2 Kgs 14:13; 2 Chr 26:9; Swete πύλης γωνίας). Four hundred cubits (אַמָּה, H520) equals roughly 180 meters (600 feet), leaving Jerusalem’s vulnerable northern wall breached.
 - *Septuagint (Swete LXX):* `καὶ τὸν Ἀμασείαν βασιλέα Ἰούδα τὸν τοῦ Ἰωὰς κατέλαβεν Ἰωὰς βασιλεὺς Ἰσραὴλ ἐν Βαιθσάμυς, καὶ εἰσήγαγεν αὐτοὺς εἰς Ἰερουσαλήμ, καὶ κατέσπασεν ἀπὸ τοῦ τείχους Ἰερουσαλὴμ ἀπὸ πύλης Ἐφράιμ ἕως πύλης γωνίας τετρακοσίους πήχεις.`
 
@@ -5033,7 +5033,7 @@
 
 - **Analytical (OAV):** And [he took] all the gold and the silver and all the vessels found in [the] house of God with Obed-edom, and [the] treasuries of [the] house of the king, and [the] sons of the pledges; and he returned [to] Samaria.
 - **Literary (OLV):** And he took all the gold and silver and all the vessels found in the house of God in the care of Obed-edom, along with the treasuries of the king’s house and hostages as well, and returned to Samaria.
-- **Dynamic (ODV):** He seized all the gold and silver, all the vessels found in the temple of God under the care of Obed-edom, and the royal palace treasuries, along with hostages, and then returned to Samaria.
+- **Dynamic (ODV):** He seized all the gold and silver, the vessels in God’s temple cared for by Obed-edom, and the palace treasuries. Taking hostages as well, he returned to Samaria.
 - *Exegetical Note:* Parallels 2 Kgs 14:14, where the finite verb וְלָקַח (‘and he took’) explicitly governs the list of direct objects (implied here in MT and Swete). Chronicles uniquely adds עִם־עֹבֵד אֱדוֹם (‘in the custody of Obed-edom’, Swete παρὰ τῷ Ἰαβδεδὸμ), referring to the Levitical gatekeeper family assigned to guard the temple storehouses (1 Chr 26:15). The idiom בְּנֵי הַתַּעֲרֻבוֹת (literally ‘sons of the pledges’, H8594) denotes royal or noble hostages taken as security for Judah’s submission.
 - *Septuagint (Swete LXX):* `καὶ πᾶν τὸ χρυσίον καὶ τὸ ἀργύριον καὶ πάντα τὰ σκεύη τὰ εὑρεθέντα ἐν οἴκῳ Κυρίου καὶ παρὰ τῷ Ἰαβδεδὸμ καὶ τοὺς θησαυροὺς οἴκου τοῦ βασιλέως καὶ τοὺς υἱοὺς τῶν συμμίξεων, καὶ ἐπέστρεψεν εἰς Σαμάρειαν.`
 
@@ -5062,7 +5062,7 @@
 
 - **Analytical (OAV):** And from [the] time that Amaziah turned-aside from after YHWH, they conspired against him [a] conspiracy in Jerusalem, and he fled to Lachish; and they sent after him to Lachish and put him to death there.
 - **Literary (OLV):** From the time that Amaziah turned away from following Yahweh, they formed a conspiracy against him in Jerusalem, and he fled to Lachish. But they sent men after him to Lachish and put him to death there.
-- **Dynamic (ODV):** From the time Amaziah turned away from following Yahweh, conspirators plotted against him in Jerusalem. He fled to Lachish, but they sent men after him to Lachish and assassinated him there.
+- **Dynamic (ODV):** From the time Amaziah turned away from Yahweh, conspirators plotted against him in Jerusalem. He fled to Lachish, but they sent men after him and assassinated him there.
 - *Exegetical Note:* Parallels 2 Kgs 14:19, introducing the conspiracy with the Chronicler’s distinctive theological temporal clause וּמֵעֵת אֲשֶׁר־סָר אֲמַצְיָהוּ מֵאַחֲרֵי יְהוָה (‘from the time that Amaziah turned aside from following Yahweh’, סוּר H5493), linking his eventual murder directly to his idolatry after the Edom campaign. Lachish (לָכִישׁ, H3923, modern Tel Lachish) was Judah’s chief fortified stronghold in the Shephelah.
 - *Septuagint (Swete LXX):* `καὶ ἐν τῷ καιρῷ ᾧ ἀπέστη Ἀμασείας ἀπὸ Κυρίου, καὶ ἐπέθεντο αὐτῷ ἐπίθεσιν, καὶ ἔφυγεν ἀπὸ Ἰερουσαλὴμ εἰς Λαχείς· καὶ ἀπέστειλεν κατόπισθεν αὐτοῦ εἰς Λαχείς, καὶ ἐθανάτωσεν αὐτὸν ἐκεῖ.`
 
@@ -5084,7 +5084,7 @@
 
 - **Analytical (OAV):** And all [the] people of Judah took Uzziah, and he [was a] son of sixteen years, and made him king in-place-of his father Amaziah.
 - **Literary (OLV):** Then all the people of Judah took Uzziah, who was sixteen years old, and made him king in place of his father Amaziah.
-- **Dynamic (ODV):** Then all the people of Judah took sixteen-year-old Uzziah and made him king to succeed his father Amaziah.
+- **Dynamic (ODV):** The people of Judah took sixteen-year-old Uzziah and made him king in place of his father Amaziah.
 - *Exegetical Note:* Masoretic paragraph start (1st of 4 in ch. 26: vv. 1, 3, 6, 11). Chapter 26 overview: 23 prose verses (369 Hebrew words), 10 occurrences of the Tetragrammaton (H3068: vv. 4, 5, 16 [2×], 17, 18 [2×], 19, 20, 21), 6 occurrences of Elohim (H430: vv. 5 [3×], 7, 16, 18), zero occurrences of H3069, H3050, or H136, 4 Ketiv/Qere pairs (vv. 3, 7, 11, 21), 5 skin-disease occurrences (H6883/H6879: vv. 19, 20, 21 [2×], 23), and full 23/23 coverage in Swete’s Septuagint. Parallels 2 Kgs 14:21, where the king is called Azariah (עֲזַרְיָה), though Kings also uses Uzziah (עֻזִּיָּהוּ, H5818, ‘Yahweh is my strength’) in 2 Kgs 15:13, 30, 32. Swete’s Septuagint reads ‘the people of the land’ (τῆς γῆς) and inadvertently confuses the king’s name as Ὀχοζείαν (‘Ahaziah’) before shifting to Ὀζείας (‘Uzziah’) from v. 3 onward.
 - *Septuagint (Swete LXX):* `Καὶ ἔλαβεν πᾶς ὁ λαὸς τῆς γῆς τὸν Ὀχοζείαν, καὶ αὐτὸς δέκα καὶ ἓξ ἐτῶν, καὶ ἐβασίλευσαν αὐτὸν ἀντὶ τοῦ πατρὸς αὐτοῦ Ἀμασείου.`
 
@@ -5121,7 +5121,7 @@
 
 - **Analytical (OAV):** And he set-himself to seek God in [the] days of Zechariah, who had-understanding in [the] visions of God; and in [the] days of his seeking YHWH, God caused him to prosper.
 - **Literary (OLV):** He set himself to seek God in the days of Zechariah, who had understanding in the visions of God; and as long as he sought Yahweh, God made him prosper.
-- **Dynamic (ODV):** He devoted himself to seeking God during the lifetime of Zechariah, who had insight into the visions of God; and as long as Uzziah sought Yahweh, God gave him success.
+- **Dynamic (ODV):** He set himself to seek God during the lifetime of Zechariah, who understood the visions of God. As long as Uzziah sought Yahweh, God gave him success.
 - *Exegetical Note:* Verses 5–15 are unique to Chronicles, illustrating the book’s central theological principle: seeking Yahweh (דָּרַשׁ H1875, used twice here) brings divine blessing and prosperity (Hiphil הִצְלִיחוֹ, צָלַח H6743). The phrase וַיְהִי לִדְרֹשׁ (‘he set himself / persisted in seeking’) uses periphrastic הָיָה + לְ + infinitive. Zechariah (זְכַרְיָהוּ, H2148, otherwise unmentioned) is described as הַמֵּבִין בִּרְאֹת הָאֱלֹהִים (‘who had understanding/instructed in the visions [literally seeing] of God’, Hiphil participle בִּין H995 + Qal infinitive רָאָה H7200). Swete’s Septuagint reads ἐν φόβῳ Κυρίου (‘in the fear of the Lord’), reflecting the closely similar consonantal reading בְּיִרְאַת הָאֱלֹהִים (‘in the fear of God’).
 - *Septuagint (Swete LXX):* `καὶ ἦν ἐκζητῶν τὸν κύριον ἐν πάσαις ταῖς ἡμέραις Ζαχαρίου τοῦ συνιόντος ἐν φόβῳ Κυρίου, καὶ ἐν ταῖς ἡμέραις αὐτοῦ ἐζήτησεν τὸν κύριον, καὶ εὐόδωσεν αὐτῷ Κύριος.`
 
@@ -5151,7 +5151,7 @@
 
 - **Analytical (OAV):** And the Ammonites gave tribute to Uzziah, and his name went-out as-far-as [the] entrance of Egypt, for he grew-strong exceedingly.
 - **Literary (OLV):** The Ammonites paid tribute to Uzziah, and his fame spread even to the border of Egypt, for he became exceedingly strong.
-- **Dynamic (ODV):** The Ammonites paid tribute to Uzziah, and his reputation spread all the way to the border of Egypt, for he had grown remarkably powerful.
+- **Dynamic (ODV):** The Ammonites paid tribute to Uzziah, and his reputation spread to the border of Egypt, for he grew very powerful.
 - *Exegetical Note:* Noun מִנְחָה (H4503, ‘tribute/gift’) marks Ammonite vassalage east of the Jordan (Swete’s Septuagint reads οἱ Μειναῖοι, ‘the Meunites,’ echoing v. 7). The geographic expression עַד־לְבוֹא מִצְרַיִם (literally ‘as far as the coming-in/entrance of Egypt’, where the Leningrad Codex writes לְבוֹא as a distinct word following עַד־) marks the southwestern desert frontier at the Brook of Egypt. Intensive עַד־לְמָעְלָה (‘exceedingly’, literally ‘upward’, H4605) is a favored Chronicler superlative (cf. 16:12).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκαν οἱ Μειναῖοι δῶρα τῷ Ὀζείᾳ, καὶ ἦν τὸ ὄνομα αὐτοῦ ἕως εἰσόδου Αἰγύπτου, ὅτι κατίσχυσεν ἕως ἄνω.`
 
@@ -5169,7 +5169,7 @@
 
 - **Analytical (OAV):** And he built towers in the wilderness and hewed-out many cisterns, for he had much livestock, both in the Shephelah and in the plain, [and] plowmen and vinedressers in the hills and in the fertile-fields, for he was [a] lover of [the] ground.
 - **Literary (OLV):** He built towers in the wilderness and hewed out many cisterns, for he had large herds both in the Shephelah and on the plain, as well as farmers and vinedressers in the hills and in the fertile fields, for he loved the soil.
-- **Dynamic (ODV):** He built watchtowers in the wilderness and carved out many cisterns, because he owned vast herds of livestock both in the western foothills and on the plains. He also employed farmers and vinedressers in the hill country and in the fertile fields, for he had a deep love for agriculture.
+- **Dynamic (ODV):** He built watchtowers in the wilderness and carved many cisterns, for he owned large herds in the western foothills and on the plains. He also employed farmers and vinedressers in the hill country and fertile fields, for he loved agriculture.
 - *Exegetical Note:* Highlights Uzziah’s royal economic infrastructure across all four ecological zones of Judah: watchtowers and rock-cut cisterns (בֹּרוֹת, H953) in the wilderness (הַמִּדְבָּר, H4057); livestock (מִקְנֶה, H4735) in the Shephelah (שְׁפֵלָה, H8219, western foothills) and the plain (מִישׁוֹר, H4334, coastal flatland or Transjordanian plateau); and farmers (אִכָּרִים, H406) and vinedressers (כֹרְמִים, H3755) in the hill country and בַּכַּרְמֶל (‘in the fertile fields/orchards’ or the Judean district of Carmel, H3760; Swete ἐν τῷ Καρμήλῳ). The vivid characterization אֹהֵב אֲדָמָה (‘a lover of the ground/soil’, H157 + H127; Swete γεωργὸς ἦν, ‘he was a farmer’) appears nowhere else in the Hebrew Bible.
 - *Septuagint (Swete LXX):* `καὶ ᾠκοδόμησεν πύργους ἐν τῇ ἐρήμῳ, καὶ ἐλατόμησεν λάκκους πολλούς, ὅτι κτήνη πολλὰ ὑπῆρχεν αὐτῷ ἐν Σεφηλὰ καὶ ἐν τῇ πεδινῇ καὶ ἀμπελουργοὶ ἐν τῇ ὀρεινῇ καὶ ἐν τῷ Καρμήλῳ, ὅτι γεωργὸς ἦν.`
 
@@ -5179,7 +5179,7 @@
 - *Ketiv/Qere:* Ketiv `יעואל` / Qere `יְעִיאֵל`
 - **Analytical (OAV):** And Uzziah had [an] army making war, going-forth [to] military-service by troop, according-to [the] number of their muster by [the] hand of Jeiel the scribe and Maaseiah the officer, under [the] direction of Hananiah, one of [the] commanders of the king.
 - **Literary (OLV):** Moreover, Uzziah had an army of fighting men, ready to march to war in divisions according to the number of their enrollment made by Jeiel the scribe and Maaseiah the officer, under the direction of Hananiah, one of the king’s commanders.
-- **Dynamic (ODV):** Uzziah also maintained a well-trained fighting army organized to go to battle in divisions, according to the muster rolls kept by Jeiel the secretary and Maaseiah the officer, under the command of Hananiah, one of the king’s generals.
+- **Dynamic (ODV):** Uzziah maintained a trained army organized to march in divisions. Jeiel the secretary and Maaseiah the officer kept its muster rolls under Hananiah, one of the king’s commanders.
 - *Exegetical Note:* Masoretic paragraph start (4th of 4 in ch. 26). Masoretic Ketiv/Qere: Ketiv יעואל (‘Jeuel’) vs. Qere יְעִיאֵל (‘Jeiel’, H3273; the translation follows the Qere; Swete Ἰειὴλ). Administrative officials הַסּוֹפֵר (‘the scribe/secretary’, H5608) and הַשּׁוֹטֵר (‘the officer/registrar’, H7860; Swete τοῦ κριτοῦ, ‘the judge’) maintained the military muster list (פְּקֻדָּה, H6486) under royal commander Hananiah (חֲנַנְיָהוּ, H2608; Swete renders מִשָּׂרֵי הַמֶּלֶךְ as τοῦ διαδόχου τοῦ βασιλέως, ‘second to the king’).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο Ὀζείᾳ δυνάμεις ποιοῦσαι πόλεμον καὶ ἐκπορευόμεναι εἰς παράταξιν εἰς ἀριθμόν· καὶ ὁ ἀριθμὸς αὐτῶν διὰ χειρὸς Ἰειὴλ τοῦ γραμματέως καὶ Ἀμασαίου τοῦ κριτοῦ, διὰ χειρὸς Ἁνανίου τοῦ διαδόχου τοῦ βασιλέως.`
 
@@ -5197,7 +5197,7 @@
 
 - **Analytical (OAV):** And under their hand [was] an army force of three hundred thousand and seven thousand and five hundred, making war with mighty power to help the king against the enemy.
 - **Literary (OLV):** Under their command was a trained army of three hundred and seven thousand five hundred men, capable of waging war with mighty power to aid the king against the enemy.
-- **Dynamic (ODV):** Under their command was a force of three hundred and seven thousand five hundred fighting men, ready to wage war with great power to defend the king against any enemy.
+- **Dynamic (ODV):** Under their command stood three hundred and seven thousand five hundred fighting men, ready to wage war with power to defend the king against any enemy.
 - *Exegetical Note:* Construct חֵיל צָבָא (‘army force / trained military host’, H2426/H2428 + H6635) totals 307,500 troops—slightly exceeding Amaziah’s 300,000 in 25:5—acting בְּכֹחַ חָיִל (‘with mighty power/strength’, H3581 + H2428) to assist (לַעְזֹר, H5826) the king.
 - *Septuagint (Swete LXX):* `καὶ μετ᾽ αὐτῶν δύναμις πολεμικὴ τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι· οὗτοι οἱ ποιοῦντες πόλεμον ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους.`
 
@@ -5215,7 +5215,7 @@
 
 - **Analytical (OAV):** And he made in Jerusalem engines, [the] invention of [a] skillful-designer, to be upon the towers and upon the corners, to shoot with arrows and with great stones. And his name went-out even to afar, for he was marvelously helped until he became-strong.
 - **Literary (OLV):** In Jerusalem he made machines, invented by skillful men, to be mounted on the towers and the corners to shoot arrows and hurl great stones. And his fame spread far and wide, for he was marvelously helped until he became strong.
-- **Dynamic (ODV):** In Jerusalem he built defensive machines designed by skilled engineers to stand on the towers and wall corners, launching arrows and heavy stones. His fame spread far and wide, for he received extraordinary help from God until he became mighty.
+- **Dynamic (ODV):** In Jerusalem he built defensive machines, designed by skilled engineers, for the towers and wall corners to launch arrows and heavy stones. His fame spread far, for God helped him marvelously until he grew strong.
 - *Exegetical Note:* Features a striking threefold wordplay on the root חָשַׁב (‘devise/design’, H2803): חִשְּׁבֹנוֹת מַחֲשֶׁבֶת חוֹשֵׁב (‘engines/machines, the invention of a skillful designer’, H2810 + H4284 + H2803; Swete μηχανὰς μεμηχανευμένας λογιστοῦ), describing engineered defensive emplacements on Jerusalem’s towers and bastions (הַפִּנּוֹת) for archery and stone-hurling (infinitive לִירוֹא, יָרָה H3384). The closing summary כִּי־הִפְלִיא לְהֵעָזֵר (‘for he was marvelously helped’, Hiphil פָּלָא H6381 + Niphal infinitive עָזַר H5826) uses a divine passive pointing back to v. 7, while the final clause עַד כִּי־חָזָק (‘until he became strong’) sets up the tragic reversal in v. 16. A Masoretic paseq vertical divider accentuates the final cadence.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησεν ἐν Ἰερουσαλὴμ μηχανὰς μεμηχανευμένας λογιστοῦ, τοῦ εἶναι ἐπὶ τῶν πύργων καὶ ἐπὶ τῶν γωνιῶν βάλλειν βέλεσιν καὶ λίθοις μεγάλοις· καὶ ἠκούσθη ἡ κατασκευὴ αὐτῶν ἕως πόρρω, ὅτι ἐθαυμαστώθη τοῦ βοηθηθῆναι ἕως οὗ κατίσχυσεν.`
 
@@ -5226,7 +5226,7 @@
 
 - **Analytical (OAV):** But when he became-strong, his heart grew-high even to [his] destruction, and he acted-unfaithfully against YHWH his God; for he entered into [the] temple of YHWH to burn-incense upon [the] altar of the incense.
 - **Literary (OLV):** But when he grew strong, his heart became proud to his own ruin, and he acted unfaithfully against Yahweh his God. He entered the temple of Yahweh to burn incense on the altar of incense.
-- **Dynamic (ODV):** Yet once Uzziah grew powerful, his pride led to his downfall. He acted unfaithfully against Yahweh his God by entering the temple of Yahweh to burn incense on the altar of incense.
+- **Dynamic (ODV):** Yet once Uzziah grew strong, his pride led to his downfall. He acted unfaithfully against Yahweh his God by entering Yahweh’s temple to burn incense on the incense altar.
 - *Exegetical Note:* Marks the dramatic turning point of Uzziah’s reign, answering the question left unexplained in 2 Kgs 15:5 as to why Yahweh struck a faithful king with a skin disease. Noun כְחֶזְקָתוֹ (‘when he became strong’, H2393) links directly to חָזָק at the end of v. 15, while גָּבַהּ לִבּוֹ (‘his heart grew high/proud’, H1361 + H3820) parallels Hezekiah’s later temptation (32:25). Hiphil infinitive עַד־לְהַשְׁחִית (שָׁחַת H7843) denotes acting corruptly to one’s own ruin. Verb וַיִּמְעַל (מָעַל H4603, ‘acted unfaithfully/treacherously’) is the Chronicler’s technical term for sacrilegious covenant breach. Entering the main sanctuary hall (הֵיכַל יְהוָה, H1964) to burn incense on the golden altar (Exod 30:1–8) usurped an exclusively Aaronic priestly prerogative.
 - *Septuagint (Swete LXX):* `Καὶ ὡς κατίσχυσεν, ὑψώθη ἡ καρδία αὐτοῦ τοῦ καταφθεῖραι· καὶ ἠδίκησεν ἐν Κυρίῳ θεῷ αὐτοῦ, καὶ εἰσῆλθεν εἰς τὸν ναὸν Κυρίου θυμιᾶσαι ἐπὶ τὸ θυσιαστήριον τῶν θυμιαμάτων.`
 
@@ -5244,7 +5244,7 @@
 
 - **Analytical (OAV):** And they stood against Uzziah the king and said to him, “It [is] not for you, Uzziah, to burn-incense to YHWH, but rather for the priests, [the] sons of Aaron, who have been consecrated to burn-incense. Go-out from the sanctuary, for you have acted-unfaithfully, and it will not be for honor to you from YHWH God.”
 - **Literary (OLV):** They withstood King Uzziah and said to him, “It is not for you, Uzziah, to burn incense to Yahweh, but for the priests, the descendants of Aaron, who are consecrated to burn incense. Leave the sanctuary, for you have acted unfaithfully, and this will bring you no honor from Yahweh God.”
-- **Dynamic (ODV):** They confronted King Uzziah and told him, “It is not your place, Uzziah, to burn incense to Yahweh. That belongs only to the priests, the descendants of Aaron, who have been consecrated for this duty. Leave the sanctuary immediately! You have committed an act of unfaithfulness, and you will receive no honor from Yahweh God for this.”
+- **Dynamic (ODV):** They confronted King Uzziah and said, “It is not your place, Uzziah, to burn incense to Yahweh. That belongs only to the priests, Aaron’s descendants, consecrated for this duty. Leave the sanctuary! You have acted unfaithfully, and you will receive no honor from Yahweh God.”
 - *Exegetical Note:* Idiom וַיַּעַמְדוּ עַל (‘stood against / withstood’, עָמַד H5975 + עַל) depicts physical and legal resistance inside the sanctuary. The priests invoke Torah law restricting incense offering exclusively to consecrated Aaronic priests (הַמְקֻדָּשִׁים, Pual participle of קָדַשׁ H6942; cf. Exod 30:7–8; Num 16:40; 18:1–7) and indict Uzziah with the exact verb מָעַלְתָּ (‘you have acted unfaithfully’, H4603, echoing v. 16). The final warning וְלֹא־לְךָ לְכָבוֹד מֵיְהוָה אֱלֹהִים (‘and it will not be for honor/glory to you from Yahweh God’, H3519) directly rebukes his pride.
 - *Septuagint (Swete LXX):* `καὶ ἔστησαν ἐπὶ Ὀζείαν τὸν βασιλέα καὶ εἶπαν αὐτῷ οὐ σοί, Ὀζεία, θῦσαι Κυρίῳ, ἀλλ᾽ ἢ τοῖς ἱερεῦσιν υἱοῖς Ἀαρὼν τοῖς ἡγιασμένοις θῦσαι· ἔξελθε ἐκ τοῦ ἁγιάσματος, ὅτι ἀπέστης ἀπὸ Κυρίου· καὶ οὐκ ἔσται σοι τοῦτο εἰς δόξαν παρὰ Κυρίου θεοῦ.`
 
@@ -5253,7 +5253,7 @@
 
 - **Analytical (OAV):** Then Uzziah became-enraged, and in his hand [was a] censer to burn-incense; and while he was enraged with the priests, the skin-disease broke-out on his forehead before the priests in [the] house of YHWH, beside [the] altar of the incense.
 - **Literary (OLV):** Then Uzziah became furious. He held a censer in his hand to burn incense, and as he raged against the priests, a skin disease broke out on his forehead right before the priests in the house of Yahweh, beside the altar of incense.
-- **Dynamic (ODV):** Uzziah flew into a rage, still holding a censer ready to burn incense. While he was raging at the priests, a skin disease suddenly broke out on his forehead right there in front of the priests in the temple of Yahweh, beside the altar of incense.
+- **Dynamic (ODV):** Uzziah flew into a rage, holding a censer ready to burn incense. As he raged at the priests, a skin disease broke out on his forehead before them in Yahweh’s temple, beside the incense altar.
 - *Exegetical Note:* Verb וַיִּזְעַף (זָעַף H2196, ‘was enraged/furious’) and noun מִקְטֶרֶת (H4730, ‘censer’) highlight Uzziah’s defiance at the very moment of divine judgment. Hebrew הַצָּרַעַת (צָרַעַת H6883; Swete ἡ λέπρα, ‘scaly skin disease’) designates a ritually defiling dermatological affliction governed by Lev 13–14 (not modern Hansen’s disease). The verb זָרְחָה (זָרַח H2224, literally ‘rose / shone forth’ like dawn; Swete ἀνέτειλεν) vividly portrays the sudden pale eruption on his forehead (בְמִצְחוֹ, H4696)—the very place where the legitimate high priest wore the golden plate inscribed ‘Holy to Yahweh’ (Exod 28:36–38).
 - *Septuagint (Swete LXX):* `καὶ ἐθυμώθη Ὀζείας, καὶ ἐν τῇ χειρὶ αὐτοῦ τὸ θυμιατήριον τοῦ θυμιᾶσαι ἐν τῷ ναῷ· ἐν τῷ θυμωθῆναι αὐτὸν πρὸς τοὺς ἱερεῖς, καὶ ἡ λέπρα ἀνέτειλεν ἐν τῷ μετώπῳ αὐτοῦ ἐναντίον τῶν ἱερέων ἐν οἴκῳ Κυρίου καὶ ἐπάνω τοῦ θυσιαστηρίου τῶν θυμιαμάτων.`
 
@@ -5262,7 +5262,7 @@
 
 - **Analytical (OAV):** And Azariah [the] chief priest and all the priests turned to him, and behold, he [was] afflicted-with-skin-disease on his forehead; and they rushed him out from there, and he himself also hastened to go-out, because YHWH had struck him.
 - **Literary (OLV):** When Azariah the chief priest and all the priests turned to look at him, there he was, afflicted with a skin disease on his forehead! They hurried him out of there, and he himself hastened to leave, because Yahweh had struck him.
-- **Dynamic (ODV):** When Azariah the chief priest and all the other priests looked at him, they saw that he was afflicted with a skin disease on his forehead. They rushed him out of the temple, and he himself hurried to get out, because Yahweh had struck him.
+- **Dynamic (ODV):** When Azariah the chief priest and all the priests looked at him, they saw he was afflicted with a skin disease on his forehead. They rushed him out, and he hurried out himself, because Yahweh had struck him.
 - *Exegetical Note:* Title כֹהֵן הָרֹאשׁ (‘the chief priest’, H3548 + H7218; Swete ὁ ἱερεὺς ὁ πρῶτος) designates the high priest inspecting ritual skin disease in accordance with Lev 13. Pual passive participle מְצֹרָע (צָרַע H6879; Swete λεπρὸς) means ‘afflicted with a skin disease.’ Both Hiphil וַיַּבְהִלוּהוּ (בָּהַל H926, ‘they hurried/drove him out in alarm’) and rare Niphal נִדְחַף (דָּחַף H1765, ‘hastened himself’) capture the urgency of expelling ritual defilement from the sanctuary. Piel נִגְּעוֹ (נָגַע H5060, ‘had struck him’; Swete ἤλεγξεν, ‘reproved him’) echoes the parallel notice in 2 Kgs 15:5.
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν ἐπ᾽ αὐτὸν ὁ ἱερεὺς ὁ πρῶτος καὶ οἱ ἱερεῖς, καὶ ἰδοὺ αὐτὸς λεπρὸς ἐν τῷ μετώπῳ· καὶ κατέσπευσαν αὐτὸν ἐκεῖθεν, καὶ γὰρ αὐτὸς ἔσπευσεν ἐξελθεῖν, ὅτι ἤλεγξεν αὐτὸν Κύριος.`
 
@@ -5272,7 +5272,7 @@
 - *Ketiv/Qere:* Ketiv `החפשות` / Qere `הַחָפְשִׁית`
 - **Analytical (OAV):** And Uzziah the king was afflicted-with-skin-disease until [the] day of his death, and he dwelt [in a] house of separation, [being] afflicted-with-skin-disease, for he was cut-off from [the] house of YHWH; and Jotham his son [was] over [the] house of the king, judging [the] people of the land.
 - **Literary (OLV):** King Uzziah was afflicted with a skin disease until the day of his death. Because he was afflicted with a skin disease, he lived in a separate house, for he was cut off from the house of Yahweh. And Jotham his son was in charge of the king’s house, governing the people of the land.
-- **Dynamic (ODV):** King Uzziah remained afflicted with a skin disease until the day he died. Because he was afflicted with a skin disease, he lived in an isolated residence, excluded from the temple of Yahweh, while his son Jotham took charge of the royal palace and governed the people of the land.
+- **Dynamic (ODV):** King Uzziah remained afflicted with a skin disease until the day he died. Because he was afflicted with a skin disease, he lived in an isolated house, barred from Yahweh’s temple. His son Jotham ran the palace and governed the people of the land.
 - *Exegetical Note:* Parallels 2 Kgs 15:5, repeating Pual participle מְצֹרָע (‘afflicted with a skin disease’, H6879) twice and adding the Chronicler’s sharp theological irony כִּי נִגְזַר מִבֵּית יְהוָה (‘for he was cut off from the house of Yahweh’, Niphal גָּזַר H1504): the king who intruded unlawfully into the temple was permanently barred from it. Masoretic Ketiv/Qere: Ketiv החפשות (haḥopšôt) vs. Qere הַחָפְשִׁית (haḥopšît, H2669, matching 2 Kgs 15:5; the translation follows the Qere). The rare phrase בֵּית הַחָפְשִׁית (‘house of separation/isolation,’ transliterated in Swete’s Septuagint as ἐν οἴκῳ ἁφφουσιὼν and cognate with Ugaritic bt ḫpṯt) denotes isolated royal quarantine quarters exempt from public life (cf. Lev 13:46). A Masoretic paseq vertical divider occurs in this verse. Jotham’s coregency (‘over the king’s house, governing [שׁוֹפֵט, H8199] the people of the land’) bridges into ch. 27.
 - *Septuagint (Swete LXX):* `καὶ ἦν Ὀζείας βασιλεὺς λεπρὸς ἕως ἡμέρας τῆς τελευτῆς αὐτοῦ, καὶ ἐν οἴκῳ ἁφφουσιὼν ἐκάθητο λεπρός, ὅτι ἀπεσχίσθη ἀπὸ οἴκου Κυρίου· καὶ Ἰωαθὰμ ὁ υἱὸς αὐτοῦ ἐπὶ τῆς βασιλείας αὐτοῦ κρίνων τὸν λαὸν τῆς γῆς.`
 
@@ -5290,7 +5290,7 @@
 
 - **Analytical (OAV):** And Uzziah lay-down with his fathers, and they buried him with his fathers in [the] field of the burial that belonged to the kings, for they said, “He [is] afflicted-with-skin-disease.” And Jotham his son reigned in his place.
 - **Literary (OLV):** So Uzziah slept with his fathers, and they buried him with his fathers in the burial field that belonged to the kings, for they said, “He is afflicted with a skin disease.” And Jotham his son reigned in his place.
-- **Dynamic (ODV):** Then Uzziah rested with his ancestors, and they buried him near his ancestors in the burial field belonging to the kings, because people said, “He is afflicted with a skin disease.” And his son Jotham became king in his place.
+- **Dynamic (ODV):** Uzziah rested with his ancestors and was buried near them in the royal burial field. People said, “He is afflicted with a skin disease.” His son Jotham became king in his place.
 - *Exegetical Note:* Parallels 2 Kgs 15:7 (‘in the City of David’), clarifying that because Uzziah remained מְצוֹרָע (‘afflicted with a skin disease’, plene spelling of H6879; Swete Λεπρός ἐστιν), he was laid to rest in the adjacent royal burial field (שְׂדֵה הַקְּבוּרָה אֲשֶׁר לַמְּלָכִים, H7704 + H6900) rather than inside the ancestral rock-cut sepulcher itself, preserving the ritual purity of the royal tombs.
 - *Septuagint (Swete LXX):* `καὶ ἐκοιμήθη Ὀζείας μετὰ τῶν πατέρων αὐτοῦ, καὶ ἔθαψαν αὐτὸν μετὰ τῶν πατέρων αὐτοῦ ἐν τῷ πεδίῳ τῆς ταφῆς τῶν βασιλέων, ὅτι εἶπαν ὅτι Λεπρός ἐστιν· καὶ ἐβασίλευσεν Ἰωαθὰμ υἱὸς αὐτοῦ ἀντ᾽ αὐτοῦ.`
 
@@ -5321,7 +5321,7 @@
 
 - **Analytical (OAV):** He built the Upper Gate of [the] house of YHWH, and on [the] wall of the Ophel he built extensively.
 - **Literary (OLV):** He built the Upper Gate of the house of Yahweh, and he did extensive building on the wall of the Ophel.
-- **Dynamic (ODV):** Jotham rebuilt the Upper Gate of the temple of Yahweh and carried out extensive construction along the wall of the Ophel.
+- **Dynamic (ODV):** Jotham rebuilt the Upper Gate of Yahweh’s temple and built extensively along the wall of the Ophel.
 - *Exegetical Note:* Parallels 2 Kgs 15:35b on the Upper Gate (שַׁעַר בֵּית־יְהוָה הָעֶלְיוֹן, H8179 + H5945, likely linking the northern temple court toward the Benjamin approach) and adds Jotham’s extensive fortification (לָרֹב, ‘abundantly/extensively’, H7230) along the wall of הָעֹפֶל (‘the Ophel’, H6077; Swete Ὄπλα), the rising ridge connecting the City of David on the south to the Temple Mount on the north (cf. 33:14; Neh 3:26–27).
 - *Septuagint (Swete LXX):* `αὐτὸς ᾠκοδόμησεν τὴν πύλην οἴκου Κυρίου τὴν ὑψηλήν, καὶ ἐν τείχει αὐτοῦ Ὄπλα ᾠκοδόμησεν πολλά·`
 
@@ -5339,7 +5339,7 @@
 
 - **Analytical (OAV):** And he fought with [the] king of [the] sons of Ammon and prevailed over them; and [the] sons of Ammon gave to him in that year one hundred talents of silver, and ten thousand kors of wheat, and ten thousand of barley. This [the] sons of Ammon paid-back to him also in the second year and the third.
 - **Literary (OLV):** He also fought against the king of the Ammonites and prevailed over them. So the Ammonites gave him that year one hundred talents of silver, ten thousand kors of wheat, and ten thousand of barley. The Ammonites paid him this same tribute in the second year and in the third.
-- **Dynamic (ODV):** Jotham went to war against the king of the Ammonites and defeated them. That year the Ammonites paid him a tribute of one hundred talents of silver, ten thousand kors of wheat, and ten thousand kors of barley, and they paid him the same amount in the second and third years.
+- **Dynamic (ODV):** Jotham fought the king of the Ammonites and defeated them. That year the Ammonites paid him a hundred talents of silver, ten thousand kors of wheat, and ten thousand kors of barley. They paid the same in the second and third years.
 - *Exegetical Note:* Niphal נִלְחַם (לָחַם H3898, ‘fought’) records Jotham’s successful Transjordanian campaign against Ammon, renewing the vassalage established under Uzziah (26:8). The massive annual tribute consisted of one hundred talents of silver (roughly 3,400 kilograms) plus ten thousand kors (כֹּר, H3734, a dry measure of about 220 liters each, totaling roughly 2.2 million liters) of wheat and an equal measure of barley. Hiphil הֵשִׁיבוּ (שׁוּב H7725, ‘returned / rendered in payment’) is technical fiscal language for recurring tribute (cf. 2 Kgs 3:4).
 - *Septuagint (Swete LXX):* `αὐτὸς ἐμαχέσατο πρὸς βασιλέα υἱῶν Ἀμμὼν καὶ κατίσχυσεν ἐπ᾽ αὐτόν. καὶ ἐδίδουν αὐτῷ κατ᾽ ἐνιαυτὸν ἑκατὸν τάλαντα ἀργυρίου καὶ δέκα χιλιάδας κόρων πυροῦ καὶ κριθῶν δέκα χιλιάδας· ταῦτα ἔφερεν αὐτῷ βασιλεὺς Ἀμμὼν κατ᾽ ἐνιαυτὸν ἐν τῷ πρώτῳ ἔτει καὶ τῷ δευτέρῳ καὶ τῷ τρίτῳ.`
 
@@ -5350,7 +5350,7 @@
 
 - **Analytical (OAV):** So Jotham grew-strong, because he established his ways before YHWH his God.
 - **Literary (OLV):** So Jotham became mighty, because he ordered his ways before Yahweh his God.
-- **Dynamic (ODV):** Thus Jotham grew powerful, because he steadfastly ordered his ways before Yahweh his God.
+- **Dynamic (ODV):** So Jotham grew powerful, because he steadily ordered his ways before Yahweh his God.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 2 in ch. 27). Concise theological summary contrasting Jotham with his father Uzziah (26:16): whereas Uzziah’s strength led to pride and ruin, Jotham’s strength (Hithpael וַיִּתְחַזֵּק, חָזַק H2388) rested on steadfastly establishing his ways (Hiphil הֵכִין, כּוּן H3559; Swete ἡτοίμασεν) before Yahweh his God. Jotham stands among the very few kings in Chronicles evaluated with no personal moral lapse.
 - *Septuagint (Swete LXX):* `καὶ κατίσχυσεν Ἰωαθάμ, ὅτι ἡτοίμασεν τὰς ὁδοὺς αὐτοῦ ἔναντι Κυρίου θεοῦ αὐτοῦ.`
 
@@ -5407,7 +5407,7 @@
 
 - **Analytical (OAV):** And he burned-incense in [the] Valley of [the] Son of Hinnom, and he burned his sons in the fire, according-to [the] abominations of the nations whom YHWH had dispossessed from before [the] sons of Israel.
 - **Literary (OLV):** and he made offerings in the Valley of the Son of Hinnom and burned his sons in the fire, according to the abominations of the nations whom Yahweh drove out before the people of Israel.
-- **Dynamic (ODV):** He burned offerings in the Valley of Ben-hinnom and sacrificed his own sons in the fire, imitating the detestable practices of the nations that Yahweh had driven out ahead of the Israelites.
+- **Dynamic (ODV):** He burned offerings in the Valley of Ben-hinnom and sacrificed his sons in the fire. He imitated the detestable practices of the nations Yahweh had driven out before the Israelites.
 - *Exegetical Note:* Expands 2 Kgs 16:3b in three notable ways: (1) it specifies the cultic site as גֵּיא בֶן־הִנֹּם (‘the Valley of the Son of Hinnom’, H1516 + H2011, flanking Jerusalem on the south and southwest, later infamous for Topheth child sacrifice, 33:6; Jer 7:31); (2) it intensifies Kings’ singular ‘his son’ to plural ‘his sons’ (בָּנָיו); and (3) it replaces Kings’ ‘made pass through the fire’ (הֶעֱבִיר) with Hiphil וַיַּבְעֵר (בָּעַר I H1197, ‘burned’, unambiguously naming lethal fire sacrifice; Swete harmonizes toward Kings with διῆγεν, ‘led through’). Noun תֹעֲבוֹת (‘abominations / detestable practices’, H8441) echoes Lev 18:24–30 and Deut 18:9–12.
 - *Septuagint (Swete LXX):* `ἔθυεν ἐν Γαιβενθὸμ καὶ διῆγεν τὰ τέκνα αὐτοῦ διὰ πυρὸς καὶ τὰ βδελύγματα τῶν ἐθνῶν ὧν ἐξωλέθρευσεν Κύριος ἀπὸ προσώπου υἱῶν Ἰσραήλ.`
 
@@ -5425,7 +5425,7 @@
 
 - **Analytical (OAV):** Therefore YHWH his God gave him into [the] hand of [the] king of Aram, and they struck him and took-captive from him [a] great captivity and brought [them to] Damascus. And also into [the] hand of [the] king of Israel he was given, and he struck him [with a] great blow.
 - **Literary (OLV):** Therefore Yahweh his God gave him into the hand of the king of Aram, who defeated him and took captive a great number of his people and brought them to Damascus. He was also given into the hand of the king of Israel, who struck him with a great slaughter.
-- **Dynamic (ODV):** Therefore Yahweh his God handed Ahaz over to the king of Aram, who defeated him, captured a large number of his people, and carried them off to Damascus. He was also handed over to the king of Israel, who inflicted heavy casualties on his army.
+- **Dynamic (ODV):** So Yahweh his God handed Ahaz over to the king of Aram, who defeated him and carried many captives to Damascus. He was also handed over to the king of Israel, who inflicted heavy losses on him.
 - *Exegetical Note:* Verses 5–15 unfold Chronicles’ distinctive account of the Syro-Ephraimite War (c. 734–732 BCE; cf. 2 Kgs 16:5; Isa 7:1–9), attributing Judah’s twin military catastrophes directly to Yahweh’s judicial handover (וַיִּתְּנֵהוּ יְהוָה אֱלֹהָיו בְּיַד). Suffix מִמֶּנּוּ (‘from him’) is third-person masculine singular referring to Ahaz. Chronicles again uses its Aramaizing spelling דַּרְמָשֶׂק (‘Damascus’, H1834; Swete omits the city name here). Collective שִׁבְיָה גְדוֹלָה (H7633) denotes a great company of captives, and cognate וַיַּךְ־בּוֹ מַכָּה גְדוֹלָה (H5221 + H4347) means ‘inflicted a massive slaughter/defeat upon him.’
 - *Septuagint (Swete LXX):* `καὶ παρέδωκεν αὐτὸν Κύριος ὁ θεὸς αὐτοῦ διὰ χειρὸς βασιλέων Συρίας, καὶ ἐπάταξεν ἐν αὐτῷ καὶ ᾐχμαλώτευσαν ἐξ αὐτῶν αἰχμαλωσίαν πολλήν· καὶ γὰρ εἰς τὰς χεῖρας βασιλέων Ἰσραὴλ παρέδωκεν αὐτόν, καὶ ἐπάταξεν ἑαυτῷ πληγὴν μεγάλην.`
 
@@ -5452,7 +5452,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel took-captive from their brothers two hundred thousand—women, sons, and daughters—and also much spoil they plundered from them, and they brought the spoil to Samaria.
 - **Literary (OLV):** The people of Israel took captive two hundred thousand of their brothers—women, sons, and daughters. They also carried off much plunder from them and brought the plunder to Samaria.
-- **Dynamic (ODV):** The Israelites also took two hundred thousand of their own relatives captive—women, boys, and girls—and carried off vast amounts of plunder, bringing it all back to Samaria.
+- **Dynamic (ODV):** The Israelites captured two hundred thousand of their relatives, including women, boys, and girls. They also took heavy plunder and brought it back to Samaria.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 7 in ch. 28). Crucially names the Judean captives מֵאֲחֵיהֶם (‘from their brothers’, אָח H251), setting up the pan-Israelite kinship appeal that drives vv. 9–15. Swete’s Septuagint reads ‘three hundred thousand’ (τριακοσίας χιλιάδας) in place of MT ‘two hundred thousand’ (מָאתַיִם אֶלֶף).
 - *Septuagint (Swete LXX):* `καὶ ᾐχμαλώτισαν οἱ υἱοὶ Ἰσραὴλ ἀπὸ τῶν ἀδελφῶν αὐτῶν τριακοσίας χιλιάδας, γυναῖκας υἱοὺς θυγατέρας, καὶ σκῦλα πολλὰ ἐσκύλευσαν ἐξ αὐτῶν, καὶ ἤνεγκαν τὰ σκῦλα εἰς Σαμάρειαν.`
 
@@ -5463,7 +5463,7 @@
 
 - **Analytical (OAV):** Now there was [a] prophet of YHWH there—Oded [was] his name—and he went-out before the army coming to Samaria and said to them, “Behold, in [the] wrath of YHWH, [the] God of your fathers, against Judah, he gave them into your hand; yet you have killed among them in [a] rage that has reached even to the heavens.
 - **Literary (OLV):** But a prophet of Yahweh was there, whose name was Oded, and he went out to meet the army returning to Samaria and said to them, “See, because Yahweh, the God of your fathers, was angry with Judah, he gave them into your hand, yet you have slaughtered them in a rage that has reached up to heaven.
-- **Dynamic (ODV):** A prophet of Yahweh named Oded lived there. He went out to confront the army as it marched back to Samaria and said to them, “Look! Because Yahweh, the God of your ancestors, was angry with Judah, he handed them over to you—yet you slaughtered them with a fury that has reached all the way to heaven!
+- **Dynamic (ODV):** A prophet of Yahweh named Oded lived there. He went out to meet the army returning to Samaria and said, “Look, because Yahweh, the God of your ancestors, was angry with Judah, he handed them over to you. Yet you slaughtered them in a rage reaching all the way to heaven!
 - *Exegetical Note:* Masoretic paragraph start (4th of 7 in ch. 28). Opens the speech of the northern prophet Oded (עֹדֵד, H5752, distinct from Azariah’s father in 15:1, 8; vv. 9–11). Strikingly, Chronicles portrays a faithful prophet of Yahweh actively ministering in Samaria itself and addressing northern Israelites as sharing ‘Yahweh, the God of your fathers.’ Even though Yahweh used Israel as the rod of his wrath (בַּחֲמַת יְהוָה, H2534) against Judah, Israel’s excessive brutality (בְזַעַף, H2197, ‘in a rage’) reached heaven (עַד לַשָּׁמַיִם הִגִּיעַ, asyndetic relative clause; cf. Ezra 9:6; Isa 10:5–15).
 - *Septuagint (Swete LXX):* `καὶ ἐκεῖ ἦν ὁ προφήτης τοῦ κυρίου, Ὠδὴδ ὄνομα· καὶ ἐξῆλθεν εἰς ἀπάντησιν τῆς δυνάμεως τῶν ἐρχομένων εἰς Σαμάρειαν καὶ εἶπεν αὐτοῖς Ἰδοὺ ὀργὴ Κυρίου θεοῦ τῶν πατέρων ὑμῶν ἐπὶ τὸν Ἰουδά, καὶ παρέδωκεν αὐτοὺς εἰς τὰς χεῖρας ὑμῶν, καὶ ἀπεκτείνατε ἐν αὐτοῖς ἐν ὀργῇ· ἕως τῶν οὐρανῶν ἔφθακεν.`
 
@@ -5472,7 +5472,7 @@
 
 - **Analytical (OAV):** And now [the] sons of Judah and Jerusalem you are proposing to subdue as male-servants and as female-servants for yourselves. Are there not indeed with you yourselves acts-of-guilt against YHWH your God?
 - **Literary (OLV):** And now you intend to subjugate the people of Judah and Jerusalem as male and female slaves for yourselves. Do you not also have guilt of your own against Yahweh your God?
-- **Dynamic (ODV):** And now you plan to force the people of Judah and Jerusalem into slavery as your male and female servants! Do you not also have plenty of sins of your own against Yahweh your God?
+- **Dynamic (ODV):** Now you plan to force Judah and Jerusalem into slavery as your male and female servants. Do you not have sins of your own against Yahweh your God?
 - *Exegetical Note:* Continues Oded’s speech (vv. 9–11). Participle אַתֶּם אֹמְרִים with infinitive לִכְבֹּשׁ (כָּבַשׁ H3533, ‘subdue / force into bondage’) expresses settled intention to enslave fellow Israelites—a direct breach of Lev 25:39–46. The rhetorical question הֲלֹא רַק־אַתֶּם עִמָּכֶם אֲשָׁמוֹת (‘are there not indeed with you yourselves acts of guilt’, אַשְׁמָה H819, echoing throughout v. 13) exposes Israel’s own moral hypocrisy. Swete’s Septuagint reads μαρτυρῆσαι (‘to bear witness’) in place of MT אֲשָׁמוֹת (‘acts of guilt’).
 - *Septuagint (Swete LXX):* `καὶ νῦν υἱοὺς Ἰούδα καὶ Ἰερουσαλὴμ λέγετε κατακτήσεσθαι εἰς δούλους καὶ δούλας· οὐκ ἰδοὺ ὑμῖν μεθ᾽ ὑμῶν μαρτυρῆσαι Κυρίῳ θεῷ ἡμῶν;`
 
@@ -5490,7 +5490,7 @@
 
 - **Analytical (OAV):** Then men from [the] heads of [the] sons of Ephraim arose—Azariah son of Jehohanan, Berechiah son of Meshillemoth, and Jehizkiah son of Shallum, and Amasa son of Hadlai—against those coming from the army,
 - **Literary (OLV):** Then certain chiefs of the Ephraimites—Azariah son of Jehohanan, Berechiah son of Meshillemoth, Jehizkiah son of Shallum, and Amasa son of Hadlai—stood up against those returning from the war
-- **Dynamic (ODV):** Then four leaders of Ephraim—Azariah son of Jehohanan, Berechiah son of Meshillemoth, Jehizkiah son of Shallum, and Amasa son of Hadlai—stood up to confront the soldiers returning from the campaign.
+- **Dynamic (ODV):** Then four leaders of Ephraim stood up to confront the returning soldiers. They were Azariah son of Jehohanan, Berechiah son of Meshillemoth, Jehizkiah son of Shallum, and Amasa son of Hadlai.
 - *Exegetical Note:* Masoretic paragraph start (5th of 7 in ch. 28). Four named northern tribal leaders (מֵרָאשֵׁי בְנֵי־אֶפְרַיִם) courageously stand up in opposition (קוּם עַל) to their own returning army, modeling faithful obedience to prophetic rebuke even in the northern kingdom. Notably, יְחִזְקִיָּהוּ (‘Jehizkiah’, H3169) is identical in Hebrew spelling to the name of Judah’s coming reformer king Hezekiah (28:27; Swete transcribes both as Ἑζεκίας).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστησαν ἄρχοντες ἀπὸ τῶν υἱῶν Ἐφράιμ, Οὐδειὰ ὁ τοῦ Ἰωανοὺ καὶ Ζαχαρίας ὁ τοῦ Μοσολαμὼθ καὶ Ἑζεκίας ὁ τοῦ Σελλὴμ καὶ Ἀμασείας ὁ τοῦ Χοάδ, ἐπὶ τοὺς ἐρχομένους ἀπὸ τοῦ πολέμου·`
 
@@ -5499,7 +5499,7 @@
 
 - **Analytical (OAV):** and they said to them, “You shall not bring the captives here, for to [incur] guilt before YHWH upon us you are proposing to add to our sins and to our guilt; for great [is the] guilt belonging to us, and [there is] burning of anger upon Israel.”
 - **Literary (OLV):** and said to them, “You will not bring the captives in here, for you propose to bring upon us guilt against Yahweh in addition to our present sins and guilt. For our guilt is already great, and fierce anger rests upon Israel.”
-- **Dynamic (ODV):** They told them, “You must not bring those prisoners in here! Doing so will bring guilt before Yahweh upon us, adding to the sins and guilt we already bear. Our guilt is already overwhelming, and fierce anger hangs over Israel.”
+- **Dynamic (ODV):** They told them, “Don’t bring those prisoners in here! Doing so will bring guilt before Yahweh upon us, adding to our sins and guilt. Our guilt is already great, and fierce anger hangs over Israel.”
 - *Exegetical Note:* Echoes Oded’s warning (vv. 10–11) with a striking threefold repetition of אַשְׁמָה (‘guilt/trespass’, H819) alongside חַטֹּאתֵינוּ (‘our sins’, H2403) and חֲרוֹן אָף (‘fierce anger’, H2740 + H639; Swete explicitly supplies Κυρίου θεοῦ, ‘of the Lord God’). Construct לְאַשְׁמַת יְהוָה (‘to [incur] guilt against/before Yahweh’) functions as an objective genitive.
 - *Septuagint (Swete LXX):* `καὶ εἶπαν αὐτοῖς Οὐ μὴ εἰσαγάγητε τὴν αἰχμαλωσίαν ὧδε πρὸς ἡμᾶς, ὅτι εἰς τὸ ἁμαρτάνειν τῷ κυρίῳ ἐφ᾽ ἡμᾶς ὑμεῖς λέγετε, προσθεῖναι ἐπὶ ταῖς ἁμαρτίαις ἡμῶν καὶ ἐπὶ τὴν ἄγνοιαν, ὅτι πολλὴ ἡ ἁμαρτία ἡμῶν καὶ ὀργὴ Κυρίου θεοῦ ἐπὶ τὸν Ἰσραήλ.`
 
@@ -5517,7 +5517,7 @@
 
 - **Analytical (OAV):** And the men who had been designated by names arose and took-hold of the captives, and all their naked-ones they clothed from the spoil; and they clothed them, and put-sandals on them, and fed them, and gave them to drink, and anointed them, and led every stumbling-one on donkeys, and brought them [to] Jericho, [the] City of Palm-Trees, beside their brothers; and then they returned [to] Samaria.
 - **Literary (OLV):** Then the men who were designated by name rose and took charge of the captives, and with the plunder they clothed all who were naked among them. They clothed them, gave them sandals, provided them with food and drink, and anointed them with oil; and carrying all the feeble on donkeys, they brought them to their brothers at Jericho, the City of Palm Trees. Then they returned to Samaria.
-- **Dynamic (ODV):** Then the men designated by name stepped forward and took care of the prisoners. Using garments from the plunder, they clothed everyone who was naked. They dressed them, gave them sandals, provided them with food and drink, and anointed them with oil. They placed everyone who was too weak to walk onto donkeys and escorted them to Jericho, the City of Palms, returning them to their relatives before heading back to Samaria.
+- **Dynamic (ODV):** Then the men designated by name stepped forward and cared for the prisoners. Using garments from the plunder, they clothed the naked. They dressed them, gave them sandals, food, and drink, and anointed them with oil. They put everyone too weak to walk onto donkeys and escorted them to Jericho, the City of Palms, returning them to their relatives before going back to Samaria.
 - *Exegetical Note:* One of the finest portraits of covenantal mercy in the Old Testament—and a striking thematic forerunner to the Samaritan’s compassion on the Jericho road (Luke 10:30–35). Niphal נִקְּבוּ בְשֵׁמוֹת (‘designated by name’, נָקַב H5344) is commonly identified with the four named Ephraimite chiefs in v. 12. Seven rapid verbs detail their care: הִלְבִּישׁוּ / וַיַּלְבִּשׁוּם (‘clothed’, H3847), denominative Hiphil וַיַּנְעִלוּם (‘provided with sandals’, נָעַל H5274, from נַעַל ‘sandal’, distinct from homograph ‘bolt’; Swete ὑπέδησαν), וַיַּאֲכִלוּם (‘fed’, H398), וַיַּשְׁקוּם (‘gave drink’, H8248; omitted in Swete), וַיְסֻכוּם (‘anointed with oil’, סוּךְ H5480), and Piel וַיְנַהֲלוּם בַּחֲמֹרִים (‘led gently on donkeys’, נָהַל H5095) for every feeble/stumbling captive (כּוֹשֵׁל, H3782). Jericho is called by its ancient epithet עִיר־הַתְּמָרִים (‘City of Palm Trees’, cf. Deut 34:3; Judg 1:16).
 - *Septuagint (Swete LXX):* `καὶ ἀνέστησαν ἄνδρες οἳ ἐπεκλήθησαν ἐν ὀνόματι καὶ ἀντελάβοντο τῆς αἰχμαλωσίας, καὶ πάντας τοὺς γυμνοὺς περιέβαλον ἀπὸ τῶν σκύλων, καὶ ἐνέδυσαν αὐτοὺς καὶ ὑπέδησαν αὐτούς, καὶ ἔδωκαν καὶ φαγεῖν καὶ ἀλείψασθαι, καὶ ἀντελάβοντο καὶ ἐν ὑποζυγίοις παντὸς ἀσθενοῦντος, καὶ κατέστησαν αὐτοὺς εἰς Ἰερειχὼ πόλιν φοινίκων πρὸς τοὺς ἀδελφοὺς αὐτῶν, καὶ ἐπέστρεψαν εἰς Σαμάρειαν.`
 
@@ -5537,7 +5537,7 @@
 
 - **Analytical (OAV):** For again [the] Edomites had come and struck Judah and carried-off captives.
 - **Literary (OLV):** For the Edomites had again invaded and struck Judah and carried away captives.
-- **Dynamic (ODV):** For the Edomites had invaded once more, defeated Judah, and carried off captives.
+- **Dynamic (ODV):** The Edomites had also invaded again, defeated Judah, and carried off captives.
 - *Exegetical Note:* Explains the compounding crises pressing Ahaz from every frontier: while Aram and Israel struck from the north (vv. 5–8), Edom raided from the southeast (cf. 2 Kgs 16:6, noting the loss of Elath), taking advantage of Judah’s weakened state.
 - *Septuagint (Swete LXX):* `καὶ ἐν τούτῳ, ὅτι Ἰδουμαῖοι ἐπέθεντο καὶ ἐπάταξαν ἐν Ἰούδᾳ καὶ ἠχμαλώτισαν αἰχμαλωσίαν.`
 
@@ -5555,7 +5555,7 @@
 
 - **Analytical (OAV):** For YHWH had humbled Judah on-account-of Ahaz king of Israel, because he had cast-off-restraint in Judah and had acted-unfaithfully [with] unfaithfulness against YHWH.
 - **Literary (OLV):** For Yahweh humbled Judah because of Ahaz king of Israel, for he had cast off restraint in Judah and acted most unfaithfully against Yahweh.
-- **Dynamic (ODV):** Yahweh brought Judah low because of Ahaz king of Israel, who had promoted lawlessness in Judah and had been grossly unfaithful to Yahweh.
+- **Dynamic (ODV):** Yahweh brought Judah low because of Ahaz king of Israel, who had promoted lawlessness in Judah and been flagrantly unfaithful to Yahweh.
 - *Exegetical Note:* Packs four hallmark Chronicler expressions into one theological indictment: (1) Hiphil הִכְנִיעַ (כָּנַע H3665, ‘humbled/subdued’); (2) the pan-Israelite royal title מֶלֶךְ־יִשְׂרָאֵל (‘king of Israel’) applied to Judean king Ahaz (cf. 21:2; 28:27; Swete harmonizes to βασιλέα Ἰούδα, ‘king of Judah’); (3) Hiphil הִפְרִיעַ (פָּרַע II H6544, ‘let loose / promoted unrestrained behavior,’ recalling Aaron’s sin at the golden calf in Exod 32:25); and (4) emphatic infinitive absolute plus cognate noun וּמָעוֹל מַעַל (H4603 + H4604, ‘acting most unfaithfully’).
 - *Septuagint (Swete LXX):* `ὅτι ἐταπείνωσεν Κύριος τὸν Ἰούδαν δι᾽ Ἀχὰζ βασιλέα Ἰούδα, ὅτι ἀπέστη ἀποστάσει ἀπὸ Κυρίου.`
 
@@ -5573,7 +5573,7 @@
 
 - **Analytical (OAV):** For Ahaz stripped [a portion from] [the] house of YHWH, and [the] house of the king and [of] the officials, and gave [it] to [the] king of Assyria; yet [it was] not for help to him.
 - **Literary (OLV):** For Ahaz stripped the house of Yahweh and the house of the king and of the officials, and gave tribute to the king of Assyria; but it did not help him.
-- **Dynamic (ODV):** Although Ahaz plundered the temple of Yahweh, the royal palace, and the estates of the officials to pay tribute to the king of Assyria, it brought him no real help.
+- **Dynamic (ODV):** Although Ahaz plundered Yahweh’s temple, the palace, and the officials’ estates to pay tribute to the king of Assyria, it brought him no help.
 - *Exegetical Note:* Parallels 2 Kgs 16:8, expanding the tribute list to include the estates of the royal officials (הַשָּׂרִים). Verb חָלַק (חָלַק I H2505, ‘divide / strip a portion from’; Swete renders broadly ἔλαβεν, ‘took’) highlights Ahaz’s plundering of temple and palace treasuries to buy Assyrian protection, only to conclude starkly וְלֹא לְעֶזְרָה לוֹ (‘yet it was of no help to him’, H5833).
 - *Septuagint (Swete LXX):* `καὶ ἔλαβεν Ἀχὰς τὰ ἐν οἴκῳ Κυρίου καὶ τὰ ἐν οἴκῳ τοῦ βασιλέως καὶ τῶν ἀρχόντων καὶ ἔδωκεν τῷ βασιλεῖ Ἀσσούρ· καὶ οὐκ εἰς βοήθειαν αὐτῶν,`
 
@@ -5582,7 +5582,7 @@
 
 - **Analytical (OAV):** And in [the] time of his distress, he added further to act-unfaithfully against YHWH—he, King Ahaz.
 - **Literary (OLV):** In the time of his distress he became yet more unfaithful to Yahweh—this same King Ahaz.
-- **Dynamic (ODV):** Even in his time of distress, this King Ahaz became even more unfaithful to Yahweh.
+- **Dynamic (ODV):** Even in distress, this King Ahaz grew still more unfaithful to Yahweh.
 - *Exegetical Note:* Contrasts Ahaz sharply with Rehoboam (12:6) and Manasseh (33:12): instead of humbling himself in distress (וּבְעֵת הָצֵר לוֹ, Hiphil infinitive of צָרַר H6887), Ahaz ‘added further to act unfaithfully’ (וַיּוֹסֶף לִמְעוֹל בַּיהוָה, H3254 + H4603). The closing emphatic apposition הוּא הַמֶּלֶךְ אָחָז (‘he, King Ahaz’ / ‘this very King Ahaz’) carries deep moral indignation. Swete’s Septuagint bridges the end of v. 22 directly into v. 23 by adding καὶ εἶπεν ὁ βασιλεύς (‘and the king said’).
 - *Septuagint (Swete LXX):* `ἀλλ᾽ ἢ τῷ θλιβῆναι αὐτόν. καὶ προσέθηκεν τοῦ ἀποστῆναι ἀπὸ Κυρίου, καὶ εἶπεν ὁ βασιλεύς`
 
@@ -5591,7 +5591,7 @@
 
 - **Analytical (OAV):** For he sacrificed to [the] gods of Damascus who had struck him, and he said, “Because [the] gods of [the] kings of Aram—they are helping them—to them I will sacrifice so that they may help me.” Yet they became to him for causing-him-to-stumble, and to all Israel.
 - **Literary (OLV):** For he sacrificed to the gods of Damascus that had defeated him, saying, “Because the gods of the kings of Aram help them, I will sacrifice to them so that they might help me.” Yet they brought downfall upon him and upon all Israel.
-- **Dynamic (ODV):** He offered sacrifices to the gods of Damascus who had defeated him, reasoning, “Since the gods of the kings of Aram help them, I will sacrifice to them so that they will help me too.” Instead, those gods brought ruin upon him and upon all Israel.
+- **Dynamic (ODV):** He sacrificed to the gods of Damascus who had defeated him. He reasoned, “Since the gods of Aram’s kings help them, I will sacrifice to them so they will help me too.” Instead, those gods brought ruin on him and all Israel.
 - *Exegetical Note:* Theologically interprets Ahaz’s adoption of the Damascus altar design in 2 Kgs 16:10–16, echoing Amaziah’s parallel folly with Edom’s deities (25:14–15) in reverse: Ahaz supposes that Aramean victory proves the power of Damascus’s gods (using Late Biblical Hebrew Hiphil participle מַעְזְרִים, עָזַר H5826, cf. 1 Chr 12:19). The Chronicler’s closing verdict וְהֵם הָיוּ־לוֹ לְהַכְשִׁילוֹ וּלְכָל־יִשְׂרָאֵל (‘yet they became to him for his downfall/stumbling and for all Israel’, Hiphil כָּשַׁל H3782; Swete εἰς σκῶλον, ‘a stumbling-block/thorn’) recalls 25:8.
 - *Septuagint (Swete LXX):* `Ἐκζητήσω τοὺς θεοὺς Δαμασκοῦ τοὺς τύπτοντάς με· καὶ εἶπεν Θεοὶ βασιλέως Συρίας αὐτοὶ κατισχύσουσιν αὐτούς, αὐτοῖς τοίνυν θύσω καὶ ἀντιλήμψονταί μου· καὶ αὐτοὶ ἐγένοντο αὐτῷ εἰς σκῶλον καὶ παντὶ Ἰσραήλ.`
 
@@ -5658,7 +5658,7 @@
 
 - **Analytical (OAV):** He, in the first year of his reigning, in the first month, opened [the] doors of [the] house of YHWH and repaired [strengthened] them.
 - **Literary (OLV):** In the first year of his reign, in the first month, he opened the doors of the house of Yahweh and repaired them.
-- **Dynamic (ODV):** In the very first month of the first year of his reign, he reopened the doors of the temple of Yahweh and repaired them.
+- **Dynamic (ODV):** In the first month of the first year of his reign, he reopened the doors of Yahweh’s temple and repaired them.
 - *Exegetical Note:* Contains H3068 (#2 of 27 in ch. 29: בֵּית־יְהוָה). Begins Chronicles’ expansive 3-chapter temple-reform narrative (chs. 29–31), unique to Chronicles. Emphatic initial pronoun הוּא (‘he’) sharply contrasts Hezekiah’s immediate opening and repairing (Piel וַיְחַזְּקֵם, חָזַק H2388, with masculine plural suffix referring to feminine plural דַּלְתוֹת ‘doors’, common in late biblical Hebrew) of the temple doors against his father Ahaz shutting them (28:24). Swete’s Septuagint paraphrases the opening temporal phrase as καὶ ἐγένετο ὡς ἔστη ἐπὶ τῆς βασιλείας αὐτοῦ (‘and it came to pass when he stood upon his kingdom’). Marks the final extant verse of 4Q118 (4QChr, col. ii, DJD XVI), whose securely identified text spans only 2 Chr 28:27–29:3.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὡς ἔστη ἐπὶ τῆς βασιλείας αὐτοῦ, ἐν τῷ πρώτῳ μηνὶ ἀνέῳξεν τὰς θύρας οἴκου Κυρίου καὶ ἐπεσκεύασεν αὐτάς.`
 
@@ -5685,7 +5685,7 @@
 
 - **Analytical (OAV):** For our fathers acted-unfaithfully and did the evil in [the] eyes of YHWH our God, and they forsook him, and they turned-away their faces from [the] dwelling-place of YHWH and gave [their] back-of-the-neck.
 - **Literary (OLV):** For our fathers were unfaithful and did what was evil in the eyes of Yahweh our God. They forsook him, turned their faces away from the dwelling place of Yahweh, and showed him the back of their necks.
-- **Dynamic (ODV):** For our ancestors were unfaithful and did what was evil in the sight of Yahweh our God. They abandoned him, turned their faces away from the dwelling place of Yahweh, and turned their backs on him.
+- **Dynamic (ODV):** Our ancestors were unfaithful and did evil in the sight of Yahweh our God. They abandoned him, turned their faces from Yahweh’s dwelling place, and turned their backs on him.
 - *Exegetical Note:* Contains H3068 (#4–5 of 27) and H430 (#2 of 5; omitted in Swete’s Septuagint). Opens with the Chronicler’s signature verb of covenant treachery, מָעֲלוּ (מָעַל H4603, ‘acted unfaithfully’), paired with עָזַב I (H5800, ‘forsook / abandoned’, not homograph עָזַב II ‘restore’). Calling the temple מִשְׁכַּן יְהוָה (‘dwelling place / tabernacle of Yahweh’, H4908; Swete τῆς σκηνῆς Κυρίου) underscores continuity with the wilderness sanctuary. The vivid idiom וַיִּתְּנוּ־עֹרֶף (‘and they gave the back of the neck’, H6203; Swete ἔδωκαν αὐχένα) depicts deliberate, obstinate rejection (cf. Jer 2:27; 32:33).
 - *Septuagint (Swete LXX):* `ὅτι ἀπέστησαν οἱ πατέρες ἡμῶν καὶ ἐποίησαν τὸ πονηρὸν ἐναντίον Κυρίου καὶ ἐγκατέλιπαν αὐτόν, καὶ ἀπέστρεψαν τὸ πρόσωπον ἀπὸ τῆς σκηνῆς Κυρίου καὶ ἔδωκαν αὐχένα·`
 
@@ -5704,7 +5704,7 @@
 - *Ketiv/Qere:* Ketiv `לזועה` / Qere `לְזַעֲוָה`
 - **Analytical (OAV):** Therefore [the] wrath of YHWH came upon Judah and Jerusalem, and he gave them to-be an object-of-trembling, an object-of-appallment, and an object-of-hissing, just-as you are seeing with your eyes.
 - **Literary (OLV):** Therefore the wrath of Yahweh fell upon Judah and Jerusalem, and he made them a cause for terror, dismay, and scornful hissing, as you see with your own eyes.
-- **Dynamic (ODV):** Because of this, Yahweh’s anger struck Judah and Jerusalem, turning them into a scene of dread, shock, and ridicule—just as you can see for yourselves.
+- **Dynamic (ODV):** Because of this, Yahweh’s anger struck Judah and Jerusalem, making them a scene of dread, shock, and ridicule, as you can see for yourselves.
 - *Exegetical Note:* Contains H3068 (#6 of 27). Masoretic Ketiv/Qere (1st of 4 in ch. 29): Ketiv writes לזועה (reflecting metathesis from root זוע), whereas Qere reads לְזַעֲוָה (‘an object of trembling / terror / horror’, זַעֲוָה H2189; cf. Deut 28:25; Jer 15:4; 24:9; 29:18; 34:17); the main text follows the Qere. The covenant-curse triad לְזַעֲוָה לְשַׁמָּה וְלִשְׁרֵקָה (‘horror, astonishment/desolation, and hissing’, H2189, H8047, H8322) directly echoes Deuteronomic and Jeremianic judgment formulas (Swete compresses the first two nouns into εἰς ἔκστασιν καὶ εἰς συρισμόν).
 - *Septuagint (Swete LXX):* `καὶ ὠργίσθη ὀργῇ Κύριος ἐπὶ τὸν Ἰούδαν καὶ τὴν Ἰερουσαλήμ, καὶ ἔδωκεν αὐτοὺς εἰς ἔκστασιν καὶ εἰς συρισμόν, ὡς ὑμεῖς ὁρᾶτε τοῖς ὀφθαλμοῖς ὑμῶν.`
 
@@ -5742,7 +5742,7 @@
 
 - **Analytical (OAV):** Then the Levites arose: Mahath son of Amasai and Joel son of Azariah, from [the] sons of the Kohathites; and from [the] sons of Merari, Kish son of Abdi and Azariah son of Jehallelel; and from the Gershonites, Joah son of Zimmah and Eden son of Joah;
 - **Literary (OLV):** Then the Levites arose: Mahath the son of Amasai and Joel the son of Azariah, of the sons of the Kohathites; and of the sons of Merari, Kish the son of Abdi and Azariah the son of Jehallelel; and of the Gershonites, Joah the son of Zimmah and Eden the son of Joah;
-- **Dynamic (ODV):** Then these Levites stepped forward: from the Kohathites, Mahath son of Amasai and Joel son of Azariah; from the Merarites, Kish son of Abdi and Azariah son of Jehallelel; from the Gershonites, Joah son of Zimmah and Eden son of Joah;
+- **Dynamic (ODV):** Then these Levites stepped forward. From the Kohathites came Mahath son of Amasai and Joel son of Azariah. From the Merarites came Kish son of Abdi and Azariah son of Jehallelel. From the Gershonites came Joah son of Zimmah and Eden son of Joah.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 9 in ch. 29). Verses 12–14 name exactly fourteen Levitical leaders arranged in seven pairs representing the three ancestral Levitical branches (Kohath, Merari, Gershon), the Kohathite sub-clan of Elizaphan (cf. Exod 6:22; 1 Chr 15:8), and the three Davidic musical guilds (Asaph, Heman, Jeduthun; 1 Chr 25). Opening verb וַיָּקֻמוּ is standard Qal of קוּם (H6965, ‘arose’). Swete’s Septuagint displays several orthographic corruptions in the genealogy (e.g., Ζαχαρίου for Azariah, Ἑλλή for Jehallelel, omitting the first Joah, and turning ‘son of Joah’ into οὗτοι υἱοὶ Ἰωαχά).
 - *Septuagint (Swete LXX):* `Καὶ ἀνέστησαν οἱ Λευεῖται, Μάαθ ὁ τοῦ Μασὶ καὶ Ἰωὴλ ὁ τοῦ Ζαχαρίου ἐκ τῶν υἱῶν Καάθ, καὶ ἐκ τῶν υἱῶν Μεραρεὶ Κεὶς ὁ τοῦ Ἀβδεὶ καὶ Ζαχαρίας ὁ τοῦ Ἑλλή, καὶ ἀπὸ τῶν υἱῶν Γεδσωνεὶ ἀπὸ τοῦ Ζεμμὰθ καὶ Ἰῶδαν, οὗτοι υἱοὶ Ἰωαχά,`
 
@@ -5752,7 +5752,7 @@
 - *Ketiv/Qere:* Ketiv `ויעואל` / Qere `וִיעִיאֵל`
 - **Analytical (OAV):** and from [the] sons of Elizaphan, Shimri and Jeiel; and from [the] sons of Asaph, Zechariah and Mattaniah;
 - **Literary (OLV):** and of the sons of Elizaphan, Shimri and Jeiel; and of the sons of Asaph, Zechariah and Mattaniah;
-- **Dynamic (ODV):** from the descendants of Elizaphan, Shimri and Jeiel; from the descendants of Asaph, Zechariah and Mattaniah;
+- **Dynamic (ODV):** From the descendants of Elizaphan came Shimri and Jeiel. From the descendants of Asaph came Zechariah and Mattaniah.
 - *Exegetical Note:* Masoretic Ketiv/Qere (2nd of 4 in ch. 29): Ketiv writes ויעואל (‘and Jeuel’), whereas Qere reads וִיעִיאֵל (‘and Jeiel’, יְעִיאֵל H3273; Swete Εἰιήλ; cf. the same K/Q alternation at 26:11); the main text follows the Qere. Elizaphan (אֱלִיצָפָן, H469) headed a prominent Kohathite branch (Num 3:30; 1 Chr 15:8). Swete reads Ἀσά (‘Asa’) for Asaph (אָסָף, H623) and Ἀζαρίας for Zechariah (זְכַרְיָהוּ).
 - *Septuagint (Swete LXX):* `καὶ τῶν υἱῶν Ἐλεισαφὰν καὶ Ζαμβρεὶ καὶ Εἰιήλ, καὶ τῶν υἱῶν Ἀσὰ Ἀζαρίας καὶ Μαθθανίας,`
 
@@ -5762,7 +5762,7 @@
 - *Ketiv/Qere:* Ketiv `יחואל` / Qere `יְחִיאֵל`
 - **Analytical (OAV):** and from [the] sons of Heman, Jehiel and Shimei; and from [the] sons of Jeduthun, Shemaiah and Uzziel.
 - **Literary (OLV):** and of the sons of Heman, Jehiel and Shimei; and of the sons of Jeduthun, Shemaiah and Uzziel.
-- **Dynamic (ODV):** from the descendants of Heman, Jehiel and Shimei; and from the descendants of Jeduthun, Shemaiah and Uzziel.
+- **Dynamic (ODV):** From the descendants of Heman came Jehiel and Shimei. From the descendants of Jeduthun came Shemaiah and Uzziel.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 9 in ch. 29), and Codex Leningradensis also places an internal closed section divider (setumah) mid-verse between Shimei and the sons of Jeduthun. Masoretic Ketiv/Qere (3rd of 4 in ch. 29): Ketiv writes יחואל (‘Jehuel’), whereas Qere reads יְחִיאֵל (‘Jehiel’, H3171, ‘may God live’; Swete Ἰειήλ); the main text follows the Qere. Completes the seven pairs of Levitical chiefs (Heman, H1968; Jeduthun, H3038, Swete Ἐδειθώμ).
 - *Septuagint (Swete LXX):* `καὶ τῶν υἱῶν ὧν Αἱμὰν Ἰειὴλ καὶ Σεμεεί, καὶ τῶν υἱῶν Ἐδειθὼμ Σαμαίας καὶ Ὀζειήλ·`
 
@@ -5780,7 +5780,7 @@
 
 - **Analytical (OAV):** And the priests came into [the] inner-part of [the] house of YHWH to cleanse [it], and they brought-out all the uncleanness that they found in [the] main-hall [temple] of YHWH to [the] courtyard of [the] house of YHWH; and the Levites received [it] to carry-out to [the] Kidron Valley outside.
 - **Literary (OLV):** The priests went into the inner part of the house of Yahweh to cleanse it, and they brought out all the uncleanness that they found in the main hall of Yahweh into the court of the house of Yahweh. And the Levites took it to carry it out to the Brook Kidron.
-- **Dynamic (ODV):** The priests entered the interior of the temple of Yahweh to purify it, and they carried every unclean thing they found inside the main hall of Yahweh out into the courtyard of the temple of Yahweh. There the Levites received it and hauled it outside to the Kidron Valley.
+- **Dynamic (ODV):** The priests entered the interior of Yahweh’s temple to purify it. They carried every unclean item found inside Yahweh’s main hall out to Yahweh’s temple courtyard, where the Levites received it and hauled it to the Kidron Valley.
 - *Exegetical Note:* Contains H3068 (#11–13 of 27). Strictly observes Torah holiness boundaries (Num 18:3): only the priests enter the interior sanctuary (לִפְנִימָה בֵית־יְהוָה, H6441) and the main hall (הֵיכַל יְהוָה, H1964), transferring all defiling items (הַטֻּמְאָה, H2932) out to the temple court (חָצֵר H2691, ‘courtyard’), where the Levites receive them (Late Biblical Hebrew Piel וַיְקַבְּלוּ, קָבַל H6901) for disposal outside the city in the Kidron Valley (נַחַל־קִדְרוֹן, H5158 + H6939), Jerusalem’s traditional dumping ground for destroyed idols (cf. 15:16; 30:14; 2 Kgs 23:4, 6, 12).
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθον οἱ ἱερεῖς ἕως εἰς τὸν οἶκον Κυρίου ἁγνίσαι, καὶ ἐξέβαλον πᾶσαν τὴν ἀκαθαρσίαν τὴν εὑρεθεῖσαν ἐν τῷ οἴκῳ Κυρίου καὶ εἰς τήν αὐλὴν οἴκου Κυρίου· καὶ ἐδέξαντο οἱ Λευεῖται ἐκβαλεῖν εἰς τὸν χειμάρρουν Κεδρών ἔξω.`
 
@@ -5798,7 +5798,7 @@
 
 - **Analytical (OAV):** Then they came inside to Hezekiah the king and said, “We have cleansed all [the] house of YHWH, [the] altar of the burnt-offering and all its utensils, and [the] table of the rows [of bread] and all its utensils.
 - **Literary (OLV):** Then they went inside to King Hezekiah and reported, “We have cleansed all the house of Yahweh, the altar of burnt offering and all its utensils, and the table for the rows of loaves and all its utensils.
-- **Dynamic (ODV):** Then they went inside to report to King Hezekiah: “We have purified the entire temple of Yahweh, including the altar of burnt offering with all its utensils and the table for the consecrated bread with all its utensils.
+- **Dynamic (ODV):** They went inside to report to King Hezekiah, “We have purified the entire temple of Yahweh. That includes the altar of burnt offering and the table for the consecrated bread, with all their utensils.
 - *Exegetical Note:* Masoretic paragraph start (5th of 9 in ch. 29). Contains H3068 (#16 of 27). Uses shorter spelling חִזְקִיָּהוּ (cf. v. 27). The designation שֻׁלְחַן הַמַּעֲרֶכֶת (‘table of the row / arrangement’, H7979 + H4635; Swete τὴν τράπεζαν τῆς προθέσεως, ‘table of the presentation’) refers to the golden table for the Bread of the Presence arranged in two rows of six loaves (Lev 24:6; 1 Chr 28:16). The report continues into v. 19.
 - *Septuagint (Swete LXX):* `καὶ εἰσῆλθαν ἔσω πρὸς Ἑζεκίαν τὸν βασιλέα καὶ εἶπαν Ἡγνίσαμεν πάντα τὰ ἐν οἴκῳ Κυρίου, τὸ θυσιαστήριον τῆς ὁλοκαυτώσεως καὶ τὰ σκεύη αὐτοῦ, καὶ τὴν τράπεζαν τῆς προθέσεως καὶ τὰ σκεύη αὐτῆς,`
 
@@ -5854,7 +5854,7 @@
 
 - **Analytical (OAV):** And the priests slaughtered them and made-a-purification-offering [with] their blood toward the altar, to make-atonement for all Israel; for on-behalf-of all Israel the king had commanded the burnt-offering and the sin-offering.
 - **Literary (OLV):** And the priests slaughtered them and made a purification offering with their blood on the altar, to make atonement for all Israel. For the king commanded that the burnt offering and the sin offering should be made for all Israel.
-- **Dynamic (ODV):** The priests slaughtered the goats and presented their blood as a purification offering on the altar to make atonement for all Israel, because the king had ordered both the burnt offering and the purification offering to be made on behalf of all Israel.
+- **Dynamic (ODV):** The priests slaughtered the goats and offered their blood on the altar to make atonement for all Israel. The king had ordered both the burnt offering and the purification offering for all Israel.
 - *Exegetical Note:* Piel וַיְחַטְּאוּ (privative Piel of חָטָא H2398, ‘de-sin / purify / make a purification offering with’, cf. Lev 8:15; 9:15; Ezek 43:20) describes applying the sin-offering blood to purge the defiled altar and make atonement (לְכַפֵּר, כָּפַר H3722). Hezekiah’s explicit decree that both offerings cover כָּל־יִשְׂרָאֵל (‘all Israel’) expresses Chronicles’ pan-Israelite theology on the eve of inviting the northern tribes to Passover (ch. 30).
 - *Septuagint (Swete LXX):* `καὶ ἔθυσαν αὐτοὺς οἱ ἱερεῖς, καὶ ἐξιλάσαντο τὸ αἷμα αὐτῶν πρὸς τὸ θυσιαστήριον, καὶ ἐξιλάσαντο περὶ παντὸς Ἰσραήλ· ὅτι Περὶ παντὸς Ἰσραήλ, εἶπεν ὁ βασιλεύς, ἡ ὁλοκαύτωσις καὶ τὰ περὶ ἁμαρτίας.`
 
@@ -5863,7 +5863,7 @@
 
 - **Analytical (OAV):** And he stationed the Levites [in the] house of YHWH with cymbals, with harps, and with lyres, according-to [the] commandment of David and Gad, [the] seer of the king, and Nathan the prophet; for by [the] hand of YHWH [was] the commandment through [the] hand of his prophets.
 - **Literary (OLV):** And he stationed the Levites in the house of Yahweh with cymbals, harps, and lyres, according to the commandment of David and of Gad the king’s seer and of Nathan the prophet, for the commandment was from Yahweh through his prophets.
-- **Dynamic (ODV):** He stationed the Levites in the temple of Yahweh with cymbals, harps, and lyres, following the command of David, Gad the king’s seer, and Nathan the prophet—for this command came from Yahweh through his prophets.
+- **Dynamic (ODV):** He stationed the Levites in Yahweh’s temple with cymbals, harps, and lyres, following the command of David, Gad the king’s seer, and Nathan the prophet. This command came from Yahweh through his prophets.
 - *Exegetical Note:* Contains H3068 (#20–21 of 27). Restores the Davidic temple orchestra (1 Chr 15:16; 25:1–6; 2 Chr 5:12): cymbals (מְצִלְתַּיִם, H4700; Swete κυμβάλοις), harps (נְבָלִים, נֵבֶל II H5035 ‘harp/lute’, distinct from homograph נֵבֶל I ‘skin-bottle/jar’; Swete νάβλαις), and lyres (כִּנֹּרוֹת, H3658; Swete κινύραις). Uniquely grounds David’s liturgical music directly in divine prophetic revelation through Gad ‘the king’s seer’ (חֹזֶה, H2374; cf. 1 Chr 21:9) and Nathan the prophet (נָבִיא, H5030; cf. 1 Chr 17:1), declaring that the ordinance came בְיַד־יְהוָה ... בְּיַד־נְבִיאָיו (‘from the hand of Yahweh through the hand of his prophets’).
 - *Septuagint (Swete LXX):* `καὶ ἔστησεν τοὺς Λευείας ἐν οἴκῳ Κυρίου ἐν κυμβάλοις καὶ ἐν νάβλαις καὶ ἐν κινύραις κατὰ τὴν ἐντολὴν Δαυεὶδ τοῦ βασιλέως καὶ Γὰδ τοῦ προφήτου καὶ Ναθὰν τοῦ προφήτου, ὅτι δι᾽ ἐντολῆς Κυρίου τὸ πρόσταγμα ἐν χειρὶ τῶν προφητῶν.`
 
@@ -5918,7 +5918,7 @@
 
 - **Analytical (OAV):** Then Hezekiah answered and said, “Now you have filled your hand [consecrated yourselves] to YHWH; draw-near and bring sacrifices and thank-offerings to [the] house of YHWH.” So the assembly brought sacrifices and thank-offerings, and everyone willing of heart [brought] burnt-offerings.
 - **Literary (OLV):** Then Hezekiah said, “Now you have consecrated yourselves to Yahweh. Come forward and bring sacrifices and thank offerings to the house of Yahweh.” So the assembly brought sacrifices and thank offerings, and everyone with a willing heart brought burnt offerings.
-- **Dynamic (ODV):** Then Hezekiah spoke up and said, “Now that you have dedicated yourselves to Yahweh, come forward and bring sacrifices and thank offerings to the temple of Yahweh.” So the assembly brought sacrifices and thank offerings, and all who felt moved in their hearts brought burnt offerings as well.
+- **Dynamic (ODV):** Hezekiah said, “Now that you are dedicated to Yahweh, bring sacrifices and thank offerings to Yahweh’s temple.” The assembly brought sacrifices and thank offerings, and willing hearts brought burnt offerings too.
 - *Exegetical Note:* Masoretic paragraph start (9th of 9 in ch. 29). Contains H3068 (#24–25 of 27). Verb וַיַּעַן is Qal of עָנָה I (H6030, ‘answered / spoke up in response’). The ancient consecration idiom מִלֵּאתֶם יֶדְכֶם לַיהוָה (‘you have filled your hand to Yahweh’, H4390 + H3027; cf. Exod 28:41; 29:9; 1 Chr 29:5) shifts from priestly ordination to the whole worshiping assembly, inviting voluntary sacrifices (זְבָחִים, H2077), thank offerings (תוֹדוֹת, H8426, Lev 7:12–15; Swete αἰνέσεως), and whole burnt offerings from everyone of a willing heart (נְדִיב לֵב, H5081 + H3820; cf. Exod 35:5, 22).
 - *Septuagint (Swete LXX):* `καὶ ἀπεκρίθη Ἑζεκίας καὶ εἶπεν Νῦν ἐπληρώσατε τὰς χεῖρας ὑμῶν Κυρίῳ, προσαγάγετε καὶ φέρετε θυσίας καὶ αἰνέσεως εἰς οἶκον Κυρίου· καὶ ἀνήνεγκεν ἡ ἐκκλησία θυσίας καὶ αἰνέσεως εἰς οἶκον Κυρίου, καὶ πᾶς πρόθυμος τῇ καρδίᾳ ὁλοκαυτώσεις.`
 
@@ -5927,7 +5927,7 @@
 
 - **Analytical (OAV):** And [the] number of the burnt-offerings which the assembly brought was seventy cattle, one-hundred rams, [and] two-hundred lambs—for a burnt-offering to YHWH [were] all these.
 - **Literary (OLV):** The number of the burnt offerings that the assembly brought was seventy bulls, one hundred rams, and two hundred lambs; all these were for a burnt offering to Yahweh.
-- **Dynamic (ODV):** The burnt offerings brought by the assembly totaled seventy bulls, one hundred rams, and two hundred lambs—all of them offered as burnt offerings to Yahweh.
+- **Dynamic (ODV):** The assembly’s burnt offerings totaled seventy bulls, one hundred rams, and two hundred lambs, all offered as burnt offerings to Yahweh.
 - *Exegetical Note:* Contains H3068 (#26 of 27). Collective singular הָעֹלָה (‘the burnt offering[s]’, H5930) summarizes the voluntary burnt offerings brought by the willing-hearted worshipers of v. 31: 70 cattle/bulls (בָּקָר, H1241), 100 rams (אֵילִים, אַיִל I H352), and 200 lambs (כְּבָשִׂים, H3532).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο ὁ ἀριθμὸς τῆς ὁλοκαυτώσεως ἧς ἀνήνεγκεν ἡ ἐκκλησία, μόσχοι ἑβδομήκοντα, κριοὶ ἑκατόν, ἀμνοὶ διακόσιοι· εἰς ὁλοκαύτωσιν Κυρίῳ πάντα ταῦτα.`
 
@@ -5945,7 +5945,7 @@
 
 - **Analytical (OAV):** Only the priests were too few, and they were not able to skin all the burnt-offerings; so their brothers the Levites strengthened [helped] them until [the] finishing of the work and until the priests consecrated-themselves—for the Levites [were] more upright of heart to consecrate-themselves than the priests.
 - **Literary (OLV):** But the priests were too few to skin all the burnt offerings, so their brothers the Levites came to their aid until the work was finished and more priests had consecrated themselves—for the Levites were truer in heart than the priests in consecrating themselves.
-- **Dynamic (ODV):** There were too few priests, however, to skin all the burnt offerings, so their relatives the Levites stepped in to help them until the work was finished and until more priests had consecrated themselves—for the Levites had been more conscientious about consecrating themselves than the priests.
+- **Dynamic (ODV):** There were too few priests to skin all the burnt offerings, so their relatives the Levites helped them until the work ended and more priests consecrated themselves. The Levites had been more conscientious about consecrating themselves than the priests.
 - *Exegetical Note:* Hiphil לְהַפְשִׁיט (פָּשַׁט H6584, ‘to strip off / flay / skin’; Swete ἐκδεῖραι) recalls Lev 1:6, where skinning the burnt offering fell within the sacrificial procedure. Because of the shortage of ritually pure priests (הָיוּ לִמְעָט, H4592), the Levites assisted (Piel וַיְּחַזְּקוּם, ‘strengthened/helped them’, H2388) as a temporary emergency measure—justifying this exception with a candid Chronicler observation: הַלְוִיִּם יִשְׁרֵי לֵבָב לְהִתְקַדֵּשׁ מֵהַכֹּהֲנִים (‘the Levites were more upright of heart to consecrate themselves than the priests’, H3477 + H3824; Swete προθύμως, ‘more eagerly’), setting up the priests’ shame in 30:15.
 - *Septuagint (Swete LXX):* `ἀλλ᾽ ἢ οἱ ἱερεῖς ὀλίγοι ἦσαν καὶ οὐκ ἐδύναντο ἐκδεῖραι τὴν ὁλοκαύτωσιν, καὶ ἀντελάβοντο αὐτῶν οἱ ἀδελφοὶ αὐτῶν οἱ Λευεῖται ἕως οὗ συνετελέσθη τὸ ἔργον, καὶ ἕως οὗ ἡγνίσθησαν οἱ ἱερεῖς, ὅτι οἱ Λευεῖται προθύμως ἥγνισαν παρὰ τοὺς ἱερεῖς.`
 
@@ -5954,7 +5954,7 @@
 
 - **Analytical (OAV):** And also burnt-offerings [were] in abundance, with [the] fat-pieces of the peace-offerings and with the drink-offerings for the burnt-offering; thus [the] service of [the] house of YHWH was established.
 - **Literary (OLV):** Alongside the abundance of burnt offerings were the fat portions of the peace offerings and the libations accompanying each burnt offering. So the service of Yahweh’s house was set in order once more.
-- **Dynamic (ODV):** In addition to the vast number of burnt offerings, there were the fat portions of the fellowship offerings and the drink offerings accompanying the burnt offerings. In this way the worship service of the temple of Yahweh was restored.
+- **Dynamic (ODV):** Beside the many burnt offerings, there were the fat portions of the fellowship offerings and the drink offerings with the burnt offerings. So the service of Yahweh’s temple was restored.
 - *Exegetical Note:* Contains H3068 (#27 of 27). Explains the priests’ enormous workload: beyond the numerous burnt offerings (עֹלָה לָרֹב), the altar also received the fat portions (חֶלְבֵי, H2459; Lev 3:3–5) of the peace offerings (שְׁלָמִים, H8002) and the accompanying wine libations (נְסָכִים, H5262; Num 15:1–10). Niphal וַתִּכּוֹן (כּוּן H3559, ‘was established / set firmly in place’; Swete κατορθώθη) marks the triumphant restoration of full daily sanctuary worship.
 - *Septuagint (Swete LXX):* `καὶ ἡ ὁλοκαύτωσις πολλὴ ἐν τοῖς στέασιν τῆς τελειώσεως τοῦ σωτηρίου καὶ τῶν σπονδῶν τῆς ὁλοκαυτώσεως· καὶ κατορθώθη τὸ ἔργον ἐν οἴκῳ Κυρίου.`
 
@@ -5976,7 +5976,7 @@
 
 - **Analytical (OAV):** And Hezekiah sent to all Israel and Judah, and also letters he wrote to Ephraim and Manasseh, to come to [the] house of YHWH in Jerusalem to keep [the] Passover to YHWH, [the] God of Israel.
 - **Literary (OLV):** Hezekiah sent word to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of Yahweh at Jerusalem to keep the Passover to Yahweh, the God of Israel.
-- **Dynamic (ODV):** Hezekiah sent word to all Israel and Judah, and he also wrote letters to Ephraim and Manasseh, inviting them to come to the temple of Yahweh in Jerusalem to celebrate the Passover to Yahweh, the God of Israel.
+- **Dynamic (ODV):** Hezekiah sent word to all Israel and Judah and wrote letters to Ephraim and Manasseh. He invited them to Yahweh’s temple in Jerusalem to celebrate the Passover to Yahweh, the God of Israel.
 - *Exegetical Note:* Masoretic paragraph start (1st of 8 in ch. 30: vv. 1, 10, 20, 21, 22, 23, 25, 27). Chapter 30 overview: 27 prose verses (433 tokens in the Westminster Leningrad Codex), 19 occurrences of the Tetragrammaton (H3068: vv. 1 [2×], 5, 6, 7, 8 [2×], 9 [2×], 12, 15, 17, 18, 19, 20, 21 [2×], 22 [2×]), 11 occurrences of Elohim (H430: vv. 1, 5, 6, 7, 8, 9, 12, 16, 19 [2×], 22), zero occurrences of H3069, H3050, or H136, zero Ketiv/Qere variants, and full 27/27 alignment in Swete’s Septuagint. Contains H3068 (#1–2 of 19) and H430 (#1 of 11). Noun אִגְּרוֹת (אִגֶּרֶת H107, ‘letters / official dispatches’; Swete ἐπιστολάς) is a late biblical Hebrew loanword from Akkadian egertu via Aramaic (cf. Neh 2:7–9; Esth 9:26, 29). Directing personal letters specifically to Ephraim and Manasseh—the leading tribes of the northern kingdom—expresses Hezekiah’s pan-Israelite vision of covenant reunification around Jerusalem’s Passover (פֶּסַח, H6453; Swete τὸ φάσεκ).
 - *Septuagint (Swete LXX):* `Καὶ ἀπέστειλεν Ἑζεκίας ἐπὶ πάντα Ἰσραὴλ καὶ Ἰούδαν, καὶ ἐπιστολὰς ἔγραψεν ἐπὶ τὸν Ἐφράιμ καὶ Μανασσὴ ἐλθεῖν εἰς οἶκον Κυρίου εἰς Ἰερουσαλὴμ ποιῆσαι τὸ φάσεκ τῷ κυρίῳ θεῷ Ἰσραήλ.`
 
@@ -6012,7 +6012,7 @@
 
 - **Analytical (OAV):** So they established a decree to make a proclamation pass-through in all Israel, from Beersheba even to Dan, to come to keep [the] Passover to YHWH, [the] God of Israel, in Jerusalem; for not in great-numbers had they kept [it] as [it was] written.
 - **Literary (OLV):** So they established a decree to send a proclamation throughout all Israel, from Beersheba to Dan, that the people should come and keep the Passover to Yahweh, the God of Israel, at Jerusalem, for they had not kept it in great numbers as prescribed.
-- **Dynamic (ODV):** So they issued a decree to send a proclamation throughout all Israel, from Beersheba to Dan, calling the people to come to Jerusalem and celebrate the Passover to Yahweh, the God of Israel—for they had not celebrated it in such numbers as was prescribed.
+- **Dynamic (ODV):** They issued a decree throughout Israel, from Beersheba to Dan, calling the people to Jerusalem to celebrate the Passover to Yahweh, the God of Israel. They had not celebrated it in such numbers as prescribed.
 - *Exegetical Note:* Contains H3068 (#3 of 19) and H430 (#2 of 11). Late biblical Hebrew administrative phrase הֶעֱמִיד דָּבָר (‘established a decree’, H5975 + H1697) paired with לְהַעֲבִיר קוֹל (‘to cause a voice/proclamation to pass through’, H5674 + H6963; cf. 36:22; Ezra 1:1; 10:7). The geographic merism מִבְּאֵר־שֶׁבַע וְעַד־דָּן (‘from Beersheba even to Dan’) reverses the older north-to-south order (‘from Dan to Beersheba’) from a Judean perspective, matching 1 Chr 21:2. In the closing causal clause כִּי לֹא לָרֹב עָשׂוּ כַּכָּתוּב, the adverbial לָרֹב (רֹב H7230) may denote either ‘in great numbers / as a large multitude’ (cf. Swete ὅτι πλῆθος οὐκ ἐποίησεν, ‘for the multitude had not kept it’) or ‘often / for a long time’; the main translation preserves the quantitative sense closely matching both Hebrew morphology and the Septuagint.
 - *Septuagint (Swete LXX):* `καὶ ἔστησαν λόγον διελθεῖν κήρυγμα ἐν παντὶ Ἰσραὴλ ἀπὸ Βηρσάβεε ἕως Δὰν ἐλθόντες ποιῆσαι τὸ φάσεκ Κυρίῳ θεῷ Ἰσραὴλ ἐν Ἰερουσαλήμ, ὅτι πλῆθος οὐκ ἐποίησεν κατὰ τὴν γραφήν.`
 
@@ -6021,7 +6021,7 @@
 
 - **Analytical (OAV):** So the runners [couriers] went with the letters from [the] hand of the king and his officials throughout all Israel and Judah, and according-to [the] commandment of the king, saying, “O sons of Israel, return to YHWH, [the] God of Abraham, Isaac, and Israel, so-that he may return to the escaped-remnant that is left to you from [the] palm [grasp] of [the] kings of Assyria.
 - **Literary (OLV):** So couriers went throughout all Israel and Judah with letters from the king and his officials, following the king’s decree: “People of Israel, return to Yahweh, the God of Abraham, Isaac, and Israel, so that he may return to the remnant left to you from the grasp of the kings of Assyria.
-- **Dynamic (ODV):** At the king’s command, couriers went throughout all Israel and Judah carrying letters from the king and his officials. This was the message: “People of Israel, return to Yahweh, the God of Abraham, Isaac, and Israel, so that he may return to those of you who remain, the remnant who escaped the grip of the kings of Assyria.
+- **Dynamic (ODV):** At the king’s command, couriers carried letters from the king and his officials throughout Israel and Judah. The message read: “People of Israel, return to Yahweh, the God of Abraham, Isaac, and Israel. Then he will return to the remnant of you who escaped the grip of the kings of Assyria.
 - *Exegetical Note:* Contains H3068 (#4 of 19) and H430 (#3 of 11). Substantive participle הָרָצִים (‘the runners / royal couriers’, רוּץ H7323; Swete οἱ τρέχοντες) also designates royal bodyguards and dispatch bearers (cf. 12:10; Esth 3:13). The patriarchal divine title אֱלֹהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל (‘God of Abraham, Isaac, and Israel’) uses Israel rather than Jacob to appeal directly to northern identity (cf. 1 Kgs 18:36; 1 Chr 29:18). Reciprocal wordplay on שׁוּב (H7725)—imperative שׁוּבוּ (‘return!’) answered by purpose-jussive וְיָשֹׁב (‘so that he may return’, cf. Zech 1:3; Mal 3:7; contrast Swete’s second imperative ἐπιστρέψατε)—anchors the message to the surviving remnant (הַפְּלֵיטָה הַנִּשְׁאֶרֶת, H6413 + H7604) spared from Assyrian deportations (Tiglath-pileser III in 733/732 BCE and Shalmaneser V / Sargon II in 722 BCE). Hezekiah’s royal letter continues through v. 9.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθησαν οἱ τρέχοντες σὺν ταῖς ἐπιστολαῖς παρὰ τοῦ βασιλέως καὶ τῶν ἀρχόντων εἰς πάντα Ἰσραὴλ καὶ Ἰουδὰ κατὰ τὸ πρόσταγμα τοῦ βασιλέως λέγοντες Οἱ υἱοὶ Ἰσραήλ, ἐπιστρέψατε πρὸς θεὸν Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰσραήλ, καὶ ἐπιστρέψατε τοὺς ἀνασεσωσμένους τοὺς καταλειφθέντας ἀπὸ χειρὸς βασιλέως Ἀσσούρ.`
 
@@ -6030,7 +6030,7 @@
 
 - **Analytical (OAV):** And do not be like your fathers and like your brothers, who acted-unfaithfully against YHWH, [the] God of their fathers, so-that he gave them to-be a desolation, just-as you are seeing.
 - **Literary (OLV):** Do not imitate your fathers and your brothers, who acted unfaithfully against Yahweh, the God of their fathers, so that he abandoned them to ruin, as you now see.
-- **Dynamic (ODV):** Do not be like your ancestors and your relatives who were unfaithful to Yahweh, the God of their ancestors, so that he turned them into an object of horror, as you yourselves can see.
+- **Dynamic (ODV):** Do not be like your ancestors and relatives who were unfaithful to Yahweh, the God of their ancestors. He turned them into an object of horror, as you can see.
 - *Exegetical Note:* Contains H3068 (#5 of 19) and H430 (#4 of 11). Echoes Hezekiah’s address to the Levites in 29:6–8 with the same Chronicler vocabulary of covenant treachery (מָעֲלוּ, H4603) and resulting devastation (לְשַׁמָּה, שַׁמָּה H8047, ‘desolation / horror / object of appallment’; Swete εἰς ἐρήμωσιν).
 - *Septuagint (Swete LXX):* `καὶ μὴ γίνεσθε καθὼς οἱ πατέρες ὑμῶν καὶ οἱ ἀδελφοὶ ὑμῶν οἳ ἀπέστησαν ἀπὸ Κυρίου θεοῦ πατέρων αὐτῶν, καὶ παρέδωκεν αὐτοὺς εἰς ἐρήμωσιν καθὼς ὑμεῖς ὁρᾶτε.`
 
@@ -6048,7 +6048,7 @@
 
 - **Analytical (OAV):** For when you return to YHWH, your brothers and your sons [will be] for compassion before their captors, and to return to this land; for gracious and compassionate [is] YHWH your God, and he will not turn-aside [his] face from you if you return to him.”
 - **Literary (OLV):** For if you return to Yahweh, your brothers and your children will find compassion with their captors and return to this land. For Yahweh your God is gracious and compassionate and will not turn away his face from you, if you return to him.”
-- **Dynamic (ODV):** For if you return to Yahweh, your relatives and your children will be shown compassion by their captors and will return to this land. For Yahweh your God is gracious and compassionate; he will not turn his face away from you if you return to him.”
+- **Dynamic (ODV):** If you return to Yahweh, your relatives and children will receive compassion from their captors and return to this land. Yahweh your God is gracious and compassionate. He will not turn his face from you if you return to him.”
 - *Exegetical Note:* Contains H3068 (#8–9 of 19) and H430 (#6 of 11). Preposition עַל in בְשׁוּבְכֶם עַל־יְהוָה functions as late biblical Hebrew equivalent of אֶל (‘to Yahweh’). Plural noun רַחֲמִים (רַחַם H7356, ‘compassion / mercy’, not literal ‘womb’) echoes Solomon’s temple dedication prayer in 1 Kgs 8:50 and Ps 106:46 (Swete supplies future ἔσονται ἐν οἰκτειρμοῖς). The theological foundation כִּי־חַנּוּן וְרַחוּם יְהוָה אֱלֹהֵיכֶם (‘for gracious and compassionate is Yahweh your God’, H2587 + H7349) directly echoes the Sinai grace formula of Exod 34:6 (cf. Joel 2:13; Jonah 4:2; Neh 9:17, 31) and frames the entire verse with threefold שׁוּב (‘return’).
 - *Septuagint (Swete LXX):* `ὅτι ἐν τῷ ἐπιστρέφειν ὑμᾶς πρὸς Κύριον οἱ ἀδελφοὶ ὑμῶν καὶ τὰ τέκνα ὑμῶν ἔσονται ἐν οἰκτειρμοῖς ἀντὶ πάντων αἰχμαλωτισάντων αὐτούς, καὶ ἀποστρέψει εἰς τὴν γῆν ταύτην· ὅτι ἐλεήμων καὶ οἰκτείρμων Κύριος ὁ θεὸς ἡμῶν, καὶ οὐκ ἀποστρέψει τὸ πρόσωπον αὐτοῦ ἀφ᾽ ὑμῶν, ἐὰν ἐπιστρέψωμεν πρὸς αὐτόν.`
 
@@ -6075,7 +6075,7 @@
 
 - **Analytical (OAV):** Also in Judah [the] hand of God was [present] to give to them one heart to do [the] commandment of the king and the officials, by [the] word of YHWH.
 - **Literary (OLV):** In Judah too the hand of God moved, giving the people a single heart to carry out the command of the king and the officials according to the word of Yahweh.
-- **Dynamic (ODV):** In Judah as well, the hand of God was at work, uniting them with one heart to carry out what the king and the officials had ordered in accordance with the word of Yahweh.
+- **Dynamic (ODV):** In Judah too, God’s hand united the people with one heart. They carried out what the king and officials ordered, following the word of Yahweh.
 - *Exegetical Note:* Contains H3068 (#10 of 19) and H430 (#7 of 11; Swete reads Κυρίου for both divine names). Attributes Judah’s unanimous response directly to divine grace: יַד הָאֱלֹהִים (‘the hand of God’, cf. Ezra 7:6, 9; 8:18, 22; Neh 2:8) giving them לֵב אֶחָד (‘one heart’, echoing 1 Chr 12:39 [EV 12:38]; Jer 32:39; Ezek 11:19).
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο χεὶρ Κυρίου δοῦναι αὐτοῖς καρδίαν μίαν ἐλθεῖν τοῦ ποιῆσαι κατὰ τὰ προστάγματα τοῦ βασιλέως καὶ τῶν ἀρχόντων ἐν λόγῳ Κυρίου.`
 
@@ -6086,7 +6086,7 @@
 
 - **Analytical (OAV):** And a numerous people gathered [to] Jerusalem to keep [the] Pilgrim-Festival of Unleavened-Bread in the second month—an exceedingly great assembly.
 - **Literary (OLV):** And many people came together in Jerusalem to keep the Feast of Unleavened Bread in the second month, a very great assembly.
-- **Dynamic (ODV):** A huge crowd gathered in Jerusalem to celebrate the Festival of Unleavened Bread in the second month—an extraordinarily large assembly.
+- **Dynamic (ODV):** A huge crowd gathered in Jerusalem to celebrate the Festival of Unleavened Bread in the second month. It was a very large assembly.
 - *Exegetical Note:* Adjective רָב (H7227, ‘numerous / great’, not ‘chief’) and closing appositional climax קָהָל לָרֹב מְאֹד (‘an exceedingly great assembly’, H6951 + H7230 + H3966; Swete ἐκκλησία πολλὴ σφόδρα) underscore the historic scale of the pilgrimage. Throughout Chronicles, ‘the Festival of Unleavened Bread’ (חַג הַמַּצּוֹת, H2282 + H4682) serves as the umbrella term encompassing Passover and the seven-day spring festival (cf. v. 21; 35:17).
 - *Septuagint (Swete LXX):* `καὶ συνήχθησαν εἰς Ἰερουσαλὴμ λαὸς πολὺς τοῦ ποιῆσαι τὴν ἑορτὴν τῶν ἀζύμων ἐν τῷ μηνὶ τῷ δευτέρῳ, ἐκκλησία πολλὴ σφόδρα.`
 
@@ -6122,7 +6122,7 @@
 
 - **Analytical (OAV):** For many in the assembly [were those] who had not consecrated-themselves; therefore the Levites [were] over [the] slaughtering of the Passover-lambs for everyone not clean, to consecrate [them] to YHWH.
 - **Literary (OLV):** For there were many in the assembly who had not consecrated themselves. Therefore the Levites had to slaughter the Passover lamb for everyone who was not clean, to consecrate it to Yahweh.
-- **Dynamic (ODV):** Because many in the assembly had not consecrated themselves, the Levites took charge of slaughtering the Passover lambs for everyone who was ceremonially unclean, in order to consecrate the lambs to Yahweh.
+- **Dynamic (ODV):** Because many in the assembly had not consecrated themselves, the Levites slaughtered the Passover lambs for everyone who was ceremonially unclean. This consecrated the lambs to Yahweh.
 - *Exegetical Note:* Contains H3068 (#12 of 19). Feminine construct adjective רַבַּת (‘many / a great part of’, רַב H7227, cf. v. 18; Ps 65:10; 120:6) explains another emergency liturgical adaptation (compare 29:34): whereas Exod 12:6 normally assigned Passover slaughter to each household head, the Levites stepped in over שְׁחִיטַת הַפְּסָחִים (hapax noun שְׁחִיטָה H7821, ‘slaughtering’ of the plural Passover lambs) for all worshipers lacking ritual cleanness (לְכֹל לֹא טָהוֹר, H2889).
 - *Septuagint (Swete LXX):* `ὅτι πλῆθος τῆς ἐκκλησίας οὐχ ἡγνίσθη, καὶ οἱ Λευεῖται ἦσαν τοῦ θύειν τὸ φάσεκ παντὶ τῷ μὴ δυναμένῳ ἁγνισθῆναι τῷ κυρίῳ.`
 
@@ -6131,7 +6131,7 @@
 
 - **Analytical (OAV):** For a majority of the people—many from Ephraim and Manasseh, Issachar and Zebulun—had not cleansed-themselves, yet they ate the Passover otherwise-than as [it was] written; for Hezekiah prayed for them, saying, “May YHWH, the good [One], cover-over [pardon] on-behalf-of
 - **Literary (OLV):** For the greater part of the people—many from Ephraim, Manasseh, Issachar, and Zebulun—had not purified themselves, yet they ate the Passover otherwise than prescribed. Therefore Hezekiah prayed for them, saying, “May the good Yahweh pardon
-- **Dynamic (ODV):** Most of the people—especially from Ephraim, Manasseh, Issachar, and Zebulun—had not cleansed themselves, yet they ate the Passover outside the written requirements. So Hezekiah prayed for them: “Yahweh is good—may he forgive
+- **Dynamic (ODV):** Most of the people, especially from Ephraim, Manasseh, Issachar, and Zebulun, had not cleansed themselves. Yet they ate the Passover outside the written rules. So Hezekiah prayed for them: “May Yahweh, who is good, forgive
 - *Exegetical Note:* Contains H3068 (#13 of 19). Theological summit of Hezekiah’s Passover (vv. 18–20). Noun מַרְבִּית (H4768, ‘majority / great multitude’) notes that many northern pilgrims—now explicitly naming Ephraim and Issachar alongside Manasseh and Zebulun (cf. v. 11)—had not ritually purified themselves (Hithpael הִטֶּהָרוּ with assimilated taw from טָהֵר H2891), yet ate the Passover meal contrary to written ritual law (בְּלֹא כַכָּתוּב, cf. Lev 7:20–21; Num 9:6; Swete παρὰ τὴν γραφήν). Hezekiah intercedes (Hithpael הִתְפַּלֵּל, H6419) with a striking appeal to God’s character: יְהוָה הַטּוֹב יְכַפֵּר בְּעַד (‘May Yahweh, who is good, make atonement / pardon on behalf of’, H2896 + Piel כָּפַר H3722; Swete Κύριος ἀγαθὸς ἐξιλάσθω). The Masoretic verse division cuts directly after the preposition בְּעַד (‘on behalf of’), carrying the prayer’s object directly into v. 19.
 - *Septuagint (Swete LXX):* `ὅτι πλεῖστον τοῦ λαοῦ ἀπὸ Ἐφράιμ καὶ Μανασσὴ καὶ Ἰσσαχάρ, Ζαβουλών, οὐχ ἥγνισαν, ἀλλὰ ἔφαγον τὸ φάσεκ παρὰ τὴν γραφὴν τοῦτο. καὶ προσηύξατο Ἑζεκίας περὶ αὐτῶν λέγων Κύριος ἀγαθὸς ἐξιλάσθω`
 
@@ -6140,7 +6140,7 @@
 
 - **Analytical (OAV):** everyone [who] has set his heart to seek God—YHWH, [the] God of his fathers—even-though not according-to [the] purification of the sanctuary.”
 - **Literary (OLV):** everyone who fixes his heart on seeking God—Yahweh, the God of his fathers—though he lacks the purification required of the sanctuary.”
-- **Dynamic (ODV):** everyone who sets their heart on seeking God—Yahweh, the God of their ancestors—even if they are not clean according to the rules of the sanctuary.”
+- **Dynamic (ODV):** everyone who sets his heart on seeking God, Yahweh the God of his ancestors, even if he is not clean according to the sanctuary rules.”
 - *Exegetical Note:* Contains H3068 (#14 of 19) and H430 (#9–10 of 11). Completes Hezekiah’s intercessory sentence begun in v. 18 via an asyndetic relative clause: כָּל־[אֲשֶׁר] לְבָבוֹ הֵכִין לִדְרוֹשׁ הָאֱלֹהִים (‘everyone who has prepared/set his heart to seek God’, combining two core Chronicler themes: Hiphil כּוּן לֵבָב ‘set the heart’, cf. 12:14; 19:3, and דָּרַשׁ H1875 ‘seek’). A Masoretic paseq stands between הָאֱלֹהִים and יְהוָה to mark the reverential pause between the appositional divine titles (Swete condenses them to Κύριον τὸν θεόν). Subordinate concessive clause וְלֹא כְּטָהֳרַת הַקֹּדֶשׁ (H2893 + H6944, ‘even though not according to the purification of the sanctuary’) affirms that wholehearted devotion to Yahweh outweighs unavoidable ceremonial irregularity.
 - *Septuagint (Swete LXX):* `ὑπὲρ πάσης καρδίας κατευθυνούσης ἐκζητησούσης Κύριον τὸν θεὸν τῶν πατέρων αὐτῶν, καὶ οὐ κατὰ τὴν ἁγνείαν τῶν ἁγίων.`
 
@@ -6160,7 +6160,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel who-were-present in Jerusalem kept [the] Pilgrim-Festival of Unleavened-Bread seven days with great gladness; and [they were] praising YHWH day by day—the Levites and the priests—with instruments of might to YHWH.
 - **Literary (OLV):** And the sons of Israel who were present in Jerusalem kept the Feast of Unleavened Bread seven days with great gladness, and the Levites and the priests praised Yahweh day by day with resounding instruments to Yahweh.
-- **Dynamic (ODV):** The Israelites who had gathered in Jerusalem celebrated the Festival of Unleavened Bread for seven days with great joy, while the Levites and the priests praised Yahweh day after day with resounding instruments dedicated to Yahweh.
+- **Dynamic (ODV):** The Israelites in Jerusalem celebrated the Festival of Unleavened Bread for seven days with great joy. Day after day, the Levites and priests praised Yahweh with resounding instruments dedicated to Yahweh.
 - *Exegetical Note:* Masoretic paragraph start (4th of 8 in ch. 30). Contains H3068 (#16–17 of 19). Phrase בִּכְלֵי־עֹז לַיהוָה (literally ‘with instruments of strength/might to Yahweh’, כְּלִי H3627 + עֹז H5797; cf. 1 Chr 13:8; Ps 150:1–5) evokes full-voiced, resounding temple music (Swete omits עֹז, reading simply ἐν ὀργάνοις τῷ κυρίῳ). A Masoretic paseq separates the distributive idiom יוֹם בְּיוֹם (‘day by day’) from הַלְוִיִּם.
 - *Septuagint (Swete LXX):* `καὶ ἐποίησαν οἱ υἱοὶ Ἰσραὴλ οἱ εὑρεθέντες ἐν Ἰερουσαλὴμ τὴν ἑορτὴν τῶν ἀζύμων ἑπτὰ ἡμέρας ἐν εὐφροσύνῃ μεγάλῃ καὶ καθυμνοῦντες τῷ κυρίῳ ἡμέραν καθ᾽ ἡμέραν, καὶ οἱ ἱερεῖς καὶ οἱ Λευεῖται ἐν ὀργάνοις τῷ κυρίῳ.`
 
@@ -6169,7 +6169,7 @@
 
 - **Analytical (OAV):** And Hezekiah spoke to [the] heart of all the Levites who showed good insight [skill] for YHWH; so they ate [the food of] the appointed-festival [for] the seven days, sacrificing sacrifices of peace-offerings and giving-thanks [making-confession] to YHWH, [the] God of their fathers.
 - **Literary (OLV):** Hezekiah spoke to the heart of all the Levites who displayed sound insight in serving Yahweh. For the seven days they ate the festival meals, offering peace sacrifices and giving grateful praise to Yahweh, the God of their fathers.
-- **Dynamic (ODV):** Hezekiah spoke with warm encouragement to all the Levites who demonstrated deep understanding in serving Yahweh. For all seven days they shared in the festival meal, offering fellowship sacrifices and giving thanks to Yahweh, the God of their ancestors.
+- **Dynamic (ODV):** Hezekiah spoke with warm encouragement to all the Levites who showed good understanding in serving Yahweh. For seven days they shared the festival meal, offering fellowship sacrifices and thanking Yahweh, the God of their ancestors.
 - *Exegetical Note:* Masoretic paragraph start (5th of 8 in ch. 30). Contains H3068 (#18–19 of 19) and H430 (#11 of 11). Idiom דִּבֶּר עַל־לֵב (‘spoke to the heart of’, cf. 32:6; Gen 34:3; Ruth 2:13; Isa 40:2) denotes warm royal commendation and encouragement of the Levites who displayed ‘good insight/skill’ (הַמַּשְׂכִּילִים שֵׂכֶל־טוֹב, cognate Hiphil participle and noun from שָׂכַל H7919/H7922) in worship and teaching. MT וַיֹּאכְלוּ אֶת־הַמּוֹעֵד (‘and they ate [the sacred meals of] the appointed festival’, אָכַל H398 + מוֹעֵד H4150) contrasts with Swete’s Septuagint καὶ συνετέλεσαν τὴν ἑορτὴν τῶν ἀζύμων (‘and they completed the festival of unleavened bread’, reflecting a Vorlage וַיְכַלּוּ). Hithpael participle מִתְוַדִּים (יָדָה H3034, Swete ἐξομολογούμενοι) spans both ‘making confession’ and ‘offering grateful praise/thanksgiving’ (cf. Ezra 10:1; Neh 1:6).
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν Ἑζεκίας ἐπὶ πᾶσαν καρδίαν τῶν Λευειτῶν καὶ τῶν συνιόντων σύνεσιν ἀγαθὴν τῷ κυρίῳ· καὶ συνετέλεσαν τὴν ἑορτὴν τῶν ἀζύμων ἑπτὰ ἡμέρας, θύοντες θυσίας σωτηρίου καὶ ἐξομολογούμενοι τῷ κυρίῳ θεῷ τῶν πατέρων αὐτῶν.`
 
@@ -6196,7 +6196,7 @@
 
 - **Analytical (OAV):** And all [the] assembly of Judah, and the priests and the Levites, and all the assembly who came from Israel, and the sojourners who came from [the] land of Israel and who dwelt in Judah, rejoiced.
 - **Literary (OLV):** The whole assembly of Judah, and the priests and the Levites, and the whole assembly that came out of Israel, and the sojourners who came out of the land of Israel as well as those who lived in Judah, rejoiced.
-- **Dynamic (ODV):** The entire assembly of Judah rejoiced, together with the priests and Levites, the entire crowd that had come from Israel, and the resident aliens who had come from the land of Israel or who lived in Judah.
+- **Dynamic (ODV):** The whole assembly of Judah rejoiced with the priests, the Levites, and the crowd from Israel. The resident aliens who came from Israel or lived in Judah joined in too.
 - *Exegetical Note:* Masoretic paragraph start (7th of 8 in ch. 30). Inclusive covenant panorama uniting Judah, the Aaronic and Levitical clergy, northern Israelites, and הַגֵּרִים (גֵּר H1616, ‘the sojourners / resident aliens’; Swete οἱ προσήλυτοι, ‘the proselytes’) from both northern Israel and Judah, fulfilling the Passover inclusion rule of Exod 12:48–49 and Num 9:14. Note the Masoretic paseq following יְהוּדָה.
 - *Septuagint (Swete LXX):* `καὶ ηὐθράνθη πᾶσα ἡ ἐκκλησία, οἱ ἱερεῖς καὶ οἱ Λευεῖται, καὶ πᾶσα ἡ ἐκκλησία Ἰούδα, καὶ οἱ εὑρεθέντες ἐξ Ἰσραήλ, καὶ οἱ προσήλυτοι οἱ εἰσελθόντες ἀπὸ γῆς Ἰσραὴλ καὶ οἱ κατοικοῦντες ἀπὸ Ἰούδα.`
 
@@ -6205,7 +6205,7 @@
 
 - **Analytical (OAV):** So there was great gladness in Jerusalem, for from [the] days of Solomon son of David king of Israel [there was] nothing like this in Jerusalem.
 - **Literary (OLV):** So there was great joy in Jerusalem, for since the days of Solomon son of David, king of Israel, nothing like this had occurred in Jerusalem.
-- **Dynamic (ODV):** There was tremendous joy in Jerusalem, for nothing like this had happened in Jerusalem since the days of Solomon son of David, king of Israel.
+- **Dynamic (ODV):** There was great joy in Jerusalem, for nothing like this had happened there since the days of Solomon son of David, king of Israel.
 - *Exegetical Note:* Explicitly casts Hezekiah as a second Solomon—whose unified fourteen-day temple festival (7:8–10) was the last time all twelve tribes worshiped together in Jerusalem prior to the schism under Rehoboam (ch. 10). Swete’s Septuagint supplies the noun ἑορτή (‘festival’) in the final clause.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο εὐφροσύνη μεγάλη ἐν Ἰερουσαλήμ· ἀπὸ ἡμερῶν Σαλωμὼν υἱοῦ Δαυεὶδ βασιλέως Ἰσραὴλ οὐκ ἐγένετο τοιαύτη ἑορτὴ ἐν Ἰερουσαλήμ.`
 
@@ -6227,7 +6227,7 @@
 
 - **Analytical (OAV):** And at [the] finishing of all this, all Israel who-were-present went-out to [the] cities of Judah, and they shattered the pillars [standing-stones], and they cut-down the Asherah-poles, and they tore-down the high-places and the altars from all Judah and Benjamin, and in Ephraim and Manasseh, until finishing [completely]; then all [the] sons of Israel returned, each-man to his possession, to their cities.
 - **Literary (OLV):** When all this was finished, all Israel who were present went out to the cities of Judah, and they shattered the sacred pillars, hewed down the Asherah poles, and pulled down the high places and the altars throughout all Judah and Benjamin, as well as in Ephraim and Manasseh, until nothing of them remained. Then all the sons of Israel returned, each to his own holding, to their cities.
-- **Dynamic (ODV):** As soon as the festival ended, all the Israelites who had gathered in Jerusalem went out across the towns of Judah. They smashed the sacred pillars, chopped down the Asherah poles, and demolished the high places and unauthorized altars throughout Judah and Benjamin, and even in Ephraim and Manasseh, until every last one was destroyed. Afterward, all the Israelites returned to their own towns and family lands.
+- **Dynamic (ODV):** When the festival ended, all the Israelites in Jerusalem went out to Judah’s towns. They smashed the sacred pillars, chopped down the Asherah poles, and tore down the high places and altars across Judah, Benjamin, Ephraim, and Manasseh until all were destroyed. Then every Israelite returned to his town and family land.
 - *Exegetical Note:* Masoretic paragraph start (1st of 7 in ch. 31: vv. 1, 2, 3, 7, 8, 9, 11). Chapter 31 overview: 21 prose verses (332 tokens in the Westminster Leningrad Codex), 11 occurrences of the Tetragrammaton (H3068: vv. 2, 3, 4, 6, 8, 10 [2×], 11, 14, 16, 20), 6 occurrences of Elohim (H430: vv. 6, 13, 14, 20, 21 [2×]), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 12, 13), and full 21/21 alignment in Swete’s Septuagint. Follows the fourteen-day Passover joy (ch. 30) with a grassroots cultic purge across both southern and northern tribal territories, paralleling 2 Kgs 18:4 (without mentioning the bronze serpent). Four classic cultic objects are eliminated with three forceful Piel verbs: shattering (שָׁבַר H7665) the sacred pillars (הַמַּצֵּבוֹת, מַצֵּבָה H4676; Swete τὰς στήλας), hewing down (גָּדַע H1438) the Asherah poles (הָאֲשֵׁרִים, אֲשֵׁרָה H842; Swete τὰ ἄλση, ‘the groves’), and tearing down (נָתַץ H5422) the high places (הַבָּמוֹת, בָּמָה H1116, local shrines; Swete τὰ ὑψηλά) and altars (הַמִּזְבְּחֹת, H4196). Late biblical Hebrew construction עַד־לְכַלֵּה (‘until completely finished’, cf. 24:10) intensifies the totality of the purge. Codex Leningradensis exhibits a minor punctuation variation on יִשְׂרָאֵל compared with some printed editions.
 - *Septuagint (Swete LXX):* `Καὶ ὡς συνετελέσθη πάντα ταῦτα, ἐξῆλθεν πᾶς Ἰσραὴλ οἱ εὑρεθέντες ἐν πόλεσιν Ἰούδα, καὶ συνέτριψαν τὰς στήλας καὶ ἔκοψαν τὰ ἄλση καὶ κατέσπασαν τὰ ὑψηλὰ καὶ τοὺς βωμοὺς ἀπὸ πάσης γῆς Ἰουδαίας καὶ Βενιαηεὶν καὶ Ἐφράιμ καὶ ἀπὸ Μανασσὴ ἕως εἰς τέλος· καὶ ἐπέστρεψαν πᾶς Ἰσραὴλ ἕκαστος εἰς τὴν κληρονομίαν αὐτοῦ καὶ εἰς τὰς πόλεις αὐτῶν.`
 
@@ -6238,7 +6238,7 @@
 
 - **Analytical (OAV):** And Hezekiah appointed [the] divisions of the priests and the Levites according-to their divisions, each-man according-to his service—for the priests and for the Levites—for burnt-offering and for peace-offerings, to minister and to give-thanks and to praise in [the] gates of [the] camps of YHWH.
 - **Literary (OLV):** Hezekiah then restored the divisions of the priests and the Levites, division by division, each person according to his appointed service—both priests and Levites—for burnt offerings and peace offerings, to minister, to give thanks, and to sing praise at the gates of the camps of Yahweh.
-- **Dynamic (ODV):** Hezekiah reorganized the divisions of the priests and the Levites, assigning every man to his proper service—both priests and Levites—for presenting burnt offerings and fellowship offerings, for temple ministry, and for offering thanks and praise at the gates of Yahweh’s temple grounds.
+- **Dynamic (ODV):** Hezekiah reorganized the priestly and Levitical divisions, assigning each man to his service. Priests and Levites alike were assigned to burnt and fellowship offerings, temple ministry, and thanks and praise at the gates of Yahweh’s temple grounds.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 7 in ch. 31). Contains H3068 (#1 of 11 in ch. 31). Reinstates the twenty-four rotational courses (מַחְלְקוֹת, מַחֲלֹקֶת H4256; Swete τὰς ἐφημερίας) organized by David (1 Chr 23–26; 2 Chr 8:14). Verbs לְהֹדוֹת (Hiphil of יָדָה H3034, ‘to give thanks’) and לְהַלֵּל (Piel of הָלַל H1984, ‘to praise’) summarize Levitical choral worship. Calling the temple precincts מַחֲנוֹת יְהוָה (‘the camps of Yahweh’, מַחֲנֶה H4264; cf. 1 Chr 9:18–19; Gen 32:2) invokes archaic wilderness-tabernacle imagery for God’s earthly sanctuary (Swete smooths the metaphor to ἐν ταῖς αὐλαῖς οἴκου Κυρίου, ‘in the courts of the house of the Lord’). A Masoretic paseq stands after וּלְהַלֵּל.
 - *Septuagint (Swete LXX):* `καὶ ἔταξεν Ἑζεκίας τὰς ἐφημερίας τῶν ἱερέων καὶ τῶν Λευειτῶν, καὶ τὰς ἐφημερίας ἑκάστου κατὰ τὴν ἑαυτοῦ λειτουργίαν, τοῖς ἱερεῦσιν καὶ τοῖς Λευείταις, εἰς τὴν ὁλοκαύτωσιν καὶ εἰς τὴν θυσίαν τοῦ σωτηρίου καὶ αἰνεῖν καὶ ἐξομολογεῖσθαι καὶ λειτουργεῖν ἐν ταῖς πύλαις ἐν ταῖς αὐλαῖς οἴκου Κυρίου.`
 
@@ -6247,7 +6247,7 @@
 
 - **Analytical (OAV):** And [the] portion of the king from his possessions [was appointed] for the burnt-offerings—for [the] burnt-offerings of the morning and the evening, and the burnt-offerings for the Sabbaths and for the New-Moons and for the appointed-times—as [is] written in [the] instruction [law] of YHWH.
 - **Literary (OLV):** The king also set aside a portion from his own estate for the burnt offerings: the morning and evening burnt offerings, and the burnt offerings for the Sabbaths, the New Moons, and the appointed festivals, as written in the Law of Yahweh.
-- **Dynamic (ODV):** The king also contributed a share from his own royal estate to supply the daily morning and evening burnt offerings, along with the burnt offerings for the Sabbaths, New Moons, and appointed festivals, just as written in the Law of Yahweh.
+- **Dynamic (ODV):** The king contributed from his own estate for the daily morning and evening burnt offerings. He also supplied offerings for the Sabbaths, New Moons, and appointed festivals, as written in the Law of Yahweh.
 - *Exegetical Note:* Masoretic paragraph start (3rd of 7 in ch. 31). Contains H3068 (#2 of 11). Verbless nominal opening וּמְנָת הַמֶּלֶךְ מִן־רְכוּשׁוֹ (‘and the portion of the king from his possessions’, מְנָת H4521 + רְכוּשׁ H7399) establishes royal patronage for the regular sacrificial calendar prescribed in Num 28–29 (daily tamid morning and evening offerings, Sabbaths, New Moons [חֳדָשִׁים, H2320], and appointed festivals [מֹעֲדִים, H4150]; cf. 2:3; 8:13; Ezek 45:17). The king models generous financial stewardship before summoning the populace to tithe in v. 4.
 - *Septuagint (Swete LXX):* `καὶ μερὶς τοῦ βασιλέως ἐκ τῶν ὑπαρχόντων αὐτοῦ εἰς τὰς ὁλοκαυτώσεις τὴν πρωινὴν καὶ τὴν δειλινήν, καὶ ὁλοκαυτώσεις εἰς σάββατα καὶ εἰς τὰς νουμηνίας καὶ εἰς τὰς ἑορτὰς τὰς γεγραμμένας ἐν τῷ νόμῳ Κυρίου.`
 
@@ -6265,7 +6265,7 @@
 
 - **Analytical (OAV):** And as the word spread-abroad, [the] sons of Israel gave-abundantly [the] firstfruits of grain, new-wine, and fresh-oil, and honey, and all [the] produce of [the] field; and [the] tithe of everything in abundance they brought.
 - **Literary (OLV):** As soon as the decree spread abroad, the sons of Israel brought in great abundance the firstfruits of grain, new wine, fresh oil, honey, and every yield of the field; they brought in the tithe of everything in abundant measure.
-- **Dynamic (ODV):** As soon as this order spread, the Israelites generously brought the firstfruits of their grain, new wine, olive oil, honey, and all the produce of their fields; they brought in a full, abundant tithe of everything.
+- **Dynamic (ODV):** As soon as this order spread, the Israelites brought the firstfruits of their grain, new wine, olive oil, honey, and all field produce. They brought a full tithe of everything.
 - *Exegetical Note:* Graphic infinitive clause וְכִפְרֹץ הַדָּבָר (‘and as the word broke forth / spread abroad’, פָּרַץ H6555; Swete ὡς προσέταξεν τὸν λόγον, ‘when he commanded the word’) portrays the swift, enthusiastic circulation of Hezekiah’s decree. Noun רֵאשִׁית (H7225) denotes agricultural ‘firstfruits’ (Exod 23:19; Deut 18:4), expanding the classic Deuteronomic triad of grain (דָּגָן, H1715), new wine (תִּירוֹשׁ, H8492), and fresh oil (יִצְהָר, H3323) with honey/date syrup (דְּבַשׁ, H1706) and every yield of the field (תְּבוּאַת שָׂדֶה, H8393), alongside the full tithe (מַעֲשֵׂר, H4643).
 - *Septuagint (Swete LXX):* `καὶ ὡς προσέταξεν τὸν λόγον, ἐπλεόνασεν Ἰσραὴλ ἀπαρχὴν σίτου καὶ οἴνου καὶ ἐλαίου καὶ μέλιτος καὶ πᾶν γένημα ἀγροῦ. καὶ ἐπιδέκατα πάντα εἰς πλῆθος ἤνεγκαν οἱ υἱοὶ Ἰσραὴλ καὶ Ἰούδα.`
 
@@ -6274,7 +6274,7 @@
 
 - **Analytical (OAV):** And [the] sons of Israel and Judah who dwelt in [the] cities of Judah—they also brought [the] tithe of cattle and sheep-and-goats, and [the] tithe of [the] sacred-things that were consecrated to YHWH their God, and laid [them in] heaps [upon] heaps.
 - **Literary (OLV):** The people of Israel and Judah who lived in the cities of Judah also brought in the tithe of cattle and flocks, together with the tithe of sacred offerings consecrated to Yahweh their God, and stacked them in heaps upon heaps.
-- **Dynamic (ODV):** The Israelites and Judeans living in the towns of Judah likewise brought in a tenth of their cattle and flocks, along with a tithe of the sacred gifts dedicated to Yahweh their God, piling them up in great heaps.
+- **Dynamic (ODV):** The Israelites and Judeans in Judah’s towns also brought a tenth of their cattle and flocks. They brought a tithe of sacred gifts dedicated to Yahweh their God, piling them in heaps.
 - *Exegetical Note:* Contains H3068 (#4 of 11) and H430 (#1 of 6). Mentions both native Judeans and northern Israelites who had resettled in Judah’s towns (cf. 11:16–17; 15:9). Tithe of herds and flocks fulfills Lev 27:32. Phrase וּמַעְשַׂר קָדָשִׁים הַמְקֻדָּשִׁים (‘and the tithe of sacred things consecrated’, H4643 + H6944 + Pual participle H6942) contrasts notably with Swete’s Septuagint καὶ ἐπιδέκατα αἰγῶν (‘and tithes of goats’, reflecting a variant reading עִזִּים for קָדָשִׁים). Distributive reduplication עֲרֵמוֹת עֲרֵמוֹת (‘heaps [upon] heaps’, עֲרֵמָה H6194; Swete single σωρούς) graphically depicts overflowing generosity.
 - *Septuagint (Swete LXX):* `καὶ οἱ κατοικοῦντες ἐν ταῖς πόλεσιν Ἰούδα καὶ αὐτοὶ ἤνεγκαν ἐπιδέκατα μόσχων καὶ προβάτων καὶ ἐπιδέκατα αἰγῶν, καὶ ἡγίασαν τῷ κυρίῳ θεῷ αὐτῶν, καὶ εἰσήνεγκαν καὶ ἔθηκαν σωρούς.`
 
@@ -6310,7 +6310,7 @@
 
 - **Analytical (OAV):** And Azariah the chief priest, of [the] house of Zadok, spoke to him and said, “From [the] beginning of bringing the contribution [to the] house of YHWH, [there has been] eating and being-satisfied and leaving-over unto abundance; for YHWH has blessed his people, and what-remains [is] this great-store.”
 - **Literary (OLV):** Azariah the chief priest, of the house of Zadok, answered him and said, “Since the people began bringing the contributions into the house of Yahweh, we have eaten and had our fill, and there is plenty left over; for Yahweh has blessed his people, and what remains is this great store.”
-- **Dynamic (ODV):** Azariah the chief priest, from the family of Zadok, replied, “Ever since the people began bringing their contributions to the temple of Yahweh, we have had more than enough to eat, with an abundant surplus left over—because Yahweh has richly blessed his people, and all this massive store is what remains.”
+- **Dynamic (ODV):** Azariah the chief priest, from Zadok’s family, replied, “Since the people began bringing contributions to Yahweh’s temple, we have had more than enough to eat, with plenty left over. Yahweh has blessed his people, and this large store is what remains.”
 - *Exegetical Note:* Contains H3068 (#6–7 of 11). Title הַכֹּהֵן הָרֹאשׁ לְבֵית צָדוֹק (‘the chief priest of the house of Zadok’, רֹאשׁ H7218 ‘chief’, not proper name ‘Rosh’; cf. 19:11; 24:11; 26:20) identifies the high priest of the legitimate Zadokite line (1 Chr 5:34–40 [EV 6:8–14]). Note the rare syncopated Hiphil infinitive לָבִיא (for לְהָבִיא, בּוֹא H935, cf. Jer 39:7). Azariah’s exuberant response strings together three consecutive infinitives absolute functioning as vivid finite verbs: אָכוֹל וְשָׂבוֹעַ וְהוֹתֵר (‘eating and being satisfied and leaving over’, H398 + H7646 + H3498; Swete paraphrases ἐφάγομεν καὶ ἐπίομεν καὶ κατελίπομεν, ‘we ate and drank and left over’). In the closing clause וְהַנּוֹתָר אֶת־הֶהָמוֹן הַזֶּה (‘and what is left over is this great abundance/store’, הָמוֹן H1995), the particle אֶת marks the nominative predicate/subject, a known feature of late biblical Hebrew.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἀαζαρίας ὁ ἱερεὺς ὁ ἄρχων εἰς οἶκον Σαδώκ, καὶ εἶπεν Ἐξ οὗ ἦρκται φέρεσθαι ἡ ἀπαρχὴ εἰς οἶκον Κυρίου, ἐφάγομεν καὶ ἐπίομεν καὶ κατελίπομεν· ὅτι Κύριος ηὐλόγησεν τὸν λαὸν αὐτοῦ, καὶ κατελίπομεν ἐπὶ τὸ πλῆθος τοῦτο.`
 
@@ -6341,7 +6341,7 @@
 - *Ketiv/Qere:* Ketiv `כונניהו` / Qere `כָּנַנְיָהוּ`
 - **Analytical (OAV):** and Jehiel and Azaziah and Nahath and Asahel and Jerimoth and Jozabad and Eliel and Ismachiah and Mahath and Benaiah [were] commissioners under [the] hand of Conaniah and Shimei his brother, by [the] appointment of Hezekiah the king and Azariah, ruler of [the] house of God.
 - **Literary (OLV):** while Jehiel, Azaziah, Nahath, Asahel, Jerimoth, Jozabad, Eliel, Ismachiah, Mahath, and Benaiah served as overseers under the authority of Conaniah and his brother Shimei, by appointment of King Hezekiah and of Azariah the chief officer of the house of God.
-- **Dynamic (ODV):** Ten officials—Jehiel, Azaziah, Nahath, Asahel, Jerimoth, Jozabad, Eliel, Ismachiah, Mahath, and Benaiah—served as supervisors under Conaniah and his brother Shimei, appointed by King Hezekiah and by Azariah, the chief administrator of the temple of God.
+- **Dynamic (ODV):** Ten officials served as supervisors under Conaniah and his brother Shimei: Jehiel, Azaziah, Nahath, Asahel, Jerimoth, Jozabad, Eliel, Ismachiah, Mahath, and Benaiah. King Hezekiah and Azariah, chief administrator of God’s temple, appointed them.
 - *Exegetical Note:* Contains H430 (#2 of 6: בֵּית־הָאֱלֹהִים; Swete οἴκου Κυρίου). Masoretic Ketiv/Qere (2nd of 2 in ch. 31): Ketiv writes כונניהו, whereas Qere reads כָּנַנְיָהוּ (‘Conaniah’, H3562; Swete Χωνενίου; identical to v. 12); the main text follows the Qere. Lists ten Levitical commissioners (פְּקִידִים, H6496)—several sharing names with the temple-cleansing leaders of 29:12–14 (Jehiel, Mahath, Shimei)—operating by joint royal and priestly appointment (בְּמִפְקַד, H4662) under King Hezekiah and Azariah, ‘ruler of the house of God’ (נְגִיד בֵּית־הָאֱלֹהִים, cf. 1 Chr 9:11; Neh 11:11).
 - *Septuagint (Swete LXX):* `καὶ Εἰὴλ καὶ Ὀζείας καὶ Μάεθ καὶ Ἀσαὴλ καὶ Ἰερειμὼθ καὶ Ἐζαβὰθ καὶ Ἰεειὴλ καὶ Σαμαχειὰ καὶ θάναι, Βαναίας καὶ οἱ υἱοὶ αὐτοῦ, καθεσταμένοι διὰ Χωνενίου καὶ Σεμεεὶ τοῦ ἀδελφοῦ αὐτοῦ, καθὼς προσέταξεν ὁ βασιλεὺς Ἑζεκίας καὶ Ἀζαρίας ὁ ἡγούμενος οἴκου Κυρίου.`
 
@@ -6368,7 +6368,7 @@
 
 - **Analytical (OAV):** apart-from their genealogical-enrollment for males from a son of three years and upward, for everyone coming to [the] house of YHWH as [the] requirement of a day in its day, for their service in their watches according-to their divisions.
 - **Literary (OLV):** apart from the males entered in the register from three years old and upward—everyone coming to the house of Yahweh for his daily allotment, to perform his service in his watch according to his division.
-- **Dynamic (ODV):** This distribution was in addition to the daily allowances given directly to every male three years of age and older listed in the genealogical records who came into the temple of Yahweh to share in their daily duties according to their service divisions.
+- **Dynamic (ODV):** This was in addition to the daily allowances for every male three years old and older listed in the genealogies. These males entered Yahweh’s temple to carry out their daily duties by division.
 - *Exegetical Note:* Contains H3068 (#10 of 11). Verses 16–18 form a parenthetical administrative clarification detailing who received rations in Jerusalem versus in the outlying priestly towns. Opening מִלְּבַד (H905, ‘apart from / besides’) distinguishes the local town distribution (v. 15) from the daily rations (לִדְבַר־יוֹם בְּיוֹמוֹ, ‘for the daily portion/requirement’, cf. 8:14; Exod 5:13) distributed directly at the temple to enrolled males (הִתְיַחְשָׂם, Hithpael infinitive of יָחַשׂ H3187, a verb exclusive to Chronicles, Ezra, and Nehemiah) from age three upward—the age after weaning when priestly boys accompanied their fathers into the sanctuary precincts to eat consecrated food (cf. 1 Sam 1:22–24; Lev 6:11, 22).
 - *Septuagint (Swete LXX):* `ἕκαστος τῆς ἐπιγονῆς τῶν ἀρσενικῶν ἀπὸ τριετοῦς καὶ ἐπάνω, παντὶ τῷ εἰσπορευομένῳ εἰς οἶκον Κυρίου, εἰς λόγον ἡμερῶν εἰς ἡμέρας, λειτουργίαν ἐφημερίαις διατάξεως αὐτῶν.`
 
@@ -6386,7 +6386,7 @@
 
 - **Analytical (OAV):** and [they were] to be enrolled with all their little-ones, their wives, and their sons, and their daughters, for [the] whole assembly; for in their faithfulness they consecrated-themselves [in] holiness.
 - **Literary (OLV):** They were registered together with all their dependents—their wives, their sons, and their daughters—throughout the entire assembly, for in their faithfulness they kept themselves consecrated in holiness.
-- **Dynamic (ODV):** Their official registers also included all their dependents—their wives, sons, and daughters across the entire assembly—because they faithfully kept themselves dedicated to their sacred calling.
+- **Dynamic (ODV):** Their registers also listed all their dependents: wives, sons, and daughters across the entire assembly. They faithfully kept themselves dedicated to their sacred calling.
 - *Exegetical Note:* Explains why entire priestly and Levitical families—including dependents (טַפָּם, H2945, ‘little ones / children’), wives, sons, and daughters—were included in the supply lists: because the clergy faithfully consecrated themselves to full-time temple ministry (כִּי בֶאֱמוּנָתָם יִתְקַדְּשׁוּ־קֹדֶשׁ, habitual Hithpael yiqtol with cognate accusative קֹדֶשׁ H6944; Swete ὅτι ἐν πίστει ἥγνισαν τὸ ἅγιον) and therefore depended wholly on the tithe system for household sustenance.
 - *Septuagint (Swete LXX):* `ἐνκαταλοχίσαι ἐν πάσῃ ἐπιγονῇ υἱῶν αὐτῶν καὶ θυγατέρων αὐτῶν εἰς πᾶν τὸ πλῆθος, ὅτι ἐν πίστει ἥγνισαν τὸ ἅγιον·`
 
@@ -6395,7 +6395,7 @@
 
 - **Analytical (OAV):** And for [the] sons of Aaron, the priests, in [the] fields of [the] pastureland of their cities, in every single city, [there were] men who were designated by names to give portions to every male among the priests and to everyone enrolled-by-genealogy among the Levites.
 - **Literary (OLV):** And for the Aaronide priests living in the pasturelands surrounding each of their cities, men were designated by name in every city to distribute portions to every male among the priests and to every Levite listed in the genealogical records.
-- **Dynamic (ODV):** For the priests descended from Aaron who lived on the pasturelands around their assigned towns, specific officials were appointed by name in every town to distribute rations to every male priest and to every registered Levite.
+- **Dynamic (ODV):** Officials were appointed by name in every priestly town for Aaron’s descendants living on the surrounding pasturelands. They distributed rations to every male priest and every registered Levite.
 - *Exegetical Note:* Resumes the regional distribution framework from v. 15, explicitly covering Aaronide priests residing in the surrounding common pasturelands (בִּשְׂדֵי מִגְרַשׁ עָרֵיהֶם, מִגְרָשׁ H4054; cf. Lev 25:34; Num 35:2–5; Josh 21:11–19). Idiom אֲשֶׁר נִקְּבוּ בְּשֵׁמוֹת (‘who were designated by name’, Niphal of נָקַב H5344; Swete οἳ ὠνομάσθησαν ἐν ὀνόματι) is a characteristic late biblical Hebrew administrative expression (cf. 28:15; 1 Chr 12:32 [EV 12:31]; Ezra 8:20).
 - *Septuagint (Swete LXX):* `τοῖς υἱοῖς Ἀαρὼν τοῖς ἱερατεύουσιν καὶ οἱ ἀπὸ τῶν πόλεων αὐτῶν ἐν πάσῃ πόλει καὶ πόλει ἄνδρες οἳ ὠνομάσθησαν ἐν ὀνόματι, δοῦναι μερίδα παντὶ ἀρσενικῷ ἐν τοῖς ἱερεῦσιν καὶ παντὶ καταριθμουμένῳ ἐν τοῖς Λευείταις.`
 
@@ -6413,7 +6413,7 @@
 
 - **Analytical (OAV):** And in every work which he began in [the] service of [the] house of God, and in the instruction [law] and in the commandment, to seek his God, with all his heart he acted and prospered.
 - **Literary (OLV):** In every undertaking that he began in the service of the house of God, and in keeping with the Law and the commandment to seek his God, he labored with his whole heart and prospered.
-- **Dynamic (ODV):** Every endeavor he began in the service of the temple of God, and in obedience to the Law and the commandments to seek his God, he carried out wholeheartedly—and he succeeded.
+- **Dynamic (ODV):** Every work he began for God’s temple, and in obedience to the Law and commandments to seek his God, he carried out wholeheartedly, and he succeeded.
 - *Exegetical Note:* Contains H430 (#5–6 of 6: בֵּית־הָאֱלֹהִים and לֵאלֹהָיו; Swete reads οἴκῳ Κυρίου for the first). Synthesizes the core spiritual theology of 1–2 Chronicles in a single concluding verdict: seeking God (לִדְרֹשׁ לֵאלֹהָיו, דָּרַשׁ H1875, separated from the closing clause by a Masoretic paseq) across sanctuary service, Torah (תּוֹרָה, H8451), and commandment (מִצְוָה, H4687), executed with undivided devotion (בְּכָל־לְבָבוֹ, ‘with all his heart’; Swete ἐξ ὅλης ψυχῆς αὐτοῦ, ‘with all his soul’), issuing in divine blessing and success (Hiphil וְהִצְלִיחַ, צָלַח H6743; cf. 26:5; Josh 1:8; Ps 1:3).
 - *Septuagint (Swete LXX):* `καὶ ἐν παντὶ ἔργῳ ᾧ ἤρξατο ἐργασίᾳ ἐν οἴκῳ Κυρίου, καὶ ἐν τῷ νόμῳ καὶ ἐν τοῖς προστάγμασιν ἐξεζήτησεν τὸν θεὸν αὐτοῦ ἐξ ὅλης ψυχῆς αὐτοῦ, καὶ ἐποίησεν καὶ εὐοδώθη.`
 
@@ -6480,7 +6480,7 @@
 
 - **Analytical (OAV):** “Be strong and be courageous! Do not fear and do not be dismayed from before [the] king of Assyria and from before all the multitude that [is] with him, for with us [there is one] greater than [what is] with him.
 - **Literary (OLV):** “Be strong and courageous! Do not fear or be crushed in spirit before the king of Assyria and the whole throng with him, for one greater stands with us than with him.
-- **Dynamic (ODV):** “Stay strong and take courage! Do not panic or lose heart over the king of Assyria and the massive army he has brought—the one on our side is far greater than everything on his.
+- **Dynamic (ODV):** “Stay strong and courageous! Do not panic or lose heart over the king of Assyria and his large army. The one with us is greater than all that is with him.
 - *Exegetical Note:* Hezekiah’s exhortation (vv. 7–8a) intentionally echoes Moses’ commissioning of Joshua and David’s charge to Solomon (Deut 31:6–7; Josh 1:9; 1 Chr 22:13; 28:20) alongside Jahaziel’s holy-war oracle in 2 Chr 20:15, 17: twin imperatives חִזְקוּ וְאִמְצוּ (‘be strong and courageous’, H2388 + H553) paired with twin negated jussives אַל־תִּירְאוּ וְאַל־תֵּחַתּוּ (‘do not fear and do not be shattered/dismayed’, H3372 + H2865). The closing comparative clause כִּי־עִמָּנוּ רַב מֵעִמּוֹ uses singular adjective רַב (‘great/much’, H7227; cf. 2 Kgs 6:16; Swete plural πλείονες, ‘more’), preparing for the explicit contrast in v. 8.
 - *Septuagint (Swete LXX):* `Ἰσχύσατε καὶ ἀνδρίζεσθε, μὴ πτοηθῆτε ἀπὸ προσώπου βασιλέως Ἀσσοὺρ καὶ ἀπὸ προσώπου παντὸς τοῦ ἔθνους τοῦ μετ᾽ αὐτοῦ· ὅτι μεθ᾽ ἡμῶν πλείονες ἢ μετ᾽ αὐτοῦ.`
 
@@ -6500,7 +6500,7 @@
 
 - **Analytical (OAV):** After this, Sennacherib king of Assyria sent his servants to Jerusalem—while he [was] against Lachish, and all his dominion [forces] with him—to Hezekiah king of Judah and to all Judah who [were] in Jerusalem, saying,
 - **Literary (OLV):** After this, while Sennacherib king of Assyria lay before Lachish with all his royal forces, he sent his servants to Jerusalem to Hezekiah king of Judah and to all Judah who were in Jerusalem, saying,
-- **Dynamic (ODV):** After this, while King Sennacherib of Assyria and his entire imperial force were besieging Lachish, he sent his officers to Jerusalem with this message for King Hezekiah and all the people of Judah in Jerusalem:
+- **Dynamic (ODV):** Later, while King Sennacherib of Assyria and his full force besieged Lachish, he sent officers to Jerusalem. They carried a message for King Hezekiah and all Judah in Jerusalem:
 - *Exegetical Note:* Masoretic paragraph start (2nd of 5 in ch. 32). Parallels 2 Kgs 18:17 (Isa 36:2), condensing the three high Assyrian envoys (Tartan, Rab-saris, and Rabshakeh) into עֲבָדָיו (‘his servants/officers’, H5650). The circumstantial clause וְהוּא עַל־לָכִישׁ וְכָל־מֶמְשַׁלְתּוֹ עִמּוֹ places Sennacherib at the major Judean fortress of Lachish (לָכִישׁ H3923), whose brutal siege in 701 BCE is famously depicted on the stone reliefs from Sennacherib’s Southwest Palace at Nineveh. Abstract מֶמְשָׁלָה (‘dominion/rule’, H4475) here bears concrete military force (‘his imperial army’, matching Swete πᾶσα ἡ στρατεία). Preposition עַל (‘against/to’) is used in Late Biblical Hebrew interchange with אֶל.
 - *Septuagint (Swete LXX):* `Καὶ μετὰ ταῦτα ἀπέστειλεν Σενναχηρεὶμ βασιλεὺς Ἀσσυρίων τοὺς παῖδας αὐτοῦ ἐπὶ Ἰερουσαλήμ, καὶ αὐτὸς ἐπὶ Λαχεὶς καὶ πᾶσα ἡ στρατεία μετ᾽ αὐτοῦ, καὶ ἀπέστειλεν πρὸς Ἑζεκίαν βασιλέα Ἰούδα καὶ πρὸς πάντα Ἰουδὰ τὸν ἐν Ἰερουσαλὴμ λέγων`
 
@@ -6545,7 +6545,7 @@
 
 - **Analytical (OAV):** Who among all [the] gods of these nations that my fathers devoted-to-destruction [was there] who was able to deliver his people from my hand, that your God should be able to deliver you from my hand?
 - **Literary (OLV):** Which of all the gods of those nations—nations my fathers consigned to utter destruction—could deliver his people from my hand, that your God could deliver you from my hand?
-- **Dynamic (ODV):** Which of all the gods of those nations that my predecessors completely destroyed was ever able to rescue his people from my grasp? How then could your God possibly rescue you from my power?
+- **Dynamic (ODV):** Which of all the gods of those nations my predecessors devoted to destruction ever rescued his people from my grasp? How then can your God rescue you from my power?
 - *Exegetical Note:* Hiphil הֶחֱרִימוּ (‘devoted to destruction / utterly annihilated’, חָרַם H2763; cf. 2 Kgs 19:11) co-opts Israel’s own sacred-war vocabulary for Assyrian imperial devastation. Conjunction כִּי introduces a scornful consequential clause (‘that your God should be able...’). Note that here (as in v. 17) אֱלֹהֵיכֶם takes singular יוּכַל, contrasting with the plural verb in v. 15.
 - *Septuagint (Swete LXX):* `τίς ἐν πᾶσι τοῖς θεοῖς τῶν ἐθνῶν τούτων οὓς ἐξωλέθρευσαν οἱ πατέρες μου; μὴ ἠδύναντο σῶσαι τὸν λαὸν αὐτῶν ἐκ χειρός μου, ὅτι δυνήσεται ὁ θεὸς ὑμῶν σῶσαι ὑμᾶς ἐκ χειρός μου;`
 
@@ -6554,7 +6554,7 @@
 
 - **Analytical (OAV):** And now, let not Hezekiah deceive you, and let him not mislead you like this, and do not believe him; for no god of any nation or kingdom is able to deliver his people from my hand or from [the] hand of my fathers—how much less shall your God deliver you from my hand!”
 - **Literary (OLV):** Therefore, do not let Hezekiah deceive you or lead you astray like this, and put no trust in him; for no god of any nation or kingdom can deliver his people from my hand or from the hand of my fathers—how much less will your God deliver you from my hand!”
-- **Dynamic (ODV):** So do not let Hezekiah deceive you or trick you like this! Do not believe a word he says. No god of any nation or kingdom has ever been able to rescue his people from me or from my predecessors—how much less will your God rescue you from my hand!”
+- **Dynamic (ODV):** So do not let Hezekiah deceive or trick you like this. Do not believe him. No god of any nation or kingdom has ever rescued his people from me or my predecessors. How much less will your God rescue you from my hand!”
 - *Exegetical Note:* Concludes Sennacherib’s speech with three negated jussives (אַל־יַשִּׁיא ‘let him not deceive’, נָשָׁא H5377; אַל־יַסִּית ‘let him not mislead’, סוּת H5496; אַל־תַּאֲמִינוּ ‘do not believe/trust’, אָמַן H539). Notice the rare singular noun אֱלוֹהַ (H433, ‘god’) used generically for any national deity. The climax אַף כִּי אֱלֹהֵיכֶם לֹא־יַצִּילוּ features the genuine adverbial particle אַף (H637, ‘indeed / also’, distinct from the homograph noun אַף H639 ‘anger’) paired with כִּי after a negative premise to yield a sharp a fortiori inference: ‘how much less!’ (cf. 6:18; Job 9:14). Remarkably, MT pairs אֱלֹהֵיכֶם (‘your God’) with plural Hiphil לֹא־יַצִּילוּ (‘will not deliver’), subtly capturing the pagan king’s polytheistic perspective on Israel’s deity (Swete smooths to singular ὁ θεὸς ὑμῶν οὐ μὴ σώσει).
 - *Septuagint (Swete LXX):* `νῦν μὴ ἀπατὰτω ὑμᾶς Ἑζεκίας, καὶ μὴ πεποιθέναι ὑμᾶς ποιείτω κατὰ ταῦτα, καὶ μὴ πιστεύετε αὐτῷ· ὅτι οὐ μὴ δύνηται ὁ θεὸς παντὸς ἔθνους καὶ βασιλείας τοῦ σῶσαι τὸν λαὸν αὐτοῦ ἐκ χειρός μου καὶ ἐκ χειρὸς πατέρων μου, ὅτι ὁ θεὸς ὑμῶν οὐ μὴ σώσει ὑμᾶς ἐκ χειρός μου.`
 
@@ -6572,7 +6572,7 @@
 
 - **Analytical (OAV):** And letters he wrote to taunt YHWH, [the] God of Israel, and to speak against him, saying, “Like [the] gods of [the] nations of the lands who did not deliver their people from my hand, so [the] God of Hezekiah will not deliver his people from my hand.”
 - **Literary (OLV):** He also wrote letters to taunt Yahweh, the God of Israel, and to speak against him, saying, “Just as the gods of the nations of the lands have not delivered their people from my hand, so the God of Hezekiah will not deliver his people from my hand.”
-- **Dynamic (ODV):** Sennacherib also wrote letters mocking Yahweh, the God of Israel, and defying him with these words: “Just as the gods of the other nations could not rescue their peoples from my grasp, neither will the God of Hezekiah rescue his people from my hand.”
+- **Dynamic (ODV):** Sennacherib also wrote letters mocking Yahweh, the God of Israel. He defied him, saying, “Just as the gods of other nations could not rescue their peoples from my grasp, neither will Hezekiah’s God rescue his people from my hand.”
 - *Exegetical Note:* Parallels 2 Kgs 19:14 (Isa 37:14), where Hezekiah spreads Sennacherib’s written ultimatum before Yahweh in the temple. Plural סְפָרִים (‘letters/documents’, H5612; Swete singular βιβλίον) is fronted for emphasis. Piel infinitive לְחָרֵף (חָרַף H2778, ‘to reproach/taunt/insult’) echoes the exact charge of blasphemy in 2 Kgs 19:4, 16, 22–23. Notice the grammatical contrast inside the quoted letter: plural הִצִּילוּ for the foreign gods versus singular יַצִּיל for אֱלֹהֵי יְחִזְקִיָּהוּ (‘the God of Hezekiah’).
 - *Septuagint (Swete LXX):* `καὶ βιβλίον ἔγραψεν ὀνειδίζειν τὸν κύριον θεὸν Ἰσραήλ, καὶ εἶπεν περὶ αὐτοῦ λέγων Ὡς θεοὶ τῶν ἐθνῶν τῆς γῆς οὐκ ἐξείλαντο λαοὺς αὐτῶν ἐκ χειρός μου, οὕτως οὐ μὴ ἐξέληται ὁ θεὸς Ἑζεκίου λαὸν αὐτοῦ ἐκ χειρός μου.`
 
@@ -6590,7 +6590,7 @@
 
 - **Analytical (OAV):** And they spoke against [the] God of Jerusalem as against [the] gods of [the] peoples of the earth—[the] work of [the] hands of humankind.
 - **Literary (OLV):** And they spoke of the God of Jerusalem as they spoke of the gods of the peoples of the earth, which are the work of human hands.
-- **Dynamic (ODV):** They spoke about the God of Jerusalem just as they spoke about the gods of the other nations of the earth—mere idols made by human hands.
+- **Dynamic (ODV):** They spoke of Jerusalem’s God just as they spoke of the gods of earth’s other nations, mere idols made by human hands.
 - *Exegetical Note:* Preposition אֶל here carries the force of עַל (‘concerning/against’, directly parallel to כְּעַל ‘as concerning’). The polemical apposition מַעֲשֵׂה יְדֵי הָאָדָם (‘the work of human hands’, H4639 + H3027 + H120) summarizes the core theology of Hezekiah’s temple prayer in 2 Kgs 19:18 (Isa 37:19; cf. Deut 4:28; Ps 115:4; 135:15): Sennacherib’s fatal blunder was equating the living Creator with manufactured idols.
 - *Septuagint (Swete LXX):* `καὶ ἐλάλησεν ἐπὶ θεὸν Ἰερουσαλὴμ καὶ ὡς καὶ ἐπὶ θεοὺς λαῶν τῆς γῆς, ἔργα χειρῶν ἀνθρώπων.`
 
@@ -6609,7 +6609,7 @@
 - *Ketiv/Qere:* Ketiv `ומיציאו` / Qere `וּמִיצִיאֵי`
 - **Analytical (OAV):** And YHWH sent [an] angel, and he wiped-out every mighty-warrior of valor and ruler and commander in [the] camp of [the] king of Assyria. So he returned with shame of face to his land; and he entered [the] house of his god, and [some] of those coming-forth from his inward-parts struck him down there with the sword.
 - **Literary (OLV):** Then Yahweh sent an angel who wiped out every valiant warrior, leader, and commander in the camp of the king of Assyria. He retreated to his own land disgraced; and when he entered the house of his god, some born of his own body struck him down there with the sword.
-- **Dynamic (ODV):** Then Yahweh sent an angel who wiped out every fighting warrior, officer, and commander in the camp of the king of Assyria. So Sennacherib withdrew to his own land in utter disgrace. And when he entered the temple of his god, some of his own sons cut him down there with the sword.
+- **Dynamic (ODV):** Then Yahweh sent an angel who wiped out every fighting warrior, officer, and commander in the Assyrian king’s camp. Sennacherib withdrew to his land in disgrace. When he entered his god’s temple, some of his own sons cut him down with the sword.
 - *Exegetical Note:* Masoretic paragraph start (4th of 5 in ch. 32). Parallels 2 Kgs 19:35–37 (Isa 37:36–38), omitting the specific count of 185,000 dead and emphasizing instead the annihilation (Hiphil וַיַּכְחֵד, כָּחַד H3582) of Assyria’s military leadership (גִּבּוֹר חַיִל וְנָגִיד וְשָׂר). Idiom בְּבֹשֶׁת פָּנִים (‘with shame of face’, H1322 + H6440) depicts public humiliation (cf. Ps 44:16; Dan 9:7). Masoretic Ketiv/Qere on the phrase ‘some of his own offspring’: the Ketiv writes ומיציאו (defective/anomalous spelling ending in vav), whereas the Qere reads וּמִיצִיאֵי (masculine plural construct of the hapax noun יָצִיא H3329 with partitive מִן, ‘and some of those who came forth from [his inward parts/body]’, מֵעֶה H4578; Swete τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ). The translation follows the Qere. Chronicles telescopes Sennacherib’s 701 BCE retreat directly into his assassination at Nineveh in 681 BCE—carried out by his sons Adrammelech and Sharezer in the temple of Nisroch (2 Kgs 19:37)—to underscore poetic justice: his own god’s temple could not save him.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν Κύριος ἄγγελον· ἐξέτριψεν πᾶν δυνατὸν καὶ πολεμιστὴν καὶ ἄρχοντα καὶ στρατηγὸν ἐν τῇ παρεμβολῇ βασιλέως Ἀσσούρ· καὶ ἀπέστρεψεν μετὰ αἰσχύνης προσώπου εἰς τὴν γῆν αὐτοῦ. καὶ ἦλθεν εἰς οἶκον θεοῦ αὐτοῦ, καὶ τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ κατέβαλον αὐτὸν ἐν ῥομφαίᾳ.`
 
@@ -6665,7 +6665,7 @@
 
 - **Analytical (OAV):** And Hezekiah had riches and honor very abundantly; and treasuries he made for himself for silver and for gold and for precious stone[s] and for spices and for shields and for all articles of desire,
 - **Literary (OLV):** Hezekiah possessed abundant riches and honor, and he built treasuries for silver and gold, for precious stones, spices, shields, and every kind of costly article,
-- **Dynamic (ODV):** Hezekiah possessed immense wealth and honor. He built treasuries to hold his silver, gold, precious gems, spices, shields, and all sorts of valuable articles.
+- **Dynamic (ODV):** Hezekiah possessed great wealth and honor. He built treasuries for his silver, gold, precious gems, spices, shields, and valuable articles.
 - *Exegetical Note:* The paired formula עֹשֶׁר וְכָבוֹד (‘riches and honor/glory’, H6239 + H3519) links Hezekiah to Chronicles’ premier faithful monarchs David, Solomon, and Jehoshaphat (1 Chr 29:12, 28; 2 Chr 1:11–12; 17:5; 18:1). The inventory of storehouses (אֹצָרוֹת H214) mirrors the treasures Hezekiah later displayed to the Babylonian envoys in 2 Kgs 20:13 (silver, gold, spices, armory items; Swete renders וּלְמָגִנִּים ‘for shields’ as ὁπλοθήκας, ‘armories’). Collective אֶבֶן יְקָרָה denotes precious stones, and כְּלֵי חֶמְדָּה (H3627 + H2532) denotes luxury vessels and costly objects.
 - *Septuagint (Swete LXX):* `καὶ ἐγένετο τῷ Ἑζεκίᾳ πλοῦτος καὶ δόξα πολλὴ σφόδρα· καὶ θησαυροὺς ἐποίησεν αὐτῷ ἀργυρίου καὶ χρυσίου καὶ τοῦ λίθου τοῦ τιμίου, καὶ εἰς τὰ ἀρώματα καὶ ὁπλοθήκας καὶ εἰς σκεύη ἐπιθυμητά,`
 
@@ -6683,7 +6683,7 @@
 
 - **Analytical (OAV):** And cities he made for himself, and possessions of flocks and herds in abundance; for God had given to him very abundant wealth.
 - **Literary (OLV):** He also established towns for himself and acquired vast flocks and herds, for God had granted him abundant possessions.
-- **Dynamic (ODV):** He built towns as well and acquired vast flocks of sheep and herds of cattle, for God had blessed him with immense wealth.
+- **Dynamic (ODV):** He built towns too and acquired large flocks and herds, for God gave him great wealth.
 - *Exegetical Note:* Verb עָשָׂה (‘made/provided’) with עָרִים (‘cities/towns’) refers to establishing royal estate towns or pastoral depots (Swete ἃς ᾠκοδόμησεν, ‘which he built’). The summary attributes Hezekiah’s prosperity directly to God (אֱלֹהִים H430; Swete Κύριος), using רְכוּשׁ (‘wealth/goods/possessions’, H7399; cf. 21:14; 31:3).
 - *Septuagint (Swete LXX):* `καὶ πόλεις ἃς ᾠκοδόμησεν αὐτῷ καὶ ἀποσκευὴν προβάτων καὶ βοῶν εἰς πλῆθος, ὅτι ἔδωκεν αὐτῷ Κύριος ἀποσκευὴν πολλὴν σφόδρα.`
 
@@ -6692,7 +6692,7 @@
 
 - **Analytical (OAV):** And this-same Hezekiah stopped-up [the] upper outlet of [the] waters of Gihon, and he directed them straight downward westward to [the] City of David. And Hezekiah prospered in all his work.
 - **Literary (OLV):** It was this same Hezekiah who sealed the upper outlet of the waters of Gihon and guided them straight downward to the west side of the City of David; and Hezekiah prospered in all his undertakings.
-- **Dynamic (ODV):** It was also Hezekiah who sealed off the upper outlet of the Gihon spring and channeled its water straight down to the west side of the City of David. Indeed, Hezekiah succeeded in everything he undertook.
+- **Dynamic (ODV):** Hezekiah also sealed the upper outlet of the Gihon spring and channeled its water straight down to the west side of the City of David. He succeeded in everything he undertook.
 - *Exegetical Note:* Summarizes Jerusalem’s celebrated late eighth-century hydraulic engineering feat (cf. 2 Kgs 20:20; Isa 22:11). Emphatic וְהוּא יְחִזְקִיָּהוּ highlights Hezekiah’s personal initiative in sealing (סָתַם H5640) the upper surface discharge (מוֹצָא H4161) of the Gihon spring (גִּיחוֹן H1521, Jerusalem’s perennial karst spring in the Kidron Valley; Swete accidentally writes Σειὼν, ‘Zion’) and channeling its waters (Piel וַיַּישְּׁרֵם, יָשַׁר H3474, ‘led straight’) downward to the western side of the City of David—the 533-meter rock-cut Siloam Tunnel feeding the Pool of Siloam inside the city’s fortifications, commemorated by the famous paleo-Hebrew Siloam Inscription discovered in 1880. Hiphil וַיַּצְלַח (צָלַח H6743, ‘prospered/succeeded’) seals Hezekiah’s public works with the Chronicler’s stamp of covenant blessing (cf. 31:21).
 - *Septuagint (Swete LXX):* `αὐτὸς Ἑζεκίας ἐνέφραξεν τὴν ἔξοδον τοῦ ὕδατος Σειὼν τὸ ἄνω, καὶ κατηύθυνεν αὐτὰ κάτω πρὸς λίβα τῆς πόλεως Δαυείδ· καὶ εὐοδώθη Ἑζεκίας ἐν πᾶσι τοῖς ἔργοις αὐτοῦ.`
 
@@ -6701,7 +6701,7 @@
 
 - **Analytical (OAV):** And so in [the matter of the] envoys of [the] princes of Babylon, who were sent to him to inquire about the wondrous-sign that had happened in the land, God left him, to test him, to know all [that was] in his heart.
 - **Literary (OLV):** Yet when the envoys of the princes of Babylon were sent to him to inquire about the wondrous sign that had occurred in the land, God withdrew from him to test him and to know all that was in his heart.
-- **Dynamic (ODV):** However, when the envoys from the rulers of Babylon arrived to inquire about the miraculous sign that had taken place in the land, God withdrew from him to test him and find out everything that was in his heart.
+- **Dynamic (ODV):** When envoys from Babylon’s rulers came to ask about the miraculous sign in the land, God withdrew from him. He did this to test him and know everything in his heart.
 - *Exegetical Note:* Alludes briefly to the embassy of Merodach-baladan recorded in 2 Kgs 20:12–19 (Isa 39:1–8), explaining it theologically as a divine test. Construct בִּמְלִיצֵי (‘in [the matter of] the envoys/spokesmen’, Hiphil participle of לוּץ H3887, ‘interpreter/ambassador’, cf. Gen 42:23; Swete τοῖς πρεσβύταις) designates the Babylonian diplomats, while מוֹפֵת (‘wondrous sign’, H4159) refers back to the retreating sundial shadow of v. 24 (2 Kgs 20:8–11). Crucially, verb עֲזָבוֹ is עָזַב I (H5800, ‘left/forsook/withdrew from him’; Swete ἐγκατέλιπεν αὐτὸν Κύριος, substituting ‘Lord’ for MT הָאֱלֹהִים), NOT the homograph ‘repair’. The purpose clause לְנַסּוֹתוֹ לָדַעַת כָּל־בִּלְבָבוֹ (‘to test him, to know all that was in his heart’, נָסָה H5254) directly echoes Israel’s wilderness testing in Deut 8:2. A Masoretic paseq divider stands within this verse.
 - *Septuagint (Swete LXX):* `καὶ οὕτως τοῖς πρεσβύταις τῶν ἀρχόντων ἀπὸ Βαβυλῶνος τοῖς ἀποσταλεῖσιν πρὸς αὐτὸν πυθέσθαι παρ᾽ αὐτοῦ τὸ τέρας ὃ ἐγένετο ἐπὶ τῆς γῆς, ἐγκατέλιπεν αὐτὸν Κύριος τοῦ πειράσαι αὐτόν, εἰδέναι τὰ ἐν τῇ καρδίᾳ αὐτοῦ.`
 
@@ -6710,7 +6710,7 @@
 
 - **Analytical (OAV):** Now [the] rest of [the] acts of Hezekiah and his deeds-of-steadfast-love, behold, they [are] written in [the] Vision of Isaiah son of Amoz the prophet, in [the] Book of [the] Kings of Judah and Israel.
 - **Literary (OLV):** As for the rest of the history of Hezekiah and his devout deeds, they are recorded in the Vision of Isaiah the prophet, son of Amoz, in the Book of the Kings of Judah and Israel.
-- **Dynamic (ODV):** The rest of the events of Hezekiah’s reign and all his faithful deeds are recorded in the Vision of the prophet Isaiah son of Amoz within the Book of the Kings of Judah and Israel.
+- **Dynamic (ODV):** The rest of Hezekiah’s reign and his faithful deeds are recorded in the Vision of the prophet Isaiah son of Amoz, within the Book of the Kings of Judah and Israel.
 - *Exegetical Note:* Plural וַחֲסָדָיו is חֶסֶד I (H2617, ‘deeds of steadfast love / covenant loyalty / devout deeds’, matching Josiah in 35:26 and Neh 13:14; Swete τὸ ἔλεος αὐτοῦ)—never the rare homograph ‘reproach’. The source citation ‘the Vision of Isaiah son of Amoz the prophet’ (חָזוֹן H2377) echoes the superscription of Isa 1:1 and appears to recognize the Isaiah narratives (Isa 36–39) as embedded within the larger ‘Book of the Kings of Judah and Israel’ (Swete inserts καὶ to list them as two separate works).
 - *Septuagint (Swete LXX):* `καὶ τὰ κατάλοιπα τῶν λόγων Ἑζεκίου καὶ τὸ ἔλεος αὐτοῦ, ἰδοὺ γέγραπται ἐν τῇ προφητείᾳ Ἠσαίου υἱοῦ Ἀμὼς τοῦ προφήτου καὶ ἐπὶ βιβλίου βασιλέων Ἰούδα καὶ Ἰσραήλ.`
 
@@ -6750,7 +6750,7 @@
 
 - **Analytical (OAV):** And he turned-back and built the high-places that Hezekiah his father had torn-down; and he erected altars for the Baals, and he made Asherah-poles, and he bowed-down to all [the] host of the heavens and served them.
 - **Literary (OLV):** He rebuilt the high places that his father Hezekiah had torn down, and he erected altars to the Baals and made Asherah poles, and worshiped all the host of heaven and served them.
-- **Dynamic (ODV):** He rebuilt the high places his father Hezekiah had demolished, set up altars for the Baals, crafted Asherah poles, and bowed down to worship and serve all the starry host of the sky.
+- **Dynamic (ODV):** He rebuilt the high places his father Hezekiah had demolished. He set up altars for the Baals, crafted Asherah poles, and bowed down to serve all the starry host of the sky.
 - *Exegetical Note:* Parallels 2 Kgs 21:3 with distinctive Chronicler adjustments: auxiliary וַיָּשָׁב וַיִּבֶן (‘returned and built = rebuilt’) and Piel נִתַּץ (‘tore down’, H5422, echoing 31:1) replace Kings’ אִבַּד (‘destroyed’); Chronicles pluralizes Kings’ singular Baal and Asherah into הַבְּעָלִים (‘the Baals’, H1168) and אֲשֵׁרוֹת (‘Asherah poles’, H842; Swete ἄλση, ‘groves’, and στήλαν τοῖν Βααλεὶμ, ‘a pillar for the Baals’), while omitting Kings’ comparison to northern king Ahab. Worship of כָּל־צְבָא הַשָּׁמַיִם (‘all the host of heaven’, H6635 + H8064) reflects Neo-Assyrian astral cults expressly forbidden in Deut 4:19 and 17:3.
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψεν καὶ ᾠκοδόμησεν τὰ ὑψηλὰ ἃ κατέσπασεν Ἑζεκίας ὁ πατὴρ αὐτοῦ, καὶ ἔστησεν στήλαν τοῖν Βααλεὶμ καὶ ἐποίησεν ἄλση, καὶ προσεκύνησεν πάσῃ τῇ στρατείᾳ τοῦ οὐρανοῦ καὶ ἐδούλευσεν αὐτοῖς.`
 
@@ -6759,7 +6759,7 @@
 
 - **Analytical (OAV):** And he built altars in [the] house of YHWH, of which YHWH had said, “In Jerusalem my name shall be forever.”
 - **Literary (OLV):** And he built altars in the house of Yahweh, of which Yahweh had said, “In Jerusalem my name will endure forever.”
-- **Dynamic (ODV):** He even built pagan altars inside the temple of Yahweh—the very place about which Yahweh had declared, “My name will remain in Jerusalem forever.”
+- **Dynamic (ODV):** He even built pagan altars inside Yahweh’s temple, the place where Yahweh had declared, “My name will remain in Jerusalem forever.”
 - *Exegetical Note:* Parallels 2 Kgs 21:4, substituting יִהְיֶה־שְּׁמִי לְעוֹלָם (‘my name shall be forever’, echoing 2 Chr 7:16) for Kings’ אָשִׂים אֶת־שְׁמִי (‘I will place my name’). Prefixed conjunction with Qatal וּבָנָה links closely with the catalogue of apostasy in v. 3, intensifying the offense by intruding pagan altars directly into Yahweh’s own sanctuary.
 - *Septuagint (Swete LXX):* `καὶ ᾠκοδόμησεν θυσιαστήρια ἐν οἴκῳ Κυρίου οὗ εἶπεν Κύριος Ἐν Ἰερουσαλὴμ ἔσται τὸ ὄνομά μου εἰς τὸν αἰῶνα.`
 
@@ -6777,7 +6777,7 @@
 
 - **Analytical (OAV):** And he himself caused his sons to pass-through in the fire in [the] Valley of [the] Son of Hinnom, and he practiced-soothsaying and practiced-divination and practiced-sorcery, and he appointed medium[s] and necromancer[s]; he multiplied doing the evil in [the] eyes of YHWH, to provoke him to anger.
 - **Literary (OLV):** He passed his sons through the fire in the Valley of the Son of Hinnom; he practiced soothsaying, divination, and sorcery, and consulted mediums and necromancers. He multiplied evil in the eyes of Yahweh, provoking him to anger.
-- **Dynamic (ODV):** He also sacrificed his own sons in the fire in the Valley of Ben-hinnom. He practiced fortune-telling, divination, and sorcery, and he consulted mediums and spiritists. He did immense evil in the sight of Yahweh, provoking him to anger.
+- **Dynamic (ODV):** He also sacrificed his own sons in the fire in the Valley of Ben-hinnom. He practiced fortune-telling, divination, and sorcery, and consulted mediums and spiritists. He did great evil in the sight of Yahweh, provoking him to anger.
 - *Exegetical Note:* Expands 2 Kgs 21:6 in three characteristic ways: it specifies the site of child sacrifice as גֵּי בֶן־הִנֹּם (‘the Valley of the Son of Hinnom’, matching Ahaz in 28:3; cf. Jer 7:31), pluralizes Kings’ singular ‘his son’ to ‘his sons’ (בָּנָיו, with Hiphil הֶעֱבִיר בָּאֵשׁ, ‘caused to pass through the fire’), and adds Piel וְכִשֵּׁף (‘practiced sorcery’, כָּשַׁף H3784) alongside Poel וְעוֹנֵן (‘practiced soothsaying/fortune-telling’, עָנַן H6049) and Piel וְנִחֵשׁ (‘practiced divination/omen-reading’, נָחַשׁ H5172) to align even more closely with Deut 18:10–11. The paired collective nouns אוֹב (H178, ‘medium / ghost-inquirer’; Swete ἐνγαστριμύθους, ‘ventriloquists/mediums’) and יִדְּעֹנִי (H3049, ‘necromancer / spiritist’, literally ‘knowing one’; Swete ἐπαοιδούς, ‘enchanters’) denote forbidden consultation of the dead (cf. Lev 19:31; 1 Sam 28:3, 9), governed by עָשָׂה (‘appointed / dealt with’). Closing Hiphil infinitive לְהַכְעִיסוֹ (כָּעַס H3707, ‘to provoke him to anger’) underscores covenant outrage.
 - *Septuagint (Swete LXX):* `καὶ αὐτὸς διήγαγεν τὰ τέκνα αὐτοῦ ἐν πυρὶ ἐν γὲ βανὲ Ἑννόμ· καὶ ἐκληδονίζετο καὶ ἐφαρμακεύετο καὶ οἰωνίζετο, καὶ ἐποίησεν ἐνγαστριμύθους καὶ ἐπαοιδούς· ἐπλήθυνεν τοῦ ποιῆσαι τὸ πονηρὸν ἐναντίον Κυρίου τοῦ παροργίσαι αὐτόν.`
 
@@ -6786,7 +6786,7 @@
 
 - **Analytical (OAV):** And he set [the] carved-image of the statue that he had made in [the] house of God, of which God had said to David and to Solomon his son, “In this house and in Jerusalem, which I have chosen from all [the] tribes of Israel, I will place my name forever;
 - **Literary (OLV):** He placed the carved image of the idol he had made in the house of God, of which God had said to David and to Solomon his son, “In this house and in Jerusalem, which I have chosen from all the tribes of Israel, I will set my name forever;
-- **Dynamic (ODV):** He even placed the carved idol he had made right inside the temple of God—the very temple about which God had told David and his son Solomon, “In this temple and in Jerusalem, which I have chosen from among all the tribes of Israel, I will establish my name forever.
+- **Dynamic (ODV):** He placed the carved idol he made inside God’s temple. Of that temple, God had told David and his son Solomon, “In this temple and in Jerusalem, which I chose from all Israel’s tribes, I will establish my name forever.
 - *Exegetical Note:* Parallels 2 Kgs 21:7, replacing Kings’ ‘carved image of Asherah’ with פֶּסֶל הַסֶּמֶל (‘the carved image of the statue/idol’, פֶּסֶל H6459 + סֶמֶל H5566; cf. Deut 4:16; Ezek 8:3, 5; Swete doublet τὸ γλυπτὸν τὸ χωνευτόν, εἰκόνα) and twice using אֱלֹהִים (‘God’, H430) where Kings uses Yahweh. Notice the unique vocalization and spelling לְעֵילוֹם (H5865, hapax variant of לְעוֹלָם ‘forever’; Swete εἰς τὸν αἰῶνα). Opens the direct divine quotation that continues through v. 8.
 - *Septuagint (Swete LXX):* `καὶ ἔθηκεν τὸ γλυπτὸν τὸ χωνευτόν, εἰκόνα ἣν ἐποίησεν, ἐν οἴκῳ θεοῦ οὗ εἶπεν ὁ θεὸς πρὸς Δαυεὶδ καὶ Σαλωμὼν τὸν υἱὸν αὐτοῦ Ἐν τῷ οἴκῳ τούτῳ καὶ Ἰερουσαλήμ, ἣν ἐξελεξάμην ἐκ πασῶν φυλῶν Ἰσραήλ, θήσω τὸ ὄνομά μου εἰς τὸν αἰῶνα.`
 
@@ -6795,7 +6795,7 @@
 
 - **Analytical (OAV):** and I will not again remove [the] foot of Israel from upon the ground that I appointed for your fathers, if only they keep to do all that I have commanded them, according-to all the instruction and the statutes and the ordinances by [the] hand of Moses.”
 - **Literary (OLV):** and never again will I remove the foot of Israel from the land I appointed for your fathers, if only they take care to do all that I have commanded them—the entire law, the statutes, and the ordinances delivered through Moses.”
-- **Dynamic (ODV):** I will never again force the people of Israel to leave the land I assigned to your ancestors, provided they are careful to obey everything I have commanded them—the entire law, along with all the statutes and ordinances given through Moses.”
+- **Dynamic (ODV):** I will never again remove Israel from the land I assigned to your ancestors, provided they obey all I commanded them. That includes the whole law, with the statutes and ordinances given through Moses.”
 - *Exegetical Note:* Concludes the divine promise recalled from 2 Kgs 21:8 (cf. 2 Chr 7:16–20), introducing four notable Chronicler variants: Hiphil לְהָסִיר (‘to remove’, סוּר H5493) replaces Kings’ לְהָנִיד (‘to cause to wander’, reflected in Swete σαλεῦσαι); Hiphil הֶעֱמַדְתִּי (‘I appointed/established’, עָמַד H5975) replaces Kings’ נָתַתִּי (‘I gave’, reflected in Swete ἔδωκα); second-person plural suffix לַאֲבֹתֵיכֶם (‘for your fathers’, addressing David and Solomon; Swete harmonizes to third-person αὐτῶν) replaces Kings’ ‘their fathers’; and Chronicles expands ‘all the law’ into the full Deuteronomic triad הַתּוֹרָה וְהַחֻקִּים וְהַמִּשְׁפָּטִים (‘the law, the statutes, and the ordinances’, H8451 + H2706 + H4941). A Masoretic paseq divider stands within this verse.
 - *Septuagint (Swete LXX):* `καὶ οὐ προσθήσω σαλεῦσαι τὸν πόδα Ἰσραὴλ ἀπὸ τῆς γῆς ἧς ἔδωκα τοῖς πατράσιν αὐτῶν, πλὴν ἐὰν φυλάσσωνται τοῦ ποιῆσαι πάντα ἃ ἐνετειλάμην αὐτοῖς κατὰ πάντα τὸν νόμον, τὰ προστάγματα καὶ τὰ κρίματα ἐν χειρὶ Μωυσῆ.`
 
@@ -6833,7 +6833,7 @@
 
 - **Analytical (OAV):** And when [it was] distressing to him, he entreated [the] face of YHWH his God, and he humbled-himself greatly from before [the] God of his fathers.
 - **Literary (OLV):** In his distress he sought the favor of Yahweh his God and humbled himself greatly before the God of his fathers.
-- **Dynamic (ODV):** When distress struck, he cried out for mercy from Yahweh his God and humbled himself deeply before the God of his ancestors.
+- **Dynamic (ODV):** When distress struck, he pleaded for mercy from Yahweh his God and humbled himself greatly before the God of his ancestors.
 - *Exegetical Note:* Impersonal Hiphil infinitive וּכְהָצֵר לוֹ (צָרַר H6887, ‘when distress pressed upon him’; Swete ὡς ἐθλίβη) triggers the turning point. Idiom חִלָּה אֶת־פְּנֵי יְהוָה (Piel חָלָה II H2470, ‘appease/entreat the face/favor of Yahweh’, cf. Exod 32:11; 1 Kgs 13:6; Dan 9:13; Swete ἐζήτησεν τὸ πρόσωπον) joins with Chronicles’ hallmark repentance verb וַיִּכָּנַע מְאֹד (‘humbled himself greatly’, כָּנַע H3665; cf. 7:14; 32:26). Notice the personal covenant shift from pagan apostasy back to ‘Yahweh his God’ and ‘the God of his fathers.’
 - *Septuagint (Swete LXX):* `καὶ ὡς ἐθλίβη, ἐζήτησεν τὸ πρόσωπον τοῦ κυρίου θεοῦ αὐτοῦ, καὶ ἐταπεινώθη σφόδρα ἀπὸ προσώπου θεοῦ τῶν πατέρων αὐτοῦ·`
 
@@ -6851,7 +6851,7 @@
 
 - **Analytical (OAV):** And after this he built an outer wall for [the] City of David, westward of Gihon in the valley, and to [the] entering at [the] Fish Gate, and it went-around to the Ophel, and he raised it very high; and he placed commanders of [the] army in all the fortified cities in Judah.
 - **Literary (OLV):** After this, he built an outer wall for the City of David west of Gihon in the valley, running to the entrance of the Fish Gate and encircling the Ophel, and he raised it to an imposing height. He also stationed military commanders in every fortified city of Judah.
-- **Dynamic (ODV):** Afterward, Manasseh built an outer wall for the City of David on the west side of the Gihon spring in the Kidron Valley, extending it to the entrance of the Fish Gate and around the hill of Ophel, raising it to a great height. He also stationed military commanders in every fortified town throughout Judah.
+- **Dynamic (ODV):** Later, Manasseh built an outer wall for the City of David west of the Gihon spring in the Kidron Valley. It ran to the Fish Gate entrance and around the Ophel, rising high. He also placed military commanders in every fortified town in Judah.
 - *Exegetical Note:* In Chronicles, royal fortification and military reorganization signify divine blessing upon a restored king (cf. 11:5–12; 17:2; 27:3–4; 32:5). The new outer wall ran along the western slope above the Gihon spring in the Kidron Valley (בַּנַּחַל, H5158), extending northward toward the Fish Gate (שַׁעַר הַדָּגִים, cf. Neh 3:3; 12:39; Zeph 1:10; Swete misreads הַדָּגִים as τὴν κυκλόθεν, ‘round about’) and encompassing the Ophel (הָעֹפֶל H6077, the fortified ridge linking the City of David to the Temple Mount, cf. 27:3; Swete transliterates Ὄπλα). Feminine suffix on Hiphil וַיַּגְבִּיהֶהָ (‘raised it high’, גָּבַהּ H1361) refers back to חוֹמָה (‘wall’). A Masoretic paseq divider stands within this verse.
 - *Septuagint (Swete LXX):* `Καὶ ᾠκοδόμησεν μετὰ ταῦτα τεῖχος ἔξω τῆς πόλεως Δαυεὶδ ἀπὸ λιβὸς κατὰ Γιὸν ἐν τῷ χειμάρρῳ καὶ ἐκπορευομένων τὴν πύλην τὴν κυκλόθεν καὶ εἰς αὐτὸν Ὄπλα, καὶ ὕψωσεν σφόδρα· καὶ κατέστησεν ἄρχοντας τῆς δυνάμεως ἐν πάσαις ταῖς πόλεσιν ταῖς τειχήρεσιν ἐν Ἰούδᾳ.`
 
@@ -6860,7 +6860,7 @@
 
 - **Analytical (OAV):** And he removed the foreign gods and the statue from [the] house of YHWH, and all the altars that he had built on [the] mountain of [the] house of YHWH and in Jerusalem, and he cast [them] outside the city.
 - **Literary (OLV):** He removed the foreign gods and the idol from the house of Yahweh, along with all the altars he had built on the mountain of the house of Yahweh and in Jerusalem, and cast them outside the city.
-- **Dynamic (ODV):** He removed the foreign gods and the carved idol from the temple of Yahweh, along with all the pagan altars he had built on the hill of Yahweh’s temple and throughout Jerusalem, and dumped them outside the city.
+- **Dynamic (ODV):** He removed the foreign gods and the carved idol from Yahweh’s temple. He also cleared every pagan altar he had built on the hill of Yahweh’s temple and in Jerusalem, dumping them outside the city.
 - *Exegetical Note:* Directly reverses Manasseh’s own temple desecrations in vv. 4–5 and 7: Hiphil וַיָּסַר (‘removed’, סוּר H5493) clears away אֱלֹהֵי הַנֵּכָר (‘the foreign gods’, H430 + H5236), הַסֶּמֶל (‘the statue/idol’, H5566, matching v. 7), and the pagan altars on the Temple Mount (הַר בֵּית־יְהוָה) and in Jerusalem, dumping them outside the city (וַיַּשְׁלֵךְ חוּצָה לָעִיר; Swete omits the verb וַיַּשְׁלֵךְ, reading simply καὶ ἔξωθεν τῆς πόλεως as another location of the altars). Contrast 2 Kgs 21, which records no purge by Manasseh and leaves these altars standing until Josiah’s reform (2 Kgs 23:12)—which Chronicles accounts for through Amon’s rapid relapse in v. 22.
 - *Septuagint (Swete LXX):* `καὶ περιεῖλεν τοὺς θεοὺς τοὺς ἀλλοτρίους καὶ τὸ γλυπτὸν ἐξ οἴκου Κυρίου, καὶ πάντα τὰ θυσιαστήρια ἃ ᾠκοδὸμησεν ἐν ὄρει οἴκου Κυρὶου καὶ ἐν Ἰερουσαλὴμ καὶ ἔξωθεν τῆς πόλεως.`
 
@@ -6888,7 +6888,7 @@
 
 - **Analytical (OAV):** Now [the] rest of [the] acts of Manasseh, and his prayer to his God, and [the] words of the seers who spoke to him in [the] name of YHWH, [the] God of Israel, behold, they [are] in [the] Chronicles of [the] Kings of Israel.
 - **Literary (OLV):** As for the rest of the deeds of Manasseh, his prayer to his God, and the words of the seers who spoke to him in the name of Yahweh, the God of Israel—they are recorded in the Chronicles of the Kings of Israel.
-- **Dynamic (ODV):** The rest of the events of Manasseh’s reign, including his prayer to his God and the messages of the seers who spoke to him in the name of Yahweh, the God of Israel, are recorded in the Annals of the Kings of Israel.
+- **Dynamic (ODV):** The rest of the events of Manasseh’s reign are recorded in the Annals of the Kings of Israel. This includes his prayer to his God and the seers’ messages spoken to him in the name of Yahweh, the God of Israel.
 - *Exegetical Note:* Unlike 2 Kgs 21:17, which cites only the Book of the Chronicles of the Kings of Judah for Manasseh’s sins, Chronicles highlights his prayer (תְּפִלָּתוֹ H8605) and the admonitions of the seers (הַחֹזִים H2374) preserved in the ‘Chronicles/Acts of the Kings of Israel’ (Chronicles’ inclusive title for the royal annals of the Davidic kingdom, cf. 20:34). Swete’s Septuagint omits Κυρίου before θεοῦ Ἰσραήλ and drops the closing clause here, attaching ‘behold’ to the opening of v. 19.
 - *Septuagint (Swete LXX):* `καὶ τὰ λοιπὰ τῶν λὸγων Μανασσὴ καὶ ἡ προσευχὴ αὐτοῦ πρὸς τὸν θεὸν καὶ λὸγοι τῶν ὁρώντων λαλούντων πρὸς αὐτὸν ἐπ᾽ ὀνόματι θεοῦ Ἰσραήλ,`
 
@@ -6897,7 +6897,7 @@
 
 - **Analytical (OAV):** And his prayer, and how [God] let-himself-be-entreated by him, and all his sin and his unfaithfulness, and the sites in which he built high-places and set-up the Asherah-poles and the carved-images before his humbling-himself, behold, they [are] written in [the] Records of Hozai [the seers].
 - **Literary (OLV):** His prayer and how God yielded to his entreaty, together with all his sin and unfaithfulness, and the sites where he built high places and set up the Asherah poles and carved images before he humbled himself—they are written in the Chronicles of the Seers.
-- **Dynamic (ODV):** His prayer and how God answered his plea, along with all his sins and unfaithfulness—including the sites where he built high places and set up Asherah poles and carved idols before he humbled himself—are written in the records of the seers.
+- **Dynamic (ODV):** His prayer and how God answered it are written in the records of the seers. So too are all his sins and unfaithfulness, including where he built high places and set up Asherah poles and carved idols before humbling himself.
 - *Exegetical Note:* Niphal infinitive construct וְהֵעָתֶר־לוֹ (‘and how [God] was entreated by him’, עָתַר H6279) echoes v. 13, while מַעְלוֹ (‘his unfaithfulness/treachery’, מַעַל H4604) and לִפְנֵי הִכָּנְעוֹ (‘before he humbled himself’, כָּנַע H3665; Swete πρὸ τοῦ ἐπιστρέψαι, ‘before turning back’) deploy Chronicles’ signature covenant vocabulary. The closing source title עַל דִּבְרֵי חוֹזָי vocalizes חוֹזָי (H2335) either as a proper name (‘Hozai’) or as an archaic/collective plural variant of הַחֹזִים (‘the seers’) in v. 18 (cf. Swete’s Septuagint ἐπὶ τῶν λόγων τῶν ὁρώντων, ‘in the records of the seers’). Together, vv. 18–19 inspired the later Greek deuterocanonical composition known as the Prayer of Manasseh.
 - *Septuagint (Swete LXX):* `ἰδοὺ ἐπὶ λόγων προσευχῆς αὐτοῦ, καὶ ἐπήκουσεν αὐτοῦ· καὶ πᾶσαι αἱ ἁμαρτίαι αὐτοῦ καὶ ἀποστάσεις αὐτοῦ, καὶ οἱ τόποι ἐφ᾽ οἷς ᾠκοδόμησεν τὰ ὑψηλὰ καὶ ἔστησεν ἐκεῖ ἄλση καὶ γλυπτὰ πρὸ τοῦ ἐπιστρέψαι, ἰδοὺ γέγραπται ἐπὶ τῶν λόγων τῶν ὁρώντων.`
 
@@ -6935,7 +6935,7 @@
 
 - **Analytical (OAV):** And he did not humble-himself from before YHWH as Manasseh his father had humbled-himself; for this Amon multiplied guilt.
 - **Literary (OLV):** Yet he did not humble himself before Yahweh as Manasseh his father had humbled himself; instead, this Amon multiplied his guilt.
-- **Dynamic (ODV):** Unlike his father Manasseh, Amon did not humble himself before Yahweh; instead, he piled up guilt upon guilt.
+- **Dynamic (ODV):** Unlike his father Manasseh, Amon did not humble himself before Yahweh. Instead, he piled up guilt upon guilt.
 - *Exegetical Note:* A distinctly Chronicler theological verdict (absent from 2 Kgs 21). Double use of כָּנַע (Niphal וְלֹא נִכְנַע ... כְּהִכָּנַע, ‘did not humble himself ... as [Manasseh] had humbled himself’, H3665) explains why Amon lasted only two years whereas his repentant father reigned fifty-five. The emphatic clause כִּי הוּא אָמוֹן הִרְבָּה אַשְׁמָה (‘for this Amon multiplied guilt’, אַשְׁמָה H819; cf. 24:18; 28:10, 13) is misread in Swete’s Septuagint as ὅτι υἱὸς Ἀμὼς (‘for the son of Amos’), mistaking pronoun הוּא for בֶּן (‘son’).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐταπεινώθη ἐναντίον Κυρίου ὡς ἐταπεινώθη Μανασσὴ ὁ πατὴρ αὐτοῦ, ὅτι υἱὸς Ἀμὼς ἐπλήθυνεν πλημμέλειαν.`
 
@@ -6993,7 +6993,7 @@
 
 - **Analytical (OAV):** And they tore-down before him the altars of the Baals, and the incense-altars which [were] above upon them he hewed-down; and the Asherah-poles and the carved-images and the cast-metal-images he shattered and crushed-to-powder, and scattered [it] upon [the] face of the graves of those sacrificing to them.
 - **Literary (OLV):** They tore down the altars of the Baals in his presence, and he cut down the incense altars set high above them. He shattered the Asherah poles, the carved images, and the cast metal images, ground them fine, and scattered their dust over the graves of those who had sacrificed to them.
-- **Dynamic (ODV):** Under his supervision they tore down the altars of the Baals, and he chopped down the incense altars that stood above them. He smashed the Asherah poles, the carved idols, and the cast metal images, ground them into powder, and scattered the dust over the graves of the people who had sacrificed to them.
+- **Dynamic (ODV):** Under his oversight they tore down the Baals’ altars, and he chopped down the incense altars above them. He smashed the Asherah poles, carved idols, and cast metal images. Grinding them to powder, he scattered the dust on the graves of those who sacrificed to them.
 - *Exegetical Note:* Opens with plural Piel וַיְנַתְּצוּ (‘they tore down,’ H5422; Swete assimilates to singular κατέσπασεν) לְפָנָיו (‘before him / in his presence’), underscoring Josiah’s personal oversight before shifting to singular royal verbs (גִּדֵּעַ H1438, שִׁבַּר H7665, Hiphil הֵדַק H1854, וַיִּזְרֹק H2236). Plural הַחַמָּנִים (חַמָּן H2553) designates stone ‘incense altars’ placed atop larger altars (confirmed by Palmyrene and Nabataean epigraphy; older lexical tradition glossed ‘sun-pillars,’ while Swete renders τὰ ὑψηλὰ ‘the high things’; compare 14:4 [EV 14:5]; 34:7). The appositional syntax הַקְּבָרִים הַזֹּבְחִים לָהֶם (lit. ‘the graves, the ones sacrificing to them’) conveys ‘the graves of those who sacrificed to them,’ ritually defiling the pulverized idols through contact with the dead (Num 19:16; compare 2 Kgs 23:6).
 - *Septuagint (Swete LXX):* `καὶ κατέσπασεν τὰ κατὰ πρόσωπον αὐτοῦ τὰ θυσιαστήρια τῶν Βααλεὶμ καὶ τὰ ὑψηλὰ τὰ ἐπ᾽ αὐτῶν, καὶ ἔκοψεν τὰ ἄλση καὶ τὰ γλυπτά, καὶ τὰ χωνευτὰ συνέτριψεν καὶ ἐλέπτυνεν καὶ ἔρριψεν ἐπὶ πρόσωπον τῶν μνημάτων τῶν θυσιαζόντων αὐτοῖς·`
 
@@ -7033,7 +7033,7 @@
 
 - **Analytical (OAV):** Now in [the] eighteenth year of his reigning, to purify [when he had purified] the land and the house, he sent Shaphan son of Azaliah, and Maaseiah commander of the city, and Joah son of Joahaz the recorder, to repair the house of YHWH his God.
 - **Literary (OLV):** Now in the eighteenth year of his reign, after purging the land and the house, he sent Shaphan the son of Azaliah, Maaseiah the governor of the city, and Joah the son of Joahaz, the recorder, to repair the house of Yahweh his God.
-- **Dynamic (ODV):** In the eighteenth year of his reign, after purifying the land and the temple, Josiah sent Shaphan son of Azaliah, Maaseiah the governor of the city, and Joah son of Joahaz, the royal recorder, to repair the temple of Yahweh his God.
+- **Dynamic (ODV):** In his eighteenth year, after purifying the land and temple, Josiah sent a team to repair the temple of Yahweh his God. He sent Shaphan son of Azaliah, Maaseiah the city governor, and Joah son of Joahaz, the royal recorder.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 7 in ch. 34). Contains H3068 #2 of 22 (יְהוָה) and H430 #2 of 11 (אֱלֹהָיו ‘his God’). Parallels 2 Kgs 22:3 (c. 622 BCE), expanding Josiah’s delegation from Shaphan alone to a three-man civic commission: Shaphan son of Azaliah (אֲצַלְיָהוּ H683; Swete Σελιὰ), Maaseiah ‘governor/commander of the city’ (שַׂר־הָעִיר H8269 + H5892, compare 18:25), and Joah son of Joahaz the royal ‘recorder’ (הַמַּזְכִּיר, Hiphil participle of זָכַר H2142, a high court official responsible for royal records and affairs; Swete ὑπομνηματογράφον). Infinitive לְטַהֵר הָאָרֶץ וְהַבָּיִת expresses either consummated circumstance (‘after purging’) or ongoing purpose (‘in order to purify’). Piel לְחַזֵּק (חָזַק H2388, ‘to strengthen/repair’) aligns with the temple restoration idiom throughout Kings and Chronicles. Note Swete’s Codex Vaticanus omits the verb ‘sent,’ supplied in Swete’s text as [ἀπέστειλεν].
 - *Septuagint (Swete LXX):* `Καὶ ἐν τῷ ὀκτωκαιδεκάτῳ ἔτει τῆς βασιλείας αὐτοῦ, τοῦ καθαρίσαι τὴν γῆν καὶ τὸν οἶκον, [ἀπέστειλεν] Σαφὰν υἱὸν Σελιὰ καὶ τὸν Μαασὰ ἄρχοντα τῆς πόλεως καὶ τὸν Ἰουὰχ υἱὸν Ἰωὰχ τὸν ὑπομνηματογράφον αὐτοῦ, κραταιῶσαι τὸν οἶκον Κυρίου τοῦ θεοῦ αὐτοῦ.`
 
@@ -7043,7 +7043,7 @@
 - *Ketiv/Qere:* Ketiv `וישבי` / Qere `וַיָּשֻׁבוּ`
 - **Analytical (OAV):** And they came to Hilkiah the high priest and delivered the silver that had been brought [to the] house of God, which the Levites, keepers of the threshold, had gathered from [the] hand of Manasseh and Ephraim and from all [the] remnant of Israel, and from all Judah and Benjamin; and they returned [to] Jerusalem.
 - **Literary (OLV):** They came to Hilkiah the high priest and delivered the silver that had been brought into the house of God, which the Levites, the keepers of the threshold, had collected from Manasseh and Ephraim, from all the remnant of Israel, and from all Judah and Benjamin; and they returned to Jerusalem.
-- **Dynamic (ODV):** They went to Hilkiah the high priest and handed over the silver that had been brought to the house of God. The Levites who guarded the doors had collected this money from Manasseh and Ephraim, from all the rest of Israel, and from all Judah and Benjamin, before returning to Jerusalem with it.
+- **Dynamic (ODV):** They went to Hilkiah the high priest and handed over the silver brought to God’s house. The Levitical doorkeepers had collected it from Manasseh, Ephraim, the rest of Israel, and all Judah and Benjamin, then returned to Jerusalem.
 - *Exegetical Note:* Contains H430 #3 of 11 (בֵית־אֱלֹהִים ‘house of God’). Substantive Masoretic Ketiv/Qere pair: Ketiv reads Qal active participle construct וישבי (‘and the inhabitants of [Jerusalem],’ from יָשַׁב H3427), which is directly supported by Swete’s Septuagint καὶ οἰκούντων ἐν Ἰερουσαλήμ (‘and of those dwelling in Jerusalem,’ completing the list of contributors; Swete also inserts καὶ τῶν ἀρχόντων ‘and of the rulers’ after Ephraim); Qere reads Qal wayyiqtol 3mp וַיָּשֻׁבוּ (‘and they returned [to Jerusalem],’ from שׁוּב H7725, referring to the Levitical collectors returning from their nationwide circuit with the funds). The main text follows the Masoretic Qere. Unlike 2 Kgs 22:4, Chronicles explicitly identifies ‘the keepers of the threshold’ (שֹׁמְרֵי הַסַּף H8104 + H5592; Swete φυλάσσοντες τὴν πύλην) as Levites and highlights donations gathered from ‘all the remnant of Israel’ (כֹּל שְׁאֵרִית יִשְׂרָאֵל H7611).
 - *Septuagint (Swete LXX):* `καὶ ἦλθον πρὸς Χελκείαν τὸν ἱερέα τὸν μέγαν, καὶ ἔδωκαν τὸ ἀργύριον τὸ εἰσενεχθὲν εἰς οἶκον θεοῦ, ὃ συνήγαγον οἱ Λευεῖται φυλάσσοντες τὴν πύλην ἐκ χειρὸς Μανασσὴ καὶ Ἐφράιμ καὶ τῶν ἀρχόντων καὶ ἀπὸ παντὸς καταλοίπου ἐν Ἰσραὴλ καὶ υἱῶν Ἰούδα καὶ Βενιαμεὶν καὶ οἰκούντων ἐν Ἰερουσαλήμ.`
 
@@ -7052,7 +7052,7 @@
 
 - **Analytical (OAV):** And they gave [it] into [the] hand of [the] doer[s] of the work who were appointed in [the] house of YHWH; and the doers of the work who were working in [the] house of YHWH gave it to mend and to repair the house.
 - **Literary (OLV):** They delivered it into the hand of the workmen who had oversight of the house of Yahweh, and the workmen who were laboring in the house of Yahweh disbursed it to mend and repair the house.
-- **Dynamic (ODV):** They turned the silver over to the supervisors in charge of the work at the temple of Yahweh, and those carrying out the work in the temple of Yahweh spent it to restore and repair the building.
+- **Dynamic (ODV):** They gave the silver to the work supervisors at Yahweh’s temple. Those working on Yahweh’s temple spent it to restore and repair the building.
 - *Exegetical Note:* Contains H3068 #3 and #4 of 22 (יְהוָה). Collective singular construct עֹשֵׂה הַמְּלָאכָה (‘the doers of the work,’ paired with plural Hophal participle הַמֻּפְקָדִים ‘those appointed/overseers,’ פָּקַד H6485) denotes the project supervisors. In the second clause MT omits the preposition לְ found in 2 Kgs 22:5, making plural עוֹשֵׂי הַמְּלָאכָה the grammatical subject who spent the money (וַיִּתְּנוּ אֹתוֹ, ‘gave/disbursed it’—itemized in v. 11; Swete harmonizes toward Kings with dative ποιοῦσι τὰ ἔργα). Infinitive construct לִבְדּוֹק (Qal of בָּדַק H918, ‘to mend/repair breaches,’ Swete ἐπισκευάσαι) is a verbal hapax legomenon in the Hebrew Bible, corresponding to the noun בֶּדֶק (‘breach’) in 2 Kgs 22:5.
 - *Septuagint (Swete LXX):* `καὶ ἔδωκαν αὐτὸ ἐπὶ χεῖρα ποιούντων τὰ ἔργα οἱ κατεσταμένοι ἐν οἴκῳ Κυρίου, καὶ ἔδωκαν αὐτὸ ποιοῦσι τὰ ἔργα οἳ ἐποίουν ἐν οἴκῳ Κυρίου, ἐπισκευάσαι κατισχῦσαι τὸν οἶκον.`
 
@@ -7070,7 +7070,7 @@
 
 - **Analytical (OAV):** And the men [were] acting in faithfulness in the work; and over them [were] appointed Jahath and Obadiah, the Levites, from [the] sons of Merari, and Zechariah and Meshullam, from [the] sons of the Kohathites, to direct [it]; and the Levites—every one skilled with instruments of song—
 - **Literary (OLV):** And the men did the work faithfully. Over them were appointed Jahath and Obadiah, Levites of the sons of Merari, and Zechariah and Meshullam, of the sons of the Kohathites, to oversee it; and the Levites, all who were skilled with instruments of music,
-- **Dynamic (ODV):** The men carried out their work with complete honesty. Appointed to supervise them were the Levites Jahath and Obadiah from the Merarite clan, and Zechariah and Meshullam from the Kohathite clan. Other Levites—all those skilled with musical instruments—
+- **Dynamic (ODV):** The men worked with honesty. Merarite Levites Jahath and Obadiah, and Kohathite Levites Zechariah and Meshullam, supervised them. Other Levites, all skilled with musical instruments,
 - *Exegetical Note:* Echoes the praise of 2 Kgs 22:7 for the workers’ integrity (עֹשִׂים בֶּאֱמוּנָה, ‘working in faithfulness,’ H530; Swete ἐν πίστει) while substituting the Chronicler’s detailed Levitical administration (vv. 12b–13). Two Merarites—Jahath (יַחַת H3189; Swete Ἰὲ) and Obadiah (עֹבַדְיָהוּ H5662)—and two Kohathites—Zechariah (זְכַרְיָה H2148) and Meshullam (מְשֻׁלָּם H4918)—serve as foremen (לְנַצֵּחַ, Piel infinitive of נָצַח H5329, ‘to direct/supervise,’ Swete ἐπισκοπεῖν). The closing subject phrase ‘and the Levites, all who were skilled (מֵבִין, Hiphil participle of בִּין H995) with instruments of song (כְּלֵי־שִׁיר H3627 + H7892)’ carries straight into the predicate of v. 13.
 - *Septuagint (Swete LXX):* `καὶ οἱ ἄνδρες ἐν πίστει ἐπὶ τῶν ἔργων, καὶ ἐπ᾽ αὐτῶν ἐπίσκοποι Ἰὲ καὶ Ἀβδειὰ οἱ Λευεῖται ἐξ υἱῶν Μεραρεί, καὶ Ζαχαρίας καὶ Μοσολλὰμ ἐκ τῶν υἱῶν Καὰθ ἐπισκοπεῖν, καὶ πᾶς Λευείτης πᾶς συνίων ἐν ὀργάνοις ᾠδῶν.`
 
@@ -7163,7 +7163,7 @@
 - *Ketiv/Qere:* Ketiv `תוקהת` / Qere `תָּקְהַת`
 - **Analytical (OAV):** So Hilkiah and [those] whom the king [had appointed] went to Huldah the prophetess, wife of Shallum son of Tokhath, son of Hasrah, keeper of the garments—now she [was] dwelling in Jerusalem in the Second-Quarter—and they spoke to her according-to this.
 - **Literary (OLV):** So Hilkiah and those whom the king had sent went to Huldah the prophetess, the wife of Shallum the son of Tokhath, son of Hasrah, keeper of the wardrobe (now she lived in Jerusalem in the Second Quarter), and they spoke to her about this matter.
-- **Dynamic (ODV):** So Hilkiah and the men sent by the king went to consult the prophetess Huldah, the wife of Shallum—son of Tokhath and grandson of Hasrah—who was keeper of the wardrobe. She lived in the Second Quarter of Jerusalem. They spoke with her about all this,
+- **Dynamic (ODV):** So Hilkiah and the king’s men went to consult the prophetess Huldah, wife of Shallum the wardrobe keeper, son of Tokhath and grandson of Hasrah. She lived in Jerusalem’s Second Quarter. They spoke with her about this,
 - *Exegetical Note:* Masoretic paragraph start (3rd of 7 in ch. 34). Masoretic Ketiv/Qere pair: Ketiv תוקהת (plene spelling) vs Qere תָּקְהַת (‘Tokhath / Toqhat,’ defective spelling, H8445; Swete Καθουὰλ); the main text follows the Qere. Compare 2 Kgs 22:14, where the grandfather and great-grandfather appear as Tikvah (תִּקְוָה) and Harhas (חַרְחַס, differing by consonant metathesis from Hasrah חַסְרָה H2641). Elliptical Hebrew וַאֲשֶׁר הַמֶּלֶךְ (lit. ‘and whom the king’) implies ‘those whom the king had sent/appointed’ (Swete explicitly supplies οἷς εἶπεν ὁ βασιλεὺς ‘those to whom the king spoke’). Huldah (חֻלְדָּה הַנְּבִיאָה H2468 + H5031) is the sole named prophetess of the monarchic era; her husband Shallum served as ‘keeper of the garments/wardrobe’ (שׁוֹמֵר הַבְּגָדִים, priestly vestments or royal attire—curiously misrendered by Swete as feminine φυλάσσουσαν τὰς ἐντολάς ‘keeping the commandments’). Her district בַּמִּשְׁנֶה (‘in the Second Quarter,’ H4932; transliterated ἐν μαασαναί in Swete) was the newer walled residential expansion of Jerusalem on the Western Hill (compare Zeph 1:10).
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη Χελκείας καὶ οἷς εἶπεν ὁ βασιλεὺς πρὸς Ὅλδαν τὴν προφῆτιν γυναῖκα Σελλὴμ υἱοῦ Καθουὰλ υἱοῦ Χελλὴς φυλάσσουσαν τὰς ἐντολάς, καὶ αὕτη κατοίκει ἐν Ἰερουσαλὴμ ἐν μαασαναί· καὶ ἐλάλησαν αὐτῇ κατὰ ταῦτα.`
 
@@ -7181,7 +7181,7 @@
 
 - **Analytical (OAV):** ‘Thus says YHWH: Behold, I [am] bringing disaster upon this place and upon its inhabitants—all the curses that are written upon the book which they read before [the] king of Judah—
 - **Literary (OLV):** ‘Thus says Yahweh: See, I am bringing disaster upon this place and upon its inhabitants—all the curses written in the book that was read before the king of Judah.
-- **Dynamic (ODV):** ‘Yahweh says this: I am about to bring disaster on this place and its people—every curse written in the scroll that was read to the king of Judah.
+- **Dynamic (ODV):** ‘Yahweh says this: I am bringing disaster on this place and its people, every curse written in the scroll read to the king of Judah.
 - *Exegetical Note:* Masoretic paragraph start (5th of 7 in ch. 34). Contains H3068 #13 of 22 (יְהוָה). Parallels 2 Kgs 22:16 with a striking theological sharpening: whereas Kings speaks broadly of ‘all the words of the book,’ Chronicles explicitly names כָּל־הָאָלוֹת (‘all the curses,’ אָלָה H423, invoking the covenant-curse charter of Deut 29:19–20, 26; Swete harmonizes back toward Kings with τοὺς πάντας λόγους ‘all the words’ and omits ‘and upon its inhabitants’). Likewise, Chronicles writes impersonal plural קָרְאוּ לִפְנֵי מֶלֶךְ יְהוּדָה (‘which they read before the king of Judah,’ aligning with Shaphan’s reading in v. 18) rather than Kings’s ‘which the king of Judah has read.’ Participle הִנְנִי מֵבִיא (Hiphil בּוֹא H935) announces imminent, irreversible divine action.
 - *Septuagint (Swete LXX):* `Οὕτως λέγει Κύριος Ἰδοὺ ἐγὼ ἐπάγω κακὰ ἐπὶ τὸν τόπον τοῦτον, τοὺς πάντας λόγους τοὺς γεγραμμένους ἐν τῷ βιβλίῳ τῷ ἀνεγνωσμένῳ ἐναντίον τοῦ βασιλέως Ἰούδα,`
 
@@ -7191,7 +7191,7 @@
 - *Ketiv/Qere:* Ketiv `ויקטירו` / Qere `וַיְקַטְּרוּ`
 - **Analytical (OAV):** because they have forsaken me and have burned-incense to other gods, in-order to provoke me to anger with all [the] works of their hands; therefore my wrath shall be poured-out upon this place and shall not be quenched.’
 - **Literary (OLV):** Because they have forsaken me and made offerings to other gods, provoking me to anger with all the works of their hands, therefore my wrath will be poured out upon this place and will not be extinguished.’
-- **Dynamic (ODV):** Because they have abandoned me and burned offerings to other gods, provoking my anger with everything their hands have made, my wrath will be poured out on this place and will not be put out.’
+- **Dynamic (ODV):** They abandoned me and burned offerings to other gods, provoking my anger with all their hands have made. So my wrath will be poured out on this place and will not be quenched.’
 - *Exegetical Note:* Contains H430 #5 of 11 (לֵאלֹהִים אֲחֵרִים ‘to other gods’). Masoretic Ketiv/Qere pair (a Yathir orthography in the Leningrad Codex): Ketiv reads Hiphil ויקטירו (with superfluous yod), whereas Qere reads Piel וַיְקַטְּרוּ (קָטַר H6999, ‘and made offerings / burned incense,’ Swete ἐθυμίασαν); both stems carry the same cultic sense of offering smoke/incense to rival deities, and the main text follows the Qere. Notice the verbal thread with v. 21: וְתִתַּךְ חֲמָתִי (‘my wrath shall be poured out,’ Qal yiqtol of נָתַךְ H5413, replacing Kings’s ‘kindled’; Swete ἐξεκαύθη harmonizes toward Kings), closing with the chilling verdict וְלֹא תִכְבֶּה (‘and shall not be quenched,’ כָּבָה H3518).
 - *Septuagint (Swete LXX):* `ἀνθ᾽ ὧν ἐνκατέλιπόν με καὶ ἐθυμίασαν θεοῖς ἀλλοτρίοις, ἵνα παροργίσωσίν με ἐν πᾶσιν τοῖς ἔργοις τῶν χειρῶν αὐτῶν· καὶ ἐξεκαύθη ὁ θυμός μου ἐν τῷ τόπῳ τούτῳ καὶ οὐ σβεσθήσεται.`
 
@@ -7209,7 +7209,7 @@
 
 - **Analytical (OAV):** because your heart was tender and you humbled-yourself before God when you heard his words against this place and against its inhabitants, and you humbled-yourself before me and tore your garments and wept before me, I also have heard, declares YHWH.
 - **Literary (OLV):** because your heart was tender and you humbled yourself before God when you heard his words against this place and its inhabitants—yes, you humbled yourself before me, tore your garments, and wept in my presence—I too have heard, declares Yahweh.
-- **Dynamic (ODV):** Because your heart was responsive and you humbled yourself before God when you heard his words against this place and its people—and because you humbled yourself before me, tore your robes, and wept in my presence—I have heard you, declares Yahweh.
+- **Dynamic (ODV):** Your heart was responsive, and you humbled yourself before God when you heard his words against this place and its people. You humbled yourself before me, tore your robes, and wept before me. I have heard you, declares Yahweh.
 - *Exegetical Note:* Masoretic paragraph start (6th of 7 in ch. 34). Contains H3068 #16 of 22 (נְאֻם־יְהוָה ‘declares Yahweh’) and H430 #7 of 11 (אֱלֹהִים ‘God’). Parallels 2 Kgs 22:19, distinctively doubling the Chronicler’s cardinal repentance verb כָּנַע (H3665, Niphal וַתִּכָּנַע ‘you humbled yourself’ twice—first ‘before God,’ then ‘before me’; compare 7:14; 33:12; 36:12). The Qal qatal רַךְ־לְבָבְךָ (רָכַךְ H7401, ‘your heart was tender/penitent’; Swete ἐνετράπη) portrays receptivity to God’s word. Note MT’s rapid person shift from third-person ‘before God… his words’ to first-person ‘before me’ (Swete smooths throughout to first-person ἀπὸ προσώπου μου / τοὺς λόγους μου). Emphatic וְגַם־אֲנִי שָׁמַעְתִּי (‘I also have heard’) mirrors Josiah’s own hearing (בְּשָׁמְעֲךָ) of the scroll. Note the oracle continues directly into v. 28.
 - *Septuagint (Swete LXX):* `καὶ ἐνετράπη ἡ καρδία σου, καὶ ἐταπεινώθης ἀπὸ προσώπου μου ἐν τῷ ἀκοῦσαί σε τοὺς λόγους μου ἐπὶ τὸν τόπον τοῦτον καὶ ἐπὶ τοὺς κατοικοῦντας αὐτόν, καὶ ἐταπεινώθης ἐναντίον μου καὶ διέρρηξας τὰ ἱμάτιά σου καὶ ἔκλαυσας κατεναντίον μου, καὶ ἐγὼ ἤκουσα, φησὶν Κύριος.`
 
@@ -7238,7 +7238,7 @@
 
 - **Analytical (OAV):** And the king went-up [to the] house of YHWH, and every man of Judah, and [the] inhabitants of Jerusalem, and the priests and the Levites, and all the people from great even-to small; and he read in their ears all [the] words of [the] book of the covenant that had been found [in the] house of YHWH.
 - **Literary (OLV):** And the king went up to the house of Yahweh, with all the men of Judah and the inhabitants of Jerusalem and the priests and the Levites, all the people both great and small. And he read in their hearing all the words of the Book of the Covenant that had been found in the house of Yahweh.
-- **Dynamic (ODV):** The king went up to the temple of Yahweh accompanied by all the people of Judah, the residents of Jerusalem, the priests, the Levites, and the entire population from the greatest to the least. There he read aloud to them every word of the Book of the Covenant that had been found in the temple of Yahweh.
+- **Dynamic (ODV):** The king went up to Yahweh’s temple with all Judah, Jerusalem’s residents, the priests, the Levites, and everyone from greatest to least. He read aloud every word of the Book of the Covenant found in Yahweh’s temple.
 - *Exegetical Note:* Contains H3068 #17 and #18 of 22 (יְהוָה). Parallels 2 Kgs 23:2 with two notable Chronicler touches: (1) replacing ‘the prophets’ with ‘the Levites’ (וְהַלְוִיִּם H3881), keeping the Chronicler’s liturgical focus on priests and Levites; and (2) reversing Kings’s ‘from small to great’ into מִגָּדוֹל וְעַד־קָטָן (‘from great even to small,’ H1419 + H6996). The title סֵפֶר הַבְּרִית (‘the Book of the Covenant,’ H5612 + H1285; Swete βιβλίου τῆς διαθήκης) directly echoes Moses’ covenant ceremony at Sinai (Exod 24:7), casting Josiah’s public reading as a national renewal of Sinai.
 - *Septuagint (Swete LXX):* `καὶ ἀνέβη ὁ βασιλεὺς εἰς οἶκον Κυρίου, καὶ πᾶς Ἰουδὰ καὶ κατοικοῦντες Ἰερουσαλὴμ καὶ οἱ ἱερεῖς καὶ οἱ Λευεῖται καὶ πᾶς ὁ λαὸς ἀπὸ μεγάλου ἕως μικροῦ· καὶ ἀνέγνω ἐν ὠσὶν αὐτῶν τοὺς πάντας λόγους βιβλίου τῆς διαθήκης τοὺς εὑρεθέντας ἐν οἴκῳ Κυρίου.`
 
@@ -7247,7 +7247,7 @@
 
 - **Analytical (OAV):** And the king stood upon his standing-place and cut the covenant before YHWH, to walk after YHWH and to keep his commandments and his testimonies and his statutes with all his heart and with all his soul, to perform [the] words of the covenant that were written upon this book.
 - **Literary (OLV):** And the king stood at his station and made a covenant before Yahweh, to walk after Yahweh and to keep his commandments, his testimonies, and his statutes with all his heart and all his soul, to carry out the words of the covenant written in this book.
-- **Dynamic (ODV):** The king took his stand at his royal post and renewed the covenant in the presence of Yahweh, pledging to follow Yahweh and to obey his commands, decrees, and statutes with all his heart and all his soul, and to carry out the terms of the covenant written in this scroll.
+- **Dynamic (ODV):** The king took his royal post and renewed the covenant before Yahweh. He pledged to follow Yahweh and obey his commands, decrees, and statutes with all his heart and soul. He vowed to carry out the covenant terms written in this scroll.
 - *Exegetical Note:* Contains H3068 #19 and #20 of 22 (יְהוָה). Parallels 2 Kgs 23:3a. Where Kings reads ‘by the pillar’ (עַל־הָעַמּוּד, matched by Swete ἐπὶ τὸν στύλον), Chronicles reads עַל־עָמְדוֹ (‘at his standing-place / royal post,’ עֹמֶד H5977; compare 30:16; 35:10). The covenant idiom כָּרַת אֶת־הַבְּרִית (lit. ‘cut the covenant,’ H3772) binds Josiah to three comprehensive Torah terms—commandments (מִצְוֺתָיו H4687), testimonies (עֵדְוֺתָיו H5715), and statutes (חֻקָּיו H2706)—with wholehearted Shema devotion (בְּכָל־לְבָבוֹ וּבְכָל־נַפְשׁוֹ, Deut 6:5; 26:16).
 - *Septuagint (Swete LXX):* `καὶ ἔστη ὁ βασιλεὺς ἐπὶ τὸν στύλον, καὶ διέθετο διαθήκην ἐναντίον Κυρίου τοῦ πορευθῆναι ἐνώπιον Κυρίου, τοῦ φυλάσσειν τὰς ἐντολὰς αὐτοῦ καὶ μαρτύρια καὶ προστάγματα αὐτοῦ ἐν ὅλῃ καρδίᾳ καὶ ἐν ὅλῃ ψυχῇ, τοὺς λόγους τῆς διαθήκης τοὺς γεγραμμένους ἐπὶ τῷ βιβλίῳ τούτῳ.`
 
@@ -7315,7 +7315,7 @@
 
 - **Analytical (OAV):** And stand in the holy-place according-to [the] groupings of [the] house of the fathers for your brothers, [the] sons of the people, and [let there be] a portion of a father’s-house of the Levites [for each].
 - **Literary (OLV):** And stand in the holy place according to the groupings of the ancestral houses of your brothers the lay people, and let there be a division of a Levitical ancestral house for each.
-- **Dynamic (ODV):** Take your places in the sanctuary according to the family groupings of your fellow Israelites—the lay people—with a corresponding division of a Levitical family assigned to each group.
+- **Dynamic (ODV):** Take your places in the sanctuary by the family groupings of your fellow Israelites, the lay people. Match a Levitical family division to each group.
 - *Exegetical Note:* Continues Josiah’s speech. Hebrew בַקֹּדֶשׁ (‘in the holy place / sanctuary precinct,’ H6944; Swete ἐν τῷ οἴκῳ) refers to the temple court where Passover sacrifices were slaughtered. Rare administrative nouns פְּלֻגָּה (H6391, ‘grouping/division’) and חֲלֻקָּה (H2515, ‘portion/section’) describe a systematic pairing: each clan grouping of the lay populace (בְּנֵי הָעָם, lit. ‘sons of the people,’ distinct from clergy) was matched with a corresponding Levitical family unit to handle the immense volume of sacrifices cleanly.
 - *Septuagint (Swete LXX):* `καὶ στῆτε ἐν τῷ οἴκῳ κατὰ τὰς διαιρέσεις οἴκων πατριῶν ὑμῶν τοῖς ἀδελφοῖς ὑμῶν υἱοῖς τοῦ λαοῦ, καὶ μερὶς οἴκου πατριᾶς τοῖς Λευείταις·`
 
@@ -7354,7 +7354,7 @@
 - *Ketiv/Qere:* Ketiv `וכונניהו` / Qere `וְכָנַנְיָהוּ`
 - **Analytical (OAV):** And Conaniah, and Shemaiah and Nethanel his brothers, and Hashabiah and Jeiel and Jozabad, chiefs of the Levites, contributed to the Levites for the Passover-offerings five thousand, and cattle five hundred.
 - **Literary (OLV):** Conaniah also, and Shemaiah and Nethanel his brothers, and Hashabiah and Jeiel and Jozabad, the chiefs of the Levites, gave to the Levites for the Passover offerings five thousand lambs and kids, and five hundred cattle.
-- **Dynamic (ODV):** Conaniah, along with his brothers Shemaiah and Nethanel, and Hashabiah, Jeiel, and Jozabad—the leaders of the Levites—provided the Levites with five thousand Passover lambs and goats and five hundred cattle.
+- **Dynamic (ODV):** The Levite leaders provided them with five thousand Passover lambs and goats and five hundred cattle. These leaders were Conaniah, his brothers Shemaiah and Nethanel, and Hashabiah, Jeiel, and Jozabad.
 - *Exegetical Note:* Masoretic Ketiv/Qere pair: Ketiv וכונניהו (plene spelling with vav, ‘and Conaniah,’ matching Swete Χωνενίας) vs Qere וְכָנַנְיָהוּ (defective spelling, H3562, mirroring the identical K/Q pattern in 31:12–13); the main text follows the Qere. Six Levitical leaders—Conaniah, his brothers (plural אֶחָיו; Swete singular ἀδελφὸς and inserts an extra name Βαναίας after Conaniah) Shemaiah and Nethanel, plus Hashabiah, Jeiel (Swete Ἰωὴλ), and Jozabad—bring the grand total of donated animals across vv. 7–9 to 37,600 Passover lambs/goats and 3,800 cattle, surpassing even Hezekiah’s celebrated Passover (30:24).
 - *Septuagint (Swete LXX):* `καὶ Χωνενίας καὶ Βαναίας καὶ Σαμαίας καὶ Ναθαναὴλ ἀδελφὸς αὐτοῦ καὶ Ἁσαβιὰ καὶ Ἰωὴλ καὶ Ἰωξαβὰδ ἄρχοντες τῶν Λευειτῶν ἀπήρξαντο τοῖς Λευείταις εἰς τὸ φάσεχ πεντακισχίλια καὶ μόσχους πεντακοσίους.`
 
@@ -7381,7 +7381,7 @@
 
 - **Analytical (OAV):** And they set-aside the burnt-offering to give them to [the] divisions of [the] house of fathers of [the] sons of the people, to offer to YHWH, as it is written in [the] book of Moses; and thus [they did] for the cattle.
 - **Literary (OLV):** And they set aside the burnt offerings that they might distribute them according to the groupings of the ancestral houses of the lay people, to offer to Yahweh, as it is written in the Book of Moses. And so they did with the cattle.
-- **Dynamic (ODV):** They set aside the burnt offerings to distribute them among the family groupings of the lay people so they could present them to Yahweh, just as it is written in the Book of Moses. They did the same with the cattle.
+- **Dynamic (ODV):** They set aside the burnt offerings to give to the lay family groupings, so they could offer them to Yahweh as written in the Book of Moses. They did the same with the cattle.
 - *Exegetical Note:* Contains H3068 #6 of 9 (לַיהוָה). Hiphil וַיָּסִירוּ (סוּר H5493, ‘removed / set aside,’ Swete ἡτοίμασαν ‘prepared’) denotes separating the portions destined for the altar burnt offerings (הָעֹלָה H5930, collective singular matched by plural suffix ‘them’ in לְתִתָּם) to distribute across the lay family groupings (hapax plural מִפְלַגּוֹת H4653, variant of פְּלֻגָּה in v. 5) ‘as it is written in the Book of Moses’ (כַּכָּתוּב בְּסֵפֶר מֹשֶׁה, Lev 3:3–5, 9–11). Note a classic Septuagint vocalization slip at the end of the verse: MT וְכֵן לַבָּקָר (‘and so for the cattle,’ בָּקָר H1241) is misread in Swete as εἰς τὸ πρωί (‘until the morning,’ reading the identical consonants as לַבֹּקֶר ‘morning’).
 - *Septuagint (Swete LXX):* `καὶ ἡτοίμασαν τὴν ὁλοκαύτωσιν παραδοῦναι αὐτοῖς κατὰ τὴν διαίρεσιν κατ᾽ οἴκους πατριῶν τοῖς υἱοῖς τοῦ λαοῦ, τοῦ προσάγειν τῷ κυρίῳ, ὡς γέγραπται ἐν βιβλίῳ Μωυσῆ· καὶ οὕτως εἰς τὸ πρωί.`
 
@@ -7390,7 +7390,7 @@
 
 - **Analytical (OAV):** And they roasted the Passover [lamb] in the fire according-to the ordinance; and the holy-offerings they boiled in the pots and in the kettles and in the pans, and carried [them] swiftly to all [the] sons of the people.
 - **Literary (OLV):** And they roasted the Passover lamb with fire according to the ordinance; and they boiled the holy offerings in pots, in cauldrons, and in pans, and carried them quickly to all the lay people.
-- **Dynamic (ODV):** They roasted the Passover lambs over fire as prescribed by law, while they boiled the other sacred offerings in pots, kettles, and pans, and swiftly served them to all the lay people.
+- **Dynamic (ODV):** They roasted the Passover lambs over fire as prescribed by law. They boiled the other sacred offerings in pots, kettles, and pans, and quickly served all the lay people.
 - *Exegetical Note:* Famous inner-biblical harmonization of Exod 12:8–9 (which forbids boiling the Passover lamb and mandates roasting it in fire) with Deut 16:7 (which uses the verb בָּשַׁל H1310, normally ‘boil/cook’): the Chronicler applies Piel בָּשַׁל both to roasting ‘in fire’ (וַיְבַשְּׁלוּ הַפֶּסַח בָּאֵשׁ, clearly distinguished by Swete as ὤπτησαν ‘roasted’) and to boiling (בִּשְּׁלוּ, Swete ἥψησαν ‘boiled’) the additional peace and festival offerings (הַקֳּדָשִׁים, ‘the holy offerings’) in pots (סִירוֹת H5518), cauldrons (דְּוָדִים H1731), and pans/dishes (צֵלָחוֹת H6745—notably misread in Swete as the verb εὐοδώθη ‘it prospered’ from צָלַח). Hiphil וַיָּרִיצוּ (רוּץ H7323, ‘made run / carried swiftly’) conveys brisk, joyful hospitality.
 - *Septuagint (Swete LXX):* `καὶ ὤπτησαν τὸ φάσεχ ἐν πυρὶ κατὰ τὴν κρίσιν, καὶ τὰ ἅγια ἥψησαν ἐν τοῖς χαλκείοις καί ἐν τοῖς λέβησιν· καὶ εὐοδώθη, καὶ ἔδραμον πρὸς πὰντας τοὺς υἱοὺς τοῦ λαοῦ.`
 
@@ -7399,7 +7399,7 @@
 
 - **Analytical (OAV):** And afterward they prepared for themselves and for the priests, because the priests, [the] sons of Aaron, [were busy] in offering-up the burnt-offering and the fat-portions until night; so the Levites prepared for themselves and for the priests, [the] sons of Aaron.
 - **Literary (OLV):** And afterward they prepared for themselves and for the priests, because the priests, the sons of Aaron, were occupied in offering the burnt offerings and the fat portions until night; so the Levites prepared for themselves and for the priests, the sons of Aaron.
-- **Dynamic (ODV):** Afterward, the Levites prepared Passover meals for themselves and for the priests, because the priests—the descendants of Aaron—were busy offering the burnt offerings and fat portions until nightfall. So the Levites prepared for themselves and for the Aaronic priests.
+- **Dynamic (ODV):** Then the Levites prepared Passover meals for themselves and the priests. The Aaronic priests were busy offering the burnt offerings and fat portions until nightfall, so the Levites prepared for themselves and the Aaronic priests.
 - *Exegetical Note:* Highlights the selfless teamwork of the Levites: only after serving the entire lay congregation (v. 13) did they prepare Passover meals for themselves and the Aaronic priests, who remained tied to the bronze altar burning the whole offerings (הָעוֹלָה) and sacrificial fat portions (הַחֲלָבִים H2459; Swete τὰ στέατα) until nightfall (עַד־לָיְלָה).
 - *Septuagint (Swete LXX):* `καὶ μετὰ τὸ ἑτοιμάσαι αὐτοῖς καὶ τοῖς ἱερεῦσιν, ὅτι οἱ ἱερεῖς ἐν τῷ ἀναφέρειν τὰ στέατα καὶ τὰ ὁλοκαυτώματα ἕως νυκτός, καὶ οἱ Λευεῖται ἡτοίμασαν αὑτοῖς καὶ τοῖς ἀδελφοῖς αὐτῶν υἱοῖς Ἀαρών.`
 
@@ -7408,7 +7408,7 @@
 
 - **Analytical (OAV):** And the singers, [the] sons of Asaph, [were] at their station according-to [the] command of David and Asaph and Heman and Jeduthun, [the] seer of the king; and the gatekeepers [were] at gate and gate; there was no [need] for them to turn-aside from their service, for their brothers the Levites prepared for them.
 - **Literary (OLV):** The singers, the sons of Asaph, were in their place according to the command of David, and Asaph, and Heman, and Jeduthun the king’s seer; and the gatekeepers were at each gate. They did not need to leave their service, for their brothers the Levites prepared for them.
-- **Dynamic (ODV):** The musicians of the Asaphite clan remained at their stations as ordered by David, Asaph, Heman, and Jeduthun the king’s seer. The gatekeepers also remained at every gate; they did not have to leave their posts, because their fellow Levites prepared the Passover meal for them.
+- **Dynamic (ODV):** The Asaphite musicians stayed at their stations as ordered by David, Asaph, Heman, and Jeduthun the king’s seer. The gatekeepers stayed at every gate. They did not need to leave their posts, because their fellow Levites prepared the Passover meal for them.
 - *Exegetical Note:* The Asaphite guild of singers (הַמְשֹׁרֲרִים, Polel participle of שִׁיר H7891) stands at its liturgical station (עַל־מַעֲמָדָם H4612) under the joint authority of David and his three chief musical guilds—Asaph, Heman, and Jeduthun—bearing the singular royal prophetic title חוֹזֵה הַמֶּלֶךְ (‘the king’s seer,’ H2374, applied directly to Jeduthun or collectively to all three founders; Swete renders plural οἱ προφῆται τοῦ βασιλέως ‘the prophets of the king,’ compare 1 Chr 25:1–6; 2 Chr 29:30). Distributive לְשַׁעַר וָשָׁעַר (‘at every gate,’ lit. ‘for gate and gate’) preserves the Leningrad Codex pausal vocalization וָשָׁעַר.
 - *Septuagint (Swete LXX):* `καὶ οἱ ψαλτῳδοὶ υἱοὶ Ἀσὰφ ἐπὶ τῆς στάσεως αὐτῶν κατὰ τὰς ἐντολὰς Δαυείδ, καὶ Ἀσὰφ καὶ Αἱμὰν καὶ Ἰδειθὼμ οἱ προφῆται τοῦ βασιλέως· καὶ οἱ ἄρχοντες καὶ οἱ πυλωροὶ πύλης καὶ πύλης, οὐκ ἦν αὐτοῖς κινεῖσθαι ἀπὸ τῆς λειτουργίας ἁγίων, ὅτι οἱ ἀδελφοὶ αὐτῶν οἱ Λευεῖται ἡτοίμασαν αὐτοῖς.`
 
@@ -7417,7 +7417,7 @@
 
 - **Analytical (OAV):** So all [the] service of YHWH was prepared on that day, to keep the Passover and to offer-up burnt-offerings upon [the] altar of YHWH, according-to [the] command of King Josiah.
 - **Literary (OLV):** Thus all the service of Yahweh was set in order on that day, to observe the Passover and to offer burnt offerings upon the altar of Yahweh, according to the command of King Josiah.
-- **Dynamic (ODV):** Thus the entire service of Yahweh was organized and carried out that day to celebrate the Passover and offer burnt offerings on the altar of Yahweh, just as King Josiah had ordered.
+- **Dynamic (ODV):** So all the service of Yahweh was arranged that day. They celebrated the Passover and offered burnt offerings on Yahweh’s altar, just as King Josiah had ordered.
 - *Exegetical Note:* Contains H3068 #7 and #8 of 9 (יְהוָה). Echoes the Niphal וַתִּכּוֹן of v. 10 (כּוּן H3559, ‘was established/prepared’; Swete expands with doublet κατορθώθη καὶ ἡτοιμάσθη) to form an inclusio framing the ritual execution of vv. 10–16.
 - *Septuagint (Swete LXX):* `καὶ κατορθώθη καὶ ἡτοιμάσθη πᾶσα ἡ λειτουργία Κυρίου ἐν τῇ ἡμέρᾳ ἐκείνῃ, τοῦ ποιῆσαι τὸ φάσεχ καὶ ἐνεγκεῖν τὰ ὁλοκαυτώματα ἐπὶ τὸ θυσιαστήριον Κυρίου κατὰ τὴν ἐντολὴν τοῦ βασιλέως Ἰωσεία.`
 
@@ -7435,7 +7435,7 @@
 
 - **Analytical (OAV):** And no Passover like it had been kept in Israel since [the] days of Samuel the prophet; and none of all [the] kings of Israel had kept [a Passover] like the Passover which Josiah kept, and the priests and the Levites, and all Judah and Israel who were present, and [the] inhabitants of Jerusalem.
 - **Literary (OLV):** Never had a Passover like it been observed in Israel since the days of Samuel the prophet; nor had any of the kings of Israel ever kept a Passover like the one Josiah observed, together with the priests and the Levites, all Judah and Israel who were present, and the inhabitants of Jerusalem.
-- **Dynamic (ODV):** No Passover like it had ever been celebrated in Israel since the days of Samuel the prophet. None of the kings of Israel had ever held a Passover like the one celebrated by Josiah, the priests, the Levites, all the people of Judah and Israel who were present, and the residents of Jerusalem.
+- **Dynamic (ODV):** No Passover like it had been celebrated in Israel since Samuel the prophet. No king of Israel ever held one like Josiah’s, with the priests, the Levites, all Judah and Israel present, and Jerusalem’s residents.
 - *Exegetical Note:* Parallels 2 Kgs 23:22, narrowing Kings’s broad era ‘since the days of the judges’ to ‘since the days of Samuel the prophet’ (מִימֵי שְׁמוּאֵל הַנָּבִיא)—the towering transitional leader who bridged the judges and the monarchy—and extending the superlative beyond Hezekiah’s Passover (which had been hailed as unmatched ‘since the time of Solomon,’ 30:26). Swete appends τῷ κυρίῳ (‘to the Lord’) at the close of v. 18, joining v. 19 directly to it.
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐγένετο φάσεχ ὅμοιον αὐτῷ ἐν Ἰσραήλ· ἀπό ἡμερῶν Σαμουὴλ τοῦ προφήτου καὶ παντὸς βασιλέως Ἰσραὴλ οὐκ ἐποίησαν ὡς τὸ φάσεχ ὃ ἐποίησεν Ἰωσείας καὶ οἱ ἱερεῖς καὶ οἱ Λευεῖται καὶ πᾶς Ἰουδὰ καὶ Ἰσραὴλ ὁ εὑρεθεὶς καὶ οἱ κατοικοῦντες ἐν Ἰερουσαλὴμ τῷ κυρίῳ`
 
@@ -7455,7 +7455,7 @@
 
 - **Analytical (OAV):** After all this, when Josiah had set the house in-order, Neco king of Egypt went-up to fight at Carchemish on [the] Euphrates; and Josiah went-out to meet him.
 - **Literary (OLV):** After all this, when Josiah had prepared the temple, Neco king of Egypt went up to fight at Carchemish on the Euphrates, and Josiah went out to meet him.
-- **Dynamic (ODV):** After all this, when Josiah had restored order to the temple, King Neco of Egypt marched north to fight at Carchemish on the Euphrates River, and Josiah marched out to intercept him.
+- **Dynamic (ODV):** After this, once Josiah had set the temple in order, King Neco of Egypt marched to fight at Carchemish on the Euphrates. Josiah marched out to intercept him.
 - *Exegetical Note:* Bridges a thirteen-year narrative gap from 622 BCE (v. 19) to summer 609 BCE (compare 2 Kgs 23:29). Pharaoh Necho II (נְכוֹ H5224, reigned 610–595 BCE) marched up the Via Maris to reinforce the embattled Assyrian remnant at Carchemish (כַּרְכְּמִישׁ H3751, strategic Euphrates crossing in northern Syria) against the rising Neo-Babylonian coalition of Nabopolassar and the Medes. Notice Swete’s Septuagint omits the opening transition (‘After all this, when Josiah had set the house in order’) and harmonizes the military objective toward 2 Kgs 23:29 with ἐπὶ τὸν βασιλέα Ἀσσυρίων (‘to/against the king of Assyria’) instead of Carchemish.
 - *Septuagint (Swete LXX):* `Καὶ ἀνέβη Φαραὼ Νεχαὼ βασιλεὺς Αἰγύπτου ἐπί τὸν βασιλέα Ἀσσυρίων ἐπὶ τὸν ποταμὸν Εὐφράτην, καὶ ἐπορεύθη βασιλεὺς Ἰωσείας εἰς συνάντησιν αὐτῷ.`
 
@@ -7464,7 +7464,7 @@
 
 - **Analytical (OAV):** But he sent messengers to him, saying, “What [is there] to me and to you, king of Judah? [I am] not [coming] against you—yourself—today, but to [the] house of my war; and God has commanded to hasten me. Cease for yourself from [opposing] God, who [is] with me, lest he destroy you.”
 - **Literary (OLV):** But he sent messengers to him, saying, “What concern is there between me and you, king of Judah? I am not advancing against you today, but against the house with which I am at war; and God has commanded me to hasten. Refrain from opposing God, who is with me, lest he destroy you.”
-- **Dynamic (ODV):** But Neco sent envoys to him with this message: “This is not between you and me, king of Judah! My campaign today is not aimed at you, but at the royal house I am fighting. God has ordered me to hurry—stand back from opposing God, who is with me, or he will destroy you.”
+- **Dynamic (ODV):** But Neco sent envoys to him: “This is not between you and me, king of Judah! I am not marching against you today, but against the house I am fighting. God told me to hurry. Stop opposing God, who is with me, or he will destroy you.”
 - *Exegetical Note:* Contains H430 #3 and #4 of 5 (אֱלֹהִים ‘God,’ twice). Unique to Chronicles, providing a theological explanation for the shocking death of Judah’s greatest reforming king. The classic Hebrew distancing idiom מַה־לִּי וָלָךְ (‘What is there to me and to you?’ compare Judg 11:12; 1 Kgs 17:18) uses the pausal 2nd masculine singular suffix וָלָךְ addressed directly to King Josiah, matching the masculine forms עָלֶיךָ, אַתָּה, לְךָ, and יַשְׁחִיתֶךָ throughout the verse. Elliptical לֹא־עָלֶיךָ אַתָּה הַיּוֹם כִּי אֶל־בֵּית מִלְחַמְתִּי (lit. ‘not against you, yourself, today, but to the house of my war,’ i.e., the rival Babylonian royal house; Swete compresses to οὐκ ἐπὶ σὲ ἥκω σήμερον πόλεμον πολεμῆσαι) stresses Neco’s non-aggression toward Judah. Remarkable is the pagan pharaoh’s invocation of God’s urgent mandate (וֵאלֹהִים אָמַר לְבַהֲלֵנִי, Piel infinitive of בָּהַל H926, ‘to hurry/hasten me’; Swete κατασπεῦσαί με), explicitly validated by the narrator in v. 22.
 - *Septuagint (Swete LXX):* `καὶ ἀπέστειλεν πρὸς αὐτὸν ἀγγέλους λέγων Τί ἐμοὶ καὶ σοί, βασιλεῦ Ἰούδα; καὶ οὐκ ἐπὶ σὲ ἥκω σήμερον πόλεμον πολεμῆσαι· καὶ ὁ θεὸς εἶπεν κατασπεῦσαί με· πρόσεχε ἀπὸ τοῦ θεοῦ τοῦ μετ᾽ ἐμοῦ, μὴ καταφθείρῃ σε.`
 
@@ -7491,7 +7491,7 @@
 
 - **Analytical (OAV):** So his servants transferred him from the chariot and caused him to ride upon the second chariot that [belonged] to him, and brought him [to] Jerusalem; and he died and was buried in [the] tombs of his fathers, and all Judah and Jerusalem [were] mourning over Josiah.
 - **Literary (OLV):** So his servants took him out of the chariot and carried him in his second chariot and brought him to Jerusalem. And he died and was buried in the tombs of his fathers. All Judah and Jerusalem mourned for Josiah.
-- **Dynamic (ODV):** So his attendants lifted him out of his war chariot, placed him in his second chariot, and brought him back to Jerusalem. There he died and was buried in the tombs of his ancestors, and all Judah and Jerusalem mourned deeply for Josiah.
+- **Dynamic (ODV):** His attendants lifted him out of his war chariot, placed him in his second chariot, and brought him back to Jerusalem. There he died and was buried in his ancestors’ tombs, and all Judah and Jerusalem mourned for Josiah.
 - *Exegetical Note:* Josiah’s attendants shift him from his battle chariot (הַמֶּרְכָּבָה H4818) to רֶכֶב הַמִּשְׁנֶה אֲשֶׁר־לוֹ (‘his second/reserve chariot,’ H7393 + H4932; Swete τὸ ἅρμα τὸ δευτερεῦον) for the roughly fifty-mile journey south to Jerusalem. Unlike 2 Kgs 23:30 (which conveys his dead body from Megiddo), Chronicles narrates his death in Jerusalem and burial ‘in the tombs of his fathers’ (בְּקִבְרוֹת אֲבֹתָיו; Swete μετὰ τῶν πατέρων αὐτοῦ), highlighting the fulfillment of Huldah’s peace-burial promise (34:28) and the unprecedented national grief (Hithpael participle מִתְאַבְּלִים, אָבַל H56; compare Zech 12:11).
 - *Septuagint (Swete LXX):* `καὶ ἐξήγαγον αὐτὸν οἱ παῖδες αὐτοῦ ἀπὸ τοῦ ἅρματος καὶ ἀνεβίβασαν αὐτὸν ἐπὶ τὸ ἅρμα τὸ δευτερεῦον ὃ ἦν αὐτῷ, καὶ ἤγαγον αὐτὸν εἰς Ἰερουσαλήμ· καὶ ἀπέθανεν, καὶ ἐτάφη μετὰ τῶν πατέρων αὐτοῦ· καὶ πᾶς Ἰουδὰ καὶ Ἰερουσαλὴμ ἐπένθησαν ἐπὶ Ἰωσείαν.`
 
@@ -7518,7 +7518,7 @@
 
 - **Analytical (OAV):** and his acts, the first and the last—behold, they [are] written upon [the] book of [the] kings of Israel and Judah.
 - **Literary (OLV):** and his acts, first and last—indeed, they are written in the Book of the Kings of Israel and Judah.
-- **Dynamic (ODV):** and all his deeds from first to last—they are written in the Book of the Kings of Israel and Judah.
+- **Dynamic (ODV):** and all his deeds from first to last, they are written in the Book of the Kings of Israel and Judah.
 - *Exegetical Note:* Concludes the regnal summary begun in v. 26 with the Chronicler’s comprehensive formula ‘the first and the last’ (הָרִאשֹׁנִים וְהָאַחֲרֹנִים H7223 + H314) and standard source reference ‘the Book of the Kings of Israel and Judah’ (compare 27:7; 36:8).
 - *Septuagint (Swete LXX):* `καὶ οἱ λόγοι αὐτοῦ οἱ πρῶτοι καὶ οἱ ἔσχατοι, ἰδοὺ γεγραμμένοι ἐπὶ βιβλίῳ βασιλέων Ἰσραὴλ καὶ Ἰούδα.`
 
@@ -7594,7 +7594,7 @@
 
 - **Analytical (OAV):** Now [the] rest of [the] acts of Jehoiakim, and his abominations which he did, and what was found against him—behold, they [are] written upon [the] book of [the] kings of Israel and Judah; and Jehoiachin his son reigned in-place-of him.
 - **Literary (OLV):** Now the rest of the acts of Jehoiakim, the abominations that he did, and what was found against him—indeed, they are written in the Book of the Kings of Israel and Judah. And Jehoiachin his son reigned in his place.
-- **Dynamic (ODV):** As for the rest of the events of Jehoiakim’s reign, the detestable practices he committed, and all the charges found against him—they are recorded in the Book of the Kings of Israel and Judah. Then his son Jehoiachin succeeded him as king.
+- **Dynamic (ODV):** The rest of the events of Jehoiakim’s reign, his detestable practices, and the charges found against him are recorded in the Book of the Kings of Israel and Judah. His son Jehoiachin succeeded him as king.
 - *Exegetical Note:* Parallels 2 Kgs 24:5–6, adding ‘his abominations’ (תֹעֲבֹתָיו H8441) and ‘what was found against him’ (הַנִּמְצָא עָלָיו, Niphal participle of מָצָא H4672, denoting incriminating offenses or guilt; omitted by Swete). Notably, MT Chronicles omits any burial notice for Jehoiakim (harmonizing with Jer 22:18–19), whereas Swete’s Septuagint inserts a death-and-burial expansion: καὶ ἐκοιμήθη Ἰωακεὶμ μετὰ τῶν πατέρων αὐτοῦ, καὶ ἐτάφη ἐν γανοζαὴ μετὰ τῶν πατέρων αὐτοῦ (‘and Jehoiakim slept with his fathers and was buried in Ganozae’—transliterating Hebrew גַּן עֻזָּא, ‘the garden of Uzza,’ burial site of Manasseh and Amon in 2 Kgs 21:18, 26). Swete spells Jehoiachin as Ἰεχονίας (‘Jeconiah’).
 - *Septuagint (Swete LXX):* `καὶ τὰ λοιπὰ τῶν λόγων Ἰωακεὶμ καὶ πάντα ἃ ἐποίησεν, οὐκ ἰδοὺ ταῦτα γεγραμμένα ἐπὶ βιβλίῳ λόγων τῶν ἡμερῶν τοῖς βασιλεῦσιν Ἰούδα; καὶ ἐκοιμήθη Ἰωακεὶμ μετὰ τῶν πατέρων αὐτοῦ, καὶ ἐτάφη ἐν γανοζαὴ μετὰ τῶν πατέρων αὐτοῦ. καὶ ἐβασίλευσεν Ἰεχονίας υἱός αὐτοῦ ἀντ᾽ αὐτοῦ.`
 
@@ -7650,7 +7650,7 @@
 
 - **Analytical (OAV):** Moreover, all [the] chiefs of the priests and the people acted exceedingly unfaithfully, according-to all [the] abominations of the nations; and they defiled [the] house of YHWH which he had consecrated in Jerusalem.
 - **Literary (OLV):** Moreover, all the leading priests and the people acted more and more unfaithfully, imitating all the abominations of the nations, and they defiled the house of Yahweh that he had consecrated in Jerusalem.
-- **Dynamic (ODV):** Furthermore, all the leaders of the priests and the people grew more and more unfaithful, copying all the detestable practices of the surrounding nations and defiling the temple of Yahweh that he had consecrated in Jerusalem.
+- **Dynamic (ODV):** All the leading priests and the people grew even more unfaithful. They copied the detestable practices of the surrounding nations and defiled Yahweh’s temple, which he had consecrated in Jerusalem.
 - *Exegetical Note:* Contains H3068 #8 of 16 (יְהוָה). Extends culpability beyond the throne to all the leading priests (שָׂרֵי הַכֹּהֲנִים; Swete expands to οἱ ἔνδοξοι Ἰούδα καὶ οἱ ἱερεῖς ‘the nobles of Judah and the priests’) and the entire populace, invoking the Chronicler’s signature sin vocabulary: הִרְבּוּ לִמְעָול־מַעַל (‘multiplied to act unfaithfully [with] unfaithfulness,’ Hiphil רָבָה H7235 + cognate Qal infinitive and noun of מָעַל H4603/H4604, denoting covenant treachery). Textual orthography note: the Westminster Leningrad Codex preserves the anomalous spelling לִמְעָול (retaining both qamets-hatuf and vav without a formal Ketiv/Qere note, whereas the BHS critical edition records a Ketiv/Qere normalizing the form to לִמְעֹל/לִמְעוֹל). Piel וַיְטַמְּאוּ (טָמֵא H2930, ‘defiled/polluted,’ compare Ezek 8) directly reverses Yahweh’s consecration (Hiphil הִקְדִּישׁ, קָדַשׁ H6942) of the Jerusalem sanctuary.
 - *Septuagint (Swete LXX):* `καὶ πάντες οἱ ἔνδοξοι Ἰούδα καὶ οἱ ἱερεῖς καὶ ὁ λαὸς τῆς γῆς ἐπλήθυνεν τοῦ ἀθετῆσαι ἀθετήατα βδελυγμάτων ἐθνῶν, καὶ ἐμίαναν τὸν οἶκον Κυρίου τὸν ἐν Ἰερουσαλήμ.`
 
@@ -7659,7 +7659,7 @@
 
 - **Analytical (OAV):** And YHWH, God of their fathers, sent to them by [the] hand of his messengers, rising-early and sending, because he had-compassion upon his people and upon his dwelling-place.
 - **Literary (OLV):** Yet Yahweh, the God of their fathers, sent word to them again and again through his messengers, because he had compassion on his people and on his dwelling place.
-- **Dynamic (ODV):** Time and again, Yahweh, the God of their ancestors, sent warnings to them through his messengers, because he felt deep compassion for his people and for his dwelling place.
+- **Dynamic (ODV):** Time and again, Yahweh, the God of their ancestors, sent warnings through his messengers, because he felt compassion for his people and his dwelling place.
 - *Exegetical Note:* Contains H3068 #9 of 16 (יְהוָה) and H430 #5 of 10 (אֱלֹהֵי ‘God of their fathers’). The paired infinitives absolute הַשְׁכֵּם וְשָׁלוֹחַ (Hiphil שָׁכַם H7925 ‘rising early’ + Qal שָׁלַח H7971 ‘sending’; Swete ὀρθρίζων καὶ ἀποστέλλων) form a signature Jeremianic idiom expressing tireless, urgent persistence (compare Jer 7:25; 25:4; 26:5; 29:19; 35:15; 44:4). Verb חָמַל (H2550, ‘had compassion / spared’) explains Yahweh’s patience toward both ‘his people’ (עַמּוֹ) and ‘his dwelling place’ (מְעוֹנוֹ, מָעוֹן H4583, referring to the temple; Swete τοῦ ἁγιάσματος αὐτοῦ ‘his sanctuary’)—setting up a chilling contrast with Nebuchadnezzar’s pitiless ‘did not have compassion’ (לֹא חָמַל) in v. 17.
 - *Septuagint (Swete LXX):* `καὶ ἐξαπέστειλεν Κύριος ὁ θεὸς τῶν πατέρων αὐτῶν ἐν χειρί, ὀρθρίζων καὶ ἀποστέλλων τοὺς ἀγγέλους αὐτοῦ, ὅτι ἦν φειδόμενος τοῦ λαοῦ αὐτοῦ καὶ τοῦ ἁγιάσματος αὐτοῦ.`
 
@@ -7677,7 +7677,7 @@
 
 - *Ketiv/Qere:* Ketiv `כשדיים` / Qere `כַּשְׂדִּים`
 - **Analytical (OAV):** Therefore he brought-up against them the king of [the] Chaldeans, and he slew their young-men with the sword in [the] house of their sanctuary, and had no compassion upon young-man or virgin, old-man or aged; all of [them] he gave into his hand.
-- **Literary (OLV):** So he brought up against them the king of the Chaldeans, who slew their young men with the sword in the house of their sanctuary and had no compassion upon young man or virgin, old man or aged; all of them he gave into his hand.
+- **Literary (OLV):** So he brought up against them the king of the Chaldeans, who killed their young men with the sword in the house of their sanctuary and had no compassion upon young man or virgin, old man or aged; all of them he gave into his hand.
 - **Dynamic (ODV):** So God brought the king of the Chaldeans against them. He put their young men to the sword right inside their sanctuary, sparing neither young man nor young woman, neither the elderly nor the feeble. God handed all of them over to him.
 - *Exegetical Note:* Sole Masoretic Ketiv/Qere verse in ch. 36: Ketiv כשדיים (longer gentilic spelling) vs Qere כַּשְׂדִּים (‘Chaldeans,’ standard plural gentilic, H3778); the main text follows the Qere. Opens with Yahweh as sovereign subject of Hiphil וַיַּעַל (‘brought up,’ עָלָה H5927), shifts to the Chaldean king as subject of the massacre (note the grim reversal of חָמַל in v. 15: לֹא חָמַל ‘had no compassion’), and returns to God as sovereign subject of the closing clause הַכֹּל נָתַן בְּיָדוֹ (‘he gave all into his hand’). Adjective יָשֵׁשׁ (H3486, ‘very aged / feeble’) is a biblical hapax legomenon completing the total-population merism (young man/virgin, old/aged; compare Lam 2:21). Curiously, Swete’s Septuagint misreads בָּחוּר (‘young man’) as ‘Zedekiah’ (οὐκ ἐφείσατο τοῦ Σεδεκίου).
 - *Septuagint (Swete LXX):* `καὶ ἤγαγεν ἐπ᾽ αὐτοὺς βασιλέα Χαλδαίων, καὶ ἀπέκτεινεν τοὺς νεανίσκους αὐτῶν ἐν ῥομφαίᾳ ἐν οἴκῳ ἁγιάσματος αὐτοῦ· καὶ οὐκ ἐφείσατο τοῦ Σεδεκίου, καὶ τὰς παρθένους αὐτῶν οὐκ ἠλέησαν, καὶ τοὺς πρεσβυτέρους αὐτῶν ἀπήγαγον· τὰ πάντα παρέδωκεν ἐν χερσὶν αὐτῶν.`
@@ -7687,7 +7687,7 @@
 
 - **Analytical (OAV):** And all [the] vessels of [the] house of God, the great and the small, and [the] treasures of [the] house of YHWH, and [the] treasures of the king and his officials—all [of these] he brought [to] Babylon.
 - **Literary (OLV):** And all the vessels of the house of God, great and small, and the treasures of the house of Yahweh, and the treasures of the king and of his officials, all these he brought to Babylon.
-- **Dynamic (ODV):** He carried off to Babylon all the vessels from the temple of God, both large and small, along with the treasures of the temple of Yahweh and the treasuries of the king and his officials.
+- **Dynamic (ODV):** He carried off to Babylon every vessel from God’s temple, large and small. He also took the treasures of Yahweh’s temple and the treasuries of the king and his officials.
 - *Exegetical Note:* Contains H3068 #11 of 16 (יְהוָה) and H430 #7 of 10 (הָאֱלֹהִים ‘God’). Completes the Chronicler’s temple-vessel sequence begun in vv. 7 and 10. Whereas 2 Kgs 25:13–17 details the Babylonians breaking up the massive bronze pillars and Sea for scrap metal, Chronicles intentionally emphasizes that all the sacred vessels ‘great and small’ (הַגְּדֹלִים וְהַקְּטַנִּים) were transported whole to Babylon—preserving continuity for the vessels’ restoration in Ezra 1:7–11.
 - *Septuagint (Swete LXX):* `καὶ πάντα τὰ σκεύη οἴκου θεοῦ τὰ μεγάλα καὶ τὰ μικρὰ καὶ τοὺς θησαυρούς, καὶ πάντας τοὺς θησαυροὺς βασιλέως καὶ μεγιστάνων, καὶ πάντα εἰσήνεγκεν εἰς Βαβυλῶνα.`
 
@@ -7725,7 +7725,7 @@
 
 - **Analytical (OAV):** Now in [the] first year of Cyrus king of Persia, to complete [the] word of YHWH by [the] mouth of Jeremiah, YHWH stirred-up the spirit of Cyrus king of Persia, and he caused a proclamation to pass throughout all his kingdom, and also in writing, saying,
 - **Literary (OLV):** Now in the first year of Cyrus king of Persia, to bring to fulfillment the word of Yahweh spoken by the mouth of Jeremiah, Yahweh roused the spirit of Cyrus king of Persia, so that he issued a proclamation throughout all his kingdom and also set it in writing:
-- **Dynamic (ODV):** In the first year of King Cyrus of Persia, in order to fulfill the word of Yahweh spoken through Jeremiah, Yahweh stirred the spirit of King Cyrus of Persia to issue a proclamation throughout his entire realm and to put it in writing:
+- **Dynamic (ODV):** In the first year of King Cyrus of Persia, to fulfill Yahweh’s word spoken through Jeremiah, Yahweh stirred King Cyrus’s spirit. He issued a proclamation throughout his realm and put it in writing:
 - *Exegetical Note:* Masoretic paragraph start (6th of 7 in ch. 36). Contains H3068 #13 and #14 of 16 (יְהוָה). Nearly verbatim parallel to Ezra 1:1 (which reads מִפִּי יִרְמְיָה ‘from the mouth of Jeremiah’ vs Chronicles’ בְּפִי יִרְמְיָהוּ ‘by the mouth of Jeremiah’). Cyrus II (‘the Great,’ כּוֹרֶשׁ H3566, Old Persian Kūruš) conquered Babylon in October 539 BCE; his ‘first year’ over Babylon began in 538 BCE, matching the historical policy of temple restoration attested on the Cyrus Cylinder. Hiphil הֵעִיר (עוּר H5782, ‘roused/stirred up’) echoes Isaiah’s prophecies of Cyrus (Isa 41:2, 25; 45:1, 13; compare Jer 51:11), and idiomatic וַיַּעֲבֶר־קוֹל (lit. ‘caused a voice to pass’) denotes an empire-wide oral herald alongside an official written edict (בְּמִכְתָּב H4385). Note Swete drops the first mention of Cyrus (Ἔτους πρώτου βασιλέως Περσῶν) while retaining κύρου mid-verse.
 - *Septuagint (Swete LXX):* `Ἔτους πρώτου βασιλέως Περσῶν, μετὰ τὸ πληρωθοῆναι ῥῆμα Κυρίου διὰ στὸματος Ἰερεμίου, ἐξήγειρεν Κύριος τὸ πνεῦμα κύρου βασιλέως Περσῶν, καὶ παρήγγειλεν κηρῦξαι ἐν πάσῃ τῇ βασιλείᾳ αὐτοῦ ἐν γραπτῷ λέγων`
 
@@ -7734,7 +7734,7 @@
 
 - **Analytical (OAV):** “Thus says Cyrus king of Persia: All [the] kingdoms of the earth YHWH, God of the heavens, has given to me, and he has appointed upon me to build for him a house in Jerusalem, which [is] in Judah. Whoever [is] among you of all his people—[may] YHWH his God [be] with him, and let him go-up!”
 - **Literary (OLV):** “Thus says Cyrus king of Persia: All the kingdoms of the earth has Yahweh, the God of heaven, given to me, and he has charged me to build a house for him in Jerusalem, which is in Judah. Whoever among you is of all his people—may Yahweh his God be with him, and let him go up!”
-- **Dynamic (ODV):** “This is the decree of King Cyrus of Persia: Yahweh, the God of heaven, has given me all the kingdoms of the earth, and he has commissioned me to build a temple for him in Jerusalem in Judah. Anyone among you who belongs to his people—may Yahweh his God be with him, and let him go up!”
+- **Dynamic (ODV):** “King Cyrus of Persia declares: Yahweh, the God of heaven, has given me all the kingdoms of the earth. He commissioned me to build a temple for him in Jerusalem in Judah. Whoever among you belongs to his people, may Yahweh his God be with him, and let him go up!”
 - *Exegetical Note:* Masoretic paragraph start (7th of 7 in ch. 36). Contains H3068 #15 and #16 of 16 (יְהוָה) and H430 #9 and #10 of 10 (אֱלֹהֵי / אֱלֹהָיו). Virtually identical to Ezra 1:2–3a, yet deliberately ends mid-sentence on the jussive-force verb וְיָעַל (‘and let him go up!’ עָלָה H5927—the pilgrimage verb of ascent to Zion), making this verse the dramatic, open-ended climax of the entire Hebrew Bible (Tanakh). Cyrus adopts the Persian-era imperial title אֱלֹהֵי הַשָּׁמַיִם (‘the God of heaven,’ H430 + H8064) and acknowledges Yahweh’s sovereign commission (פָקַד עָלַי, H6485, ‘charged/appointed me’). Textual note: in the closing blessing, MT 2 Chr 36:23 reads the Tetragrammaton יְהוָה אֱלֹהָיו עִמּוֹ (‘[may] Yahweh his God [be] with him’), whereas parallel Ezra 1:3 reads jussive יְהִי אֱלֹהָיו עִמּוֹ (‘may his God be with him’); notably, Swete’s Septuagint here aligns with Ezra 1:3, rendering ἔσται ὁ θεός αὐτοῦ μετ᾽ αὐτοῦ, καὶ ἀναβήτω (‘his God will be with him, and let him go up’).
 - *Septuagint (Swete LXX):* `Τάδε λέγει Κῦρος βασιλεὺς Περσῶν πάσαις ταῖς βασιλείαις τῆς γῆς Ἔδωκέν μοι Κύριος ὁ θεὸς τοῦ οὐρανοῦ, καὶ αὐτὸς ἐνετείλατό μοι οἰκοδομῆσαι οἶκον αὐτῷ ἐν Ἰερουσαλὴμ ἐν τῇ Ἰουδαίᾳ· τίς ἐξ ὑμῶν ἐκ παντὸς τοῦ λαοῦ αὐτοῦ; ἔσται ὁ θεός αὐτοῦ μετ᾽ αὐτοῦ, καὶ ἀναβήτω.`
 

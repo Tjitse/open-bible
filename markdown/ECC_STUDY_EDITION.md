@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** [The] words of Qoheleth [the-Assembler], son of David, king in Jerusalem.
 - **Literary (OLV):** The words of Qoheleth, son of David, king in Jerusalem.
-- **Dynamic (ODV):** These are the words of the Teacher, son of David, king in Jerusalem.
+- **Dynamic (ODV):** The words of the Teacher, son of David, king in Jerusalem.
 - *Exegetical Note:* Masoretic paragraph start (1st of 2 in ch. 1: vv. 1, 12). Book and Chapter 1 overview: Ecclesiastes opens with a third-person editorial superscription (1:1), framing the entire book alongside the concluding motto (12:8) and epilogue (12:9–14). Chapter 1 contains 18 verses, 215 WLC tokens, zero Masoretic Ketiv/Qere pairs, and zero occurrences of the Tetragrammaton—indeed, across all 222 verses of Ecclesiastes, God is named exclusively with אֱלֹהִים (H430, 40 times; 32 times articular הָאֱלֹהִים). Among the Dead Sea Scrolls, Cave 4 manuscript 4Q110 (4QQohᵇ, Herodian script, DJD XVI) preserves portions of 1:10–15; no Qumran witness survives for 1:1–9 or 1:16–4:17. The title קֹהֶלֶת (qōhelet, H6953; 7 times in Ecclesiastes) is a feminine singular Qal active participle of קָהַל (‘assemble, convoke’) functioning as a masculine office-title (‘the Assembler,’ one who gathers or addresses an assembly; cf. סֹפֶרֶת in Ezra 2:55), rendered in Swete LXX as Ἐκκλησιαστοῦ (‘Ecclesiastes,’ from ἐκκλησία ‘assembly’). Whereas MT reads מֶלֶךְ בִּירוּשָׁלִָם (‘king in Jerusalem’), Swete LXX adds Ἰσραήλ (ΡΗΜΑΤΑ Ἐκκλησιαστοῦ υἱοῦ Δαυεὶδ βασιλέως Ἰσραὴλ ἐν Ἰερουσαλήμ), harmonizing with 1:12.
 - *Septuagint (Swete LXX):* `ΡΗΜΑΤΑ Ἐκκλησιαστοῦ υἱοῦ Δαυεὶδ βασιλέως Ἰσραὴλ ἐν Ἰερουσαλήμ.`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** “Vapor [mere-breath] of vapors,” says Qoheleth [the-Assembler], “vapor of vapors—the whole [is] vapor!”
 - **Literary (OLV):** “Vapor of vapors,” says Qoheleth, “vapor of vapors—all is vapor!”
-- **Dynamic (ODV):** “Fleeting as breath, sheer vapor!” says the Teacher. “Fleeting as breath—everything is mere vapor!”
+- **Dynamic (ODV):** “Fleeting breath, pure vapor!” says the Teacher. “Fleeting breath! All is vapor!”
 - *Exegetical Note:* Programmatic motto of Ecclesiastes, forming an inclusio with 12:8 and packing five occurrences of the controlling Leitwort הֶבֶל (hebel, H1892; 38 times in 30 verses across Ecclesiastes) into eight Hebrew words. Concrete in physical sense, הֶבֶל denotes ‘vapor, breath, mist’—visible for an instant yet impossible to grasp, hence metaphorically transient, elusive, futile, and enigmatic. Traditional English ‘vanity’ derives from Latin vanitas and Swete LXX ματαιότης (Ματαιότης ματαιοτήτων, εἶπεν ὁ ἐκκλησιαστής, ματαιότης ματαιοτήτων, τὰ πάντα ματαιότης), which captures emptiness but loses the concrete Hebrew breath-and-mist metaphor. Construct singular הֲבֵל governing plural הֲבָלִים forms the Hebrew superlative (‘uttermost vapor,’ parallel to ‘Song of Songs’ and ‘Holy of Holies’). Qal qatal אָמַר (H559) functions idiomatically as an editorial citation present (‘says’). הַכֹּל (כֹּל H3605 with definite article) denotes ‘the entirety’ of human endeavor under the sun.
 - *Septuagint (Swete LXX):* `Ματαιότης ματαιοτήτων, εἶπεν ὁ ἐκκλησιαστής, ⸂⸆⸃ ματαιότης ματαιοτήτων, τὰ πάντα ματαιότης.`
 
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** What gain [surplus] [is there] for the human in all his toil at which he toils under the sun?
 - **Literary (OLV):** What gain remains for a person from all his toil—all his toiling under the sun?
-- **Dynamic (ODV):** What lasting gain does anyone get from all the hard labor they spend their life doing under the sun?
+- **Dynamic (ODV):** What lasting gain does anyone get from all their toil under the sun?
 - *Exegetical Note:* Qoheleth’s opening thematic question introduces three signature vocabulary pillars of the book: (1) יִתְרוֹן (yitrôn, H3504, ‘gain, profit, net surplus’ left over after expenses—occurring 10 times in the Old Testament, exclusively in Ecclesiastes; Swete LXX τίς περισσεία); (2) the cognate pair עָמָל (H5999, ‘toil, wearisome labor,’ 22 times in Ecclesiastes) and Qal yiqtol שֶׁיַּעֲמֹל (עָמַל H5998, introduced by the prefixed Late Biblical Hebrew relative particle שֶׁ־; Swete ἐν παντὶ μόχθῳ αὐτοῦ ᾧ μοχθεῖ); and (3) תַּחַת הַשָּׁמֶשׁ (‘under the sun,’ תַּחַת H8478 + שֶׁמֶשׁ H8121; 29 times in Ecclesiastes, Swete ὑπὸ τὸν ἥλιον), framing the sphere of mortal earthly existence observable from a human vantage point. Articular לָאָדָם (אָדָם H120) is generic for humanity.
 - *Septuagint (Swete LXX):* `τίς περισσεία τῷ ἀνθρώπῳ ἐν παντὶ μόχθῳ αὐτοῦ ᾧ μοχθεῖ ὑπὸ τὸν ἥλιον;`
 
@@ -48,7 +48,7 @@
 
 - **Analytical (OAV):** [A] generation [is] going, and [a] generation [is] coming, / but the earth forever [is] standing.
 - **Literary (OLV):** A generation passes, and a generation arrives, / but the earth stands forever.
-- **Dynamic (ODV):** One generation passes away, and another generation comes, / while the earth stands unchanged forever.
+- **Dynamic (ODV):** One generation passes, and another comes, / while the earth stands forever.
 - *Exegetical Note:* Opening of the Cosmological Poem of Perpetual Cycles (1:4–11), closed by the sole Masoretic open paragraph marker (petuchah) in Ecclesiastes after 1:11. All three predicates are Qal active participles—הֹלֵךְ (הָלַךְ H1980, ‘going/passing away’), בָּא (בּוֹא H935, ‘coming/arriving’), and feminine singular עֹמָדֶת (עָמַד H5975, ‘standing/enduring,’ agreeing with feminine אֶרֶץ H776)—expressing continuous, relentless process (Swete LXX γενεὰ πορεύεται καὶ γενεὰ ἔρχεται, καὶ ἡ γῆ εἰς τὸν αἰῶνα ἕστηκεν). Note the stark contrast between fleeting human generations (דּוֹר H1755) and the indifferent permanence of the earth across long duration (לְעוֹלָם, עוֹלָם H5769, first of 7 occurrences in the book).
 - *Septuagint (Swete LXX):* `γενεὰ πορεύεται καὶ γενεὰ ἔρχεται, καὶ ἡ γῆ εἰς τὸν αἰῶνα ἕστηκεν.`
 
@@ -57,7 +57,7 @@
 
 - **Analytical (OAV):** And the sun rises, and the sun goes-in [sets], / and to its place panting, rising [is] it there.
 - **Literary (OLV):** The sun rises, and the sun sets, / and pants back to its place—there to rise again.
-- **Dynamic (ODV):** The sun rises, and the sun sets, / hurrying breathlessly back to the place where it rises again.
+- **Dynamic (ODV):** The sun rises, and the sun sets, / hurrying back to where it rises again.
 - *Exegetical Note:* Two iterative Qal weqatal forms—וְזָרַח (זָרַח H2224, ‘rises’) and וּבָא (בּוֹא H935, ‘goes in/sets’)—portray daily solar repetition, followed by vivid participial imagery: Qal active participle שׁוֹאֵף (שָׁאַף I, H7602, ‘panting, gasping breathlessly’ like a weary runner, distinct from homograph שָׁאַף II ‘trample’; Swete LXX reads ἕλκει ‘draws/pulls’) paired with זוֹרֵחַ הוּא שָׁם (‘it rises there’). Masoretic punctuation keeps the entire verse focused on the sun, whereas Swete LXX punctuates after ἕλκει and joins αὐτὸς ἀνατέλλων ἐκεῖ (‘rising there’) forward into the southern and northern circuit of v. 6.
 - *Septuagint (Swete LXX):* `καὶ ἀνατέλλει ὁ ἥλιος καὶ δύνει ὁ ἥλιος καὶ εἰς τὸν τόπον αὐτοῦ ἕλκει· αὐτὸς ἀνατέλλων ἐκεῖ`
 
@@ -66,7 +66,7 @@
 
 - **Analytical (OAV):** Going toward [the] south, / and turning toward [the] north; / turning, turning goes the wind, / and upon its circuits returns the wind.
 - **Literary (OLV):** Going toward the south, / and veering toward the north, / turning and turning goes the wind, / and along its cycles the wind returns.
-- **Dynamic (ODV):** The wind blows toward the south, / then wheels around toward the north; / circling and circling as it goes, / it returns again along its endless rounds.
+- **Dynamic (ODV):** The wind blows south, / then turns north. / Circling on its rounds, / it returns along its course.
 - *Exegetical Note:* Fourfold repetition of the root סָבַב (‘turn around, circle’: participles וְסוֹבֵב, סוֹבֵב, סֹבֵב, H5437, plus plural noun סְבִיבֹתָיו ‘its circuits,’ H5439; cf. Swete LXX κυκλοῖ ... κυκλοῖ κυκλῶν ... ἐπὶ κύκλους αὐτοῦ) mimics the dizzying gyration of the wind. Delaying the subject הָרוּחַ (רוּחַ H7307, masculine here with 3ms suffix on סְבִיבֹתָיו and masculine participles הוֹלֵךְ, שָׁב) until line 3 creates poetic suspense—so much so that Swete LXX attaches lines 1–2 back to the sun of v. 5 before introducing τὸ πνεῦμα. WLC places a paseq divider inside the verse between the repeated participial movement and the final circuit clause.
 - *Septuagint (Swete LXX):* `πορεύεται πρὸς νότον καὶ κυκλοῖ πρὸς βορρᾶν· κυκλοῖ κυκλῶν, πορεύεται τὸ πνεῦμα, καὶ ἐπὶ κύκλους αὐτοῦ ἐπιστρέφει τὸ πνεῦμα.`
 
@@ -75,7 +75,7 @@
 
 - **Analytical (OAV):** All the streams [are] going to the sea, / yet the sea—it [is] not full; / to [the] place where the streams [are] going, / there they [are] returning to go.
 - **Literary (OLV):** All the torrents run to the sea, / yet the sea does not fill; / to the place where the torrents run, / there they turn back to run again.
-- **Dynamic (ODV):** Every river flows down into the sea, / yet the sea never fills up; / to the very place where the rivers run, / they keep returning to run once more.
+- **Dynamic (ODV):** Every river flows into the sea, / yet the sea never fills. / To the place the rivers flow, / there they return to flow again.
 - *Exegetical Note:* Hebrew נַחַל (H5158, Swete LXX χείμαρροι) denotes a seasonal torrent, wadi, or perennial stream. The participial chain הֹלְכִים ... הֹלְכִים ... שָׁבִים לָלָכֶת (הָלַךְ/יָלַךְ H1980/H3212 + שׁוּב H7725) captures ceaseless hydrological circulation without net gain—echoing the human coming and going of v. 4 and anticipating the insatiable eye and ear of v. 8 (note the verbal bridge between מָלֵא ‘full’ here and Niphal תִמָּלֵא ‘be filled’ in v. 8). In line 3, the relative clause אֶל־מְקוֹם שֶׁהַנְּחָלִים הֹלְכִים שָׁם may signify either the waters returning to their upland source to flow again or persistently continuing back toward the sea (Swete εἰς τόπον οἱ χείμαρροι πορεύονται, ἐκεῖ αὐτοὶ ἐπιστρέφουσιν τοῦ πορευθῆναι).
 - *Septuagint (Swete LXX):* `πάντες οἱ χείμαρροι πορεύονται εἰς τὴν θάλασσαν, καὶ ἡ θάλασσα οὐκ ἔσται ἐμπιμπλαμένη· εἰς τόπον οἱ χείμαρροι πορεύονται, ἐκεῖ αὐτοὶ ἐπιστρέφουσιν τοῦ πορευθῆναι.`
 
@@ -84,7 +84,7 @@
 
 - **Analytical (OAV):** All things [words] [are] wearisome; / [a] man is not able to speak [it]; / [an] eye is not satisfied with seeing, / and [an] ear is not filled from hearing.
 - **Literary (OLV):** All things are wearying; / no one can put them into words; / no eye is sated by seeing, / no ear is filled by hearing.
-- **Dynamic (ODV):** Everything wears on without end— / more than any tongue can tell. / Eyes never get enough of watching, / and ears are never done with listening.
+- **Dynamic (ODV):** All things grow wearisome, / more than speech can tell. / The eye never tires of seeing, / the ear never fills with hearing.
 - *Exegetical Note:* Polyvalent Hebrew דְּבָרִים (plural of דָּבָר H1697, ‘words, matters, things’) creates deliberate paronomasia with the Piel infinitive לְדַבֵּר (דָּבַר H1696, ‘to speak/utter’) in line 2. Swete LXX keeps the verbal sense (πάντες οἱ λόγοι ἔγκοποι· οὐ δυνήσεται ἀνὴρ τοῦ λαλεῖν, ‘all words are wearisome’), while the cosmological context favors the broader ‘all things/matters.’ Verbal adjective יְגֵעִים (יָגֵעַ H3023) carries both active (‘wearisome, exhausting’) and stative (‘weary, spent’) overtones. Lines 3–4 pair feminine anatomical nouns עַיִן (‘eye,’ H5869) and אֹזֶן (‘ear,’ H241) with 3fs yiqtols תִשְׂבַּע (שָׂבַע H7646, ‘be sated’) and Niphal תִמָּלֵא (מָלֵא H4390, ‘be filled’), mirroring the unfilled sea of v. 7.
 - *Septuagint (Swete LXX):* `πάντες οἱ λόγοι ἔγκοποι· οὐ δυνήσεται ἀνὴρ τοῦ λαλεῖν, καὶ οὐ πλησθήσεται ὀφθαλμὸς τοῦ ὁρᾶν, καὶ οὐ πληρωθήσεται οὖς ἀπὸ ἀκροάσεως.`
 
@@ -93,7 +93,7 @@
 
 - **Analytical (OAV):** What has-been, it [is] what will-be, / and what has-been-done, it [is] what will-be-done; / and there-is-not anything new under the sun.
 - **Literary (OLV):** What once existed is what will exist, / and what was done is what will be done; / not a single thing is new under the sun.
-- **Dynamic (ODV):** Whatever has already happened will happen again, / and whatever has been done will be done once more; / nothing genuinely new exists under the sun.
+- **Dynamic (ODV):** What has been will be again, / and what was done will be done again. / Nothing is new under the sun.
 - *Exegetical Note:* Symmetrical relative clauses contrast Qal and Niphal aspectual pairs of הָיָה (H1961: qatal שֶּׁהָיָה vs. yiqtol שֶׁיִּהְיֶה) and עָשָׂה (H6213: Niphal qatal שֶׁנַּעֲשָׂה vs. Niphal yiqtol שֶׁיֵּעָשֶׂה), linked by resumptive third-person pronouns הוּא. While MT construes מַה־שֶּׁ־ as indefinite relative pronouns (‘that which,’ cf. 3:15), Swete LXX reads interrogative questions answered immediately by statements: τί τὸ γεγονός; αὐτὸ τὸ γενησόμενον· καὶ τί τὸ πεποιημένον; αὐτὸ τὸ ποιηθησόμενον. Negative existential אֵין כָּל־חָדָשׁ (אַיִן H369 + כֹּל H3605 + חָדָשׁ H2319; Swete οὐκ ἔστιν πᾶν πρόσφατον) yields the emphatic negation ‘nothing whatsoever is new.’
 - *Septuagint (Swete LXX):* `τί τὸ γεγονός; αὐτὸ τὸ γενησόμενον· καὶ τί τὸ πεποιημένον; αὐτὸ τὸ ποιηθησόμενον· καὶ οὐκ ἔστιν πᾶν πρόσφατον ὑπὸ τὸν ἥλιον.`
 
@@ -102,7 +102,7 @@
 
 - **Analytical (OAV):** There-is [a] thing of-which one says, “See this—new [is] it!” / Already it has-been for [the] ages that were before us.
 - **Literary (OLV):** Is there a matter of which one says, “Look—this is new”? / It existed already in the ages that went before us.
-- **Dynamic (ODV):** Is there anything of which people say, “Look! Here is something new”? / It already existed in the long ages before our time.
+- **Dynamic (ODV):** Can anyone say, “Look! This is new”? / It existed already in ages long before us.
 - *Exegetical Note:* First verse attested in Qumran manuscript 4Q110 (4QQohᵇ, preserving portions of 1:10–15, DJD XVI). Existential יֵשׁ (H3426) introduces a hypothetical case equivalent to a rhetorical question (‘Suppose there is a thing...’ or ‘Is there a thing...?’; Swete LXX renders ὃς λαλήσει καὶ ἐρεῖ Ἴδε τοῦτο καινόν ἐστιν). Temporal adverb כְּבָר (‘already,’ H3528, appearing 9 times in the Old Testament—exclusively in Ecclesiastes!) combines with plural לְעֹלָמִים (עוֹלָם H5769, ‘for/during ages,’ Swete ἐν τοῖς αἰῶσιν). Note the singular verb הָיָה in the closing clause אֲשֶׁר הָיָה מִלְּפָנֵנוּ, either referring back to the singular subject (‘which existed before us’) or taking plural לְעֹלָמִים collectively (‘the ages that were before us,’ matching Swete τοῖς γενομένοις ἀπὸ ἔμπροσθεν ἡμῶν).
 - *Septuagint (Swete LXX):* `ὃς λαλήσει καὶ ἐρεῖ Ἴδε τοῦτο καινόν ἐστιν, ἤδη γέγονεν ἐν τοῖς αἰῶσιν τοῖς γενομένοις ἀπὸ ἔμπροσθεν ἡμῶν.`
 
@@ -111,7 +111,7 @@
 
 - **Analytical (OAV):** There-is-not remembrance of the former-ones, / and also of the later-ones who will-be, there will-not-be for them remembrance / among [those] who will-be at the afterward.
 - **Literary (OLV):** No remembrance lasts for the former ones; / and for the later ones still to come, there will be no remembrance / among those who follow after.
-- **Dynamic (ODV):** No one remembers the generations that came before, / and those who are yet to come will not be remembered either / by the generations that follow them.
+- **Dynamic (ODV):** No one remembers those who came before. / Those yet to come will not be remembered / by the ones who follow them.
 - *Exegetical Note:* Closing stanza of the Cosmological Poem, followed immediately by the sole Masoretic open paragraph break (petuchah) in the entire book of Ecclesiastes. Masculine plurals לָרִאשֹׁנִים (רִאשׁוֹן H7223, ‘former ones’) and לָאַחֲרֹנִים (אַחֲרוֹן H314, ‘later ones’; Swete LXX τοῖς πρώτοις ... τοῖς ἐσχάτοις) are intentionally broad, embracing both past/future peoples (echoing ‘generations’ in v. 4) and past/future events (explaining why old things appear ‘new’ in v. 10). Note the formal variation between construct-style זִכְרוֹן before preposition לְ in line 1 and absolute זִכָּרוֹן (both H2146, ‘remembrance/memorial’) in line 2. Adverbial לָאַחֲרֹנָה (‘at the end/afterward’) rounds off the stanza. Extant in 4Q110 (1:10–15).
 - *Septuagint (Swete LXX):* `οὐκ ἔστιν μνήμη τοῖς πρώτοις, καί γε τοῖς ἐσχάτοις γενομένοις· οὐκ ἔσται αὐτῶν μνήμη μετὰ τῶν γενησομένων εἰς τὴν ἐσχάτην.`
 
@@ -130,8 +130,8 @@
 > **Hebrew (WLC):** וְנָתַתִּי אֶת־לִבִּי לִדְרוֹשׁ וְלָתוּר בַּחָכְמָה עַל כָּל־אֲשֶׁר נַעֲשָׂה תַּחַת הַשָּׁמָיִם הוּא עִנְיַן רָע נָתַן אֱלֹהִים לִבְנֵי הָאָדָם לַעֲנוֹת בּוֹ
 
 - **Analytical (OAV):** And I gave [set] my heart to seek and to explore by wisdom concerning all that has-been-done under the heavens; it [is] [a] grievous [evil] task [occupation] God has given to [the] sons of humanity to be-busied [afflicted] with it.
-- **Literary (OLV):** I set my heart to inquire and to scout out by wisdom everything done under the heavens. It is a grievous occupation God has given the children of humanity to busy themselves with.
-- **Dynamic (ODV):** I devoted my mind to investigating and exploring with wisdom everything that is done under heaven. What a heavy, frustrating task God has given human beings to keep them occupied!
+- **Literary (OLV):** I set my heart to inquire and to scout out by wisdom everything done under the heavens. It is a grievous occupation God has given the sons of humanity to busy themselves with.
+- **Dynamic (ODV):** I set my mind to study and explore by wisdom all that is done under heaven. What a heavy task God has given human beings to keep them busy!
 - *Exegetical Note:* First of 40 occurrences of אֱלֹהִים (H430, ‘God’) in Ecclesiastes—and one of only 8 anarthrous occurrences (alongside 32 articular instances of הָאֱלֹהִים, ‘the God’). Throughout the book, Qoheleth avoids Israel’s covenant name altogether, addressing universal human experience (‘children of humanity,’ בְּנֵי הָאָדָם) before the sovereign Creator. The idiom נָתַן לֵב (‘give one’s heart’) expresses concentrated intellectual resolve, pairing דָּרַשׁ (H1875, ‘inquire deeply’) with תּוּר (H8446, ‘scout out, explore’; Swete LXX ἐκζητῆσαι καὶ ... κατασκέψασθαι). Note the shift from ‘under the sun’ (v. 3, v. 14) to ‘under the heavens’ (תַּחַת הַשָּׁמָיִם; cf. 2:3; 3:1). Late Hebrew noun עִנְיָן (H6045, ‘task, occupation, preoccupation’; 8 times in OT, exclusively in Ecclesiastes) pairs paronomastically with Qal infinitive לַעֲנוֹת (עָנָה II, H6031, ‘be busied/occupied with,’ carrying an undertone of עָנָה III ‘be afflicted/humbled’; Swete περισπασμὸν πονηρὸν ... τοῦ περισπᾶσθαι). Extant in 4Q110 (1:10–15).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκα τὴν καρδίαν μου τοῦ ἐκζητῆσαι καὶ τοῦ κατασκέψασθαι ἐν τῇ σοφίᾳ περὶ πάντων τῶν γινομένων ὑπὸ τὸν οὐρανόν, ὅτι περισπασμὸν πονηρὸν ἔδωκεν ὁ θεὸς τοῖς υἱοῖς τῶν ἀνθρώπων τοῦ περισπᾶσθαι ἐν αὐτῷ.`
 
@@ -140,7 +140,7 @@
 
 - **Analytical (OAV):** I have-seen all the deeds that have-been-done under the sun, and behold, the whole [is] vapor and [a] chasing [herding] of wind.
 - **Literary (OLV):** I have observed all the deeds performed under the sun, and look—all is vapor and a chase after wind.
-- **Dynamic (ODV):** I have observed everything that is done under the sun, and all of it is fleeting vapor—like grasping at the wind.
+- **Dynamic (ODV):** I watched everything done under the sun. All of it is vapor, like chasing the wind.
 - *Exegetical Note:* Introduces the paired refrain הֶבֶל וּרְעוּת רוּחַ (‘vapor and chasing after wind,’ recurring in 2:11, 17, 26; 4:4; 6:9; cf. 4:6). Exclusive to Ecclesiastes, רְעוּת (rĕʿût, H7469, 7 times in OT) derives either from Hebrew רָעָה II (‘shepherd, pasture, pursue’—hence ‘herding wind’) or Aramaic רְעוּ (‘desire, striving’—hence Swete LXX προαίρεσις πνεύματος, ‘choice/striving of spirit/wind’). Both etymologies converge on the futility of trying to capture what cannot be held. Notice Swete LXX’s Aquilanic-style rendering of the Hebrew direct object marker אֶת־ with σὺν (εἶδον σὺν πάντα τὰ ποιήματα). Extant in 4Q110 (1:10–15).
 - *Septuagint (Swete LXX):* `εἶδον σὺν πάντα τὰ ποιήματα τὰ πεποιημένα ὑπὸ τὸν ἥλιον, καὶ ἰδοὺ τὰ πάντα ματαιότης καὶ προαίρεσις πνεύματος. ⸆`
 
@@ -158,7 +158,7 @@
 
 - **Analytical (OAV):** I spoke—I—with my heart, saying, “I, behold, I have-made-great and I have-increased wisdom beyond all who were before me over Jerusalem, and my heart has-seen much wisdom and knowledge.”
 - **Literary (OLV):** I spoke with my own heart, saying, “Look, I have grown great and increased in wisdom beyond all who came before me over Jerusalem, and my heart has observed much wisdom and knowledge.”
-- **Dynamic (ODV):** I said to myself, “Look how far I have grown—I have amassed greater wisdom than anyone who ruled over Jerusalem before me, and my mind has gained vast experience of wisdom and knowledge.”
+- **Dynamic (ODV):** I told myself, “Look how far I have grown. I gained more wisdom than anyone who ruled Jerusalem before me, and my mind has learned much wisdom and knowledge.”
 - *Exegetical Note:* Emphatic independent pronoun אֲנִי (H589) appears twice (דִּבַּרְתִּי אֲנִי ... אֲנִי הִנֵּה), highlighting personal interior dialogue (‘with my heart,’ עִם־לִבִּי). Hiphil qatals הִגְדַּלְתִּי (גָּדַל H1431) and וְהוֹסַפְתִּי (יָסַף H3254) work together as an idiomatic hendiadys (‘I have greatly increased wisdom’). Note the phrasing עַל כָּל־אֲשֶׁר־הָיָה לְפָנַי עַל־יְרוּשָׁלִָם (‘beyond all who were before me over Jerusalem’—referring broadly to earlier rulers of Jerusalem, Jebusite and Davidic alike; Swete LXX reads ἐν Ἰερουσαλήμ). In Swete LXX, the closing clause וְלִבִּי רָאָה הַרְבֵּה חָכְמָה וָדָעַת (‘and my heart saw much wisdom and knowledge’) is shifted to the beginning of v. 17 (καὶ καρδία μου εἶδεν πολλά, σοφίαν καὶ γνῶσιν). No Qumran witness survives for 1:16–4:17.
 - *Septuagint (Swete LXX):* `ἐλάλησα ἐγὼ ἐν τῇ καρδίᾳ μου τῷ λέγειν Ἐγὼ ἰδοὺ ἐμεγαλύνθην, καὶ προσέθηκα σοφίαν ἐπὶ πᾶσιν οἳ ἐγένοντο ἔμπροσθέν μου ἐν Ἰερουσαλήμ·`
 
@@ -167,7 +167,7 @@
 
 - **Analytical (OAV):** And I gave [set] my heart to know wisdom, and to know madness and folly; I knew that also this—it [is] [a] striving [chasing] of wind.
 - **Literary (OLV):** So I set my heart to know wisdom, and to know madness and folly; I came to know that this too is a chase after wind.
-- **Dynamic (ODV):** So I set my mind to understanding wisdom as well as madness and folly—and I realized that this, too, is merely grasping at the wind.
+- **Dynamic (ODV):** So I set my mind to know wisdom as well as madness and folly. I learned that this, too, is chasing the wind.
 - *Exegetical Note:* Opens with rare paragogic wayyiqtol 1cs וָאֶתְּנָה (נָתַן H5414), one of only three wayyiqtol forms in all of Ecclesiastes (alongside 4:1, 7). The Masoretic orthography וְשִׂכְלוּת writes sin for samekh, standing for סִכְלוּת (‘folly,’ H5531, matching 2:12 וְהוֹלֵלוֹת וְסִכְלוּת) paired with הוֹלֵלוֹת (‘madness,’ H1947). Tellingly, Swete LXX took שִׂכְלוּת from שֵׂכֶל (‘insight/prudence’) and read הוֹלֵלוֹת as ‘parables,’ rendering παραβολὰς καὶ ἐπιστήμην (‘parables and knowledge’) after shifting the final clause of MT v. 16 into v. 17. Introduces רַעְיוֹן רוּחַ (H7475, Aramaizing synonym of רְעוּת רוּחַ in v. 14; recurring in 4:16, and with לִבּוֹ in 2:22; Swete προαίρεσις πνεύματος).
 - *Septuagint (Swete LXX):* `καὶ καρδία μου εἶδεν πολλά, σοφίαν καὶ γνῶσιν, καὶ ἔδωκα καρδίαν μου τοῦ γνῶναι σοφίαν καὶ γνῶσιν, παραβολὰς καὶ ἐπιστήμην ἔγνων ἐγώ. ὅτι καί γε τοῦτ᾽ ἔστιν προαίρεσις πνεύματος,`
 
@@ -176,7 +176,7 @@
 
 - **Analytical (OAV):** For in abundance of wisdom [is] abundance of vexation, and [one who] increases knowledge increases pain [sorrow].
 - **Literary (OLV):** For abundant wisdom holds abundant vexation, and whoever adds knowledge adds pain.
-- **Dynamic (ODV):** For deeper wisdom brings deeper frustration, and the more knowledge anyone gains, the more pain they carry.
+- **Dynamic (ODV):** Greater wisdom brings greater grief, and more knowledge brings more pain.
 - *Exegetical Note:* Pungent closing maxim summarizing the royal inquiry of 1:12–17. Parallels the nominal pair רֹב/רָב (‘abundance,’ H7230/H7227) in clause 1 with the repeated Hiphil yiqtol יוֹסִיף (יָסַף H3254, ‘increases/adds,’ acting as a condensed conditional/participial subject: ‘whoever adds knowledge adds pain’) in clause 2. Hebrew כַּעַס (H3708, ‘vexation, grief, frustration’) stands parallel to מַכְאוֹב (H4341, ‘pain, sorrow’). Interestingly, Swete LXX reads πλῆθος γνώσεως (‘abundance of knowledge’) in place of MT רָב־כָּעַס (‘much vexation’), yielding ὅτι ἐν πλήθει σοφίας πλῆθος γνώσεως, καὶ ὁ προστιθεὶς γνῶσιν προσθήσει ἄλγημα—likely an inner-Greek or Hebrew transcriptional slip from the immediately following דַּעַת/γνῶσιν.
 - *Septuagint (Swete LXX):* `ὅτι ἐν πλήθει σοφίας πλῆθος γνώσεως, καὶ ὁ προστιθεὶς γνῶσιν προσθήσει ἄλγημα.`
 
@@ -189,7 +189,7 @@
 
 - **Analytical (OAV):** I said—I—in my heart, “Come, please, let me test you [m.s.] with gladness, and see good [enjoy pleasure]!” And behold, also this—it [was] vapor.
 - **Literary (OLV):** I spoke within my heart, “Come now, let me test you with gladness and see what is good!” Yet look—that too was vapor.
-- **Dynamic (ODV):** I said to myself, “Come now, let me test you with pleasure and see what enjoyment brings!” Yet even that proved to be fleeting vapor.
+- **Dynamic (ODV):** I told myself, “Come now, let me test you with pleasure and see what is good.” Yet that, too, proved vapor.
 - *Exegetical Note:* Masoretic chapter start (1st and only paragraph break in ch. 2; 26 prose verses, 381 WLC tokens, zero Ketiv/Qere pairs, zero occurrences of the Tetragrammaton, and zero extant Qumran fragments). Qoheleth addresses his own heart (לִבִּי, 3ms/2ms) in soliloquy using cohortative-style imperative לְכָה־נָּא (יָלַךְ H3212 + נָא H4994) and Piel cohortative + 2ms suffix אֲנַסְּכָה (נָסָה H5254, ‘let me test you’; Swete LXX Δεῦρο δὴ πειράσω σε ἐν εὐφροσύνῃ). The Hebrew idiom רָאָה בְטוֹב (‘see into good,’ i.e., ‘experience/enjoy pleasure,’ cf. 2:24; 3:13) launches the royal pleasure experiment of 2:1–11. הָבֶל (H1892, ‘vapor,’ pausal form) pronounces the verdict in advance.
 - *Septuagint (Swete LXX):* `Εἶπον ἐγὼ ἐν καρδίᾳ μου Δεῦρο δὴ πειράσω σε ἐν εὐφροσύνῃ, καὶ ἴδε ἐν ἀγαθῷ· καὶ ἰδοὺ καί γε τοῦτο ματαιότης.`
 
@@ -198,7 +198,7 @@
 
 - **Analytical (OAV):** Of laughter I said, “Madness [Mad]!” and of gladness, “What [is] this doing?”
 - **Literary (OLV):** Of laughter I said, “It is madness!” and of pleasure, “What does this accomplish?”
-- **Dynamic (ODV):** Of laughter I concluded, “It is sheer folly!” and of pleasure, “What does it really achieve?”
+- **Dynamic (ODV):** Of laughter I said, “It is madness!” And of pleasure, “What does it achieve?”
 - *Exegetical Note:* Poal passive participle מְהוֹלָל derives from homograph הָלַל II (H1984b; BDB groups ‘be boastful, rave/be mad’ in Qal/Poel/Poal alongside ‘praise’ in Piel under הָלַל II, cognate with הוֹלֵלוֹת in 1:17; 2:12—distinct from הָלַל I ‘shine’), rendered in Swete LXX as περιφοράν (‘distraction, giddiness’). Feminine demonstrative זֹה (H2090, a dialectal/Late Hebrew form of זֹאת occurring 6 times in Ecclesiastes) serves as subject of feminine participle עֹשָׂה (עָשָׂה H6213), referring back to feminine שִׂמְחָה (‘gladness, pleasure,’ H8057); Swete LXX shifts to direct 2nd-person address (Τί τοῦτο ποιεῖς; ‘What are you doing in this?’).
 - *Septuagint (Swete LXX):* `τῷ γέλωτι εἶπα περιφοράν, καὶ τῇ εὐφροσύνῃ Τί τοῦτο ποιεῖς;`
 
@@ -206,8 +206,8 @@
 > **Hebrew (WLC):** תַּרְתִּי בְלִבִּי לִמְשׁוֹךְ בַּיַּיִן אֶת־בְּשָׂרִי וְלִבִּי נֹהֵג בַּחָכְמָה וְלֶאֱחֹז בְּסִכְלוּת עַד אֲשֶׁר־אֶרְאֶה אֵי־זֶה טוֹב לִבְנֵי הָאָדָם אֲשֶׁר יַעֲשׂוּ תַּחַת הַשָּׁמַיִם מִסְפַּר יְמֵי חַיֵּיהֶם
 
 - **Analytical (OAV):** I explored in my heart to draw [cheer] my flesh with wine—while my heart [was] guiding with wisdom—and to lay-hold on folly, until I should see which [is] good for [the] sons of humanity that they should do under the heavens [during the] number of [the] days of their life.
-- **Literary (OLV):** I searched out in my heart how to gladden my flesh with wine—my heart still steering with wisdom—and how to take hold of folly, until I could discern what is good for the children of humanity to do under the heavens during the numbered days of their life.
-- **Dynamic (ODV):** I investigated how to indulge my body with wine—while still keeping my mind guided by wisdom—and how to test folly as well, until I could discover what is truly worthwhile for human beings to do under heaven during the brief span of their days.
+- **Literary (OLV):** I searched out in my heart how to gladden my flesh with wine—my heart still steering with wisdom—and how to take hold of folly, until I could discern what is good for the sons of humanity to do under the heavens during the numbered days of their life.
+- **Dynamic (ODV):** I explored how to cheer my body with wine while my mind still guided me in wisdom, and how to lay hold of folly. I wanted to see what is worthwhile for people under heaven during their brief days.
 - *Exegetical Note:* Qal qatal תַּרְתִּי (תּוּר H8446, ‘scout out, explore,’ echoing 1:13) governs the vivid infinitive idiom לִמְשׁוֹךְ בַּיַּיִן אֶת־בְּשָׂרִי (מָשַׁךְ H4900, literally ‘to draw/sustain/refresh my flesh with wine,’ Swete LXX ἑλκύσει ὡς οἶνον τὴν σάρκα μου). The circumstantial clause וְלִבִּי נֹהֵג בַּחָכְמָה (נָהַג H5090, ‘guiding, driving, conducting’) frames the experiment as controlled empirical research rather than reckless dissipation. Notice two Swete LXX divergences from MT: Swete reads ἐπ᾽ εὐφροσύνῃ (‘on gladness’) for MT בְּסִכְלוּת (‘on folly,’ H5531), and ὑπὸ τὸν ἥλιον (‘under the sun’) for MT תַּחַת הַשָּׁמַיִם (‘under the heavens’). Construct מִסְפַּר יְמֵי חַיֵּיהֶם (‘the number of the days of their life,’ חַי H2416 plural ‘life’) idiomatically underscores life’s brevity (‘the numbered/few days’).
 - *Septuagint (Swete LXX):* `καὶ κατεσκεψάμην εἰ ἡ καρδία μου ἑλκύσει ὡς οἶνον τὴν σάρκα μου· καὶ καρδία μου ὡδήγησεν ἐν σοφίᾳ καὶ τοῦ κρατῆσαι ἐπ᾽ εὐφροσύνῃ, ἕως οὗ ἴδω ποῖον τὸ ἀγαθὸν τοῖς υἱοῖς τῶν ἀνθρώπων ὃ ποιήσουσιν ὑπὸ τὸν ἥλιον ἀριθμὸν ἡμερῶν ζωῆς αὐτῶν.`
 
@@ -216,7 +216,7 @@
 
 - **Analytical (OAV):** I made-great my works: I built for myself houses; I planted for myself vineyards.
 - **Literary (OLV):** I undertook great works: I built houses for myself, and I planted vineyards for myself.
-- **Dynamic (ODV):** I launched ambitious projects: I built grand residences for myself and planted sprawling vineyards.
+- **Dynamic (ODV):** I launched great projects. I built houses for myself and planted vineyards.
 - *Exegetical Note:* Opens a rapid first-person catalog of royal achievements (2:4–8) patterned after ancient Near Eastern royal inscriptions and Solomonic traditions (1 Kgs 7–10), marked by sixfold repetition of the self-focused dative לִי (‘for myself,’ vv. 4 [2×], 5, 6, 8 [2×], plus twice in v. 7). Hiphil הִגְדַּלְתִּי (גָּדַל H1431) + מַעֲשָׂי (מַעֲשֶׂה H4639) means ‘I enlarged/made great my works’ (Swete LXX ἐμεγάλυνα ποίημά μου). בָּתִּים (plural of בַּיִת H1004, ‘houses/palaces’) and כְּרָמִים (כֶּרֶם H3754, ‘vineyards’) initiate the architectural and botanical expansion.
 - *Septuagint (Swete LXX):* `ἐμεγάλυνα ποίημά μου, ᾠκοδόμησά μοι οἴκους, ἐφύτευσά μοι ἀμπελῶνας,`
 
@@ -225,7 +225,7 @@
 
 - **Analytical (OAV):** I made for myself gardens and parks [orchards], and I planted in them tree[s] of every fruit.
 - **Literary (OLV):** I laid out gardens and orchards for myself, and planted in them trees bearing every fruit.
-- **Dynamic (ODV):** I laid out lush gardens and royal parks, planting every variety of fruit tree in them.
+- **Dynamic (ODV):** I laid out gardens and orchards, planting every kind of fruit tree.
 - *Exegetical Note:* Hebrew פַּרְדֵּסִים (plural of פַּרְדֵּס H6508, ‘walled park, royal orchard’) is an Old Persian loanword (pairidaēza, ‘enclosure, royal hunting/botanical park’) occurring only three times in the Old Testament (Neh 2:8; Eccl 2:5; Song 4:13) and rendered in Swete LXX as παραδείσους—the Greek word behind English ‘paradise’ and an important linguistic marker of Ecclesiastes’ post-exilic/Persian-to-Hellenistic provenance. Collective singular עֵץ כָּל־פֶּרִי (‘tree of all fruit,’ Swete ξύλον πᾶν καρποῦ) echoes the paradisiacal language of Gen 1:11; 2:9.
 - *Septuagint (Swete LXX):* `ἐποίησά μοι κήπους καὶ παραδείσους, καὶ ἐφύτευσα ἐν αὐτοῖς ξύλον πᾶν καρποῦ·`
 
@@ -234,7 +234,7 @@
 
 - **Analytical (OAV):** I made for myself pools of water, to irrigate from them [a] forest sprouting trees.
 - **Literary (OLV):** I made pools of water for myself, to irrigate from them a forest of flourishing trees.
-- **Dynamic (ODV):** I constructed reservoirs of water to irrigate flourishing groves of young timber.
+- **Dynamic (ODV):** I built water pools to irrigate groves of flourishing trees.
 - *Exegetical Note:* Feminine plural בְּרֵכוֹת מָיִם (‘pools/reservoirs of water,’ בְּרֵכָה H1295; Swete LXX κολυμβήθρας ὑδάτων) is resumed by masculine plural suffix מֵהֶם (‘from them’), illustrating the Late Biblical Hebrew tendency toward masculine-plural neutralization (cf. 2:10). Note that יַעַר (H3293) here is יַעַר I (‘forest, grove, woodland,’ Swete δρυμὸν βλαστῶντα), distinct from homograph יַעַר II (‘honeycomb’). Construct participle צוֹמֵחַ (צָמַח H6779, ‘sprouting, causing to grow’) describes a nursery plantation of timber trees.
 - *Septuagint (Swete LXX):* `ἐποίησά μοι κολυμβήθρας ὑδάτων τοῦ ποτίσαι ἀπ᾽ αὐτῶν δρυμὸν βλαστῶντα·`
 
@@ -243,7 +243,7 @@
 
 - **Analytical (OAV):** I acquired male-servants and female-servants, and sons of [the] house [homeborn-servants] were [belonged] to me; also possession of herd and flock in-abundance was [belonged] to me, more than all who were before me in Jerusalem.
 - **Literary (OLV):** I acquired male and female servants, and had others born within my household; I also owned great holdings of herds and flocks, surpassing all who came before me in Jerusalem.
-- **Dynamic (ODV):** I purchased male and female slaves, and had still more servants born within my household. I also owned vast herds and flocks—far more than anyone who lived in Jerusalem before me.
+- **Dynamic (ODV):** I bought male and female slaves, and others were born in my household. I also owned great herds and flocks, more than anyone in Jerusalem before me.
 - *Exegetical Note:* Pairs purchased slaves (עֲבָדִים וּשְׁפָחוֹת, H5650 + H8198) with homeborn retainers, בְנֵי־בַיִת (‘sons of the house,’ Swete LXX οἰκογενεῖς; cf. Gen 14:14; 15:3). Note the masculine singular verb הָיָה (‘was’) standing twice with collective plural/compound subjects (בְנֵי־בַיִת and מִקְנֶה בָקָר וָצֹאן, ‘livestock, cattle and small flock,’ H4735 + H1241 + H6629). Comparative מִכֹּל שֶׁהָיוּ לְפָנַי בִּירוּשָׁלִָם echoes 1:16 and recurs in 2:9, highlighting unmatched royal accumulation.
 - *Septuagint (Swete LXX):* `ἐκτησάμην δούλους καὶ παιδίσκας, καὶ οἰκογενεῖς ἐγένοντό μοι, καί γε κτῆσις βουκολίου καὶ ποιμνίου πολλὴ ἐγένετό μοι ὑπὲρ πάντας τοὺς γενομένους ἔμπροσθέν μου ἐν Ἰερουσαλήμ·`
 
@@ -251,8 +251,8 @@
 > **Hebrew (WLC):** כָּנַסְתִּי לִי גַּם־כֶּסֶף וְזָהָב וּסְגֻלַּת מְלָכִים וְהַמְּדִינוֹת עָשִׂיתִי לִי שָׁרִים וְשָׁרוֹת וְתַעֲנוּגֹת בְּנֵי הָאָדָם שִׁדָּה וְשִׁדּוֹת
 
 - **Analytical (OAV):** I gathered for myself also silver and gold, and [the] treasure of kings and of the provinces; I got [made] for myself male-singers and female-singers, and [the] delights of [the] sons of humanity—a concubine and concubines [a harem].
-- **Literary (OLV):** I also amassed for myself silver and gold, and the treasure of kings and provinces. I acquired male and female singers, and the delights of the children of humanity—many concubines.
-- **Dynamic (ODV):** I amassed treasuries of silver and gold as well, the prized tribute of kings and provinces. I brought in male and female singers, along with every sensual delight people crave—a harem of many concubines.
+- **Literary (OLV):** I also amassed for myself silver and gold, and the treasure of kings and provinces. I acquired male and female singers, and the delights of the sons of humanity—many concubines.
+- **Dynamic (ODV):** I gathered silver and gold, the treasure of kings and provinces. I brought in male and female singers, and what people delight in: many concubines.
 - *Exegetical Note:* Three distinctive vocabulary notes mark this verse: (1) סְגֻלַּת (סְגֻלָּה H5459, ‘prized possession, personal royal treasure,’ used covenantally of Israel in Exod 19:5; Deut 7:6) paired with Persian-era administrative term מְדִינוֹת (‘provinces,’ H4082; Swete LXX περιουσιασμοὺς βασιλέων καὶ τῶν χωρῶν); (2) masculine and feminine Qal participles שָׁרִים וְשָׁרוֹת (‘male and female singers,’ שִׁיר H7891); and (3) the famous Old Testament hapax legomenon שִׁדָּה וְשִׁדּוֹת (H7705, singular + plural denoting superlative abundance, cf. Judg 5:30 ‘a damsel, two damsels’). Though etymology remains debated, comparative Semitic cognates (Ugaritic št ‘lady,’ Akkadian šadītu, or Hebrew šad ‘breast’) alongside the preceding phrase תַעֲנוּגֹת בְּנֵי הָאָדָם (‘delights of the sons of humanity’) and Solomon’s famed harem (1 Kgs 11:3) strongly support ‘concubine(s) / harem women.’ Ancient versions diverge widely: Swete LXX renders οἰνοχόον καὶ οἰνοχόας (‘male and female cupbearers,’ linking to Aramaic שְׁדָא ‘pour’), while rabbinic tradition connected it to Mishnaic שִׁדָּה (‘chests, palanquins’).
 - *Septuagint (Swete LXX):* `συνήγαγόν μοι καί γε ἀργύριον καί γε χρυσίον, καὶ περιουσιασμοὺς βασιλέων καὶ τῶν χωρῶν· ἐποίησά μοι ᾄδοντας καὶ ᾀδούσας ἐντρυφήματα υἱῶν ἀνθρώπων, οἰνοχόον καὶ οἰνοχόας·`
 
@@ -261,7 +261,7 @@
 
 - **Analytical (OAV):** And I grew-great and I increased beyond all who were before me in Jerusalem; moreover, my wisdom stood by me.
 - **Literary (OLV):** So I grew great and outstripped all who came before me in Jerusalem; what is more, my wisdom stood firm by me.
-- **Dynamic (ODV):** So I rose to greater splendor and wealth than anyone who had gone before me in Jerusalem—and through it all, my wisdom stayed with me.
+- **Dynamic (ODV):** So I surpassed everyone who came before me in Jerusalem. Through it all, my wisdom stayed with me.
 - *Exegetical Note:* Echoes 1:16 closely, though here Qal וְגָדַלְתִּי (‘I grew great,’ גָּדַל H1431) replaces Hiphil הִגְדַּלְתִּי, paired with Hiphil וְהוֹסַפְתִּי (יָסַף H3254, ‘I increased/surpassed’). Adverbial particle אַף (H637, ‘also, moreover’—its sole occurrence in Ecclesiastes) introduces the crucial caveat חָכְמָתִי עָמְדָה לִּי (‘my wisdom stood firm for/by me,’ עָמַד H5975; Swete LXX καί γε σοφία μου ἐστάθη μοι): Qoheleth remained a clear-eyed observer throughout his royal experiment.
 - *Septuagint (Swete LXX):* `καὶ ἐμεγαλύνθην καὶ προσέθηκα παρὰ πάντας τοὺς γενομένους ἀπὸ ἔμπροσθέν μου ἐν Ἰερουσαλήμ· καί γε σοφία μου ἐστάθη μοι.`
 
@@ -270,7 +270,7 @@
 
 - **Analytical (OAV):** And all that my eyes asked-for I did not withhold from them; I did not keep-back my heart from any gladness, for my heart [was] glad from all my toil, and this was my portion from all my toil.
 - **Literary (OLV):** Nothing my eyes asked for did I withhold from them; I held my heart back from no gladness, because my heart rejoiced in all my toil—and this was my portion from all my toil.
-- **Dynamic (ODV):** I denied my eyes nothing they desired and refused my heart no pleasure. My heart took real delight in all my hard work, and that enjoyment was my reward for all my toil.
+- **Dynamic (ODV):** I denied my eyes nothing they desired and refused my heart no pleasure. My heart took joy in all my toil, and that was my reward for it.
 - *Exegetical Note:* Pairs two verbs of restraint, אָצַל (H680, ‘withhold, reserve’) and מָנַע (H4513, ‘hold back’). Note again masculine plural suffix מֵהֶם referring to feminine dual עֵינַי (‘my eyes,’ H5869; cf. 2:6). Crucially introduces the theological keyword חֵלֶק (ḥēleq I, H2506, ‘portion, allotted share’—distinct from homograph חֵלֶק III ‘smoothness’; חֵלֶק II is the proper name Heleq; 8 times in Ecclesiastes, Swete LXX μερίς): Qoheleth distinguishes a momentary ‘portion’ (חֵלֶק) enjoyed during labor from lasting ‘gain’ (יִתְרוֹן, v. 11) that survives it.
 - *Septuagint (Swete LXX):* `καὶ πᾶν ὃ ᾔτησαν οἱ ὀφθαλμοί μου οὐκ ἀφεῖλον ἀπ᾽ αὐτῶν, οὐκ ἀπεκώλυσα τὴν καρδίαν μου ἀπὸ πάσης εὐφροσύνης μου, ὅτι καρδία μου εὐφράνθη ἐν παντὶ μόχθῳ μου· καὶ τοῦτο ἐγένετο μερίς μου ἀπὸ παντὸς μόχθου μου.`
 
@@ -279,7 +279,7 @@
 
 - **Analytical (OAV):** And I turned—I—toward all my works that my hands had made, and toward the toil that I had toiled to do; and behold, the whole [was] vapor and [a] chasing [herding] of wind, and there-was-not gain [surplus] under the sun.
 - **Literary (OLV):** Then I turned to inspect everything my hands had made and the toil I had poured into making it; and look—all was vapor and a chase after wind, with no gain under the sun.
-- **Dynamic (ODV):** Yet when I stepped back and surveyed everything my hands had built and all the toil I had poured into achieving it, it was all fleeting vapor—like grasping at the wind—with no lasting gain under the sun.
+- **Dynamic (ODV):** Then I surveyed all my hands had made and all the toil I poured into it. All of it was vapor, chasing the wind, with no lasting gain under the sun.
 - *Exegetical Note:* Brings the royal experiment of 2:1–11 to a sobering climax. Qal פָּנָה + בְּ (וּפָנִיתִי אֲנִי בְּכָל־מַעֲשַׂי, H6437; Swete LXX καὶ ἐπέβλεψα ἐγὼ ἐν πᾶσιν ποιήμασίν μου) means ‘turn one’s gaze upon, examine critically.’ All three thematic terms from chapter 1 converge in the final verdict: הֶבֶל (‘vapor,’ H1892), רְעוּת רוּחַ (‘chasing after wind,’ H7469 + H7307), and אֵין יִתְרוֹן תַּחַת הַשָּׁמֶשׁ (‘no gain/surplus under the sun,’ H3504, directly answering the opening question of 1:3).
 - *Septuagint (Swete LXX):* `καὶ ἐπέβλεψα ἐγὼ ἐν πᾶσιν ποιήμασίν μου οἷς ἐποίησαν αἱ χεῖρές μου, καὶ ἐν μόχθῳ ᾧ ἐμόχθησα τοῦ ποιεῖν, καὶ ἰδοὺ τὰ πάντα ματαιότης καὶ προαίρεσις πνεύματος, καὶ οὐκ ἔστιν περισσεία ὑπὸ τὸν ἥλιον.`
 
@@ -290,7 +290,7 @@
 
 - **Analytical (OAV):** And I turned—I—to see wisdom and madness and folly; for what [can] the human [do] who comes after the king? That which already they have done!
 - **Literary (OLV):** Then I turned to look at wisdom alongside madness and folly; for what can anyone do who follows the king? Only what was done already.
-- **Dynamic (ODV):** Next I turned my attention to comparing wisdom with madness and folly. After all, what more could anyone who comes after the king possibly discover? Only what has already been done long ago.
+- **Dynamic (ODV):** Next I turned to consider wisdom alongside madness and folly. What more can anyone do who follows the king? Only what was already done.
 - *Exegetical Note:* WLC places a paseq after הַמֶּלֶךְ, marking a syntactically dense rhetorical ellipsis: כִּי מֶה הָאָדָם שֶׁיָּבוֹא אַחֲרֵי הַמֶּלֶךְ אֵת אֲשֶׁר־כְּבָר עָשׂוּהוּ (literally ‘for what [is/can] the man [do] who comes after the king? [Only] that which they have already done [it]!’—indefinite 3cp עָשׂוּהוּ functioning as a passive, ‘has already been done’). The royal speaker argues that no successor could outdo his comprehensive investigation (cf. 1:9–10). Strikingly, Swete LXX misreads consonantal המלך via Aramaic מְלַךְ (‘counsel’) rather than Hebrew ‘king,’ translating ὅτι τίς ἄνθρωπος ὅς ἐπελεύσεται ὀπίσω τῆς βουλῆς; τὰ ὅσα ἐποίησεν αὐτήν (‘who is the person who will come after the counsel, all that he did?’).
 - *Septuagint (Swete LXX):* `Καὶ ἐπέβλεψα ἐγὼ τοῦ ἰδεῖν σοφίαν καὶ παραφορὰν καὶ ἀφροσύνην· ὅτι τίς ἄνθρωπος ὅς ἐπελεύσεται ὀπίσω τῆς βουλῆς; τὰ ὅσα ἐποίησεν αὐτήν.`
 
@@ -299,7 +299,7 @@
 
 - **Analytical (OAV):** And I saw—I—that there-is gain [advantage] for wisdom over folly, like [the] gain [advantage] of light over darkness.
 - **Literary (OLV):** And I saw that wisdom has an advantage over folly, just as light has an advantage over darkness.
-- **Dynamic (ODV):** I saw clearly that wisdom holds a real advantage over folly, just as light is far better than darkness.
+- **Dynamic (ODV):** I saw that wisdom excels folly, just as light excels darkness.
 - *Exegetical Note:* Crucial nuance in Qoheleth’s thought: even though wisdom yields no ultimate, death-defying surplus (יִתְרוֹן, 1:3; 2:11), it still holds a genuine relative advantage (יִתְרוֹן twice here, H3504; Swete LXX περισσεία) over folly (סִכְלוּת H5531)—expressed through the classic wisdom polarity of light (אוֹר H216) and darkness (חֹשֶׁךְ H2822; cf. Prov 4:18–19). Preposition מִן functions comparatively in both clauses (‘more than / over’).
 - *Septuagint (Swete LXX):* `καὶ εἶδον ἐγὼ ὅτι ἐστὶν περισσεία τῇ σοφίᾳ ὑπὲρ τὴν ἀφροσύνην, ὡς περισσεία τοῦ φωτὸς ὑπὲρ τὸ σκότος.`
 
@@ -308,7 +308,7 @@
 
 - **Analytical (OAV):** The wise-person—his eyes [are] in his head, but the fool walks in darkness; yet I knew—also I—that one fate [event] befalls them all.
 - **Literary (OLV):** A wise person keeps his eyes in his head, while a fool walks in darkness; yet I knew as well that a single fate meets them all.
-- **Dynamic (ODV):** The wise person keeps their eyes wide open to see where they are going, while the fool stumbles along in darkness. Yet I also realized that the very same fate overtakes them all.
+- **Dynamic (ODV):** The wise keep their eyes open, while the fool walks in darkness. Yet I learned that the same fate overtakes them all.
 - *Exegetical Note:* Opens with a vivid traditional proverb—הֶחָכָם עֵינָיו בְּרֹאשׁוֹ (‘the wise person, his eyes are in his head,’ i.e., alert and perceptive, contrasting with the fool stumbling in darkness; cf. Prov 17:24)—only to qualify it sharply with the Leitwort מִקְרֶה (H4745, ‘fate, lot, event that befalls,’ paired with its cognate verb Qal yiqtol יִקְרֶה, קָרָה H7136; Swete LXX συνάντημα ἓν συναντήσεται τοῖς πᾶσιν αὐτοῖς). Here and in 2:15; 3:19; 9:2–3, ‘one fate’ designates death, the universal equalizer.
 - *Septuagint (Swete LXX):* `τοῦ σοφοῦ οἱ ὀφθαλμοὶ αὐτοῦ ἐν κεφαλῇ αὐτοῦ, καὶ ὁ ἄφρων ἐν σκότει πορεύεται. καὶ ἔγνων καί γε ἐγὼ ὅτι συνάντημα ἓν συναντήσεται τοῖς πᾶσιν αὐτοῖς.`
 
@@ -317,7 +317,7 @@
 
 - **Analytical (OAV):** And I said—I—in my heart, “Like [the] fate of the fool, also me—it will-befall me! Then why have I been-wise—I—so exceedingly?” And I spoke in my heart that also this [is] vapor.
 - **Literary (OLV):** So I said within my heart, “The fool’s own fate will overtake me too; why then have I been so exceedingly wise?” And I concluded in my heart that this too is vapor.
-- **Dynamic (ODV):** So I thought to myself, “The very same fate that awaits the fool will overtake me too! What good, then, has all my extraordinary wisdom done me?” And I concluded in my heart that this, too, is fleeting vapor.
+- **Dynamic (ODV):** I told myself, “The fool’s fate will overtake me too. Why, then, have I been so wise?” I concluded that this, too, is vapor.
 - *Exegetical Note:* Intense first-person emphasis: independent pronoun אֲנִי appears three times in quick succession (וְאָמַרְתִּי אֲנִי ... גַּם־אֲנִי יִקְרֵנִי ... חָכַמְתִּי אֲנִי), underscoring Qoheleth’s personal crisis over death’s erasure of wisdom’s status. Temporal/logical adverb אָז (‘then, in that case,’ H227) combines with substantive יוֹתֵר (‘more, excessively,’ H3148, 7 times in Ecclesiastes). Notice a remarkable expansion in Swete LXX at the end of the verse not present in MT: διότι ὁ ἄφρων ἐκ περισσεύματος λαλεῖ (‘because the fool speaks out of abundance,’ likely an explanatory gloss triggered by περισσόν for יוֹתֵר).
 - *Septuagint (Swete LXX):* `καὶ εἶπα ἐγὼ ἐν καρδίᾳ μου Ὡς συνάντημα τοῦ ἄφρονος, καί γε ἐμοί, συναντήσεταί μοι· καὶ ἵνα τί ἐσοφισάμην; ἐγὼ περισσὸν ἐλάλησα ἐν καρδίᾳ μου ὅτι καί γε τοῦτο ματαιότης, διότι ὁ ἄφρων ἐκ περισσεύματος λαλεῖ.`
 
@@ -326,7 +326,7 @@
 
 - **Analytical (OAV):** For there-is-not remembrance of the wise-person—along with the fool—forever, inasmuch-as already in the coming days the whole has-been-forgotten; and how dies the wise-person just-like [with] the fool!
 - **Literary (OLV):** No lasting remembrance remains for the wise, nor for the fool—already in the coming days everything is forgotten. And how the wise dies right alongside the fool!
-- **Dynamic (ODV):** For no one remembers the wise forever any more than the fool; in the days to come, everything will already be forgotten. How tragic that the wise must die just like the fool!
+- **Dynamic (ODV):** Neither the wise nor the fool is remembered for long. In the coming days all is forgotten. How the wise die right beside the fool!
 - *Exegetical Note:* Reprises the theme of oblivion from 1:11 (זִכְרוֹן, H2146). Preposition עִם (‘with,’ H5973) carries comparative force twice here (‘equally with / just like,’ Swete LXX μετὰ τοῦ ἄφρονος). Compound conjunction בְּשֶׁכְּבָר (בְּ + שֶׁ + כְּבָר H3528, ‘inasmuch as already’) combines with Niphal qatal נִשְׁכָּח (שָׁכַח H7911, prophetic/gnomic perfect: ‘is already forgotten / will long be forgotten’) to convey the certainty of future erasure. Closing exclamation וְאֵיךְ (אֵיךְ H349, ‘and how!’) carries lament overtones (cf. 2 Sam 1:19; Lam 1:1).
 - *Septuagint (Swete LXX):* `ὅτι οὐκ ἔστιν μνήμη τοῦ σοφοῦ μετὰ τοῦ ἄφρονος εἰς τὸν αἰῶνα, καθότι ἤδη αἱ ἡμέραι ἐρχόμεναι τὰ πάντα ἐπελήσθη· καὶ πῶς ἀποθανεῖται ὁ σοφὸς μετὰ τοῦ ἄφρονος;`
 
@@ -335,7 +335,7 @@
 
 - **Analytical (OAV):** And I hated life, because grievous [evil] upon me [was] the work that has-been-done under the sun; for the whole [is] vapor and [a] chasing [herding] of wind.
 - **Literary (OLV):** So I hated life itself, because the work done under the sun weighed bitterly upon me; all is vapor and a chase after wind.
-- **Dynamic (ODV):** So I came to hate life itself, because everything done under the sun weighed heavily on me; all of it is fleeting vapor, like grasping at the wind.
+- **Dynamic (ODV):** So I hated life, because the work done under the sun weighed heavily on me. All is vapor, chasing the wind.
 - *Exegetical Note:* Sharp emotional nadir of chapter 2: Qal qatal וְשָׂנֵאתִי (שָׂנֵא H8130, ‘I hated,’ repeated in v. 18; Swete LXX καὶ ἐμίσησα σὺν τὴν ζωήν, again using σὺν for direct object marker אֶת־) expresses deep existential disillusionment (comparable to Job 7:16; 10:1), not suicidal despair—since Qoheleth moves directly toward sober acceptance of God’s gifts in 2:24–26. Idiom רַע עָלַי (‘bad/grievous upon me,’ H7451 + H5921) conveys oppressive burden.
 - *Septuagint (Swete LXX):* `καὶ ἐμίσησα σὺν τὴν ζωήν, ὅτι πονηρὸν ἐπ᾽ ἐμὲ τὸ ποίημα τὸ πεποιημένον ὑπὸ τὸν ἥλιον, ὅτι πάντα ματαιότης καὶ προαίρεσις πνεύματος.`
 
@@ -346,7 +346,7 @@
 
 - **Analytical (OAV):** And I hated—I—all my toil at which I [am] toiling under the sun, because I must-leave it to the human who will-be after me.
 - **Literary (OLV):** I hated all my toil—everything I toiled at under the sun—because I must leave it behind to whoever follows me.
-- **Dynamic (ODV):** I hated all the hard labor I had poured out under the sun, because I have to leave it all behind to whoever comes after me.
+- **Dynamic (ODV):** I hated all my toil under the sun, because I must leave it to whoever comes after me.
 - *Exegetical Note:* Transitions from mortality’s leveling of wisdom (2:12–17) to mortality’s surrender of accumulated wealth (2:18–23). Hiphil yiqtol + 3ms suffix שֶׁאַנִּיחֶנּוּ (יָנַח/נוּחַ H3240, ‘that I must leave/relinquish it’; Swete LXX ὅτι ἀφίω αὐτόν) carries modal necessity—death strips the owner of control over his legacy (לָאָדָם שֶׁיִּהְיֶה אַחֲרָי, ‘to the person who will come after me’).
 - *Septuagint (Swete LXX):* `καὶ ἐμίσησα ἐγὼ σύμπαντα μόχθον μου ὃν ἐγὼ κοπιῶ ⸂⸆⸃ ὑπὸ τὸν ἥλιον, ὅτι ἀφίω αὐτὸν τῷ ἀνθρώπῳ τῷ γινομένῳ μετ᾽ ἐμέ.`
 
@@ -355,7 +355,7 @@
 
 - **Analytical (OAV):** And who knows whether wise he will-be or [a] fool? Yet he will-rule over all my toil at which I toiled and acted-wisely under the sun. Also this [is] vapor.
 - **Literary (OLV):** And who knows whether he will prove wise or foolish? Yet he will rule over all my toil, for which I labored and exercised wisdom under the sun. This too is vapor.
-- **Dynamic (ODV):** And who knows whether my successor will be wise or foolish? Yet that person will take control of everything I worked and used my wisdom to build under the sun. This, too, is fleeting vapor.
+- **Dynamic (ODV):** Who knows whether that successor will be wise or foolish? Yet he will rule over all I labored and used wisdom to build under the sun. This, too, is vapor.
 - *Exegetical Note:* Prefixed interrogative particle הֶ־ before guttural חָ in הֶחָכָם (distinct from the definite article הֶחָכָם in 2:14, 16!) forms the disjunctive question ‘whether wise ... or a fool’ (סָכָל H5530; Swete LXX εἰ σοφὸς ἔσται ἢ ἄφρων). Late Biblical Hebrew / Aramaizing verb שָׁלַט (וְיִשְׁלַט, H7980, ‘exercise mastery/authority over,’ Swete ἐξουσιάζεται; cf. 5:18; 6:2; 8:9) underscores absolute control by an unproven heir over work gained through both effort (שֶׁעָמַלְתִּי) and skill (וְשֶׁחָכַמְתִּי, Qal of חָכַם H2449).
 - *Septuagint (Swete LXX):* `καὶ τίς οἶδεν εἰ σοφὸς ἔσται ἢ ἄφρων; καὶ εἰ ἐξουσιάζεται ἐν παντὶ μόχθῳ μου ᾧ ἐμόχθησα καὶ ἐσοφισάμην ὑπὸ τὸν ἥλιον; καί γε τοῦτο ματαιότης.`
 
@@ -364,7 +364,7 @@
 
 - **Analytical (OAV):** So I turned-around—I—to cause my heart to-despair over all the toil at which I toiled under the sun.
 - **Literary (OLV):** So I turned around and drove my heart to despair over all the toil I had toiled at under the sun.
-- **Dynamic (ODV):** So my heart sank into utter despair over all the hard work I had done under the sun.
+- **Dynamic (ODV):** So my heart gave way to despair over all the toil I did under the sun.
 - *Exegetical Note:* Qal qatal וְסַבּוֹתִי (סָבַב H5437, ‘I turned around,’ parallel to וּפָנִיתִי in 2:11–12; Swete LXX καὶ ἐπέστρεψα ἐγώ) governs the rare Piel infinitive construct לְיַאֵשׁ (יָאַשׁ H2976, causative ‘to make [my heart] despair / renounce hope’—its sole Piel occurrence in the Old Testament; Swete τοῦ ἀποτάξασθαι τὴν καρδίαν μου, ‘to bid farewell to / detach my heart’).
 - *Septuagint (Swete LXX):* `καὶ ἐπέστρεψα ἐγὼ τοῦ ἀποτάξασθαι τὴν καρδίαν μου ἐν παντὶ μόχθῳ μου ᾧ ἐμόχθησα ὑπὸ τὸν ἥλιον,`
 
@@ -373,7 +373,7 @@
 
 - **Analytical (OAV):** For there-is [a] person whose toil [is] with wisdom and with knowledge and with skill, yet to [a] person who has not toiled in it he must-give it [as] his portion. Also this [is] vapor and [a] great evil.
 - **Literary (OLV):** For there is someone who toils with wisdom, knowledge, and skill, yet must hand over his portion to another who never toiled for it. This too is vapor and a great evil.
-- **Dynamic (ODV):** For someone may work with wisdom, knowledge, and skill, only to hand over everything they earned to someone who never worked for it at all. This, too, is fleeting vapor and a grave injustice.
+- **Dynamic (ODV):** Someone may toil with wisdom, knowledge, and skill, yet hand his share to another who never worked for it. This, too, is vapor and a great evil.
 - *Exegetical Note:* Existential כִּי־יֵשׁ אָדָם (‘for there is a person’) generalizes Qoheleth’s royal anxiety to universal human experience. Noun כִּשְׁרוֹן (H3788, ‘skill, competence, success’; Swete LXX ἀνδρείᾳ) is exclusive to Ecclesiastes (2:21; 4:4; 5:10). Qal yiqtol יִתְּנֶנּוּ (‘he must give it’) takes double accusative חֶלְקוֹ (‘as his portion,’ H2506). The closing verdict escalates beyond ‘vapor’ to רָעָה רַבָּה (‘a great evil/wrong,’ H7451 + H7227; Swete πονηρία μεγάλη).
 - *Septuagint (Swete LXX):* `ὅτι ἐστὶν ἄνθρωπος, ὅτι μόχθος αὐτοῦ ἐν σοφίᾳ καὶ ἐν γνώσει καὶ ἐν ἀνδρείᾳ· καὶ ἄνθρωπος ᾧ οὐκ ἐμόχθησεν ἐν αὐτῷ, δώσει αὐτῷ μερίδα αὐτοῦ· καί γε τοῦτο ματαιότης καὶ πονηρία μεγάλη.`
 
@@ -382,7 +382,7 @@
 
 - **Analytical (OAV):** For what becomes [is there] for the human in all his toil and in [the] striving of his heart, at which he [is] toiling under the sun?
 - **Literary (OLV):** What comes to a person from all his toil and the striving of his heart, in which he toils under the sun?
-- **Dynamic (ODV):** What does anyone truly get for all their hard labor and the anxious striving of their heart under the sun?
+- **Dynamic (ODV):** What does anyone gain from all their toil and anxious striving under the sun?
 - *Exegetical Note:* Reiterates the programmatic question of 1:3 using Aramaizing Qal active participle הֹוֶה (from הָוָה H1933, cognate with classical הָיָה ‘be, become’; appearing as a participle only here and Neh 6:6; Swete LXX ὅτι γίνεται ἐν τῷ ἀνθρώπῳ). Pairs עָמָל (‘toil’) with רַעְיוֹן לִבּוֹ (‘striving/preoccupation of his heart,’ H7475, cf. 1:17; 4:16). Codex Leningradensis writes לִבּו defectively (flagged by WLC anomalous-form and vowel notes) for standard לִבּוֹ (‘his heart’).
 - *Septuagint (Swete LXX):* `ὅτι γίνεται ἐν τῷ ἀνθρώπῳ ἐν παντὶ μόχθῳ αὐτοῦ καὶ ἐν προαιρέσει καρδίας αὐτοῦ ᾧ αὐτὸς μοχθεῖ ὑπὸ τὸν ἥλιον.`
 
@@ -391,7 +391,7 @@
 
 - **Analytical (OAV):** For all his days [are] pains, and vexation [is] his task [occupation]; even in the night his heart does not lie-down. Also this—it [is] vapor.
 - **Literary (OLV):** For all his days are pains, and his occupation is vexation; even in the night his heart does not lie down. This too is vapor.
-- **Dynamic (ODV):** Every single day is filled with pain, and his work brings nothing but frustration; even through the night his mind cannot rest. This, too, is fleeting vapor.
+- **Dynamic (ODV):** Every day brings pain, and his work brings frustration. Even at night his mind cannot rest. This, too, is vapor.
 - *Exegetical Note:* Combines the twin vocabulary of 1:18—מַכְאֹבִים (‘pains, sorrows,’ H4341) and כַּעַס (‘vexation, grief,’ H3708)—with עִנְיָן from 1:13 (‘task, preoccupation,’ H6045; Swete LXX πᾶσαι αἱ ἡμέραι αὐτοῦ ἀλγημάτων καὶ θυμοῦ περισπασμὸς αὐτοῦ). Gnomic Qal qatal לֹא־שָׁכַב לִבּוֹ (שָׁכַב H7901, literally ‘his heart does not lie down’) vividly pictures sleepless mental anxiety (Swete ἐν νυκτὶ οὐ κοιμᾶται ἡ καρδία αὐτοῦ).
 - *Septuagint (Swete LXX):* `ὅτι πᾶσαι αἱ ἡμέραι αὐτοῦ ἀλγημάτων καὶ θυμοῦ περισπασμὸς αὐτοῦ· καί γε ἐν νυκτὶ οὐ κοιμᾶται ἡ καρδία αὐτοῦ. καί γε τοῦτο ματαιότης ἐστίν.`
 
@@ -402,7 +402,7 @@
 
 - **Analytical (OAV):** There-is nothing better [good] for the human [than] that he should eat and drink and cause his soul [vital-self] to-see good in his toil. Also this I saw—I—that from [the] hand of God [is] it.
 - **Literary (OLV):** Nothing is better for a person than to eat and drink, letting his soul savor good in his toil. This too, I saw, comes from the hand of God.
-- **Dynamic (ODV):** There is nothing better for anyone than to eat and drink and find genuine enjoyment in their work. This too, I have come to see, comes directly from the hand of God.
+- **Dynamic (ODV):** Nothing is better for a person than to eat, drink, and enjoy their work. I saw that this, too, comes from God’s hand.
 - *Exegetical Note:* First of Qoheleth’s seven recurring joy refrains (2:24–26; 3:12–13, 22; 5:17–19; 8:15; 9:7–10; 11:7–10) and the first occurrence of articular הָאֱלֹהִים (‘the God,’ H430—used 32 of 40 times in Ecclesiastes alongside 8 anarthrous uses, underscoring God’s transcendent sovereignty over universal humanity without invoking Israel’s covenant name). Syntactically, MT אֵין־טוֹב בָּאָדָם שֶׁיֹּאכַל omits comparative מִן (contrast 3:22 מֵאֲשֶׁר and 3:12 כִּי אִם): most interpreters recognize an elliptical comparative (‘nothing better for a person than...’), though a minority read it literally (‘it is not within a person’s own power to eat and drink... rather, this too is from the hand of God’—cf. Swete LXX Οὐκ ἔστιν ἀγαθὸν ἀνθρώπῳ, ὃ φάγεται...). Hiphil weqatal וְהֶרְאָה אֶת־נַפְשׁוֹ טוֹב (‘cause his soul/vital self to see good,’ רָאָה H7200 + נֶפֶשׁ H5315) expresses deep, embodied satisfaction.
 - *Septuagint (Swete LXX):* `Οὐκ ἔστιν ἀγαθὸν ἀνθρώπῳ, ὃ φάγεται καὶ ὃ πίεται καὶ ὃ δείξει τῇ ψυχῇ αὐτοῦ ἀγαθὸν ἐν μόχθῳ αὐτοῦ· καί γε τοῦτο εἶδον ἐγὼ ὅτι ἀπὸ χειρὸς τοῦ θεοῦ ἐστιν·`
 
@@ -411,7 +411,7 @@
 
 - **Analytical (OAV):** For who can-eat and who can-have-enjoyment [hasten] apart from me?
 - **Literary (OLV):** For who can eat and who can find enjoyment apart from me?
-- **Dynamic (ODV):** For who can eat or truly experience enjoyment apart from me?
+- **Dynamic (ODV):** Who can eat or find enjoyment apart from me?
 - *Exegetical Note:* Celebrated textual and lexical crux involving two key words: (1) MT reads first-person singular חוּץ מִמֶּנִּי (‘apart from me’ / ‘without me’), continuing Qoheleth’s royal persona (nobody had greater means than the king to test pleasure, yet even he saw enjoyment comes only from God’s hand). By contrast, Swete LXX (παρὲξ αὐτοῦ), Syriac, and several Hebrew manuscripts read third-person singular מִמֶּנּוּ (‘apart from him,’ i.e., apart from God—directly explaining v. 24b’s ‘from the hand of God’). (2) Verb יָחוּשׁ (חוּשׁ H2363) is understood either via homograph חוּשׁ II (cognate with Aramaic/Arabic ‘feel, sense, have enjoyment’) or חוּשׁ I (‘hasten, be anxious’), while Swete LXX harmonizes with v. 24 by rendering πίεται (‘who will drink?’: ὅτι τίς φάγεται καὶ τίς πίεται παρὲξ αὐτοῦ;). Primary text follows MT מִמֶּנִּי.
 - *Septuagint (Swete LXX):* `ὅτι τίς φάγεται καὶ τίς πίεται παρὲξ αὐτοῦ;`
 
@@ -420,7 +420,7 @@
 
 - **Analytical (OAV):** For to [the] person who [is] good before him he has given wisdom and knowledge and gladness; but to the one-who-misses [sinner] he has given [the] task [occupation] to gather and to heap-up, to give to [the one who is] good before God. Also this [is] vapor and [a] chasing [herding] of wind.
 - **Literary (OLV):** To the person who is good before him, God gives wisdom, knowledge, and gladness; but to the sinner he assigns the occupation of gathering and heaping up, only to pass it on to one who is good before God. This too is vapor and a chase after wind.
-- **Dynamic (ODV):** To the person who pleases him, God gives wisdom, knowledge, and joy; but to the one who displeases him, he assigns the weary business of gathering and stockpiling wealth—only to pass it on to someone who pleases God. Even this is fleeting vapor, like grasping at the wind.
+- **Dynamic (ODV):** To the one who pleases him, God gives wisdom, knowledge, and joy. To the sinner he assigns the task of gathering and storing wealth, only to pass it to one who pleases God. This, too, is vapor, chasing the wind.
 - *Exegetical Note:* Contrasts אָדָם שֶׁטּוֹב לְפָנָיו (‘a person who is good/pleasing before him,’ i.e., favored in God’s eyes) with the Qal participle חוֹטֶא (חָטָא H2398, literally ‘one who misses the mark / offends / sins’; Swete LXX τῷ ἁμαρτάνοντι). While traditional wisdom equates these with moral righteousness and wickedness (cf. Prov 13:22; 28:8), Qoheleth’s closing verdict—גַּם־זֶה הֶבֶל וּרְעוּת רוּחַ (‘this too is vapor and chasing after wind’)—underscores how inscrutable and beyond human manipulation God’s sovereign allotment remains. Articular הָאֱלֹהִים (‘God’) closes the chapter.
 - *Septuagint (Swete LXX):* `ὅτι τῷ ἀνθρώπῳ τῷ ἀγαθῷ πρὸ προσώπου αὐτοῦ ἔδωκεν σοφίαν καὶ γνῶσιν καὶ εὐφροσύνην· καὶ τῷ ἁμαρτάνοντι ἔδωκεν περισπασμὸν τοῦ προσθεῖναι καὶ τοῦ συναγαγεῖν· τοῦ δοῦναι τῷ ἀγαθῷ πρὸ προσώπου τοῦ θεοῦ. ὅτι καί γε τοῦτο ματαιότης καὶ προαίρεσις πνεύματος.`
 
@@ -433,7 +433,7 @@
 
 - **Analytical (OAV):** For everything [there is] [an] appointed-season, and [a] time for every matter [business] under the heavens:
 - **Literary (OLV):** Everything has its season, and every affair its proper time under the heavens:
-- **Dynamic (ODV):** Everything has its appointed season, and every human venture under heaven has its moment:
+- **Dynamic (ODV):** Everything has its season, and every venture under heaven has its time.
 - *Exegetical Note:* Masoretic chapter start (1st of 3 paragraph breaks in ch. 3: vv. 1, 2, 9; 22 verses, 273 WLC tokens, zero Ketiv/Qere pairs, zero occurrences of the Tetragrammaton, and zero extant Qumran fragments). Followed immediately by a Masoretic closed paragraph mark (samekh), setting this prose thesis apart as the heading to the stichometric poem of 3:2–8 (which is itself closed by another samekh after 3:8). זְמָן (zĕmān, H2165, ‘appointed season/time’) is a Late Biblical Hebrew loanword from Aramaic/Akkadian appearing only four times in the Old Testament (Neh 2:6; Esth 9:27, 31; Eccl 3:1), paired here with classical עֵת (H6256, ‘proper time’—echoed 28 times across vv. 2–8; Swete LXX distinguishes Τοῖς πᾶσιν ὁ χρόνος, καὶ καιρὸς παντὶ πράγματι). Similarly, חֵפֶץ (H2656, classically ‘delight/desire’) carries its Late Hebrew sense ‘matter, affair, enterprise’ (cf. 3:17; 5:7; 8:6).
 - *Septuagint (Swete LXX):* `Τοῖς πᾶσιν ὁ χρόνος, καὶ καιρὸς παντὶ πράγματι τῷ ὑπὸ τὸν οὐρανόν.`
 
@@ -442,7 +442,7 @@
 
 - **Analytical (OAV):** [a] time to give-birth, / and [a] time to die; / [a] time to plant, / and [a] time to uproot what-is-planted;
 - **Literary (OLV):** a time to give birth, / and a time to die; / a time to plant, / and a time to uproot what is planted;
-- **Dynamic (ODV):** a time to be born, / and a time to die; / a time to plant, / and a time to uproot what was planted;
+- **Dynamic (ODV):** A time to be born, / and a time to die. / A time to plant, / and a time to uproot what is planted.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 3 in ch. 3, following the samekh at 3:1), opening the celebrated Catalog of Appointed Times (3:2–8), formatted stichometrically in Codex Leningradensis as 14 antithetic merisms (28 occurrences of עֵת, two pairs per verse across 7 verses). Qal infinitive לָלֶדֶת (יָלַד H3205) actively means ‘to bear, give birth’ (matching Swete LXX καιρὸς τοῦ τεκεῖν), though its pairing with לָמוּת (‘to die’) also evokes the span from birth to death. Note that Qal infinitive לַעֲקוֹר derives from עָקַר (H6131, Qal ‘uproot, pluck up’; Swete τοῦ ἐκτῖλαι), distinct from the Piel denominative עִקֵּר (‘hamstring’), governing Qal passive participle נָטוּעַ (‘what is planted,’ נָטַע H5193).
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ τεκεῖν καὶ καιρὸς τοῦ ἀποθανεῖν, καιρὸς τοῦ φυτεῦσαι καὶ καιρὸς τοῦ ἐκτῖλαι πεφυτευμένον,`
 
@@ -451,7 +451,7 @@
 
 - **Analytical (OAV):** [a] time to kill, / and [a] time to heal; / [a] time to break-down, / and [a] time to build;
 - **Literary (OLV):** a time to slay, / and a time to heal; / a time to pull down, / and a time to build;
-- **Dynamic (ODV):** a time to kill, / and a time to heal; / a time to tear down, / and a time to build up;
+- **Dynamic (ODV):** A time to kill, / and a time to heal. / A time to tear down, / and a time to build up.
 - *Exegetical Note:* Pairs human life-and-death opposites (לַהֲרוֹג ‘to kill/slay,’ הָרַג H2026 vs. לִרְפּוֹא ‘to heal,’ רָפָא H7495, written with silent aleph) with architectural demolition and construction (לִפְרוֹץ ‘to break down/breach,’ פָּרַץ H6555 vs. לִבְנוֹת ‘to build,’ בָּנָה H1129; Swete LXX καιρὸς τοῦ ἀποκτεῖναι καὶ καιρὸς τοῦ ἰάσασθαι, καιρὸς τοῦ καθελεῖν καὶ καιρὸς τοῦ οἰκοδομεῖν). Like the surrounding pairs, Qoheleth describes the observable rhythms of life under heaven rather than issuing moral commands.
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ ἀποκτεῖναι καὶ καιρὸς τοῦ ἰάσασθαι, καιρὸς τοῦ καθελεῖν καὶ καιρὸς τοῦ οἰκοδομεῖν,`
 
@@ -460,7 +460,7 @@
 
 - **Analytical (OAV):** [a] time to weep, / and [a] time to laugh; / [a] time of mourning, / and [a] time of dancing;
 - **Literary (OLV):** a time to weep, / and a time to laugh; / a time for mourning, / and a time for dancing;
-- **Dynamic (ODV):** a time to weep, / and a time to laugh; / a time to mourn in grief, / and a time to dance for joy;
+- **Dynamic (ODV):** A time to weep, / and a time to laugh. / A time to mourn, / and a time to dance.
 - *Exegetical Note:* Contrasts private emotional expression (בָּכָה H1058 ‘weep’ vs. שָׂחַק H7832 ‘laugh’) with public communal rites (סָפַד H5594 ‘wail/mourn,’ Swete LXX κόψασθαι ‘beat the breast in mourning’ vs. רָקַד H7540 ‘leap/dance,’ Swete ὀρχήσασθαι). Syntactically, lines 3–4 omit prefixed לְ and place עֵת in construct directly before the bare infinitives סְפוֹד and רְקוֹד—a subtle rhythmic variation repeated in v. 5 (כְּנוֹס) and v. 8.
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ κλαῦσαι καὶ καιρὸς τοῦ γελάσαι, καιρὸς τοῦ κόψασθαι καὶ καιρὸς τοῦ ὀρχήσασθαι,`
 
@@ -469,7 +469,7 @@
 
 - **Analytical (OAV):** [a] time to cast-away stones, / and [a] time of gathering stones; / [a] time to embrace, / and [a] time to keep-far from embracing;
 - **Literary (OLV):** a time to fling stones, / and a time to collect stones; / a time to embrace, / and a time to draw back from embracing;
-- **Dynamic (ODV):** a time to scatter stones, / and a time to gather them; / a time to embrace, / and a time to hold back from embracing;
+- **Dynamic (ODV):** A time to scatter stones, / and a time to gather them. / A time to embrace, / and a time to refrain from embracing.
 - *Exegetical Note:* The first merism—לְהַשְׁלִיךְ אֲבָנִים (שָׁלַךְ H7993 Hiphil, ‘cast/scatter stones’) vs. כְּנוֹס אֲבָנִים (כָּנַס H3664, ‘gather stones’; Swete LXX τοῦ βαλεῖν λίθους ... τοῦ συναγαγεῖν λίθους)—has drawn rich interpretations: clearing stones off fields versus piling them for walls/buildings, ruining enemy farmland with stones in wartime (2 Kgs 3:19, 25), tallying accounts with counting pebbles, or (by rabbinic midrash linked to lines 3–4) marital intimacy and restraint. Lines 3–4 pair Qal infinitive לַחֲבוֹק (‘to embrace,’ חָבַק H2263) with Qal לִרְחֹק מֵחַבֵּק (‘to keep distant from embracing,’ רָחַק H7368 + Piel infinitive of חָבַק; Swete τοῦ μακρυνθῆναι ἀπὸ περιλήμψεως).
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ βαλεῖν λίθους καὶ καιρὸς τοῦ συναγαγεῖν λίθους, καιρὸς τοῦ περιλαβεῖν καὶ καιρὸς τοῦ μακρυνθῆναι ἀπὸ περιλήμψεως,`
 
@@ -478,7 +478,7 @@
 
 - **Analytical (OAV):** [a] time to seek, / and [a] time to lose [give-up]; / [a] time to keep, / and [a] time to cast-away;
 - **Literary (OLV):** a time to search, / and a time to give up as lost; / a time to guard, / and a time to fling away;
-- **Dynamic (ODV):** a time to pursue, / and a time to let go; / a time to safeguard, / and a time to discard;
+- **Dynamic (ODV):** A time to seek, / and a time to let go. / A time to keep, / and a time to cast away.
 - *Exegetical Note:* Turns to acquisition and relinquishment: Piel infinitives לְבַקֵּשׁ (בָּקַשׁ H1245, ‘seek, search for’) and לְאַבֵּד (אָבַד H6, ‘count as lost, give up for lost, discard’; Swete LXX τοῦ ζητῆσαι ... τοῦ ἀπολέσαι) parallel Qal לִשְׁמוֹר (שָׁמַר H8104, ‘keep, safeguard’) and Hiphil לְהַשְׁלִיךְ (שָׁלַךְ H7993, ‘cast/throw away,’ echoing v. 5).
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ ζητῆσαι καὶ καιρὸς τοῦ ἀπολέσαι, καιρὸς τοῦ φυλάξαι καὶ καιρὸς τοῦ ἐκβαλεῖν,`
 
@@ -487,7 +487,7 @@
 
 - **Analytical (OAV):** [a] time to tear, / and [a] time to sew; / [a] time to be-silent, / and [a] time to speak;
 - **Literary (OLV):** a time to rend, / and a time to sew; / a time to stay silent, / and a time to speak;
-- **Dynamic (ODV):** a time to tear, / and a time to mend; / a time to fall quiet, / and a time to speak out;
+- **Dynamic (ODV):** A time to tear, / and a time to mend. / A time to be silent, / and a time to speak.
 - *Exegetical Note:* Pairs לִקְרוֹעַ (‘to tear/rend,’ קָרַע H7167) and לִתְפּוֹר (‘to sew together,’ תָּפַר H8609; Swete LXX τοῦ ῥῆξαι ... τοῦ ῥάψαι) with לַחֲשׁוֹת (‘to keep silent,’ חָשָׁה H2814) and Piel לְדַבֵּר (‘to speak,’ דָּבַר H1696). In ancient Israelite custom, both pairs evoke mourning rituals: rending garments and observing solemn silence in bereavement (cf. Job 2:12–13), followed by mending clothes and resuming speech when mourning concludes.
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ ῥῆξαι καὶ καιρὸς τοῦ ῥάψαι, καιρὸς τοῦ σιγᾷν καὶ καιρὸς τοῦ λαλεῖν,`
 
@@ -496,7 +496,7 @@
 
 - **Analytical (OAV):** [a] time to love, / and [a] time to hate; / [a] time of war, / and [a] time of peace.
 - **Literary (OLV):** a time to love, / and a time to hate; / a time of war, / and a time of peace.
-- **Dynamic (ODV):** a time to love, / and a time to hate; / a time for war, / and a time for peace.
+- **Dynamic (ODV):** A time to love, / and a time to hate. / A time for war, / and a time for peace.
 - *Exegetical Note:* Climax and closure of the 14-pair Catalog of Times, followed immediately by a Masoretic closed paragraph marker (samekh). Notice the chiastic progression from negative-first in v. 7 (tear/sew, silent/speak) to positive-first in v. 8a (לֶאֱהֹב ‘to love,’ אָהַב H157 vs. לִשְׂנֹא ‘to hate,’ שָׂנֵא H8130), concluding with two construct nouns rather than infinitives: עֵת מִלְחָמָה וְעֵת שָׁלוֹם (‘a time of war and a time of peace,’ H4421 + H7965; Swete LXX καιρὸς πολέμου καὶ καιρὸς εἰρήνης), bringing the whole poem to rest on the word שָׁלוֹם (‘peace, wholeness’).
 - *Septuagint (Swete LXX):* `καιρὸς τοῦ φιλῆσαι καὶ καιρὸς τοῦ μισῆσαι, καιρὸς πολέμου καὶ καιρὸς εἰρήνης.`
 
@@ -507,7 +507,7 @@
 
 - **Analytical (OAV):** What [is the] gain of the worker [doer] in that at which he [is] toiling?
 - **Literary (OLV):** What gain remains for the worker in the labor he toils at?
-- **Dynamic (ODV):** What lasting gain does the worker have from all their hard labor?
+- **Dynamic (ODV):** What lasting gain does the worker get from their toil?
 - *Exegetical Note:* Masoretic paragraph start (3rd of 3 in ch. 3, following the samekh at 3:8). Reprises the guiding question of 1:3 verbatim in spirit with יִתְרוֹן (H3504, ‘gain, net surplus,’ here in construct before Qal participle הָעוֹשֶׂה ‘the worker/doer’; Swete LXX τίς περισσεία τοῦ ποιοῦντος ἐν οἷς αὐτὸς μοχθεῖ;). Positioned right after 3:2–8, the question exposes the poem’s sobering point: if every effort has its opposing season to undo it, human striving cannot manufacture permanent gain.
 - *Septuagint (Swete LXX):* `τίς περισσεία τοῦ ποιοῦντος ἐν οἷς αὐτὸς μοχθεῖ;`
 
@@ -515,8 +515,8 @@
 > **Hebrew (WLC):** רָאִיתִי אֶת־הָעִנְיָן אֲשֶׁר נָתַן אֱלֹהִים לִבְנֵי הָאָדָם לַעֲנוֹת בּוֹ
 
 - **Analytical (OAV):** I have-seen the task [occupation] that God has given to [the] sons of humanity to be-busied [afflicted] with it.
-- **Literary (OLV):** I have observed the occupation God has given the children of humanity to busy themselves with.
-- **Dynamic (ODV):** I have looked closely at the heavy task God has assigned to human beings to keep them occupied.
+- **Literary (OLV):** I have observed the occupation God has given the sons of humanity to busy themselves with.
+- **Dynamic (ODV):** I have observed the task God has given human beings to keep them busy.
 - *Exegetical Note:* Echoes 1:13 almost verbatim, reusing Late Hebrew עִנְיָן (H6045, ‘task, occupation’) and cognate Qal infinitive לַעֲנוֹת (עָנָה II, H6031, ‘be busied/occupied with’; Swete LXX εἶδον σὺν πάντα τὸν περισπασμὸν ὃν ἔδωκεν ὁ θεὸς τοῖς υἱοῖς τῶν ἀνθρώπων τοῦ περισπᾶσθαι ἐν αὐτῷ, again rendering אֶת־ with σὺν and adding πάντα). Anarthrous אֱלֹהִים (‘God,’ H430) occurs here and in v. 13, whereas vv. 11, 14 (2×), 15, 17, and 18 use articular הָאֱלֹהִים.
 - *Septuagint (Swete LXX):* `εἶδον σὺν πάντα τὸν περισπασμὸν ὃν ἔδωκεν ὁ θεὸς τοῖς υἱοῖς τῶν ἀνθρώπων τοῦ περισπᾶσθαι ἐν αὐτῷ.`
 
@@ -525,7 +525,7 @@
 
 - **Analytical (OAV):** The whole he has made beautiful [fitting] in its time; also eternity [the age-long] he has put in their heart, yet so that the human cannot find-out the work that God has done from beginning and unto end.
 - **Literary (OLV):** He has made everything fitting in its own time; eternity too he has placed within their heart, yet without letting humanity fathom the work God has done from beginning to end.
-- **Dynamic (ODV):** God has made everything fitting and beautiful in its own time. He has also planted a sense of eternity in the human heart, yet no one can fathom the whole scope of what God does from beginning to end.
+- **Dynamic (ODV):** He made everything fitting in its time. He also placed eternity in the human heart, yet no one can fathom what God does from beginning to end.
 - *Exegetical Note:* Theological centerpiece of Ecclesiastes 3. Adjective יָפֶה (H3303; Swete LXX καλά) spans ‘beautiful’ and ‘appropriate/fitting’ in its appointed time (בְעִתּוֹ). The famous crux גַּם אֶת־הָעֹלָם נָתַן בְּלִבָּם (‘he has also put הָעֹלָם in their heart’) centers on articular הָעֹלָם (עוֹלָם H5769, 7 times in Ecclesiastes), for which philologists identify three principal senses: (1) ‘eternity / timeless duration / remote time’—the dominant Biblical Hebrew sense matching לְעוֹלָם in 1:4 and 3:14, depicting humanity’s aching awareness of vast time beyond our momentary horizon; (2) ‘the world’—a sense emerging in post-biblical Mishnaic Hebrew and reflected in Swete LXX σύμπαντα τὸν αἰῶνα (translating אֶת־הָעֹלָם); and (3) ‘obscurity / ignorance / hiddenness’—derived by repointing consonants עלם to root עָלַם (‘conceal,’ cf. 12:14). Compound conjunction מִבְּלִי אֲשֶׁר לֹא (H1097 + H834 + H3808; Swete ὅπως μή) expresses frustrated result (‘yet so that humanity cannot discover/grasp’). Note מֵרֹאשׁ וְעַד־סוֹף (‘from beginning to end,’ רֹאשׁ H7218 + Aramaizing סוֹף H5490, Swete ἀπ᾽ ἀρχῆς καὶ μέχρι τέλους). First of 6 occurrences of articular הָאֱלֹהִים in chapter 3.
 - *Septuagint (Swete LXX):* `τὰ σύμπαντα ἃ ἐποίησεν καλὰ ἐν καιρῷ αὐτοῦ· καί γε σύμπαντα τὸν αἰῶνα ἔδωκεν ἐν καρδίᾳ αὐτῶν, ὅπως μὴ εὕρῃ ὁ ἄνθρωπος τὸ ποίημα ὃ ἐποίησεν ὁ θεὸς ἀπ᾽ ἀρχῆς καὶ μέχρι τέλους.`
 
@@ -534,7 +534,7 @@
 
 - **Analytical (OAV):** I know [knew] that there-is nothing good [better] for them except to rejoice and to do good in his life;
 - **Literary (OLV):** I know that nothing is better for them than to rejoice and to do good throughout their life;
-- **Dynamic (ODV):** I know that there is nothing better for people than to be glad and to do good throughout their lives,
+- **Dynamic (ODV):** I know nothing is better for people than to be glad and do good while they live.
 - *Exegetical Note:* Second joy refrain (cf. 2:24–26), using emphatic negation + exception כִּי אֵין טוֹב בָּם כִּי אִם (‘that there is nothing better for them except...’; Swete LXX οὐκ ἔστιν ἀγαθὸν ἐν αὐτοῖς, εἰ μή). Note the natural Hebrew number shift from collective plural בָּם (‘for them,’ resuming ‘their heart’ in v. 11) to distributive singular בְּחַיָּיו (‘in his life,’ חַי H2416 plural ‘life’). The phrase וְלַעֲשׂוֹת טוֹב (‘and to do good,’ Swete τοῦ ποιεῖν ἀγαθόν) can denote either ethical well-doing (cf. Ps 34:15; 37:3) or, by comparison with Greek εὖ πράττειν and v. 13, idiomatic ‘faring well / enjoying oneself.’
 - *Septuagint (Swete LXX):* `ἔγνων ὅτι οὐκ ἔστιν ἀγαθὸν ἐν αὐτοῖς, εἰ μὴ τοῦ εὐφρανθῆναι καὶ τοῦ ποιεῖν ἀγαθὸν ἐν ζωῇ αὐτοῦ·`
 
@@ -543,7 +543,7 @@
 
 - **Analytical (OAV):** and also every human who eats and drinks and sees good in all his toil—[a] gift of God [is] it.
 - **Literary (OLV):** and also that every person who eats and drinks and finds good in all his toil—it is a gift of God.
-- **Dynamic (ODV):** and also that whenever anyone eats and drinks and finds real satisfaction in all their hard work, it is a gift from God.
+- **Dynamic (ODV):** When anyone eats, drinks, and finds joy in their toil, it is a gift from God.
 - *Exegetical Note:* Casus pendens construction fronts כָּל־הָאָדָם שֶׁיֹּאכַל וְשָׁתָה וְרָאָה טוֹב (‘every person who eats and drinks and sees good,’ mixing Qal yiqtol שֶׁיֹּאכַל with consecutive weqatals וְשָׁתָה and וְרָאָה) before resolving it in the feminine predicate מַתַּת אֱלֹהִים הִיא (‘a gift of God is it,’ מַתָּת H4991 + anarthrous אֱלֹהִים H430; Swete LXX δόμα θεοῦ ἐστιν). Reinforces 2:24: enjoyment is neither self-generated nor guaranteed by wealth, but bestowed by God.
 - *Septuagint (Swete LXX):* `καί γε πᾶς ὁ ἄνθρωπος ὃς φάγεται καὶ πίεται καὶ ἴδῃ ἀγαθὸν ἐν παντὶ μόχθῳ αὐτοῦ, δόμα θεοῦ ἐστιν.`
 
@@ -552,7 +552,7 @@
 
 - **Analytical (OAV):** I know [knew] that all that God does—it will-be forever; upon it there-is nothing to add, and from it there-is nothing to subtract; and God has done [this] so that they may-fear before him.
 - **Literary (OLV):** I know that all God does stands forever; to it nothing can be added, and from it nothing subtracted. God has acted so that people stand in awe before him.
-- **Dynamic (ODV):** I know that everything God does lasts forever; nothing can be added to it, and nothing can be taken away from it. God has ordered things this way so that humanity will stand in reverent awe before him.
+- **Dynamic (ODV):** I know all God does endures forever. Nothing can be added or taken away. God acts so people will stand in awe before him.
 - *Exegetical Note:* Contrasts the permanence of God’s work (יִהְיֶה לְעוֹלָם, ‘endures forever,’ H5769, echoing הָעֹלָם in 3:11) with fleeting human toil. The paired infinitives עָלָיו אֵין לְהוֹסִיף וּמִמֶּנּוּ אֵין לִגְרֹעַ (‘to it nothing can be added, and from it nothing subtracted,’ יָסַף H3254 + גָּרַע H1639; Swete LXX ἐπ᾽ αὐτῷ οὐκ ἔστιν προσθεῖναι, καὶ ἀπ᾽ αὐτοῦ οὐκ ἔστιν ἀφελεῖν) echo the canonical integrity formula of Deut 4:2; 13:1, here applied to God’s unalterable cosmic governance. Purpose clause שֶׁיִּרְאוּ מִלְּפָנָיו (יָרֵא H3372, ‘so that they may fear/stand in awe before his face’; Swete ἵνα φοβηθῶσιν ἀπὸ προσώπου αὐτοῦ) announces a major theme culminating in 12:13.
 - *Septuagint (Swete LXX):* `ἔγνων ὅτι πάντα ὅσα ἐποίησεν ὁ θεὸς αὐτὰ ἔσται εἰς τὸν αἰῶνα· ἐπ᾽ αὐτῷ οὐκ ἔστιν προσθεῖναι, καὶ ἀπ᾽ αὐτοῦ οὐκ ἔστιν ἀφελεῖν καὶ ὁ θεὸς ἐποίησεν ἵνα φοβηθῶσιν ἀπὸ προσώπου αὐτοῦ.`
 
@@ -561,7 +561,7 @@
 
 - **Analytical (OAV):** What has-been already [is] it, and what [is] to-be already has-been; and God seeks what-is-pursued [driven-away].
 - **Literary (OLV):** What exists now has been already, and what is yet to be happened before; and God seeks what has been pursued.
-- **Dynamic (ODV):** Whatever exists now has already been, and whatever will exist has already happened before; God calls back what has slipped into the past.
+- **Dynamic (ODV):** What exists now has already been, and what will be happened before. God calls back what has passed.
 - *Exegetical Note:* Echoes the cyclic pattern of 1:9 before closing with a celebrated Hebrew crux: וְהָאֱלֹהִים יְבַקֵּשׁ אֶת־נִרְדָּף (Piel yiqtol of בָּקַשׁ H1245 + Niphal passive participle of רָדַף H7291, literally ‘and God seeks out the pursued / what is driven away’). Two major interpretations divide ancient and modern readers: (1) temporal/cyclic—‘what has been driven/chased away’ (i.e., past events that have sped away, which God brings back in recurring cycles, harmonizing closely with clauses 1–2); and (2) forensic/ethical—‘the one who is persecuted/pursued’ (matching Swete LXX καὶ ὁ θεὸς ζητήσει τὸν διωκόμενον, ‘and God will seek out the persecuted one,’ which forms a striking bridge into the courtroom injustice of v. 16).
 - *Septuagint (Swete LXX):* `τὸ γενόμενον ἤδη ἐστίν, καὶ ὅσα τοῦ γίνεσθαι ἤδη γέγονεν, καὶ ὁ θεὸς ζητήσει τὸν διωκόμενον.`
 
@@ -572,7 +572,7 @@
 
 - **Analytical (OAV):** And moreover I saw under the sun: [the] place of justice—there [was] wickedness; and [the] place of righteousness—there [was] wickedness.
 - **Literary (OLV):** And further I saw under the sun: the place of justice—there was wickedness; the place of righteousness—there was wickedness.
-- **Dynamic (ODV):** I also observed something else under the sun: in the very place meant for justice, wickedness ruled, and in the place meant for righteousness, wickedness sat there too.
+- **Dynamic (ODV):** I saw something else under the sun. In the place of justice stood wickedness. In the place of righteousness stood wickedness.
 - *Exegetical Note:* Sharp civic observation contrasting paired legal ideals—מִשְׁפָּט (‘justice/judgment,’ H4941) and צֶדֶק (‘righteousness/what is right,’ H6664)—with the shocking double repetition of הָרֶשַׁע / הָרָשַׁע (‘wickedness,’ H7562, pausal vocalization in clause 2). Locative שָׁמָּה (שָׁם H8033 with directional he used statically, ‘there’) heightens the sting. Remarkably, Swete LXX Codex Vaticanus reads ὁ ἀσεβής (‘the ungodly’) in clause 1 but ὁ εὐσεβής (‘the godly’) in clause 2 (τόπον τῆς κρίσεως, ἐκεῖ ὁ ἀσεβής· καὶ τόπον τοῦ δικαίου, ἐκεῖ ὁ εὐσεβής)—an evident inner-Greek transcriptional slip (εὐσεβής for ἀσεβής) that blunts MT’s deliberate shock.
 - *Septuagint (Swete LXX):* `Καὶ ἔτι εἶδον ὑπὸ τὸν ἥλιον τόπον τῆς κρίσεως, ἐκεῖ ὁ ἀσεβής· καὶ τόπον τοῦ δικαίου, ἐκεῖ ὁ εὐσεβής.`
 
@@ -581,7 +581,7 @@
 
 - **Analytical (OAV):** I said—I—in my heart, “The righteous and the wicked God will-judge, for [there is] [a] time for every matter [business] and concerning every deed there.”
 - **Literary (OLV):** I spoke within my heart, “God will judge the righteous and the wicked alike, for every affair and every deed has its appointed time there.”
-- **Dynamic (ODV):** I told myself, “God will judge both the righteous and the wicked, because there is an appointed time there for every matter and for every deed.”
+- **Dynamic (ODV):** I told myself, “God will judge the righteous and the wicked. There is an appointed time there for every matter and every deed.”
 - *Exegetical Note:* Fronts both direct objects with אֶת־ (אֶת־הַצַּדִּיק וְאֶת־הָרָשָׁע, H6662 + H7563; Swete LXX characteristically renders Σὺν τὸν δίκαιον καὶ σὺν τὸν ἀσεβῆ κρινεῖ ὁ θεός) before Qal yiqtol יִשְׁפֹּט (שָׁפַט H8199, ‘will judge’). Connects back directly to the phrase in 3:1, עֵת לְכָל־חֵפֶץ (‘a time for every matter’). The closing adverb שָׁם (‘there,’ H8033) is cryptic: MT vocalizes it as locative ‘there’ (pointing to God’s court or the appointed time of judgment), whereas many philologists repoint the unvocalized consonants שם as Qal qatal שָׂם (‘he has appointed/set [a time],’ from שִׂים), and Swete LXX omits the final word entirely.
 - *Septuagint (Swete LXX):* `καὶ εἶπα ἐγὼ ἐν καρδίᾳ μου Σὺν τὸν δίκαιον καὶ σὺν τὸν ἀσεβῆ κρινεῖ ὁ θεός· ὅτι καιρὸς τῷ παντὶ πράγματι καὶ ἐπὶ παντὶ τῷ ποιήματι.`
 
@@ -589,8 +589,8 @@
 > **Hebrew (WLC):** אָמַרְתִּי אֲנִי בְּלִבִּי עַל־דִּבְרַת בְּנֵי הָאָדָם לְבָרָם הָאֱלֹהִים וְלִרְאוֹת שְׁהֶם־בְּהֵמָה הֵמָּה לָהֶם
 
 - **Analytical (OAV):** I said—I—in my heart concerning [the] matter of [the] sons of humanity, that God [is] testing [sifting] them, and to see [show] that beasts [are] they to themselves.
-- **Literary (OLV):** I reflected in my heart about the children of humanity: God is sifting them so they may recognize that, in themselves, they are beasts.
-- **Dynamic (ODV):** I also reflected in my heart about human beings: God is testing them to show them clearly that in themselves they are no different from animals.
+- **Literary (OLV):** I reflected in my heart about the sons of humanity: God is sifting them so they may recognize that, in themselves, they are beasts.
+- **Dynamic (ODV):** I thought about human beings: God tests them to show them that, in themselves, they are like animals.
 - *Exegetical Note:* Syntactically condensed Late Hebrew verse containing several notable features: (1) עַל־דִּבְרַת (‘concerning the matter/estate of,’ דִּבְרָה H1700, recurring in 7:14; 8:2; Swete LXX περὶ λαλιᾶς); (2) Qal infinitive construct + 3mp suffix לְבָרָם from בָּרַר (H1305, ‘sift, test, prove, make clear’; Swete ὅτι διακρινεῖ αὐτοὺς ὁ θεός); (3) Qal infinitive וְלִרְאוֹת (‘and to see,’ i.e., ‘that they may see,’ whereas Swete τοῦ δεῖξαι reflects Hiphil/causative sense ‘to show’); and (4) the emphatic double-pronoun clause שְׁהֶם־בְּהֵמָה הֵמָּה לָהֶם (unusual vocal shewa under prefixed relative שְׁ־ + בְּהֵמָה H929 ‘beast/animal’ + emphatic הֵמָּה + reflexive dative לָהֶם, ‘that they are beasts—they, in and of themselves’).
 - *Septuagint (Swete LXX):* `καὶ εἶπα ἐγὼ ἐν καρδίᾳ μου περὶ λαλιᾶς υἱῶν τοῦ ἀνθρώπου, ὅτι διακρινεῖ αὐτοὺς ὁ θεός, καὶ τοῦ δεῖξαι ὅτι αὐτοὶ κτήνη εἰσίν.`
 
@@ -598,8 +598,8 @@
 > **Hebrew (WLC):** כִּי מִקְרֶה בְנֵי־הָאָדָם וּמִקְרֶה הַבְּהֵמָה וּמִקְרֶה אֶחָד לָהֶם כְּמוֹת זֶה כֵּן מוֹת זֶה וְרוּחַ אֶחָד לַכֹּל וּמוֹתַר הָאָדָם מִן־הַבְּהֵמָה אָיִן כִּי הַכֹּל הָבֶל
 
 - **Analytical (OAV):** For [the] fate of [the] sons of humanity and [the] fate of the beast—and one fate [belongs] to them: like [the] death of this-one, so [is the] death of that-one, and one breath [spirit] [belongs] to all; and [the] preeminence of the human over the beast [is] nothing, for the whole [is] vapor.
-- **Literary (OLV):** For the children of humanity and the beast share one lot—a single fate meets them: as this one dies, so that one dies; one breath belongs to all. No preeminence belongs to humanity over the beast, for all is vapor.
-- **Dynamic (ODV):** For human beings and animals share the very same fate—one destiny overtakes them both: just as one dies, so dies the other. All of them share the same breath of life, so humanity holds no edge over the animals; everything is fleeting vapor.
+- **Literary (OLV):** For the sons of humanity and the beast share one lot—a single fate meets them: as this one dies, so that one dies; one breath belongs to all. No preeminence belongs to humanity over the beast, for all is vapor.
+- **Dynamic (ODV):** Human beings and animals share one fate. As one dies, so dies the other. All share one breath. Humanity has no advantage over animals. All is vapor.
 - *Exegetical Note:* Triple repetition of מִקְרֶה (‘fate, lot,’ H4745; cf. 2:14–15) drives home mortal equivalence between humans and beasts (בְּהֵמָה H929). Hebrew וְרוּחַ אֶחָד לַכֹּל (‘and one breath/spirit belongs to all,’ רוּחַ H7307 construed as masculine with אֶחָד; Swete LXX καὶ πνεῦμα ἓν τοῖς πᾶσιν) echoes Gen 2:7; 7:15, 22, where both humans and animals live by God-given breath. Noun מוֹתַר (from יָתַר, H4195, ‘preeminence, surplus, advantage,’ cognate with יִתְרוֹן; Swete τί ἐπερίσσευσεν) is negated starkly by pausal אָיִן (‘nothing’), sealed by the sole occurrence in chapter 3 of הֶבֶל (‘vapor,’ H1892).
 - *Septuagint (Swete LXX):* `καί γε αὐτοῖς οὐ συνάντημα υἱῶν τοῦ ἀνθρώπου καὶ συνάντημα τοῦ κτήνους; συνάντημα ἓν αὐτοῖς· ὡς ὁ θάνατος τούτου, οὕτως ὁ θάνατος τούτου, καὶ πνεῦμα ἓν τοῖς πᾶσιν. καὶ τί ἐπερίσσευσεν ὁ ἄνθρωπος παρὰ τὸ κτῆνος; οὐδέν, ὅτι πάντα ματαιότης.`
 
@@ -608,7 +608,7 @@
 
 - **Analytical (OAV):** All [is] going to one place; all came-to-be from the dust, and all returns to the dust.
 - **Literary (OLV):** All head to one place; all arose from the dust, and all go back to the dust.
-- **Dynamic (ODV):** Everything goes to the same place; all came from the dust, and to the dust everything returns.
+- **Dynamic (ODV):** All go to one place. All came from dust, and to dust all return.
 - *Exegetical Note:* Triple anaphora of הַכֹּל (‘all / the whole,’ H3605; Swete LXX τὰ πάντα three times) directly echoes the creation and mortality pronouncement of Gen 2:7 and 3:19 (מִן־הֶעָפָר ... אֶל־הֶעָפָר, עָפָר H6083 ‘dust’; cf. Eccl 12:7). ‘One place’ (מָקוֹם אֶחָד) designates the common earth/grave where all mortal bodies return.
 - *Septuagint (Swete LXX):* `τὰ πάντα εἰς τόπον ἕνα, τὰ πάντα ἐγένετο ἀπὸ τοῦ χόος, καὶ τὰ πάντα ἐπιστρέψει εἰς τὸν χοῦν.`
 
@@ -617,7 +617,7 @@
 
 - **Analytical (OAV):** Who knows [the] spirit [breath] of [the] sons of humanity, whether it [MT: the one] goes-up upward, and [the] spirit [breath] of the beast, whether it [MT: the one] goes-down downward to the earth?
 - **Literary (OLV):** Who knows whether the spirit of humanity rises upward, and whether a beast’s spirit sinks downward to the earth?
-- **Dynamic (ODV):** Who really knows whether the human spirit rises upward while the spirit of an animal goes downward into the earth?
+- **Dynamic (ODV):** Who knows whether the human spirit rises upward while the spirit of an animal goes down to the earth?
 - *Exegetical Note:* Major vocalization and interpretive crux. The Masoretic Text points both feminine active participles—הָעֹלָה (עָלָה H5927, ‘going up’) and הַיֹּרֶדֶת (יָרַד H3381, ‘going down’)—with the definite article (‘Who knows the spirit of humans, the one going upward, and the spirit of the beast, the one going downward to the earth?’), reflecting later scribal theological conviction that human and animal spirits diverge at death. However, the awkward placement of the resumptive pronouns הִיא immediately after each participle, the skeptical rhetorical frame of 3:18–22 (‘Who knows...?’), and the unanimous testimony of the ancient versions—including Swete LXX (καὶ τίς οἶδεν πνεῦμα υἱῶν τοῦ ἀνθρώπου, εἰ ἀναβαίνει αὐτὸ εἰς ἄνω; καὶ πνεῦμα τοῦ κτήνους, εἰ καταβαίνει αὐτὸ κάτω εἰς γῆν;), Syriac, Targum, and Vulgate—strongly support reading the same consonants with the interrogative particle הֲ־ (‘whether it goes upward ... whether it goes downward’). Both the Masoretic pointing and the interrogative reading are reflected transparently here.
 - *Septuagint (Swete LXX):* `καὶ τίς οἶδεν πνεῦμα υἱῶν τοῦ ἀνθρώπου, εἰ ἀναβαίνει αὐτὸ εἰς ἄνω; καὶ πνεῦμα τοῦ κτήνους, εἰ καταβαίνει αὐτὸ κάτω εἰς γῆν;`
 
@@ -626,7 +626,7 @@
 
 - **Analytical (OAV):** And I saw that there-is nothing better [good] than that the human should rejoice in his works, for that [is] his portion; for who will-bring him to see in what will-be after him?
 - **Literary (OLV):** So I saw that nothing is better than for a person to take joy in his deeds, since that is his portion; for who can bring him to look upon what comes after him?
-- **Dynamic (ODV):** So I concluded that there is nothing better for people than to take joy in their own work, because that is their allotted share in life. After all, who can bring anyone back to see what happens after they are gone?
+- **Dynamic (ODV):** I saw that nothing is better than taking joy in one’s work, because that is one’s share. Who can bring anyone back to see what comes after them?
 - *Exegetical Note:* Third joy refrain (building on 2:24 and 3:12–13), here using explicit comparative מֵאֲשֶׁר (‘better than that...’; Swete LXX οὐκ ἔστιν ἀγαθόν, εἰ μὴ ὃ εὐφρανθήσεται ὁ ἄνθρωπος ἐν ποιήμασιν αὐτοῦ). Reaffirms חֶלְקוֹ (‘his portion,’ H2506; cf. 2:10) as present-tense enjoyment amid mortal limits, grounded in the rhetorical question with Hiphil יְבִיאֶנּוּ (בּוֹא H935, ‘bring him [back]’)—no one returns after death to witness what unfolds afterward (בְּמֶה שֶׁיִּהְיֶה אַחֲרָיו).
 - *Septuagint (Swete LXX):* `καὶ εἶδον ὅτι οὐκ ἔστιν ἀγαθόν, εἰ μὴ ὃ εὐφρανθήσεται ὁ ἄνθρωπος ἐν ποιήμασιν αὐτοῦ, ὅτι αὐτὸ μερὶς αὐτοῦ· ὅτι τίς ἄξει αὐτὸν τοῦ ἰδεῖν ἐν ᾧ ἐὰν γένηται μετ᾽ αὐτόν;`
 
@@ -639,7 +639,7 @@
 
 - **Analytical (OAV):** And I returned—I—and I saw all the oppressions that [are] being-done under the sun; and behold, [the] tear[s] of the oppressed, and there-was-not for them [a] comforter; and from [the] hand of their oppressors [was] power, and there-was-not for them [a] comforter.
 - **Literary (OLV):** Once more I looked and saw every act of oppression carried out under the sun: look—the tears of the oppressed, with no comforter for them! In the hand of their oppressors lies power, with no comforter for them.
-- **Dynamic (ODV):** Again I looked and saw all the acts of oppression taking place under the sun. I saw the tears of the oppressed, and there was no one to comfort them; power lay in the hands of their oppressors, and they had no comforter.
+- **Dynamic (ODV):** Again I saw all the oppression under the sun. I saw the tears of the oppressed, with no one to comfort them. Power lay in their oppressors’ hands, with no one to comfort them.
 - *Exegetical Note:* Masoretic chapter start (1st and only paragraph break in ch. 4; 17 prose verses, 237 WLC tokens, 2 Masoretic Ketiv/Qere pairs at vv. 8 and 17, zero occurrences of the Tetragrammaton, and zero extant Qumran fragments). Idiomatic verbal hendiadys וְשַׁבְתִּי אֲנִי וָאֶרְאֶה (שׁוּב H7725 + wayyiqtol 1cs וָאֶרְאֶה, one of only three wayyiqtol forms in Ecclesiastes alongside 1:17 and 4:7) means ‘Again I saw.’ Note the poignant wordplay on הָעֲשֻׁקִים (H6217): first as abstract plural ‘acts of oppression’ (governed by Niphal participle נַעֲשִׂים ‘being done’; Swete LXX τὰς συκοφαντίας), and immediately after as passive participle ‘the oppressed’ (דִּמְעַת הָעֲשֻׁקִים ‘the tear[s] of the oppressed,’ Swete δάκρυον τῶν συκοφαντουμένων), contrasted with active participle עֹשְׁקֵיהֶם (‘their oppressors,’ עָשַׁק H6231). Hebrew כֹּחַ (H3581) is כֹּחַ II (‘power, force,’ Swete ἰσχύς—distinct from homograph כֹּחַ I ‘monitor lizard/chameleon’). The haunting refrain וְאֵין לָהֶם מְנַחֵם (Piel participle of נָחַם H5162, ‘comforter,’ echoing Lam 1:2, 9, 16–17) is doubled for emotional weight, punctuated by a paseq in WLC.
 - *Septuagint (Swete LXX):* `Καὶ ἐπέστρεψα ἐγὼ καὶ εἶδον συμπάσας τὰς συκοφαντίας τὰς γινομένας ὑπὸ τὸν ἥλιον· ἰδοὺ δάκρυον τῶν συκοφαντουμένων, καὶ οὐκ ἔστιν αὐτοῖς παρακαλῶν, καὶ ἀπὸ χειρὸς συκοφαντούντων αὐτοὺς ἰσχύς, καὶ οὐκ ἔστιν αὐτοῖς παρακαλῶν.`
 
@@ -648,7 +648,7 @@
 
 - **Analytical (OAV):** And praising [was] I the dead who already have died, more than the living who they [are] living still;
 - **Literary (OLV):** So I counted the dead, who have already died, more fortunate than the living who are still alive;
-- **Dynamic (ODV):** So I declared that the dead, who have already left this world, are better off than the living who are still alive;
+- **Dynamic (ODV):** So I counted the dead, who already died, more fortunate than the living who still live.
 - *Exegetical Note:* Distinctive Late Biblical Hebrew syntax uses Piel infinitive absolute וְשַׁבֵּחַ (from שָׁבַח II, H7623, ‘praise, congratulate, count fortunate’—distinct from homograph שָׁבַח I ‘still/soothe’; Swete LXX καὶ ἐπῄνεσα ἐγώ) paired with independent pronoun אֲנִי in place of a finite verb (cf. Esth 9:1). Comparative מִן (‘more than’) elevates the dead above the living. Adverb עֲדֶנָה (H5728, contracted from עַד הֵנָּה ‘until now, still,’ Swete ἕως τοῦ νῦν) occurs only here and in its shorter form עֲדֶן in v. 3 across the entire Old Testament.
 - *Septuagint (Swete LXX):* `καὶ ἐπῄνεσα ἐγὼ σύμπαντας τοὺς τεθνηκότας τοὺς ἤδη ἀποθανόντας ὑπὲρ τοὺς ζῶντας, ὅσοι αὐτοὶ ζῶσιν ἕως τοῦ νῦν·`
 
@@ -657,7 +657,7 @@
 
 - **Analytical (OAV):** and better [good] than both of them [is] the one who still has not been, who has not seen the evil deed that has-been-done under the sun.
 - **Literary (OLV):** and better than both is the one who has not yet come to be—who has never seen the evil work carried out under the sun.
-- **Dynamic (ODV):** and better off than either of them is the one who has never even been born—who has never had to witness the evil done under the sun.
+- **Dynamic (ODV):** Better than both is the one never born, who has never seen the evil done under the sun.
 - *Exegetical Note:* Escalates the lament of v. 2 in a stark echo of Job 3:11–16 and Jer 20:14–18. Notably, particle אֵת (H853) appears in its rare emphatic/nominative function before the subject relative clause אֲשֶׁר־עֲדֶן לֹא הָיָה (‘the one who has not yet come into being’; Swete LXX ὅστις οὔπω ἐγένετο). Singular collective הַמַּעֲשֶׂה הָרָע (‘the evil work/deeds,’ Swete σὺν πᾶν τὸ ποίημα τὸ πονηρόν, adding πᾶν) sums up the systemic injustice of v. 1.
 - *Septuagint (Swete LXX):* `καὶ ἀγαθὸς ὑπὲρ τοὺς δύο τούτους ὅστις οὔπω ἐγένετο, ὃς οὐκ εἶδεν σὺν πᾶν τὸ ποίημα τὸ πονηρὸν τὸ πεποιημένον ὑπὸ τὸν ἥλιον.`
 
@@ -668,7 +668,7 @@
 
 - **Analytical (OAV):** And I saw—I—all toil and all skill [success] of work, that it [is] [the] envy [rivalry] of [a] man from his neighbor. Also this [is] vapor and [a] chasing [herding] of wind.
 - **Literary (OLV):** I also saw all toil and every skillful achievement—it stems from one person’s envy of his neighbor. This too is vapor and a chase after wind.
-- **Dynamic (ODV):** Then I observed that all hard labor and every skillful achievement stem from people’s envy and rivalry with their neighbors. This, too, is fleeting vapor—like grasping at the wind.
+- **Dynamic (ODV):** I saw that all toil and skillful work come from envy of one’s neighbor. This, too, is vapor, chasing the wind.
 - *Exegetical Note:* Shifts from political oppression (4:1–3) to competitive economic striving (4:4–8). Pairs עָמָל (‘toil’) with כִּשְׁרוֹן הַמַּעֲשֶׂה (‘skill/success of work,’ כִּשְׁרוֹן H3788, exclusive to Ecclesiastes: 2:21; 4:4; 5:10; Swete LXX ἀνδρείαν τοῦ ποιήματος). Feminine pronoun הִיא attracts in gender to predicate קִנְאַת (‘envy, jealousy, rivalry,’ קִנְאָה H7068; Swete τὸ ζῆλος ἀνδρὶ ἀπὸ τοῦ ἑταίρου αὐτοῦ), exposing competitive jealousy as the hidden engine behind productivity.
 - *Septuagint (Swete LXX):* `Καὶ ἴδον ἐγὼ σύμπαντα τὸν μόχθον καὶ σύμπασαν ἀνδρείαν τοῦ ποιήματος, ὅτι τὸ ζῆλος ἀνδρὶ ἀπὸ τοῦ ἑταίρου αὐτοῦ· καί γε τοῦτο ματαιότης καὶ προαίρεσις πνεύματος.`
 
@@ -677,7 +677,7 @@
 
 - **Analytical (OAV):** The fool clasps [folds] his hands and eats his own flesh.
 - **Literary (OLV):** The fool folds his hands and consumes his own flesh.
-- **Dynamic (ODV):** The fool folds his hands in idleness and ruins himself.
+- **Dynamic (ODV):** The fool folds his hands and ruins himself.
 - *Exegetical Note:* Traditional wisdom maxim (echoing the sluggard’s ‘folding of the hands’ in Prov 6:10; 24:33; חָבַק H2263, Swete LXX ὁ ἄφρων περιέλαβεν τὰς χεῖρας αὐτοῦ) cited by Qoheleth to balance v. 4: rejecting envy-driven workaholism does not endorse lazy self-destruction (‘eating one’s own flesh,’ בָּשָׂר H1320, vividly depicting self-impoverishment or wasting away; cf. Isa 9:19).
 - *Septuagint (Swete LXX):* `ὁ ἄφρων περιέλαβεν τὰς χεῖρας αὐτοῦ καὶ ἔφαγεν τὰς σάρκας αὐτοῦ.`
 
@@ -686,7 +686,7 @@
 
 - **Analytical (OAV):** Better [is] [a] fullness of [one] palm [with] quietness [rest] than [a] fullness of two-fists [with] toil and [a] chasing [herding] of wind.
 - **Literary (OLV):** Better one open palm filled with quiet than two fists crammed with toil and a chase after wind.
-- **Dynamic (ODV):** Better is one handful with peace and quiet than two fists full of hard labor and grasping at the wind.
+- **Dynamic (ODV):** One handful with quiet is better than two fists full of toil and chasing the wind.
 - *Exegetical Note:* Balanced ‘better-than’ maxim articulating Qoheleth’s middle path between envious overwork (v. 4) and foolish laziness (v. 5). Hebrew contrasts singular כַּף (H3709, ‘one open palm/handful’; Swete LXX δρακὸς) with dual חָפְנַיִם (חֹפֶן H2651, ‘two cupped hands/fists’; Swete δύο δρακῶν). Crucially, נָחַת (pausal for נַחַת, H5183) here is homograph נַחַת I from נוּחַ (‘rest, quietness, tranquility,’ Swete ἀναπαύσεως; cf. Isa 30:15), completely distinct from homograph נַחַת II (‘descent,’ from נָחֵת).
 - *Septuagint (Swete LXX):* `ἀγαθὸν πλήρωμα δρακὸς ἀναπαύσεως ὑπὲρ πλήρωμα δύο δρακῶν μόχθου καὶ προαιρέσεως πνεύματος.`
 
@@ -695,7 +695,7 @@
 
 - **Analytical (OAV):** And I returned—I—and I saw [a] vapor under the sun:
 - **Literary (OLV):** Again I turned and saw a vaporous sight under the sun:
-- **Dynamic (ODV):** Once again I looked and saw something as fleeting as vapor under the sun:
+- **Dynamic (ODV):** Again I saw something as fleeting as vapor under the sun:
 - *Exegetical Note:* Repeats the opening transition of 4:1 (וְשַׁבְתִּי אֲנִי וָאֶרְאֶה, the third and final wayyiqtol in Ecclesiastes; Swete LXX Καὶ ἐπέστρεψα ἐγὼ καὶ ἴδον ματαιότητα ὑπὸ τὸν ἥλιον), introducing the vignette of the solitary miser in v. 8 as a concrete instance of הֶבֶל (‘vapor,’ H1892).
 - *Septuagint (Swete LXX):* `Καὶ ἐπέστρεψα ἐγὼ καὶ ἴδον ματαιότητα ὑπὸ τὸν ἥλιον.`
 
@@ -705,7 +705,7 @@
 - *Ketiv/Qere:* Ketiv `עיניו` / Qere `עֵינוֹ`
 - **Analytical (OAV):** There-is one and there-is-not [a] second; also son and brother he does not have; yet there-is-not end to all his toil; also his eye is not satisfied [with] riches—and [never asks], “For whom [am] I toiling and depriving my soul [self] of good?” Also this [is] vapor and [a] grievous [evil] task [occupation] [is] it.
 - **Literary (OLV):** There is one alone, with no second beside him—no son, no brother—yet his toil has no end, and his eye takes no fill of wealth. “For whom am I toiling,” he fails to ask, “and starving my soul of good?” This too is vapor and a harsh occupation.
-- **Dynamic (ODV):** There is a person who stands completely alone, with no companion—no son and no brother—yet there is no end to his toil, and his eye is never satisfied with wealth. He never stops to ask, “For whom am I working so hard and depriving myself of every good thing?” This, too, is fleeting vapor and a miserable business.
+- **Dynamic (ODV):** One stands alone, with no companion, no son, no brother. Yet his toil never ends, and his eyes are never satisfied with wealth. He never asks, “For whom am I working and depriving myself of good?” This, too, is vapor and a miserable task.
 - *Exegetical Note:* Masoretic Ketiv/Qere #1 of 2 in ch. 1–4: Ketiv writes dual עיניו (‘his eyes’), whereas Masoretic Qere reads singular עֵינוֹ (‘his eye,’ H5869), matching the feminine singular verb תִשְׂבַּע (שָׂבַע H7646, ‘is satisfied’; cf. 1:8) and Swete LXX singular ὀφθαλμὸς αὐτοῦ οὐκ ἐμπίπλαται πλούτου; primary text follows Qere. Longest verse in chapters 1–4 (31 WLC tokens, with a paseq before the sudden shift to first-person speech). Hebrew abruptly switches from third-person description to direct first-person monologue—וּלְמִי אֲנִי עָמֵל וּמְחַסֵּר אֶת־נַפְשִׁי מִטּוֹבָה (‘and for whom am I toiling and depriving my soul of good?’ Piel participle of חָסֵר H2637 + נֶפֶשׁ H5315)—either representing the miser’s belated self-interrogation or Qoheleth speaking dramatically in his voice to expose the absurdity of solitary hoarding (cf. עִנְיַן רָע ‘grievous task,’ 1:13).
 - *Septuagint (Swete LXX):* `ἔστιν εἷς καὶ οὐκ ἔστιν δεύτερος, καί γε υἱὸς καί γε ἀδελφὸς οὐκ ἔστιν αὐτῷ· καὶ οὐκ ἔστιν περασμὸς τῷ παντὶ μόχθῳ αὐτοῦ, καί γε ὀφθαλμὸς αὐτοῦ οὐκ ἐμπίπλαται πλούτου. καὶ τίνι ἐγὼ μοχθῶ καὶ στερίσκω τὴν ψυχήν μου ἀπὸ ἀγαθωσύνης; καί γε τοῦτο ματαιότης καὶ περισπασμὸς πονηρός ἐστιν.`
 
@@ -716,7 +716,7 @@
 
 - **Analytical (OAV):** Better [are] the two than the one, because there-is for them [a] good reward in their toil.
 - **Literary (OLV):** Two fare better than one, since together they win a good wage for their toil.
-- **Dynamic (ODV):** Two people are better off than one, because together they earn a better reward for their labor.
+- **Dynamic (ODV):** Two are better than one, because together they earn a good reward for their toil.
 - *Exegetical Note:* Answers the lonely miser of v. 8 with a celebrated four-verse meditation on solidarity and companionship (4:9–12). Plural predicate טוֹבִים הַשְּׁנַיִם מִן־הָאֶחָד (‘the two are better than the one,’ Swete LXX ἀγαθοὶ δύο ὑπὲρ τὸν ἕνα) uses relative אֲשֶׁר causally (‘because,’ Swete οἷς). Noun שָׂכָר (H7939, ‘wages, hire, return’; Swete μισθός) highlights mutual productivity in shared toil.
 - *Septuagint (Swete LXX):* `ἀγαθοὶ δύο ὑπὲρ τὸν ἕνα, οἷς ἐστιν αὐτοῖς μισθὸς ἀγαθὸς ἐν μόχθῳ αὐτῶν·`
 
@@ -725,7 +725,7 @@
 
 - **Analytical (OAV):** For if they fall, the one will-lift-up his companion; but woe to him—the lone one—who falls and there-is-not [a] second to lift him up!
 - **Literary (OLV):** If they fall, one raises his companion; yet woe to the lone one who falls when there is no second to lift him up!
-- **Dynamic (ODV):** For if one of them falls, the other can reach down and lift their partner up. But pity anyone who falls when they are all alone, with no one there to help them back up!
+- **Dynamic (ODV):** If one falls, the other lifts him up. Pity the lone one who falls with no one to help him rise!
 - *Exegetical Note:* Plural verb יִפֹּלוּ (‘if they fall,’ i.e., if either one stumbles on a rocky path or into a pit) sets up Hiphil יָקִים / לַהֲקִימוֹ (קוּם H6965, ‘raise up, lift up’; Swete LXX ἐγερεῖ ... ἐγεῖραι). Rare Late Hebrew compound interjection וְאִילוֹ (אִי H337 ‘woe/alas’ + preposition לְ + 3ms suffix, occurring only here and 10:16 אִי־לָךְ in the Old Testament; Swete καὶ οὐαὶ αὐτῷ τῷ ἑνί) sharpens the peril of isolation.
 - *Septuagint (Swete LXX):* `ὅτι ἐὰν πέσωσιν, ὁ εἷς ἐγερεῖ τὸν μέτοχον αὐτοῦ· καὶ οὐαὶ αὐτῷ τῷ ἑνὶ ὅταν πέσῃ καὶ μὴ ᾖ δεύτερος ἐγεῖραι αὐτόν.`
 
@@ -734,7 +734,7 @@
 
 - **Analytical (OAV):** Also, if two lie-down, then it-is-warm for them; but for one, how can he keep-warm?
 - **Literary (OLV):** Moreover, if two lie down together, warmth is theirs; but how can one alone grow warm?
-- **Dynamic (ODV):** Likewise, if two people lie down together, they keep each other warm; how can someone stay warm all alone?
+- **Dynamic (ODV):** If two lie down together, they stay warm. How can one keep warm alone?
 - *Exegetical Note:* Evokes travelers sleeping through chilly Judean hill-country nights (not exclusively marital intimacy, though compatible with it). Pairs impersonal Qal weqatal וְחַם (חָמַם H2552, ‘it becomes warm for them’; Swete LXX καὶ θέρμη αὐτοῖς) with Qal yiqtol יֵחָם (יָחַם H3179, ‘be warm/grow warm’; Swete πῶς θερμανθῇ;).
 - *Septuagint (Swete LXX):* `καί γε ἂν κοιμηθῶσιν δύο, καὶ θέρμη αὐτοῖς· καὶ ὁ εἷς πῶς θερμανθῇ;`
 
@@ -743,7 +743,7 @@
 
 - **Analytical (OAV):** And if [one] overpowers him—the lone one—the two will-stand against him; and the threefold cord is not quickly snapped.
 - **Literary (OLV):** And if someone overpowers the lone one, two will hold their ground against him; and a three-ply cord does not snap quickly.
-- **Dynamic (ODV):** And though an attacker may overpower a lone traveler, two together can stand their ground; and a cord woven of three strands is not easily snapped.
+- **Dynamic (ODV):** Though an attacker overpowers one, two can hold their ground. A three-strand cord is not quickly snapped.
 - *Exegetical Note:* Climax of the companionship sequence (4:9–12), progressing numerically from one, to two, to three (a classic Hebrew wisdom numerical ladder, cf. Prov 30:15–31). Late Hebrew / Aramaizing verb תָּקַף (H8630, ‘prevail over, overpower’; 3 times in MT Qere: here, Job 14:20; 15:24, plus the Ketiv שהתקיף at 6:10) appears with a 3ms object suffix in יִתְקְפוֹ הָאֶחָד (‘if someone overpowers him, the lone one’—where הָאֶחָד clarifies the anticipatory suffix, or alternatively serves as subject ‘if one attacks him’; Swete LXX ἐὰν ἐπικραταιωθῇ ὁ εἷς). Pual passive participle הַמְשֻׁלָּשׁ (שָׁלַשׁ H8027, ‘threefold, three-ply’) modifying חוּט (‘cord, thread,’ H2339; Swete τὸ σπαρτίον τὸ ἔντριτον) pairs with Niphal יִנָּתֵק (נָתַק H5423, ‘be torn/snapped apart’): solidarity multiplies resilience.
 - *Septuagint (Swete LXX):* `καὶ ἐὰν ἐπικραταιωθῇ ὁ εἷς, οἱ δύο στήσονται κατέναντι αὐτοῦ, καὶ τὸ σπαρτίον τὸ ἔντριτον οὐ ταχὺ ἀπορραγήσεται.`
 
@@ -754,7 +754,7 @@
 
 - **Analytical (OAV):** Better [is] [a] poor and wise youth than an old and foolish king who no longer knows to be-warned [take-advice].
 - **Literary (OLV):** Better a poor, wise youth than an aging, foolish king who no longer knows how to heed a warning.
-- **Dynamic (ODV):** Better is a poor yet wise young person than an old, foolish king who no longer knows how to listen to advice.
+- **Dynamic (ODV):** Better a poor, wise youth than an old, foolish king who no longer heeds advice.
 - *Exegetical Note:* Introduces an enigmatic political parable on the fickleness of royal popularity (4:13–16). Adjective מִסְכֵּן (H4542, ‘poor, needy’; Swete LXX πένης) is an Akkadian/Late Hebrew loanword appearing only in Ecclesiastes (4 times in 3 verses: 4:13; 9:15 [2×], 16; cf. Deut 8:9 מִסְכֵּנֻת). Crucially, Niphal infinitive לְהִזָּהֵר comes from homograph זָהַר II (H2094b, ‘be warned, heed admonition, take counsel’; Swete τοῦ προσέχειν), distinct from homograph זָהַר I (‘shine’). יֶלֶד (H3206) denotes a youth or young man (cf. 1 Kgs 12:8).
 - *Septuagint (Swete LXX):* `Ἀγαθὸς παῖς πένης καὶ σοφὸς ὑπὲρ βασιλέα πρεσβύτερον καὶ ἄφρονα, ὃς οὐκ ἔγνω τοῦ προσέχειν ἔτι·`
 
@@ -763,7 +763,7 @@
 
 - **Analytical (OAV):** For from [the] house of prisoners he came-out to reign, even though in his kingdom he had-been-born poor.
 - **Literary (OLV):** For out of prison he emerged to take the throne, even though he was born destitute within his own kingdom.
-- **Dynamic (ODV):** For such a youth can step straight out of prison to take the throne, even though he was born in poverty within that very kingdom.
+- **Dynamic (ODV):** Such a youth can step from prison to the throne, though born poor in that very kingdom.
 - *Exegetical Note:* Hebrew הָסוּרִים is syncopated for הָאֲסוּרִים (Qal passive participle of אָסַר H631, ‘the bound ones/prisoners’), so בֵּית הָסוּרִים means ‘prison’ (Swete LXX ἐξ οἴκου τῶν δεσμίων; cf. Joseph’s ascent in Gen 41:14, 41). Because Hebrew pronouns across vv. 14–16 are unglossed, interpreters debate whether v. 14 traces the poor wise youth’s rise from prison and poverty to kingship (the most natural sequence) or contrasts him with a king born impoverished within his realm; Swete reads future ἐξελεύσεται (‘will come out’) for MT Qal qatal יָצָא (‘came out’).
 - *Septuagint (Swete LXX):* `ὅτι ἐξ οἴκου τῶν δεσμίων ἐξελεύσεται τοῦ βασιλεῦσαι, ὅτι καί γε ἐν βασιλείᾳ αὐτοῦ ἐγενήθη πένης.`
 
@@ -772,7 +772,7 @@
 
 - **Analytical (OAV):** I saw all the living who walk-about under the sun [standing] with the second youth who will-stand in his place.
 - **Literary (OLV):** I saw all the living who walk beneath the sun gathered beside the second youth—the one who would rise in his place.
-- **Dynamic (ODV):** I watched all the living who walk about under the sun flocking to the side of the next young successor who would step up to take his place.
+- **Dynamic (ODV):** I watched all the living under the sun rally beside the next youth who rose to take his place.
 - *Exegetical Note:* Piel active participle הַמְהַלְּכִים (הָלַךְ H1980, iterative ‘walking/moving about’; Swete LXX τοὺς περιπατοῦντας) portrays the entire living populace rallying around הַיֶּלֶד הַשֵּׁנִי (‘the second youth,’ i.e., either the poor youth who replaces the old king of v. 13, or a subsequent youthful challenger who in turn displaces the newly crowned ruler of v. 14). Idiom עָמַד תַּחְתָּיו (‘stand under/in his place,’ Swete στήσεται ἀντ᾽ αὐτοῦ) denotes royal succession.
 - *Septuagint (Swete LXX):* `ἴδον σύμπαντας τοὺς ζῶντας τοὺς περιπατοῦντας ὑπὸ τὸν ἥλιον μετὰ τοῦ νεανίσκου τοῦ δευτέρου, ὃς στήσεται ἀντ᾽ αὐτοῦ·`
 
@@ -781,7 +781,7 @@
 
 - **Analytical (OAV):** There-was-not end to all the people, to all before whom he was; yet also the later-ones will not rejoice in him. Surely also this [is] vapor and [a] striving [chasing] of wind.
 - **Literary (OLV):** There was no limit to the people—all whom he led—yet the generation following will not rejoice in him. Truly this too is vapor and a chase after wind.
-- **Dynamic (ODV):** There was no end to the crowds of people he led, yet the generation that comes later will take no delight in him either. Truly, this too is fleeting vapor—like grasping at the wind.
+- **Dynamic (ODV):** Endless crowds followed his lead, yet the next generation will take no joy in him. This, too, is vapor, chasing the wind.
 - *Exegetical Note:* The idiom לְכֹל אֲשֶׁר־הָיָה לִפְנֵיהֶם (‘to all before whom he was,’ Swete LXX τοῖς πᾶσιν οἳ ἐγένοντο ἔμπροσθεν αὐτῶν) expresses royal leadership—going out before the people as ruler (cf. 1 Sam 18:16; 2 Chr 1:10). Yet even boundless popular acclaim dissolves: הָאַחֲרוֹנִים (‘those who come later,’ echoing 1:11; Swete οἱ ἔσχατοι) grow indifferent and will not rejoice in him. Closes the royal-popularity parable with the phrase from 1:17, הֶבֶל וְרַעְיוֹן רוּחַ (‘vapor and striving/chasing of wind,’ H7475).
 - *Septuagint (Swete LXX):* `οὐκ ἔστιν περασμὸς τῷ παντὶ λαῷ, τοῖς πᾶσιν οἳ ἐγένοντο ἔμπροσθεν αὐτῶν· καί γε οἱ ἔσχατοι οὐκ εὐφρανθήσονται ἐπ᾽ αὐτῷ. ὅτι καί γε τοῦτο ματαιότης καὶ προαίρεσις πνεύματος.`
 
@@ -793,7 +793,7 @@
 - *Ketiv/Qere:* Ketiv `רגליך` / Qere `רַגְלְךָ`
 - **Analytical (OAV):** Guard your foot when you go to [the] house of God; and drawing-near to listen [is better] than [the] fools’ giving [a] sacrifice, for they do not know [that they are] doing evil.
 - **Literary (OLV):** Keep watch over your foot when you go to the house of God; drawing near to listen outweighs the sacrifice fools bring, for they do not realize they are doing evil.
-- **Dynamic (ODV):** Watch your step when you go to the house of God. Drawing near to listen is far better than offering the sacrifice of fools, who do not even realize they are doing wrong.
+- **Dynamic (ODV):** Watch your step when you go to God’s house. Coming near to listen beats the sacrifice fools offer. They do not even know they do wrong.
 - *Exegetical Note:* Versification alert: MT 4:17 (agreed with by Swete LXX Ecc.4:17) corresponds to English versions 5:1, opening the cultic discourse on reverence, vows, and speech that continues through MT 5:6 (EV 5:7; consequently MT 5:1–19 corresponds to EV 5:2–20). Masoretic Ketiv/Qere #2 of 2 in ch. 1–4: Ketiv writes dual רגליך (‘your feet’), whereas Masoretic Qere reads singular רַגְלְךָ (‘your foot,’ H7272, matching Swete LXX singular Φύλαξον τὸν πόδα σου); primary text follows Qere. First and only occurrence of הָאֱלֹהִים (‘God,’ H430) in chapter 4, designating the Jerusalem Temple (בֵּית הָאֱלֹהִים). Syntactically, קָרוֹב functions as an infinitive absolute of קָרַב (‘drawing near’) with comparative מִן (מִתֵּת, ‘[better] than giving’—elliptical ‘better’ understood, echoing 1 Sam 15:22; Prov 21:3). The closing clause כִּי־אֵינָם יוֹדְעִים לַעֲשׂוֹת רָע (literally ‘for they do not know to do evil’; Swete ὅτι οὐκ εἰσὶν εἰδότες τοῦ ποιεῖν κακόν) is a concise Hebrew ellipsis meaning ‘they do not realize that they are doing wrong’ (or alternatively ‘they know nothing except to do evil’).
 - *Septuagint (Swete LXX):* `Φύλαξον τὸν πόδα σου ἐν ᾧ ἐὰν πορεύῃ εἰς οἶκον τοῦ θεοῦ, καὶ ἐγγὺς τοῦ ἀκούειν· ὑπὲρ δόμα τῶν ἀφρόνων θυσία σου, ὅτι οὐκ εἰσὶν εἰδότες τοῦ ποιεῖν κακόν.`
 
@@ -806,7 +806,7 @@
 
 - **Analytical (OAV):** Do not be-rash with [upon] your mouth, and let your heart not hasten to bring-forth [a] word before God; for God [is] in the heavens, and you [are] upon the earth—therefore let your words be few.
 - **Literary (OLV):** Do not rush ahead with your mouth, and do not let your heart hurry to bring forth a word before God; for God is in the heavens, and you are upon the earth—therefore keep your words few.
-- **Dynamic (ODV):** Do not be quick to open your mouth, and do not let your heart rush to blurt out a word before God. God is in heaven and you are on earth, so say little.
+- **Dynamic (ODV):** Do not rush with your mouth, or let your heart hurry to speak before God. God is in heaven, and you are on earth. So keep your words few.
 - *Exegetical Note:* Versification alert [EV 5:2]: because MT 4:17 is numbered as English 5:1, every verse of MT chapter 5 (5:1–19, matched 1:1 by Swete LXX Ecc.5:1–19) corresponds to EV 5:2–20. Masoretic chapter start (sole paragraph break in ch. 5; 19 prose verses, 266 WLC tokens, 3 Masoretic Ketiv/Qere pairs at vv. 8, 10, and 17, 9 occurrences of אֱלֹהִים H430 [7 articular, 2 anarthrous at vv. 3 and 18b], zero occurrences of the Tetragrammaton). Among the Dead Sea Scrolls, early Hasmonean 4Q109 (4QQohᵃ, ~175–150 BCE, DJD XVI) preserves portions of 5:13–17 (EV 5:14–18); no Qumran witness survives for 5:1–12 or 5:18–19. Piel jussive אַל־תְּבַהֵל (בָּהַל H926, ‘do not be hasty/precipitate’; Swete LXX μὴ σπεῦδε) parallels אַל־יְמַהֵר (מָהַר H4116, ‘hasten’) governing Hiphil infinitive לְהוֹצִיא (‘bring forth/utter,’ יָצָא H3318). Both divine references use articular הָאֱלֹהִים (‘God,’ H430), stressing sovereign transcendence (Swete adds ἄνω: ὁ θεὸς ἐν τῷ οὐρανῷ ἄνω). Rare plural adjective מְעַטִּים (מְעַט H4592, ‘few,’ occurring elsewhere in the plural only in Ps 109:8) seals the call to verbal restraint.
 - *Septuagint (Swete LXX):* `μὴ σπεῦδε ἐπὶ στόματί σου, καὶ καρδία σου μὴ ταχυνάτω τοῦ ἐξενέγκαι λόγον πρὸ προσώπου τοῦ θεοῦ· ὅτι ὁ θεὸς ἐν τῷ οὐρανῷ ἄνω, καὶ σὺ ἐπὶ τῆς γῆς· διὰ τοῦτο ἔστωσαν οἱ λόγοι σου ὀλίγοι.`
 
@@ -815,7 +815,7 @@
 
 - **Analytical (OAV):** For the dream comes through abundance of task [preoccupation], and [the] voice of [a] fool through abundance of words.
 - **Literary (OLV):** For a dream comes through heavy occupation, and a fool’s voice through a crowd of words.
-- **Dynamic (ODV):** Just as troubled dreams come from too many preoccupations, a fool’s chatter comes from too many words.
+- **Dynamic (ODV):** Troubled dreams come from too much worry, and a fool’s chatter from too many words.
 - *Exegetical Note:* [EV 5:3]. Gnomic comparison grounding v. 1’s warning in everyday observation. Qal qatal בָּא (בּוֹא H935) functions as a gnomic present (‘comes’), governing both halves of the parallel. Late Hebrew עִנְיָן (H6045, ‘task, business, anxious preoccupation’; cf. 1:13; 2:23) pairs with דְּבָרִים (‘words,’ H1697) under repeated בְּרֹב (‘with abundance of,’ רֹב H7230). Interestingly, Swete LXX renders בְּרֹב עִנְיָן as ἐν πλήθει πειρασμοῦ (‘in abundance of trial/testing’: ὅτι παραγίνεται ἐνύπνιον ἐν πλήθει πειρασμοῦ, καὶ φωνὴ ἄφρονος ἐν πλήθει λόγων).
 - *Septuagint (Swete LXX):* `ὅτι παραγίνεται ἐνύπνιον ἐν πλήθει πειρασμοῦ, καὶ φωνὴ ἄφρονος ἐν πλήθει λόγων.`
 
@@ -824,7 +824,7 @@
 
 - **Analytical (OAV):** When you vow [a] vow to God, do not delay to pay [fulfill] it, for there-is no delight in fools; what you vow, pay [fulfill].
 - **Literary (OLV):** Whenever you vow a vow to God, do not stall in paying it, for fools give him no delight. What you vow, pay.
-- **Dynamic (ODV):** If you make a vow to God, do not drag your feet in keeping it—fools give him no delight. Follow through on whatever you pledge.
+- **Dynamic (ODV):** When you make a vow to God, do not delay keeping it. Fools give him no delight. Keep what you vow.
 - *Exegetical Note:* [EV 5:4]. Directly echoes the Torah vow legislation of Deut 23:22 (EV 23:21), substituting anarthrous לֵאלֹהִים (‘to God,’ H430—1st of 2 anarthrous occurrences in ch. 5, alongside v. 18b) for the covenant name in Deuteronomy. Cognate accusative תִּדֹּר נֶדֶר (נָדַר H5087 + נֶדֶר H5088) pairs with Piel jussive אַל־תְּאַחֵר (אָחַר H309, ‘delay’) and Piel שָׁלַם (H7999, infinitive לְשַׁלְּמוֹ and closing imperative שַׁלֵּם, ‘pay/fulfill’; Swete LXX ἀποδοῦναι ... ἀπόδος, adding σὺ οὖν before the final command). Here חֵפֶץ (H2656, Swete θέλημα) carries its classical sense ‘delight/pleasure’ (contrast Late Hebrew ‘matter/affair’ in v. 7), referring elliptically to God’s displeasure with careless fools (כְּסִילִים H3684).
 - *Septuagint (Swete LXX):* `καθὼς εὔξῃ εὐχὴν τῷ θεῷ, μὴ χρονίσῃς τοῦ ἀποδοῦναι αὐτήν. οὐκ ἔστιν θέλημα ἐν ἄφροσιν· σὺ οὖν ὅσα ἐὰν εὔξῃ ἀπόδος.`
 
@@ -833,7 +833,7 @@
 
 - **Analytical (OAV):** Better [good] that you should not vow than that you should vow and not pay [fulfill].
 - **Literary (OLV):** Better not to vow at all than to vow and fail to pay.
-- **Dynamic (ODV):** You are better off never making a vow than making one and leaving it unkept.
+- **Dynamic (ODV):** Better not to vow than to vow and fail to keep it.
 - *Exegetical Note:* [EV 5:5]. Concise ‘better-than’ maxim distilling Deut 23:23 (EV 23:22) into seven Hebrew words (Swete LXX ἀγαθὸν τὸ μὴ εὔξασθαί σε, ἢ τὸ εὔξασθαί σε καὶ μὴ ἀποδοῦναι). Contrasts defective Qal yiqtol תִדֹּר with plene מִשֶׁתִּדּוֹר (prefixed comparative מִן + Late Hebrew relative שֶׁ־ + נָדַר H5087), where Codex Leningradensis exhibits an anomalous vocalization/dagesh form lacking dagesh forte in the shin after מִן (flagged by WLC orthographic notes).
 - *Septuagint (Swete LXX):* `ἀγαθὸν τὸ μὴ εὔξασθαί σε, ἢ τὸ εὔξασθαί σε καὶ μὴ ἀποδοῦναι.`
 
@@ -842,7 +842,7 @@
 
 - **Analytical (OAV):** Do not give [permit] your mouth to cause-to-sin your flesh, and do not say before the messenger [angel], “Indeed, an inadvertent-error [was] it.” Why should God grow-wrathful over your voice and ruin [destroy] [the] work of your hands?
 - **Literary (OLV):** Do not permit your mouth to bring sin upon your flesh, and do not claim before the messenger, “It was an unwitting error.” Why should God grow incensed at your voice and ruin what your hands have made?
-- **Dynamic (ODV):** Do not let your mouth bring guilt upon yourself, and do not tell the temple messenger, “My vow was just a mistake.” Why provoke God to anger over your careless words and risk seeing him ruin everything your hands have made?
+- **Dynamic (ODV):** Do not let your mouth bring guilt on yourself, or tell the temple messenger, “It was a mistake.” Why provoke God to anger and ruin your work?
 - *Exegetical Note:* [EV 5:6]. Hiphil infinitive construct לַחֲטִיא (syncopated for לְהַחֲטִיא, חָטָא H2398, ‘cause to sin/incur guilt’) governs בְּשָׂרֶךָ (‘your flesh,’ H1320—synecdoche for the whole mortal person, Swete LXX τὴν σάρκα σου). A celebrated interpretive crux turns on לִפְנֵי הַמַּלְאָךְ (‘before the messenger,’ מַלְאָךְ H4397): in the Temple setting of 4:17–5:6, most scholars identify ‘the messenger’ as the priestly envoy or Temple official sent to collect the vowed offering (cf. Mal 2:7, calling the priest God’s messenger), though others see a heavenly angel witnessing worship; remarkably, Swete LXX reads πρὸ προσώπου τοῦ θεοῦ (‘before the face of God’) in place of MT הַמַּלְאָךְ. Technical priestly noun שְׁגָגָה (H7684, ‘inadvertent error/unintentional sin,’ Lev 4:2; Num 15:24; Swete Ἄγνοια) marks a lame excuse for an unpaid vow. Rhetorical לָמָּה (‘why?’—idiomatically ‘lest,’ Swete ἵνα μή) introduces Qal יִקְצֹף (‘grow wrathful,’ קָצַף H7107) and Piel weqatal וְחִבֵּל from homograph חָבַל II (H2254b, ‘destroy/ruin,’ Swete διαφθείρῃ—distinct from חָבַל I ‘bind, take in pledge; Piel: writhe in labor’).
 - *Septuagint (Swete LXX):* `μὴ δῷς τὸ στόμα σου τοῦ ἐξαμαρτῆσαι τὴν σάρκα σου, καὶ μὴ εἴπῃς πρὸ προσώπου τοῦ θεοῦ ὅτι Ἄγνοιά ἐστιν, ἵνα μὴ ὀργισθῇ ὁ θεὸς ἐπὶ φωνῇ σου καὶ διαφθείρῃ τὰ ποιήματα χειρῶν σῶν.`
 
@@ -851,7 +851,7 @@
 
 - **Analytical (OAV):** For in abundance of dreams [there are] also vapors and many words; rather, God—fear [him]!
 - **Literary (OLV):** For where dreams multiply, vapors and words multiply too; rather, stand in awe of God.
-- **Dynamic (ODV):** For a flood of dreams brings fleeting vapors and empty chatter; instead, stand in reverent awe of God.
+- **Dynamic (ODV):** Many dreams bring vapor and empty words. Stand in awe of God instead.
 - *Exegetical Note:* [EV 5:7]. Concludes the cultic discourse (4:17–5:6) with compressed, elliptical Hebrew syntax (literally ‘for in abundance of dreams and vapors and words many—rather, God fear!’; Swete LXX mirrors the ellipsis closely: ὅτι ἐν πλήθει ἐνυπνίων καὶ ματαιοτήτων καὶ λόγων πολλῶν· ὅτι σὺ τὸν θεὸν φοβοῦ). Plural הֲבָלִים (‘vapors,’ הֶבֶל H1892, 1st of 2 occurrences in ch. 5 alongside v. 9) dismisses superstitious dreams and profuse vows alike as insubstantial breath. Adversative second כִּי (‘rather/instead’) fronts articular direct object אֶת־הָאֱלֹהִים before Qal imperative יְרָא (יָרֵא H3372, ‘fear/revere’), sounding the keynote repeated in 7:18; 8:12–13; 12:13.
 - *Septuagint (Swete LXX):* `ὅτι ἐν πλήθει ἐνυπνίων καὶ ματαιοτήτων καὶ λόγων πολλῶν· ὅτι σὺ τὸν θεὸν φοβοῦ.`
 
@@ -862,7 +862,7 @@
 
 - **Analytical (OAV):** If oppression of [the] poor and robbery of justice and righteousness you see in the province, do not be-astounded over the matter [affair]; for [a] high-one above [a] high-one [is] watching, and high-ones [are] over them.
 - **Literary (OLV):** Should you witness the oppression of the poor and the robbery of justice and righteousness in a province, do not be startled by the affair; for one high official watches above another, and loftier ones stand over them both.
-- **Dynamic (ODV):** If you see the poor oppressed and justice and righteousness violently stripped away in a province, do not be shocked by it. One high official is monitored by a higher one, and higher authorities still loom over them both.
+- **Dynamic (ODV):** If you see the poor oppressed and justice robbed in a province, do not be shocked. One high official watches over another, and higher ones stand over them both.
 - *Exegetical Note:* [EV 5:8]. Shifts from Temple reverence to imperial administration. Pairs עֹשֶׁק רָשׁ (‘oppression of the poor,’ עֹשֶׁק H6233 + Qal participle רָשׁ H7326) with גֵּזֶל מִשְׁפָּט וָצֶדֶק (‘robbery/denial of justice and righteousness,’ גֵּזֶל H1499 + H4941 + H6664). Administrative noun מְדִינָה (H4082, ‘province,’ Swete LXX ἐν χώρᾳ; cf. 2:8; Esth 1:1) reflects Persian or Hellenistic provincial governance, while הַחֵפֶץ (H2656, Swete τῷ πράγματι) carries its Late Hebrew sense ‘matter/affair’ (cf. 3:1). In the closing clause, WLC marks the second גָּבֹהַ (גָּבֹהַּ H1364, ‘high/lofty’) as an anomalous form lacking mappiq in the final he. Active participle שֹׁמֵר (שָׁמַר H8104, ‘watching/guarding’) yields a mordant picture of layered bureaucracy: officials either guard one another’s corrupt interests or pass oversight endlessly up the chain (some traditional interpreters take plural גְבֹהִים as a plural of majesty for God watching over earthly rulers, though the cynical bureaucratic sense aligns more directly with v. 8).
 - *Septuagint (Swete LXX):* `Ἐὰν συκοφαντίαν πένητος καὶ ἁρπαγὴν κρίματος καὶ δικαιοσύνης ἴδῃς ἐν χώρᾳ, μὴ θαυμάσῃς ἐπὶ τῷ πράγματι· ὑψηλὸς ἐπάνω ὑψηλοῦ φυλάξαι, καὶ ὑψηλοὶ ἐπ᾽ αὐτούς·`
 
@@ -872,7 +872,7 @@
 - *Ketiv/Qere:* Ketiv `היא` / Qere `הוּא`
 - **Analytical (OAV):** And [the] gain [surplus] of [a] land in all [things] [is] this: [a] king is-served by [a] field.
 - **Literary (OLV):** Yet the gain of a land overall is this: even a king is served by a tilled field.
-- **Dynamic (ODV):** Yet the produce of the land benefits everyone; after all, even a king depends on the harvest of tilled fields.
+- **Dynamic (ODV):** Still, the land’s harvest benefits all. Even a king depends on tilled fields.
 - *Exegetical Note:* [EV 5:9]. Masoretic Ketiv/Qere #1 of 3 in ch. 5: Ketiv writes feminine singular היא (‘she/it,’ agreeing with feminine אֶרֶץ ‘land’), whereas Masoretic Qere reads masculine singular הוּא (‘he/it,’ agreeing with masculine יִתְרוֹן ‘gain’ or anticipating מֶלֶךְ ‘king’); primary text follows Qere. Widely regarded as one of the most syntactically ambiguous verses in Ecclesiastes, its seven Hebrew words (וְיִתְרוֹן אֶרֶץ בַּכֹּל הוּא מֶלֶךְ לְשָׂדֶה נֶעֱבָד) invite multiple construals depending on whether Niphal נֶעֱבָד (עָבַד H5647) predicates מֶלֶךְ (‘even a king is served by the field,’ i.e., depends on agriculture) or modifies שָׂדֶה (‘a king committed to a cultivated field,’ or ironically ‘a king draws service from every tilled field’ at the apex of v. 7’s bureaucracy). Swete LXX divides the verse differently, linking בַּכֹּל forward: καὶ περισσεία γῆς· ἐπὶ παντί ἐστι βασιλεὺς τοῦ ἀγροῦ εἰργασμένου (‘and abundance of earth; over all is a king of the tilled field’). Note יִתְרוֹן (H3504, ‘gain/surplus’), 1st of 2 occurrences in ch. 5 (alongside v. 15).
 - *Septuagint (Swete LXX):* `καὶ περισσεία γῆς· ἐπὶ παντί ἐστι βασιλεὺς τοῦ ἀγροῦ εἰργασμένου.`
 
@@ -881,7 +881,7 @@
 
 - **Analytical (OAV):** [One] loving silver will not be-satisfied [with] silver, and whoever loves abundance—not [with] income [yield]. Also this [is] vapor.
 - **Literary (OLV):** A lover of silver never has his fill of silver, nor a lover of abundance of his yield. This too is vapor.
-- **Dynamic (ODV):** Those who crave money never have enough of it, and those who crave a vast fortune are never content with what it yields. This, too, is fleeting vapor.
+- **Dynamic (ODV):** Whoever loves silver never has enough, nor does the lover of wealth have enough yield. This, too, is vapor.
 - *Exegetical Note:* [EV 5:10]. Opens a vivid meditation on the futility of insatiable wealth (5:9–16). Pairs concrete כֶּסֶף (‘silver/money,’ H3701) with הָמוֹן (H1995, ‘noisy multitude/abundance of wealth,’ Swete LXX ἐν πλήθει) and תְּבוּאָה (H8393, ‘produce, revenue, income’). The second clause elliptically carries over יִשְׂבַּע (‘be satisfied,’ שָׂבַע H7646) across compressed וּמִי־אֹהֵב בֶּהָמוֹן לֹא תְבוּאָה (Swete reads a rhetorical question: καὶ τίς ἠγάπησεν ἐν πλήθει αὐτῶν γένημα;). Sealed by the 2nd of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in chapter 5.
 - *Septuagint (Swete LXX):* `ἀγαπῶν ἀργύριον οὐ πλησθήσεται ἀργυρίου· καὶ τίς ἠγάπησεν ἐν πλήθει αὐτῶν γένημα; καί γε τοῦτο ματαιότης.`
 
@@ -891,7 +891,7 @@
 - *Ketiv/Qere:* Ketiv `ראית` / Qere `רְאוּת`
 - **Analytical (OAV):** In [the] multiplying of the good [goods], those-eating it multiply; and what advantage [skill] [is there] to its owner except [the] seeing of his eyes?
 - **Literary (OLV):** As wealth multiplies, so do those who eat it; what advantage remains to its owner, except looking at it with his eyes?
-- **Dynamic (ODV):** When prosperity grows, so do the crowds who consume it; what real benefit does the owner get, except watching it with his own eyes?
+- **Dynamic (ODV):** When goods multiply, so do those who consume them. What benefit remains to the owner, except watching with his own eyes?
 - *Exegetical Note:* [EV 5:11]. Masoretic Ketiv/Qere #2 of 3 in ch. 5: Ketiv writes the hapax feminine noun ראית (רְאִית, ‘seeing/looking’), whereas Masoretic Qere reads the variant noun רְאוּת (H7207, ‘sight/looking’; cf. Swete LXX ἀρχὴ τοῦ ὁρᾷν, apparently double-rendering or conflating with רֵאשִׁית); primary text follows Qere. Employs cognate wordplay on רָבָה (H7235, Qal infinitive בִּרְבוֹת + Qal qatal רַבּוּ, ‘as goods increase, their eaters increase’; Swete ἐν πλήθει ἀγαθωσύνης ἐπληθύνθησαν ἔσθοντες αὐτήν). Final occurrence in the Old Testament of Ecclesiastes-exclusive כִּשְׁרוֹן (H3788, ‘advantage/success/skill’; cf. 2:21; 4:4). Plural-of-ownership לִבְעָלֶיהָ (בַּעַל H1167 + 3fs suffix referring to feminine הַטּוֹבָה ‘prosperity/goods’) denotes a singular owner (matching singular 3ms suffix on עֵינָיו ‘his eyes,’ H5869).
 - *Septuagint (Swete LXX):* `ἐν πλήθει ἀγαθωσύνης ἐπληθύνθησαν ἔσθοντες αὐτήν· καὶ τί ἀνδρεία τῷ παρ᾽ αὐτῆς; ὅτι ἀρχὴ τοῦ ὁρᾷν ὀφθαλμὸν αὐτοῦ.`
 
@@ -900,7 +900,7 @@
 
 - **Analytical (OAV):** Sweet [is] [the] sleep of the laborer, whether little or much he eats; but the abundance [satiety] of the rich-person does not allow him to sleep.
 - **Literary (OLV):** A laborer’s sleep is sweet, whether he eats little or much; yet the surfeit of the rich denies him sleep.
-- **Dynamic (ODV):** The sleep of a hard worker is sweet, whether they eat a little or a lot, but the rich person’s overabundance keeps them lying awake at night.
+- **Dynamic (ODV):** The worker’s sleep is sweet, whether he eats little or much. The rich person’s excess denies him sleep.
 - *Exegetical Note:* [EV 5:12]. Memorable contrast between the working person (הָעֹבֵד, Qal active participle of עָבַד H5647, ‘laborer/worker’; Swete LXX τοῦ δούλου ‘the servant’) and the wealthy person (הֶעָשִׁיר, H6223). Ironically plays on שָׂבָע (‘satiety/abundance,’ H7647) after לֹא־יִשְׂבַּע (‘not satisfied’) in v. 9: even when the rich man possesses surfeit—whether overfull stomach or anxious stockpiles—it refuses to grant rest (Hiphil participle מַנִּיחַ from נוּחַ/יָנַח H3240, ‘allow/permit,’ governing Qal infinitive לִישׁוֹן, יָשֵׁן H3462, ‘to sleep’; Swete οὐκ ἔστιν ἀφίων αὐτὸν τοῦ ὑπνῶσαι).
 - *Septuagint (Swete LXX):* `γλυκὺς ὕπνος τοῦ δούλου εἰ ὀλίγον καὶ εἰ πολὺ φάγεται, καὶ τῷ ἐμπλησθέντι τοῦ πλουτῆσαι οὐκ ἔστιν ἀφίων αὐτὸν τοῦ ὑπνῶσαι.`
 
@@ -911,7 +911,7 @@
 
 - **Analytical (OAV):** There-is [a] sickening [grievous] evil I have-seen under the sun: riches guarded [hoarded] by their owner to his own hurt [evil].
 - **Literary (OLV):** I have seen a sickening evil under the sun: wealth guarded by its owner to his own harm.
-- **Dynamic (ODV):** I have seen a sickening tragedy under the sun: wealth hoarded by its owner to his own ruin.
+- **Dynamic (ODV):** I saw a sickening evil under the sun: wealth hoarded by its owner to his own harm.
 - *Exegetical Note:* [EV 5:13]. Introduces a stark cautionary vignette (5:12–16) with the striking phrase רָעָה חוֹלָה (‘a sickening/grievous evil,’ feminine Qal participle of חָלָה H2470, ‘be sick/painful,’ recurring in v. 15; Swete LXX ἔστιν ἀρρωστία, ‘there is a malady’). Notice the bitter framing of רָעָה (‘evil’) at the start and לְרָעָתוֹ (‘to his own hurt/harm’) at the close. Qal passive participle שָׁמוּר (שָׁמַר H8104, ‘guarded/hoarded’) paired with לִבְעָלָיו (‘by/for its owner,’ plural-of-ownership בַּעַל H1167 with 3ms suffix) highlights possessive hoarding that turns destructive.
 - *Septuagint (Swete LXX):* `ἔστιν ἀρρωστία ἣν ἴδον ὑπὸ τὸν ἥλιον, πλοῦτον φυλασσόμενον τῷ παρ᾽ αὐτοῦ εἰς κακίαν αὐτῷ,`
 
@@ -920,7 +920,7 @@
 
 - **Analytical (OAV):** And those riches perished in [a] bad [evil] venture [task]; and he fathered [a] son, and there-is nothing in his hand.
 - **Literary (OLV):** That wealth vanished in an ill-fated enterprise; when he fathered a son, not a thing remained in his hand.
-- **Dynamic (ODV):** That fortune is wiped out in a disastrous venture, so when he has a son, there is nothing left in his hand to pass on.
+- **Dynamic (ODV):** That wealth is lost in a bad venture. When he has a son, nothing remains in his hand.
 - *Exegetical Note:* [EV 5:14]. First verse preserved in Qumran manuscript 4Q109 (4QQohᵃ, early Hasmonean script ~175–150 BCE, preserving portions of 5:13–17, DJD XVI), confirming a pre-Maccabean date for Ecclesiastes and a consonantal text closely aligned with MT. Qal qatal וְאָבַד (אָבַד H6, ‘perish/be lost’; Swete LXX future ἀπολεῖται) links with בְּעִנְיַן רָע (עִנְיָן H6045, ‘bad venture/unlucky enterprise,’ echoing ‘grievous task’ in 1:13; 4:8; Swete ἐν περισπασμῷ πονηρῷ). The closing clause וְאֵין בְּיָדוֹ מְאוּמָה (‘and there is nothing in his hand,’ מְאוּמָה H3972) poignantly leaves ambiguous whether the father’s hand is empty to bequeath or the newborn son’s hand is empty of inheritance.
 - *Septuagint (Swete LXX):* `καὶ ἀπολεῖται ὁ πλοῦτος ἐκεῖνος ἐν περισπασμῷ πονηρῷ, καὶ ἐγέννησεν υἱόν, καὶ οὐκ ἔστιν ἐν χειρὶ αὐτοῦ οὐδέν·`
 
@@ -929,7 +929,7 @@
 
 - **Analytical (OAV):** Just as he came-forth from [the] womb of his mother, naked he will-return to go as he came; and nothing will he carry from his toil that he may-take-along in his hand.
 - **Literary (OLV):** Just as he emerged from his mother’s womb, he will go back naked, the way he came; nothing from his toil will he bear off in his hand.
-- **Dynamic (ODV):** Naked as the day he left his mother’s womb, he will depart just as he came; he cannot take a single thing from all his hard labor to carry away in his hand.
+- **Dynamic (ODV):** Naked he came from his mother’s womb, and naked he leaves. He can carry nothing from his toil away in his hand.
 - *Exegetical Note:* [EV 5:15]. Extant in 4Q109 (5:13–17). Deeply echoes Job 1:21 (‘naked I came from my mother’s womb, and naked I will return there’). Adjective עָרוֹם (‘naked,’ H6174; Swete LXX γυμνός) stands at the pivot of the clause, modifying both arrival and departure. Verbal idiom יָשׁוּב לָלֶכֶת (‘he will go back/depart again,’ שׁוּב H7725 + לֶכֶת H3212) pairs with Hiphil jussive/yiqtol שֶׁיֹּלֵךְ (הָלַךְ/יָלַךְ H3212, ‘that he may carry away,’ Swete ἵνα πορευθῇ ἐν χειρὶ αὐτοῦ), contrasting starkly with the empty hand (בְּיָדוֹ) of v. 13.
 - *Septuagint (Swete LXX):* `καθὼς ἐξῆλθεν ἀπὸ γαστρὸς μητρὸς αὐτοῦ γυμνός, ἐπιστρέψει τοῦ πορευθῆναι ὡς ἥκει, καὶ οὐδὲν οὐ λήμψεται ἐν μόχθῳ αὐτοῦ, ἵνα πορευθῇ ἐν χειρὶ αὐτοῦ.`
 
@@ -938,7 +938,7 @@
 
 - **Analytical (OAV):** And also this [is] [a] sickening [grievous] evil: in-all-respects just as he came, so he will-go; and what gain [surplus] [is there] to him that he toils for the wind?
 - **Literary (OLV):** This too is a sickening evil: in every respect, as he arrived, so he departs; what gain belongs to the one who toils for the wind?
-- **Dynamic (ODV):** This, too, is a sickening tragedy: exactly as he came into the world, so he will leave it. What lasting gain does anyone get from toiling for the wind?
+- **Dynamic (ODV):** This, too, is a sickening evil: just as he came, so he goes. What lasting gain belongs to one who toils for the wind?
 - *Exegetical Note:* [EV 5:16]. Extant in 4Q109 (5:13–17). Repeats רָעָה חוֹלָה (‘sickening evil’) from v. 12 using feminine demonstrative זֹה (H2090, characteristic of Ecclesiastes: 2:2, 24; 5:15, 18; 7:23; 9:13). Compound conjunction כָּל־עֻמַּת (עֻמָּה H5980, ‘in exact parallel/every respect just as,’ Swete LXX ὥσπερ γάρ) is unique in Biblical Hebrew. Reprises the book’s guiding question with יִתְרוֹן (‘gain/surplus,’ H3504, 2nd of 2 occurrences in ch. 5) and vivid imagery שֶׁיַּעֲמֹל לָרוּחַ (‘that he toils for the wind,’ רוּחַ H7307, Swete εἰς ἄνεμον).
 - *Septuagint (Swete LXX):* `καί γε τοῦτο πονηρὰ ἀρρωστία· ὥσπερ γὰρ παρεγένετο, οὕτως καὶ ἀπελεύσεται· καὶ ἡ περισσεία αὐτῷ ᾗ μοχθεῖ εἰς ἄνεμον.`
 
@@ -947,7 +947,7 @@
 
 - **Analytical (OAV):** Also all his days in the darkness he eats, and he is-greatly vexed, and [has] his sickness and wrath [resentment].
 - **Literary (OLV):** All his days as well he eats in darkness, with heavy vexation, illness, and resentment.
-- **Dynamic (ODV):** Worse still, he eats all his meals in darkness, consumed by endless frustration, sickness, and bitter anger.
+- **Dynamic (ODV):** All his days he eats in darkness, with grief, sickness, and bitter anger.
 - *Exegetical Note:* [EV 5:17]. Extant in 4Q109 (5:13–17). Staccato, compressed clauses evoke a joyless miser dining alone in gloom (בַּחֹשֶׁךְ יֹאכֵל, H2822 + H398—literally ‘in the darkness he eats,’ contrasting starkly with the joyful eating of v. 17!). Strikingly, Swete LXX renders ἐν σκότει καὶ ἐν πένθει (‘in darkness and in mourning’), reflecting a consonantal reading אוֹבֵל/אֵבֶל (‘mourning’) rather than MT יֹאכֵל (‘eats’). The final triad combines Qal weqatal וְכָעַס (כָּעַס H3707, ‘is vexed,’ or noun כַּעַס ‘vexation’ as in Swete καὶ θυμῷ πολλῷ) with nouns וְחָלְיוֹ (‘his sickness,’ חֳלִי H2483) and וָקָצֶף (‘wrath/resentment,’ קֶצֶף H7110).
 - *Septuagint (Swete LXX):* `καί γε πᾶσαι αἱ ἡμέραι αὐτοῦ ἐν σκότει καὶ ἐν πένθει καὶ θυμῷ πολλῷ καὶ ἀρρωστίᾳ καὶ χόλῳ.`
 
@@ -959,7 +959,7 @@
 - *Ketiv/Qere:* Ketiv `חיו` / Qere `חַיָּיו`
 - **Analytical (OAV):** Behold what I have-seen—I: [it is] good, what [is] fitting [beautiful], to eat and to drink and to see good in all his toil at which he toils under the sun, [the] number of [the] days of his life that God has given to him, for that [is] his portion.
 - **Literary (OLV):** Look—this is what I have seen to be good and seemly: to eat and drink and savor good in all the toil at which a person labors under the sun, through the brief count of the days of his life that God gives him, for that is his portion.
-- **Dynamic (ODV):** Here is what I have seen to be good and fitting: to eat and drink and find real satisfaction in all the hard labor we do under the sun during the brief span of life God gives us, because that is our allotted share.
+- **Dynamic (ODV):** Here is what I saw to be good and fitting: eat, drink, and enjoy your toil under the sun during the brief life God gives. That is your share.
 - *Exegetical Note:* [EV 5:18]. Final verse in the 5:13–17 extant range of 4Q109 (4QQohᵃ, DJD XVI). Masoretic Ketiv/Qere #3 of 3 in ch. 5: Ketiv writes defective חיו (flagged by WLC as agreeing with Codex Leningradensis against BHS), whereas Masoretic Qere reads standard plural חַיָּיו (‘his life,’ חַי H2416 plural); primary text follows Qere. Fourth of Qoheleth’s seven recurring joy refrains (cf. 2:24–26; 3:12–13, 22; 8:15; 9:7–10; 11:7–10). Combines טוֹב (‘good,’ H2896) and יָפֶה (‘fitting/beautiful,’ H3303; Swete LXX ἀγαθὸν ὅ ἐστιν καλόν), punctuated by a paseq in WLC before מִסְפַּר יְמֵי־חַיָּיו (accusative of duration: ‘the numbered/brief days of his life’). Articular הָאֱלֹהִים (‘God,’ H430) frames life and חֶלְקוֹ (‘his portion,’ H2506, Swete μερὶς αὐτοῦ) as sovereign gift.
 - *Septuagint (Swete LXX):* `Ἰδοὺ ἴδον ἐγὼ ἀγαθὸν ὅ ἐστιν καλόν, τοῦ φαγεῖν καὶ τοῦ πιεῖν καὶ τοῦ ἰδεῖν ἀγαθωσύνην ἐν παντὶ μόχθῳ αὐτοῦ ᾧ ἐὰν μοχθῇ ὑπὸ τὸν ἥλιον ἀριθμὸν ἡμερῶν ζωῆς αὐτοῦ ὧν ἔδωκεν αὐτῷ ὁ θεός· ὅτι αὐτὸ μερὶς αὐτοῦ.`
 
@@ -968,7 +968,7 @@
 
 - **Analytical (OAV):** Also every human to whom God has given riches and possessions, and has empowered him to eat from it, and to take-up his portion, and to rejoice in his toil—this [is] [the] gift of God.
 - **Literary (OLV):** So too, whenever God grants someone wealth and holdings and empowers him to enjoy them, to take up his portion and be glad in his toil—this is the gift of God.
-- **Dynamic (ODV):** Furthermore, whenever God gives someone wealth and possessions and also grants them the power to enjoy those blessings, to accept their share, and to take joy in their work—that is a gift from God.
+- **Dynamic (ODV):** When God gives someone wealth and possessions, with power to enjoy them, accept your share and rejoice in your toil. This is God’s gift.
 - *Exegetical Note:* [EV 5:19]. No Qumran witness survives for 5:18–19. Directly sets up the dark contrast of 6:2 using the exact same vocabulary: עֹשֶׁר וּנְכָסִים (‘wealth and possessions,’ Aramaizing נְכָסִים H5233; cf. 2 Chr 1:11–12; Swete LXX πλοῦτον καὶ ὑπάρχοντα) and Hiphil וְהִשְׁלִיטוֹ (‘and has empowered/enabled him,’ שָׁלַט H7980; Swete ἐξουσίασεν). Note that מִמֶּנּוּ (‘from it’) bears the 3ms pronominal suffix referring collectively to the wealth (despite homonymy with 1cp ‘from us’). Employs both articular הָאֱלֹהִים in the opening clause and anarthrous אֱלֹהִים (H430, 2nd of 2 anarthrous uses in ch. 5) in the closing predicate זֹה מַתַּת אֱלֹהִים הִיא (‘this is the gift of God,’ echoing 3:13 verbatim; Swete τοῦτο δόμα θεοῦ ἐστίν).
 - *Septuagint (Swete LXX):* `καί γε πᾶς ἄνθρωπος ᾧ ἔδωκεν αὐτῷ ὁ θεὸς πλοῦτον καὶ ὑπάρχοντα, καὶ ἐξουσίασεν αὐτῶν, φαγεῖν ἀπ᾽ αὐτοῦ καὶ λαβεῖν τὸ μέρος αὐτοῦ καὶ τοῦ εὐφρανθῆναι ἐν μόχθῳ αὐτοῦ, τοῦτο δόμα θεοῦ ἐστίν.`
 
@@ -977,7 +977,7 @@
 
 - **Analytical (OAV):** For he will not much remember the days of his life, because God keeps-[him]-occupied [answers] with [the] joy of his heart.
 - **Literary (OLV):** For he will seldom dwell on the days of his life, because God keeps him busied with the gladness of his heart.
-- **Dynamic (ODV):** Such a person will not spend their time brooding over the fleeting days of life, because God keeps their mind gladly absorbed in the joy of their heart.
+- **Dynamic (ODV):** Such a person seldom broods over life’s brief days, because God fills him with joy of heart.
 - *Exegetical Note:* [EV 5:20]. Celebrated lexical crux centered on Hiphil participle מַעֲנֶה. Two homographic roots yield distinct nuances: (1) עָנָה II (H6031a, ‘keep occupied/preoccupied’)—supported directly by Swete LXX ὅτι ὁ θεὸς περισπᾷ αὐτὸν ἐν εὐφροσύνῃ καρδίας αὐτοῦ (using the exact verb περισπάω that renders עָנָה II in 1:13 and 3:10!), creating a striking theological reversal of the ‘grievous preoccupation’ (עִנְיַן רָע) of 1:13: God transforms anxious obsession into joyful absorption; and (2) עָנָה I (H6030, ‘answer, respond, approve’), yielding ‘because God answers him with the joy of his heart.’ In clause 1, לֹא הַרְבֵּה יִזְכֹּר (‘will not much remember/brood over’—Swete reads οὐκ ἄλλα μνησθήσεται) captures how God-given joy frees mortals from obsessive fixation on life’s brevity.
 - *Septuagint (Swete LXX):* `ὅτι οὐκ ἄλλα μνησθήσεται τὰς ἡμέρας τῆς ζωῆς αὐτοῦ· ὅτι ὁ θεὸς περισπᾷ αὐτὸν ἐν εὐφροσύνῃ καρδίας αὐτοῦ.`
 
@@ -990,7 +990,7 @@
 
 - **Analytical (OAV):** There-is [an] evil that I have-seen under the sun, and heavy [great] [is] it upon humankind:
 - **Literary (OLV):** There is an evil I have observed under the sun, and it presses heavily on humankind:
-- **Dynamic (ODV):** I have seen another tragedy under the sun, and it weighs heavily on humanity:
+- **Dynamic (ODV):** I saw another evil under the sun, weighing heavily on humanity.
 - *Exegetical Note:* Masoretic chapter start (sole paragraph break in ch. 6; 12 prose verses, 170 WLC tokens, 1 Masoretic Ketiv/Qere pair at v. 10, 2 occurrences of articular הָאֱלֹהִים H430 [both in v. 2], 5 occurrences of הֶבֶל H1892 [vv. 2, 4, 9, 11, 12], zero occurrences of the Tetragrammaton). Note also a major Swete LXX versification boundary at the end of the chapter: Swete Ecc.6 contains only 11 verses, moving MT 6:11b and all of MT 6:12 into Swete Ecc.7:1. Among the Dead Sea Scrolls, early Hasmonean 4Q109 (4QQohᵃ, ~175–150 BCE, DJD XVI) preserves fragments of 6:1, 6:3–8, and 6:12 (continuing into 7:6); no Qumran witness survives for 6:2 or 6:9–11. Adjective רַבָּה (רַב H7227, agreeing with feminine רָעָה ‘evil/tragedy’; Swete LXX πολλή ἐστιν ὑπὸ τὸν ἄνθρωπον) denotes both ‘widespread/common’ and ‘heavy/burdensome’ upon humanity (עַל־הָאָדָם; cf. 8:6).
 - *Septuagint (Swete LXX):* `Ἔστιν πονηρία ἣν ἴδον ὑπὸ τὸν ἥλιον, καὶ πολλή ἐστιν ὑπὸ τὸν ἄνθρωπον·`
 
@@ -999,7 +999,7 @@
 
 - **Analytical (OAV):** [a] man to whom God gives riches and possessions and honor, and he is not lacking for his soul [self] of all that he desires, yet God does not empower him to eat from it, for [a] foreign [strange] man eats it. This [is] vapor, and an evil malady [sickness] [is] it.
 - **Literary (OLV):** someone to whom God grants wealth, holdings, and honor, leaving him short of nothing his soul craves—yet God does not give him leave to enjoy it, and an outsider consumes it instead. This is vapor and an evil sickness.
-- **Dynamic (ODV):** God grants someone wealth, possessions, and honor, so they lack nothing their heart could ever crave—yet God does not give them the ability to enjoy any of it; instead, a stranger ends up enjoying it. This is fleeting vapor and a cruel affliction.
+- **Dynamic (ODV):** God gives someone wealth, possessions, and honor, so he lacks nothing he craves. Yet God denies him the power to enjoy it, and a stranger consumes it. This is vapor and a cruel sickness.
 - *Exegetical Note:* No Qumran witness survives for 6:2. Deliberate dark mirror of 5:18, pairing the same two occurrences of articular הָאֱלֹהִים (‘God,’ H430—the only divine references in ch. 6), the triad עֹשֶׁר וּנְכָסִים וְכָבוֹד (‘riches, possessions, and honor,’ echoing Solomon’s prayer in 2 Chr 1:11–12; Swete LXX πλοῦτον καὶ ὑπάρχοντα καὶ δόξαν), and negated Hiphil וְלֹא־יַשְׁלִיטֶנּוּ (‘yet God does not empower him,’ שָׁלַט H7980). Punctuated by a paseq in WLC; note that מִמֶּנּוּ (‘from it’) carries the 3ms suffix referring to the wealth (homonymous with 1cp). Adjective נָכְרִי (‘foreign/strange,’ H5237; Swete ἀνὴρ ξένος) denotes an outsider unrelated to the earner. Closes with the 1st of 5 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 6 paired with חֳלִי רָע (‘an evil sickness/affliction,’ H2483 + H7451, echoing רָעָה חוֹלָה in 5:12, 15).
 - *Septuagint (Swete LXX):* `ἀνὴρ ᾧ δώσει αὐτῷ ὁ θεὸς πλοῦτον καὶ ὑπάρχοντα καὶ δόξαν, καὶ οὐκ ἔστιν ὑστερῶν τῇ ψυχῇ αὐτοῦ ἀπὸ πάντων ὧν ἐπιθυμήσει· καὶ οὐκ ἐξουσιάσει αὐτῷ ὁ θεὸς τοῦ φαγεῖν ἀπ᾽ αὐτοῦ, ὅτι ἀνὴρ ξένος φάγεται αὐτόν. τοῦτο ματαιότης καὶ ἀρρωστία πονηρά ἐστιν.`
 
@@ -1008,7 +1008,7 @@
 
 - **Analytical (OAV):** If [a] man fathers [a] hundred and lives many years, and many as [the] days of his years may-be, yet his soul [appetite] is not satisfied from the good, and also [a] burial is not his—I say, “Better than he [is] the stillborn-child!”
 - **Literary (OLV):** Even if a man sires a hundred children and lives many years—long as the count of his years may run—yet his soul takes no fill of good, and no burial is given him either, I say a stillborn child is better off than he.
-- **Dynamic (ODV):** Even if a man fathers a hundred children and lives a very long life, no matter how many years he has, if his heart is never satisfied with good things and he does not even receive a proper burial, I say a stillborn child is better off than he is.
+- **Dynamic (ODV):** Even if a man fathers a hundred children and lives many years, what does it matter if he never enjoys good or receives a burial? I say a stillborn child is better off than he.
 - *Exegetical Note:* Extant in 4Q109 (6:3–8, DJD XVI). Pushes the thought experiment of v. 2 to hyperbolic extremes—traditional covenant blessings of abundant offspring (מֵאָה, ‘a hundred [children],’ H3967, elliptical with Hiphil יוֹלִיד ‘fathers’) and extreme longevity—yet emptied of joy (נַפְשׁוֹ לֹא־תִשְׂבַּע מִן־הַטּוֹבָה, H5315 + H7646, with a WLC paseq inside the clause). The clause וְגַם־קְבוּרָה לֹא־הָיְתָה לּוֹ (‘and also a burial was not his,’ קְבוּרָה H6900; Swete LXX καί γε ταφὴ οὐκ ἐγένετο αὐτῷ) most naturally caps the miser’s unloved tragedy (dying without an honorable burial was a supreme ancient Near Eastern disgrace, cf. Jer 22:19), though some interpreters read it concessively of the stillborn child (‘even though it has no burial’). Rare noun הַנָּפֶל (נֵפֶל H5309, ‘stillborn child/untimely birth,’ occurring only here, Job 3:16, and Ps 58:9; Swete τὸ ἔκτρωμα) is pronounced better off than him (3ms מִמֶּנּוּ, ‘than he’).
 - *Septuagint (Swete LXX):* `ἐὰν γεννήσῃ ἀνὴρ ἑκατόν, καὶ ἔτη πολλὰ ζήσεται, καὶ πλῆθος ὅ τι ἔσονται ἡμέραι ἐτῶν αὐτοῦ, καὶ ψυχὴ αὐτοῦ οὐ πλησθήσεται ἀπὸ τῆς ἀγαθωσύνης, καί γε ταφὴ οὐκ ἐγένετο αὐτῷ, εἶπα Ἀγαθὸν ὑπὲρ αὐτὸν τὸ ἔκτρωμα·`
 
@@ -1017,7 +1017,7 @@
 
 - **Analytical (OAV):** For in vapor it comes and in darkness it goes, and in darkness its name is-covered;
 - **Literary (OLV):** For it comes in vapor and departs in darkness, and in darkness its name is shrouded;
-- **Dynamic (ODV):** For a stillborn child arrives like a wisp of vapor and departs in darkness, and in darkness its name is hidden away.
+- **Dynamic (ODV):** It comes in vapor and leaves in darkness. In darkness its name is hidden.
 - *Exegetical Note:* Extant in 4Q109 (6:3–8). Haunting, rhythmic description of the stillborn child’s brief passage (6:4–5). Articular בַהֶבֶל (2nd of 5 occurrences of הֶבֶל H1892 in ch. 6; Swete LXX ἐν ματαιότητι) literally means ‘in vapor/breath/nothingness,’ paired with doubled בַחֹשֶׁךְ (‘in darkness,’ H2822) and Pual yiqtol יְכֻסֶּה (כָּסָה H3680, ‘is covered/concealed,’ Swete καλυφθήσεται): having never received a public name, the child escapes all earthly disappointment.
 - *Septuagint (Swete LXX):* `ὅτι ἐν ματαιότητι ἦλθεν καὶ ἐν σκότει πορεύεται, καὶ ἐν σκότει ὄνομα αὐτοῦ καλυφθήσεται,`
 
@@ -1026,7 +1026,7 @@
 
 - **Analytical (OAV):** also [the] sun it has not seen and has not known; rest [belongs] to this-one more than to that-one.
 - **Literary (OLV):** moreover, it has never seen the sun nor known anything, yet this one has more rest than that one.
-- **Dynamic (ODV):** It has never even seen the sun or known anything of this world, yet it enjoys more rest than that wealthy man.
+- **Dynamic (ODV):** It never saw the sun or knew anything. Yet it has more rest than that man.
 - *Exegetical Note:* Extant in 4Q109 (6:3–8). ‘Seeing the sun’ (שֶׁמֶשׁ לֹא־רָאָה) is a poignant Hebrew idiom for earthly life (cf. 7:11; 11:7). Crucially, נַחַת (H5183) here is homograph נַחַת I from נוּחַ (‘rest, quietness,’ matching 4:6 and Swete LXX ἀναπαύσεις), distinct from homograph נַחַת II (‘descent’). Masoretic accents place atnah after יָדָע (‘nor known [anything]’), opening a crisp nominal clause נַחַת לָזֶה מִזֶּה (‘rest belongs to this one [the stillborn] rather than that one [the joyless rich man]’), whereas Swete LXX construes ἀναπαύσεις as the direct object of οὐκ ἔγνω (‘and knew no rest—for this one above that one’).
 - *Septuagint (Swete LXX):* `καί γε ἥλιον οὐκ εἶδεν, καὶ οὐκ ἔγνω ἀναπαύσεις τούτῳ ὑπὲρ τοῦτον.`
 
@@ -1035,7 +1035,7 @@
 
 - **Analytical (OAV):** And even-if he lived [a] thousand years twice-over yet good he did not see—do not all go to one place?
 - **Literary (OLV):** Even should he live a thousand years twice over yet never see good, do not all arrive at one place?
-- **Dynamic (ODV):** Even if he were to live two thousand years without ever enjoying what is good—after all, does not everyone end up in the very same place?
+- **Dynamic (ODV):** Even if he lives two thousand years without seeing good, do not all go to the same place?
 - *Exegetical Note:* Extant in 4Q109 (6:3–8). Counterfactual conjunction וְאִלּוּ (אִלּוּ H432, ‘even if/though’) is a Late Biblical Hebrew particle occurring only twice in the Old Testament (here and Esth 7:4). Dual פַּעֲמַיִם (פַּעַם H6471, ‘twice’) multiplies a thousand years to two thousand—more than double Methuselah’s lifespan (Gen 5:27; Swete LXX curiously renders χιλίων ἐτῶν καθόδους, ‘courses/descents of a thousand years’). The closing rhetorical question הֲלֹא אֶל־מָקוֹם אֶחָד הַכֹּל הוֹלֵךְ echoes 3:20 verbatim in theme: the grave/dust equalizes every lifespan.
 - *Septuagint (Swete LXX):* `καὶ εἰ ἔζησεν χιλίων ἐτῶν καθόδους, καὶ ἀγαθωσύνην οὐκ εἶδεν, μὴ οὐκ εἰς τόπον ἕνα πορεύεται;`
 
@@ -1046,7 +1046,7 @@
 
 - **Analytical (OAV):** All [the] toil of humankind [is] for his mouth, and yet the appetite [soul] is not filled.
 - **Literary (OLV):** All human toil is for the mouth, yet the appetite goes unfilled.
-- **Dynamic (ODV):** All human labor goes toward feeding the mouth, yet the appetite is never satisfied.
+- **Dynamic (ODV):** All human toil is for the mouth, yet the appetite stays unfilled.
 - *Exegetical Note:* Extant in 4Q109 (6:3–8). Crisp gnomic maxim shifting from the stillborn vignette to universal human craving (6:7–9). Pairs concrete פֶּה (‘mouth,’ H6310) with הַנֶּפֶשׁ (נֶפֶשׁ H5315 in its core physical sense ‘throat, appetite, craving’; cf. Prov 16:26; Isa 5:14; Swete LXX ἡ ψυχή) and Niphal yiqtol תִמָּלֵא (מָלֵא H4390, ‘be filled,’ echoing the unfilled sea and ear of 1:7–8).
 - *Septuagint (Swete LXX):* `πᾶς μόχθος ἀνθρώπου εἰς στόμα αὐτοῦ, καί γε ἡ ψυχὴ οὐ πληρωθήσεται.`
 
@@ -1055,7 +1055,7 @@
 
 - **Analytical (OAV):** For what advantage [surplus] [has] the wise-person over the fool? What [has] the poor-person knowing to walk before the living?
 - **Literary (OLV):** What advantage does the wise person hold over the fool? What gain has the poor person who knows how to walk before the living?
-- **Dynamic (ODV):** So what real edge does the wise person have over the fool? What advantage does the poor person gain by knowing how to carry themselves in front of the living?
+- **Dynamic (ODV):** What edge does the wise hold over the fool? What gain has the poor who knows how to walk before the living?
 - *Exegetical Note:* Final verse in the 6:3–8 extant range of 4Q109 (4QQohᵃ, DJD XVI). Noun יוֹתֵר (H3148, cognate with יִתְרוֹן, ‘advantage/surplus’; Swete LXX περισσεία) governs both rhetorical questions. In clause 2, Qal participle יוֹדֵעַ (‘knowing’) + לַהֲלֹךְ נֶגֶד הַחַיִּים (‘to walk before the living’—i.e., to navigate social life shrewdly and decorously among contemporaries, חַי H2416 plural ‘the living’; Swete renders the second clause causally: διότι ὁ πένης οἶδεν πορευθῆναι κατέναντι τῆς ζωῆς, ‘because the poor knows how to walk before life’) probes whether even prudent survival skills yield lasting surplus.
 - *Septuagint (Swete LXX):* `ὅτι περισσεία τῷ σοφῷ ὑπὲρ τὸν ἄφρονα, διότι ὁ πένης οἶδεν πορευθῆναι κατέναντι τῆς ζωῆς.`
 
@@ -1064,7 +1064,7 @@
 
 - **Analytical (OAV):** Better [is] [the] sight of [the] eyes than [the] wandering of appetite [soul]. Also this [is] vapor and [a] chasing [herding] of wind.
 - **Literary (OLV):** Better the sight of the eyes than roaming desire. This too is vapor and a chase after wind.
-- **Dynamic (ODV):** It is far better to enjoy what is right in front of your eyes than to let your cravings drift endlessly. Yet this, too, is fleeting vapor—like grasping at the wind.
+- **Dynamic (ODV):** Better to enjoy what the eyes see than let craving wander. This, too, is vapor, chasing the wind.
 - *Exegetical Note:* No Qumran witness survives for 6:9–11. Contrasts מַרְאֵה עֵינַיִם (‘sight of the eyes,’ מַרְאֶה H4758 + עַיִן H5869—contentment with present reality) against הֲלָךְ־נָפֶשׁ (Qal infinitive construct of הָלַךְ H1980 + נֶפֶשׁ H5315, ‘wandering of appetite/restless longing’; Swete LXX ἀγαθὸν ὅραμα ὀφθαλμῶν ὑπὲρ πορευόμενον ψυχῇ). Concludes with the 3rd of 5 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 6 and the 7th and final occurrence in Ecclesiastes of the signature refrain רְעוּת רוּחַ (‘chasing/herding of wind,’ H7469; cf. 1:14; 2:11, 17, 26; 4:4, 6).
 - *Septuagint (Swete LXX):* `ἀγαθὸν ὅραμα ὀφθαλμῶν ὑπὲρ πορευόμενον ψυχῇ· καί γε τοῦτο ματαιότης καὶ προαίρεσις πνεύματος.`
 
@@ -1074,7 +1074,7 @@
 - *Ketiv/Qere:* Ketiv `שהתקיף` / Qere `שֶׁתַּקִּיף`
 - **Analytical (OAV):** What has-been already has-been-called its name, and it-is-known what he [is]—humankind [mortal]—and he is not able to contend-in-judgment with [the One] who [is] stronger than he.
 - **Literary (OLV):** Whatever exists has already received its name, and what a mortal is lies plainly known; he cannot plead a case against One stronger than he.
-- **Dynamic (ODV):** Everything that exists has already been named long ago, and everyone knows what a mortal human being is—no one can argue a case against the One who is far stronger than they are.
+- **Dynamic (ODV):** Whatever exists was already named, and what a mortal is stands known. No one can argue with One stronger than himself.
 - *Exegetical Note:* Masoretic Ketiv/Qere #1 of 1 in ch. 6: Ketiv writes שהתקיף (שֶׁהַתַּקִּיף, retaining the definite article הַ after relative שֶׁ־, ‘the one who is mighty/stronger’), whereas Masoretic Qere reads syncopated שֶׁתַּקִּיף (תַּקִּיף H8623, Aramaizing hapax adjective in OT Hebrew meaning ‘mighty/stronger,’ cognate with verb תָּקַף in 4:12; Swete LXX μετὰ τοῦ ἰσχυροῦ ὑπὲρ αὐτόν); primary text follows Qere. No Qumran witness survives for 6:9–11. Opens with כְּבָר (‘already,’ H3528, exclusive to Eccl) + Niphal נִקְרָא שְׁמוֹ (‘its name has been called,’ signifying sovereign predetermination). Clause 2 echoes Gen 2–3: וְנוֹדָע אֲשֶׁר־הוּא אָדָם (‘it is known what he is—merely adam, mortal earthling’). Legal infinitive לָדִין (דִּין H1777, ‘contend in lawsuit/dispute,’ Swete κριθῆναι) evokes Job’s futile desire to summon God to court (Job 9:32; 40:2).
 - *Septuagint (Swete LXX):* `Εἴ τι ἐγένετο, ἤδη κέκληται ὄνομα αὐτοῦ, καὶ ἐγνώσθη ὅ ἐστιν ἄνθρωπος, καὶ οὐ δυνήσεται κριθῆναι μετὰ τοῦ ἰσχυροῦ ὑπὲρ αὐτόν·`
 
@@ -1083,7 +1083,7 @@
 
 - **Analytical (OAV):** For there-are many words [things] multiplying vapor; what advantage [surplus] [is there] for humankind?
 - **Literary (OLV):** For many words multiply vapor; what advantage does that yield to humankind?
-- **Dynamic (ODV):** The more words people pile up, the more empty vapor they produce; what advantage does any of it bring to humanity?
+- **Dynamic (ODV):** Many words only multiply vapor. What advantage does that bring humanity?
 - *Exegetical Note:* No Qumran witness survives for 6:9–11. Polyvalent דְּבָרִים (‘words/things,’ H1697) fits the legal-disputation context of v. 10 as ‘many words’ (matching Swete LXX λόγοι πολλοί) while also embracing human affairs broadly. Wordplay on רָבָה (H7235, Hiphil infinitive absolute הַרְבֵּה + Hiphil participle מַרְבִּים, ‘many ... multiplying’) intensifies the 4th of 5 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 6. Swete LXX versification split: Swete Ecc.6:11 contains only MT 6:11a (ὅτι εἰσὶν λόγοι πολλοὶ πληθύνοντες ματαιότητα), moving the closing question מַה־יֹּתֵר לָאָדָם (‘what advantage is there for humankind?’—יֹתֵר H3148) to open Swete Ecc.7:1 (τί περισσὸν τῷ ἀνθρώπῳ;).
 - *Septuagint (Swete LXX):* `ὅτι εἰσὶν λόγοι πολλοὶ πληθύνοντες ματαιότητα.`
 
@@ -1092,7 +1092,7 @@
 
 - **Analytical (OAV):** For who knows what [is] good for humankind in life, [the] number of [the] days of [the] life of his vapor, which he spends like the shadow? For who can-tell humankind what will-be after him under the sun?
 - **Literary (OLV):** Who knows what is truly good for a mortal while he lives his brief count of vaporous days, spent like a passing shadow? And who can tell him what will unfold after him under the sun?
-- **Dynamic (ODV):** After all, who really knows what is best for people in this life, during the few fleeting days of a life like vapor, spent like a passing shadow? And who can tell anyone what will happen under the sun after they are gone?
+- **Dynamic (ODV):** Who knows what is good for mortals during the brief days of a vaporous life, spent like a shadow? Who can tell what happens under the sun after them?
 - *Exegetical Note:* Critical Swete LXX versification shift: Swete Ecc.7:1 incorporates MT 6:11b together with all of MT 6:12 (τί περισσὸν τῷ ἀνθρώπῳ; ὅτι τίς οἶδεν ἀγαθὸν τῷ ἀνθρώπῳ ἐν τῇ ζωῇ, ἀριθμὸν ἡμερῶν ζωῆς ματαιότητος αὐτοῦ; καὶ ἐποίησεν αὐτὰ ἐν σκιᾷ· ὅτι τίς ἀπαγγελεῖ τῷ ἀνθρώπῳ τί ἔσται ὀπίσω αὐτοῦ ὑπὸ τὸν ἥλιον;), leaving Swete Ecc.6 with 11 verses and shifting every verse of MT chapter 7 (7:1–29) to Swete Ecc.7:2–30. First verse in the 6:12–7:6 extant range of 4Q109 (4QQohᵃ, DJD XVI). Structurally, 6:12 forms the hinge between the two halves of Ecclesiastes: its twin questions—‘who knows what is good?’ (answered by the ‘better-than’ proverbs of 7:1–12) and ‘who can tell what will be after him?’ (echoed in 7:14; 8:7)—seal 1:1–6:12. Idiomatic וְיַעֲשֵׂם כַּצֵּל (‘and he spends/makes them like a shadow,’ עָשָׂה H6213 + צֵל H6738; cf. Ps 102:12; 144:4) pairs with the 5th of 5 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 6.
 
 # Ecclesiastes — Chapter 7
@@ -1104,7 +1104,7 @@
 
 - **Analytical (OAV):** Better [good] [is] [a] name than good oil, / and [the] day of death than [the] day of one’s being-born.
 - **Literary (OLV):** Better a good name than choice oil, / and the day of death than the day of birth.
-- **Dynamic (ODV):** A good reputation is worth more than costly perfume, / and the day of death surpasses the day of birth.
+- **Dynamic (ODV):** A good name beats fine perfume, / and the day of death beats the day of birth.
 - *Exegetical Note:* Masoretic chapter start (sole paragraph break in ch. 7; 29 verses—12 poetic verses in 7:1–12 followed by 17 prose verses in 7:13–29—330 WLC tokens, 1 Masoretic Ketiv/Qere pair at v. 22, 5 occurrences of אֱלֹהִים H430 [4 articular, 1 anarthrous at v. 18], 2 occurrences of הֶבֶל H1892 [vv. 6, 15], zero occurrences of the Tetragrammaton). Critical Swete LXX shift: because Swete Ecc.7:1 absorbs MT 6:11b–12, every verse of MT chapter 7 (7:1–29) corresponds to Swete Ecc.7:2–30 (here MT 7:1 = Swete Ecc.7:2: Ἀγαθὸν ὄνομα ὑπὲρ ἔλαιον ἀγαθόν, καὶ ἡμέρα τοῦ θανάτου ὑπὲρ ἡμέραν γεννήσεως). Among the Dead Sea Scrolls, early Hasmonean 4Q109 (4QQohᵃ, ~175–150 BCE, DJD XVI) preserves portions of 7:1–6 (continuing from 6:12), 7:7–10, and 7:19–20; no Qumran witness survives for 7:11–18 or 7:21–29. Opens the 12-verse ‘Better-Than’ (Ṭôb) Proverbial Poem (7:1–12) with dazzling Hebrew paronomasia—טוֹב שֵׁם מִשֶּׁמֶן טוֹב (ṭôb šēm miššemen ṭôb, ‘name’ H8034 vs. ‘oil/ointment’ H8081)—paired with a startling second line contrasting the day of death with Niphal infinitive הִוָּלְדוֹ (‘his being born,’ יָלַד H3205): only at death is a reputation sealed and mortal toil finished.
 - *Septuagint (Swete LXX):* `τί περισσὸν τῷ ἀνθρώπῳ; ὅτι τίς οἶδεν ἀγαθὸν τῷ ἀνθρώπῳ ἐν τῇ ζωῇ, ἀριθμὸν ἡμερῶν ζωῆς ματαιότητος αὐτοῦ; καὶ ἐποίησεν αὐτὰ ἐν σκιᾷ· ὅτι τίς ἀπαγγελεῖ τῷ ἀνθρώπῳ τί ἔσται ὀπίσω αὐτοῦ ὑπὸ τὸν ἥλιον;`
 
@@ -1113,7 +1113,7 @@
 
 - **Analytical (OAV):** Better [good] to go to [a] house of mourning / than to go to [a] house of feasting [drinking], / because that [is] [the] end of every human, / and the living will-lay [give] [it] to his heart.
 - **Literary (OLV):** Better to enter a house of mourning / than to go to a banquet hall; / for that is the end of every mortal, / and the living will set it upon his heart.
-- **Dynamic (ODV):** It is better to visit a house in mourning / than to attend a house of feasting, / for death is the destiny waiting for every person, / and the living should take that truth to heart.
+- **Dynamic (ODV):** Better to visit a house of mourning / than a banquet hall. / Death is every person’s end, / and the living should take it to heart.
 - *Exegetical Note:* MT 7:2 = Swete LXX Ecc.7:3 (ἀγαθὸν πορευθῆναι εἰς οἶκον πένθους ἢ ὅτι πορευθῆναι εἰς οἶκον πότου, καθότι τοῦτο τέλος παντὸς ἀνθρώπου, καὶ ὁ ζῶν δώσει ἀγαθὸν εἰς καρδίαν αὐτοῦ—Swete explicitly supplies ἀγαθόν as object of δώσει). Extant in 4Q109 (6:12–7:6). Contrasts בֵּית־אֵבֶל (‘house of mourning,’ בַּיִת H1004 + אֵבֶל H60) with בֵּית מִשְׁתֶּה (‘house of drinking/feasting,’ מִשְׁתֶּה H4960). Late Hebrew סוֹף (‘end,’ H5490; cf. 3:11; 12:13) grounds the proverb in sober awareness of mortality: הַחַי (‘the living,’ חַי H2416) gains moral clarity when facing the end.
 - *Septuagint (Swete LXX):* `Ἀγαθὸν ὄνομα ὑπὲρ ἔλαιον ἀγαθόν, καὶ ἡμέρα τοῦ θανάτου ὑπὲρ ἡμέραν γεννήσεως.`
 
@@ -1122,7 +1122,7 @@
 
 - **Analytical (OAV):** Better [good] [is] sorrow [vexation] than laughter, / for by sadness [badness] of face [the] heart becomes-good.
 - **Literary (OLV):** Better is grief than laughter, / for through a sober face the heart grows well.
-- **Dynamic (ODV):** Sorrow is better than laughter, / for a solemn face can do the heart real good.
+- **Dynamic (ODV):** Sorrow beats laughter, / for a solemn face improves the heart.
 - *Exegetical Note:* MT 7:3 = Swete LXX Ecc.7:4 (ἀγαθὸν θυμὸς ὑπὲρ γέλωτα, ὅτι ἐν κακίᾳ προσώπου ἀγαθυνθήσεται, dropping the closing subject ‘heart’). Extant in 4Q109 (6:12–7:6). Here כַּעַס (H3708; contrast ‘anger’ in v. 9) signifies sober grief or gravity, set over against שְׂחֹק (‘laughter,’ H7814; cf. 2:2; 7:6). Line 2 hinges on an ironic Hebrew paradox: בְרֹעַ פָּנִים (‘by badness/sadness of face,’ רֹעַ H7455, cf. Neh 2:2) produces יִיטַב לֵב (‘a heart becomes good/improved/glad,’ יָטַב H3190)—serious reflection matures the inner self.
 - *Septuagint (Swete LXX):* `ἀγαθὸν πορευθῆναι εἰς οἶκον πένθους ἢ ὅτι πορευθῆναι εἰς οἶκον πότου, καθότι τοῦτο τέλος παντὸς ἀνθρώπου, καὶ ὁ ζῶν δώσει ἀγαθὸν εἰς καρδίαν αὐτοῦ.`
 
@@ -1131,7 +1131,7 @@
 
 - **Analytical (OAV):** [The] heart of [the] wise [is] in [the] house of mourning, / but [the] heart of fools [is] in [the] house of mirth [joy].
 - **Literary (OLV):** The heart of the wise stays in the house of mourning, / the heart of fools in the house of revelry.
-- **Dynamic (ODV):** The minds of the wise dwell on the house of mourning, / while the minds of fools linger in the house of merriment.
+- **Dynamic (ODV):** The heart of the wise lingers in the house of mourning, / the heart of fools in the house of pleasure.
 - *Exegetical Note:* MT 7:4 = Swete LXX Ecc.7:5 (καρδία σοφῶν ἐν οἴκῳ πένθους, καὶ καρδία ἀφρόνων ἐν οἴκῳ εὐφροσύνης). Extant in 4Q109 (6:12–7:6). Tight 4-beat|4-beat antithetic bicolon echoing v. 2’s בֵּית אֵבֶל (‘house of mourning’) and contrasting חֲכָמִים (‘wise,’ H2450) with כְּסִילִים (‘fools,’ H3684). Whereas Qoheleth commends God-given שִׂמְחָה (‘joy,’ H8057) in 5:19 and 8:15, here בֵּית שִׂמְחָה depicts mindless, escapist carousing that refuses to face mortality.
 - *Septuagint (Swete LXX):* `ἀγαθὸν θυμὸς ὑπὲρ γέλωτα, ὅτι ἐν κακίᾳ προσώπου ἀγαθυνθήσεται·`
 
@@ -1140,7 +1140,7 @@
 
 - **Analytical (OAV):** Better [good] to hear [the] rebuke of [a] wise-person / than [for] [a] person [to be] hearing [the] song of fools.
 - **Literary (OLV):** Better to hear the rebuke of the wise / than to be the one hearing a fool’s song.
-- **Dynamic (ODV):** It is far better to listen to the rebuke of someone wise / than to sit listening to the hollow songs of fools.
+- **Dynamic (ODV):** Better to hear a wise person’s rebuke / than listen to a fool’s song.
 - *Exegetical Note:* MT 7:5 = Swete LXX Ecc.7:6 (ἀγαθὸν τὸ ἀκοῦσαι ἐπιτίμησιν σοφοῦ ὑπὲρ ἄνδρα ἀκούοντα ᾆσμα ἀφρόνων). Extant in 4Q109 (6:12–7:6). Echoes traditional wisdom’s high esteem for constructive correction (גַּעֲרָה ‘rebuke,’ H1606; cf. Prov 13:1; 17:10), juxtaposing Qal infinitive לִשְׁמֹעַ (‘to hear,’ שָׁמַע H8085) with Qal participle שֹׁמֵעַ (‘hearing’) in condensed comparative syntax (‘better to hear ... than a man hearing the song of fools,’ שִׁיר H7892).
 - *Septuagint (Swete LXX):* `καρδία σοφῶν ἐν οἴκῳ πένθους, καὶ καρδία ἀφρόνων ἐν οἴκῳ εὐφροσύνης.`
 
@@ -1149,7 +1149,7 @@
 
 - **Analytical (OAV):** For like [the] sound of the thorns under the pot, / so [is] [the] laughter of the fool; / and also this [is] vapor.
 - **Literary (OLV):** Like the snap of burning thorns under a kettle, / so goes the laughter of a fool; / this too is vapor.
-- **Dynamic (ODV):** For a fool’s laughter is like thorns crackling under a cooking pot— / loud for a moment and gone in a flash; / this, too, is fleeting vapor.
+- **Dynamic (ODV):** Like thorns crackling under a pot, / so is a fool’s laughter. / This, too, is vapor.
 - *Exegetical Note:* MT 7:6 = Swete LXX Ecc.7:7 (ὡς φωνὴ ἀκανθῶν ὑπὸ τὸν λέβητα, οὕτως γέλως τῶν ἀφρόνων· καί γε τοῦτο ματαιότης). Final verse in the 6:12–7:6 extant range of 4Q109 (4QQohᵃ, DJD XVI). Features one of the sharpest acoustic puns in Biblical Hebrew: plural הַסִּירִים (homograph סִיר II, H5518b, ‘thorns/brambles’—dry brushwood that flares up noisily and dies to ash before heating the cauldron) directly under singular הַסִּיר (homograph סִיר I, H5518a, ‘cooking pot/kettle’). Even the Hebrew sibilants (sîrîm ... sîr ... śĕḥōq ... kĕsîl) mimic crackling brushwood. Contains the 1st of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 7 (alongside v. 15).
 - *Septuagint (Swete LXX):* `ἀγαθὸν τὸ ἀκοῦσαι ἐπιτίμησιν σοφοῦ ὑπὲρ ἄνδρα ἀκούοντα ᾆσμα ἀφρόνων.`
 
@@ -1158,7 +1158,7 @@
 
 - **Analytical (OAV):** Surely extortion [oppression] makes-foolish [a] wise-person, / and [a] bribe [gift] destroys the heart.
 - **Literary (OLV):** Surely extortion makes a fool of the wise, / and a bribe destroys the heart.
-- **Dynamic (ODV):** Extortion can turn even a wise person senseless, / and taking a bribe clouds the mind.
+- **Dynamic (ODV):** Extortion turns the wise into fools, / and a bribe corrupts the heart.
 - *Exegetical Note:* MT 7:7 = Swete LXX Ecc.7:8 (ὅτι ἡ συκοφαντία περιφέρει σοφὸν καὶ ἀπόλλυσι τὴν καρδίαν εὐγενείας αὐτοῦ). First verse in the 7:7–10 extant range of 4Q109 (DJD XVI). Polel yiqtol יְהוֹלֵל derives from הָלַל II (H1984b; BDB groups Poel ‘make foolish,’ Qal ‘be boastful,’ and Poal ‘be mad’ alongside Piel ‘praise’ under הָלַל II, cognate with הוֹלֵלוֹת ‘madness’ in 1:17; 7:25; Swete περιφέρει ‘bewilders’—distinct from הָלַל I ‘shine’). In line 2, masculine Piel yiqtol וִיאַבֵּד (אָבַד H6, ‘destroys/corrupts’) precedes its feminine subject מַתָּנָה (‘gift/bribe,’ H4979; standard Hebrew agreement when the verb precedes the subject; cf. Exod 23:8; Deut 16:19). Swete LXX misread מַתָּנָה as a genitive modifying לֵב (‘the heart of his nobility’).
 - *Septuagint (Swete LXX):* `ὡς φωνὴ ἀκανθῶν ὑπὸ τὸν λέβητα, οὕτως γέλως τῶν ἀφρόνων· καί γε τοῦτο ματαιότης.`
 
@@ -1167,7 +1167,7 @@
 
 - **Analytical (OAV):** Better [good] [is] [the] end of [a] matter than its beginning; / better [good] [is] [one] long of spirit than [one] lofty of spirit.
 - **Literary (OLV):** Better a matter’s close than its opening; / better a patient spirit than a lofty one.
-- **Dynamic (ODV):** How something finishes matters more than how it starts, / and a steady spirit outweighs an arrogant one.
+- **Dynamic (ODV):** A matter’s end beats its start. / A patient spirit beats a proud one.
 - *Exegetical Note:* MT 7:8 = Swete LXX Ecc.7:9 (ἀγαθὴ ἐσχάτη λόγων ὑπὲρ ἀρχὴν αὐτοῦ, ἀγαθὸν μακρόθυμος ὑπὲρ ὑψηλὸν πνεύματι). Extant in 4Q109 (7:7–10). Balanced double טוֹב (‘better-than’) bicolon contrasting אַחֲרִית (‘end/outcome,’ H319) with רֵאשִׁית (‘beginning,’ H7225; echoing v. 1’s death-over-birth paradox), and אֶרֶךְ־רוּחַ (‘long of spirit,’ i.e., patient, H750 + H7307, paralleling Prov 14:29 אֶרֶךְ אַפַּיִם) with גְּבַהּ־רוּחַ (‘high/lofty of spirit,’ i.e., arrogant/impatient, H1362 + H7307; cf. Prov 16:18).
 - *Septuagint (Swete LXX):* `ὅτι ἡ συκοφαντία περιφέρει σοφὸν καὶ ἀπόλλυσι τὴν καρδίαν εὐγενείας αὐτοῦ.`
 
@@ -1176,7 +1176,7 @@
 
 - **Analytical (OAV):** Do not be-hasty in your spirit to become-angry, / for anger in [the] bosom of fools rests [lodges].
 - **Literary (OLV):** Do not rush in spirit toward anger, / for anger makes its home in the bosom of fools.
-- **Dynamic (ODV):** Do not let your spirit flare up quickly in anger, / for anger settles right inside the chest of fools.
+- **Dynamic (ODV):** Do not rush to anger in spirit, / for anger nests in the heart of fools.
 - *Exegetical Note:* MT 7:9 = Swete LXX Ecc.7:10 (μὴ σπεύσῃς ἐν πνεύματί σου τοῦ θυμοῦσθαι, ὅτι θυμὸς ἐν κόλπῳ ἀφρόνων ἀναπαύσεται). Extant in 4Q109 (7:7–10). Reuses Piel jussive אַל־תְּבַהֵל from 5:1 (‘do not be hasty,’ בָּהַל H926), linking back to v. 8’s ‘spirit’ (רוּחַ H7307). Here כַּעַס (H3708, paired with cognate Qal infinitive לִכְעוֹס H3707) shifts from the reflective sorrow of v. 3 to hot irritation/anger that makes its home (יָנוּחַ, נוּחַ H5117, ‘rests/lodges’) in the bosom (בְּחֵיק, חֵיק H2436, ‘bosom/lap’) of fools.
 - *Septuagint (Swete LXX):* `ἀγαθὴ ἐσχάτη λόγων ὑπὲρ ἀρχὴν αὐτοῦ, ἀγαθὸν μακρόθυμος ὑπὲρ ὑψηλὸν πνεύματι.`
 
@@ -1185,7 +1185,7 @@
 
 - **Analytical (OAV):** Do not say, “Why was-it that the former days were better than these?” / For not from wisdom have you asked concerning this.
 - **Literary (OLV):** Do not say, “How is it that bygone days outshone these?” / For it is not out of wisdom that you pose such a question.
-- **Dynamic (ODV):** Do not ask, “Why were the old days so much better than today?” / For that is not a wise question to ask.
+- **Dynamic (ODV):** Do not ask, “Why were the old days better than now?” / That question does not come from wisdom.
 - *Exegetical Note:* MT 7:10 = Swete LXX Ecc.7:11 (μὴ εἴπῃς Τί ἐγένετο ὅτι αἱ ἡμέραι αἱ πρότεραι ἦσαν ἀγαθαὶ ὑπὲρ ταύτας; ὅτι οὐκ ἐν σοφίᾳ ἐπηρώτησας περὶ τούτου). Final verse in the 7:7–10 extant range of 4Q109 (4QQohᵃ, DJD XVI). Punctures nostalgic mythmaking about a golden age: מֶה הָיָה שֶׁ־ (‘how did it happen that / why was it that’) introduces a lament that ignores 1:9–11 (nothing is new under the sun) and lacks true חָכְמָה (‘wisdom,’ H2451). Line break aligns cleanly with the Masoretic atnah after מֵאֵלֶּה.
 - *Septuagint (Swete LXX):* `μὴ σπεύσῃς ἐν πνεύματί σου τοῦ θυμοῦσθαι, ὅτι θυμὸς ἐν κόλπῳ ἀφρόνων ἀναπαύσεται.`
 
@@ -1194,7 +1194,7 @@
 
 - **Analytical (OAV):** Good [is] wisdom with an inheritance, / and [an] advantage [surplus] to those-seeing the sun.
 - **Literary (OLV):** Good is wisdom paired with an inheritance, / an advantage for those who see the sun.
-- **Dynamic (ODV):** Wisdom is a fine thing alongside an inheritance, / and a real advantage for everyone living under the sun.
+- **Dynamic (ODV):** Wisdom is good beside an inheritance, / a real edge for those who see the sun.
 - *Exegetical Note:* MT 7:11 = Swete LXX Ecc.7:12 (ἀγαθὴ σοφία μετὰ κληρονομίας καὶ περισσεία τοῖς θεωροῦσιν τὸν ἥλιον). No Qumran witness survives for 7:11–18. Preposition עִם (H5973) in טוֹבָה חָכְמָה עִם־נַחֲלָה can denote either accompaniment (‘good together with an inheritance,’ matching Swete μετὰ κληρονομίας) or comparison (‘as good as an inheritance,’ cf. 2:16). Line 2 pairs יֹתֵר (‘advantage/surplus,’ H3148) with the poetic phrase לְרֹאֵי הַשָּׁמֶשׁ (‘to those who see the sun,’ i.e., the living; cf. 6:5; 11:7).
 - *Septuagint (Swete LXX):* `μὴ εἴπῃς Τί ἐγένετο ὅτι αἱ ἡμέραι αἱ πρότεραι ἦσαν ἀγαθαὶ ὑπὲρ ταύτας; ὅτι οὐκ ἐν σοφίᾳ ἐπηρώτησας περὶ τούτου.`
 
@@ -1203,7 +1203,7 @@
 
 - **Analytical (OAV):** For in [the] shelter [shadow] of wisdom [is] as in [the] shelter [shadow] of silver, / but [the] gain [surplus] of knowledge [is]: wisdom keeps-alive its possessor.
 - **Literary (OLV):** For shelter under wisdom is like shelter under silver, / yet knowledge holds this edge: wisdom keeps its owner alive.
-- **Dynamic (ODV):** For wisdom offers shelter just as money offers shelter, / but the advantage of knowledge is that wisdom preserves the life of the one who has it.
+- **Dynamic (ODV):** Wisdom shelters as money shelters. / Yet knowledge holds this gain: wisdom keeps its owner alive.
 - *Exegetical Note:* MT 7:12 = Swete LXX Ecc.7:13 (ὅτι ἐν σκιᾷ αὐτῆς ἡ σοφία ὡς σκιὰ ἀργυρίου, καὶ περισσεία γνώσεως τῆς σοφίας ζωοποιήσει τὸν παρ᾽ αὐτῆς). Closes the 12-verse ‘Better-Than’ (Ṭôb) Proverbial Poem (7:1–12). Line 1 employs the Hebrew idiom of repeated בְּ for equivalence (בְּצֵל הַחָכְמָה בְּצֵל הַכָּסֶף, literally ‘in the shade of wisdom, in the shade of money’—comparing both to protective shade, צֵל H6738; contrast fleeting ‘shadow’ in 6:12!). Line 2 delivers the decisive edge using locked Leitwort יִתְרוֹן (‘gain/surplus,’ H3504) and Piel yiqtol תְּחַיֶּה (חָיָה H2421, ‘keeps alive/preserves the life of’) governing plural-of-ownership בְעָלֶיהָ (‘its possessor,’ H1167).
 - *Septuagint (Swete LXX):* `ἀγαθὴ σοφία μετὰ κληρονομίας καὶ περισσεία τοῖς θεωροῦσιν τὸν ἥλιον·`
 
@@ -1214,7 +1214,7 @@
 
 - **Analytical (OAV):** Consider [see] the work of God: for who is-able to make-straight that which he has-made-crooked?
 - **Literary (OLV):** Look upon the work of God: who has power to straighten what he has made crooked?
-- **Dynamic (ODV):** Look closely at what God does: who can straighten out what he has bent crooked?
+- **Dynamic (ODV):** Look at God’s work. Who can straighten what he made crooked?
 - *Exegetical Note:* MT 7:13 = Swete LXX Ecc.7:14 (ἴδε τὰ ποιήματα τοῦ θεοῦ· ὅτι τίς δυνήσεται κοσμῆσαι ὃν ἂν ὁ θεὸς διαστρέψῃ αὐτόν;). Transitions from the proverbial poem (7:1–12) back to philosophical theological prose (7:13–29) and introduces the 1st of 5 occurrences of אֱלֹהִים (H430) in ch. 7 (articular הָאֱלֹהִים). Directly sharpens the maxim of 1:15: whereas 1:15 used a passive participle (‘what is crooked cannot become straight’), here God himself is the active subject of Piel qatal עִוְּתוֹ (‘what he has made crooked,’ עָוַת H5791) over against Piel infinitive לְתַקֵּן (‘make straight,’ תָּקַן H8626).
 - *Septuagint (Swete LXX):* `ὅτι ἐν σκιᾷ αὐτῆς ἡ σοφία ὡς σκιὰ ἀργυρίου, καὶ περισσεία γνώσεως τῆς σοφίας ζωοποιήσει τὸν παρ᾽ αὐτῆς.`
 
@@ -1223,7 +1223,7 @@
 
 - **Analytical (OAV):** In [a] day of prosperity [good] be in good [joyful], and in [a] day of adversity [evil] consider [see]: also this alongside that God has made, for [the] purpose that humankind should not find-out anything after him.
 - **Literary (OLV):** On a day of prosperity, rejoice; on a day of adversity, reflect: God has set this beside that, so no human being can find out what follows after him.
-- **Dynamic (ODV):** When times are good, enjoy the good; when times of adversity come, stop and reflect: God has crafted both good days and hard days side by side, so that no human being can predict what lies ahead.
+- **Dynamic (ODV):** When times are good, be glad. When trouble comes, reflect. God placed both side by side, so no one can know what lies ahead.
 - *Exegetical Note:* MT 7:14 = Swete LXX Ecc.7:15 (ἐν ἡμέρᾳ ἀγαθωσύνης ζῆθι ἐν ἀγαθῷ, καὶ ἴδε ἐν ἡμέρᾳ κακίας. ἴδε καί γε σὺν τούτῳ συμφώνως τοῦτο ἐποίησεν ὁ θεὸς περὶ λαλιᾶς, ἵνα μὴ εὕρῃ ὁ ἄνθρωπος ὀπίσω αὐτοῦ οὐδέν). Echoes Job 2:10’s acceptance of both good (טוֹבָה H2896) and calamity (רָעָה H7451) from God’s sovereign hand. Preposition לְעֻמַּת (עֻמָּה H5980, ‘side by side with / corresponding to’; cf. 5:15) portrays prosperity and adversity as deliberately paired by articular הָאֱלֹהִים (‘God,’ H430). Purpose clause עַל־דִּבְרַת שֶׁלֹּא (דִּבְרָה H1700; cf. 3:18; 8:2) culminates in יִמְצָא ... אַחֲרָיו מְאוּמָה (‘cannot find out anything after him,’ i.e., what the future holds after him, or alternatively ‘cannot find any fault behind God’).
 - *Septuagint (Swete LXX):* `ἴδε τὰ ποιήματα τοῦ θεοῦ· ὅτι τίς δυνήσεται κοσμῆσαι ὃν ἂν ὁ θεὸς διαστρέψῃ αὐτόν;`
 
@@ -1232,7 +1232,7 @@
 
 - **Analytical (OAV):** All [of it] I have-seen in [the] days of my vapor: there-is [a] righteous-person perishing in his righteousness, and there-is [a] wicked-person prolonging [his life] in his wickedness.
 - **Literary (OLV):** I have seen everything in my vaporous days: there is a righteous person who perishes in his righteousness, and there is a wicked person who prolongs his life in his wickedness.
-- **Dynamic (ODV):** In the fleeting vapor of my days I have seen it all: a righteous person perishing in spite of their righteousness, and a wicked person living a long life in spite of their wickedness.
+- **Dynamic (ODV):** In my vaporous days I saw both: the righteous dying despite their righteousness, and the wicked living long despite their wickedness.
 - *Exegetical Note:* MT 7:15 = Swete LXX Ecc.7:16 (Τὰ πάντα εἶδον ἐν ἡμέραις ματαιότητός μου· ἔστιν δίκαιος ἀπολλύμενος ἐν δικαίῳ αὐτοῦ, καὶ ἔστιν ἀσεβὴς μένων ἐν κακίᾳ αὐτοῦ). Contains the 2nd of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 7 (בִּימֵי הֶבְלִי, ‘in the days of my vapor/fleeting life’; cf. 6:12; 9:9). Confronts rigid mechanical retribution theology head-on: preposition בְּ in בְּצִדְקוֹ (‘in/despite his righteousness,’ צֶדֶק H6664) and בְּרָעָתוֹ (‘in/despite his wickedness,’ רָעָה H7451) conveys both accompaniment and bitter concession. Hiphil participle מַאֲרִיךְ (אָרַךְ H748, ‘prolonging [days],’ elliptical as in 8:12; explicit in 8:13) sharpens the scandal.
 - *Septuagint (Swete LXX):* `ἐν ἡμέρᾳ ἀγαθωσύνης ζῆθι ἐν ἀγαθῷ, καὶ ἴδε ἐν ἡμέρᾳ κακίας. ἴδε καί γε σὺν τούτῳ συμφώνως τοῦτο ἐποίησεν ὁ θεὸς περὶ λαλιᾶς, ἵνα μὴ εὕρῃ ὁ ἄνθρωπος ὀπίσω αὐτοῦ οὐδέν.`
 
@@ -1241,7 +1241,7 @@
 
 - **Analytical (OAV):** Do not be righteous exceedingly, and do not make-yourself-wise overmuch; why should you ruin-yourself [be-desolated]?
 - **Literary (OLV):** Do not be righteous to excess, nor play the sage overmuch; why undo yourself?
-- **Dynamic (ODV):** Do not be excessively righteous, and do not act overly wise; why bring ruin upon yourself?
+- **Dynamic (ODV):** Do not be overly righteous or play too wise. Why ruin yourself?
 - *Exegetical Note:* MT 7:16 = Swete LXX Ecc.7:17 (μὴ γίνου δίκαιος πολὺ μηδὲ σοφίζου περισσά, μή ποτε ἐκπλαγῇς). Famous exegetical crux that must be read strictly in tandem with vv. 15, 17, and 18. Qoheleth does not counsel moral mediocrity, but exposes the lethal peril of self-righteous presumption and pretentious wisdom—captured precisely by Hithpael jussive אַל־תִּתְחַכַּם (חָכַם H2449, reflexive/estimative ‘play the sage / show yourself overly wise’) paired with צַדִּיק הַרְבֵּה (‘overly righteous,’ H6662 + H7235)—imagining that meticulous piety or cleverness can control God or guarantee protection from v. 15’s anomalies. Closing Hithpolel yiqtol תִּשּׁוֹמֵם (assimilated from תִּתְשׁוֹמֵם, שָׁמֵם H8074; Swete ἐκπλαγῇς ‘be astounded/dismayed’) means ‘bring desolation/ruin upon yourself.’
 - *Septuagint (Swete LXX):* `Τὰ πάντα εἶδον ἐν ἡμέραις ματαιότητός μου· ἔστιν δίκαιος ἀπολλύμενος ἐν δικαίῳ αὐτοῦ, καὶ ἔστιν ἀσεβὴς μένων ἐν κακίᾳ αὐτοῦ.`
 
@@ -1250,7 +1250,7 @@
 
 - **Analytical (OAV):** Do not act-wickedly exceedingly, and do not be [a] fool; why should you die in not your time?
 - **Literary (OLV):** Do not be wicked to excess, and do not become a fool; why die when it is not your time?
-- **Dynamic (ODV):** Do not be excessively wicked either, and do not play the fool; why die before your time?
+- **Dynamic (ODV):** Do not be overly wicked or play the fool. Why die before your time?
 - *Exegetical Note:* MT 7:17 = Swete LXX Ecc.7:18 (μὴ ἀσεβήσῃς πολὺ καὶ μὴ γίνου σκληρός, ἵνα μὴ ἀποθάνῃς ἐν οὐ καιρῷ σου—notice Swete reads σκληρός ‘stubborn/hard’ for MT סָכָל ‘fool,’ H5530). Balances v. 16 against the opposite cynical extreme: acknowledging that human sinfulness is universal (v. 20) is no license for reckless wickedness (אַל־תִּרְשַׁע הַרְבֵּה, רָשַׁע H7561, mirroring v. 16’s adverb הַרְבֵּה), which invites premature ruin (בְּלֹא עִתֶּךָ, literally ‘in not your time,’ cf. Job 22:16; Prov 10:27).
 - *Septuagint (Swete LXX):* `μὴ γίνου δίκαιος πολὺ μηδὲ σοφίζου περισσά, μή ποτε ἐκπλαγῇς.`
 
@@ -1259,7 +1259,7 @@
 
 - **Analytical (OAV):** Good [it is] that you take-hold of this, and also from that do not let-go your hand; for [one] fearing God will-come-forth [through/with] all of them.
 - **Literary (OLV):** Well it is to grip the one without letting go of the other; the one who fears God will come out clear of them all.
-- **Dynamic (ODV):** It is best to hold firmly to one warning without letting go of the other, for the person who reveres God will avoid both extremes.
+- **Dynamic (ODV):** Hold fast to one without releasing the other. The one who fears God avoids both extremes.
 - *Exegetical Note:* MT 7:18 = Swete LXX Ecc.7:19 (ἀγαθὸν τὸ ἀντέχεσθαί σε ἐν τούτῳ, καί γε ἀπὸ τούτου μὴ μιάνῃς τὴν χεῖρά σου, ὅτι φοβουμένοις τὸν θεὸν ἐξελεύσεται τὰ πάντα—where μὴ μιάνῃς ‘do not defile’ reflects a graphical misreading of MT אַל־תַּנַּח ‘do not let go/drop,’ Hiphil jussive of נוּחַ/יָנַח H3240). Holds both warnings of vv. 16 and 17 in disciplined tension (‘this ... and that’). Sole anarthrous occurrence of אֱלֹהִים (‘God,’ H430) in ch. 7, in construct יְרֵא אֱלֹהִים (‘one who fears God,’ יָרֵא H3373). Idiomatic יֵצֵא אֶת־כֻּלָּם (יָצָא H3318 + כֹּל H3605) means either ‘comes safely out from / avoids both extremes’ or (akin to later Hebrew יָצָא יְדֵי חוֹבָתוֹ) ‘succeeds in / fulfills them all.’
 - *Septuagint (Swete LXX):* `μὴ ἀσεβήσῃς πολὺ καὶ μὴ γίνου σκληρός, ἵνα μὴ ἀποθάνῃς ἐν οὐ καιρῷ σου.`
 
@@ -1268,7 +1268,7 @@
 
 - **Analytical (OAV):** Wisdom gives-strength to the wise-person more than ten rulers who are in the city.
 - **Literary (OLV):** Wisdom gives the wise greater strength than ten rulers seated in a city.
-- **Dynamic (ODV):** Wisdom gives a wise person more strength than ten powerful rulers inside a city.
+- **Dynamic (ODV):** Wisdom strengthens the wise more than ten rulers in a city.
 - *Exegetical Note:* MT 7:19 = Swete LXX Ecc.7:20 (Ἡ σοφία βοηθήσει τῷ σοφῷ ὑπὲρ δέκα ἐξουσιάζοντας τοὺς ὄντας ἐν τῇ πόλει—Swete renders ‘will help,’ likely reading תַּעֲזֹר for MT תָּעֹז). First of the final two verses extant in Qumran manuscript 4Q109 (4QQohᵃ, preserving 7:19–20, DJD XVI). Qal yiqtol תָּעֹז (עָזַז H5810, ‘makes strong/gives strength to’) contrasts articular הַחָכְמָה (‘wisdom,’ H2451) with ten שַׁלִּיטִים (Aramaizing adjective/noun שַׁלִּיט H7989, ‘rulers/officials/governors,’ cf. 8:8; 10:5): even amid life’s uncertainties, wisdom remains genuinely potent.
 - *Septuagint (Swete LXX):* `ἀγαθὸν τὸ ἀντέχεσθαί σε ἐν τούτῳ, καί γε ἀπὸ τούτου μὴ μιάνῃς τὴν χεῖρά σου, ὅτι φοβουμένοις τὸν θεὸν ἐξελεύσεται τὰ πάντα.`
 
@@ -1277,7 +1277,7 @@
 
 - **Analytical (OAV):** Surely [for] [a] human there-is-not righteous on the earth who does good and does not sin.
 - **Literary (OLV):** No righteous person exists on earth who does good without sinning.
-- **Dynamic (ODV):** Indeed, no one on earth is so righteous that they always do good and never sin.
+- **Dynamic (ODV):** No one on earth is so righteous that they do good and never sin.
 - *Exegetical Note:* MT 7:20 = Swete LXX Ecc.7:21 (ὅτι ἄνθρωπος οὐκ ἔστιν δίκαιος ἐν τῇ γῇ, ὃς ποιήσει ἀγαθὸν καὶ οὐχ ἁμαρτήσεται). Final verse extant in Qumran manuscript 4Q109 (4QQohᵃ, 7:19–20, DJD XVI); no Qumran witness survives for 7:21–12:14. Fronts אָדָם (‘human,’ H120) before negative existential אֵין for solemn emphasis, echoing Solomon’s temple dedication prayer in 1 Kgs 8:46 (כִּי אֵין אָדָם אֲשֶׁר לֹא־יֶחֱטָא; cf. Ps 14:3; 143:2; Rom 3:10–12) and explaining why v. 16’s claim to flawless righteousness is illusory.
 - *Septuagint (Swete LXX):* `Ἡ σοφία βοηθήσει τῷ σοφῷ ὑπὲρ δέκα ἐξουσιάζοντας τοὺς ὄντας ἐν τῇ πόλει·`
 
@@ -1286,7 +1286,7 @@
 
 - **Analytical (OAV):** Also to all the words that they speak do not give your heart, so that you may not hear your servant cursing you;
 - **Literary (OLV):** Do not lend your heart to every word people speak, or you may hear your own servant cursing you;
-- **Dynamic (ODV):** Do not take to heart everything people say about you, or you might overhear your own servant cursing you;
+- **Dynamic (ODV):** Do not take every spoken word to heart, or you may hear your own servant cursing you.
 - *Exegetical Note:* MT 7:21 = Swete LXX Ecc.7:22 (καί γε εἰς πάντας λόγους οὓς λαλήσουσιν ἀσεβεῖς μὴ θῇς καρδίαν σου, ὅπως μὴ ἀκούσῃς τοῦ δούλου σου καταρωμένου σε—notice Swete supplies ἀσεβεῖς ‘ungodly people’ as explicit subject of impersonal Hebrew Piel yiqtol יְדַבֵּרוּ ‘which they speak’). Practical corollary to v. 20’s universal human imperfection: wise forbearance refuses to eavesdrop on every stray remark (אַל־תִּתֵּן לִבֶּךָ, ‘do not set your heart on’) lest one hear Piel participle מְקַלְלֶךָ (‘cursing/reviling you,’ קָלַל H7043).
 - *Septuagint (Swete LXX):* `ὅτι ἄνθρωπος οὐκ ἔστιν δίκαιος ἐν τῇ γῇ, ὃς ποιήσει ἀγαθὸν καὶ οὐχ ἁμαρτήσεται.`
 
@@ -1296,7 +1296,7 @@
 - *Ketiv/Qere:* Ketiv `את` / Qere `אַתָּה`
 - **Analytical (OAV):** for also many times your heart knows that also you yourself have-cursed others.
 - **Literary (OLV):** for in your own heart you know how often you too have cursed others.
-- **Dynamic (ODV):** for in your own heart you know very well that many times you have cursed others yourself.
+- **Dynamic (ODV):** Your own heart knows how often you cursed others yourself.
 - *Exegetical Note:* MT 7:22 = Swete LXX Ecc.7:23 (ὅτι πλειστάκις πονηρεύσεταί σε καὶ καθόδους πολλὰς κακώσει καρδία σου, ὅτι ὡς καί γε σὺ κατηράσω ἑτέρους—Swete paraphrases/double-renders יָדַע as if from רָעַע ‘will harm/afflict’). Masoretic Ketiv/Qere #1 of 1 in ch. 7: Ketiv writes short/dialectal 2ms pronoun את (אַתְּ, cf. Num 11:15; Deut 5:27), whereas Masoretic Qere reads standard masculine singular אַתָּה (‘you,’ H859); primary text follows Qere. Fronts פְּעָמִים רַבּוֹת (‘many times,’ פַּעַם H6471) for wry psychological candor, illustrating v. 20 in everyday speech.
 - *Septuagint (Swete LXX):* `καί γε εἰς πάντας λόγους οὓς λαλήσουσιν ἀσεβεῖς μὴ θῇς καρδίαν σου, ὅπως μὴ ἀκούσῃς τοῦ δούλου σου καταρωμένου σε·`
 
@@ -1307,7 +1307,7 @@
 
 - **Analytical (OAV):** All this I have-tested by wisdom; I said, “I will-become-wise!”—but it [she] [was] far from me.
 - **Literary (OLV):** All of this I put to the proof with wisdom. I said, “I will become wise”—yet it kept its distance from me.
-- **Dynamic (ODV):** All of this I put to the test with wisdom. I told myself, “I am determined to be wise”—yet true wisdom stayed far out of my reach.
+- **Dynamic (ODV):** I tested all this with wisdom. I said, “I will grow wise.” Yet wisdom stayed far beyond me.
 - *Exegetical Note:* MT 7:23 = Swete LXX Ecc.7:24 + 7:25a: Swete Ecc.7:24 ends at Πάντα ταῦτα ἐπείρασα ἐν σοφίᾳ. εἶπα Σοφισθήσομαι· and shifts the closing clause וְהִיא רְחוֹקָה מִמֶּנִּי (‘but it/she was far from me,’ רָחוֹק H7350) to open Swete Ecc.7:25 (καὶ αὕτη ἐμακρύνθη ἀπ᾽ ἐμοῦ). Piel qatal נִסִּיתִי (נָסָה H5254, ‘tested/proved’; cf. 2:1) pairs with Qal cohortative אֶחְכָּמָה (חָכַם H2449, ‘let me become wise / I am determined to be wise’). Feminine pronoun הִיא refers back to feminine חָכְמָה (‘wisdom,’ H2451): ultimate comprehension eludes even the wisest seeker (cf. Job 28:12–23).
 - *Septuagint (Swete LXX):* `ὅτι πλειστάκις πονηρεύσεταί σε καὶ καθόδους πολλὰς κακώσει καρδία σου, ὅτι ὡς καί γε σὺ κατηράσω ἑτέρους.`
 
@@ -1316,7 +1316,7 @@
 
 - **Analytical (OAV):** Far-off [is] what has-been, and deep, exceedingly deep—who can-find it?
 - **Literary (OLV):** What has been lies far away, deep beyond depth—who can uncover it?
-- **Dynamic (ODV):** Whatever exists lies far beyond us, deep, unfathomably deep—who can ever figure it out?
+- **Dynamic (ODV):** What exists lies far off and deep. Who can fathom it?
 - *Exegetical Note:* MT 7:24 = Swete LXX Ecc.7:25b (μακρὰν ὑπὲρ ὃ ἦν, καὶ βαθὺ βάθος, τίς εὑρήσει αὐτό;, preceded in Swete 7:25a by MT 7:23b). Picks up רָחוֹק (‘far off,’ H7350) from v. 23 and intensifies it with the emphatic reduplication וְעָמֹק עָמֹק (‘deep, very deep,’ עָמֹק H6013, separated by a paseq in WLC). Relative מַה־שֶּׁהָיָה (‘what has been / whatever exists,’ echoing 1:9; 3:15; 6:10) names the totality of reality under God’s governance, capped by the rhetorical question מִי יִמְצָאֶנּוּ (‘who can find/fathom it?’—initiating an 8-fold recurrence of verb מָצָא ‘find’ across vv. 24–29: 1× v. 24, 1× v. 26, 2× v. 27, 3× v. 28, 1× v. 29!).
 - *Septuagint (Swete LXX):* `Πάντα ταῦτα ἐπείρασα ἐν σοφίᾳ. εἶπα Σοφισθήσομαι·`
 
@@ -1325,7 +1325,7 @@
 
 - **Analytical (OAV):** I turned-around—I and my heart—to know and to explore and to seek wisdom and [the] reckoning [sum], and to know wickedness [as] folly and foolishness [as] madness.
 - **Literary (OLV):** I set myself—my very heart—to know, to search, and to track down wisdom and the reckoning of things, and to recognize wickedness as folly and foolishness as madness.
-- **Dynamic (ODV):** So I turned my mind to investigating, exploring, and searching out wisdom and the scheme of things, and to understanding the folly of wickedness and the madness of foolishness.
+- **Dynamic (ODV):** I turned my mind to study, explore, and seek wisdom and the scheme of things. I wanted to know wickedness as folly, and foolishness as madness.
 - *Exegetical Note:* MT 7:25 = Swete LXX Ecc.7:26 (ἐκύκλωσα ἐγώ, καὶ ἡ καρδία μου τοῦ γνῶναι καὶ τοῦ κατασκέψασθαι καὶ ζητῆσαι σοφίαν καὶ ψῆφον, καὶ τοῦ γνῶναι ἀσεβοῦς ἀφροσύνην καὶ ὀχληρίαν καὶ περιφοράν). Unusual coordination סַבּוֹתִי אֲנִי וְלִבִּי (‘I turned around—I and my heart,’ סָבַב H5437; cf. 2:20) combines three verbs of inquiry (דַּעַת ‘know,’ תּוּר ‘explore,’ בַּקֵּשׁ ‘seek’). Introduces Late Hebrew חֶשְׁבּוֹן (H2808, ‘reckoning, sum, rationale, explanation’—occurring only 3 times in the Old Testament, exclusively in Ecclesiastes: 7:25, 27; 9:10; Swete ψῆφον here, λογισμόν in v. 27). The closing four nouns (רֶשַׁע כֶּסֶל וְהַסִּכְלוּת הוֹלֵלוֹת, H7562 + H3689 + H5531 + H1947) can be read as two appositional pairs (‘wickedness is folly, and foolishness is madness’) or a fourfold list of moral irrationality.
 - *Septuagint (Swete LXX):* `καὶ αὕτη ἐμακρύνθη ἀπ᾽ ἐμοῦ· μακρὰν ὑπὲρ ὃ ἦν, καὶ βαθὺ βάθος, τίς εὑρήσει αὐτό;`
 
@@ -1334,7 +1334,7 @@
 
 - **Analytical (OAV):** And finding [am] I more-bitter than death the woman who—she [is] snares, and dragnets [is] her heart, fetters [are] her hands; [one] good before God will-escape from her, but [a] sinner will-be-captured by her.
 - **Literary (OLV):** And I find her more bitter than death—the woman who is snares, her heart dragnets, her hands fetters. The one who is good before God escapes her, yet the sinner is seized by her.
-- **Dynamic (ODV):** And I discovered something more bitter than death: the woman who is a trap, whose heart is a snare and a dragnet, and whose hands are chains. The one who pleases God escapes her grip, while the sinner is caught by her.
+- **Dynamic (ODV):** I found a woman more bitter than death. She is a snare, her heart a net, her hands chains. Whoever pleases God escapes her. The sinner is caught.
 - *Exegetical Note:* MT 7:26 = Swete LXX Ecc.7:27 (καὶ εὑρίσκω ἐγὼ αὐτήν, καὶ ἐρῶ πικρότερον ὑπὲρ θάνατον· σὺν τὴν γυναῖκα ἥτις ἐστὶν θήρευμα, καὶ σαγῆναι καρδία αὐτῆς, δεσμὸς εἰς χεῖρας αὐτῆς· ἀγαθὸς πρὸ προσώπου τοῦ θεοῦ ἐξαιρεθήσεται ἀπ᾽ αὐτῆς, καὶ ἁμαρτάνων συλλημφθήσεται ἐν αὐτῇ—again displaying Swete’s Aquilanic σὺν + accusative for אֶת־הָאִשָּׁה). Syntactically, the defining relative clause אֲשֶׁר־הִיא (‘the woman who is...’) specifies a predatory seductress or personified Lady Folly (strongly echoing Prov 5:3–5; 7:21–27; 9:13–18), NOT women in general. Three vivid capture metaphors pile up: מְצוֹדִים (H4685, ‘hunter’s snares/traps,’ Swete θήρευμα—distinct from siege-works), חֲרָמִים (homograph חֵרֶם II, H2764b, ‘fishing dragnets,’ Swete σαγῆναι—completely distinct from homograph חֵרֶם I ‘devoted thing/ban’!), and אֲסוּרִים (אֵסוּר H612, ‘fetters/chains’). Reprises the contrast of 2:26 between טוֹב לִפְנֵי הָאֱלֹהִים (‘pleasing before God,’ articular H430) and חוֹטֵא (‘sinner,’ H2398).
 - *Septuagint (Swete LXX):* `ἐκύκλωσα ἐγώ, καὶ ἡ καρδία μου τοῦ γνῶναι καὶ τοῦ κατασκέψασθαι καὶ ζητῆσαι σοφίαν καὶ ψῆφον, καὶ τοῦ γνῶναι ἀσεβοῦς ἀφροσύνην καὶ ὀχληρίαν καὶ περιφοράν·`
 
@@ -1343,7 +1343,7 @@
 
 - **Analytical (OAV):** “See, this I have-found,” says Qoheleth [the-Assembler], “[adding] one to one to find [the] reckoning [sum],
 - **Literary (OLV):** “Look—this I have found,” says Qoheleth, “setting one thing beside another to reach the reckoning,
-- **Dynamic (ODV):** “Look, here is what I have found,” says the Teacher, “by weighing one thing against another to discover the sum of things—
+- **Dynamic (ODV):** “Look what I found,” says the Teacher, “weighing one thing beside another to find the sum.
 - *Exegetical Note:* MT 7:27 = Swete LXX Ecc.7:28 (ἴδε τοῦτο εὗρον, εἶπεν ὁ ἐκκλησιαστής, μία τῇ μιᾷ, τοῦ εὑρεῖν λογισμόν). Famous grammatical feature: MT vocalizes a feminine singular verb אָמְרָה (אָמַר H559, ‘she said’) before קֹהֶלֶת (H6953, its sole appearance in chs. 2–11), whereas 1:2 and 12:8 use masculine אָמַר and 12:8 explicitly attaches the definite article הַקּוֹהֶלֶת (‘the Assembler’). Nearly all philologists—corroborated by Swete LXX masculine articular ὁ ἐκκλησιαστής—recognize an early scribal word-division shift from אמר הקהלת (‘says the Qoheleth’) to אמרה קהלת (‘says Qoheleth’), preserved in MT because קֹהֶלֶת itself has a grammatically feminine participial ending. Idiomatic אַחַת לְאַחַת (‘one [thing] to one,’ feminine abstract) depicts methodical accounting to reach חֶשְׁבּוֹן (‘the sum/rationale,’ H2808, echoing v. 25).
 - *Septuagint (Swete LXX):* `καὶ εὑρίσκω ἐγὼ αὐτήν, καὶ ἐρῶ πικρότερον ὑπὲρ θάνατον· σὺν τὴν γυναῖκα ἥτις ἐστὶν θήρευμα, καὶ σαγῆναι καρδία αὐτῆς, δεσμὸς εἰς χεῖρας αὐτῆς· ἀγαθὸς πρὸ προσώπου τοῦ θεοῦ ἐξαιρεθήσεται ἀπ᾽ αὐτῆς, καὶ ἁμαρτάνων συλλημφθήσεται ἐν αὐτῇ.`
 
@@ -1352,7 +1352,7 @@
 
 - **Analytical (OAV):** which still my soul has-sought yet I have not found: one human [man] out of [a] thousand I have-found, but [a] woman among all these I have not found.
 - **Literary (OLV):** what my soul kept seeking yet did not find: one man out of a thousand I found, yet among all these I found no woman.
-- **Dynamic (ODV):** something my soul has searched for again and again without finding: I found one upright man in a thousand, yet not a single woman among all those.
+- **Dynamic (ODV):** My soul kept searching without finding. I found one man in a thousand, yet among them all I found no woman.
 - *Exegetical Note:* MT 7:28 = Swete LXX Ecc.7:29 (ὃν ἐπεζήτησεν ἡ ψυχή μου, καὶ οὐχ εὗρον· καὶ ἄνθρωπον ἕνα ἀπὸ χιλίων εὗρον, καὶ γυναῖκα ἐν πᾶσι τούτοις οὐχ εὗρον). Continues the direct speech of v. 27 with triple repetition of מָצָאתִי (‘I found,’ מָצָא H4672). The notoriously provocative ratio—אָדָם אֶחָד מֵאֶלֶף (‘one man/human out of a thousand’) versus וְאִשָּׁה בְכָל־אֵלֶּה לֹא מָצָאתִי (‘but a woman among all these I have not found’)—has yielded three primary readings among interpreters: (1) a grim Solomonic royal-harem allusion (cf. 1 Kgs 11:3’s thousand wives and concubines); (2) an ironic citation of conventional ancient Near Eastern skepticism that Qoheleth immediately corrects in v. 29 by indicting humanity as a whole; or (3) a hyperbolic wisdom idiom (‘hardly one in a thousand—virtually none,’ cf. Job 9:3; 33:23) extending v. 20’s verdict on universal human frailty.
 - *Septuagint (Swete LXX):* `ἴδε τοῦτο εὗρον, εἶπεν ὁ ἐκκλησιαστής, μία τῇ μιᾷ, τοῦ εὑρεῖν λογισμὸν`
 
@@ -1361,7 +1361,7 @@
 
 - **Analytical (OAV):** Only, see this I have-found: that God made humankind upright [straight], but they have-sought many schemes [devices].”
 - **Literary (OLV):** Only this I found: God made humankind upright, yet they went searching for many contrivances.”
-- **Dynamic (ODV):** Only this one truth have I discovered: God made human beings upright, yet they have gone chasing after countless crooked schemes.”
+- **Dynamic (ODV):** Only this I found: God made humanity upright, yet they chased many crooked schemes.”
 - *Exegetical Note:* MT 7:29 = Swete LXX Ecc.7:30a (πλὴν ἴδε τοῦτο εὗρον ὃ ἐποίησεν ὁ θεὸς σὺν τὸν ἄνθρωπον εὐθῆ· καὶ αὐτοὶ ἐζήτησαν λογισμοὺς πολλούς—the final 30th verse of Swete ch. 7, dropped from naive 29-verse alignments due to the 6:12 = Ecc.7:1 shift, and also appending MT 8:1a at its close!). Again displays Swete’s Aquilanic σὺν τὸν ἄνθρωπον for אֶת־הָאָדָם. Concludes the entire inquiry of 7:23–29 with a sweeping theological diagnosis: articular הָאֱלֹהִים (‘God,’ H430, 5th of 5 occurrences in ch. 7) created collective הָאָדָם (‘humankind,’ embracing both men and women, resumed by plural וְהֵמָּה ‘but they’) יָשָׁר (‘straight/upright,’ H3477; cf. Gen 1:26–31). Devastating wordplay links חִשְּׁבֹנוֹת רַבִּים (‘many schemes/contrivances,’ plural of חִשָּׁבוֹן H2810, occurring elsewhere only in 2 Chr 26:15 of war engines) directly back to the singular חֶשְׁבּוֹן (‘sum/rationale,’ H2808) Qoheleth sought in vv. 25 and 27.
 - *Septuagint (Swete LXX):* `ὃν ἐπεζήτησεν ἡ ψυχή μου, καὶ οὐχ εὗρον· καὶ ἄνθρωπον ἕνα ἀπὸ χιλίων εὗρον, καὶ γυναῖκα ἐν πᾶσι τούτοις οὐχ εὗρον.`
 
@@ -1374,7 +1374,7 @@
 
 - **Analytical (OAV):** Who [is] like the wise-person? And who knows [the] interpretation of [a] matter? [The] wisdom of [a] human makes-shine his face, and [the] hardness [sternness] of his face is-changed.
 - **Literary (OLV):** Who compares with the wise? Who knows how to interpret a matter? Wisdom brightens a person’s face, and a stern countenance is softened.
-- **Dynamic (ODV):** Who can compare with the wise person? Who knows how to interpret the meaning of things? Wisdom lights up a person’s face and softens its harshness.
+- **Dynamic (ODV):** Who compares with the wise? Who knows how to interpret a matter? Wisdom lights a person’s face and softens its sternness.
 - *Exegetical Note:* Masoretic chapter start (sole paragraph break in ch. 8; 17 prose verses, 281 WLC tokens, zero Masoretic Ketiv/Qere pairs, 5 occurrences of אֱלֹהִים H430 [3 articular at vv. 12, 15, 17; 2 anarthrous at vv. 2, 13], 3 occurrences of הֶבֶל H1892 [v. 10 and twice in v. 14], zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts). Swete LXX versification note: Swete Ecc.7:30b already translates MT 8:1a (Τίς οἶδεν σοφούς; καὶ τίς οἶδεν λύσιν ῥήματος;, reading ‘who knows the wise?’ rather than MT uncontracted כְּהֶחָכָם ‘like the wise person’), so Swete Ecc.8:1 opens at MT 8:1b (σοφία ἀνθρώπου φωτιεῖ πρόσωπον αὐτοῦ, καὶ ἀναιδὴς προσώπῳ αὐτοῦ μισηθήσεται). Aramaic loanword פֵּשֶׁר (pēšer, H6592, ‘interpretation, solution’) occurs here for its sole appearance in Biblical Hebrew (common in Aramaic Daniel and Qumran pesharim). Hiphil תָּאִיר (אוֹר H215, ‘makes shine,’ echoing Num 6:25) pairs with Aramaizing Pual יְשֻׁנֶּא (שָׁנָא/שָׁנָה H8132, ‘is changed/softened,’ modifying עֹז פָּנָיו ‘sternness/hardness of face,’ H5797; cf. Deut 28:50—whereas Swete read Niphal יִשָּׂנֵא ‘will be hated,’ μισηθήσεται).
 - *Septuagint (Swete LXX):* `σοφία ἀνθρώπου φωτιεῖ πρόσωπον αὐτοῦ, καὶ ἀναιδὴς προσώπῳ αὐτοῦ μισηθήσεται.`
 
@@ -1383,7 +1383,7 @@
 
 - **Analytical (OAV):** I [say]: [the] mouth [command] of [a] king keep, and on account of [the] oath of God.
 - **Literary (OLV):** My word is this: heed the king’s decree, for the sake of the oath of God.
-- **Dynamic (ODV):** Here is my counsel: obey the king’s command, because of the solemn oath you swore before God.
+- **Dynamic (ODV):** Here is my counsel: obey the king’s command, because of your oath before God.
 - *Exegetical Note:* Opens with stark elliptical first-person pronoun אֲנִי (‘I [say/counsel]’; omitted by Swete LXX, which reads στόμα βασιλέως φύλαξον, καὶ περὶ λόγου ὅρκου θεοῦ μὴ σπουδάσῃς·—also pulling MT 8:3a אַל־תִּבָּהֵל into the close of Swete Ecc.8:2!). Idiomatic פִּי־מֶלֶךְ (‘mouth of a king,’ פֶּה H6310) denotes the monarch’s spoken decree (cf. Gen 45:21; Prov 16:10). Causal phrase וְעַל דִּבְרַת שְׁבוּעַת אֱלֹהִים (‘and on account of the oath of God,’ דִּבְרָה H1700 + שְׁבוּעָה H7621 + anarthrous אֱלֹהִים H430, 1st of 2 anarthrous occurrences in ch. 8 alongside v. 13) refers to the loyalty oath sworn in God’s name to the ruler (cf. 2 Chr 36:13; Ezek 17:13–19).
 - *Septuagint (Swete LXX):* `στόμα βασιλέως φύλαξον, καὶ περὶ λόγου ὅρκου θεοῦ μὴ σπουδάσῃς·`
 
@@ -1392,7 +1392,7 @@
 
 - **Analytical (OAV):** Do not be-hasty from his face [presence] to go; do not take-a-stand in an evil [dangerous] matter, for all that he delights-in he does;
 - **Literary (OLV):** Do not rush to withdraw from his sight, nor plant your feet behind an evil cause; he carries out whatever he desires,
-- **Dynamic (ODV):** Do not rush out of the king’s presence in panic, and do not align yourself with a reckless cause, because he does whatever he pleases.
+- **Dynamic (ODV):** Do not rush from his presence or join an evil cause. He does whatever he pleases.
 - *Exegetical Note:* Niphal jussive אַל־תִּבָּהֵל (‘do not be hasty/alarmed,’ בָּהַל H926; cf. 5:1; 7:9) links asyndetically with Qal yiqtol תֵּלֵךְ (‘to go/depart from his presence’; note Swete LXX moved μὴ σπουδάσῃς into v. 2, leaving v. 3 as ἀπὸ προσώπου αὐτοῦ πορεύσῃ, μὴ στῇς ἐν λόγῳ πονηρῷ). Political prudence counsels against both rash withdrawal from court and standing firm (אַל־תַּעֲמֹד, עָמַד H5975) in an evil or seditious affair (בְּדָבָר רָע), because an autocrat acts at sovereign discretion (כָּל־אֲשֶׁר יַחְפֹּץ יַעֲשֶׂה, חָפֵץ H2654; cf. Ps 115:3).
 - *Septuagint (Swete LXX):* `ἀπὸ προσώπου αὐτοῦ πορεύσῃ, μὴ στῇς ἐν λόγῳ πονηρῷ· ὅτι πᾶν ὃ ἐὰν θελήσει ποιήσει,`
 
@@ -1401,7 +1401,7 @@
 
 - **Analytical (OAV):** inasmuch-as [the] word of [a] king [is] supreme-authority [mastery], and who will-say to him, “What are you doing?”
 - **Literary (OLV):** since a king’s word bears royal mastery; who can ask him, “What are you doing?”
-- **Dynamic (ODV):** For a king’s word carries supreme power, and who dares ask him, “What are you doing?”
+- **Dynamic (ODV):** A king’s word carries supreme power. Who dares ask him, “What are you doing?”
 - *Exegetical Note:* Introduces Late Hebrew / Aramaizing noun שִׁלְטוֹן (H7983, ‘mastery, supreme authority,’ cognate with שָׁלַט; occurring only here and v. 8 in the Old Testament; Swete LXX καθὼς βασιλεὺς ἐξουσιάζων). The closing rhetorical challenge וּמִי יֹאמַר־לוֹ מַה־תַּעֲשֶׂה (‘and who can say to him, “What are you doing?”’) uses classic language of unaccountable sovereignty elsewhere applied to God himself (Job 9:12; Isa 45:9; Dan 4:32 [EV 4:35]).
 - *Septuagint (Swete LXX):* `καθὼς βασιλεὺς ἐξουσιάζων, καὶ τίς ἐρεῖ αὐτῷ Τί ποιεῖς;`
 
@@ -1410,7 +1410,7 @@
 
 - **Analytical (OAV):** [One] keeping [a] command will not know [experience] an evil thing, and [the] time and procedure [judgment] [the] heart of [a] wise-person will-know;
 - **Literary (OLV):** One who guards a command meets no harm, and a wise heart discerns both the appointed hour and the right procedure;
-- **Dynamic (ODV):** Whoever obeys a command will stay out of trouble, and a wise mind knows both the right time and the right way to act.
+- **Dynamic (ODV):** Whoever obeys a command avoids harm. A wise mind discerns the right time and way.
 - *Exegetical Note:* Pairs traditional royal-wisdom obedience (שׁוֹמֵר מִצְוָה, מִצְוָה H4687, ‘command/decree,’ whether royal edict or divine precept; Swete LXX ὁ φυλάσσων ἐντολήν) with discerning timing: וְעֵת וּמִשְׁפָּט (‘time and proper procedure/judgment,’ עֵת H6256 + מִשְׁפָּט H4941; Swete καιρὸν κρίσεως) functions as a hendiadys (‘the right time and manner’) known to the wise heart (לֵב חָכָם)—a wisdom principle that Qoheleth immediately qualifies in vv. 6–8.
 - *Septuagint (Swete LXX):* `ὁ φυλάσσων ἐντολὴν οὐ γνώσεται ῥῆμα πονηρόν, καὶ καιρὸν κρίσεως γινώσκει καρδία σοφοῦ·`
 
@@ -1419,7 +1419,7 @@
 
 - **Analytical (OAV):** for to every matter [business] there-is [a] time and [a] procedure [judgment], though [for] [the] misery [evil] of humankind [lies] heavy upon him.
 - **Literary (OLV):** for every affair has its hour and its procedure, even though human misery weighs heavily upon every mortal.
-- **Dynamic (ODV):** Indeed, there is a proper time and way for every undertaking, even though human trouble weighs heavily upon everyone.
+- **Dynamic (ODV):** Every matter has its proper time and way, though human trouble weighs heavily on all.
 - *Exegetical Note:* Echoes 3:1 and 3:17 verbatim in לְכָל־חֵפֶץ יֵשׁ עֵת וּמִשְׁפָּט (‘for every matter there is a time and a judgment/way,’ חֵפֶץ H2656). The second כִּי introduces a sobering concession (‘though/yet’): רָעַת הָאָדָם רַבָּה עָלָיו (‘the misery/trouble of humanity lies heavy upon him,’ רָעָה H7451 + רַבָּה H7227, mirroring 6:1). Remarkably, Swete LXX translates ὅτι γνῶσις τοῦ ἀνθρώπου πολλὴ ἐπ᾽ αὐτόν (‘for the knowledge of man is great upon him’), reflecting a classic graphical confusion of resh and dalet (reading דַּעַת ‘knowledge’ in place of MT רָעַת ‘misery/trouble’).
 - *Septuagint (Swete LXX):* `ὅτι παντὶ πράγματί ἐστιν καιρὸς καὶ κρίσις, ὅτι γνῶσις τοῦ ἀνθρώπου πολλὴ ἐπ᾽ αὐτόν·`
 
@@ -1428,7 +1428,7 @@
 
 - **Analytical (OAV):** For he does not know what will-be; for how [when] it will-be, who can-tell him?
 - **Literary (OLV):** He has no knowledge of what lies ahead; who can declare to him how it will unfold?
-- **Dynamic (ODV):** For no one knows what the future holds; after all, who can tell anyone how things will turn out?
+- **Dynamic (ODV):** No one knows what lies ahead. Who can tell how things will turn out?
 - *Exegetical Note:* Explains why v. 6’s burden weighs so heavily despite v. 5’s wisdom ideal: mortals lack foresight into future outcomes (מַה־שֶּׁיִּהְיֶה, echoed from 3:22 and 6:12; Swete LXX τί τὸ ἐσόμενον). Conjunction כַּאֲשֶׁר (‘how/when,’ Swete καθώς) precedes Hiphil יַגִּיד (נָגַד H5046, ‘declare/tell’): no human counselor can predict the unfolding of future events.
 - *Septuagint (Swete LXX):* `ὅτι οὐκ ἔστιν γινώσκων τί τὸ ἐσόμενον, ὅτι καθὼς ἔσται τίς ἀναγγελεῖ αὐτῷ;`
 
@@ -1437,7 +1437,7 @@
 
 - **Analytical (OAV):** There-is-not [a] human having-mastery over the spirit [wind] to restrain the spirit [wind], and there-is-not mastery over [the] day of death, and there-is-not discharge in the battle [war], nor will wickedness deliver its practitioner [master].
 - **Literary (OLV):** No mortal holds mastery over the spirit to keep the spirit imprisoned, nor rules the day of death; there is no release from battle, and wickedness will never rescue the one who wields it.
-- **Dynamic (ODV):** No one has power over the breath of life to hold it back, and no one rules over the day of death. There is no discharge from that battle, and wickedness will never rescue those who practice it.
+- **Dynamic (ODV):** No one controls the breath of life to hold it back, or rules the day of death. There is no escape from that battle, and wickedness cannot save its master.
 - *Exegetical Note:* Turns the royal mastery vocabulary of v. 4 (שִׁלְטוֹן H7983, paired here with cognate adjective שַׁלִּיט H7989; Swete LXX ἐξουσιάζων ... ἐξουσία) back upon all mortals—kings included—listing four inexorable boundaries. In clause 1, אֵין אָדָם שַׁלִּיט בָּרוּחַ לִכְלוֹא אֶת־הָרוּחַ (כָּלָא H3607, ‘restrain/hold back/imprison’; Swete πνεῦμα twice), polyvalent רוּחַ (H7307) carries rich dual resonance: (1) ‘the life-breath/spirit’ that no mortal can retain when death arrives (linking tightly with clause 2’s ‘day of death,’ בְּיוֹם הַמָּוֶת, cf. 12:7), and (2) ‘the wind’ that no human can imprison (cf. 1:6; Prov 30:4). Rare military noun מִשְׁלַחַת (H4917, ‘discharge/furlough/release,’ Swete ἀποστολή) means no exemption exists in the battle of mortality (or wartime conscription), and Piel יְמַלֵּט (מָלַט H4422, ‘deliver/rescue’) denies escape to the practitioner (בְּעָלָיו ‘its owner/master,’ H1167) of רֶשַׁע (‘wickedness,’ H7562).
 - *Septuagint (Swete LXX):* `οὐκ ἔστιν ἄνθρωπος ἐξουσιάζων ἐν πνεύματι τοῦ κωλῦσαι σὺν τὸ πνεῦμα· καὶ οὐκ ἔστιν ἐξουσία ἐν ἡμέρᾳ θανάτου, καὶ οὐκ ἔστιν ἀποστολὴ ἐν ἡμέρᾳ πολέμου, καὶ οὐ διασώσει ἀσέβεια τὸν παρ᾽ αὐτῆς.`
 
@@ -1448,7 +1448,7 @@
 
 - **Analytical (OAV):** All this I have-seen, even giving [applying] my heart to every deed that has-been-done under the sun—[a] time when the human exercises-dominion over [another] human to his hurt [evil].
 - **Literary (OLV):** I saw all of this as I turned my heart to every deed carried out under the sun—a time when one human rules over another to his harm.
-- **Dynamic (ODV):** I saw all of this as I turned my mind to everything done under the sun—there is a time when one person lords it over another to their own harm.
+- **Dynamic (ODV):** I saw all this as I examined everything done under the sun. There is a time when one person rules another to his harm.
 - *Exegetical Note:* Transitional summary bridging royal power (8:1–8) to systemic injustice (8:9–15). Employs Late Biblical Hebrew infinitive absolute וְנָתוֹן (נָתַן H5414, ‘and giving/applying’) continuing finite Qal qatal רָאִיתִי (cf. 4:2; 9:11; Swete LXX finite καὶ ἔδωκα). Repeats root שָׁלַט (H7980, ‘rule/dominate,’ echoing vv. 4, 8): שָׁלַט הָאָדָם בְּאָדָם לְרַע לוֹ (‘one person rules over another to his hurt,’ Swete τοῦ κακῶσαι αὐτόν), where the 3ms suffix לוֹ deliberately allows both senses—harming the oppressed victim and ultimately bringing ruin upon the tyrant himself.
 - *Septuagint (Swete LXX):* `καὶ σύμπαν τοῦτο εἶδον, καὶ ἔδωκα τὴν καρδίαν μου εἰς πᾶν τὸ ποίημα ὃ πεποίηται ὑπὸ τὸν ἥλιον, τὰ ὅσα ἐξουσιάσατο ὁ ἄνθρωπος ἐν ἀνθρώπῳ τοῦ κακῶσαι αὐτόν·`
 
@@ -1457,7 +1457,7 @@
 
 - **Analytical (OAV):** And then I saw wicked-ones buried—and they had come-in and from [the] holy place they used-to-walk—yet they were-forgotten in the city where they had done so. Also this [is] vapor.
 - **Literary (OLV):** Then I watched the wicked borne to their graves—those who came and went from the sacred precinct—yet they faded from memory in the city where they had acted so. This too is vapor.
-- **Dynamic (ODV):** Then I saw wicked people given honorable burials—people who used to come and go from the holy place—and they were soon forgotten in the very city where they had lived like that. This, too, is fleeting vapor.
+- **Dynamic (ODV):** I saw the wicked buried, those who came and went from the holy place. Soon they were forgotten in the city where they lived. This, too, is vapor.
 - *Exegetical Note:* Notorious textual and syntactic crux introduced by Late Hebrew/Aramaic adverb וּבְכֵן (‘and then/so then,’ occurring elsewhere in the Old Testament only in Esth 4:16; Swete LXX καὶ τότε). In MT, רְשָׁעִים קְבֻרִים וָבָאוּ וּמִמְּקוֹם קָדוֹשׁ יְהַלֵּכוּ depicts the wicked receiving burial (Qal passive participle קְבֻרִים, קָבַר H6912) after freely coming and going (בָּאוּ + Piel iterative יְהַלֵּכוּ) from the sacred precinct (מָקוֹם קָדוֹשׁ, the Temple or courtroom), followed by Hithpael וְיִשְׁתַּכְּחוּ (שָׁכַח H7911, ‘and they were forgotten’—or ‘their crimes were forgotten’) in the city where they acted so (אֲשֶׁר כֵּן־עָשׂוּ). Crucially, Swete LXX (καὶ ἐπῃνέθησαν ἐν τῇ πόλει) and several Hebrew manuscripts reflect a one-letter graphical variant (ב for כ): Hithpael וְיִשְׁתַּבְּחוּ (שָׁבַח H7623, ‘and they were praised’ in the city!). Primary text follows MT ‘were forgotten,’ while noting the prominent LXX variant. Contains the 1st of 3 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 8.
 - *Septuagint (Swete LXX):* `καὶ τότε ἴδον ἀσεβεῖς εἰς τάφους εἰσαχθέντας, καὶ ἐκ τοῦ ἁγίου· καὶ ἐπορεύθησαν καὶ ἐπῃνέθησαν ἐν τῇ πόλει, ὅτι οὕτως ἐποίησαν. καί γε τοῦτο ματαιότης.`
 
@@ -1466,7 +1466,7 @@
 
 - **Analytical (OAV):** Because [the] sentence [decree] of an evil deed is not executed speedily, therefore [the] heart of [the] sons of humanity is-filled within them to do evil.
 - **Literary (OLV):** Because the verdict against a wicked deed is not swiftly carried out, the heart of humanity grows full within them to do evil.
-- **Dynamic (ODV):** When the sentence for a crime is not carried out quickly, human hearts grow emboldened to keep on doing evil.
+- **Dynamic (ODV):** When sentence for a crime is delayed, human hearts grow bold to keep doing evil.
 - *Exegetical Note:* Penetrating psychological observation on delayed justice. Features the Persian loanword פִתְגָם (pitgām, H6599, Old Persian patigāma ‘decree, edict, judicial sentence’—appearing only twice in Biblical Hebrew [here and Esth 1:20] alongside 6 times in Biblical Aramaic; Swete LXX ἀντίρρησις ‘contradiction/answer’). Negated Niphal participle אֵין־נַעֲשָׂה (‘is not executed/carried out’) + adverb מְהֵרָה (‘speedily,’ H4120) explains why מָלֵא לֵב ... בָּהֶם (‘their heart is full within them,’ מָלֵא H4390; Swete ἐπληροφορήθη, i.e., ‘emboldened/fully set,’ cf. Esth 7:5) to persist in wrongdoing.
 - *Septuagint (Swete LXX):* `ὅτι οὐκ ἔστιν γινομένη ἀντίρρησις ἀπὸ τῶν ποιούντων τὸ πονηρὸν ταχύ, διὰ τοῦτο ἐπληροφορήθη καρδία υἱῶν τοῦ ἀνθρώπου ἐν αὐτοῖς τοῦ ποιῆσαι τὸ πονηρόν.`
 
@@ -1475,7 +1475,7 @@
 
 - **Analytical (OAV):** Though [a] sinner does evil [a] hundred [times] and prolongs [his life] for himself, yet also I know that it will-be good for those-fearing God, who fear before his face [presence];
 - **Literary (OLV):** Though a sinner commits wrong a hundred times and stretches out his life, still I know good awaits those who fear God, who hold themselves in awe before him;
-- **Dynamic (ODV):** Even though a sinner commits a hundred crimes and still lives a long life, I nevertheless know that it will go well for those who fear God—those who stand in reverent awe before him.
+- **Dynamic (ODV):** Though a sinner does wrong a hundred times and lives long, I still know it will go well for those who fear God and revere him.
 - *Exegetical Note:* Concessive אֲשֶׁר (‘though’) frames a deliberate clash between empirical delay and theological confession (8:12–13). Construct numeral מְאַת (מֵאָה H3967, ‘a hundred [times],’ elliptical for מְאַת פְּעָמִים; Swete LXX reads ἀπὸ τότε ‘from then,’ apparently vocalizing מאת as מֵאָז/מֵעֵת) pairs with Hiphil participle וּמַאֲרִיךְ לוֹ (‘and prolongs [his days] for himself,’ אָרַךְ H748; cf. 7:15). Adversative כִּי גַּם־יוֹדֵעַ אָנִי (‘yet I also know’) affirms traditional covenant wisdom concerning יִרְאֵי הָאֱלֹהִים (‘those who fear God,’ articular H430, 2nd of 5 divine references in ch. 8) who revere מִלְּפָנָיו (‘before his face,’ echoing 3:14).
 - *Septuagint (Swete LXX):* `ὃς ἥμαρτεν, ἐποίησεν τὸ πονηρὸν ἀπὸ τότε καὶ ἀπὸ μακρότητος αὐτῶν· ὅτι καί γε γινώσκω ἐγὼ ὅτι ἐστὶν ἀγαθὸν τοῖς φοβουμένοις τὸν θεόν, ὅπως φοβῶνται ἀπὸ προσώπου αὐτοῦ·`
 
@@ -1484,7 +1484,7 @@
 
 - **Analytical (OAV):** but good will not be for the wicked-person, and he will not prolong days—like the shadow—because he is not fearing before God.
 - **Literary (OLV):** yet no good awaits the wicked, nor will he lengthen his days—fleeting as a shadow—because he holds no awe before God.
-- **Dynamic (ODV):** Yet it will not go well with the wicked; like a fleeting shadow, their days will not last, because they have no reverent fear before God.
+- **Dynamic (ODV):** It will not go well for the wicked. Like a passing shadow, their days will not lengthen, because they do not fear God.
 - *Exegetical Note:* Completes the theological confession of v. 12 with anarthrous אֱלֹהִים (‘God,’ H430—2nd of 2 anarthrous occurrences in ch. 8, and the 8th and final anarthrous occurrence across the entire book of Ecclesiastes!). The vivid simile וְלֹא־יַאֲרִיךְ יָמִים כַּצֵּל (‘nor will he prolong his days, [which are] like a shadow,’ צֵל H6738; Swete LXX ἐν σκιᾷ ‘in a shadow’) evokes either life’s evanescence (as in 6:12; Ps 102:12; Job 14:2) or an evening shadow that stretches briefly only to vanish at sundown.
 - *Septuagint (Swete LXX):* `καὶ ἀγαθὸν οὐκ ἔσται τῷ ἀσεβεῖ, καὶ οὐ μακρυνεῖ ἡμέρας ἐν σκιᾷ ὃς οὐκ ἔστιν φοβούμενος ἀπὸ προσώπου τοῦ θεοῦ.`
 
@@ -1493,7 +1493,7 @@
 
 - **Analytical (OAV):** There-is [a] vapor that is-done upon the earth: that there-are righteous-ones whom [there] reaches [befalls] according-to [the] deed of the wicked, and there-are wicked-ones whom [there] reaches [befalls] according-to [the] deed of the righteous. I said that also this [is] vapor.
 - **Literary (OLV):** Here is a vapor playing out upon the earth: the righteous receive what matches the deeds of the wicked, and the wicked receive what matches the deeds of the righteous. I concluded that this too is vapor.
-- **Dynamic (ODV):** Still, there is a baffling, vapor-like puzzle that takes place on earth: righteous people get what the deeds of the wicked deserve, and wicked people get what the deeds of the righteous deserve. I concluded that this, too, is fleeting vapor.
+- **Dynamic (ODV):** Here is a vapor playing out on earth: the righteous get what the wicked deserve, and the wicked get what the righteous deserve. I said this, too, is vapor.
 - *Exegetical Note:* Immediately sets stubborn earthly reality beside the creed of vv. 12–13 without erasing either—holding faith and observation in candid tension. Framed as an inclusio by two occurrences of הֶבֶל (‘vapor,’ H1892, 2nd and 3rd of 3 in ch. 8; Swete LXX ματαιότης twice), punctuated by a WLC paseq between the two inverted cases. Hiphil active participle מַגִּיעַ (נָגַע H5060, ‘reaches, overtakes, befalls’; Swete φθάνει) portrays outcomes landing on the wrong recipients: כְּמַעֲשֵׂה הָרְשָׁעִים (‘according to the deed of the wicked’) falling on the righteous (צַדִּיקִים H6662), and vice versa.
 - *Septuagint (Swete LXX):* `ἔστιν ματαιότης ἣ πεποίηται ἐπὶ τῆς γῆς, ὅτι εἰσὶ δίκαιοι ὅτι φθάνει ἐπ᾽ αὐτοὺς ὡς ποίημα τῶν ἀσεβῶν· καί εἰσιν ἀσεβεῖς ὅτι φθάνει πρὸς αὐτοὺς ὡς ποίημα τῶν δικαίων· εἶπα ὅτι καί γε τοῦτο ματαιότης.`
 
@@ -1502,7 +1502,7 @@
 
 - **Analytical (OAV):** So I praised—I—joy, because there-is nothing good [better] for humankind under the sun except to eat and to drink and to rejoice; and this will-accompany him in his toil [the] days of his life that God has given to him under the sun.
 - **Literary (OLV):** So I praised gladness, because a person holds nothing better under the sun than to eat, drink, and take joy—and this will travel beside him through his toil, across the days of life God grants him under the sun.
-- **Dynamic (ODV):** So I commended joy, because there is nothing better for people under the sun than to eat, drink, and be glad. That joy will stay beside them through their hard labor for all the days of life God grants them under the sun.
+- **Dynamic (ODV):** So I praised joy. Nothing is better under the sun than to eat, drink, and be glad. That joy stays beside people through toil in the days God gives under the sun.
 - *Exegetical Note:* Fifth of Qoheleth’s seven recurring joy refrains (cf. 2:24–26; 3:12–13, 22; 5:17–19; 9:7–10; 11:7–10). Two critical homograph distinctions govern this verse: (1) Piel qatal וְשִׁבַּחְתִּי comes from שָׁבַח II (H7623b, ‘praise, commend,’ matching 4:2 and Swete LXX καὶ ἐπῄνεσα ἐγώ—distinct from שָׁבַח I ‘soothe/still’); and (2) Qal yiqtol יִלְוֶנּוּ comes from לָוָה I (H3867a, ‘accompany, join, stay with,’ confirmed by Swete συμπροσέσται αὐτῷ—distinct from לָוָה II ‘borrow/lend’). Note also Swete’s Aquilanic σὺν τὴν εὐφροσύνην for אֶת־הַשִּׂמְחָה (‘joy,’ H8057). Framed by doubled תַּחַת הַשָּׁמֶשׁ (‘under the sun’) and anchored in articular הָאֱלֹהִים (‘God,’ H430).
 - *Septuagint (Swete LXX):* `καὶ ἐπῄνεσα ἐγὼ σὺν τὴν εὐφροσύνην, ὡς δ᾽ οὐκ ἔστιν ἀγαθὸν τῷ ἀνθρώπῳ ὑπὸ τὸν ἥλιον, ὅτι εἰ μὴ τοῦ φαγεῖν καὶ τοῦ πιεῖν καὶ τοῦ εὐφρανθῆναι· καὶ αὐτὸ συμπροσέσται αὐτῷ ἐν μόχθῳ αὐτοῦ ἡμέρας ζωῆς αὐτοῦ ὅσας ἔδωκεν αὐτῷ ὁ θεὸς ὑπὸ τὸν ἥλιον.`
 
@@ -1513,7 +1513,7 @@
 
 - **Analytical (OAV):** When I gave [set] my heart to know wisdom and to see the task [occupation] that is-done upon the earth—for also by day and by night sleep with his eyes one does not see—
 - **Literary (OLV):** When I set my heart to know wisdom and to survey the occupation carried on upon the earth—where neither by day nor by night do one’s eyes see sleep—
-- **Dynamic (ODV):** When I devoted my mind to understanding wisdom and examining all the relentless activity going on upon the earth—where people go day and night without ever letting their eyes see sleep—
+- **Dynamic (ODV):** I set my mind to know wisdom and watch the busy work done on earth, where eyes see no sleep day or night.
 - *Exegetical Note:* Temporal protasis (כַּאֲשֶׁר נָתַתִּי אֶת־לִבִּי, ‘when I applied my heart,’ echoing 1:13, 17) whose main clause arrives in v. 17 (וְרָאִיתִי ‘then I saw’). The parenthetical clause כִּי גַם בַּיּוֹם וּבַלַּיְלָה שֵׁנָה בְּעֵינָיו אֵינֶנּוּ רֹאֶה (literally ‘for both by day and by night sleep with his eyes he does not see’; Swete LXX ὅτι καὶ ἐν ἡμέρᾳ καὶ ἐν νυκτὶ ὕπνον ὀφθαλμοῖς αὐτοῦ οὐκ ἔστιν βλέπων) vividly portrays either the sleepless preoccupation (הָעִנְיָן H6045) of driven humanity (cf. 2:23; 5:11) or the sage’s own exhaustive, sleepless quest for comprehension.
 - *Septuagint (Swete LXX):* `Ἐν οἷς ἔδωκα τὴν καρδίαν μου γνῶναι τὴν σοφίαν καὶ τοῦ ἰδεῖν τὸν περισπασμὸν τὸν πεποιημένον ἐπὶ τῆς γῆς· ὅτι καὶ ἐν ἡμέρᾳ καὶ ἐν νυκτὶ ὕπνον ὀφθαλμοῖς αὐτοῦ οὐκ ἔστιν βλέπων·`
 
@@ -1522,7 +1522,7 @@
 
 - **Analytical (OAV):** then I saw all [the] work of God, that humankind is not able to find-out the work that is-done under the sun; however-much humankind may-toil to seek, yet he will not find-out; and even if the wise-person says [claims] to know, he is not able to find-out.
 - **Literary (OLV):** then I saw the whole work of God: no human can grasp the work unfolding under the sun. However hard a mortal labors in searching, he will never find it; even if the wise claim to know, they cannot find it.
-- **Dynamic (ODV):** then I saw everything God does, and I realized that no human being can ever fathom what is happening under the sun. No matter how hard anyone labors to search it out, they will never discover it; even if a wise person claims to understand, they cannot fathom it.
+- **Dynamic (ODV):** Then I saw all God does. No one can fathom what happens under the sun. However hard people search, they will not find it. Even if the wise claim to know, they cannot.
 - *Exegetical Note:* Resounding epistemological climax of chapter 8 (tied with 4:8 as the longest verse in Ecclesiastes at 31 WLC tokens), echoing 3:11 and 7:23–24. Three negated occurrences of מָצָא (H4672: לִמְצוֹא, וְלֹא יִמְצָא, לִמְצֹא, ‘find out/fathom’) hammer home the absolute limit of mortal intellect before articular הָאֱלֹהִים (‘God,’ H430, 5th of 5 occurrences in ch. 8). Rare Late Hebrew compound conjunction בְּשֶׁל אֲשֶׁר (H7945, ‘however much / in spite of how much’; cf. Jonah 1:7, 12; Swete LXX ὅσα ἄν) intensifies human toil (יַעֲמֹל). Swete LXX versification note: Swete Ecc.8:17 appends MT 9:1a at its close (ὅτι σύμπαν τοῦτο ἔδωκα εἰς καρδίαν μου, καὶ καρδίᾳ μου σύμπαν ἴδον τοῦτο·), while also displaying Aquilanic σὺν τὸ ποίημα for אֶת־הַמַּעֲשֶׂה.
 - *Septuagint (Swete LXX):* `καὶ ἴδον σύμπαντα τὰ ποιήματα τοῦ θεοῦ, ὅτι οὐ δυνήσεται ἄνθρωπος τοῦ εὑρεῖν σὺν τὸ ποίημα τὸ πεποιημένον ὑπὸ τὸν ἥλιον· ὅσα ἂν μοχθήσῃ ἄνθρωπος τοῦ ζητῆσαι, καὶ οὐχ εὑρήσει· καί γε ὅσα ἂν εἴπῃ σοφὸς τοῦ γνῶναι, οὐ δυνήσεται τοῦ εὑρεῖν· ὅτι σύμπαν τοῦτο ἔδωκα εἰς καρδίαν μου, καὶ καρδίᾳ μου σύμπαν ἴδον τοῦτο·`
 
@@ -1535,7 +1535,7 @@
 
 - **Analytical (OAV):** For all this I gave [set] to my heart, even to examine [clarify] all this: that the righteous and the wise and their deeds [are] in [the] hand of God; whether love or hatred, humankind does not know—the whole [lies] before them.
 - **Literary (OLV):** All this I took to heart, to sift and examine it thoroughly: the righteous, the wise, and all their works lie in the hand of God. Whether love or hatred, humankind does not know—all stands before them.
-- **Dynamic (ODV):** I took all of this to heart and carefully examined it: the righteous, the wise, and everything they do rest in God’s hand. Yet no one knows whether love or hatred awaits them; everything still lies ahead of them.
+- **Dynamic (ODV):** I took all this to heart and weighed it closely: the righteous, the wise, and their works rest in God’s hand. No one knows whether love or hatred waits ahead.
 - *Exegetical Note:* Masoretic paragraph start (1st of 2 in ch. 9: vv. 1, 11). Chapter 9 overview: 18 prose verses, 309 WLC tokens, 1 Masoretic Ketiv/Qere pair (9:4), 2 occurrences of articular הָאֱלֹהִים (H430: vv. 1, 7), 2 occurrences of הֶבֶל (H1892, both in v. 9), the book’s sole occurrence of שְׁאוֹל (Sheol, H7585, at 9:10), zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts. Rare Qal infinitive construct וְלָבוּר (בּוּר H952, hapax, cognate with בָּרַר ‘sift, examine, clarify’) continues נָתַתִּי אֶל־לִבִּי, paired with Aramaizing hapax עֲבָדֵיהֶם (עֲבָד H5652, ‘their works/deeds,’ Swete LXX ἐργασίαι αὐτῶν). Swete LXX versification note: Swete Ecc.8:17 already incorporates MT 9:1a (ὅτι σύμπαν τοῦτο ἔδωκα εἰς καρδίαν μου, καὶ καρδίᾳ μου σύμπαν ἴδον τοῦτο·, reflecting a Vorlage with וְלִבִּי רָאָה instead of וְלָבוּר), so Swete Ecc.9:1 opens at MT 9:1b (ὡς οἱ δίκαιοι καὶ οἱ σοφοὶ καὶ ἐργασίαι αὐτῶν ἐν χειρὶ τοῦ θεοῦ) and appends ματαιότης ἐν τοῖς πᾶσιν at its close, reading MT 9:2a הַכֹּל as הֶבֶל (‘vapor/vanity’).
 - *Septuagint (Swete LXX):* `ὡς οἱ δίκαιοι καὶ οἱ σοφοὶ καὶ ἐργασίαι αὐτῶν ἐν χειρὶ τοῦ θεοῦ, καί γε ἀγάπην καί γε μῖσος οὐκ ἔστιν εἰδὼς ὁ ἄνθρωπος· τὰ πάντα πρὸ προσώπου αὐτῶν, ματαιότης ἐν τοῖς πᾶσιν.`
 
@@ -1544,7 +1544,7 @@
 
 - **Analytical (OAV):** All [is] just-as for all: one fate [belongs] to the righteous and to the wicked, to the good and to the clean and to the unclean, and to the one-sacrificing and to the one who is not sacrificing; like the good [is] the sinner, the one-swearing just-as [the one who] fears an oath.
 - **Literary (OLV):** Everything falls out alike for everyone: a single fate meets the righteous and the wicked, the good, the clean and the unclean, the one who offers sacrifice and the one who withholds it. As with the good, so with the sinner; the one who swears matches the one who fears an oath.
-- **Dynamic (ODV):** Everyone shares the very same destiny: one fate overtakes the righteous and the wicked alike, the good person, the ritually clean and the unclean, the one who offers sacrifices and the one who does not. The good person fares no differently from the sinner, and the one who swears an oath meets the same end as the one who fears to take an oath.
+- **Dynamic (ODV):** One fate meets everyone: the righteous and the wicked, the good, clean, and unclean, those who sacrifice and those who do not. The good fare like the sinner. The one who swears an oath fares like the one who fears one.
 - *Exegetical Note:* Recapitulates Qoheleth’s motif of מִקְרֶה אֶחָד (‘one fate,’ מִקְרֶה H4745; cf. 2:14–15; 3:19), leveling moral, ritual, and cultic distinctions in death. Opening הַכֹּל כַּאֲשֶׁר לַכֹּל (‘all is just as for all’) is omitted at the start of Swete LXX Ecc.9:2 because Swete shifted it to the end of 9:1 as ματαιότης ἐν τοῖς πᾶσιν (reading הֶבֶל for הַכֹּל). In the series לַטּוֹב וְלַטָּהוֹר וְלַטָּמֵא (‘to the good and to the clean and to the unclean’), MT intentionally leaves ‘the good’ unpaired, whereas Swete LXX supplies the missing antonym καὶ τῷ κακῷ (‘and to the bad/evil’: τῷ ἀγαθῷ καὶ τῷ κακῷ, καὶ τῷ καθαρῷ καὶ τῷ ἀκαθάρτῳ). The final clause pairs Niphal participle הַנִּשְׁבָּע (שָׁבַע H7650, ‘the one who swears’) with Qal participle יָרֵא (H3372, ‘one who fears/shuns an oath,’ שְׁבוּעָה H7621)—neither bold oath-taking nor scrupulous reverence alters mortality.
 - *Septuagint (Swete LXX):* `συνάντημα ἓν τῷ δικαίῳ καὶ τῷ ἀσεβεῖ, τῷ ἀγαθῷ καὶ τῷ κακῷ, καὶ τῷ καθαρῷ καὶ τῷ ἀκαθάρτῳ, καὶ τῷ θυσιάζοντι καὶ τῷ μὴ θυσιάζοντι. ὡς ὁ ἀγαθός, ὣς ὁ ἁμαρτάνων, ὣς ὁ ὀμνύων καθὼς ὁ τὸν ὅρκον φοβούμενος.`
 
@@ -1553,7 +1553,7 @@
 
 - **Analytical (OAV):** This [is] an evil in all that has-been-done under the sun, that one fate [belongs] to all; and also [the] heart of [the] sons of humanity is-full of evil, and madness [is] in their heart in their life—and after it, to the dead!
 - **Literary (OLV):** Here is an evil in everything carried out under the sun: a single fate awaits everyone. Worse still, the heart of humanity’s children brims with evil, and madness fills their minds all their lives—and after that, to the dead.
-- **Dynamic (ODV):** This is the bitter evil in everything that happens under the sun: the very same fate awaits everyone. Even worse, human hearts are filled with evil, and reckless madness governs their minds throughout their lives—and then afterward, off to the dead!
+- **Dynamic (ODV):** Here is an evil in all done under the sun: one fate waits for everyone. Worse, human hearts brim with evil and madness throughout life, and after that they go to the dead.
 - *Exegetical Note:* WLC places a paseq after opening demonstrative זֶה (זֶה ׀ רָע), throwing stark emphasis on the predicate (‘this is an evil’—carrying superlative force, ‘the worst evil in everything done under the sun’). Pairs the synonym couplet לֵב (H3820) and לְבָבָם (H3824, ‘their heart’) with הוֹלֵלוֹת (H1947, ‘madness/folly,’ cf. 1:17; 2:12; 7:25; Swete LXX περιφέρεια). Note the abrupt, clipped syntactic finish וְאַחֲרָיו אֶל־הַמֵּתִים (literally ‘and after it [3ms suffix referring back to life/this course]—to the dead!’, matching Swete καὶ ὀπίσω αὐτῶν πρὸς τοὺς νεκρούς with plural pronoun), dramatically enacting how abruptly death cuts life short.
 - *Septuagint (Swete LXX):* `τοῦτο πονηρὸν ἐν παντὶ πεποιημένῳ ὑπὸ τὸν ἥλιον ὅτι συνάντημα ἓν τοῖς πᾶσιν· καί γε καρδία υἱῶν τοῦ ἀνθρώπου ἐπληρώθη πονηροῦ, καὶ περιφέρεια ἐν καρδίᾳ αὐτῶν ἐν ζωῇ αὐτῶν, καὶ ὀπίσω αὐτῶν πρὸς τοὺς νεκρούς.`
 
@@ -1563,7 +1563,7 @@
 - *Ketiv/Qere:* Ketiv `יבחר` / Qere `יְחֻבַּר`
 - **Analytical (OAV):** For whoever is-joined to all the living—there-is hope [confidence]; for as-for [a] living dog, he [is] better [good] than the dead lion!
 - **Literary (OLV):** For anyone joined to the company of the living has hope; better a live dog than a dead lion.
-- **Dynamic (ODV):** Yet as long as anyone remains among the living, there is still hope—for a live dog is better off than a dead lion.
+- **Dynamic (ODV):** Anyone joined to the company of the living has hope. Even a live dog beats a dead lion.
 - *Exegetical Note:* Major Masoretic Ketiv/Qere pair (sole K/Q in ch. 9; 8th of 12 in Ecclesiastes): Ketiv reads יבחר (root בָּחַר ‘who chooses’ or ‘who is chosen’), whereas Qere reads Pual yiqtol יְחֻבַּר (root חָבַר H2266, ‘whoever is joined/linked’ to all the living—a consonantal metathesis of ב and ח). Primary text follows Masoretic Qere, strongly corroborated by Swete LXX (ὅτι τίς ὃς κοινωνεῖ πρὸς πάντας τοὺς ζῶντας; ἔστιν ἐλπίς·). Noun בִּטָּחוֹן (H986, ‘confidence, security, hope’) occurs elsewhere in the Old Testament only in 2 Kgs 18:19 / Isa 36:4. In the biting proverb כִּי־לְכֶלֶב חַי הוּא טוֹב מִן־הָאַרְיֵה הַמֵּת, prefixed לְ on לְכֶלֶב functions as an emphatic casus pendens (‘as for a living dog, it is better...’), contrasting the despised ancient Near Eastern street scavenger (כֶּלֶב H3611) with the noble royal predator (אַרְיֵה H738) stripped of all power by death.
 - *Septuagint (Swete LXX):* `ὅτι τίς ὃς κοινωνεῖ πρὸς πάντας τοὺς ζῶντας; ἔστιν ἐλπίς· ὅτι ὁ κύων ὁ ζῶν αὐτὸς ἀγαθὸς ὑπὲρ τὸν λέοντα τὸν νεκρόν.`
 
@@ -1572,7 +1572,7 @@
 
 - **Analytical (OAV):** For the living know that they will-die, but the dead—they do not know anything, and there-is no more for them [a] reward [wage], for their memory [remembrance] has-been-forgotten.
 - **Literary (OLV):** The living at least know they must die, whereas the dead know nothing at all; no further wage awaits them, since even remembrance of them has been forgotten.
-- **Dynamic (ODV):** For the living at least know that they will die, whereas the dead know nothing at all. They receive no further reward, and even the memory of them fades into oblivion.
+- **Dynamic (ODV):** The living know they will die, while the dead know nothing. No further reward waits for them, and even their memory fades.
 - *Exegetical Note:* Explains v. 4 with mordant realism: the sole cognitive advantage of the living is knowing their own mortality (Qal participle יוֹדְעִים + Late Hebrew relative שֶׁיָּמֻתוּ, מוּת H4191; Swete LXX γνώσονται ὅτι ἀποθανοῦνται). By contrast, the dead possess zero awareness of earthly affairs (אֵינָם יוֹדְעִים מְאוּמָה, מְאוּמָה H3972 ‘anything at all’), receive no further earthly wages (שָׂכָר H7939, Swete μισθός; cf. 4:9), and suffer complete erasure of remembrance (נִשְׁכַּח זִכְרָם, זֵכֶר H2143, echoing 1:11; 2:16).
 - *Septuagint (Swete LXX):* `ὅτι οἱ ζῶντες γνώσονται ὅτι ἀποθανοῦνται, καὶ οἱ νεκροὶ οὐκ εἰσὶν γινώσκοντες οὐδέν· καὶ οὐκ ἔστιν αὐτοῖς ἔτι μισθός, ὅτι ἐπελήσθη ἡ μνήμη αὐτῶν·`
 
@@ -1581,7 +1581,7 @@
 
 - **Analytical (OAV):** Also their love, also their hatred, also their envy [jealousy] has already perished, and [a] portion there-is-not for them any-more forever in all that is-done under the sun.
 - **Literary (OLV):** Alike their love, their hatred, and their envy have perished already; no portion remains to them ever again in anything carried out under the sun.
-- **Dynamic (ODV):** Their love, their hatred, and their jealousies have already faded away, and forevermore they hold no share in anything that happens under the sun.
+- **Dynamic (ODV):** Their love, hatred, and envy have already perished. Forevermore they hold no share in anything done under the sun.
 - *Exegetical Note:* Triple emphatic גַּם links the full range of human passions—אַהֲבָתָם (‘their love,’ H160), שִׂנְאָתָם (‘their hatred,’ H8135, echoing 9:1), and קִנְאָתָם (‘their envy/zeal/jealousy,’ H7068; cf. 4:4)—beneath a single 3fs Qal qatal אָבָדָה (אָבַד H6, ‘has perished’) intensified by Qoheleth’s signature adverb כְּבָר (‘already,’ H3528). Noun חֵלֶק (H2506, ‘portion, allotted share,’ Swete LXX μερίς) is strictly kept distinct from the homograph ‘smoothness’ and sets up the urgent turn in vv. 7–9: because the dead have no share forever (לְעוֹלָם, עוֹלָם H5769, 6th of 7 occurrences in Ecclesiastes) under the sun, the living must seize their God-given portion now.
 - *Septuagint (Swete LXX):* `καί γε ἀγάπη αὐτῶν καί γε μῖσος αὐτῶν καί γε ζῆλος αὐτῶν ἤδη ἀπώλετο, καί γε μερὶς οὐκ ἔστιν αὐτοῖς ἔτι εἰς αἰῶνα ἐν παντὶ τῷ πεποιημένῳ ὑπὸ τὸν ἥλιον.`
 
@@ -1592,7 +1592,7 @@
 
 - **Analytical (OAV):** Go, eat in joy your bread, and drink with [a] good [glad] heart your wine, for already God has-been-pleased-with [approved] your deeds.
 - **Literary (OLV):** Go then—eat your bread in gladness, and drink your wine with a cheerful heart, for God has already taken pleasure in your works.
-- **Dynamic (ODV):** So go and enjoy your food with gladness, and drink your wine with a cheerful heart, because God has already looked favorably on what you do.
+- **Dynamic (ODV):** Go then, eat your bread in joy, and drink your wine with a cheerful heart. God has already approved your works.
 - *Exegetical Note:* Inaugurates the sixth and most passionate of Qoheleth’s seven joy refrains (9:7–10; cf. 2:24–26; 3:12–13, 22; 5:17–19; 8:15; 11:7–10), shifting for the first time from reflective observation to urgent second-person imperatives: לֵךְ אֱכֹל ... וּשֲׁתֵה (‘Go, eat ... and drink!’, Swete LXX Δεῦρο φάγε ... καὶ πίε). The theological warrant כִּי כְבָר רָצָה הָאֱלֹהִים אֶת־מַעֲשֶׂיךָ (‘for already God has favored/approved your works,’ Qal qatal רָצָה H7521 + articular הָאֱלֹהִים H430, 2nd of 2 divine references in ch. 9) grounds earthly joy not in desperate hedonism but in divine permission and gift (cf. 2:24–25; 5:18–19), echoing ancient Near Eastern banquet counsels (such as Siduri’s speech in Gilgamesh) while reframing them under the Creator’s sovereign favor.
 - *Septuagint (Swete LXX):* `Δεῦρο φάγε ἐν εὐφροσύνῃ ἄρτον σου, καὶ πίε ἐν καρδίᾳ ἀγαθῇ οἶνόν σου, ὅτι ἤδη εὐδόκησεν ὁ θεὸς τὰ ποιήματά σου.`
 
@@ -1601,7 +1601,7 @@
 
 - **Analytical (OAV):** At every time let your garments be white, and oil upon your head let it not be-lacking.
 - **Literary (OLV):** At every season let your clothes be white, and let your head never lack oil.
-- **Dynamic (ODV):** Wear festive white clothes at all times, and never let fragrant oil be missing from your head.
+- **Dynamic (ODV):** Wear white clothes at every season, and let oil never leave your head.
 - *Exegetical Note:* Continues the festive imperatives of v. 7 with jussive-force yiqtol יִהְיוּ (‘let them be’) and negated Qal jussive אַל־יֶחְסָר (חָסֵר H2637, ‘let it not lack,’ Swete LXX μὴ ὑστερησάτω). In the ancient Near East, freshly laundered white garments (בְגָדֶיךָ לְבָנִים, לָבָן H3836) and anointing oil upon the head (שֶׁמֶן עַל־רֹאשְׁךָ, רֹאשׁ H7218 ‘head’) symbolized celebration, vitality, and gladness—the direct antithesis of mourning sackcloth and unanointed grief (cf. 2 Sam 14:2; Ps 23:5; 45:8; Matt 6:17).
 - *Septuagint (Swete LXX):* `ἐν παντὶ καιρῷ ἔστωσαν ἱμάτιά σου λευκά, καὶ ἔλαιον ἐπὶ κεφαλήν σου μὴ ὑστερησάτω·`
 
@@ -1610,7 +1610,7 @@
 
 - **Analytical (OAV):** See [enjoy] life with [a] woman [wife] whom you love all [the] days of [the] life of your vapor which he has-given to you under the sun—all [the] days of your vapor; for that [is] your portion in the life and in your toil at which you [are] toiling under the sun.
 - **Literary (OLV):** Taste life fully with a wife you love, throughout all the days of your vaporous existence granted to you under the sun—every vaporous day—for this is your portion in life and in the labor you endure under the sun.
-- **Dynamic (ODV):** Savor life with the wife you love through all the fleeting, vapor-like days God has granted you under the sun—every single fleeting day—because that is your allotted share in life and in all the hard labor you endure under the sun.
+- **Dynamic (ODV):** Enjoy life with the wife you love through all the vaporous days God grants under the sun. Every fleeting day is your share in life and in your toil under the sun.
 - *Exegetical Note:* Idiomatic Qal imperative רְאֵה חַיִּים (literally ‘see life,’ i.e., ‘experience/enjoy life,’ cf. 2:1, 24) commends faithful marital intimacy with ‘a wife whom you love’ (אִשָּׁה אֲשֶׁר־אָהַבְתָּ, אִשָּׁה H802—anarthrous noun made definite by its relative clause). Contains both occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 9 (32nd and 33rd of 38 in Ecclesiastes): כָּל־יְמֵי חַיֵּי הֶבְלֶךָ (‘all the days of your vaporous/fleeting life’) and the solemn echo כֹּל יְמֵי הֶבְלֶךָ (‘all your vaporous days’). Remarkably, Swete LXX translates the first הֶבֶל with its standard ματαιότητός σου (‘your vanity’) but renders the second with ἀτμοῦ σου (‘your vapor/mist’: πᾶσαι ἡμέραι ἡμέραι ἀτμοῦ σου), directly confirming the concrete Hebrew breath-and-vapor metaphor! The implied subject of נָתַן (‘he has given’) is God from v. 7. Note the doubled frame תַּחַת הַשָּׁמֶשׁ (‘under the sun’) and core Leitwort pairing חֶלְקְךָ (‘your portion,’ H2506) with עֲמָלְךָ (‘your toil,’ H5999) + verbal adjective עָמֵל (H6001).
 - *Septuagint (Swete LXX):* `καὶ ἴδε ζωὴν μετὰ γυναικὸς ἧς ἠγάπησας πάσας ἡμέρας ζωῆς ματαιότητός σου τὰς δοθείσας σοι ὑπὸ τὸν ἥλιον. πᾶσαι ἡμέραι ἡμέραι ἀτμοῦ σου· ὅτι αὐτὸ μερίς σου ἐν τῇ ζωῇ σου καὶ ἐν τῷ μόχθῳ σου ᾧ σὺ μοχθεῖς ὑπὸ τὸν ἥλιον.`
 
@@ -1619,7 +1619,7 @@
 
 - **Analytical (OAV):** All that your hand finds to do, with your strength do [it], for there-is-not work or reckoning or knowledge or wisdom in Sheol, where you [are] going thither.
 - **Literary (OLV):** All that your hand encounters to do, accomplish with full strength; for neither work nor reckoning nor knowledge nor wisdom exists in Sheol, where you are bound.
-- **Dynamic (ODV):** Whatever your hand finds to do, put all your strength into doing it, for there is no work, no planning, no knowledge, and no wisdom in Sheol, the realm toward which you are heading.
+- **Dynamic (ODV):** Whatever your hand finds to do, do it with all your strength. No work, planning, knowledge, or wisdom exists in Sheol, where you are heading.
 - *Exegetical Note:* Climax of the joy-and-vigor appeal (9:7–10), closed by a Masoretic closed paragraph marker (setumah / samekh, one of only three in Ecclesiastes alongside 3:1 and 3:8). Masoretic atnah beneath לַעֲשׂוֹת links בְּכֹחֲךָ (כֹּחַ H3581, ‘your strength/might,’ distinct from homograph ‘chameleon’) tightly with Qal imperative עֲשֵׂה (‘do with your might!’, matching Swete LXX ὡς ἡ δύναμίς σου ποίησον), though the Hebrew syntax also permits ‘whatever your hand finds within your power to do, do it.’ Fourfold negation lists מַעֲשֶׂה (‘work/deed,’ H4639), חֶשְׁבּוֹן (‘reckoning/planning/thought,’ H2808, cf. 7:25, 27; Swete λογισμός), דַּעַת (‘knowledge,’ H1847), and חָכְמָה (‘wisdom,’ H2451)—all absent in שְׁאוֹל (Sheol, H7585; Swete ἐν ᾅδῃ), its sole appearance in Ecclesiastes. Transliterated consistently as ‘Sheol’ across all three tiers for the shadowy underworld realm of the dead, without anachronistic later connotations.
 - *Septuagint (Swete LXX):* `πάντα ὅσα ἂν εὕρῃ ἡ χείρ σου τοῦ ποιῆσαι, ὡς ἡ δύναμίς σου ποίησον, ὅτι οὐκ ἔστιν ποίημα καὶ λογισμὸς καὶ γνῶσις καὶ σοφία ἐν ᾅδῃ, ὅπου σὺ πορεύῃ ἐκεῖ.`
 
@@ -1630,7 +1630,7 @@
 
 - **Analytical (OAV):** I returned and saw under the sun that not to the swift [belongs] the race, and not to the mighty [belongs] the battle, and also not to the wise [belongs] bread, and also not to the discerning [belongs] wealth, and also not to the knowledgeable [belongs] favor—for time and chance befall all of them.
 - **Literary (OLV):** Once more I observed under the sun: the swift do not claim the race, nor the mighty the battle; neither does bread belong to the wise, nor wealth to the discerning, nor favor to the skilled—for time and mishap overtake them all.
-- **Dynamic (ODV):** Once more I looked under the sun and saw this: the fastest runners do not always win the race, nor do the mightiest warriors always win the battle; food does not always come to the wise, nor wealth to the brilliant, nor favor to the skilled—because time and unforeseen chance overtake them all.
+- **Dynamic (ODV):** Again I saw under the sun: the swift do not win the race, nor the mighty the battle. Bread escapes the wise, wealth escapes the smart, and favor escapes the skilled. Time and chance overtake them all.
 - *Exegetical Note:* Masoretic paragraph start (2nd of 2 in ch. 9, following the setumah after v. 10). Opens with Qoheleth’s Late Hebrew idiom שַׁבְתִּי וְרָאֹה (Qal qatal + infinitive absolute continuing a finite verb, ‘Again I saw,’ cf. 4:1, 7; 8:9; Swete LXX Ἐπέστρεψα καὶ ἴδον). Five parallel negated nominal clauses overturn conventional meritocratic expectations—featuring Old Testament hapax הַמֵּרוֹץ (‘the race,’ H4793) alongside גִּבּוֹרִים (‘mighty warriors,’ H1368), חֲכָמִים (‘wise,’ H2450), Niphal participle נְבֹנִים (‘discerning,’ בִּין H995), and יֹדְעִים (‘those who know/the skilled,’ יָדַע H3045). The famous summarizing clause כִּי־עֵת וָפֶגַע יִקְרֶה אֶת־כֻּלָּם pairs עֵת (‘time,’ H6256) with rare noun פֶּגַע (H6294, ‘chance, unforeseen occurrence, mishap’; elsewhere only 1 Kgs 5:18; Swete καιρὸς καὶ ἀπάντημα) governing Qal yiqtol יִקְרֶה (קָרָה H7136, ‘befall, meet,’ cognate with מִקְרֶה ‘fate’ in vv. 2–3).
 - *Septuagint (Swete LXX):* `Ἐπέστρεψα καὶ ἴδον ὑπὸ τὸν ἥλιον ὅτι οὐ τοῖς κούφοις δρόμος καὶ οὐ τοῖς δυνατοῖς πόλεμος, καί γε οὐ τῷ σοφῷ ἄρτος καὶ οὐ τοῖς συνετοῖς πλοῦτος, καί γε οὐ τοῖς γινώσκουσιν χάρις· ὅτι καιρὸς καὶ ἀπάντημα συνατήσεται σύμπασιν αὐτοῖς.`
 
@@ -1639,7 +1639,7 @@
 
 - **Analytical (OAV):** For moreover humankind does not know his time: like the fish that are-caught in an evil [deadly] net, and like the birds caught in the snare, like them are-ensnared [the] sons of humanity at an evil time, when it falls upon them suddenly.
 - **Literary (OLV):** Indeed, no mortal knows his hour. Like fish taken in a deadly net and birds seized in a trap, human children are ensnared by an evil hour when it drops upon them unawares.
-- **Dynamic (ODV):** Indeed, no human being knows when their moment will strike: just as fish are caught in a deadly net and birds are seized in a trap, so human beings are ensnared by a sudden time of disaster when it drops upon them without warning.
+- **Dynamic (ODV):** No one knows their hour. Like fish caught in a deadly net or birds trapped in a snare, people are seized by disaster when it strikes without warning.
 - *Exegetical Note:* Develops v. 11’s ‘time and chance’ through hunting imagery: humankind does not know אֶת־עִתּוֹ (‘his time’ of crisis or death, עֵת H6256). Feminine noun מְצוֹדָה (מָצוֹד H4685, ‘hunting/fishing net’ here—contrasting with plural מְצוֹדִים ‘siege-works’ in v. 14) is modified by רָעָה (‘evil/cruel/deadly,’ H7451), which echoes immediately in לְעֵת רָעָה (‘for/at an evil time’). Curiously, Swete LXX reads ἐν ἀμφιβλήστρῳ καλῷ (‘in a good/fine net’), inverting רָעָה into an epithet of the net’s effectiveness (or misreading טוֹבָה). Pual passive participle יוּקָשִׁים (יָקֹשׁ H3369, ‘ensnared,’ lacking prefix מְ־) pairs with adverb פִּתְאֹם (‘suddenly,’ H6597; Swete ἄφνω).
 - *Septuagint (Swete LXX):* `ὅτι καί γε καὶ οὐκ ἔγνω ὁ ἄνθρωπος τὸν καιρὸν αὐτοῦ· ὡς οἱ ἰχθύες οἱ θηρευόμενοι ἐν ἀμφιβλήστρῳ καλῷ, καὶ ὡς ὄρνεα τὰ θηρευόμενα ἐν παγίδι, ὡς αὐτὰ παγιδεύονται οἱ υἱοὶ τοῦ ἀνθρώπου εἰς καιρὸν πονηρόν, ὅταν ἐπιπέσῃ ἐπ᾽ αὐτοὺς ἄφνω.`
 
@@ -1648,7 +1648,7 @@
 
 - **Analytical (OAV):** Also this I saw [as] wisdom under the sun, and great [was] it to me:
 - **Literary (OLV):** I saw this piece of wisdom under the sun as well, and it struck me as profound:
-- **Dynamic (ODV):** I also noticed this example of wisdom under the sun, and it made a deep impression on me:
+- **Dynamic (ODV):** I saw this wisdom under the sun as well, and it struck me as great.
 - *Exegetical Note:* Introduces the miniature parable of vv. 14–16 using Qoheleth’s distinctive feminine demonstrative זֹה (H2090; cf. 2:2, 24; 5:15, 18; 7:23; Swete LXX Καί γε τοῦτο ἴδον σοφίαν ὑπὸ τὸν ἥλιον). The closing appraisal וּגְדוֹלָה הִיא אֵלָי (‘and great is it to me,’ i.e., ‘it struck me as momentous/profound’) highlights the ironic poignancy of wisdom that saves a whole city yet receives zero recognition.
 - *Septuagint (Swete LXX):* `Καί γε τοῦτο ἴδον σοφίαν ὑπὸ τὸν ἥλιον, καὶ μεγάλη ἐστὶν πρὸς μέ.`
 
@@ -1657,7 +1657,7 @@
 
 - **Analytical (OAV):** [There was a] small city, and men in it [were] few; and there came against it [a] great king, and he surrounded it and built against it great siege-works.
 - **Literary (OLV):** A small town stood with few citizens inside; a mighty king marched against it, encircled it, and raised towering siege-works around it.
-- **Dynamic (ODV):** There was a small town with only a handful of inhabitants. A powerful king marched against it, surrounded it, and built huge siege-works to crush it.
+- **Dynamic (ODV):** A small town held few people. A mighty king marched against it, surrounded it, and built huge siege-works.
 - *Exegetical Note:* Sets the stark contrast of scale—עִיר קְטַנָּה (‘small city’) with מְעָט (‘few’) defenders versus מֶלֶךְ גָּדוֹל (‘great king’) raising מְצוֹדִים גְּדֹלִים (‘great siege-works,’ H4685, Swete LXX χάρακας μεγάλους ‘great palisades/ramparts’; note wordplay with ‘net’ מְצוֹדָה from the same root in v. 12). The verbless opening and sequence of perfects (וּבָא ... וְסָבַב ... וּבָנָה) work either as a historical anecdote or a vivid hypothetical exemplar (note Swete translates with aorist subjunctives ἔλθῃ ... κυκλώσῃ ... οἰκοδομήσῃ, ‘suppose a great king should come...’).
 - *Septuagint (Swete LXX):* `πόλις μικρὰ καὶ ἄνδρες ἐν αὐτῇ ὀλίγοι, καὶ ἔλθῃ ἐπ᾽ αὐτὴν βασιλεὺς μέγας καὶ κυκλώσῃ αὐτὴν καὶ οἰκοδομήσῃ ἐπ᾽ αὐτὴν χάρακας μεγάλους,`
 
@@ -1666,7 +1666,7 @@
 
 - **Analytical (OAV):** And there-was-found in it [a] poor wise man, and he delivered the city by his wisdom; yet [no] human remembered that poor man.
 - **Literary (OLV):** Inside turned up a poor man who was wise, and by his wisdom he rescued the town—yet nobody remembered that poor man.
-- **Dynamic (ODV):** Inside that town lived a poor but wise man, and by his wisdom he rescued the whole city—yet afterward, not a single person remembered that poor man.
+- **Dynamic (ODV):** Inside lived a poor, wise man. By his wisdom he saved the town. Yet no one remembered that poor man.
 - *Exegetical Note:* Opens with impersonal 3ms Qal qatal וּמָצָא (‘and one found / there was found’—or active ‘he [the king] encountered’; Swete LXX καὶ εὕρῃ) introducing אִישׁ מִסְכֵּן חָכָם (‘a poor wise man,’ מִסְכֵּן H4542, Akkadian loanword muškēnu occurring in the Old Testament solely in Eccl 4:13 and 9:15–16). Piel qatal וּמִלַּט־הוּא (מָלַט H4422, ‘and he delivered/rescued,’ matching Swete καὶ διασώσῃ αὐτὸς) is usually rendered indicatively (‘he saved the city’), though some scholars read it modally (‘he could have delivered the city, yet no one gave thought to that poor man’). WLC preserves an anomalous Leningrad Codex orthography at the verse’s final word הַהּוּא (with a dagesh/mappiq inside the second he). Note also Swete’s Aquilanic σὺν τοῦ ἀνδρὸς for אֶת־הָאִישׁ.
 - *Septuagint (Swete LXX):* `καὶ εὕρῃ ἐν αὐτῇ ἄνδρα πένητα σοφόν, καὶ διασώσῃ αὐτὸς τὴν πόλιν ἐν τῇ σοφίᾳ αὐτοῦ, καὶ ἄνθρωπος οὐκ ἐμνήσθη σὺν τοῦ ἀνδρὸς τοῦ πένητος ἐκείνου.`
 
@@ -1675,7 +1675,7 @@
 
 - **Analytical (OAV):** So I said—I—“Better [is] wisdom than might [strength], yet [the] wisdom of the poor-man [is] despised, and his words are not heard [heeded].”
 - **Literary (OLV):** Then I declared, “Wisdom outstrips might—yet a poor man’s wisdom is scorned, and his words go unheeded.”
-- **Dynamic (ODV):** So I concluded, “Wisdom is indeed better than military strength—yet a poor man’s wisdom is looked down upon, and nobody pays attention to his words.”
+- **Dynamic (ODV):** So I said, “Wisdom beats strength. Yet a poor man’s wisdom is scorned, and his words go unheard.”
 - *Exegetical Note:* Draws the sober moral from vv. 14–15 with emphatic first-person וְאָמַרְתִּי אָנִי (‘and I said—I’). Contrasts traditional proverbial praise—טוֹבָה חָכְמָה מִגְּבוּרָה (‘wisdom is better than might,’ גְּבוּרָה H1369, echoing 7:19; Prov 21:22; 24:5)—with cynical social reality: Qal passive participle בְּזוּיָה (בָּזָה H959, ‘despised,’ Swete LXX ἐξουδενωμένη) and negated Niphal participle אֵינָם נִשְׁמָעִים (שָׁמַע H8085, ‘not heard/heeded,’ bridging directly to v. 17).
 - *Septuagint (Swete LXX):* `καὶ εἶπα ἐγώ Ἀγαθὴ σοφία ὑπὲρ δύναμιν· καὶ σοφία τοῦ πένητος ἐξουδενωμένη, καὶ οἱ λόγοι αὐτοῦ οὐκ εἰσακουόμενοι,`
 
@@ -1684,7 +1684,7 @@
 
 - **Analytical (OAV):** [The] words of wise-ones in quietness [are] heard [more] than [the] shouting of [a] ruler among fools.
 - **Literary (OLV):** Calm words from the wise merit a hearing more than a ruler’s shouting among fools.
-- **Dynamic (ODV):** The quiet words of wise people carry more weight than the loud shouting of a ruler over fools.
+- **Dynamic (ODV):** Quiet words from the wise carry farther than a ruler’s shouts among fools.
 - *Exegetical Note:* Compact gnomic proverb balancing 9:16: though ignored by the crowd, quiet wisdom truly merits a hearing over blustering authority. Noun נַחַת (H5183, here ‘quietness, calm,’ from נוּחַ—confirmed by Swete LXX ἐν ἀναπαύσει ‘in quiet/rest’—distinct from homograph ‘descent’) contrasts sharply with זַעֲקַת (‘outcry, shouting,’ זַעַק H2201, Swete κραυγήν) of a מוֹשֵׁל (‘ruler,’ מָשַׁל H4910) among כְּסִילִים (‘fools,’ H3684). Comparative מִן (‘more than’) implies ‘[more worthy to be] heard than.’
 - *Septuagint (Swete LXX):* `Λόγοι σοφῶν ἐν ἀναπαύσει ἀκούονται ὑπὲρ κραυγὴν ἐξουσιαζόντων ἐν ἀφροσύναις.`
 
@@ -1693,7 +1693,7 @@
 
 - **Analytical (OAV):** Better [is] wisdom than weapons of battle, yet one sinner [blunderer] destroys much good.
 - **Literary (OLV):** Wisdom outweighs the gear of battle, yet one blunderer ruins a wealth of good.
-- **Dynamic (ODV):** Wisdom is more powerful than weapons of war, yet a single reckless wrongdoer can ruin a great deal of good.
+- **Dynamic (ODV):** Wisdom beats weapons of war, yet one sinner ruins much good.
 - *Exegetical Note:* Bridges chapter 9’s siege-parable directly into chapter 10’s dead-flies maxim (10:1). Pairs כְּלֵי קְרָב (‘weapons/implements of battle,’ כְּלִי H3627 + Aramaizing noun קְרָב H7128 ‘war/battle,’ Swete LXX σκεύη πολέμου) with the sobering fragility of wisdom: Qal participle חוֹטֶא (חָטָא H2398, literally ‘one who misses the mark’—encompassing both ethical ‘sinner’ and practical ‘blunderer/bungler,’ Swete ἁμαρτάνων) + Piel yiqtol יְאַבֵּד (אָבַד H6, ‘destroys/ruins’) טוֹבָה הַרְבֵּה (‘much good,’ H2896 + H7235).
 - *Septuagint (Swete LXX):* `ἀγαθὴ σοφία ὑπὲρ σκεύη πολέμου, καὶ ἁμαρτάνων εἷς ἀπολέσει ἀγαθωσύνην πολλήν.`
 
@@ -1706,7 +1706,7 @@
 
 - **Analytical (OAV):** Flies of death make-stink, make-ferment [the] oil of [a] perfumer; weightier [more-precious] than wisdom [and] than honor [is] [a] little folly.
 - **Literary (OLV):** Dead flies spoil a perfumer’s oil, setting it bubbling and foul; just so, a sliver of folly tips the scale against wisdom and honor.
-- **Dynamic (ODV):** Just as dead flies turn a perfumer’s fragrant ointment foul and sour, a tiny bit of foolishness can outweigh great wisdom and honor.
+- **Dynamic (ODV):** Dead flies turn a perfumer’s oil foul. Just so, a little folly outweighs wisdom and honor.
 - *Exegetical Note:* Masoretic chapter start (sole paragraph break in ch. 10). Chapter 10 overview: 20 gnomic prose verses, 196 WLC tokens, 3 Masoretic Ketiv/Qere pairs (vv. 3, 10, 20), zero occurrences of אֱלֹהִים (H430) or הֶבֶל (H1892), zero occurrences of the Tetragrammaton, 6 genuine feminine singular suffixes addressing אֶרֶץ (‘land’) in vv. 16–17, and zero extant Qumran manuscripts. Continues 9:18’s warning about how easily good is spoiled: construct זְבוּבֵי מָוֶת (‘dead flies,’ literally ‘flies of death,’ H2070 + H4194; Swete LXX μυῖαι θανατοῦσαι ‘deadly flies’) governs two asyndetic singular Hiphil yiqtols—יַבְאִישׁ (בָּאַשׁ H887, ‘make stink’) and יַבִּיעַ (נָבַע H5042, ‘cause to bubble/ferment/give off fumes’)—acting on שֶׁמֶן רוֹקֵחַ (‘oil of a perfumer/ointment-mixer,’ רָקַח H7543). In clause 2, adjective יָקָר (H3368, ‘heavy, weighty, precious’; cognate with Aramaic יְקַר ‘be heavy’) conveys the grim irony that even a trace of folly (סִכְלוּת מְעָט) tips the scales against wisdom and honor (whereas Swete renders τίμιον ὁ λόγος σοφίας ὑπὲρ δόξαν ἀφροσύνης μεγάλης).
 - *Septuagint (Swete LXX):* `μυῖαι θανατοῦσαι σαπριοῦσιν σκευασίαν, ἔλαιον ἡδύσματος· τίμιον ὁ λόγος σοφίας ὑπὲρ δόξαν ἀφροσύνης μεγάλης.`
 
@@ -1715,7 +1715,7 @@
 
 - **Analytical (OAV):** [The] heart of [a] wise-person [inclines] to his right, but [the] heart of [a] fool [inclines] to his left.
 - **Literary (OLV):** The heart of the wise turns to the right; the heart of the fool, to the left.
-- **Dynamic (ODV):** A wise person’s mind steers them to the right, while a fool’s mind pulls them to the left.
+- **Dynamic (ODV):** A wise mind leans right, while a fool’s mind leans left.
 - *Exegetical Note:* Terse six-token antithesis (matching 1:1; 3:9; 4:7; 12:8 as the shortest verses in Ecclesiastes) contrasting the directional inclination of לֵב (‘heart/mind,’ H3820): לִימִינוֹ (‘to his right [hand],’ יָמִין H3225) versus לִשְׂמֹאלוֹ (‘to his left,’ שְׂמֹאול H8040; Swete LXX εἰς δεξιὸν αὐτοῦ ... εἰς ἀριστερὸν αὐτοῦ). In biblical and ancient Near Eastern idiom, the right side signifies skill, dexterity, honor, and wise judgment, whereas the left denotes clumsiness, misstep, and ruin.
 - *Septuagint (Swete LXX):* `καρδία σοφοῦ εἰς δεξιὸν αὐτοῦ. καὶ καρδία ἄφρονος εἰς ἀριστερὸν αὐτοῦ.`
 
@@ -1725,7 +1725,7 @@
 - *Ketiv/Qere:* Ketiv `כשהסכל` / Qere `כְּשֶׁסָּכָל`
 - **Analytical (OAV):** And even on the road, when [a] fool walks, his heart [is] lacking, and he says to all, “[A] fool [is] he!”
 - **Literary (OLV):** Even out on the road, a fool walks short of sense, proclaiming to everyone that he is a fool.
-- **Dynamic (ODV):** Even as a fool simply walks down the street, his lack of sense is obvious—he announces to everyone he meets that he is a fool.
+- **Dynamic (ODV):** Even as a fool walks down the road, he lacks sense and tells everyone he is a fool.
 - *Exegetical Note:* Masoretic Ketiv/Qere pair (1st of 3 in ch. 10; 9th of 12 in Ecclesiastes; marked as a yathir reading in WLC): Ketiv writes כשהסכל (with explicit definite article ה, ‘when the fool’), while Qere reads anarthrous כְּשֶׁסָּכָל (‘when a fool,’ סָכָל H5530). Primary text follows Qere, matching Swete LXX anarthrous ὅταν ἄφρων πορεύηται. Idiomatic לִבּוֹ חָסֵר (‘his heart lacks [sense],’ חָסֵר H2638) leads into a celebrated Hebrew double entendre in וְאָמַר לַכֹּל סָכָל הוּא: it means both (1) by his behavior he advertises to everyone that he himself is a fool, and (2) he presumptuously declares of everyone else, ‘That fellow is a fool!’ (Swete reads καὶ ἃ λογιεῖται πάντα ἀφροσύνη ἐστίν, ‘everything he reckons is folly’).
 - *Septuagint (Swete LXX):* `καί γε ἐν ὁδῷ ὅταν ἄφρων πορεύηται, καρδία αὐτοῦ ὑστερήσει καὶ ἃ λογιεῖται πάντα ἀφροσύνη ἐστίν.`
 
@@ -1734,7 +1734,7 @@
 
 - **Analytical (OAV):** If [the] spirit [anger] of the ruler rises against you, your place [post] do not leave, for calmness [healing] lays-to-rest great offenses [sins].
 - **Literary (OLV):** Should a ruler’s temper flare against you, hold your station; composure puts great offenses to rest.
-- **Dynamic (ODV):** If a ruler’s temper flares up against you, do not walk away from your post; a calm, composed response can defuse even serious offenses.
+- **Dynamic (ODV):** If a ruler’s anger flares against you, keep your post. Calmness settles great offenses.
 - *Exegetical Note:* Returns to courtier prudence before volatile rulers (echoing 8:2–4). Feminine noun רוּחַ (H7307, governing 3fs verb תַּעֲלֶה ‘rises’; Swete LXX πνεῦμα) denotes ‘temper/anger’ (cf. Judg 8:3; Prov 16:32). Features striking paronomasia on two Hiphil forms of יָנַח/נוּחַ (H3240): negated jussive אַל־תַּנַּח (‘do not leave/abandon’ your מָקוֹם ‘post/station,’ H4725) versus yiqtol יַנִּיחַ (‘lays to rest / pacifies / prevents’). Noun מַרְפֵּא (H4832, ‘healing, composure, soothing demeanor,’ cf. Prov 14:30; 15:4; Swete ἴαμα) calms חֲטָאִים גְּדוֹלִים (‘great offenses/sins,’ H2399)—whether the courtier’s own misstep or the monarch’s rash retaliation.
 - *Septuagint (Swete LXX):* `ἐὰν πνεῦμα τοῦ ἐξουσιάζοντος ἀναβῇ ἐπὶ σέ, τόπον σου μὴ ἀφῇς, ὅτι ἴαμα καταπαύσει ἁμαρτίας μεγάλας.`
 
@@ -1743,7 +1743,7 @@
 
 - **Analytical (OAV):** There-is an evil I have-seen under the sun, like an error [blunder] that goes-forth from before the ruler:
 - **Literary (OLV):** Here is an evil I observed under the sun, like a blunder issuing from the ruler:
-- **Dynamic (ODV):** There is a troubling injustice I have observed under the sun—the kind of blunder that comes directly from a ruler:
+- **Dynamic (ODV):** Here is an evil I saw under the sun, like a blunder from the ruler.
 - *Exegetical Note:* Introduces the political inversion of vv. 6–7 using the formula יֵשׁ רָעָה רָאִיתִי תַּחַת הַשָּׁמֶשׁ (cf. 6:1). Preposition כְּ in כִּשְׁגָגָה (שְׁגָגָה H7684, ‘inadvertent error, blunder,’ usually a priestly term in Leviticus/Numbers; Swete LXX ὡς ἀκούσιον) functions as a kaph veritatis (‘a veritable blunder’) or ironic understatement for arbitrary royal folly. Note the anomalous feminine participial spelling שֶׁיֹּצָא (lacking final ת, for standard שֶׁיֹּצֵאת, יָצָא H3318) proceeding from הַשַּׁלִּיט (‘the ruler/potentate,’ H7989, echoing 8:8).
 - *Septuagint (Swete LXX):* `ἔστιν πονηρία ἣν ἴδον ὑπὸ τὸν ἥλιον, ὡς ἀκούσιον ἐξῆλθεν ἀπὸ προσώπου ἐξουσιάζοντος.`
 
@@ -1752,7 +1752,7 @@
 
 - **Analytical (OAV):** Folly [the fool] is-set in many high-places, while [the] rich in the low-place sit.
 - **Literary (OLV):** folly is installed in many high offices, while the wealthy are seated low.
-- **Dynamic (ODV):** fools are elevated to high positions of power, while people of substance and standing are relegated to lowly seats.
+- **Dynamic (ODV):** Fools are placed in high office, while the wealthy sit low.
 - *Exegetical Note:* Abstract noun הַסֶּכֶל (H5529, ‘folly,’ hapax, functioning concretely for ‘the fool’—so Swete LXX ὁ ἄφρων) is placed (Niphal qatal נִתַּן, נָתַן H5414) in בַּמְּרוֹמִים רַבִּים (‘many high offices/dignities,’ מָרוֹם H4791; note Late Hebrew definite noun + anarthrous adjective), while עֲשִׁירִים (‘the wealthy/nobles,’ H6223) sit in בַּשֵּׁפֶל (‘low estate/low seat,’ שֶׁפֶל H8216, elsewhere only Ps 136:23; Swete ἐν ταπεινῷ).
 - *Septuagint (Swete LXX):* `ἐδόθη ὁ ἄφρων ἐν ὕψεσι μεγάλοις, καὶ πλούσιοι ἐν ταπεινῷ καθήσονται·`
 
@@ -1761,7 +1761,7 @@
 
 - **Analytical (OAV):** I have-seen slaves upon horses, and princes walking like slaves upon the ground [earth].
 - **Literary (OLV):** I watched slaves mounted on horseback, while princes trudged on the ground like slaves.
-- **Dynamic (ODV):** I have seen slaves riding on horseback while princes walk on foot like servants.
+- **Dynamic (ODV):** I saw slaves riding horseback while princes walked on foot like slaves.
 - *Exegetical Note:* Completes the topsy-turvy social tableau of vv. 5–6 (cf. Prov 19:10; 30:22). Contrasts עֲבָדִים (‘slaves/servants,’ H5650) mounted on royal prestige animals (עַל־סוּסִים, סוּס H5483; cf. Esth 6:8–11) with שָׂרִים (‘princes/officials,’ H8269) trudging הֹלְכִים ... עַל־הָאָרֶץ (‘walking on the ground/on foot,’ Swete LXX πορευομένους ὡς δούλους ἐπὶ τῆς γῆς).
 - *Septuagint (Swete LXX):* `ἴδον δούλους ἐφ᾽ ἵππους καὶ ἄρχοντας πορευομένους ὡς δούλους ἐπὶ τῆς γῆς.`
 
@@ -1772,7 +1772,7 @@
 
 - **Analytical (OAV):** [One] digging [a] pit—into it he may-fall; and [one] breaking-through [a] stone-wall—[a] serpent may-bite him.
 - **Literary (OLV):** The one who digs a pit risks tumbling in; the one who breaches a stone wall may draw a serpent’s bite.
-- **Dynamic (ODV):** Whoever digs a pit risks falling into it, and whoever tears down a stone wall risks being bitten by a snake.
+- **Dynamic (ODV):** Whoever digs a pit may fall in. Whoever tears down a wall may be bitten by a snake.
 - *Exegetical Note:* Opens a four-part sequence on occupational risk and practical wisdom (10:8–11). Uses the Aramaic loanword hapax גּוּמָּץ (H1475, ‘pit,’ Swete LXX βόθρον) paired with Qal yiqtol יִפּוֹל (‘will/may fall,’ carrying potential modal nuance across vv. 8–9 rather than rigid moral retribution, contrast Prov 26:27; Ps 7:16). Breaking down an old dry-stone vineyard wall (גָּדֵר H1447, Swete φραγμόν) disturbs venomous snakes (נָחָשׁ H5175, echoing into v. 11) hiding in its crevices (cf. Amos 5:19).
 - *Septuagint (Swete LXX):* `ὁ ὀρύσσων βόθρον εἰς αὐτὸν ἐμπεσεῖται, καὶ καθαιροῦντα φραγμόν, δήξεται αὐτὸν ὄφις·`
 
@@ -1781,7 +1781,7 @@
 
 - **Analytical (OAV):** [One] quarrying [moving] stones may-be-hurt by them; [one] splitting logs [wood] may-be-endangered by them.
 - **Literary (OLV):** The one who pries out stones may be injured by them; the one who splits timber faces peril from it.
-- **Dynamic (ODV):** Whoever quarries stones can be injured by them, and whoever splits timber puts themselves in danger from it.
+- **Dynamic (ODV):** Whoever quarries stones may be hurt by them. Whoever splits logs faces danger.
 - *Exegetical Note:* Continues v. 8’s everyday hazards with two rare Niphal yiqtols requiring careful homograph distinction: (1) יֵעָצֵב derives from עָצַב I (H6087, ‘be pained/hurt/injured,’ corroborated by Swete LXX διαπονηθήσεται—NOT homograph עָצַב II ‘shape/fashion’); and (2) יִסָּכֶן derives from סָכַן II (H5533, ‘be endangered / incur peril / cut oneself,’ corroborated by Swete κινδυνεύσει—NOT סָכַן I ‘be of use’ or סָכַן III ‘be poor’). Hiphil participle מַסִּיעַ (נָסַע H5265, ‘pulling out/quarrying stones,’ cf. 1 Kgs 5:31 [EV 5:17]) parallels Qal participle בּוֹקֵעַ (בָּקַע H1234, ‘splitting wood/logs’).
 - *Septuagint (Swete LXX):* `ἐξαίρων λίθους διαπονηθήσεται ἐν αὐτοῖς, σχίζων ξύλα κινδυνεύσει ἐν αὐτοῖς.`
 
@@ -1791,7 +1791,7 @@
 - *Ketiv/Qere:* Ketiv `הכשיר` / Qere `הַכְשֵׁר`
 - **Analytical (OAV):** If the iron is-blunt, and he has not sharpened [its] edge [face], then strengths he must-exert; yet [the] gain of bringing-success [is] wisdom.
 - **Literary (OLV):** Should the iron grow dull and its edge go unsharpened, greater strength must be exerted; yet wisdom carries the gain of bringing success.
-- **Dynamic (ODV):** If an iron ax is dull and no one sharpens its blade, much more brute strength is required; yet wisdom gives the decisive edge that brings success.
+- **Dynamic (ODV):** If the iron grows dull and unsharpened, more force is needed. Wisdom gives the gain of success.
 - *Exegetical Note:* Masoretic Ketiv/Qere pair (2nd of 3 in ch. 10; 10th of 12 in Ecclesiastes; marked as a yathir reading in WLC): Ketiv writes plene Hiphil infinitive הכשיר, whereas Qere reads defective Hiphil infinitive construct/absolute הַכְשֵׁר (כָּשֵׁר H3787, ‘bringing success / making prosper,’ echoing 11:6). Primary text follows Qere. Rare Piel qatal קֵהָה (קָהָה H6949, ‘is blunt/dull’) pairs with Pilpel qatal קִלְקַל (קָלַל H7043, here ‘sharpen/whet,’ modifying פָנִים ‘face/cutting edge’) and plural וַחֲיָלִים יְגַבֵּר (‘must intensify/exert strengths,’ חַיִל H2428 + Piel גָּבַר H1396). Preserves Ecclesiastes’ signature Leitwort יִתְרוֹן (‘gain/advantage,’ H3504, 9th of 10 in OT): wisdom provides the practical advantage of success. Notice Swete LXX diverges sharply at the close (καὶ περισσεία τῷ ἀνδρὶ οὐ σοφία), apparently misreading the consonants of הַכְשֵׁר/לַגֶּבֶר and negating wisdom.
 - *Septuagint (Swete LXX):* `ἐὰν ἐκπέσῃ τὸ σιδήριον, καὶ αὐτὸς πρόσωπον ἐτάραξεν· καὶ δυνάμεις δυναμώσει, καὶ περισσεία τῷ ἀνδρὶ οὐ σοφία·`
 
@@ -1800,7 +1800,7 @@
 
 - **Analytical (OAV):** If the serpent bites without [before] [a] charm, then there-is-not gain for [the] master of the tongue [the charmer].
 - **Literary (OLV):** If a snake strikes before the spell is whispered, there is no gain for the master of the tongue.
-- **Dynamic (ODV):** If a snake strikes before the charmer casts his spell, the master of the tongue gains nothing from his skill.
+- **Dynamic (ODV):** If a snake bites before the charm is spoken, the charmer gains nothing.
 - *Exegetical Note:* Final (10th of 10) occurrence of יִתְרוֹן (‘gain/profit/advantage,’ H3504; Swete LXX περισσεία) in Ecclesiastes and the entire Old Testament! Links the serpent of v. 8 to the speech maxims of vv. 12–14 via the clever idiom בַּעַל הַלָּשׁוֹן (literally ‘owner/master of the tongue,’ i.e., a snake-charmer—Swete τῷ ἐπᾴδοντι—whose murmuring incantation, לַחַשׁ H3908, fails if timed too late: בְּלוֹא־לָחַשׁ, ‘without/before charming’). Even real skill yields zero gain when poorly timed.
 - *Septuagint (Swete LXX):* `ἐὰν δάκῃ ὄφις ἐν οὐ ψιθυρισμῷ, καὶ οὐκ ἔστιν περισσεία τῷ ἐπᾴδοντι.`
 
@@ -1809,7 +1809,7 @@
 
 - **Analytical (OAV):** [The] words of [the] mouth of [a] wise-person [are] grace [favor], but [the] lips of [a] fool swallow him up.
 - **Literary (OLV):** Words from a wise mouth carry grace, while a fool’s own lips devour him.
-- **Dynamic (ODV):** Words from a wise person’s mouth win favor and grace, while a fool’s own lips swallow him whole.
+- **Dynamic (ODV):** Words from a wise mouth win grace, while a fool’s lips swallow him whole.
 - *Exegetical Note:* Transitions seamlessly from the ‘master of the tongue’ (v. 11) to wise versus foolish speech (vv. 12–14). Noun חֵן (H2580, ‘grace, graciousness, favor’; Swete LXX χάρις) stands in vivid contrast to Piel yiqtol תְּבַלְּעֶנּוּ (בָּלַע H1104, ‘swallow him up / devour him,’ 3fs agreeing with feminine plural שִׂפְתוֹת ‘lips’; Swete καταποντιοῦσιν αὐτόν ‘sink/drown him’): the fool’s mouth becomes the very pit that engulfs him.
 - *Septuagint (Swete LXX):* `λόγοι στόματος σοφοῦ χάρις, καὶ χείλη ἄφρονος καταποντιοῦσιν αὐτόν·`
 
@@ -1818,7 +1818,7 @@
 
 - **Analytical (OAV):** [The] beginning of [the] words of his mouth [is] folly, and [the] end of his mouth [talk] [is] wicked madness.
 - **Literary (OLV):** His spoken words start in folly, and his talk ends in destructive madness.
-- **Dynamic (ODV):** His speech starts out as plain foolishness and ends in destructive madness.
+- **Dynamic (ODV):** His speech starts in folly and ends in destructive madness.
 - *Exegetical Note:* Traces the downward arc of the fool’s discourse from תְּחִלַּת (‘beginning,’ H8462) to אַחֲרִית (‘end/outcome,’ H319), escalating from ordinary סִכְלוּת (‘folly,’ H5531) to הוֹלֵלוּת רָעָה (‘wicked/destructive madness,’ H1948—sole feminine singular occurrence of this noun in the Old Testament, paralleling plural הוֹלֵלוֹת in 1:17; 9:3; Swete LXX περιφέρεια πονηρά). Note the archaic poetic 3ms suffix on פִיהוּ (‘his mouth,’ twice).
 - *Septuagint (Swete LXX):* `ἀρχὴ λόγων στόματος αὐτοῦ ἀφροσύνη, καὶ ἐσχάτη αὐτοῦ περιφέρεια πονηρά·`
 
@@ -1827,7 +1827,7 @@
 
 - **Analytical (OAV):** Yet the fool multiplies words—humankind does not know what will-be, and what will-be after him, who can-tell him?
 - **Literary (OLV):** Still the fool piles up words, though no mortal knows what lies ahead—and what follows after him, who can reveal?
-- **Dynamic (ODV):** Still, the fool goes on multiplying words, even though no human being knows what lies ahead—who can possibly tell anyone what will happen after they are gone?
+- **Dynamic (ODV):** Still, the fool piles up words. No one knows what lies ahead, or what will follow after them.
 - *Exegetical Note:* Exposes the arrogance behind verbose folly (Hiphil יַרְבֶּה דְבָרִים, ‘multiplies words,’ echoing 5:2, 6): fools speak loudest precisely where mortal knowledge is blindest! Repeats Qoheleth’s recurring epistemological refrain from 3:22, 6:12, and 8:7 (מַה־שֶׁיִּהְיֶה ... וַאֲשֶׁר יִהְיֶה מֵאַחֲרָיו מִי יַגִּיד לוֹ). Whereas MT asks strictly about the unknown future, Swete LXX harmonizes with 1:9 and 3:15 by inserting τί τὸ γενόμενον (‘what has been and what will be’: τί τὸ γενόμενον καὶ τί τὸ ἐσόμενον).
 - *Septuagint (Swete LXX):* `καὶ ὁ ἄφρων πληθύνει λόγους. οὐκ ἔγνω ἄνθρωπος τί τὸ γενόμενον καὶ τί τὸ ἐσόμενον· τί ὀπίσω αὐτοῦ τίς ἀναγγελεῖ αὐτῷ;`
 
@@ -1836,7 +1836,7 @@
 
 - **Analytical (OAV):** [The] toil of the fools wearies him, [one] who does not know to go to [a] city.
 - **Literary (OLV):** The toil of fools exhausts him, someone who does not even know the way to town.
-- **Dynamic (ODV):** The fruitless labor of fools wears them completely out, for they do not even know the way to town.
+- **Dynamic (ODV):** The fool’s toil wears him out. He does not even know the way to town.
 - *Exegetical Note:* Pungent proverbial caricature closing the folly sequence (vv. 12–15). Grammatical note: singular feminine Piel yiqtol תְּיַגְּעֶנּוּ (יָגַע H3021, ‘wearies him’) treats עָמָל (‘toil,’ H5999) as feminine here (unusual in Hebrew) and shifts from plural הַכְּסִילִים (‘the fools’) to distributive singular suffix ‘him’ (each individual fool; Swete LXX smooths to plural κακώσει αὐτούς). Not knowing how to reach ‘town’ (לָלֶכֶת אֶל־עִיר, anarthrous ‘city’—the most obvious public road in any countryside) is a sardonic proverb for hopeless incompetence.
 - *Septuagint (Swete LXX):* `μόχθος τῶν ἀφρόνων κακώσει αὐτούς, ὃς οὐκ ἔγνω τοῦ πορευθῆναι εἰς πόλιν.`
 
@@ -1847,7 +1847,7 @@
 
 - **Analytical (OAV):** Woe to you [f.s.], O land, whose king [is] [a] youth [servant], and your [f.s.] princes in the morning eat [feast]!
 - **Literary (OLV):** Woe to you, O land, whose king is a mere youth and whose officials banquet at dawn!
-- **Dynamic (ODV):** Woe to you, O land, when your king is an immature youth and your officials begin feasting at daybreak!
+- **Dynamic (ODV):** Woe to you, O land, when your king is a youth and your officials feast at dawn!
 - *Exegetical Note:* Opens a paired political woe-and-blessing couplet (vv. 16–17) featuring six genuine second-person feminine singular suffixes (לָךְ, שֶׁמַּלְכֵּךְ, וְשָׂרַיִךְ here; אַשְׁרֵיךְ, שֶׁמַּלְכֵּךְ, וְשָׂרַיִךְ in v. 17) directly addressing feminine אֶרֶץ (‘land,’ H776; Swete LXX reads πόλις ‘city’ in v. 16 and γῆ ‘land’ in v. 17). Rare Late Hebrew exclamation אִי־לָךְ (‘Woe to you!’, אִי H337; elsewhere only 4:10) laments both an immature or servile ruler (נָעַר H5288, ‘boy, youth, attendant,’ contrasting with ‘son of nobles’ in v. 17) and officials who banquet in the morning (בַּבֹּקֶר יֹאכֵלוּ), when royal courts were supposed to administer justice (cf. Isa 5:11; Jer 21:12).
 - *Septuagint (Swete LXX):* `οὐαί σοι, πόλις, ἧς ὁ βασιλεύς σου νεώτερος, καὶ οἱ ἄρχοντές σου πρωὶ ἐσθίουσιν.`
 
@@ -1856,7 +1856,7 @@
 
 - **Analytical (OAV):** Blessed [are] you [f.s.], O land, whose king [is] [a] son of nobles, and your [f.s.] princes at the [proper] time eat—for strength and not for drinking [carousing]!
 - **Literary (OLV):** Blessed are you, O land, whose king is a son of nobles, and whose officials eat at the proper hour—for strength, not carousing!
-- **Dynamic (ODV):** How fortunate you are, O land, when your king is of noble character and your officials dine at the proper hour—to gain strength for their duties, not to get drunk!
+- **Dynamic (ODV):** Blessed are you, O land, when your king is nobly born and officials dine at the proper hour, for strength and not for drunkenness.
 - *Exegetical Note:* Matches v. 16 point-for-point with a beatitude (אַשְׁרֵיךְ, אֶשֶׁר H835 + 2fs suffix; Swete LXX μακαρία, γῆ). Idiom בֶּן־חוֹרִים (חֹר H2715, ‘nobles/freeborn’) signifies both noble lineage and mature, disciplined statesmanship, paired with disciplined officials eating בָּעֵת (‘at the proper time,’ עֵת H6256) בִּגְבוּרָה (‘for strength/vigor,’ H1369) and not בַשְּׁתִי (שְׁתִי H8358, hapax, ‘drinking-bout/drunkenness’). Notably, Swete LXX translates καὶ οὐκ αἰσχυνθήσονται (‘and will not be put to shame’), evidently reading the consonants of בַשְּׁתִי from בֹּשֶׁת (‘shame’)!
 - *Septuagint (Swete LXX):* `μακαρία, γῆ, ἧς ὁ βασιλεύς σου υἱὸς ἐλευθέρων, καὶ οἱ ἄρχοντές σου πρὸς καιρὸν φάγονται ἐν δυνάμει καὶ οὐκ αἰσχυνθήσονται.`
 
@@ -1865,7 +1865,7 @@
 
 - **Analytical (OAV):** Through double-sloth the roof-beams sag, and through slackness [dropping] of hands the house leaks.
 - **Literary (OLV):** By twofold sloth the roof-beams sag, and by slack hands the house begins to leak.
-- **Dynamic (ODV):** Pure laziness lets the rafters sag, and slack hands soon leave the house leaking.
+- **Dynamic (ODV):** Laziness makes the rafters sag, and slack hands let the house leak.
 - *Exegetical Note:* Packs two Old Testament lemma hapax legomena and one unique dual form into seven Hebrew words: (1) dual noun עֲצַלְתַּיִם (‘double-sloth / sheer laziness,’ evocative of two idle hands; sole dual form of עַצְלָה, H6103, which occurs elsewhere in the singular only at Prov 19:15); (2) הַמְּקָרֶה (H4746, ‘beam-work/rafters,’ Swete LXX ἡ δόκωσις); and (3) שִׁפְלוּת (H8220, ‘lowering/slackness’ of hands, Swete ἀργείᾳ χειρῶν). Niphal yiqtol יִמַּךְ (מָכַךְ H4355, ‘sinks/sags’) parallels Qal יִדְלֹף (דָּלַף H1811, ‘drips/leaks’) in הַבָּיִת (‘the house,’ H1004). Following vv. 16–17, the crumbling roof functions both literally as household wisdom and metaphorically as a neglected state under lazy leadership.
 - *Septuagint (Swete LXX):* `ἐν ὀκνηρίαις ταπεινωθήσεται ἡ δόκωσις, καὶ ἐν ἀργείᾳ χειρῶν στάξει ἡ οἰκία.`
 
@@ -1874,7 +1874,7 @@
 
 - **Analytical (OAV):** For laughter they make bread [a feast], and wine gladdens life [the living], and the silver [money] answers everything.
 - **Literary (OLV):** Feasts are laid for laughter; wine makes life glad; and silver answers every demand.
-- **Dynamic (ODV):** Feasts are thrown for laughter, wine brings gladness to life, and money takes care of everything.
+- **Dynamic (ODV):** Feasts bring laughter, wine cheers life, and money answers everything.
 - *Exegetical Note:* Candid, slightly ironic observation linked to the courtly feasting of vv. 16–18. Impersonal plural Qal participle עֹשִׂים לֶחֶם (‘they make bread/a feast,’ cf. Dan 5:1) pairs with Piel יְשַׂמַּח חַיִּים (‘gladdens life / the living’; Swete LXX adds καὶ ἔλαιον ‘and oil,’ rendering οἶνον καὶ ἔλαιον τοῦ εὐφρανθῆναι ζῶντας). In the closing clause וְהַכֶּסֶף יַעֲנֶה אֶת־הַכֹּל, Qal yiqtol יַעֲנֶה derives from עָנָה I (H6030, ‘answers / responds to / supplies every need’—distinct from homograph ‘dwell/be occupied’): whether spoken with dry satire about corrupt officials or realistic candor about earthly logistics, silver buys whatever the feast demands. Swete LXX renders ταπεινώσει ἐπακούσεται, conflating two senses of עָנָה (‘humble’ and ‘answer’).
 - *Septuagint (Swete LXX):* `εἰς γέλωτα ποιοῦσιν ἄρτον, καὶ οἶνον καὶ ἔλαιον τοῦ εὐφρανθῆναι ζῶντας, καὶ τοῦ ἀργυρίου ταπεινώσει ἐπακούσεται τὰ πάντα.`
 
@@ -1884,7 +1884,7 @@
 - *Ketiv/Qere:* Ketiv `הכנפים` / Qere `כְּנָפַיִם`
 - **Analytical (OAV):** Even in your thought [mind] do not curse [a] king, and in [the] chambers of your bed do not curse [a] rich-person; for [a] bird of the heavens will-carry the voice, and [a] winged creature [owner of wings] will-tell [the] matter.
 - **Literary (OLV):** Not even in secret thought revile the king, nor in your private chamber curse the wealthy; a bird of the sky will bear the sound away, and a winged creature will carry the word.
-- **Dynamic (ODV):** Do not curse the king even in your private thoughts, and do not curse the wealthy even inside your bedroom; a bird of the sky may carry your words away, and a winged messenger may report what you said.
+- **Dynamic (ODV):** Do not curse the king even in thought, or the wealthy in your bedroom. A bird of the sky may carry the sound, and a winged creature report your words.
 - *Exegetical Note:* Masoretic Ketiv/Qere pair (3rd of 3 in ch. 10; 11th of 12 in Ecclesiastes): Ketiv reads articular הכנפים (‘owner of the wings,’ mirrored in Swete LXX ὁ τὰς πτέρυγας), whereas Qere reads anarthrous כְּנָפַיִם (‘owner of wings,’ i.e., ‘a winged creature’). Primary text follows Qere. Late Hebrew noun מַדָּע (H4093, ‘knowledge, thought, mind’; Swete ἐν συνειδήσει σου ‘in your conscience/mind’) stands parallel to חַדְרֵי מִשְׁכָּבְךָ (‘your inner bedchambers,’ leading some philologists to compare an Arabic/Aramaic cognate for ‘couch/resting-place,’ though ‘thought/mind’ fits Hebrew usage cleanly). Piel jussive אַל־תְּקַלֵּל (קָלַל H7043, ‘do not curse/revile,’ twice) closes chapter 10 on shrewd political discretion: walls have ears and loose whispers fly like birds (עוֹף הַשָּׁמַיִם).
 - *Septuagint (Swete LXX):* `καί γε ἐν συνειδήσει σου βασιλέα μὴ καταράσῃ, καὶ ἐν ταμείοις κοιτώνων σου μὴ καταράσῃ πλούσιον· ὅτι πετεινὸν τοῦ οὐρανοῦ ἀποίσει σου τὴν φωνήν, καὶ ὁ τὰς πτέρυγας ἀπαγγελεῖ λόγον σου.`
 
@@ -1897,7 +1897,7 @@
 
 - **Analytical (OAV):** Send-forth [cast] your bread upon [the] face of the waters, for in [the] abundance of the days you will-find it.
 - **Literary (OLV):** Send your bread across the face of the waters, for in the fullness of days you will recover it.
-- **Dynamic (ODV):** Send your bread out upon the waters, for after many days you will find it returning to you.
+- **Dynamic (ODV):** Send your bread across the waters. After many days you will find it again.
 - *Exegetical Note:* Masoretic chapter start (sole paragraph break in ch. 11). Chapter 11 overview: 10 prose verses, 143 WLC tokens, zero Masoretic Ketiv/Qere pairs, 2 occurrences of articular הָאֱלֹהִים (H430: vv. 5, 9), 2 occurrences of הֶבֶל (H1892: vv. 8, 10), zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts. Piel imperative שַׁלַּח (שָׁלַח H7971, ‘send forth, dispatch, cast’; Swete LXX Ἀπόστειλον) opens a famous enigmatic proverb deliberately kept concrete across all tiers. Two complementary ancient Near Eastern readings illumine the metaphor: (1) bold maritime commerce—dispatching grain or goods across the sea for eventual return (בְרֹב הַיָּמִים, ‘after many days’); and (2) unstinting generosity—giving away one’s food without calculating immediate return (paralleling Egyptian wisdom in the Instruction of Ankhsheshonq, ‘Do a good deed and throw it in the water; when it dries you will find it’).
 - *Septuagint (Swete LXX):* `Ἀπόστειλον τὸν ἄρτον σου ἐπὶ πρόσωπον τοῦ ὕδατος, ὅτι ἐν πλήθει ἡμερῶν εὑρήσεις αὐτόν.`
 
@@ -1906,7 +1906,7 @@
 
 - **Analytical (OAV):** Give [a] portion to seven, and even to eight, for you do not know what calamity [evil] will-be upon the earth.
 - **Literary (OLV):** Share out a portion to seven—indeed, even to eight—for you have no knowledge of what calamity may visit the earth.
-- **Dynamic (ODV):** Divide your portion among seven, or even eight, because you have no idea what disaster may strike upon the earth.
+- **Dynamic (ODV):** Share your portion with seven, or even eight. You do not know what disaster may strike the earth.
 - *Exegetical Note:* Employs the classic graded numerical proverb ‘seven, and even eight’ (לְשִׁבְעָה וְגַם לִשְׁמוֹנָה; cf. Mic 5:4; Job 5:19; Prov 30:15–31; Swete LXX τοῖς ἑπτὰ καί γε τοῖς η᾽). Noun חֵלֶק (H2506, ‘portion, share,’ distinct from homograph ‘smoothness’) matches both readings of v. 1: diversifying ventures across multiple ships or spreading openhanded generosity widely because mortals cannot foresee what רָעָה (‘disaster/calamity,’ H7451) may strike the earth.
 - *Septuagint (Swete LXX):* `δὸς μερίδα τοῖς ἑπτὰ καί γε τοῖς η᾽, ὅτι οὐ γινώσκεις τί ἔσται πονηρὸν ἐπὶ τὴν γῆν.`
 
@@ -1915,7 +1915,7 @@
 
 - **Analytical (OAV):** If the clouds are-filled with rain, upon the earth they empty [it]; and if [a] tree falls toward the south or toward the north—[the] place where the tree falls, there it will-be.
 - **Literary (OLV):** Once clouds fill heavy with rain, they pour it out upon the earth; and whether a tree drops southward or northward, right where the tree lands, there it stays.
-- **Dynamic (ODV):** When the clouds fill with rain, they pour it out upon the earth; and whether a tree falls toward the south or toward the north, right where it falls, there it remains.
+- **Dynamic (ODV):** When clouds fill with rain, they pour it on the earth. Whether a tree falls south or north, where it falls it stays.
 - *Exegetical Note:* Two vivid pictures of inexorable natural necessity beyond human manipulation: rain-laden clouds (הֶעָבִים H5645) inevitably pour out (Hiphil יָרִיקוּ, רוּק H7324) their load, and a felled tree remains motionless where it drops—linking south and north (בַּדָּרוֹם ... בַּצָּפוֹן, echoing 1:6). Grammatical note: closing verb יְהוּא is a rare Aramaizing Qal yiqtol 3ms of הָוָא/הָוָה (‘be,’ H1933, with anomalous quiescent aleph and u-vocalization, corroborated by Swete LXX ἐκεῖ ἔσται ‘there it will be’—distinct from any sense of ‘fall’).
 - *Septuagint (Swete LXX):* `ἐὰν πλησθῶσιν τὰ νέφη ὑετοῦ, ἐπὶ τὴν γῆν ἐκχέουσιν· καὶ ἐὰν πέσῃ ξύλον ἐν τῷ νότῳ καὶ ἐὰν ἐν τῷ βορρᾷ, τόπῳ οὗ πεσεῖται τὸ ξύλον ἐκεῖ ἔσται.`
 
@@ -1924,7 +1924,7 @@
 
 - **Analytical (OAV):** [One] watching [the] wind will not sow, and [one] looking at the clouds will not reap.
 - **Literary (OLV):** Whoever keeps watch on the wind will never sow, and whoever scans the clouds will never reap.
-- **Dynamic (ODV):** Anyone who keeps watching the wind will never sow seed, and anyone who stares at the clouds will never bring in a harvest.
+- **Dynamic (ODV):** Whoever watches the wind will never sow. Whoever stares at the clouds will never reap.
 - *Exegetical Note:* Draws the practical lesson from v. 3: waiting for guaranteed risk-free weather leads to total paralysis. Qal participles שֹׁמֵר (‘watching/observing,’ שָׁמַר H8104) and רֹאֶה (‘looking at,’ רָאָה H7200) govern agricultural yiqtols יִזְרָע (‘sow,’ זָרַע H2232) and יִקְצוֹר—crucially from homograph קָצַר II (H7114, ‘reap, harvest,’ confirmed by Swete LXX οὐ θερίσει, NOT קָצַר I ‘be short/shorten’).
 - *Septuagint (Swete LXX):* `τηρῶν ἄνεμον οὐ σπερεῖ, καὶ βλέπων ἐν ταῖς νεφέλαις οὐ θερίσει.`
 
@@ -1933,7 +1933,7 @@
 
 - **Analytical (OAV):** Just-as you do not know what [is the] way of the wind [spirit]—like [the] bones in [the] womb of the pregnant-woman [full-one]—so you do not know the work of God, who makes the whole [all things].
 - **Literary (OLV):** Just as you cannot trace the path of the wind—nor how bones form inside the womb of one carrying a child—neither can you fathom the doing of God, Maker of all.
-- **Dynamic (ODV):** Just as you cannot trace the path of the wind or understand how a baby’s bones take shape in a pregnant mother’s womb, so you cannot fathom the work of God, the Maker of all things.
+- **Dynamic (ODV):** You cannot trace the wind’s path or how bones form in a mother’s womb. Neither can you fathom the work of God, Maker of all.
 - *Exegetical Note:* Crowns the agricultural uncertainty of vv. 1–4 with profound creation theology (articular הָאֱלֹהִים H430, 1st of 2 divine references in ch. 11, echoing 3:11; 8:17). The compressed Hebrew comparison מַה־דֶּרֶךְ הָרוּחַ כַּעֲצָמִים בְּבֶטֶן הַמְּלֵאָה (Swete LXX τίς ἡ ὁδὸς τοῦ πνεύματος ὡς ὀστᾶ ἐν γαστρὶ κυοφορούσης) intentionally holds two rich senses together via polyvalent רוּחַ (H7307, ‘wind/breath/spirit’): (1) two parallel natural mysteries—the path of the wind and the formation of bones inside the pregnant womb (literally ‘the full one,’ הַמְּלֵאָה H4392); or (2) a single embryological mystery—how the life-breath enters the bones inside the womb (cf. Ps 139:13–15).
 - *Septuagint (Swete LXX):* `ἐν οἷς οὐκ ἔστιν γινώσκων τίς ἡ ὁδὸς τοῦ πνεύματος ὡς ὀστᾶ ἐν γαστρὶ κυοφορούσης, οὕτως οὐ γνώσῃ τὰ ποιήματα τοῦ θεοῦ ὅσα ποιήσει τὰ σύμπαντα.`
 
@@ -1942,7 +1942,7 @@
 
 - **Analytical (OAV):** In the morning sow your seed, and toward evening do not let-rest your hand, for you do not know which will-succeed—this or that, or whether both of them alike [will be] good.
 - **Literary (OLV):** Sow your seed at daybreak, and at dusk keep your hand active; for you cannot know which venture will thrive—this one or the other, or whether the two will flourish equally well.
-- **Dynamic (ODV):** Sow your seed in the morning, and do not hold back your hand in the evening, because you never know which effort will prosper—this one or that one, or whether both will turn out equally well.
+- **Dynamic (ODV):** Sow your seed at dawn, and do not rest your hand at dusk. You cannot know which will prosper, or whether both will thrive.
 - *Exegetical Note:* Concludes 11:1–6 with energetic, faithful diligence in the face of uncertainty. Hiphil jussive אַל־תַּנַּח יָדֶךָ (‘do not let your hand rest/drop,’ יָנַח H3240; cf. 10:4) pairs with Qal yiqtol יִכְשָׁר (כָּשֵׁר H3787, ‘succeed/prosper,’ echoing the Qere הַכְשֵׁר in 10:10; Swete LXX στοιχήσει). Textual note: WLC retains the Leningrad Codex unexpected spelling יוֹדֵע (lacking the usual furtive patach beneath final ayin), agreeing with both BHS and BHQ. Idiom כְּאֶחָד (‘as one / alike / equally’) expresses the hopeful possibility that both sowings may thrive.
 - *Septuagint (Swete LXX):* `ἐν τῷ πρωὶ σπεῖρον τὸ σπέρμα σου, καὶ ἐν ἑσπέρᾳ μὴ ἀφέτω ἡ χείρ σου, ὅτι οὐ γινώσκεις ποῖον στοιχήσει, ἢ τοῦτο ἢ τοῦτο, καὶ ἐὰν τὰ δύο ἐπὶ τὸ αὐτὸ ἀγαθά.`
 
@@ -1953,7 +1953,7 @@
 
 - **Analytical (OAV):** And sweet [is] the light, and good for the eyes to see the sun.
 - **Literary (OLV):** Sweet is the light, and welcome to the eyes is the sight of the sun.
-- **Dynamic (ODV):** Light is sweet, and it is a wonderful thing for the eyes to look upon the sun.
+- **Dynamic (ODV):** Light is sweet, and the eyes delight to see the sun.
 - *Exegetical Note:* Opens Qoheleth’s seventh and final commendation of life and joy (11:7–10), which flows directly into the elegiac poem of old age and death (12:1–7). Adjective מָתוֹק (H4966, ‘sweet,’ Swete LXX γλυκύ) joins טוֹב (‘good/pleasant,’ H2896) in celebrating sheer sensory existence—seeing הַשָּׁמֶשׁ (‘the sun,’ H8121) with living eyes (עַיִן H5869, ‘eyes,’ distinct from ‘spring’), reversing the bleak note of 6:5 and preparing for the darkening of sun and light in 12:2. Notice Swete’s Aquilanic σὺν τὸν ἥλιον rendering אֶת־הַשָּׁמֶשׁ.
 - *Septuagint (Swete LXX):* `καὶ γλυκὺ τὸ φῶς, καὶ ἀγαθὸν τοῖς ὀφθαλμοῖς τοῦ βλέπειν σὺν τὸν ἥλιον.`
 
@@ -1962,7 +1962,7 @@
 
 - **Analytical (OAV):** For if many years humankind lives, in all of them let him rejoice, yet let him remember [the] days of the darkness, for many they will-be—all that comes [is] vapor.
 - **Literary (OLV):** Should a mortal live for many years, let him delight in them all; yet let him bear in mind the days of darkness, for many they will be. Everything approaching is vapor.
-- **Dynamic (ODV):** Even if a person lives for many years, they should rejoice in every single one of them—yet also remember that the days of darkness will be many. Everything that is coming is fleeting vapor.
+- **Dynamic (ODV):** If someone lives many years, let them enjoy them all. Yet remember the days of darkness will be many. All that comes is vapor.
 - *Exegetical Note:* Pairs two jussives—יִשְׂמָח (‘let him rejoice,’ שָׂמַח H8055) and וְיִזְכֹּר (‘and let him remember,’ זָכַר H2142, directly foreshadowing וּזְכֹר ‘Remember!’ in 12:1)—holding joyous living and candid awareness of death (‘the days of darkness,’ יְמֵי הַחֹשֶׁךְ, H2822; Swete LXX τὰς ἡμέρας τοῦ σκότους, cf. 6:4; Job 10:21–22) in lucid balance. Closing pronouncement כָּל־שֶׁבָּא הָבֶל (‘all that comes is vapor,’ Qal qatal בָּא with present/imminent force + הֶבֶל H1892, 1st of 2 occurrences in ch. 11) warns that every future turn remains fleeting and ungraspable.
 - *Septuagint (Swete LXX):* `ὅτι καὶ ἐὰν ἔτη πολλὰ ζήσεται ὁ ἄνθρωπος, ἐν πᾶσιν αὐτοῖς εὐφρανθήσεται, καὶ μνησθήσεται τὰς ἡμέρας τοῦ σκότους, ὅτι πολλαὶ ἔσονται· πᾶν τὸ ἐρχόμενον ματαιότης.`
 
@@ -1971,7 +1971,7 @@
 
 - **Analytical (OAV):** Rejoice, young-man, in your youth, and let your heart cheer you in [the] days of your prime [young-manhood], and walk in [the] ways of your heart and in [the] sight of your eyes; yet know that concerning all these God will-bring you into the judgment.
 - **Literary (OLV):** Take joy, young man, while you are young, and let your heart gladden you through the days of your prime. Follow where your heart leads and where your eyes delight—yet know this: over all these things God will summon you to judgment.
-- **Dynamic (ODV):** Rejoice, young man, while you are young, and let your heart fill you with gladness in the prime of your youth. Follow the desires of your heart and whatever delights your eyes—yet never forget that God will bring you into judgment for all of these things.
+- **Dynamic (ODV):** Rejoice, young man, in your youth. Let your heart cheer you in your prime. Follow your heart and your eyes, yet know God will judge you for all of it.
 - *Exegetical Note:* Direct wisdom address to בָּחוּר (‘young man,’ H970; Swete LXX νεανίσκε), pairing two rare abstract plurals for youth—יַלְדוּתֶיךָ (‘your youth,’ H3208) and בְחוּרוֹתֶךָ (‘your prime/young manhood,’ H979, recurring verbatim in 12:1). Hiphil jussive וִיטִיבְךָ לִבְּךָ (יָטַב H3190, ‘let your heart do you good / cheer you’) and bold Piel imperative וְהַלֵּךְ בְּדַרְכֵי לִבְּךָ וּבְמַרְאֵי עֵינֶיךָ (‘walk in the ways of your heart and the sight of your eyes’) deliberately push against ascetic gloom—so boldly that Swete LXX softened MT by adding ἄμωμος and a negative particle (καὶ περιπάτει ἐν ὁδοῖς ἄμωμος καὶ μὴ ἐν ὁράσει ὀφθαλμῶν σου, ‘walk blameless in the ways and not in the sight of your eyes,’ echoing Num 15:39!). MT retains the full daring tension: embrace youthful joy freely, yet always responsibly before articular הָאֱלֹהִים (‘God,’ H430, 2nd of 2 in ch. 11), who brings every choice בַּמִּשְׁפָּט (‘into the judgment,’ H4941, linking 3:17 with the epilogue’s finale in 12:14).
 - *Septuagint (Swete LXX):* `Εὐφραίνου, νεανίσκε, ἐν νεότητί σου, καὶ ἀγαθυνάτω σε ἡ καρδία σου ἐν ἡμέραις νεότητός σου, καὶ περιπάτει ἐν ὁδοῖς ἄμωμος καὶ μὴ ἐν ὁράσει ὀφθαλμῶν σου· καὶ γνῶθι ὅτι ἐπὶ πᾶσι τούτοις ἄξει σε ὁ θεὸς ἐν κρίσει.`
 
@@ -1980,7 +1980,7 @@
 
 - **Analytical (OAV):** And remove vexation from your heart, and put-away pain [evil] from your flesh, for the youth and the prime-of-life [dark-hair / dawn] [are] vapor.
 - **Literary (OLV):** Cast vexation from your heart, and ward trouble away from your flesh; for youth and life’s early dawn are vapor.
-- **Dynamic (ODV):** Clear away anxiety from your heart and keep trouble far from your body, for youth and the prime of life vanish like fleeting vapor.
+- **Dynamic (ODV):** Cast vexation from your heart and keep trouble from your body. Youth and dawn’s prime are vapor.
 - *Exegetical Note:* Transitional exhortation bridging ch. 11 directly into 12:1. Two Hiphil imperatives—וְהָסֵר (סוּר H5493, ‘remove’) כַּעַס (‘vexation/anxiety/anger,’ H3708) from your heart and וְהַעֲבֵר (עָבַר H5674, ‘make pass away’) רָעָה (‘pain/trouble/evil,’ H7451) from your בָּשָׂר (‘flesh/body,’ H1320)—urge freeing one’s brief youth from needless grief and harm. Old Testament hapax הַשַּׁחֲרוּת (H7839) carries rich double etymological resonance: from שַׁחַר (‘dawn,’ hence ‘dawn/prime of life’) or from שָׁחֹר (‘black,’ hence ‘black-haired youth,’ poignantly contrasting with the white-blossoming almond hair of old age in 12:5; Swete LXX translates ἡ ἄνοια ‘folly’). Contains the 2nd of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 11 (35th of 38 in Ecclesiastes).
 - *Septuagint (Swete LXX):* `καὶ ἀπόστησον θυμὸν ἀπὸ καρδίας σου, καὶ πάραγε πονηρίαν ἀπὸ σαρκός σου, ὅτι ἡ νεότης καὶ ἡ ἄνοια ματαιότης.`
 
@@ -1993,7 +1993,7 @@
 
 - **Analytical (OAV):** And remember your Creator [pl. of majesty] in [the] days of your youth, / before the days of trouble [evil] come, / and [the] years draw-near of which you will-say, / “There-is-not to me in them delight”;
 - **Literary (OLV):** Remember your Creator in your youthful days, / before the days of trouble arrive, / and the years close in when you will say, / “They hold no delight for me”;
-- **Dynamic (ODV):** Remember your Creator while you are still in the days of your youth, / before the difficult days of decline arrive, / and the years draw close when you will say, / “I find no pleasure in them”;
+- **Dynamic (ODV):** Remember your Creator in your youth, / before days of trouble arrive, / and years draw near when you say, / “I find no pleasure in them.”
 - *Exegetical Note:* Masoretic chapter start (sole paragraph break in ch. 12), launching the fourth and final extended poetic unit in Ecclesiastes (12:1–7, the Elegiac Poem of Old Age and Death; 7 poetic verses followed by 7 prose verses in 12:8–14). Chapter 12 overview: 14 verses, 186 WLC tokens, 1 Masoretic Ketiv/Qere pair (12:6, 12th of 12 in the book), 3 occurrences of articular הָאֱלֹהִים (H430: vv. 7, 13, 14), 3 occurrences of הֶבֶל (H1892, all in v. 8), 3 occurrences of קֹהֶלֶת (H6953: vv. 8, 9, 10), zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts. Opening וּזְכֹר (‘and remember,’ זָכַר H2142) links directly back to 11:8–10 and governs אֶת־בּוֹרְאֶיךָ—Qal active participle of בָּרָא I (H1254, ‘create,’ distinct from homograph ‘be fat’) pointed as a masculine plural construct (‘your Creators’), an idiomatic plural of majesty paralleling אֱלֹהִים (cf. עֹשָׂי ‘my Maker[s]’ in Job 35:10; עֹשַׂיִךְ in Isa 54:5; Swete LXX renders singular τοῦ κτίσαντός σε). While classical rabbinic and modern commentators have noted subtle acoustic wordplay with בּוֹר (‘cistern/grave’ or ‘well/wife,’ cf. Prov 5:15) and בְּרִיאוּת (‘vigor’), the primary sense is unambiguously ‘your Creator.’
 - *Septuagint (Swete LXX):* `καὶ μνήσθητι τοῦ κτίσαντός σε ἐν ἡμέραις νεότητός σου, ἕως ὅτου μὴ ἔλθωσιν αἱ ἡμέραι τῆς κακίας, καὶ φθάσουσιν ἔτη ἐν οἷς ἐρεῖς· Οὐκ ἔστιν μοι ἐν αὐτοῖς θέλημα·`
 
@@ -2002,7 +2002,7 @@
 
 - **Analytical (OAV):** before the sun and the light and the moon and the stars grow-dark, / and the clouds return after the rain;
 - **Literary (OLV):** before sun and daylight, moon and stars, are dimmed, / and clouds roll back again once rain has fallen;
-- **Dynamic (ODV):** before the sun and daylight, the moon and the stars grow dim, / and storm clouds gather again right after the rain;
+- **Dynamic (ODV):** Before the sun, light, moon, and stars grow dim, / and clouds return after the rain.
 - *Exegetical Note:* First of three poetic clauses introduced by עַד אֲשֶׁר לֹא (‘before,’ vv. 1, 2, 6), inverting the sweet light and sun of 11:7 into cosmic twilight. The fourfold celestial dimming—הַשֶּׁמֶשׁ וְהָאוֹר וְהַיָּרֵחַ וְהַכּוֹכָבִים (‘sun, light, moon, and stars,’ governing 3fs Qal yiqtol תֶחְשַׁךְ, חָשַׁךְ H2821; Swete LXX σκοτισθῇ)—echoes biblical Day-of-the-Lord storm imagery (Isa 13:10; Joel 2:10; Ezek 32:7) applied here to the gathering winter of human mortality, where unlike springtime showers followed by clear sky, clouds roll back relentlessly after the rain (וְשָׁבוּ הֶעָבִים אַחַר הַגָּשֶׁם).
 - *Septuagint (Swete LXX):* `ἕως οὗ μὴ σκοτισθῇ ὁ ἥλιος καὶ τὸ φῶς καὶ ἡ σελήνη καὶ οἱ ἀστέρες, καὶ ἐπιστρέψουσιν τὰ νέφη ὀπίσω τοῦ ὑετοῦ·`
 
@@ -2011,7 +2011,7 @@
 
 - **Analytical (OAV):** in [the] day when [the] keepers of the house tremble, / and [the] men of strength are-bent-over, / and the grinding-women cease because they are-few, / and those-looking [f.p.] through the lattice-windows grow-dark;
 - **Literary (OLV):** on the day the guardians of the house shake, / and strong men stoop crooked, / and grinding-women halt, grown scarce, / and those peering through the lattice darken;
-- **Dynamic (ODV):** on that day when the guards of the house begin to tremble, / and the strong men stoop under their weight, / and the women who grind grain stop because so few are left, / and those peering through the windows can barely see;
+- **Dynamic (ODV):** On the day the house’s guards tremble, / and strong men stoop, / and the grinding women stop, grown few, / and those looking through the windows grow dim.
 - *Exegetical Note:* Preserves the haunting, concrete imagery of the darkening household without flattening the poetry into clinical prose. Four vivid scenes unfold: (1) שֹׁמְרֵי הַבַּיִת (‘keepers/guards of the house,’ הַבַּיִת H1004) tremble (Qal yiqtol יָזֻעוּ, זוּעַ H2111, rare Aramaizing verb; Swete LXX σαλευθῶσιν); (2) אַנְשֵׁי הֶחָיִל (‘men of strength/valor,’ חַיִל H2428) stoop crookedly (Hithpael weqatal וְהִתְעַוְּתוּ, עָוַת H5791, echoing 1:15; 7:13); (3) feminine plural הַטֹּחֲנוֹת (‘the grinding-women,’ טָחַן H2912) cease (Aramaizing hapax Qal בָּטְלוּ, בָּטֵל H988) because they have grown few (Piel מִעֵטוּ, מָעַט H4591); and (4) feminine plural הָרֹאוֹת (‘women looking’) through הָאֲרֻבּוֹת (‘lattice-windows,’ H699) darken. Interpreters read vv. 3–5 across three interlocking layers: an anatomical allegory of the aging body (trembling hands/arms, bowed legs, lost teeth, failing eyes), a grand estate falling into ruin on the day its master dies, and a community shuttering itself against a fatal winter storm.
 - *Septuagint (Swete LXX):* `ἐν ἡμέρᾳ ᾗ ἐὰν σαλευθῶσιν φύλακες τῆς οἰκίας, καὶ διαστραφῶσιν ἄνδρες τῆς δυνάμεως, καὶ ἤργησαν αἱ ἀλήθουσαι ὅτι ὠλιγώθησαν, καὶ σκοτάσουσιν αἱ βλέπουσαι ἐν ταῖς ὀπαῖς·`
 
@@ -2020,7 +2020,7 @@
 
 - **Analytical (OAV):** and [the] double-doors on the street are-shut, / as [the] sound of the mill sinks-low, / and one rises at [the] voice of the bird, / and all [the] daughters of song are-brought-low;
 - **Literary (OLV):** when double doors toward the street stand barred, / as the noise of the hand-mill sinks low, / and one rises at the call of a bird, / and every daughter of song bows quiet;
-- **Dynamic (ODV):** when the doors opening onto the street are closed, / and the hum of the grinding mill fades quiet, / when sleep breaks at the first chirp of a bird, / yet all the melodies of song grow faint;
+- **Dynamic (ODV):** When street doors stay barred, / and the mill’s sound sinks low. / When one wakes at a bird’s chirp, / and all songs grow faint.
 - *Exegetical Note:* Continues the sensory quietening of the estate and aging body. Dual דְלָתַיִם (‘double-doors,’ H1817) on the street (בַּשּׁוּק, H7784, Swete LXX ἐν ἀγορᾷ ‘in the marketplace’) are shut (Pual וְסֻגְּרוּ) as the daily household hum of the hand-mill (קוֹל הַטַּחֲנָה, H2913 hapax) drops low (Qal infinitive construct בִּשְׁפַל, שָׁפָל H8217). In lines 3–4, Qal yiqtol וְיָקוּם (קוּם H6965, ‘rises up’) depicts either the elderly sleeper jolted awake at dawn by the faintest chirp of a sparrow (לְקוֹל הַצִּפּוֹר, Swete τοῦ στρουθίου) or the shrill pitch of an aged voice, contrasted immediately with Niphal וְיִשַּׁחוּ (שָׁחַח H7817, ‘are bowed down / brought low’) of כָּל־בְּנוֹת הַשִּׁיר (‘all the daughters of song’—singing birds, female musicians, or failing vocal cords and dulled hearing).
 - *Septuagint (Swete LXX):* `καὶ κλείσουσιν θύρας ἐν ἀγορᾷ ἐν ἀσθενείᾳ φωνῆς τῆς ἀληθούσης, καὶ ἀναστήσεται εἰς φωνὴν τοῦ στρουθίου, καὶ ταπεινωθήσονται πᾶσαι αἱ θυγατέρες τοῦ ᾄσματος,`
 
@@ -2029,7 +2029,7 @@
 
 - **Analytical (OAV):** also of [a] height they are-afraid, and terrors [are] in the road; / and the almond-tree blossoms, and the grasshopper drags-itself-along, / and the caperberry fails— / for the human [is] going to [the] house of his eternity, / and the mourners go-around in the street;
 - **Literary (OLV):** heights themselves strike dread, and terrors wait on the road; / the almond tree breaks into bloom, the locust grows heavy to drag, / and the caperberry loses its vigor— / for each mortal sets out for an eternal home, / and mourners circle along the street;
-- **Dynamic (ODV):** when steep heights bring fear and every road feels full of hazards, / when the almond tree bursts into white blossom, the grasshopper drags itself along heavily, / and even the caperberry loses its spark— / because each mortal is heading to their eternal home, / and the mourners already circle through the streets;
+- **Dynamic (ODV):** When heights strike fear and terrors wait on the road, / the almond tree blooms, the locust drags along, / and the caperberry fails. / Each mortal heads to an eternal home, / and mourners circle the streets.
 - *Exegetical Note:* Richest lexical cluster in the poem, culminating in the explicit funeral procession. Line 1 pairs fear of heights (מִגָּבֹהַּ יִרָאוּ, יָרֵא H3372—whereas Swete LXX read יִרְאוּ ‘see,’ rendering καὶ εἰς τὸ ὕψος ὄψονται ‘they will look up to the height’) with reduplicated hapax חַתְחַתִּים (‘terrors,’ H2849) on the road. Line 2 features two celebrated cruces: (1) וְיָנֵאץ הַשָּׁקֵד—orthographically spelled with quiescent aleph as if Hiphil of נָאַץ (H5006, ‘spurn’), yet almost universally understood as Hiphil of נָצַץ/נוּץ (‘blossom,’ confirmed by Swete ἀνθήσῃ τὸ ἀμύγδαλον), evoking the snow-white hair of old age; and (2) Hithpael וְיִסְתַּבֵּל הֶחָגָב (סָבַל H5445, ‘drags itself along as a heavy load,’ Swete παχυνθῇ ἡ ἀκρίς ‘fattens’). Line 3 uses hapax הָאֲבִיּוֹנָה (H35, ‘caperberry,’ Swete ἡ κάππαρις, prized in antiquity as an appetite and vitality stimulant) with Hiphil וְתָפֵר (פָּרַר H6565, ‘fails/breaks off/loses potency,’ Swete διασκεδασθῇ). Lines 4–5 break the allegory open: בֵּית עוֹלָמוֹ (‘his eternal home,’ בַּיִת H1004 + עוֹלָם H5769, 7th and final occurrence in Ecclesiastes—an established ancient Near Eastern idiom for the tomb) and professional wailers (הַסֹּפְדִים, סָפַד H5594) circling בָשּׁוּק (WLC retains Leningrad Codex anomalous qamets vocalization בָשּׁוּק against v. 4 בַּשּׁוּק, agreeing with BHQ).
 - *Septuagint (Swete LXX):* `καὶ εἰς τὸ ὕψος ὄψονται, καὶ θάμβοι ἐν τῇ ὁδῷ· καὶ ἀνθήσῃ τὸ ἀμύγδαλον, καὶ παχυνθῇ ἡ ἀκρίς, καὶ διασκεδασθῇ ἡ κάππαρις, ὅτι ἐπορεύθη ὁ ἄνθρωπος εἰς οἶκον αἰῶνος αὐτοῦ, καὶ ἐκύκλωσαν ἐν ἀγορᾷ οἱ κοπτόμενοι·`
 
@@ -2039,7 +2039,7 @@
 - *Ketiv/Qere:* Ketiv `ירחק` / Qere `יֵרָתֵק`
 - **Analytical (OAV):** before the cord of silver is-snapped, / and the bowl of gold is-crushed, / and [a] jar is-shattered upon the spring, / and the wheel is-broken at the cistern,
 - **Literary (OLV):** before the silver cord snaps loose, / and the bowl of gold is crushed, / before the jar shatters beside the spring, / and the wheel breaks down at the cistern,
-- **Dynamic (ODV):** before the silver cord snaps in two, / and the golden lamp bowl is shattered, / before the water jar breaks beside the spring, / and the pulley wheel collapses into the cistern,
+- **Dynamic (ODV):** Before the silver cord snaps, / and the golden bowl shatters. / Before the jar breaks by the spring, / and the wheel falls into the cistern.
 - *Exegetical Note:* Final Masoretic Ketiv/Qere pair in Ecclesiastes (sole K/Q in ch. 12; 12th of 12 in the book): Ketiv reads ירחק (root רָחַק ‘is removed / put far away’), whereas Qere reads Niphal yiqtol יֵרָתֵק (root רָתַק H7576, ‘is snapped / unloosed / broken,’ cf. Swete LXX ἀνατραπῇ ‘is overturned/undone’). Primary text follows Masoretic Qere. Noun חֶבֶל here is H2256a (‘cord, rope,’ Swete τὸ σχοινίον—NOT homograph ‘pain/pang’). Two parallel domestic-vessel metaphors depict the irreversible extinguishing of fragile life: (1) a precious golden oil-lamp bowl (גֻּלַּת הַזָּהָב, גֻּלָּה H1543, cf. Zech 4:2–3) suspended by a silver cord crashes and shatters (Qal וְתָרֻץ, רָצַץ H7533), putting out the light; and (2) an earthenware water jar (כַּד H3537) shatters at the spring (מַבּוּעַ H4002) and the wooden drawing-wheel (גַּלְגַּל H1534) breaks (Niphal וְנָרֹץ, רָצַץ H7533) at the cistern (הַבּוֹר H953, acoustically echoing בּוֹרְאֶיךָ in v. 1!), halting the flow of life-giving water.
 - *Septuagint (Swete LXX):* `ἕως ὅτου μὴ ἀνατραπῇ τὸ σχοινίον τοῦ ἀργυρίου, καὶ συντριβῇ τὸ ἀνθέμιον τοῦ χρυσίου, καὶ συντριβῇ ὑδρεία ἐπὶ τῇ πηγῇ, καὶ συντροχάσῃ ὁ τροχὸς ἐπὶ τὸν λάκκον·`
 
@@ -2048,7 +2048,7 @@
 
 - **Analytical (OAV):** and the dust returns to the earth as it was, / and the spirit [breath] returns to God who gave it.
 - **Literary (OLV):** then dust settles back to the earth as before, / and spirit returns to God, who gave it.
-- **Dynamic (ODV):** and the dust returns to the earth just as it was, / and the breath of life returns to God who gave it.
+- **Dynamic (ODV):** Then dust returns to the earth as before, / and the breath of life returns to God who gave it.
 - *Exegetical Note:* Solemn culmination of the poem (12:1–7), directly reversing the creation of humanity in Gen 2:7 and echoing the mortality sentence of Gen 3:19 (cf. Job 34:14–15; Ps 104:29). Pairs עָפָר (‘dust,’ H6083, Swete LXX ὁ χοῦς) returning to הָאָרֶץ (‘the earth’) כְּשֶׁהָיָה (‘as it was’) with feminine הָרוּחַ (‘the breath/spirit,’ H7307, governing 3fs verb תָּשׁוּב and 3fs suffix נְתָנָהּ; Swete τὸ πνεῦμα) returning to articular הָאֱלֹהִים (‘God,’ H430, 1st of 3 divine references in ch. 12). Crucially answers the skeptical query of 3:21 by affirming that the animating breath belongs solely to its Creator.
 - *Septuagint (Swete LXX):* `καὶ ἐπιστρέψῃ ὁ χοῦς ἐπὶ τὴν γῆν ὡς ἦν, καὶ τὸ πνεῦμα ἐπιστρέψῃ πρὸς τὸν θεὸν ὃς ἔδωκεν αὐτό.`
 
@@ -2059,7 +2059,7 @@
 
 - **Analytical (OAV):** “Vapor [mere-breath] of vapors,” says the Qoheleth [the-Assembler], “the whole [is] vapor!”
 - **Literary (OLV):** “Vapor of vapors,” says Qoheleth, “all is vapor!”
-- **Dynamic (ODV):** “Fleeting as breath, sheer vapor!” says the Teacher. “Everything is mere vapor!”
+- **Dynamic (ODV):** “Fleeting breath, pure vapor!” says the Teacher. “All is vapor!”
 - *Exegetical Note:* Grand framing inclusio closing Qoheleth’s own discourse by echoing the opening motto of 1:2 almost verbatim, returning to prose (12:8–14). Contains the final three occurrences of הֶבֶל (‘vapor,’ H1892), completing the exact total of 38 occurrences across 30 verses in Ecclesiastes (Swete LXX ματαιότης ματαιοτήτων, εἶπεν ὁ ἐκκλησιαστής, τὰ πάντα ματαιότης). Remarkably, this 5th of 7 occurrences of קֹהֶלֶת (H6953) is the sole place where MT prefixes the definite article—הַקּוֹהֶלֶת (‘the Assembler / the Qoheleth,’ written plene with waw)—confirming that קֹהֶלֶת functions as an office-title rather than a personal name and illuminating the famous word-division crux in 7:27 (אָמְרָה קֹהֶלֶת vs. אָמַר הַקּוֹהֶלֶת). Matches 1:1, 3:9, 4:7, and 10:2 at six WLC tokens.
 - *Septuagint (Swete LXX):* `ματαιότης ματαιοτήτων, εἶπεν ὁ ἐκκλησιαστής, τὰ πάντα ματαιότης.`
 
@@ -2068,7 +2068,7 @@
 
 - **Analytical (OAV):** And moreover, besides that Qoheleth [the-Assembler] was wise, he still taught knowledge to the people; and he weighed and searched-out, he arranged many proverbs.
 - **Literary (OLV):** Moreover, because Qoheleth was wise, he went on imparting knowledge to the people—weighing, probing, and ordering proverbs in abundance.
-- **Dynamic (ODV):** Not only was the Teacher wise, but he also kept imparting knowledge to the people. He carefully weighed, examined, and set in order many proverbs.
+- **Dynamic (ODV):** Because the Teacher was wise, he kept teaching knowledge to the people. He weighed, tested, and arranged many proverbs.
 - *Exegetical Note:* Opens the third-person frame-narrator’s epilogue (12:9–14), evaluating Qoheleth’s work (6th of 7 occurrences of קֹהֶלֶת H6953) with deep respect before setting canonical guardrails. Opening וְיֹתֵר שֶׁ־ (יוֹתֵר H3148, ‘and moreover/besides that’) leads into Piel לִמַּד (‘taught,’ לָמַד H3925) דַּעַת (‘knowledge,’ H1847) to הָעָם (‘the people,’ עַם H5971; note Swete LXX reads σὺν τὸν ἄνθρωπον, reflecting אֶת־הָאָדָם). Three crisp Piel verbs characterize his editorial craft: אִזֵּן (אָזַן H239, hapax, ‘weighed/tested,’ cognate with מֹאזְנַיִם ‘scales’—whereas Swete misread אֹזֶן ‘ear,’ rendering καὶ οὖς ἐξιχνιάσεται), חִקֵּר (חָקַר H2713, ‘searched out/investigated’), and תִּקֵּן (תָּקַן H8626, ‘arranged/set straight,’ echoing 1:15; 7:13) many מְשָׁלִים (‘proverbs/wise sayings,’ H4912).
 - *Septuagint (Swete LXX):* `Καὶ περισσὸν ὅτι ἐγένετο Ἐκκλησιαστὴς σοφός, ὅτι ἐδίδαξεν γνῶσιν σὺν τὸν ἄνθρωπον, καὶ οὖς ἐξιχνιάσεται κόσμιον παραβολῶν.`
 
@@ -2077,7 +2077,7 @@
 
 - **Analytical (OAV):** Qoheleth [the-Assembler] sought to find words of delight, and what-is-written uprightly—words of truth.
 - **Literary (OLV):** Qoheleth labored to discover words of delight, and what stands written is upright—words of truth.
-- **Dynamic (ODV):** The Teacher searched carefully for well-crafted, fitting words, and what he wrote was upright and completely true.
+- **Dynamic (ODV):** The Teacher sought pleasing words, and what he wrote was upright and true.
 - *Exegetical Note:* Seventh and final occurrence of קֹהֶלֶת (H6953) in Ecclesiastes. Pairs aesthetic artistry—דִּבְרֵי־חֵפֶץ (‘words of delight/pleasing, fitting words,’ חֵפֶץ H2656, Swete LXX λόγους θελήματος)—with intellectual and moral integrity: יֹשֶׁר (‘uprightness/straightness,’ H3476) and דִּבְרֵי אֱמֶת (‘words of truth/reliability,’ H571). Grammatical note: MT vocalizes Qal passive participle וְכָתוּב (‘and what is written [with] uprightness,’ confirmed by Swete καὶ γεγραμμένον εὐθύτητος), while many commentators note that the unvocalized consonants also allow an infinitive absolute וְכָתוֹב (‘and writing uprightly,’ continuing finite בִּקֵּשׁ).
 - *Septuagint (Swete LXX):* `πολλὰ ἐζήτησεν Ἐκκλησιαστὴς τοῦ εὑρεῖν λόγους θελήματος καὶ γεγραμμένον εὐθύτητος, λόγους ἀληθείας.`
 
@@ -2086,7 +2086,7 @@
 
 - **Analytical (OAV):** [The] words of wise-ones [are] like the goads, and like nails firmly-planted [are] [the] masters of collections—they have-been-given from one Shepherd.
 - **Literary (OLV):** Sayings of the wise sting like goads, and compiled sayings stand fast like driven nails—bestowed by one Shepherd.
-- **Dynamic (ODV):** The sayings of the wise are like cattle goads, and their collected proverbs are like firmly driven nails—all given by one Shepherd.
+- **Dynamic (ODV):** Sayings of the wise sting like goads. Collected sayings hold fast like driven nails, given by one Shepherd.
 - *Exegetical Note:* Celebrated canonical reflection on wisdom literature. Compares דִּבְרֵי חֲכָמִים (‘words of the wise’) to two pastoral/carpentry tools: (1) כַּדָּרְבֹנוֹת (‘like goads,’ H1861, iron-tipped prods that sting sluggish oxen into moving forward, Swete LXX ὡς τὰ βούκεντρα); and (2) כְמַשְׂמְרוֹת נְטוּעִים (‘like firmly planted/driven nails,’ H4930 + Qal passive participle of נָטַע H5193, Swete ὡς ἧλοι πεφυτευμένοι), giving durable stability. The idiomatic construct בַּעֲלֵי אֲסֻפּוֹת (literally ‘masters/owners of collections,’ אֲסֻפָּה H627 hapax; Swete οἱ παρὰ τῶν συνθεμάτων) denotes either ‘the collected sayings’ themselves or ‘the sages who master/compile collections.’ Closing Niphal נִתְּנוּ מֵרֹעֶה אֶחָד (‘they are given by one Shepherd,’ רֹעֶה H7462, Swete ἐκ ποιμένος ἑνός) points most naturally to God as the singular Shepherd-source of all true wisdom (cf. Ps 23:1; 80:2; Prov 2:6), while also allowing an overtone of a single master teacher.
 - *Septuagint (Swete LXX):* `Λόγοι σοφῶν ὡς τὰ βούκεντρα καὶ ὡς ἧλοι πεφυτευμένοι, οἱ παρὰ τῶν συνθεμάτων· ἐδόθησαν ἐκ ποιμένος ἑνός,`
 
@@ -2095,7 +2095,7 @@
 
 - **Analytical (OAV):** And beyond these, my son, be-warned: [of] making many books there-is-not [an] end, and much study [is] [a] weariness of flesh.
 - **Literary (OLV):** And beyond these, my son, take heed: composing many books never ceases, and heavy study wears out the flesh.
-- **Dynamic (ODV):** Beyond these sayings, my son, take warning: there is no end to writing book after book, and too much study wears the body down.
+- **Dynamic (ODV):** Beyond these, my son, take warning. Writing many books never ends, and heavy study wears out the body.
 - *Exegetical Note:* Adopts the traditional wisdom father-to-son vocative בְּנִי (‘my son,’ cf. Prov 1–9), cautioning the student ‘beyond these’ (וְיֹתֵר מֵהֵמָּה, referring to the collected wise words of vv. 9–11; Swete LXX attaches καὶ περισσὸν ἐξ αὐτῶν backward into v. 11’s cadence before starting υἱέ μου, φύλαξαι). Crucial homograph note: Niphal imperative הִזָּהֵר derives from זָהַר II (H2094b, ‘be warned, take heed,’ matching 4:13 and Swete φύλαξαι—NOT זָהַר I ‘shine’). Pairs endless scroll-production (עֲשׂוֹת סְפָרִים הַרְבֵּה אֵין קֵץ) with two Old Testament hapax legomena: לַהַג (H3854, ‘study, reading aloud, devotion to books,’ Swete μελέτη) and יְגִעַת (H3024, ‘weariness/exhaustion,’ Swete κόπωσις) of flesh (בָּשָׂר H1320).
 - *Septuagint (Swete LXX):* `καὶ περισσὸν ἐξ αὐτῶν. υἱέ μου, φύλαξαι τοῦ ποιῆσαι βιβλία πολλά· οὐκ ἔστιν περασμός, καὶ μελέτη πολλὴ κόπωσις σαρκός.`
 
@@ -2104,7 +2104,7 @@
 
 - **Analytical (OAV):** [The] end of [the] matter—the whole has-been-heard: God fear, and his commandments keep, for this [is] the whole of humanity.
 - **Literary (OLV):** Conclusion of the matter, now that all is heard: Fear God and keep his commands, for this sums up all humanity.
-- **Dynamic (ODV):** Here is the conclusion of the whole matter, now that everything has been heard: fear God and obey his commandments, for this is the entire calling of every human being.
+- **Dynamic (ODV):** Here is the conclusion, now that all is heard: fear God and keep his commands. This sums up all humanity.
 - *Exegetical Note:* Grand synthetic conclusion of Ecclesiastes. Aramaizing noun סוֹף (‘end/conclusion,’ H5490, echoing 3:11; 7:2) joins הַכֹּל נִשְׁמָע (‘all has been heard,’ Niphal qatal/participle of שָׁמַע H8085—whereas Swete LXX renders imperative Τέλος λόγου τὸ πᾶν ἄκουε, ‘hear the whole!’). Fronted objects place emphatic weight on articular הָאֱלֹהִים (‘God,’ H430, 2nd of 3 in ch. 12) and מִצְוֺתָיו (‘his commandments,’ H4687) before Qal imperatives יְרָא (‘fear/revere,’ H3372, unifying 3:14; 5:6; 7:18; 8:12–13) and שְׁמוֹר (‘keep/guard,’ H8104). The stark closing clause כִּי־זֶה כָּל־הָאָדָם reads literally ‘for this is the whole of humanity’ (Swete ὅτι τοῦτο πᾶς ὁ ἄνθρωπος)—no noun ‘duty’ appears in Hebrew; rather, reverent obedience defines the entire essence, wholeness, and calling of every human person.
 - *Septuagint (Swete LXX):* `Τέλος λόγου τὸ πᾶν ἄκουε Τὸν θεὸν φοβοῦ καὶ τὰς ἐντολὰς αὐτοῦ φύλασσε, ὅτι τοῦτο πᾶς ὁ ἄνθρωπος.`
 
@@ -2113,7 +2113,7 @@
 
 - **Analytical (OAV):** For every deed God will-bring into judgment, concerning every hidden-thing, whether good or evil.
 - **Literary (OLV):** For God will summon every deed to judgment—every concealed thing, good or evil alike.
-- **Dynamic (ODV):** For God will bring every single deed into judgment—including every secret thing, whether good or evil.
+- **Dynamic (ODV):** God will bring every deed to judgment, every hidden thing, whether good or evil.
 - *Exegetical Note:* Final verse of Ecclesiastes, anchoring v. 13’s imperative in universal divine accountability (echoing 3:17 and 11:9). Contains the 40th and final occurrence of אֱלֹהִים (H430) in Ecclesiastes (32nd articular הָאֱלֹהִים, alongside zero occurrences of the Tetragrammaton across all 222 verses!). Fronted אֶת־כָּל־מַעֲשֶׂה (‘every deed,’ Swete LXX σύμπαν τὸ ποίημα) is brought by God (Hiphil yiqtol יָבִא, בּוֹא H935) בְמִשְׁפָּט (‘into judgment,’ H4941), extending עַל כָּל־נֶעְלָם (‘over/including every hidden thing,’ Niphal participle of עָלַם H5956, Swete ἐν παντὶ παρεωραμένῳ ‘in everything overlooked’), framed by the primal Genesis merism אִם־טוֹב וְאִם־רָע (‘whether good or evil,’ H2896 + H7451). In traditional synagogue reading, v. 13 is recited again after v. 14 so the scroll closes on the exhortation to fear God (a Masoretic custom shared with Isaiah, Malachi, and Lamentations).
 - *Septuagint (Swete LXX):* `ὅτι σύμπαν τὸ ποίημα ὁ θεὸς ἄξει ἐν κρίσει ἐν παντὶ παρεωραμένῳ, ἐὰν ἀγαθὸν καὶ ἐὰν πονηρόν.`
 

@@ -18,7 +18,7 @@
 
 - **Analytical (OAV):** Paul, an apostle [sent-one] of Christ [Anointed] Jesus through [the] will of God, and Timothy the brother,
 - **Literary (OLV):** Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother,
-- **Dynamic (ODV):** From Paul, an apostle of Christ Jesus by God’s will, together with our brother Timothy,
+- **Dynamic (ODV):** Paul, an apostle of Christ Jesus by God’s will, and our brother Timothy,
 - *Exegetical Note:* Paul establishes his divinely commissioned authority (ἀπόστολος ... διὰ θελήματος Θεοῦ) to a congregation he had not personally founded (2:1), naming singular Timothy (ὁ ἀδελφός) as co-sender. SR-GNT reads Χριστοῦ Ἰησοῦ (𝔓⁴⁶, ℵ, B, F, G, P), whereas the Byzantine Majority Text transposes to Ἰησοῦ χριστοῦ.
 - *Byzantine Majority ($\mathfrak{M}$):* `Παῦλος ἀπόστολος Ἰησοῦ χριστοῦ διὰ θελήματος θεοῦ, καὶ Τιμόθεος ὁ ἀδελφός,`
 
@@ -26,8 +26,8 @@
 > **Greek:** τοῖς ἐν Κολοσσαῖς ἁγίοις, καὶ πιστοῖς ἀδελφοῖς ἐν Χριστῷ: χάρις ὑμῖν καὶ εἰρήνη ἀπὸ Θεοῦ Πατρὸς ἡμῶν καὶ Κυρίου Ἰησοῦ Χριστοῦ.
 
 - **Analytical (OAV):** to the holy-ones in Colossae and faithful brothers in Christ: grace to you and peace from God our Father and [the] Lord Jesus Christ.
-- **Literary (OLV):** to the saints in Colossae and faithful brothers and sisters in Christ: grace to you and peace from God our Father and the Lord Jesus Christ.
-- **Dynamic (ODV):** to God’s holy people in Colossae—our faithful brothers and sisters united with Christ: May grace and peace be yours from God our Father and the Lord Jesus Christ.
+- **Literary (OLV):** to the saints in Colossae and faithful brothers in Christ: grace to you and peace from God our Father and the Lord Jesus Christ.
+- **Dynamic (ODV):** to God’s holy people in Colossae, our faithful brothers and sisters united with Christ: Grace and peace to you from God our Father and the Lord Jesus Christ.
 - *Exegetical Note:* Plural ἀδελφοῖς is inclusive of all men and women in the congregation (‘brothers and sisters’ in OLV/ODV), paired with ἁγίοις (‘holy ones / saints’) and ἐν Χριστῷ. Both SR-GNT and the Byzantine Majority Text include καὶ Κυρίου Ἰησοῦ Χριστοῦ (attested by ℵ, A, C, F, G, P, 𝔐; omitted in B, D, L, and some critical editions). SR-GNT spells the Phrygian city Κολοσσαῖς (early coins and inscriptions), whereas Byzantine manuscripts spell it Κολασσαῖς.
 - *Byzantine Majority ($\mathfrak{M}$):* `τοῖς ἐν Κολασσαῖς ἁγίοις καὶ πιστοῖς ἀδελφοῖς ἐν χριστῷ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ χριστοῦ.`
 
@@ -38,7 +38,7 @@
 
 - **Analytical (OAV):** We give-thanks to God [the] Father of our Lord Jesus Christ, always praying concerning you,
 - **Literary (OLV):** We give thanks to God the Father of our Lord Jesus Christ whenever we pray for you,
-- **Dynamic (ODV):** We constantly thank God, the Father of our Lord Jesus Christ, whenever we pray for you,
+- **Dynamic (ODV):** We always thank God, the Father of our Lord Jesus Christ, when we pray for you.
 - *Exegetical Note:* Opening an expansive Pauline thanksgiving period (vv. 3–8), πάντοτε (‘always’) stands between Εὐχαριστοῦμεν and προσευχόμενοι and may qualify either verb. SR-GNT reads τῷ Θεῷ Πατρί without καί (B, C*), whereas the Byzantine Majority Text adds καί (τῷ θεῷ καὶ πατρί, ‘the God and Father,’ ℵ, A, D, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Εὐχαριστοῦμεν τῷ θεῷ καὶ πατρὶ τοῦ κυρίου ἡμῶν Ἰησοῦ χριστοῦ, πάντοτε περὶ ὑμῶν προσευχόμενοι,`
 
@@ -47,7 +47,7 @@
 
 - **Analytical (OAV):** having-heard of your faith in Christ Jesus and the love which you have toward all the holy-ones,
 - **Literary (OLV):** since we heard of your faith in Christ Jesus and of the love you hold for all the saints,
-- **Dynamic (ODV):** for we have heard of your faith in Christ Jesus and the love you show to all of God’s holy people,
+- **Dynamic (ODV):** We’ve heard of your faith in Christ Jesus and the love you show to all God’s holy people,
 - *Exegetical Note:* Aorist participle ἀκούσαντες (‘having heard’—via Epaphras, vv. 7–8) links faith anchored ἐν Χριστῷ Ἰησοῦ to active love reaching πάντας τοὺς ἁγίους. SR-GNT reads the relative clause ἣν ἔχετε (‘which you have,’ ℵ, A, C, D*, F, G), whereas the Byzantine Majority Text condenses it to the attributive article τήν.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἀκούσαντες τὴν πίστιν ὑμῶν ἐν χριστῷ Ἰησοῦ, καὶ τὴν ἀγάπην τὴν εἰς πάντας τοὺς ἁγίους,`
 
@@ -56,7 +56,7 @@
 
 - **Analytical (OAV):** on account of the hope that is laid-up for you in the heavens, which you heard-beforehand in the word of the truth, the good-news [gospel],
 - **Literary (OLV):** because of the hope laid up for you in heaven, of which you heard before in the word of truth, the gospel,
-- **Dynamic (ODV):** all springing from the confident hope kept safely for you in heaven. You first heard of this hope in the true message of the good news,
+- **Dynamic (ODV):** springing from the confident hope kept for you in heaven. You heard about it in the true message of the good news
 - *Exegetical Note:* Completing Paul’s triad of faith (v. 4), love (v. 4), and hope (v. 5), present middle participle ἀποκειμένην depicts hope as an objective eschatological treasure safely ‘stored away / reserved’ in heaven (cf. 2 Tim 4:8). Genitive τοῦ εὐαγγελίου stands in apposition to τῷ λόγῳ τῆς ἀληθείας (‘the message that is truth, namely the gospel’).
 
 ### Colossians 1:6
@@ -64,7 +64,7 @@
 
 - **Analytical (OAV):** which is present unto you, just as also in all the world it is bearing-fruit and growing, just as also in you, from which day you heard and came-to-know-fully the grace of God in truth;
 - **Literary (OLV):** which has come to you; just as throughout the whole world it is bearing fruit and growing, so it has been doing among you since the day you heard it and came to know the grace of God in truth,
-- **Dynamic (ODV):** which reached you and is now spreading and bearing fruit across the entire world, just as it has been doing among you from the very day you heard it and genuinely grasped God’s grace.
+- **Dynamic (ODV):** that reached you. Across the whole world it’s bearing fruit and growing, just as it has among you since the day you heard it and truly understood God’s grace.
 - *Exegetical Note:* Echoing the creation mandate of Gen 1:28 LXX (αὐξάνεσθε καὶ πληθύνεσθε), the two present participles καρποφορούμενον καὶ αὐξανόμενον portray the gospel as a living seed of new creation spreading across the inhabited world. Aorist ἐπέγνωτε (cognate with ἐπίγνωσις) denotes decisive, genuine reception of God’s grace ‘in truth’ (without distortion). SR-GNT omits καί before ἐστίν (𝔓⁴⁶, ℵ, A, B, C, D*), whereas the Byzantine Majority Text inserts καί.
 - *Byzantine Majority ($\mathfrak{M}$):* `τοῦ παρόντος εἰς ὑμᾶς, καθὼς καὶ ἐν παντὶ τῷ κόσμῳ, καὶ ἔστιν καρποφορούμενον καὶ αὐξανόμενον, καθὼς καὶ ἐν ὑμῖν ἀφ’ ἧς ἡμέρας ἠκούσατε καὶ ἐπέγνωτε τὴν χάριν τοῦ θεοῦ ἐν ἀληθείᾳ·`
 
@@ -73,7 +73,7 @@
 
 - **Analytical (OAV):** just as you learned from Epaphras, our beloved fellow-slave, who is a faithful servant of Christ on behalf of us,
 - **Literary (OLV):** just as you learned it from Epaphras, our beloved fellow servant, who is a faithful servant of Christ on our behalf,
-- **Dynamic (ODV):** You learned this message from Epaphras, our dear fellow servant, who faithfully serves Christ in our place
+- **Dynamic (ODV):** You learned it from Epaphras, our dear fellow servant, who faithfully serves Christ in our place.
 - *Exegetical Note:* Epaphras (also in 4:12–13; Phlm 23), a native of Colossae, evangelized the Lycus Valley as Paul’s representative. Notice the important textual difference: SR-GNT reads ὑπὲρ ἡμῶν (‘on our behalf,’ supported by 𝔓⁴⁶, ℵ*, A, B, D*, F, G), presenting Epaphras as Paul’s authorized envoy; the Byzantine Majority Text reads ὑπὲρ ὑμῶν (‘on your behalf,’ ℵ2, C, D2, Ψ, 𝔐) and adds καί after καθώς.
 - *Byzantine Majority ($\mathfrak{M}$):* `καθὼς καὶ ἐμάθετε ἀπὸ Ἐπαφρᾶ τοῦ ἀγαπητοῦ συνδούλου ἡμῶν, ὅς ἐστιν πιστὸς ὑπὲρ ὑμῶν διάκονος τοῦ χριστοῦ,`
 
@@ -82,7 +82,7 @@
 
 - **Analytical (OAV):** the [one] who also made-known to us your love in [the] Spirit.
 - **Literary (OLV):** and who has also made known to us your love in the Spirit.
-- **Dynamic (ODV):** and who has also told us about the love the Spirit has produced in you.
+- **Dynamic (ODV):** He also told us about the love you have in the Spirit.
 - *Exegetical Note:* Only explicit reference to the Holy Spirit (ἐν Πνεύματι) in Colossians, identifying the Colossians’ mutual love as the authentic work and sphere of God’s Spirit (cf. Gal 5:22; Rom 15:30).
 
 ### Colossians 1:9
@@ -90,7 +90,7 @@
 
 - **Analytical (OAV):** On account of this we also, from which day we heard, do not cease praying on behalf of you and asking that you may be filled [with] the full-knowledge of his will in all wisdom and spiritual understanding,
 - **Literary (OLV):** Because of this, from the day we heard of it, we too do not stop praying for you and asking that you be filled with the full knowledge of his will in all spiritual wisdom and understanding,
-- **Dynamic (ODV):** Because of this, ever since the day we heard about you, we have not stopped praying for you. We ask God to fill you with a deep understanding of his will through all the wisdom and insight the Spirit gives,
+- **Dynamic (ODV):** That’s why, ever since we heard, we haven’t stopped praying for you. We ask God to fill you with deep knowledge of his will through all spiritual wisdom and insight,
 - *Exegetical Note:* Launches a second sustained sentence (vv. 9–20) moving seamlessly from intercession into the Christ-hymn. Accusative of content τὴν ἐπίγνωσιν with passive πληρωθῆτε anticipates the letter’s keynote theme of fullness (πλήρωμα, 1:19; 2:9–10). Adjective πνευματικῇ (‘Spirit-imparted’) qualifies both σοφίᾳ (‘wisdom’) and συνέσει (‘discerning insight’), countering the empty human ‘wisdom’ criticized in 2:8, 23.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Διὰ τοῦτο καὶ ἡμεῖς, ἀφ’ ἧς ἡμέρας ἠκούσαμεν, οὐ παυόμεθα ὑπὲρ ὑμῶν προσευχόμενοι, καὶ αἰτούμενοι ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ ἐν πάσῃ σοφίᾳ καὶ συνέσει πνευματικῇ,`
 
@@ -99,7 +99,7 @@
 
 - **Analytical (OAV):** to walk worthily of the Lord unto every pleasing, bearing-fruit in every good work and growing by the full-knowledge of God,
 - **Literary (OLV):** that you may walk worthily of the Lord to please him in everything, bearing fruit in every good work and growing through the full knowledge of God,
-- **Dynamic (ODV):** so that you may live in a way that honors the Lord and pleases him in everything—producing fruit in every good deed and growing deeper in your true knowledge of God,
+- **Dynamic (ODV):** so you’ll live in a way that honors the Lord and pleases him in everything. You’ll bear fruit in every good deed and grow in your true knowledge of God,
 - *Exegetical Note:* Infinitive of result περιπατῆσαι (‘walk,’ Hebraic metaphor for ethical conduct) is unfolded by four rhythmic present participles (vv. 10–12: καρποφοροῦντες, αὐξανόμενοι, δυναμούμενοι, εὐχαριστοῦντες). Instrumental dative τῇ ἐπιγνώσει in SR-GNT (𝔓⁴⁶, ℵ, A, B, C, D*) indicates that knowing God is itself the nourishment causing spiritual growth; the Byzantine Majority Text adds ὑμᾶς after περιπατῆσαι and replaces the dative with εἰς τὴν ἐπίγνωσιν (‘into the knowledge’).
 - *Byzantine Majority ($\mathfrak{M}$):* `περιπατῆσαι ὑμᾶς ἀξίως τοῦ κυρίου εἰς πᾶσαν ἀρέσκειαν, ἐν παντὶ ἔργῳ ἀγαθῷ καρποφοροῦντες καὶ αὐξανόμενοι εἰς τὴν ἐπίγνωσιν τοῦ θεοῦ·`
 
@@ -108,7 +108,7 @@
 
 - **Analytical (OAV):** being empowered with all power according to the might of his glory, unto all endurance [steadfast-remaining] and patience with joy,
 - **Literary (OLV):** empowered with all power in keeping with the might of his glory, for all steadfastness and patience with joy,
-- **Dynamic (ODV):** being strengthened with every kind of power from his glorious might, so that you will have unwavering endurance and patience—and with joy
+- **Dynamic (ODV):** strengthened with all power from his glorious might for full perseverance and patience, joyfully
 - *Exegetical Note:* Cognate intensification ἐν πάσῃ δυνάμει δυναμούμενοι (‘empowered with every power’) draws its measure from τὸ κράτος τῆς δόξης αὐτοῦ (‘the sovereign might of his glory’). Crucially, divine power does not manifest here in triumphalist spectacle, but in ὑπομονή (‘courageous endurance under trials’) and μακροθυμία (‘long-tempered patience toward difficult people’). The phrase μετὰ χαρᾶς (‘with joy’) can either conclude v. 11 or introduce v. 12’s thanksgiving.
 
 ### Colossians 1:12
@@ -116,7 +116,7 @@
 
 - **Analytical (OAV):** giving-thanks to the Father who qualified you for the share of the lot of the holy-ones in the light,
 - **Literary (OLV):** giving thanks to the Father, who made you fit for a share in the allotted inheritance of the saints in the light.
-- **Dynamic (ODV):** giving thanks to the Father, who has made you fit to share in the inheritance that belongs to God’s holy people in the realm of light.
+- **Dynamic (ODV):** giving thanks to the Father. He made you fit to share in the inheritance of God’s holy people in the light.
 - *Exegetical Note:* Exodus and Canaan-allotment imagery (τὴν μερίδα τοῦ κλήρου, echoing Deut 10:9; Josh 19:9 LXX) frames Gentile inclusion as a gracious qualification (ἱκανόω, ‘make sufficient/fit’) into Israel’s covenant inheritance ἐν τῷ φωτί (‘in the realm of light’). SR-GNT reads ὑμᾶς (‘qualified you,’ 𝔓⁴⁶, ℵ, B, 075), whereas the Byzantine Majority Text assimilates to v. 13’s first-person plural and reads ἡμᾶς (‘qualified us,’ A, C, D, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `εὐχαριστοῦντες τῷ πατρὶ τῷ ἱκανώσαντι ἡμᾶς εἰς τὴν μερίδα τοῦ κλήρου τῶν ἁγίων ἐν τῷ φωτί,`
 
@@ -125,7 +125,7 @@
 
 - **Analytical (OAV):** who rescued us out of the authority of the darkness and transferred [us] into the kingdom of the Son of his love,
 - **Literary (OLV):** He rescued us from the authority of darkness and brought us over into the kingdom of the Son of his love,
-- **Dynamic (ODV):** For he rescued us from the grip of darkness and brought us safely into the kingdom of the Son he loves,
+- **Dynamic (ODV):** He rescued us from the rule of darkness and brought us into the kingdom of the Son he loves.
 - *Exegetical Note:* Two decisive aorists—ἐρρύσατο (‘snatched/rescued from danger’) and μετέστησεν (used in Hellenistic historiography of resettling an entire population into a new realm)—depict salvation as a new Exodus from the tyranny (ἐξουσία) of darkness. Hebraic qualitative genitive τοῦ Υἱοῦ τῆς ἀγάπης αὐτοῦ (‘the Son of his love,’ i.e., his dearly beloved Son) transitions seamlessly into the Christ-hymn.
 
 ### Colossians 1:14
@@ -133,7 +133,7 @@
 
 - **Analytical (OAV):** in whom we have the redemption [ransoming-release], the forgiveness of the sins;
 - **Literary (OLV):** in whom we have redemption, the forgiveness of sins.
-- **Dynamic (ODV):** in whom we enjoy full liberation—the forgiveness of our sins.
+- **Dynamic (ODV):** In him we have redemption, the forgiveness of sins.
 - *Exegetical Note:* Appositional pairing defines ἀπολύτρωσις (‘ransoming release / liberation’) explicitly as τὴν ἄφεσιν τῶν ἁμαρτιῶν (‘the release/cancellation of sins’). Both SR-GNT and the Byzantine Majority Text omit διὰ τοῦ αἵματος αὐτοῦ here (a late harmonization from Eph 1:7 found in very few manuscripts and the Textus Receptus).
 
 ## The Christ-Hymn: Preeminence in Creation and Reconciliation (1:15–20)
@@ -143,7 +143,7 @@
 
 - **Analytical (OAV):** who is [the] image of the invisible God, firstborn of all creation,
 - **Literary (OLV):** He is the image of the invisible God, /   the firstborn over all creation;
-- **Dynamic (ODV):** He is the visible image of the unseen God, the supreme heir standing above all creation.
+- **Dynamic (ODV):** He is the visible image of the invisible God, /   the firstborn over all creation.
 - *Exegetical Note:* Opens Strophe I of the celebrated Colossian Christ-hymn (vv. 15–20), structured around two parallel ὅς ἐστιν stanzas—creation (vv. 15–17) and new creation/reconciliation (vv. 18–20). Noun εἰκών (‘image,’ echoing Gen 1:26–27 and Wis 7:26) affirms that Christ makes the invisible God truly visible. Title πρωτότοκος πάσης κτίσεως (‘firstborn of all creation’) echoes Ps 89:27 LXX—denoting royal rank, preeminence, and heirship over creation, not inclusion as a created being (as v. 16’s ὅτι immediately proves: ‘for in him all things were created’).
 
 ### Colossians 1:16
@@ -151,7 +151,7 @@
 
 - **Analytical (OAV):** because in him were-created all-things in the heavens and upon the earth, the visible [things] and the invisible [things], whether thrones or lordships or rulers or authorities—all-things through him and unto him have-been-created.
 - **Literary (OLV):** for in him all things were created, /   in the heavens and upon the earth, /   things visible and things invisible— /   whether thrones or lordships, /   or rulers or authorities— / all things have been created through him and for him.
-- **Dynamic (ODV):** For in him everything was created—in heaven and on earth, visible and invisible, whether royal thrones, lordships, rulers, or cosmic authorities. Everything has been created through him and for him.
+- **Dynamic (ODV):** For in him all things were created, /   in heaven and on earth, /   visible and invisible, /   whether thrones or lordships, /   rulers or authorities. / All things were created through him and for him.
 - *Exegetical Note:* Triadic prepositional sweep—ἐν αὐτῷ (‘in him’ as sphere), δι’ αὐτοῦ (‘through him’ as agent), and εἰς αὐτόν (‘unto/for him’ as ultimate goal)—adapts Stoic/Jewish-Wisdom cosmic formulas (cf. Rom 11:36) directly to the Son. Notice the aspectual shift from punctiliar aorist passive ἐκτίσθη (‘were created’) to enduring perfect passive ἔκτισται (‘stand created’). Naming four ranks of spiritual/earthly powers (θρόνοι, κυριότητες, ἀρχαί, ἐξουσίαι) strips rival angelic or cosmic intermediaries (2:15, 18) of any independent status. SR-GNT reads ἐν τοῖς οὐρανοῖς without repeated articles (𝔓⁴⁶, ℵ, B, D*); the Byzantine Majority Text adds τά before ἐν τοῖς οὐρανοῖς and ἐπὶ τῆς γῆς.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα, τὰ ἐν τοῖς οὐρανοῖς καὶ τὰ ἐπὶ τῆς γῆς, τὰ ὁρατὰ καὶ τὰ ἀόρατα, εἴτε θρόνοι, εἴτε κυριότητες, εἴτε ἀρχαί, εἴτε ἐξουσίαι· τὰ πάντα δι’ αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται·`
 
@@ -160,7 +160,7 @@
 
 - **Analytical (OAV):** And he himself is before all-things, and all-things in him stand-held-together.
 - **Literary (OLV):** And he himself is before all things, /   and in him all things hold together.
-- **Dynamic (ODV):** He himself stands before all else, and in him the entire universe holds together.
+- **Dynamic (ODV):** He is before all things, /   and in him all things hold together.
 - *Exegetical Note:* Emphatic pronoun αὐτός with timeless present ἐστίν (‘he himself is prior to all things,’ both temporally and in supreme rank) pairs with stative perfect συνέστηκεν (from συνίστημι, ‘cohere / endure together’): the cosmos does not merely owe its origin to Christ, but depends moment by moment on him for its ongoing cohesion.
 
 ### Colossians 1:18
@@ -168,7 +168,7 @@
 
 - **Analytical (OAV):** And he himself is the head of the body, the assembly [church]; who is the beginning, firstborn out of the dead, so that he himself might become in all-things holding-first-place,
 - **Literary (OLV):** And he himself is the head of the body, the church; /   he is the beginning, /   the firstborn from among the dead, / so that in everything he himself might hold first place.
-- **Dynamic (ODV):** He is also the head of his body, the church. He is the very beginning, the firstborn to rise from the dead, so that he himself might hold absolute supremacy in everything.
+- **Dynamic (ODV):** He is the head of the body, the church. /   He is the beginning, /   the firstborn from the dead, / so that in everything he might be supreme.
 - *Exegetical Note:* Launches Strophe II of the hymn, moving from creation to new creation. Appositional τῆς ἐκκλησίας defines the corporate ‘body’ over which Christ rules as vital κεφαλή (‘head,’ cf. 2:19). Parallel to v. 15’s ‘firstborn of all creation,’ Christ is ἡ ἀρχή (‘the beginning/origin’ of resurrected humanity) and πρωτότοκος ἐκ τῶν νεκρῶν (‘firstborn from the dead’), so that he becomes πρωτεύων (‘preeminent / holding first rank’) in both spheres. SR-GNT reads articular ἡ ἀρχή (B, 075, 1739); the Byzantine Majority Text reads anarthrous ἀρχή.
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος, τῆς ἐκκλησίας· ὅς ἐστιν ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν, ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων·`
 
@@ -177,7 +177,7 @@
 
 - **Analytical (OAV):** because in him all the fullness was-pleased to dwell,
 - **Literary (OLV):** For in him all the fullness /   was pleased to dwell,
-- **Dynamic (ODV):** For God was pleased to have all of his divine fullness dwell permanently in him,
+- **Dynamic (ODV):** For God was pleased to have all his fullness /   dwell in him,
 - *Exegetical Note:* Aorist εὐδόκησεν (‘was well-pleased / delighted’) echoes Ps 68:16 LXX (God choosing Zion as his dwelling). Grammatically, πᾶν τὸ πλήρωμα (‘all the fullness [of deity],’ explicitly unpacked in 2:9 as πᾶν τὸ πλήρωμα τῆς Θεότητος) can be either the subject of εὐδόκησεν (retained cleanly in OAV/OLV) or the accusative subject of the infinitive κατοικῆσαι with God as implied subject of εὐδόκησεν (unpacked in ODV). Compound κατοικῆσαι signifies permanent, settled residence.
 
 ### Colossians 1:20
@@ -185,7 +185,7 @@
 
 - **Analytical (OAV):** and through him to reconcile-completely all-things unto him, having-made-peace through the blood of his cross—through him, whether the [things] upon the earth or the [things] in the heavens.
 - **Literary (OLV):** and through him to reconcile all things to himself, /   having made peace through the blood of Christ’s cross— /   through him, whether things upon the earth /   or things in the heavens.
-- **Dynamic (ODV):** and through him to reconcile the entire universe to himself, making peace through Christ’s blood shed on the cross—reconciling through him everything on earth and everything in heaven.
+- **Dynamic (ODV):** and through him to reconcile all things to himself, /   making peace through the blood of his cross, /   through him, whether things on earth /   or things in heaven.
 - *Exegetical Note:* Concludes the Christ-hymn with Paul’s intensive double compound ἀποκαταλλάξαι (‘reconcile completely,’ Eph 2:16; Col 1:20, 22) and the uniquely NT participle εἰρηνοποιήσας (‘having made peace,’ countering imperial Pax Romana with the paradoxical peace won διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ). Both SR-GNT and the Byzantine Majority Text retain the emphatic resumed δι’ αὐτοῦ (‘through him,’ ℵ, A, C, D, Ψ, 𝔐; omitted by B, D*, F, G), while SR-GNT reads ἐν τοῖς οὐρανοῖς versus Byzantine ἐπὶ τοῖς οὐρανοῖς.
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ δι’ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν, εἰρηνοποιήσας διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ, δι’ αὐτοῦ, εἴτε τὰ ἐπὶ τῆς γῆς, εἴτε τὰ ἐπὶ τοῖς οὐρανοῖς.`
 
@@ -196,7 +196,7 @@
 
 - **Analytical (OAV):** And you, once being having-been-alienated and enemies in the mind in the evil works—
 - **Literary (OLV):** And you, who once were alienated and hostile in mind, given to evil deeds—
-- **Dynamic (ODV):** As for you, at one time you were strangers to God and enemies in your very way of thinking, expressed in your evil actions.
+- **Dynamic (ODV):** Once you were strangers to God and enemies in your minds, shown in your evil deeds.
 - *Exegetical Note:* Applies the cosmic reconciliation of v. 20 directly to the Gentile Colossians (Καὶ ὑμᾶς). Perfect passive participle ἀπηλλοτριωμένους (‘having been estranged [and standing alienated],’ cf. Eph 2:12; 4:18) pairs with ἐχθρούς (‘hostile enemies’) located in their διάνοια (‘mind/understanding’) and manifested ἐν τοῖς ἔργοις τοῖς πονηροῖς. Notice that SR-GNT closes v. 21 at πονηροῖς, whereas the Byzantine Majority Text includes νυνὶ δὲ ἀποκατήλλαξεν at the end of v. 21.
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ ὑμᾶς ποτὲ ὄντας ἀπηλλοτριωμένους καὶ ἐχθροὺς τῇ διανοίᾳ ἐν τοῖς ἔργοις τοῖς πονηροῖς, νυνὶ δὲ ἀποκατήλλαξεν`
 
@@ -205,7 +205,7 @@
 
 - **Analytical (OAV):** yet now you were-reconciled-completely in the body of his flesh through death, to present you holy and unblemished and irreproachable before him—
 - **Literary (OLV):** yet now you were reconciled in his body of flesh through death, to present you holy, unblemished, and beyond accusation before him—
-- **Dynamic (ODV):** Yet now you have been fully reconciled through Christ’s physical body by means of his death, so that you may stand before him holy, pure, and completely free from accusation—
+- **Dynamic (ODV):** Yet now he reconciled you through Christ’s physical body by his death, to present you holy, blameless, and beyond reproach before him.
 - *Exegetical Note:* Concrete phrase ἐν τῷ σώματι τῆς σαρκὸς αὐτοῦ (‘in his physical, fleshly body’) distinguishes Christ’s crucified human body from his corporate body the church (v. 18) and affirms the tangible reality of his atoning death. Sacrificial and forensic triad ἁγίους, ἀμώμους, ἀνεγκλήτους (‘consecrated, unblemished, unaccusable’) looks to the final judgment. Crucially, SR-GNT reads 2nd plural aorist passive ἀποκατηλλάγητε (‘you were reconciled,’ attested by 𝔓⁴⁶, B, 1739, forming a dramatic anacoluthon after v. 21’s accusative ὑμᾶς), whereas the Byzantine Majority Text smooths syntax with 3rd singular active ἀποκατήλλαξεν (‘he reconciled [you],’ ℵ, A, C, D2, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐν τῷ σώματι τῆς σαρκὸς αὐτοῦ διὰ τοῦ θανάτου, παραστῆσαι ὑμᾶς ἁγίους καὶ ἀμώμους καὶ ἀνεγκλήτους κατενώπιον αὐτοῦ·`
 
@@ -214,7 +214,7 @@
 
 - **Analytical (OAV):** if indeed you remain-in the faith, having-been-founded and steadfast, and not being-shifted-away from the hope of the good-news [gospel] which you heard, which was-proclaimed in all creation under heaven, of which I, Paul, became a servant.
 - **Literary (OLV):** provided that you remain in the faith, grounded and steadfast, never shifting away from the hope of the gospel that you heard—the gospel proclaimed throughout all creation under heaven, of which I, Paul, became a servant.
-- **Dynamic (ODV):** provided you remain firmly grounded in the faith, steady and immovable, never drifting away from the confident hope of the good news you heard. This is the message that has been proclaimed across all creation under heaven, and I, Paul, have become its servant.
+- **Dynamic (ODV):** Just stay grounded and steady in the faith, never shifting from the confident hope of the good news you heard. It’s been proclaimed to all creation under heaven, and I, Paul, became its servant.
 - *Exegetical Note:* Particle εἴ γε (‘if indeed / provided that’) assumes continuance while urging vigilant perseverance. Architectural metaphors τεθεμελιωμένοι (‘having been laid on a solid foundation,’ perfect passive) and ἑδραῖοι (‘firmly seated/steadfast’) contrast with μὴ μετακινούμενοι (‘not being nudged or shifted away’). Universal hyperbole ἐν πάσῃ κτίσει τῇ ὑπὸ τὸν οὐρανόν underscores that the Colossians already received the one catholic gospel, not a deficient local version. SR-GNT omits τῇ before κτίσει (ℵ, A, B, C, D*); the Byzantine Majority Text inserts τῇ.
 - *Byzantine Majority ($\mathfrak{M}$):* `εἴγε ἐπιμένετε τῇ πίστει τεθεμελιωμένοι καὶ ἑδραῖοι, καὶ μὴ μετακινούμενοι ἀπὸ τῆς ἐλπίδος τοῦ εὐαγγελίου οὗ ἠκούσατε, τοῦ κηρυχθέντος ἐν πάσῃ τῇ κτίσει τῇ ὑπὸ τὸν οὐρανόν, οὗ ἐγενόμην ἐγὼ Παῦλος διάκονος.`
 
@@ -225,7 +225,7 @@
 
 - **Analytical (OAV):** Now I rejoice in the sufferings on behalf of you, and I fill-up-in-turn the things-lacking of the afflictions of Christ in my flesh on behalf of his body, which is the assembly [church],
 - **Literary (OLV):** Now I rejoice in my sufferings for you, and in my own flesh I am completing what remains lacking in the afflictions of Christ on behalf of his body—that is, the church,
-- **Dynamic (ODV):** Now I actually rejoice in what I suffer for your sake! In my own physical body I am completing what remains of Christ’s afflictions on behalf of his body, the church.
+- **Dynamic (ODV):** Now I rejoice in what I suffer for you. In my own flesh I’m completing what remains of Christ’s afflictions for his body, the church.
 - *Exegetical Note:* Rare double compound ἀνταναπληρῶ (‘fill up in turn / complete what remains’) does not imply any deficiency in Christ’s finished atoning sacrifice (vv. 20, 22; 2:14); rather, θλίψεις (‘afflictions/tribulations’—never used in Paul for the atoning cross) denotes the allotted messianic woes and apostolic hardships still required to bring the gospel of Christ to the nations (cf. 2 Cor 1:5; Phil 3:10).
 
 ### Colossians 1:25
@@ -233,7 +233,7 @@
 
 - **Analytical (OAV):** of which I became a servant according to the stewardship [household-administration] of God that was-given to me toward you, to fulfill the word of God,
 - **Literary (OLV):** of which I became a servant according to the stewardship from God that was given to me for you, to bring the word of God to its fullness—
-- **Dynamic (ODV):** I became a servant of the church by the divine commission God entrusted to me for your benefit: to proclaim God’s message in its full scope—
+- **Dynamic (ODV):** I became its servant by the stewardship God gave me for you: to declare God’s word in full,
 - *Exegetical Note:* Noun οἰκονομία (‘household stewardship/commission,’ cf. Eph 3:2) frames Paul’s Gentile apostleship as a sacred trust (τὴν δοθεῖσάν μοι). Aorist infinitive πληρῶσαι τὸν λόγον τοῦ Θεοῦ means to carry the proclamation of God’s word to full geographical and theological completion (cf. Rom 15:19).
 
 ### Colossians 1:26
@@ -241,7 +241,7 @@
 
 - **Analytical (OAV):** the mystery that has-been-hidden from the ages and from the generations, yet now it was-manifested to his holy-ones,
 - **Literary (OLV):** the mystery long kept hidden from ages and generations, yet now openly revealed to his saints.
-- **Dynamic (ODV):** namely, the hidden plan kept secret throughout past ages and generations, which was now openly revealed to God’s holy people.
+- **Dynamic (ODV):** the hidden plan kept secret from past ages and generations, now revealed to God’s holy people.
 - *Exegetical Note:* Apocalyptic disclosure schema (‘hidden from ages and generations ... yet now manifested,’ cf. Rom 16:25–26; Eph 3:5, 9). Perfect passive participle ἀποκεκρυμμένον (‘kept concealed’) contrasts sharply with decisive aorist passive ἐφανερώθη (‘was openly unveiled’). SR-GNT reads νῦν (ℵ, A, B, C, D*); the Byzantine Majority Text uses the emphatic form νυνί.
 - *Byzantine Majority ($\mathfrak{M}$):* `τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων καὶ ἀπὸ τῶν γενεῶν· νυνὶ δὲ ἐφανερώθη τοῖς ἁγίοις αὐτοῦ,`
 
@@ -250,7 +250,7 @@
 
 - **Analytical (OAV):** to whom God willed to make-known what [is] the wealth of the glory of this mystery among the nations [Gentiles], which is Christ in you, the hope of glory;
 - **Literary (OLV):** To them God willed to disclose the boundless wealth of this mystery’s glory among the Gentiles—namely, Christ in you, the hope of glory.
-- **Dynamic (ODV):** To them God chose to reveal how gloriously rich this hidden plan is among the Gentiles: it is Christ living within you, the sure hope of coming glory.
+- **Dynamic (ODV):** God chose to show them the rich glory of this mystery among the Gentiles: Christ in you, the confident hope of glory.
 - *Exegetical Note:* Defines the unveiled μυστήριον in electrifying simplicity: Χριστὸς ἐν ὑμῖν (‘Christ in/among you’—both indwelling the community of Gentile believers and dwelling within them), guaranteeing their eschatological share in divine glory (ἡ ἐλπὶς τῆς δόξης, cf. 3:4). SR-GNT reads neuter relative ὅ referring back to μυστήριον (ℵ*, B, F, G, 075), whereas the Byzantine Majority Text reads masculine ὅς attracted to Χριστός (ℵ2, A, C, D, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `οἷς ἠθέλησεν ὁ θεὸς γνωρίσαι τί τὸ πλοῦτος τῆς δόξης τοῦ μυστηρίου τούτου ἐν τοῖς ἔθνεσιν, ὅς ἐστιν χριστὸς ἐν ὑμῖν, ἡ ἐλπὶς τῆς δόξης·`
 
@@ -259,7 +259,7 @@
 
 - **Analytical (OAV):** whom we ourselves proclaim, admonishing every human and teaching every human in all wisdom, so that we may present every human mature [complete] in Christ.
 - **Literary (OLV):** We proclaim him, admonishing every person and instructing every person in all wisdom, so that we may present every person fully mature in Christ.
-- **Dynamic (ODV):** He is the one we proclaim—warning everyone and teaching everyone with all wisdom, so that we may present every single person fully mature in Christ.
+- **Dynamic (ODV):** We proclaim him, warning and teaching everyone with all wisdom, so we may present every person mature in Christ.
 - *Exegetical Note:* Threefold repetition of πάντα ἄνθρωπον (‘every human being,’ gender-inclusive) dismantles elitist exclusivity: spiritual maturity (τέλειον, ‘complete/mature’—a term also used in mystery cults for ‘initiates,’ here democratized for every believer!) belongs to all ἐν Χριστῷ. SR-GNT ends with ἐν Χριστῷ (𝔓⁴⁶, ℵ*, A, B, C, D*), whereas the Byzantine Majority Text expands to ἐν χριστῷ Ἰησοῦ.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὃν ἡμεῖς καταγγέλλομεν, νουθετοῦντες πάντα ἄνθρωπον, καὶ διδάσκοντες πάντα ἄνθρωπον ἐν πάσῃ σοφίᾳ, ἵνα παραστήσωμεν πάντα ἄνθρωπον τέλειον ἐν χριστῷ Ἰησοῦ·`
 
@@ -268,7 +268,7 @@
 
 - **Analytical (OAV):** Unto which also I toil, striving according to his working that is working in me in power.
 - **Literary (OLV):** Toward this I also labor, striving in accordance with his energy that is powerfully at work within me.
-- **Dynamic (ODV):** Toward this very goal I labor and struggle, powered by Christ’s mighty energy that is actively at work within me.
+- **Dynamic (ODV):** That’s why I labor and struggle, powered by his energy working mightily in me.
 - *Exegetical Note:* Athletic/labor pair κοπιῶ (‘toil to exhaustion’) and ἀγωνιζόμενος (‘strive in the arena,’ cognate with ἀγῶνα in 2:1) is immediately grounded not in self-reliance, but in divine synergy: cognate ἐνέργεια ... ἐνεργουμένη (‘working that powerfully works’) ἐν δυνάμει.
 
 # Colossians — Chapter 2
@@ -280,7 +280,7 @@
 
 - **Analytical (OAV):** For I want you to know how great a struggle I have on behalf of you and those in Laodicea, and as many as have not seen my face in flesh,
 - **Literary (OLV):** For I want you to know how great a struggle I am waging on your behalf, and for those in Laodicea, and for all who have not seen my face in the flesh,
-- **Dynamic (ODV):** I want you to know how hard I am struggling for you, for the believers in Laodicea, and for all those who have never met me face to face.
+- **Dynamic (ODV):** I want you to know how hard I’m struggling for you, for those in Laodicea, and for everyone who hasn’t met me face to face.
 - *Exegetical Note:* Echoing 1:29’s ἀγωνιζόμενος, noun ἀγών (‘athletic contest / intense struggle’) describes Paul’s earnest intercession and pastoral labor for Lycus Valley congregations he had not personally visited (Colossae and nearby Laodicea, cf. 4:13–16). SR-GNT reads ὑπὲρ ὑμῶν and Hellenistic perfect ἑόρακαν (ℵ*, A, B, C, D*), whereas the Byzantine Majority Text reads περὶ ὑμῶν and Atticizing ἑωράκασιν.
 - *Byzantine Majority ($\mathfrak{M}$):* `Θέλω γὰρ ὑμᾶς εἰδέναι ἡλίκον ἀγῶνα ἔχω περὶ ὑμῶν καὶ τῶν ἐν Λαοδικείᾳ, καὶ ὅσοι οὐχ ἑωράκασιν τὸ πρόσωπόν μου ἐν σαρκί,`
 
@@ -289,7 +289,7 @@
 
 - **Analytical (OAV):** so that their hearts may be encouraged, having-been-knit-together in love and unto all wealth of the full-assurance of understanding, unto full-knowledge of the mystery of God—Christ,
 - **Literary (OLV):** so that their hearts may be encouraged as they are knit together in love, so that they may attain the full wealth of assured understanding and the full knowledge of God’s mystery—Christ himself,
-- **Dynamic (ODV):** My goal is that their hearts be deeply encouraged, woven together in love, so that they attain the full wealth of assured understanding and truly know God’s revealed mystery—Christ himself,
+- **Dynamic (ODV):** I want their hearts encouraged and knit together in love, reaching the full wealth of assured understanding and deep knowledge of God’s mystery, which is Christ.
 - *Exegetical Note:* Rare verb συμβιβάζω (‘join/knit together,’ cf. 2:19) joins loving unity directly to confident spiritual insight (πληροφορία τῆς συνέσεως). Crucially, SR-GNT preserves the terse, climactic apposition τοῦ μυστηρίου τοῦ Θεοῦ, Χριστοῦ (‘the mystery of God, namely Christ,’ 𝔓⁴⁶, B, 075) and constructio ad sensum nominative συμβιβασθέντες with neuter πᾶν πλοῦτος, whereas the Byzantine Majority Text smooths to genitive συμβιβασθέντων, masculine πάντα πλοῦτον, and expands the ending to τοῦ θεοῦ καὶ πατρὸς καὶ τοῦ χριστοῦ.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἵνα παρακληθῶσιν αἱ καρδίαι αὐτῶν, συμβιβασθέντων ἐν ἀγάπῃ, καὶ εἰς πάντα πλοῦτον τῆς πληροφορίας τῆς συνέσεως, εἰς ἐπίγνωσιν τοῦ μυστηρίου τοῦ θεοῦ καὶ πατρὸς καὶ τοῦ χριστοῦ,`
 
@@ -298,7 +298,7 @@
 
 - **Analytical (OAV):** in whom are all the treasures of wisdom and knowledge hidden.
 - **Literary (OLV):** in whom all the treasures of wisdom and knowledge lie hidden.
-- **Dynamic (ODV):** in whom every treasure of true wisdom and knowledge is stored away.
+- **Dynamic (ODV):** All the treasures of wisdom and knowledge are hidden in him.
 - *Exegetical Note:* Echoing Isa 45:3 LXX and Prov 2:3–4, ἀπόκρυφοι (‘stored up / hidden’) counters claims of elite esoteric revelation outside Christ: nothing of God’s wisdom lies beyond him. SR-GNT binds σοφίας καὶ γνώσεως under a single article τῆς (𝔓⁴⁶, ℵ, A, B, C); the Byzantine Majority Text repeats τῆς before γνώσεως.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐν ᾧ εἰσὶν πάντες οἱ θησαυροὶ τῆς σοφίας καὶ τῆς γνώσεως ἀπόκρυφοι.`
 
@@ -307,7 +307,7 @@
 
 - **Analytical (OAV):** This I say so that no one may mislead you with persuasive-speech.
 - **Literary (OLV):** I say this so that no one may deceive you by persuasive reasoning.
-- **Dynamic (ODV):** I am telling you this so that no one can deceive you with smooth, convincing arguments.
+- **Dynamic (ODV):** I say this so no one can mislead you with smooth, persuasive arguments.
 - *Exegetical Note:* Forensic/mathematical verb παραλογίζομαι (‘miscalculate, reason falsely, deceive by sophistry’) pairs with NT hapax legomenon πιθανολογία (‘plausible/persuasive rhetoric,’ Plato, Theaetetus 162e). SR-GNT reads asyndetic Τοῦτο λέγω, ἵνα μηδείς (𝔓⁴⁶, ℵ*, A, B, C, D*), whereas the Byzantine Majority Text adds δέ and reads μή τις.
 - *Byzantine Majority ($\mathfrak{M}$):* `Τοῦτο δὲ λέγω, ἵνα μή τις ὑμᾶς παραλογίζηται ἐν πιθανολογίᾳ.`
 
@@ -316,7 +316,7 @@
 
 - **Analytical (OAV):** For even if in the flesh I am absent, yet in the spirit with you I am, rejoicing and seeing your orderly-array and the firmness of your faith unto Christ.
 - **Literary (OLV):** For though I am absent in the flesh, yet I am with you in spirit, rejoicing as I behold your disciplined order and the firmness of your faith in Christ.
-- **Dynamic (ODV):** Even though I am physically absent from you, I am right there with you in spirit, delighted to see how orderly you stand and how rock-solid your faith in Christ remains.
+- **Dynamic (ODV):** Even though I’m absent in body, I’m with you in spirit, glad to see your good order and firm faith in Christ.
 - *Exegetical Note:* Contrast τῇ σαρκί (‘in physical bodily presence’) vs. τῷ πνεύματι (‘in my inner spirit,’ cf. 1 Cor 5:3). Two military metaphors—τάξις (‘disciplined battle-array / orderly arrangement’) and στερέωμα (‘solid front / firm bulwark’)—commend the Colossians’ resilience against ideological attack.
 
 ## Walking Rooted in Christ, Fullness of Deity and Triumph of the Cross (2:6–15)
@@ -326,7 +326,7 @@
 
 - **Analytical (OAV):** As therefore you received Christ Jesus the Lord, in him walk,
 - **Literary (OLV):** Therefore, just as you received Christ Jesus the Lord, continue to walk in him,
-- **Dynamic (ODV):** So then, just as you accepted Christ Jesus as your Lord, keep living your whole life united with him,
+- **Dynamic (ODV):** So just as you received Christ Jesus as Lord, keep living your life united with him.
 - *Exegetical Note:* Technical transmission verb παρελάβετε (‘received [apostolic tradition],’ cf. 1 Cor 15:1–3) is striking because its direct object is not merely a set of teachings, but a living Person: τὸν Χριστὸν Ἰησοῦν τὸν Κύριον (‘Christ Jesus the Lord’). Present imperative περιπατεῖτε (‘keep walking’) anchors all subsequent ethics in abiding union ἐν αὐτῷ.
 
 ### Colossians 2:7
@@ -334,7 +334,7 @@
 
 - **Analytical (OAV):** having-been-rooted and being-built-up in him, and being-confirmed in the faith just as you were-taught, abounding in thanksgiving.
 - **Literary (OLV):** rooted and being built up in him, and established in the faith just as you were taught, overflowing with thanksgiving.
-- **Dynamic (ODV):** deeply rooted in him, continually built up on him, and growing stronger in the faith just as you were taught, overflowing with gratitude.
+- **Dynamic (ODV):** Stay rooted and built up in him, growing stronger in the faith you were taught, and overflowing with thanks.
 - *Exegetical Note:* Mixed agricultural and architectural imagery shows deliberate verbal aspect: perfect passive participle ἐρριζωμένοι (‘having been firmly rooted once and for all’) grounds two ongoing present passive participles—ἐποικοδομούμενοι (‘continually being built up’) and βεβαιούμενοι (‘continually being strengthened/confirmed’). SR-GNT reads bare dative τῇ πίστει and omits ἐν αὐτῇ before ἐν εὐχαριστίᾳ (ℵ*, B, D*, P); the Byzantine Majority Text adds ἐν before τῇ πίστει and inserts ἐν αὐτῇ (‘abounding in it with thanksgiving’).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐρριζωμένοι καὶ ἐποικοδομούμενοι ἐν αὐτῷ, καὶ βεβαιούμενοι ἐν τῇ πίστει, καθὼς ἐδιδάχθητε, περισσεύοντες ἐν αὐτῇ ἐν εὐχαριστίᾳ.`
 
@@ -343,7 +343,7 @@
 
 - **Analytical (OAV):** Watch-out lest anyone shall be the [one] carrying-you-off-as-spoil through the philosophy and empty deceit, according to the tradition of humans, according to the elemental-things of the world, and not according to Christ.
 - **Literary (OLV):** Watch that no one carries you off as plunder through philosophy and empty deceit, following human tradition and the elemental powers of the world, rather than Christ.
-- **Dynamic (ODV):** Watch out that no one kidnaps you with hollow, deceptive philosophy rooted in mere human traditions and the elemental forces of this world rather than in Christ.
+- **Dynamic (ODV):** Watch out that no one captures you with hollow, deceptive philosophy rooted in human tradition and the world’s elemental powers rather than Christ.
 - *Exegetical Note:* Vivid NT hapax legomenon συλαγωγέω (‘carry off as plunder/booty, abduct into captivity’) exposes the real danger of the rival teaching. Single article τῆς binds φιλοσοφίας καὶ κενῆς ἀπάτης together (‘that hollow, deceptive philosophy’—not condemning reasoned inquiry broadly, but this specific syncretistic system). Phrase τὰ στοιχεῖα τοῦ κόσμου (cf. 2:20; Gal 4:3, 9) spans both basic cosmic elements (earth, water, air, fire) and the spiritual/astral forces thought to govern them.
 
 ### Colossians 2:9
@@ -351,7 +351,7 @@
 
 - **Analytical (OAV):** Because in him dwells all the fullness of the Deity bodily,
 - **Literary (OLV):** For in him dwells all the fullness of Deity in bodily form,
-- **Dynamic (ODV):** For in Christ the complete fullness of God’s divine nature lives in bodily form,
+- **Dynamic (ODV):** For in Christ all the fullness of Deity lives in bodily form,
 - *Exegetical Note:* Echoing 1:19’s aorist κατοικῆσαι with continuous present κατοικεῖ (‘permanently dwells’), Paul specifies πᾶν τὸ πλήρωμα τῆς Θεότητος: abstract Θεότης (NT hapax, distinct from θειότης ‘divine attributes’ in Rom 1:20) denotes essential Godhead/Deity itself. Adverb σωματικῶς (‘bodily/corporeally’) affirms that the risen, embodied Christ holds the entirety of God’s nature—leaving zero spiritual lack to be sought elsewhere.
 
 ### Colossians 2:10
@@ -359,7 +359,7 @@
 
 - **Analytical (OAV):** and you are in him having-been-filled, who is the head of every ruler and authority,
 - **Literary (OLV):** and in him you have been brought to fullness—for he is the head over every ruler and authority.
-- **Dynamic (ODV):** and united with him you have been made completely full! He is the supreme head over every spiritual ruler and authority.
+- **Dynamic (ODV):** and united with him you’ve been made full. He is the head over every ruler and authority.
 - *Exegetical Note:* Periphrastic perfect passive ἐστὲ ... πεπληρωμένοι (‘you stand brought to fullness’) directly links believers’ sufficiency to Christ’s own πλήρωμα (v. 9). Calling him ἡ κεφαλὴ πάσης ἀρχῆς καὶ ἐξουσίας reassures believers that every cosmic power stands utterly subordinate to their Head.
 
 ### Colossians 2:11
@@ -367,7 +367,7 @@
 
 - **Analytical (OAV):** in whom also you were-circumcised with a circumcision not-made-by-hands, in the stripping-off of the body of the flesh, in the circumcision of Christ,
 - **Literary (OLV):** In him also you were circumcised with a circumcision not performed by human hands, by the stripping off of the body of flesh, in the circumcision of Christ,
-- **Dynamic (ODV):** In union with him you also received a spiritual circumcision not done by human hands—the stripping away of your sinful fleshly nature—through the circumcision accomplished by Christ,
+- **Dynamic (ODV):** In him you were also circumcised, not by human hands, but by stripping off the sinful body of flesh through the circumcision of Christ.
 - *Exegetical Note:* Adjective ἀχειροποίητος (‘not made with hands,’ cf. Mark 14:58; 2 Cor 5:1) marks a divine, eschatological act replacing physical ritual requirement. Noun ἀπέκδυσις (NT hapax, ‘complete stripping off’ like soiled clothing) intensifies circumcision from a small cutting to putting off the entire realm of ‘the flesh’ (τοῦ σώματος τῆς σαρκός). Phrase ‘the circumcision of Christ’ denotes both Christ’s cutting off in his bloody death (v. 12) and the spiritual renewal he imparts. SR-GNT reads τοῦ σώματος τῆς σαρκός (𝔓⁴⁶, ℵ*, A, B, C, D*); the Byzantine Majority Text adds τῶν ἁμαρτιῶν (‘the body of the sins of the flesh’).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐν ᾧ καὶ περιετμήθητε περιτομῇ ἀχειροποιήτῳ, ἐν τῇ ἀπεκδύσει τοῦ σώματος τῶν ἁμαρτιῶν τῆς σαρκός, ἐν τῇ περιτομῇ τοῦ χριστοῦ,`
 
@@ -376,7 +376,7 @@
 
 - **Analytical (OAV):** having-been-buried-together with him in baptism, in whom also you were-raised-together through the faith of the working of God, the [one] who raised him out of [the] dead.
 - **Literary (OLV):** buried with him in baptism, in which you were also raised with him through faith in God’s mighty working, who raised him from the dead.
-- **Dynamic (ODV):** when you were buried with him in baptism. And in union with him you were also raised to new life through your faith in the mighty power of God, who raised him from the dead.
+- **Dynamic (ODV):** You were buried with him in baptism. And in him you were raised to life through faith in the power of God, who raised him from the dead.
 - *Exegetical Note:* Two striking συν- compounds—συνταφέντες (‘buried together’) and συνηγέρθητε (‘raised together,’ cf. 3:1)—declare that believers already participate in Christ’s resurrection through baptism and faith. Relative ἐν ᾧ may look back either to ‘in whom’ (Christ, OAV) or ‘in which’ (baptism, OLV); objective genitive τῆς ἐνεργείας τοῦ Θεοῦ specifies God’s resurrection power as the object of faith. SR-GNT reads βαπτισμῷ and anarthrous ἐκ νεκρῶν (𝔓⁴⁶, ℵ*, B, D*, F, G); the Byzantine Majority Text reads βαπτίσματι and ἐκ τῶν νεκρῶν.
 - *Byzantine Majority ($\mathfrak{M}$):* `συνταφέντες αὐτῷ ἐν τῷ βαπτίσματι, ἐν ᾧ καὶ συνηγέρθητε διὰ τῆς πίστεως τῆς ἐνεργείας τοῦ θεοῦ, τοῦ ἐγείραντος αὐτὸν ἐκ τῶν νεκρῶν.`
 
@@ -385,7 +385,7 @@
 
 - **Analytical (OAV):** And you, being dead in the trespasses and the uncircumcision of your flesh, he made-alive-together us with him, having-graciously-forgiven us all the trespasses,
 - **Literary (OLV):** And when you were dead in your trespasses and in the uncircumcision of your flesh, God made us alive together with him, having graciously forgiven us all our trespasses,
-- **Dynamic (ODV):** Even when you were spiritually dead because of your transgressions and your uncircumcised Gentile state, God brought us to life together with Christ! He graciously forgave every one of our sins,
+- **Dynamic (ODV):** When you were dead in your sins and your uncircumcised state, God made us alive together with Christ. He forgave all our sins,
 - *Exegetical Note:* Notice the passionate pronoun shift in SR-GNT: beginning with Gentile second-person ὑμᾶς (‘And you, dead in trespasses and uncircumcision...’), Paul sweeps Jew and Gentile alike into inclusive first-person ἡμᾶς (‘he made us alive together with him, graciously forgiving us,’ supported by 𝔓⁴⁶, B, 075, 1739), whereas the Byzantine Majority Text harmonizes the first pronoun back to ὑμᾶς (‘made you alive’) while keeping ἡμῖν (‘forgave us’). Verb χαρισάμενος (cognate with χάρις) means ‘cancel a debt freely out of grace’ (cf. Luke 7:42).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ ὑμᾶς, νεκροὺς ὄντας ἐν τοῖς παραπτώμασιν καὶ τῇ ἀκροβυστίᾳ τῆς σαρκὸς ὑμῶν, συνεζῳοποίησεν ὑμᾶς σὺν αὐτῷ, χαρισάμενος ἡμῖν πάντα τὰ παραπτώματα,`
 
@@ -394,7 +394,7 @@
 
 - **Analytical (OAV):** having-wiped-clean the handwritten-bond against us with its decrees, which was hostile to us; and it he has-taken out of the midst, having-nailed it to the cross;
 - **Literary (OLV):** by blotting out the handwritten record of debt that stood against us with its legal demands. This he has taken completely away, nailing it to the cross.
-- **Dynamic (ODV):** wiping clean the written record of charges that stood against us with its binding regulations. He took it completely out of the way by nailing it to the cross.
+- **Dynamic (ODV):** wiping out the written debt of regulations that stood against us. He took it completely away by nailing it to the cross.
 - *Exegetical Note:* Commercial-legal term χειρόγραφον (‘handwritten bond / signed certificate of indebtedness,’ NT hapax) paired with ἐξαλείψας (‘wiped clean / washed ink off papyrus’) portrays humanity’s indicting record under legal decrees (τοῖς δόγμασιν) as utterly erased. Perfect active ἦρκεν (‘he has permanently removed it from the middle’) shifts to dramatic punctiliar aorist προσηλώσας αὐτὸ τῷ σταυρῷ (‘having nailed it to the cross’), cancelling the indictment forever.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐξαλείψας τὸ καθ’ ἡμῶν χειρόγραφον τοῖς δόγμασιν, ὃ ἦν ὑπεναντίον ἡμῖν· καὶ αὐτὸ ἦρκεν ἐκ τοῦ μέσου, προσηλώσας αὐτὸ τῷ σταυρῷ·`
 
@@ -403,7 +403,7 @@
 
 - **Analytical (OAV):** having-stripped-off the rulers and the authorities, he exposed [them] in openness, leading-them-in-triumph in it.
 - **Literary (OLV):** Having stripped the rulers and authorities bare, he put them to open shame, leading them in triumphal procession in it.
-- **Dynamic (ODV):** He stripped the spiritual rulers and authorities of their weapons, put them on open public display, and marched them in victory through the triumph of the cross.
+- **Dynamic (ODV):** He stripped the rulers and authorities bare, disgraced them openly, and led them in triumph through the cross.
 - *Exegetical Note:* Middle participle ἀπεκδυσάμενος (‘having stripped off from himself / stripped bare, disarmed’) reverses Roman humiliation: the cross itself becomes the imperial triumphus (θριαμβεύσας, parading defeated captives in public disgrace, ἐδειγμάτισεν ἐν παρρησίᾳ). Final ἐν αὐτῷ can mean either ‘in it’ (the cross, v. 14—the dominant contextual link) or ‘in him’ (Christ).
 
 ## Freedom from Shadowy Regulations, Angelic Speculation, and Harsh Asceticism (2:16–23)
@@ -413,7 +413,7 @@
 
 - **Analytical (OAV):** Let not anyone therefore judge you in food and in drink, or in respect of a festival, or a new-moon, or Sabbaths,
 - **Literary (OLV):** Therefore let no one pass judgment on you regarding food and drink, or in respect to a festival, a new moon, or Sabbaths.
-- **Dynamic (ODV):** Therefore, do not let anyone sit in judgment over you about what you eat or drink, or about observing a religious festival, a new moon celebration, or Sabbath days.
+- **Dynamic (ODV):** So don’t let anyone judge you over what you eat or drink, or about keeping a festival, a new moon, or Sabbaths.
 - *Exegetical Note:* Third-person imperative μὴ ... κρινέτω refuses external religious policing over Jewish-influenced dietary rules (βρῶσις, πόσις) and the classic Old Testament liturgical triad of annual festivals, monthly new moons, and weekly Sabbaths (ἑορτή, νεομηνία, σάββατα; cf. 1 Chr 23:31; Hos 2:11; Ezek 45:17). SR-GNT reads καὶ ἐν πόσει and Hellenistic spelling νεομηνίας (B, F, G, P); the Byzantine Majority Text reads ἢ ἐν πόσει and Attic contraction νουμηνίας.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Μὴ οὖν τις ὑμᾶς κρινέτω ἐν βρώσει ἢ ἐν πόσει, ἢ ἐν μέρει ἑορτῆς ἢ νουμηνίας ἢ σαββάτων·`
 
@@ -422,7 +422,7 @@
 
 - **Analytical (OAV):** which are a shadow of the [things] about-to-come, yet the body [substance] [is] of Christ.
 - **Literary (OLV):** These are only a shadow of the things to come, whereas the reality belongs to Christ.
-- **Dynamic (ODV):** Those observances were merely a shadow of what was coming; the solid reality itself belongs to Christ.
+- **Dynamic (ODV):** Those are only a shadow of what was coming. The reality itself belongs to Christ.
 - *Exegetical Note:* Striking optical contrast between σκιά (‘cast shadow,’ cf. Heb 8:5; 10:1) and σῶμα (‘solid body / tangible substance’ casting the shadow). Once the reality itself has arrived in Christ, clinging to shadow-observances as criteria of spiritual standing confuses sign with fulfillment. SR-GNT reads articular τοῦ Χριστοῦ (𝔓⁴⁶, ℵ, A, C, D*); the Byzantine Majority Text reads anarthrous χριστοῦ.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἅ ἐστιν σκιὰ τῶν μελλόντων, τὸ δὲ σῶμα χριστοῦ.`
 
@@ -431,7 +431,7 @@
 
 - **Analytical (OAV):** Let no one disqualify you, delighting in humility and worship of the angels, entering-into what [things] he has seen, vainly being-puffed-up by the mind of his flesh,
 - **Literary (OLV):** Let no one disqualify you—no one delighting in humility and the worship of angels, dwelling upon things he has seen, puffed up without reason by his fleshly mind,
-- **Dynamic (ODV):** Do not let anyone rob you of your prize by insisting on false humility and the worship of angels, boasting about visionary experiences he has seen and swollen with empty pride by his unspiritual mind,
+- **Dynamic (ODV):** Don’t let anyone disqualify you by pushing false humility and angel worship, dwelling on visions they’ve seen. Their unspiritual minds puff them up for no reason,
 - *Exegetical Note:* Athletic/umpire verb καταβραβεύω (NT hapax, ‘rule against / disqualify from the prize’) warns against visionary ascetics. Semitic idiom θέλων ἐν (‘delighting in’) targets performative ταπεινοφροσύνη (‘humility/fasting self-abasement,’ contrasting with genuine humility in 3:12). Genitive θρησκείᾳ τῶν ἀγγέλων may be either objective (‘venerating angels’) or subjective (‘joining in the angels’ heavenly liturgy’). Crucially, SR-GNT omits μή before ἑόρακεν (𝔓⁴⁶, ℵ*, A, B, D*), reading ἃ ἑόρακεν ἐμβατεύων (‘entering into / detailing the visions he has seen’—technical mystery-initiation language), whereas the Byzantine Majority Text inserts μή (‘intruding into things he has not seen,’ ℵ2, C, D2, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `Μηδεὶς ὑμᾶς καταβραβευέτω θέλων ἐν ταπεινοφροσύνῃ καὶ θρησκείᾳ τῶν ἀγγέλων, ἃ μὴ ἑώρακεν ἐμβατεύων, εἰκῇ φυσιούμενος ὑπὸ τοῦ νοὸς τῆς σαρκὸς αὐτοῦ,`
 
@@ -440,7 +440,7 @@
 
 - **Analytical (OAV):** and not holding-fast the head, out of whom all the body, through the joints and ligaments being-supplied and being-knit-together, grows the growth of God.
 - **Literary (OLV):** and not holding fast to the Head, from whom the whole body, nourished and knit together through its joints and ligaments, grows with a growth that comes from God.
-- **Dynamic (ODV):** while losing hold of the Head! It is from him that the entire body, supplied and held tightly together by its joints and ligaments, grows with the true growth that comes from God.
+- **Dynamic (ODV):** and they’ve lost hold of the Head. From him the whole body, supplied and held together by joints and ligaments, grows as God makes it grow.
 - *Exegetical Note:* Masculine relative ἐξ οὗ (‘from whom’) shifts from feminine κεφαλή to the personal Christ: spiritual vitality never comes via angelic intermediaries, but solely from holding fast (κρατέω) to Christ the Head. First-century medical terms ἁφαί (‘joints/points of contact’) and σύνδεσμοι (‘ligaments/sinews’) depict every member contributing to God-given organic growth (αὔξει τὴν αὔξησιν τοῦ Θεοῦ, cf. Eph 4:16).
 
 ### Colossians 2:20
@@ -448,7 +448,7 @@
 
 - **Analytical (OAV):** If you died with Christ from the elemental-things of the world, why, as living in [the] world, do you submit-to-decrees:
 - **Literary (OLV):** If with Christ you died to the elemental powers of the world, why, as though you still lived in the world, do you submit to regulations—
-- **Dynamic (ODV):** Since you died with Christ and were freed from the elemental forces of this world, why do you still live as if you belonged to it, submitting to rules like:
+- **Dynamic (ODV):** Since you died with Christ to the world’s elemental powers, why live as if you still belonged to it? Why follow rules like,
 - *Exegetical Note:* First-class condition Εἰ ἀπεθάνετε assumes their co-death with Christ in baptism (v. 12; 3:3) as a settled fact separating them (ἀπό) from τὰ στοιχεῖα τοῦ κόσμου (v. 8). Present passive/middle δογματίζεσθε (NT hapax, cognate with v. 14’s δόγμασιν) exposes the absurdity of re-submitting to the very decrees Christ nailed to the cross.
 
 ### Colossians 2:21
@@ -456,7 +456,7 @@
 
 - **Analytical (OAV):** ‘Do not handle! Nor taste! Nor touch!’
 - **Literary (OLV):** ‘Do not handle! Do not taste! Do not touch!’
-- **Dynamic (ODV):** ‘Don’t handle this! Don’t taste that! Don’t even touch it!’
+- **Dynamic (ODV):** ‘Don’t handle! Don’t taste! Don’t touch!’
 - *Exegetical Note:* Paul quotes the opponents’ crisp, staccato ascetic slogans in three aorist subjunctive prohibitions (μὴ ἅψῃ, μηδὲ γεύσῃ, μηδὲ θίγῃς), escalating from handling and tasting down to even light contact (θιγγάνω).
 
 ### Colossians 2:22
@@ -464,7 +464,7 @@
 
 - **Analytical (OAV):** —which are all unto destruction by consumption—according to the commandments and teachings of humans?
 - **Literary (OLV):** —all destined to perish with use—grounded in human commandments and teachings?
-- **Dynamic (ODV):** Every one of these prohibitions concerns perishable items meant to be used up—mere human rules and teachings.
+- **Dynamic (ODV):** All these things vanish as they’re used up. They’re just human rules and teachings.
 - *Exegetical Note:* Parenthetical critique points out that foods and material items are inherently transient (εἰς φθορὰν τῇ ἀποχρήσει, ‘used up and perishing in the very act of consumption,’ cf. Mark 7:19), then echoes Isaiah 29:13 LXX (κατὰ τὰ ἐντάλματα καὶ διδασκαλίας τῶν ἀνθρώπων, cited by Jesus in Mark 7:7) to unmask the regulations as purely human inventions.
 
 ### Colossians 2:23
@@ -472,7 +472,7 @@
 
 - **Analytical (OAV):** Such-things indeed have a reputation of wisdom in self-made-worship and humility and unsparing-treatment of [the] body, not in any value against indulgence of the flesh.
 - **Literary (OLV):** Such regulations indeed carry a reputation for wisdom with their self-imposed worship, humility, and harsh treatment of the body, yet they are of no value in curbing the indulgence of the flesh.
-- **Dynamic (ODV):** These rules may look wise with their self-invented religious devotion, showy humility, and severe bodily discipline, yet they are utterly powerless to curb the cravings of our sinful nature.
+- **Dynamic (ODV):** They may look wise with their self-made worship, humility, and harsh bodily rules, yet they hold zero power to curb the flesh’s cravings.
 - *Exegetical Note:* A renowned Pauline syntactic crux concluding chapter 2: λόγον μὲν ἔχοντα σοφίας concedes only an outward ‘reputation/appearance of wisdom’ via NT hapax ἐθελοθρησκία (‘self-willed/self-chosen worship’) and ἀφειδία σώματος (‘unsparing harshness toward the body’). The closing phrase οὐκ ἐν τιμῇ τινι πρὸς πλησμονὴν τῆς σαρκός is best taken either as ‘of no value against the indulgence of the flesh’ (reading πρός as ‘against/in combating,’ followed in OAV/OLV/ODV) or ‘having no real honor, serving only to gratify the flesh [with spiritual pride]’ (reading πρός as ‘leading toward’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἅτινά ἐστιν λόγον μὲν ἔχοντα σοφίας ἐν ἐθελοθρησκείᾳ καὶ ταπεινοφροσύνῃ καὶ ἀφειδίᾳ σώματος, οὐκ ἐν τιμῇ τινὶ πρὸς πλησμονὴν τῆς σαρκός.`
 
@@ -485,7 +485,7 @@
 
 - **Analytical (OAV):** If therefore you were-raised-together with Christ, seek the [things] above, where Christ is, sitting at [the] right-hand of God.
 - **Literary (OLV):** If therefore you were raised with Christ, pursue the things above, where Christ is, seated at God’s right hand.
-- **Dynamic (ODV):** Since you have been raised to new life with Christ, keep seeking the realities of heaven above, where Christ is enthroned at God’s right hand.
+- **Dynamic (ODV):** Since you were raised with Christ, seek the things above, where Christ sits at God’s right hand.
 - *Exegetical Note:* Resuming 2:12’s συνηγέρθητε (‘were raised together’), this first-class condition (‘If—and you indeed were’) grounds ethical transformation in Christ’s enthronement, echoing Ps 110:1 LXX (ἐν δεξιᾷ τοῦ Θεοῦ καθήμενος). Present imperative ζητεῖτε calls for continuous, active pursuit of heaven’s values.
 
 ### Colossians 3:2
@@ -493,7 +493,7 @@
 
 - **Analytical (OAV):** Set-your-mind-on the [things] above, not the [things] upon the earth.
 - **Literary (OLV):** Direct your minds toward the realities above, not toward what belongs upon the earth.
-- **Dynamic (ODV):** Keep your thoughts fixed on heavenly realities, not on merely earthly things.
+- **Dynamic (ODV):** Fix your minds on heavenly things, not earthly ones.
 - *Exegetical Note:* Present imperative φρονεῖτε denotes sustained mental orientation, affections, and value-frame (cf. Phil 2:5; Rom 8:5). Contrasting τὰ ἄνω (‘the things above’) with τὰ ἐπὶ τῆς γῆς (‘earthly realities’) redirects believers away from both ascetic legalism (2:20–23) and fleshly vice (3:5).
 
 ### Colossians 3:3
@@ -501,7 +501,7 @@
 
 - **Analytical (OAV):** For you died, and your life has-been-hidden with Christ in God.
 - **Literary (OLV):** For you died, and your life stands hidden with Christ in God.
-- **Dynamic (ODV):** For your old self has died, and your true life is now safely hidden with Christ in God.
+- **Dynamic (ODV):** You’ve died, and your life is now hidden with Christ in God.
 - *Exegetical Note:* Punctiliar aorist Ἀπεθάνετε (‘you died’ decisively with Christ, cf. 2:20) pairs with stative perfect passive κέκρυπται (‘has been concealed and remains securely hidden’): believers’ true identity is currently veiled from the world’s eyes yet safeguarded in union with the risen Christ in God.
 
 ### Colossians 3:4
@@ -509,7 +509,7 @@
 
 - **Analytical (OAV):** Whenever Christ is manifested—your life—then you also with him will-be-manifested in glory.
 - **Literary (OLV):** When Christ, who is your life, is made manifest, then you also will be made manifest with him in glory.
-- **Dynamic (ODV):** When Christ—who is your very life—appears in open view, then you too will appear with him in radiant glory.
+- **Dynamic (ODV):** When Christ, who is your life, appears, you’ll appear with him in glory too.
 - *Exegetical Note:* Apocalyptic revelation verb φανερόω (twice: aorist passive subjunctive φανερωθῇ for Christ’s parousia and future passive φανερωθήσεσθε for believers) contrasts directly with v. 3’s κέκρυπται (‘hidden’): what is hidden now will be unveiled in shared glory. SR-GNT reads ἡ ζωὴ ὑμῶν (‘your life,’ ℵ, C, D*, F, G, P), whereas the Byzantine Majority Text reads ἡ ζωὴ ἡμῶν (‘our life,’ B, D2, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὅταν ὁ χριστὸς φανερωθῇ, ἡ ζωὴ ἡμῶν, τότε καὶ ὑμεῖς σὺν αὐτῷ φανερωθήσεσθε ἐν δόξῃ.`
 
@@ -520,7 +520,7 @@
 
 - **Analytical (OAV):** Put-to-death therefore the members that [are] upon the earth: sexual-immorality, impurity, passion, evil desire, and greed, which is idolatry,
 - **Literary (OLV):** Put to death, therefore, those earthly members: sexual immorality, moral impurity, lustful passion, wicked craving, and greed, which is idolatry.
-- **Dynamic (ODV):** Put to death, then, everything belonging to your earthly nature: sexual immorality, moral impurity, lustful passion, evil cravings, and greed—which is nothing less than idolatry.
+- **Dynamic (ODV):** So put to death your earthly cravings: sexual immorality, impurity, passion, evil desire, and greed, which is idolatry.
 - *Exegetical Note:* Decisive aorist imperative Νεκρώσατε (‘make dead / execute’) applies v. 3’s spiritual death ethically to τὰ μέλη τὰ ἐπὶ τῆς γῆς (‘the earthly members,’ i.e., bodily faculties used as instruments of sin, immediately defined by five vices). Naming πλεονεξία (‘grasping greed/covetousness’) explicitly as εἰδωλολατρία exposes acquisitiveness as worship of a rival god. SR-GNT omits ὑμῶν after μέλη (𝔓⁴⁶, B, C*, D*); the Byzantine Majority Text adds ὑμῶν (‘your members’).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Νεκρώσατε οὖν τὰ μέλη ὑμῶν τὰ ἐπὶ τῆς γῆς, πορνείαν, ἀκαθαρσίαν, πάθος, ἐπιθυμίαν κακήν, καὶ τὴν πλεονεξίαν, ἥτις ἐστὶν εἰδωλολατρεία,`
 
@@ -529,7 +529,7 @@
 
 - **Analytical (OAV):** on account of which comes the wrath of God,
 - **Literary (OLV):** On account of these things the wrath of God is coming,
-- **Dynamic (ODV):** It is because of sins like these that God’s righteous wrath is coming.
+- **Dynamic (ODV):** Because of these things, God’s wrath is coming.
 - *Exegetical Note:* Present indicative ἔρχεται (‘is coming,’ both unfolding in moral consequence and culminating in final judgment) underscores the gravity of the vices in v. 5. SR-GNT ends v. 6 at τοῦ Θεοῦ (supported by 𝔓⁴⁶, B, Sahidic), whereas the Byzantine Majority Text (along with ℵ, A, C, D, Ψ) appends ἐπὶ τοὺς υἱοὺς τῆς ἀπειθείας (‘upon the sons of disobedience’), likely harmonized from Eph 5:6.
 - *Byzantine Majority ($\mathfrak{M}$):* `δι’ ἃ ἔρχεται ἡ ὀργὴ τοῦ θεοῦ ἐπὶ τοὺς υἱοὺς τῆς ἀπειθείας·`
 
@@ -538,7 +538,7 @@
 
 - **Analytical (OAV):** in which you also walked once, when you were-living in these [things].
 - **Literary (OLV):** and in these you too once walked, when you were living in them.
-- **Dynamic (ODV):** You yourselves used to live that very way back when those practices shaped your lives.
+- **Dynamic (ODV):** You used to live that way yourself when those sins controlled your life.
 - *Exegetical Note:* Contrasts their pre-Christian past (aorist περιεπατήσατέ ποτε ‘you once walked’ and imperfect ἐζῆτε ‘you used to live’) with the decisive break announced by v. 8’s Νυνὶ δέ (‘But now’). SR-GNT reads ἐν τούτοις (ℵ, A, B, C, D*); the Byzantine Majority Text reads ἐν αὐτοῖς.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐν οἷς καὶ ὑμεῖς περιεπατήσατέ ποτε, ὅτε ἐζῆτε ἐν αὐτοῖς.`
 
@@ -547,7 +547,7 @@
 
 - **Analytical (OAV):** Yet now put-off you also all [these]: anger, rage, malice, slander, foul-speech out of your mouth.
 - **Literary (OLV):** But now you must put away all these as well: settled anger, rage, spite, slander, and shameful talk from your mouth.
-- **Dynamic (ODV):** But now you must strip off all of these too: anger, hot-tempered rage, malice, slander, and filthy, abusive talk from your lips.
+- **Dynamic (ODV):** Now strip off all these too: anger, rage, malice, slander, and filthy talk from your mouth.
 - *Exegetical Note:* Aorist middle imperative ἀπόθεσθε (‘strip off / lay aside’ like soiled garments) introduces a second fivefold vice list focused on community-destroying attitudes and speech: ὀργή (settled anger), θυμός (explosive fury), κακία (mean-spirited malice), βλασφημία (defaming slander), and NT hapax αἰσχρολογία (shameful, abusive language).
 
 ### Colossians 3:9
@@ -555,7 +555,7 @@
 
 - **Analytical (OAV):** Do not lie to one another, having-stripped-off the old human with his practices
 - **Literary (OLV):** Do not lie to one another, since you have stripped off the old humanity with its practices
-- **Dynamic (ODV):** Stop lying to one another, because you have stripped off your old way of being human along with its practices
+- **Dynamic (ODV):** Don’t lie to each other. You’ve taken off your old self with its practices
 - *Exegetical Note:* Present imperative Μὴ ψεύδεσθε (‘stop lying / do not keep lying’) rests on two decisive aorist participles of conversion/baptism: ἀπεκδυσάμενοι (v. 9, ‘having stripped off’) and ἐνδυσάμενοι (v. 10, ‘having put on’). Phrase τὸν παλαιὸν ἄνθρωπον (‘the old human / old humanity’ in Adam) stands in corporate contrast to τὸν νέον (‘the new humanity’ in Christ).
 
 ### Colossians 3:10
@@ -563,7 +563,7 @@
 
 - **Analytical (OAV):** and having-put-on the new [one], the [one] being-renewed unto full-knowledge according to [the] image of the [one] who created him,
 - **Literary (OLV):** and have put on the new humanity, which is being continually renewed in full knowledge according to the image of its Creator.
-- **Dynamic (ODV):** and have clothed yourselves with the new humanity, which is continually being renewed into deep knowledge so that it reflects the visible likeness of its Creator.
+- **Dynamic (ODV):** and put on the new self, which is being renewed in deep knowledge to reflect the visible image of its Creator.
 - *Exegetical Note:* Present passive participle ἀνακαινούμενον shows ongoing lifelong renewal toward ἐπίγνωσις (‘true, relational full knowledge’), explicitly echoing Gen 1:26–27 (κατ’ εἰκόνα τοῦ κτίσαντος αὐτόν) and linking believers’ transformation back to Christ, who is himself the εἰκών of the invisible God (1:15).
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ ἐνδυσάμενοι τὸν νέον, τὸν ἀνακαινούμενον εἰς ἐπίγνωσιν κατ’ εἰκόνα τοῦ κτίσαντος αὐτόν·`
 
@@ -572,7 +572,7 @@
 
 - **Analytical (OAV):** where there-is-not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free, but all and in all [is] Christ.
 - **Literary (OLV):** Here there is no Greek and Jew, circumcised and uncircumcised, barbarian, Scythian, slave, or free; instead, Christ is all and in all.
-- **Dynamic (ODV):** In this new humanity there is no distinction between Greek and Jew, circumcised and uncircumcised, barbarian, Scythian, slave, or free—rather, Christ is everything, and he lives in everyone.
+- **Dynamic (ODV):** Here there’s no Greek or Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free. Christ is all, and in all.
 - *Exegetical Note:* Relative adverb ὅπου (‘where,’ i.e., in the sphere of this new humanity) sweeps away ethnic, religious, cultural, and legal hierarchies (cf. Gal 3:28): pairing βάρβαρος (non-Greek speaker) with Σκύθης (proverbial ancient emblem of the untamed outsider) and δοῦλος (‘slave’—deeply resonant with Onesimus and Philemon!) with ἐλεύθερος (‘free’). SR-GNT reads anarthrous πάντα (ℵ*, A, B, C); the Byzantine Majority Text reads τὰ πάντα.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅπου οὐκ ἔνι Ἕλλην καὶ Ἰουδαῖος, περιτομὴ καὶ ἀκροβυστία, βάρβαρος, Σκύθης, δοῦλος, ἐλεύθερος· ἀλλὰ τὰ πάντα καὶ ἐν πᾶσιν χριστός.`
 
@@ -583,7 +583,7 @@
 
 - **Analytical (OAV):** Put-on therefore, as chosen [ones] of God, holy and having-been-loved, inward-parts [affections] of compassion, kindness, humility, gentleness, patience,
 - **Literary (OLV):** As God’s chosen, holy, and beloved people, clothe yourselves therefore with deep compassion, kindness, humility, gentleness, and patient forbearance,
-- **Dynamic (ODV):** Therefore, as God’s chosen people, set apart as holy and deeply loved, clothe yourselves with tenderhearted compassion, kindness, genuine humility, gentleness, and patience.
+- **Dynamic (ODV):** So as God’s chosen, holy, and loved people, clothe yourselves with deep compassion, kindness, humility, gentleness, and patience.
 - *Exegetical Note:* Applies Israel’s three covenant honorifics—ἐκλεκτοί (‘chosen’), ἅγιοι (‘holy’), and perfect passive ἠγαπημένοι (‘having been and remaining loved’)—to the Gentile-majority Colossian church, then opens a fivefold virtue garment beginning with σπλάγχνα οἰκτιρμοῦ (‘deep inward affections of compassion,’ echoing Phlm 7, 12, 20). Notice how Paul reclaims authentic ταπεινοφροσύνη (‘humility’) from its counterfeit ascetic distortion in 2:18, 23.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ἐνδύσασθε οὖν, ὡς ἐκλεκτοὶ τοῦ θεοῦ, ἅγιοι καὶ ἠγαπημένοι, σπλάγχνα οἰκτιρμοῦ, χρηστότητα, ταπεινοφροσύνην, πρᾳότητα, μακροθυμίαν·`
 
@@ -592,7 +592,7 @@
 
 - **Analytical (OAV):** bearing-with one another and graciously-forgiving one another if anyone against anyone has a complaint; just as also the Lord graciously-forgave you, so also you.
 - **Literary (OLV):** bearing with one another and graciously forgiving each other whenever anyone has a grievance against another; just as the Lord freely forgave you, so must you forgive as well.
-- **Dynamic (ODV):** Make allowances for one another’s faults and freely forgive anyone who has wronged you. Just as the Lord graciously forgave you, so you must forgive one another.
+- **Dynamic (ODV):** Bear with each other and forgive anyone you hold a grievance against. Just as the Lord forgave you, you must forgive too.
 - *Exegetical Note:* Verb χαριζόμενοι / ἐχαρίσατο (from χάρις, cf. 2:13) defines Christian forgiveness not as reluctant tolerance, but as grace freely given on the model of the Lord’s own pardon. Noun μομφή (‘complaint / just grievance,’ NT hapax) assumes real offenses rather than trivial slights. SR-GNT reads ὁ Κύριος (‘the Lord,’ 𝔓⁴⁶, A, B, D*, F, G), whereas the Byzantine Majority Text reads ὁ χριστός (‘Christ,’ ℵ, C, Ψ, 𝔐).
 - *Byzantine Majority ($\mathfrak{M}$):* `ἀνεχόμενοι ἀλλήλων, καὶ χαριζόμενοι ἑαυτοῖς, ἐάν τις πρός τινα ἔχῃ μομφήν· καθὼς καὶ ὁ χριστὸς ἐχαρίσατο ὑμῖν, οὕτως καὶ ὑμεῖς·`
 
@@ -601,7 +601,7 @@
 
 - **Analytical (OAV):** And over all these [things], love, which is [the] bond of perfection [maturity].
 - **Literary (OLV):** And over all these virtues put on love, which is the bond that binds everything together in perfection.
-- **Dynamic (ODV):** And above everything else, wrap yourselves in self-giving love—the uniting bond that holds all these qualities together in complete harmony.
+- **Dynamic (ODV):** Over all these virtues, put on self-giving love, the bond that ties everything together in full harmony.
 - *Exegetical Note:* Completing the clothing metaphor (Ἐπὶ πᾶσιν δὲ τούτοις, like the outer belt or cloak fastening every garment in place), ἀγάπη is called σύνδεσμος τῆς τελειότητος (‘the fastening bond of completeness/maturity,’ echoing 2:19’s σύνδεσμοι). SR-GNT reads neuter relative ὅ (𝔓⁴⁶, ℵ, A, B, C, F, G), referring to the whole act of putting on love; the Byzantine Majority Text reads feminine ἥτις agreeing directly with ἀγάπην.
 - *Byzantine Majority ($\mathfrak{M}$):* `ἐπὶ πᾶσιν δὲ τούτοις τὴν ἀγάπην, ἥτις ἐστὶν σύνδεσμος τῆς τελειότητος.`
 
@@ -610,7 +610,7 @@
 
 - **Analytical (OAV):** And let the peace of Christ act-as-umpire in your hearts, unto which also you were-called in one body; and become thankful.
 - **Literary (OLV):** And let the peace of Christ rule as arbiter in your hearts, to which indeed you were called in one body. And become thankful.
-- **Dynamic (ODV):** Let the peace that comes from Christ govern every decision in your hearts, for you were called to that peace as members of one body. And always live with gratitude.
+- **Dynamic (ODV):** Let Christ’s peace rule in your hearts. You were called to it as one body. And be thankful.
 - *Exegetical Note:* Athletic verb βραβεύω (NT hapax, ‘act as umpire / decide the contest,’ directly countering 2:18’s καταβραβεύω ‘disqualify’) calls believers to let Christ’s reconciling peace settle disputes inside the one corporate body (ἐν ἑνὶ σώματι). SR-GNT reads ἡ εἰρήνη τοῦ Χριστοῦ (‘the peace of Christ,’ ℵ*, A, B, C*, D*, F, G), whereas the Byzantine Majority Text reads ἡ εἰρήνη τοῦ θεοῦ (‘the peace of God,’ assimilating to Phil 4:7).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ ἡ εἰρήνη τοῦ θεοῦ βραβευέτω ἐν ταῖς καρδίαις ὑμῶν, εἰς ἣν καὶ ἐκλήθητε ἐν ἑνὶ σώματι· καὶ εὐχάριστοι γίνεσθε.`
 
@@ -619,7 +619,7 @@
 
 - **Analytical (OAV):** Let the word of Christ dwell-within you richly in all wisdom, teaching and admonishing one another with psalms, hymns, spiritual songs, with grace singing in your hearts to God.
 - **Literary (OLV):** Let Christ’s word make its rich home among you; in all wisdom teach and counsel one another with psalms, hymns, and Spirit-led songs, singing to God with gratitude in your hearts.
-- **Dynamic (ODV):** Let Christ’s message live deeply and richly among you. With all wisdom, teach and counsel one another through psalms, hymns, and Spirit-inspired songs, singing to God with grateful hearts.
+- **Dynamic (ODV):** Let Christ’s message live richly among you. With all wisdom, teach and counsel each other with psalms, hymns, and spiritual songs, singing to God with grateful hearts.
 - *Exegetical Note:* Punctuation allows ἐν πάσῃ σοφίᾳ to modify either ἐνοικείτω (‘dwell richly in all wisdom’) or the participles διδάσκοντες καὶ νουθετοῦντες (‘teaching and admonishing in all wisdom,’ cf. 1:28). Corporate worship singing (ψαλμοί, ὕμνοι, ᾠδαὶ πνευματικαί) serves both horizontal mutual instruction and vertical praise ἐν τῇ χάριτι (‘in grace / with gratitude’). SR-GNT reads asyndetic ψαλμοῖς, ὕμνοις, ᾠδαῖς, articular ἐν τῇ χάριτι, plural ἐν ταῖς καρδίαις ὑμῶν, and τῷ Θεῷ (𝔓⁴⁶, ℵ, A, B, C*, D*), whereas the Byzantine Majority Text inserts καί between the song types, omits τῇ, reads singular ἐν τῇ καρδίᾳ, and reads τῷ κυρίῳ.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὁ λόγος τοῦ χριστοῦ ἐνοικείτω ἐν ὑμῖν πλουσίως ἐν πάσῃ σοφίᾳ· διδάσκοντες καὶ νουθετοῦντες ἑαυτούς, ψαλμοῖς, καὶ ὕμνοις, καὶ ᾠδαῖς πνευματικαῖς, ἐν χάριτι ᾄδοντες ἐν τῇ καρδίᾳ ὑμῶν τῷ κυρίῳ.`
 
@@ -628,7 +628,7 @@
 
 - **Analytical (OAV):** And everything, whatever you may do in word or in deed, [do] all [things] in [the] name of [the] Lord Jesus, giving-thanks to God [the] Father through him.
 - **Literary (OLV):** And all that you do, whether in word or in deed, do it in the name of the Lord Jesus, offering thanks to God the Father through him.
-- **Dynamic (ODV):** And whatever you say or do, do it all as representatives of the Lord Jesus, giving thanks to God the Father through him.
+- **Dynamic (ODV):** Whatever you say or do, do it all in the name of the Lord Jesus, giving thanks to God the Father through him.
 - *Exegetical Note:* Comprehensive capstone to vv. 12–17: every ordinary speech-act (ἐν λόγῳ) and action (ἐν ἔργῳ) is brought under the authority and character of Jesus (‘in the name of the Lord Jesus’) and offered in thanksgiving δι’ αὐτοῦ (‘through him’). SR-GNT reads τῷ Θεῷ Πατρί without καί (ℵ*, A, B, C, D*); the Byzantine Majority Text adds καί (τῷ θεῷ καὶ πατρί).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ πᾶν ὅ τι ἂν ποιῆτε, ἐν λόγῳ ἢ ἐν ἔργῳ, πάντα ἐν ὀνόματι κυρίου Ἰησοῦ, εὐχαριστοῦντες τῷ θεῷ καὶ πατρὶ δι’ αὐτοῦ.`
 
@@ -639,7 +639,7 @@
 
 - **Analytical (OAV):** Wives, submit-yourselves to the husbands, as was-fitting in [the] Lord.
 - **Literary (OLV):** Wives, submit yourselves to your husbands, as befits those in the Lord.
-- **Dynamic (ODV):** Wives, place yourselves willingly under your husbands’ care, as is fitting for those who belong to the Lord.
+- **Dynamic (ODV):** Wives, submit willingly to your husbands, as is fitting in the Lord.
 - *Exegetical Note:* Opens the concise household code (3:18–4:1, paralleling Eph 5:21–6:9), addressing three reciprocal Greco-Roman household pairs—wives/husbands, children/fathers, slaves/masters—and radically recentering every relationship ἐν Κυρίῳ (‘in the Lord’). Middle imperative ὑποτάσσεσθε expresses voluntary alignment; idiomatic imperfect ἀνῆκεν expresses present moral propriety (‘as is fitting,’ cf. Phlm 8). SR-GNT reads simple τοῖς ἀνδράσιν (ℵ, A, B, C, D*); the Byzantine Majority Text adds ἰδίοις (‘your own husbands,’ harmonizing with Eph 5:22).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Αἱ γυναῖκες, ὑποτάσσεσθε τοῖς ἰδίοις ἀνδράσιν, ὡς ἀνῆκεν ἐν κυρίῳ.`
 
@@ -648,7 +648,7 @@
 
 - **Analytical (OAV):** Husbands, love the wives and do not become-embittered toward them.
 - **Literary (OLV):** Husbands, love your wives and do not be harsh or embittered toward them.
-- **Dynamic (ODV):** Husbands, continually love your wives and never treat them with harshness or resentment.
+- **Dynamic (ODV):** Husbands, love your wives and don’t grow bitter toward them.
 - *Exegetical Note:* Countering Greco-Roman patriarchal norms that stressed household mastery rather than spousal affection, Paul commands husbands to practice self-giving ἀγαπᾶτε and forbids inner resentment or sharp treatment (μὴ πικραίνεσθε, literally ‘do not grow bitter’).
 
 ### Colossians 3:20
@@ -656,7 +656,7 @@
 
 - **Analytical (OAV):** Children, obey the parents in all-things, for this is well-pleasing in [the] Lord.
 - **Literary (OLV):** Children, obey your parents in everything, for this is well-pleasing in the Lord.
-- **Dynamic (ODV):** Children, obey your parents in everything, because this brings genuine pleasure to the Lord.
+- **Dynamic (ODV):** Children, obey your parents in everything, because this pleases the Lord.
 - *Exegetical Note:* Directly addressing children as moral agents within the assembled congregation, Paul grounds obedience to both parents (τοῖς γονεῦσιν) in what is εὐάρεστον (‘well-pleasing’) ἐν Κυρίῳ.
 - *Byzantine Majority ($\mathfrak{M}$):* `Τὰ τέκνα, ὑπακούετε τοῖς γονεῦσιν κατὰ πάντα· τοῦτο γάρ ἐστιν εὐάρεστον ἐν κυρίῳ.`
 
@@ -665,7 +665,7 @@
 
 - **Analytical (OAV):** Fathers, do not provoke your children, so that they may not lose-heart.
 - **Literary (OLV):** Fathers, do not provoke your children, so that they do not lose heart.
-- **Dynamic (ODV):** Fathers, do not constantly provoke or irritate your children, or they will lose heart and give up.
+- **Dynamic (ODV):** Fathers, don’t provoke your children, or they’ll lose heart.
 - *Exegetical Note:* Restraining the sweeping Roman patria potestas of the father, Paul forbids relentless provocation (ἐρεθίζω, ‘arouse to irritation/resentment’) precisely to protect children’s spirits from collapsing into ἀθυμία (‘discouragement / broken spirit,’ NT hapax).
 
 ### Colossians 3:22
@@ -673,7 +673,7 @@
 
 - **Analytical (OAV):** Slaves, obey in all-things the masters according to flesh, not in eye-service as people-pleasers, but in singleness of heart, fearing the Lord.
 - **Literary (OLV):** Slaves, obey your earthly masters in all things—not by surface show as people-pleasers, but with undivided hearts, revering the Lord.
-- **Dynamic (ODV):** Slaves, obey your earthly masters in everything—not merely putting on a show when they are watching just to win human approval, but serving with an undivided heart out of reverence for the Lord.
+- **Dynamic (ODV):** Slaves, obey your earthly masters in everything. Don’t just put on a show to please people. Serve with an undivided heart, out of reverence for the Lord.
 - *Exegetical Note:* Addressing enslaved believers (Οἱ δοῦλοι—especially pointed in a letter carried by Onesimus alongside Philemon!) as full moral subjects, Paul qualifies slaveholders as τοῖς κατὰ σάρκα κυρίοις (‘earthly/fleshly masters,’ relativizing their authority under the true Lord). Vivid Pauline compound ὀφθαλμοδουλεία (‘eye-service,’ working only while supervised, cf. Eph 6:6) contrasts with ἁπλότητι καρδίας (‘sincerity/undividedness of heart’). SR-GNT reads singular ὀφθαλμοδουλεία and τὸν Κύριον (𝔓⁴⁶, ℵ*, A, B, C, D*); the Byzantine Majority Text reads plural ὀφθαλμοδουλείαις and τὸν θεόν.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οἱ δοῦλοι, ὑπακούετε κατὰ πάντα τοῖς κατὰ σάρκα κυρίοις, μὴ ἐν ὀφθαλμοδουλείαις ὡς ἀνθρωπάρεσκοι, ἀλλ’ ἐν ἁπλότητι καρδίας, φοβούμενοι τὸν θεόν·`
 
@@ -682,7 +682,7 @@
 
 - **Analytical (OAV):** Whatever you may do, work from [the] soul as to the Lord and not to humans,
 - **Literary (OLV):** Whatever you do, work at it from the soul, as for the Lord and not for human masters,
-- **Dynamic (ODV):** Whatever task you do, put your whole heart into it as though you were working for the Lord rather than for human masters,
+- **Dynamic (ODV):** Whatever you do, work with your whole heart, as working for the Lord rather than people.
 - *Exegetical Note:* Idiom ἐκ ψυχῆς (‘from the soul,’ i.e., wholeheartedly) elevates even menial coerced labor into dignified service directed ultimately τῷ Κυρίῳ (‘to the Lord’). SR-GNT opens concisely with Ὃ ἐὰν ποιῆτε (ℵ*, A, B, C, D*), whereas the Byzantine Majority Text expands to καὶ πᾶν ὅ τι ἐὰν ποιῆτε.
 - *Byzantine Majority ($\mathfrak{M}$):* `καὶ πᾶν ὅ τι ἐὰν ποιῆτε, ἐκ ψυχῆς ἐργάζεσθε, ὡς τῷ κυρίῳ καὶ οὐκ ἀνθρώποις·`
 
@@ -691,7 +691,7 @@
 
 - **Analytical (OAV):** knowing that from [the] Lord you will-receive-back the reward of the inheritance. The Lord Christ you serve-as-slaves!
 - **Literary (OLV):** knowing that from the Lord you will receive back the reward that is the inheritance. You serve Christ the Lord.
-- **Dynamic (ODV):** because you know that the Lord himself will give you the promised inheritance as your reward. The Master you truly serve is Christ the Lord!
+- **Dynamic (ODV):** You know the Lord will repay you with the inheritance as your reward. Christ the Lord is the one you serve.
 - *Exegetical Note:* A breathtaking inversion of Roman law, under which chattel slaves could own no legal inheritance: Paul promises enslaved believers τὴν ἀνταπόδοσιν τῆς κληρονομίας (‘the recompense that consists of the inheritance’—epexegetical genitive). Present δουλεύετε may be indicative (‘You are serving the Lord Christ!’) or imperative (‘Serve the Lord Christ!’). SR-GNT reads compound ἀπολήμψεσθε and asyndetic Τῷ Κυρίῳ Χριστῷ (𝔓⁴⁶, ℵ*, A, B, C, D*); the Byzantine Majority Text reads simple λήψεσθε and adds γάρ.
 - *Byzantine Majority ($\mathfrak{M}$):* `εἰδότες ὅτι ἀπὸ κυρίου λήψεσθε τὴν ἀνταπόδοσιν τῆς κληρονομίας· τῷ γὰρ κυρίῳ χριστῷ δουλεύετε.`
 
@@ -700,7 +700,7 @@
 
 - **Analytical (OAV):** For the [one] doing-wrong will-receive-back what he did-wrong, and there is no partiality.
 - **Literary (OLV):** For the wrongdoer will receive back what he did wrong, and with him there is no favoritism.
-- **Dynamic (ODV):** Anyone who does wrong will be repaid for that wrong, for God shows no favoritism.
+- **Dynamic (ODV):** Anyone who does wrong will be paid back for it, and there’s no favoritism.
 - *Exegetical Note:* Universal maxim bridging slaves (3:22–24) and masters (4:1): God’s tribunal has zero προσωπολημψία (‘receiving/favoring a face,’ Semitic idiom for social status bias, cf. Deut 10:17; Rom 2:11)—protecting wronged slaves while holding both slaves and masters equally accountable. SR-GNT reads causal γάρ (𝔓⁴⁶, ℵ, A, B, C, D*); the Byzantine Majority Text reads δέ.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὁ δὲ ἀδικῶν κομιεῖται ὃ ἠδίκησεν· καὶ οὐκ ἔστιν προσωποληψία.`
 
@@ -713,7 +713,7 @@
 
 - **Analytical (OAV):** Masters, grant to the slaves what is just and fairness, knowing that you also have a Lord [Master] in heaven.
 - **Literary (OLV):** Masters, grant your slaves what is just and equitable, knowing that you yourselves also have a Master in heaven.
-- **Dynamic (ODV):** Earthly masters, treat your slaves with justice and fairness, remembering that you too are answerable to a Master in heaven.
+- **Dynamic (ODV):** Masters, treat your slaves justly and fairly, knowing you have a Master in heaven too.
 - *Exegetical Note:* Completes the household code begun in 3:18 (the medieval chapter break splits the slave–master pair). Pairing τὸ δίκαιον (‘what is right/just’) with τὴν ἰσότητα (‘fairness/equity,’ literally ‘equality’—remarkable in a slaveholding society where masters held unchecked legal power!) places earthly κύριοι squarely under their own heavenly Κύριος. SR-GNT reads singular ἐν οὐρανῷ (ℵ, A, B, C, D*); the Byzantine Majority Text reads plural ἐν οὐρανοῖς.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οἱ κύριοι, τὸ δίκαιον καὶ τὴν ἰσότητα τοῖς δούλοις παρέχεσθε, εἰδότες ὅτι καὶ ὑμεῖς ἔχετε κύριον ἐν οὐρανοῖς.`
 
@@ -724,7 +724,7 @@
 
 - **Analytical (OAV):** Persevere-steadfastly in prayer, keeping-watch in it with thanksgiving,
 - **Literary (OLV):** Persevere steadily in prayer, remaining alert in it with thankfulness,
-- **Dynamic (ODV):** Stay devoted and persistent in prayer, keeping alert with a thankful heart.
+- **Dynamic (ODV):** Stay devoted to prayer, staying alert in it with thanks.
 - *Exegetical Note:* Present imperative προσκαρτερεῖτε (‘adhere steadfastly / persist continuously,’ cf. Rom 12:12; Acts 1:14) pairs with γρηγοροῦντες (‘staying awake / spiritually vigilant,’ echoing Jesus’ Gethsemane and eschatological watchfulness, Mark 13:35; 14:38), infused throughout with εὐχαριστία (‘thanksgiving’).
 
 ### Colossians 4:3
@@ -732,7 +732,7 @@
 
 - **Analytical (OAV):** praying at-the-same-time also concerning us, so that God may open to us a door of the word, to speak the mystery of Christ—on account of which also I have-been-bound—
 - **Literary (OLV):** and pray for us at the same time, asking God to unlock a door for the message so we may proclaim the mystery of Christ, for which I am in chains,
-- **Dynamic (ODV):** At the same time, pray for us too—ask God to open a door for our message so that we can proclaim the revealed mystery of Christ, the very reason I am now in chains.
+- **Dynamic (ODV):** Pray for us too. Ask God to open a door for our message, so we can speak the revealed mystery of Christ, the reason I’m in chains.
 - *Exegetical Note:* Paul asks not primarily for release from prison, but for an ‘open door for the word’ (θύραν τοῦ λόγου, cf. 1 Cor 16:9; 2 Cor 2:12) to herald τὸ μυστήριον τοῦ Χριστοῦ (cf. 1:26–27; 2:2). Perfect passive δέδεμαι (‘I have been bound [and remain in chains]’) underscores his ongoing imprisonment (cf. v. 18).
 - *Byzantine Majority ($\mathfrak{M}$):* `προσευχόμενοι ἅμα καὶ περὶ ἡμῶν, ἵνα ὁ θεὸς ἀνοίξῃ ἡμῖν θύραν τοῦ λόγου, λαλῆσαι τὸ μυστήριον τοῦ χριστοῦ, δι’ ὃ καὶ δέδεμαι·`
 
@@ -741,7 +741,7 @@
 
 - **Analytical (OAV):** so that I may make it manifest as it is necessary for me to speak.
 - **Literary (OLV):** so that I may disclose it clearly, just as I must speak.
-- **Dynamic (ODV):** Pray that I will declare this message as clearly as I ought to speak.
+- **Dynamic (ODV):** Pray I’ll make it plain, just as I should.
 - *Exegetical Note:* Aorist subjunctive φανερώσω (‘bring into open light / make unmistakably clear,’ echoing 1:26 and 3:4) pairs with impersonal divine necessity δεῖ (‘it is incumbent upon me / I must,’ cf. Eph 6:20).
 
 ### Colossians 4:5
@@ -749,7 +749,7 @@
 
 - **Analytical (OAV):** Walk in wisdom toward the [ones] outside, buying-up the opportune-time.
 - **Literary (OLV):** Live wisely in your conduct toward outsiders, seizing the opportune time.
-- **Dynamic (ODV):** Live wisely in the way you relate to outsiders, making the very most of every opportunity.
+- **Dynamic (ODV):** Live wisely toward outsiders, making the most of every opportunity.
 - *Exegetical Note:* Locks περιπατέω (‘walk’ OAV/OLV, ‘live’ ODV) in mission-oriented posture toward τοὺς ἔξω (‘outsiders’ to the Christian community, cf. 1 Thess 4:12). Commercial middle participle ἐξαγοραζόμενοι τὸν καιρόν (‘buying up / snapping up the strategic moment,’ cf. Eph 5:16) urges alert, constructive engagement rather than sectarian withdrawal.
 
 ### Colossians 4:6
@@ -757,7 +757,7 @@
 
 - **Analytical (OAV):** Let your speech [be] always in grace, having-been-seasoned with salt, to know how it is necessary for you to answer each one.
 - **Literary (OLV):** Let your speech always be steeped in grace, seasoned with salt, so that you may know how to respond to each one.
-- **Dynamic (ODV):** Let your conversation always be filled with grace and seasoned with wholesome salt, so you will know how to give the right answer to every individual.
+- **Dynamic (ODV):** Let your speech always be gracious and seasoned with salt, so you know how to answer everyone.
 - *Exegetical Note:* Combining ἐν χάριτι (‘in/with grace,’ winsome and generous) with perfect passive participle ἅλατι ἠρτυμένος (‘seasoned with salt,’ an ancient literary idiom denoting both tasteful wholesomeness and lively, apt wit—never bland or caustic), Paul stresses individualized discernment (ἑνὶ ἑκάστῳ, ‘each single person’).
 
 ## Tychicus and Onesimus Sent with News (4:7–9)
@@ -767,7 +767,7 @@
 
 - **Analytical (OAV):** All the [things] concerning me Tychicus will-make-known to you, the beloved brother and faithful servant and fellow-slave in [the] Lord,
 - **Literary (OLV):** Tychicus will tell you all the news about me; he is a dear brother, a faithful servant, and a fellow slave with me in the Lord.
-- **Dynamic (ODV):** Tychicus will bring you full news about how I am doing. He is a dearly loved brother, a faithful servant, and a fellow slave with me in the Lord.
+- **Dynamic (ODV):** Tychicus will tell you all my news. He’s a dear brother, faithful servant, and fellow slave in the Lord.
 - *Exegetical Note:* Tychicus, a native of Asia (Acts 20:4; Eph 6:21–22; 2 Tim 4:12; Titus 3:12), serves as Paul’s trusted letter-bearer and oral envoy, honored with a threefold commendation: singular ἀγαπητὸς ἀδελφός (‘beloved brother’), πιστὸς διάκονος (‘faithful servant/minister’), and σύνδουλος (‘fellow slave/servant,’ matching Epaphras in 1:7).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Τὰ κατ’ ἐμὲ πάντα γνωρίσει ὑμῖν Τυχικός, ὁ ἀγαπητὸς ἀδελφὸς καὶ πιστὸς διάκονος καὶ σύνδουλος ἐν κυρίῳ·`
 
@@ -776,7 +776,7 @@
 
 - **Analytical (OAV):** whom I sent to you for this very [purpose], so that you may know the [things] concerning you [v.l. us] and he may encourage your hearts,
 - **Literary (OLV):** I have sent him to you for this exact reason, that you may learn how things stand with us and that he may strengthen your hearts,
-- **Dynamic (ODV):** I am sending him to you for this exact purpose: to let you know how we are doing and to encourage your hearts.
+- **Dynamic (ODV):** I’m sending him so you’ll know how we’re doing and he can encourage your hearts.
 - *Exegetical Note:* Epistolary aorist ἔπεμψα (‘I have sent / am sending’). Note the notable textual variation across three readings: early Alexandrian and Western witnesses (𝔓⁴⁶vid, A, B, D*, F, G) read ἵνα γνῶτε τὰ περὶ ἡμῶν (‘so that you may know how we are,’ matching v. 7’s ‘all the news about me’ and Eph 6:22); the Byzantine Majority Text (with ℵ, C, D2, Ψ) reads ἵνα γνῷ τὰ περὶ ὑμῶν (‘so that he may know how you are’); SR-GNT prints the composite reading ἵνα γνῶτε τὰ περὶ ὑμῶν (literally ‘that you may know the things concerning you’). OAV transparently marks the SR-GNT wording alongside the Alexandrian variant, while OLV and ODV follow the coherent Alexandrian sense confirmed by v. 7.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὃν ἔπεμψα πρὸς ὑμᾶς εἰς αὐτὸ τοῦτο, ἵνα γνῷ τὰ περὶ ὑμῶν καὶ παρακαλέσῃ τὰς καρδίας ὑμῶν·`
 
@@ -785,7 +785,7 @@
 
 - **Analytical (OAV):** with Onesimus, the faithful and beloved brother, who is from among you; all the [things] here they will-make-known to you.
 - **Literary (OLV):** accompanied by Onesimus, that trustworthy and cherished brother from your own congregation. Together they will report all that takes place here.
-- **Dynamic (ODV):** He is traveling with Onesimus, our faithful and dearly loved brother, who comes from your own congregation. Together they will update you on everything happening here.
+- **Dynamic (ODV):** Onesimus is coming with him, our faithful and dear brother who’s one of you. They’ll update you on everything here.
 - *Exegetical Note:* A stunning pastoral stroke: Paul introduces Onesimus—Philemon’s returning slave (Phlm 10–16)—to the whole Colossian assembly without once calling him a slave, elevating him instead as τῷ πιστῷ καὶ ἀγαπητῷ ἀδελφῷ, ὅς ἐστιν ἐξ ὑμῶν (‘the faithful and beloved brother, who belongs to your community’). SR-GNT reads Hellenistic future γνωρίσουσιν (ℵ, A, B, C, D*); the Byzantine Majority Text uses the Attic contracted future γνωριοῦσιν.
 - *Byzantine Majority ($\mathfrak{M}$):* `σὺν Ὀνησίμῳ τῷ πιστῷ καὶ ἀγαπητῷ ἀδελφῷ, ὅς ἐστιν ἐξ ὑμῶν. Πάντα ὑμῖν γνωριοῦσιν τὰ ὧδε.`
 
@@ -796,7 +796,7 @@
 
 - **Analytical (OAV):** Aristarchus, my fellow-captive, greets you, and Mark, the cousin of Barnabas—concerning whom you received instructions; if he comes to you, welcome him—
 - **Literary (OLV):** Aristarchus, my fellow captive, greets you, along with Mark, Barnabas’s cousin—about whom you received instructions: should he arrive among you, receive him warmly—
-- **Dynamic (ODV):** Aristarchus, who shares my imprisonment, sends you his greetings, and so does Mark, the cousin of Barnabas. You have already received instructions about Mark—if he visits you, give him a warm welcome.
+- **Dynamic (ODV):** Aristarchus, my fellow prisoner, sends greetings, along with Mark, Barnabas’s cousin. You received instructions about Mark. If he visits you, welcome him.
 - *Exegetical Note:* Aristarchus of Thessalonica (Acts 19:29; 20:4; 27:2; Phlm 24) is Paul’s συναιχμάλωτος (‘fellow captive’). Noun ἀνεψιός accurately means ‘cousin’ (LSJ; Abbott-Smith p. 38—not ‘nephew’), identifying John Mark (Acts 12:12; 15:37–39), now fully reconciled with Paul and warmly commended to the Colossians.
 
 ### Colossians 4:11
@@ -804,7 +804,7 @@
 
 - **Analytical (OAV):** and Jesus, the [one] called Justus—these, being from [the] circumcision, [are the] only fellow-workers unto the kingdom of God who became a comfort to me.
 - **Literary (OLV):** and Jesus who is called Justus. These alone among the circumcised are my fellow workers for the kingdom of God, and they have proved a true comfort to me.
-- **Dynamic (ODV):** Jesus, who is also called Justus, sends greetings as well. These three are the only Jewish believers working alongside me for God’s kingdom, and they have been a deep comfort to me.
+- **Dynamic (ODV):** Jesus, called Justus, sends greetings too. These three are the only Jewish believers working with me for God’s kingdom, and they’ve been a comfort to me.
 - *Exegetical Note:* Completes the first trio of greeters—Aristarchus, Mark, and Jesus Justus—identified as οἱ ὄντες ἐκ περιτομῆς (‘those from the circumcision,’ i.e., Jewish believers), who alone among Jewish Christians in Paul’s city stood with him for God’s kingdom and became his παρηγορία (‘consolation / medical relief / solace,’ NT hapax).
 
 ### Colossians 4:12
@@ -812,7 +812,7 @@
 
 - **Analytical (OAV):** Epaphras greets you, the [one] from among you, a slave of Christ Jesus, always striving on behalf of you in the prayers, so that you may stand mature [complete] and having-been-fully-assured in all [the] will of God.
 - **Literary (OLV):** Epaphras, who is one of you and a servant of Christ Jesus, sends you greetings; he is always wrestling on your behalf in his prayers, that you may stand complete and thoroughly convinced in everything God wills.
-- **Dynamic (ODV):** Epaphras, who belongs to your own community and is a devoted servant of Christ Jesus, sends his greetings. He is always wrestling earnestly for you in prayer, asking that you may stand firm, mature, and completely confident in everything God wills.
+- **Dynamic (ODV):** Epaphras, one of you and a servant of Christ Jesus, sends greetings. He always wrestles for you in prayer, asking that you stand mature and sure in everything God wills.
 - *Exegetical Note:* Begins the second trio of greeters (Gentile coworkers: Epaphras, Luke, Demas). Epaphras is honored with Paul’s own title δοῦλος Χριστοῦ Ἰησοῦ (‘slave/servant of Christ Jesus’) and described as ἀγωνιζόμενος (‘wrestling/striving’ in prayer, echoing Paul’s ἀγών in 1:29; 2:1). SR-GNT reads Χριστοῦ Ἰησοῦ, aorist passive σταθῆτε, and perfect passive πεπληροφορημένοι (‘fully assured/convinced,’ ℵ, A, B, C, D*), whereas the Byzantine Majority Text reads simple χριστοῦ, active στῆτε, and πεπληρωμένοι (‘filled’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἀσπάζεται ὑμᾶς Ἐπαφρᾶς ὁ ἐξ ὑμῶν, δοῦλος χριστοῦ, πάντοτε ἀγωνιζόμενος ὑπὲρ ὑμῶν ἐν ταῖς προσευχαῖς, ἵνα στῆτε τέλειοι καὶ πεπληρωμένοι ἐν παντὶ θελήματι τοῦ θεοῦ.`
 
@@ -821,7 +821,7 @@
 
 - **Analytical (OAV):** For I bear-witness to him that he has much hard-labor on behalf of you and those in Laodicea and those in Hierapolis.
 - **Literary (OLV):** For I can testify on his behalf that he toils intensely for you, as well as for those in Laodicea and Hierapolis.
-- **Dynamic (ODV):** I can personally testify to how hard he labors for you, as well as for the believers in Laodicea and Hierapolis.
+- **Dynamic (ODV):** I can vouch for how hard he works for you and for those in Laodicea and Hierapolis.
 - *Exegetical Note:* Names the three sister cities of the Lycus Valley in Phrygia—Colossae, Laodicea, and Hierapolis—linked by Epaphras’s tireless intercession and evangelism. SR-GNT reads πολὺν πόνον (‘much strenuous toil/distress,’ supported by ℵ, A, B, C, P), whereas the Byzantine Majority Text replaces the rare word with ζῆλον πολύν (‘great zeal’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Μαρτυρῶ γὰρ αὐτῷ ὅτι ἔχει ζῆλον πολὺν ὑπὲρ ὑμῶν καὶ τῶν ἐν Λαοδικείᾳ καὶ τῶν ἐν Ἱεραπόλει.`
 
@@ -830,15 +830,15 @@
 
 - **Analytical (OAV):** Luke, the beloved physician, greets you, and Demas.
 - **Literary (OLV):** Luke, the beloved physician, sends you greetings, as does Demas.
-- **Dynamic (ODV):** Luke, our dear physician, sends you his greetings, and Demas does too.
+- **Dynamic (ODV):** Luke, our dear doctor, sends greetings, and so does Demas.
 - *Exegetical Note:* Only NT passage explicitly naming Luke’s profession (ὁ ἰατρὸς ὁ ἀγαπητός, ‘the beloved physician,’ matching Phlm 24 and 2 Tim 4:11). Demas stands alongside Paul here and in Phlm 24 before his later departure recorded in 2 Tim 4:10.
 
 ### Colossians 4:15
 > **Greek:** Ἀσπάσασθε τοὺς ἐν Λαοδικείᾳ ἀδελφοὺς, καὶ Νύμφαν, καὶ τὴν κατʼ οἶκον αὐτῶν ἐκκλησίαν.
 
 - **Analytical (OAV):** Greet the brothers in Laodicea, and Nympha, and the assembly [church] in their house.
-- **Literary (OLV):** Give my greetings to the brothers and sisters in Laodicea, and to Nympha and the church that meets in their house.
-- **Dynamic (ODV):** Please give our greetings to the brothers and sisters in Laodicea, as well as to Nympha and the gathering of believers that meets in their home.
+- **Literary (OLV):** Give my greetings to the brothers in Laodicea, and to Nympha and the church that meets in their house.
+- **Dynamic (ODV):** Greet the brothers and sisters in Laodicea, and Nympha and the church meeting in their home.
 - *Exegetical Note:* Plural ἀδελφούς addresses the entire mixed congregation in Laodicea (‘brothers and sisters’ in OLV/ODV). Because unaccented ancient manuscripts wrote ΝΥΜΦΑΝ identically for feminine Nympha (Νύμφαν) and masculine Nymphas (Νυμφᾶν), the following pronoun is decisive: SR-GNT accents feminine Νύμφαν with plural αὐτῶν (‘in their house,’ referring to Nympha and her household/fellow believers, supported by ℵ, A, C, P, Ψ); Codex Vaticanus (B) and 1739 read feminine singular αὐτῆς (‘her house’); the Byzantine Majority Text accents masculine Νυμφᾶν with αὐτοῦ (‘his house’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἀσπάσασθε τοὺς ἐν Λαοδικείᾳ ἀδελφούς, καὶ Νυμφᾶν, καὶ τὴν κατ’ οἶκον αὐτοῦ ἐκκλησίαν.`
 
@@ -847,7 +847,7 @@
 
 - **Analytical (OAV):** And whenever the letter is read among you, cause that it may be read also in the assembly [church] of [the] Laodiceans, and that you also may read the [one] from Laodicea.
 - **Literary (OLV):** Once this letter is read among you, arrange for it to be read in the Laodicean church too, and make sure you yourselves read the letter from Laodicea.
-- **Dynamic (ODV):** After this letter has been read aloud to your congregation, make sure it is passed along and read in the church at Laodicea as well, and be sure you read the letter coming to you from Laodicea.
+- **Dynamic (ODV):** After this letter is read aloud to you, make sure it’s read in the church at Laodicea too. And be sure to read the letter coming from Laodicea.
 - *Exegetical Note:* Provides vital early evidence for the liturgical public reading (ἀναγινώσκω) and regional circulation of Pauline letters. The identity of τὴν ἐκ Λαοδικείας (‘the letter coming from Laodicea’) is debated—either a now-lost Pauline letter or the encyclical known today as Ephesians circulating through Asia Minor. SR-GNT spells Λαοδικέων; the Byzantine Majority Text spells Λαοδικαίων.
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ ὅταν ἀναγνωσθῇ παρ’ ὑμῖν ἡ ἐπιστολή, ποιήσατε ἵνα καὶ ἐν τῇ Λαοδικαίων ἐκκλησίᾳ ἀναγνωσθῇ, καὶ τὴν ἐκ Λαοδικείας ἵνα καὶ ὑμεῖς ἀναγνῶτε.`
 
@@ -856,7 +856,7 @@
 
 - **Analytical (OAV):** And say to Archippus, ‘Look-to the ministry [service] which you received in [the] Lord, so that you may fulfill it.’
 - **Literary (OLV):** And tell Archippus, ‘Attend carefully to the service you received in the Lord, that you bring it to completion.’
-- **Dynamic (ODV):** And pass this message on to Archippus: ‘Be sure you carry through to completion the ministry the Lord has entrusted to you.’
+- **Dynamic (ODV):** Tell Archippus: ‘See to it that you finish the ministry you received in the Lord.’
 - *Exegetical Note:* Archippus—honored as Paul’s ‘fellow soldier’ in Phlm 2—receives a direct, encouraging charge delivered through the congregation: Βλέπε τὴν διακονίαν (‘attend carefully to the service/ministry’) entrusted ἐν Κυρίῳ so that he brings it to full completion (πληροῖς).
 
 ### Colossians 4:18
@@ -864,7 +864,7 @@
 
 - **Analytical (OAV):** The greeting with my own hand—of Paul. Remember my chains. Grace [be] with you.
 - **Literary (OLV):** This greeting is written in my own hand—Paul. Keep my chains in mind. Grace be with you.
-- **Dynamic (ODV):** I am writing this final greeting in my own handwriting—Paul. Remember my chains. May God’s grace be with you.
+- **Dynamic (ODV):** This greeting is in my own handwriting, Paul’s. Remember my chains. Grace be with you.
 - *Exegetical Note:* Taking the reed pen from his secretary to authenticate the letter in his own handwriting (cf. 1 Cor 16:21; Gal 6:11; 2 Thess 3:17; Phlm 19), Paul closes with a deeply poignant three-word plea—Μνημονεύετέ μου τῶν δεσμῶν (‘Keep remembering my chains’)—and his shortest benediction: Ἡ χάρις μεθ’ ὑμῶν (‘Grace be with you’). SR-GNT ends at ὑμῶν (ℵ*, A, B, C, D*, F, G), whereas the Byzantine Majority Text appends liturgical Ἀμήν.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου. Μνημονεύετέ μου τῶν δεσμῶν. Ἡ χάρις μεθ’ ὑμῶν. Ἀμήν.`
 
@@ -1012,8 +1012,8 @@
 - Comparative of πρέσβυς (‘older’; LSJ; Abbott-Smith p. 377), occurring 5× in 1 Timothy and Titus (plus πρεσβυτέριον ‘council of elders’ 1× in 1 Tim 4:14; cf. πρεσβύτης ‘aged man’ in Titus 2:2; Phlm 9). Context clearly distinguishes generational age (‘older man’ / ‘older women’, 1 Tim 5:1–2) from recognized congregational leadership (‘elders’, 1 Tim 5:17, 19; Titus 1:5).
 
 ### διάκονος (*diakonos*) — 12×
-- **Locked Renderings:** OAV: *servant (or: deacon)* | OLV: *servant (or: deacon)* | ODV: *servant [or: deacon]*
-- Ordinary Koine term for an attendant, agent, or table-servant (LSJ I–II; Abbott-Smith p. 108), occurring 12× across six epistles (cognates διακονία 5×, διακονέω 4×). Refers both to general gospel ministry—Paul himself, Tychicus, Epaphras, Timothy (Eph 3:7; 6:21; Col 1:7, 23, 25; 1 Tim 4:6)—and to the recognized local congregational office paired with overseers in Phil 1:1 and 1 Tim 3:8, 12 (‘deacon’).
+- **Locked Renderings:** OAV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)* | OLV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)* | ODV: *servant (deacon only in unambiguous formal-office contexts: Phil 1:1; 1 Tim 3:8, 12)*
+- Ordinary Koine term for an attendant, agent, or table-servant (LSJ I–II; Abbott-Smith p. 108), occurring 12× across six epistles (cognates διακονία 5×, διακονέω 4×). Refers both to general gospel ministry—Paul himself, Tychicus, Epaphras, Timothy (Eph 3:7; 6:21; Col 1:7, 23, 25; 1 Tim 4:6)—and to the recognized local congregational office paired with overseers in Phil 1:1 and 1 Tim 3:8, 12 (‘deacon’). Under Charter §4.2, whenever διάκονος is ambiguous between general service and formal office (e.g., Phoebe in Rom 16:1), all three tiers render ‘servant’ and document ‘deacon’ as a lexical alternative in the apparatus.
 
 ### διδασκαλία (*didaskalia*) — 17×
 - **Locked Renderings:** OAV: *teaching* | OLV: *teaching (or: doctrine)* | ODV: *teaching / sound instruction*
@@ -1024,8 +1024,8 @@
 - Occurs exclusively in the plural (τὰ ἔθνη, 21/21 occurrences across 6 books), translating Hebrew גּוֹיִם (gôyîm, ‘nations’ outside Israel; Abbott-Smith p. 130). In Galatians and Ephesians it highlights the dramatic redemptive inclusion of non-Jews into Abraham’s blessing and Israel’s commonwealth without Torah circumcision (Gal 2:14–15; 3:8, 14; Eph 2:11; 3:6–8); in missionary notices (1 Tim 3:16; 2 Tim 4:17) ‘nations’ captures the universal horizon.
 
 ### ἀδελφός (ἀδελφοί) (*adelphos (adelphoi)*) — 63×
-- **Locked Renderings:** OAV: *brother / brothers* | OLV: *brother / brothers and sisters* | ODV: *brother / brothers and sisters*
-- Paul’s warmest fictive-kinship address for fellow believers (63× across 9 books; absent only from Titus), comprising 14 singular occurrences (specific male individuals, e.g., Timothy, Tychicus, Epaphroditus, Onesimus) and 49 plural occurrences (ἀδελφοί). Because Koine Greek uses masculine plural ἀδελφοί inclusively for mixed groups of men and women (LSJ I.2; Abbott-Smith p. 9), OAV preserves literal ‘brothers’ while OLV and ODV render inclusive ‘brothers and sisters’ whenever the congregation as a whole is addressed (note 1 Tim 5:1–2 explicitly pairs ἀδελφούς and ἀδελφάς).
+- **Locked Renderings:** OAV: *brother / brothers* | OLV: *brother / brothers* | ODV: *brother / brothers and sisters*
+- Paul’s warmest fictive-kinship address for fellow believers (63× across 9 books; absent only from Titus), comprising 14 singular occurrences (specific male individuals, e.g., Timothy, Tychicus, Epaphroditus, Onesimus) and 49 plural occurrences (ἀδελφοί). Because Koine Greek uses masculine plural ἀδελφοί inclusively for mixed groups of men and women (LSJ I.2; Abbott-Smith p. 9), Under Charter §4.2, both OAV and OLV preserve literal ‘brothers’ wherever the Greek does not specify sisters, while ODV may render idiomatic ‘brothers and sisters’ when addressing a mixed congregation (note 1 Tim 5:1–2 explicitly pairs ἀδελφούς and ἀδελφάς).
 
 ### οἰκονομία (*oikonomia*) — 5×
 - **Locked Renderings:** OAV: *stewardship [household-administration]* | OLV: *stewardship / plan (administration)* | ODV: *divine plan / entrusted stewardship*
@@ -1080,8 +1080,8 @@
 - In classical Greek, ‘announcement’ or ‘undertaking’ (LSJ I–II); in Paul (16× across Gal 10×, Eph 4×, 1 Tim 4:8, 2 Tim 1:1), God’s unilateral, irrevocable covenant pledge—specifically the promise made to Abraham and his seed (Gal 3:14–29; 4:23–28) and sealed by the promised Holy Spirit (Eph 1:13; 2:12; 3:6; Abbott-Smith p. 161).
 
 ### υἱοθεσία (*huiothesia*) — 2×
-- **Locked Renderings:** OAV: *adoption-as-sons* | OLV: *adoption as sons (or: adoption as children)* | ODV: *adoption as God’s children*
-- Distinctively Pauline legal metaphor drawn from Greco-Roman civic adoption inscriptions (υἱός + τίθημι, ‘placing as a full legal son and heir’; LSJ; Abbott-Smith p. 454). Occurs 2× in this subcorpus (Gal 4:5; Eph 1:5; elsewhere only Rom 8:15, 23; 9:4). Because first-century inheritance law vested full heirship in the status of ‘son’ regardless of gender (cf. Gal 3:28), OAV locks ‘adoption-as-sons’, OLV preserves ‘adoption as sons’ (with apparatus note on inclusive heirship), and ODV renders ‘adoption as God’s children’.
+- **Locked Renderings:** OAV: *adoption-as-sons* | OLV: *adoption as sons* | ODV: *adoption as sons*
+- Distinctively Pauline legal metaphor drawn from Greco-Roman civic adoption inscriptions (υἱός + τίθημι, ‘placing as a full legal son and heir’; LSJ; Abbott-Smith p. 454). Occurs 2× in this subcorpus (Gal 4:5; Eph 1:5; elsewhere only Rom 8:15, 23; 9:4). Because first-century inheritance law vested full heirship in the status of ‘son’ regardless of gender (cf. Gal 3:28), OAV locks ‘adoption-as-sons’, OLV preserves ‘adoption as sons’ (with apparatus note on inclusive heirship), and under Charter §4.2, ODV also retains ‘adoption as sons’ to preserve the legal heirship metaphor.
 
 ### ἐπίγνωσις (*epignōsis*) — 12×
 - **Locked Renderings:** OAV: *full-knowledge* | OLV: *knowledge (full knowledge)* | ODV: *deep knowledge / true understanding*

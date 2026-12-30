@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** How she sits alone, / the city abundant-in people! / She has become like a widow, / [she who was] great among the nations; / princess among the provinces, / she has become [subject] to forced-labor.
 - **Literary (OLV):** How solitary sits the city / that once was teeming with people! / She has become like a widow, / she who was great among the nations; / princess among the provinces, / she has been reduced to forced labor.
-- **Dynamic (ODV):** How deserted the city sits, / once crowded with people! / She has become like a widow, / though once she stood great among the nations; / once a princess among the provinces, / she has now been driven into forced labor.
+- **Dynamic (ODV):** How deserted the city sits, / once crowded with people! / She has become like a widow, / once great among the nations. / A princess among the provinces, / she is reduced to forced labor.
 - *Exegetical Note:* Aleph stanza (1 of 22) of an alphabetic acrostic poem following the standard Hebrew sequence (including Ayin before Pe at vv. 16–17) in three limping qinah (3+2) lament lines per stanza. Opens with the iconic funeral cry אֵיכָה (‘How!’, H349), which gives the book its traditional Hebrew title and recurs at 2:1 and 4:1; a Masoretic paseq follows אֵיכָה to mark a solemn pause. The archaic poetic ending -î (hireq compaginis) links the three honorific titles רַבָּתִי עָם (‘abundant in people’, with עַם H5971 ‘people’), רַּבָּתִי בַגּוֹיִם (‘great among the nations’), and שָׂרָתִי בַּמְּדִינוֹת (‘princess among the provinces’). Codex Leningradensis preserves a rare anomalous dagesh in the initial resh of the second רַּבָּתִי. Final לָמַס (מַס H4522, ‘forced labor / corvée’; Septuagint εἰς φόρον ‘for tribute’) sharpens the reversal from royal sovereignty to subjugation. Textual note on the Septuagint: Codex Vaticanus prefixes a secondary Greek prose superscription before the Hebrew letter heading Ἄλεφ attributing the dirge to Jeremiah weeping after Israel’s captivity and Jerusalem’s devastation (‘And it came to pass after Israel was taken captive and Jerusalem was laid waste, Jeremiah sat weeping and lamented this lament over Jerusalem and said…’). Because this attribution is absent from the anonymous Masoretic text, it is documented here rather than inserted into the verse translation.
 - *Septuagint (Swete LXX):* `ΚΑΙ ἐγένετο μετὰ τὸ αἰχμαλωτισθῆναι τὸν Ἰσραὴλ καὶ Ἰερουσαλὴμ ἐρημωθῆναι ἐκάθισεν Ἰερεμίας κλαίων, καὶ ἐθρήνησεν τὸν θρῆνον τοῦτον ἐπὶ Ἰερουσαλὴμ καὶ εἶπεν Ἄλεφ. Πῶς ἐκάθισεν μόνη ἡ πόλις ἡ πεπληθυμμένη λαῶν; ἐγενήθη ὡς χήρα πεπληθυμμένη ἐν ἔθνεσιν, ἄρχουσα ἐν χώραις ἐγενήθη εἰς φόρον.`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** Weeping she weeps in the night, / and her tear [is] on her cheek; / there is not for her a comforter / from all her lovers. / All her companions have dealt-treacherously with her; / they have become enemies to her.
 - **Literary (OLV):** Bitterly she weeps through the night, / and tears run down her cheeks; / she has no comforter / among all her lovers. / All her friends have betrayed her; / they have turned into her enemies.
-- **Dynamic (ODV):** She weeps relentlessly through the night, / with tears streaming down her cheeks. / Among all her former lovers, / not one steps forward to comfort her. / All her allies have betrayed her / and turned into her enemies.
+- **Dynamic (ODV):** She weeps through the night, / with tears streaming down her cheeks. / Among all her lovers, / no one comforts her. / All her allies have betrayed her / and turned into enemies.
 - *Exegetical Note:* Bet stanza. Opens with an emphatic infinitive absolute plus Qal imperfect בָּכוֹ תִבְכֶּה (‘weeping she weeps’, בָּכָה H1058), portraying continual nocturnal grief. Both דִּמְעָתָהּ (‘her tear’, collective singular, H1832) and לֶחֱיָהּ (‘her cheek’, H3895) are singular in Hebrew, whereas the Septuagint pluralizes both (τὰ δάκρυα … τῶν σιαγόνων). Introduces the chapter’s haunting refrain אֵין־לָהּ מְנַחֵם (‘there is no comforter for her’, Piel participle of נָחַם H5162; echoed at vv. 9, 16, 17, 21). Both אֹהֲבֶיהָ (‘her lovers’, Qal participle of אָהַב H157) and רֵעֶיהָ (‘her companions/friends’, H7453) personify Judah’s political treaty partners, who broke faith (בָּגְדוּ, בָּגַד H898) when Babylon closed in.
 - *Septuagint (Swete LXX):* `Βήθ. Κλαίουσα ἔκλαυσεν ἐν νυκτί, καὶ τὰ δάκρυα αὐτῆς ἐπὶ τῶν σιαγόνων αὐτῆς, καὶ οὐχ ὑπάρχει ὁ παρακαλῶν αὐτὴν ἀπὸ πάντων τῶν ἀγαπώντων αὐτήν· πάντες οἱ φιλοῦντες αὐτὴν ἠθέτησαν ἐν αὐτῇ, ἐγένοντο αὐτῇ εἰς ἐχθρούς.`
 
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** Judah has gone-into-exile from affliction / and from abundance of hard-service; / she dwells among the nations, / she has not found a resting-place. / All her pursuers have overtaken her / between the straits.
 - **Literary (OLV):** Judah has gone into exile after affliction / and harsh servitude; / she dwells now among the nations / and finds no resting place. / All her pursuers have overtaken her / in the narrow straits.
-- **Dynamic (ODV):** Judah has been driven into exile / after suffering and grueling servitude. / Now she lives among the nations / and finds no place of rest. / All who hunted her down caught her / trapped in the narrow passes.
+- **Dynamic (ODV):** Judah went into exile / after affliction and harsh servitude. / She lives among the nations / and finds no rest. / All her pursuers caught her / in the narrow passes.
 - *Exegetical Note:* Gimel stanza. Qal perfect גָּלְתָה (גָּלָה H1540, ‘go into exile’) pairs with causal or sequential מִן in מֵעֹנִי וּמֵרֹב עֲבֹדָה (‘because of / after affliction and abundant harsh service’, H6040 + H5656), evoking Israel’s bondage in Egypt (Exod 1:14). The second bicolon, הִיא יָשְׁבָה בַגּוֹיִם לֹא מָצְאָה מָנוֹחַ (‘she sits/dwells among the nations; she finds no resting place’, מָנוֹחַ H4494), directly echoes the covenant warning of Deut 28:65. Final בֵּין הַמְּצָרִים (‘between the straits’, מֵצַר H4712) pictures a hunted victim hemmed into a narrow mountain pass with no escape; the Septuagint reads ἀνὰ μέσον τῶν θλιβόντων (‘in the midst of the oppressors’), linking the consonants to צָרַר (‘oppress’).
 - *Septuagint (Swete LXX):* `Γίμελ. Μετῳκίσθη Ἰουδαία ἀπὸ ταπεινώσεως αὐτῆς καὶ ἀπὸ πλήθους δουλείας αὐτῆς· ἐκάθισεν ἐν ἔθνεσιν, οὐχ εὗρεν ἀνάπαυσιν· πάντες οἱ καταδιώκοντες αὐτὴν κατέλαβον αὐτὴν ἀνὰ μέσον τῶν θλιβόντων.`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** [The] roads of Zion [are] mourning / for lack of those-coming to [the] appointed-festival; / all her gates [are] desolate, / her priests [are] groaning. / Her virgins [are] grieved, / and she—[it is] bitter for her.
 - **Literary (OLV):** The roads to Zion mourn, / for no one comes to the appointed feasts; / all her gates lie desolate, / her priests groan in anguish. / Her young women are stricken with grief, / and she herself suffers bitterly.
-- **Dynamic (ODV):** The roads leading to Zion are in mourning, / because no pilgrims arrive for the sacred festivals. / All her city gates stand empty and ruined, / and her priests sigh in misery. / Her young women are weighed down with grief, / and Zion herself is consumed with bitterness.
+- **Dynamic (ODV):** The roads to Zion mourn, / with no one coming to the sacred festivals. / All her gates stand desolate, / and her priests groan. / Her young women grieve, / and she suffers bitterly.
 - *Exegetical Note:* Dalet stanza. Poetic personification extends grief to Zion’s pilgrim highways (דַּרְכֵי צִיּוֹן אֲבֵלוֹת), deserted without worshipers arriving for the מוֹעֵד (‘appointed festival’, H4150). Plural participle שׁוֹמֵמִין (שָׁמֵם H8074, ‘desolate’) uses the archaic or Aramaizing masculine plural ending -în. In the third line, Niphal participle נּוּגוֹת (יָגָה H3013, ‘grieved / afflicted’, initiating a verbal link with Hiphil הוֹגָהּ in v. 5 and הוֹגָה in v. 12) carries a rare conjunctive dagesh in its initial nun in Codex Leningradensis; the Septuagint renders ἀγόμεναι (‘being led away’), reflecting a reading from נָהַג (‘lead’). Final impersonal מַר־לָהּ (מַר H4751, ‘it is bitter to her’) echoes Naomi’s lament in Ruth 1:13, 20.
 - *Septuagint (Swete LXX):* `Δάλεθ. Ὁδοὶ Σειὼν πενθοῦσιν παρὰ τὸ μὴ εἶναι ἐρχομένους ἐν ἑορτῇ· πᾶσαι αἱ πύλαι αὐτῆς ἠφανισμέναι, οἱ ἱερεῖς αὐτῆς ἀναστενάζουσιν, αἱ παρθένοι αὐτῆς ἀγόμεναι, καὶ αὐτὴ πικραινομένη ἐν ἑαυτῇ.`
 
@@ -55,7 +55,7 @@
 
 - **Analytical (OAV):** Her adversaries have become [the] head, / her enemies are-at-ease; / for YHWH has afflicted her with-grief / for [the] multitude of her transgressions. / Her little-children have gone [into] captivity / before [the] adversary.
 - **Literary (OLV):** Her adversaries have become her masters, / her enemies prosper at ease; / for Yahweh has afflicted her with grief / because of her many transgressions. / Her little children have walked into captivity / before the foe.
-- **Dynamic (ODV):** Her adversaries have risen to rule over her, / and her enemies live in comfort; / for Yahweh has plunged her into sorrow / because of her many rebellions. / Her young children have been marched off as captives / ahead of the enemy.
+- **Dynamic (ODV):** Her adversaries rule over her, / and her enemies live at ease. / Yahweh has brought her sorrow / for her many rebellions. / Her children walk into captivity / ahead of the foe.
 - *Exegetical Note:* He stanza. First appearance of the covenant name יְהוָה (H3068) in Lamentations (7 occurrences in chapter 1: vv. 5, 9, 11, 12, 17, 18, 20). The opening clause הָיוּ צָרֶיהָ לְרֹאשׁ (‘her adversaries have become the head’, צַר H6862 ‘adversary’ and רֹאשׁ H7218 ‘head’) signals the exact covenant reversal foretold in Deut 28:13, 44. Verb שָׁלוּ (שָׁלָה H7951, ‘be quiet / at ease / prosperous’) contrasts enemy serenity with Zion’s ruin. Hiphil הוֹגָהּ (יָגָה H3013, ‘has caused her grief’) explicitly attributes the catastrophe to Yahweh acting over the multitude of her transgressions (פֶּשַׁע H6588, ‘transgression / rebellion’), naming the moral root of judgment for the first time in the book.
 - *Septuagint (Swete LXX):* `Ἥ. Ἐγένοντο οἱ θλίβοντες αὐτὴν εἰς κεφαλήν, καὶ οἱ ἐχθροὶ αὐτῆς εὐθηνοῦσαν, ὅτι Κύριος ἐταπείνωσεν ἐπὶ τὸ πλῆθος τῶν ἀσεβειῶν αὐτῆς· τὰ νήπια αὐτῆς ἐπορεύθησαν ἐν αἰχμαλωσίᾳ κατὰ πρόσωπον θλίβοντος.`
 
@@ -65,7 +65,7 @@
 - *Ketiv/Qere:* Ketiv `בת` / Qere `מִבַּת`
 - **Analytical (OAV):** And gone-forth from Daughter Zion / [is] all her splendor. / Her princes have become like deer / [that] have not found pasture, / and they walked without strength / before [the] pursuer.
 - **Literary (OLV):** From Daughter Zion has departed / all her splendor. / Her princes have become like stags / that find no pasture; / they stagger on without strength / before the pursuer.
-- **Dynamic (ODV):** All the majesty that once belonged to Daughter Zion / has vanished from her. / Her leaders have become like starving deer / unable to find any pasture; / completely drained of strength, they flee / ahead of the hunter.
+- **Dynamic (ODV):** All splendor has departed / from Daughter Zion. / Her leaders are like deer / finding no pasture. / Without strength, they flee / before the pursuer.
 - *Exegetical Note:* Vav stanza. Masoretic Ketiv/Qere pair: the Ketiv writes the unassimilated preposition separate from the noun as מן־בת (with בת standing separately), whereas the Qere assimilates the nun into מִבַּת (‘from Daughter’, בַּת H1323); the translation follows the Qere. The feminine construct בַּת־צִיּוֹן (‘Daughter Zion’) is a genitive of apposition personifying the city and its inhabitants. הֲדָרָהּ (הָדָר H1926) denotes royal ornament, majesty, and liturgical splendor. The Septuagint renders כְּאַיָּלִים (‘like deer/stags’, אַיָּל H354) as ὡς κριοί (‘like rams’), vocalizing the consonants as אֵילִים. Note כֹּחַ (H3581) denotes physical strength and vitality (not its rare homograph).
 - *Septuagint (Swete LXX):* `Οὐαύ. Καὶ ἐξήρθη ἐκ θυγατρὸς Σειὼν πᾶσα ἡ εὐπρέπεια αὐτῆς· ἐγένοντο οἱ ἄρχοντες αὐτῆς ὡς κριοὶ οὐχ εὑρίσκοντες νομήν, καὶ ἐπορεύοντο ἐν οὐκ ἰσχύι κατὰ πρόσωπον διώκοντος.`
 
@@ -74,7 +74,7 @@
 
 - **Analytical (OAV):** Jerusalem remembers / [in the] days of her affliction and her wanderings / all her precious-things / that were from days of old. / When her people fell into [the] hand of [the] adversary, / and there was no helper for her, / adversaries saw her; / they laughed at her downfall.
 - **Literary (OLV):** Jerusalem remembers / in these days of affliction and roaming / all her cherished treasures / that were hers from ancient times. / When her people fell into the enemy’s grip / and no helper came to her aid, / adversaries looked on / and laughed at her ruin.
-- **Dynamic (ODV):** In these days of misery and homelessness, / Jerusalem remembers / all the precious treasures / she possessed in ancient times. / When her people fell into the grip of the enemy / with no one left to rescue her, / her foes looked on / and laughed at her ruin.
+- **Dynamic (ODV):** In days of misery and homelessness, / Jerusalem remembers / all her precious treasures / from ancient times. / When her people fell into enemy hands / with no one to help her, / adversaries looked on / and laughed at her ruin.
 - *Exegetical Note:* Zayin stanza, uniquely expanded to four qinah bicola (eight lines; compare the only other four-bicolon stanza in chapters 1–2 at 2:19). The verb זָכְרָה (זָכַר H2142) governs an adverbial phrase of time יְמֵי עָנְיָהּ וּמְרוּדֶיהָ (‘in the days of her affliction and her restless wanderings’, מָרוּד H4788) followed by the direct object כֹּל מַחֲמֻדֶיהָ (‘all her precious things’, H4262), though the Septuagint coordinates both as objects of remembrance. Both קֶדֶם (H6924, ‘days of old / antiquity’) and עַם (H5971, ‘people’) carry their temporal and communal senses. Final מִשְׁבַּתֶּהָ (מִשְׁבָּת H4868) is a biblical hapax legomenon from שָׁבַת (‘cease’), denoting utter cessation or ruin with bitter wordplay against Zion’s silenced Sabbaths; the Septuagint reads ἐπὶ κατοικεσίᾳ αὐτῆς (‘at her dwelling’), connecting the consonants to יָשַׁב (‘dwell’).
 - *Septuagint (Swete LXX):* `Ζάιν. Ἐμνήσθη Ἰερουσαλὴμ ἡμερῶν ταπεινώσεως αὐτῆς καὶ ἀπωσμῶν αὐτῆς, πάντα τὰ ἐπιθυμητὰ αὐτῆς ὅσα ἦν ἐξ ἡμερῶν ἀρχαίων, ἐν τῷ πεσεῖν τὸν λαὸν αὐτῆς εἰς χεῖρας θλίβοντος, καὶ οὐκ ἦν ὁ βοηθῶν αὐτῇ. ἰδόντες οἱ ἐχθροὶ αὐτῆς ἐγέλασαν ἐπὶ κατοικεσίᾳ αὐτῆς.`
 
@@ -83,7 +83,7 @@
 
 - **Analytical (OAV):** A sin Jerusalem has sinned; / therefore she has become an object-of-scorn. / All who-honored her have treated-her-lightly, / for they have seen her nakedness; / she herself also groans / and turns backward.
 - **Literary (OLV):** Jerusalem has sinned grievously; / therefore she has become an object of derision. / All who once honored her now hold her in contempt, / for they have looked upon her nakedness; / she herself groans / and turns back in shame.
-- **Dynamic (ODV):** Jerusalem has sinned terribly, / and so she has become an object of disgust. / Everyone who once respected her now treats her with contempt, / because they have seen her stripped bare. / She herself can only groan / and turn away in shame.
+- **Dynamic (ODV):** Jerusalem has sinned grievously / and become an object of disgust. / All who honored her now despise her, / because they saw her nakedness. / She groans aloud / and turns away in shame.
 - *Exegetical Note:* Chet stanza. Opens with the intensive cognate accusative חֵטְא חָטְאָה (‘a sin she has sinned’, H2399 + H2398). The hapax noun נִידָה (H5206) derives from נוּד (‘shake / wag the head in derision’; Septuagint εἰς σάλον ‘for tossing/agitation’) while punning starkly on נִדָּה (H5079, ‘menstrual impurity / shunned defilement’), which appears explicitly in v. 17. The second bicolon deploys sharp lexical antithesis between Piel מְכַבְּדֶיהָ (כָּבַד H3513, literally ‘those making her heavy/weighty with honor’) and Hiphil הִזִּילוּהָ (זוּל H2107, ‘treated her as light/cheap/despised’, anticipating זוֹלֵלָה in v. 11). Exposure of עֶרְוָה (‘nakedness’, H6172) represents total public humiliation in wartime captivity (compare Isa 47:3; Ezek 16:37).
 - *Septuagint (Swete LXX):* `Ἥθ. Ἁμαρτίαν ἥμαρτεν Ἰερουσαλήμ, διὰ τοῦτο εἰς σάλον ἐγένετο· πάντες ⸂⸆⸃ οἱ δοξάζοντες αὐτὴν ἐταπείνωσαν αὐτήν· ἴδον γὰρ τὴν ἀσχημοσύνην αὐτῆς, καὶ γε αὐτὴ στενάζουσα καὶ ἀπεστράφη ὀπίσω.`
 
@@ -92,7 +92,7 @@
 
 - **Analytical (OAV):** Her uncleanness [was] in her skirts; / she did not remember her end. / So she went-down astonishingly; / there is no comforter for her. / “Look, YHWH, at my affliction, / for [the] enemy has magnified [himself]!”
 - **Literary (OLV):** Her defilement clung to her skirts; / she did not remember what her end would be. / So her fall was appalling, / and she has no comforter. / “Look, Yahweh, at my affliction, / for the enemy exalts himself!”
-- **Dynamic (ODV):** Her ritual stain was visible on her skirts, / yet she never thought about where it would lead. / Her collapse was shocking, / with no one left to comfort her. / “Look, Yahweh, at my suffering, / for the enemy boasts in triumph!”
+- **Dynamic (ODV):** Filth clung to her skirts, / yet she gave no thought to her end. / Her fall was shocking, / with no one to comfort her. / “Look, Yahweh, at my affliction, / because the enemy boasts!”
 - *Exegetical Note:* Tet stanza. Moral and ritual defilement (טֻמְאָה H2932) clings openly to her skirts (בְּשׁוּלֶיהָ, שׁוּל H7757; Septuagint πρὸς ποδῶν αὐτῆς ‘at her feet’, compare Jer 13:22, 26). The adverbial plural accusative פְּלָאִים (פֶּלֶא H6382, ‘wonders / extraordinary things’) after וַתֵּרֶד (‘and she descended’) expresses an astonishing, horrific downfall. After repeating the refrain אֵין מְנַחֵם לָהּ (‘no comforter for her’), the speaker abruptly shifts from third-person narration to Lady Zion’s own first-person cry (רְאֵה יְהוָה אֶת־עָנְיִי, ‘Look, Yahweh, upon my affliction!’), breaking into the poem with raw urgency. Hiphil הִגְדִּיל (גָּדַל H1431) conveys an enemy magnifying himself in arrogant triumph.
 - *Septuagint (Swete LXX):* `Τήθ. Ἀκαθαρσία αὐτῆς πρὸς ποδῶν αὐτῆς, οὐκ ἐμνήσθη ἔσχατα αὐτῆς καὶ κατεβίβασεν ὑπέρογκα· οὐκ ἔστιν ὁ παρακαλῶν αὐτήν. ἴδε, Κύριε, τὴν ταπείνωσίν μου, ὅτι ἐμεγαλύνθη ἐχθρός.`
 
@@ -101,7 +101,7 @@
 
 - **Analytical (OAV):** His hand [the] adversary stretched-out / over all her precious-things; / for she saw nations / enter her sanctuary, / whom you commanded, they must not enter / into [the] assembly belonging-to-you.
 - **Literary (OLV):** The adversary stretched out his hand / over all her cherished treasures; / for she watched foreign nations / enter her sanctuary— / those whom you commanded never to enter / your assembly.
-- **Dynamic (ODV):** The enemy laid greedy hands / on all her treasured possessions; / she had to watch foreign nations / invade her holy sanctuary— / the very peoples you forbade to enter / your gathered assembly.
+- **Dynamic (ODV):** The enemy laid hands / on all her treasured things. / She watched foreign nations / invade her sanctuary, / peoples you forbade to enter / your assembly.
 - *Exegetical Note:* Yod stanza. Fronted object יָדוֹ (‘his hand’) highlights the invader’s violation of Zion’s treasures (מַחֲמַדֶּיהָ, H4261, linking vv. 7, 10, 11) and sanctuary (מִקְדָּשָׁהּ, H4720). The final bicolon directly invokes the Torah exclusion statute of Deut 23:2–4 [EV 23:1–3], where certain foreign peoples are barred from entering the קָהָל (‘assembly’, H6951) of Yahweh. The poet switches abruptly to second-person address toward Yahweh (צִוִּיתָה, Piel 2ms of צָוָה H6680, ‘you commanded’); final לָךְ represents the Masoretic pausal vocalization of the masculine singular preposition לְךָ (‘to/belonging to you’, mirrored by Septuagint εἰς ἐκκλησίαν σου ‘into your assembly’).
 - *Septuagint (Swete LXX):* `Ἰώθ. Χεῖρα αὐτοῦ ἐξεπέτασεν θλίβων ἐπὶ πάντα τὰ ἐπιθυμήματα αὐτῆς, εἶδεν γὰρ ἔθνη εἰσελθόντα εἰς τὸ ἁγίασμα αὐτῆς, ἃ ἐνετείλω μὴ εἰσελθεῖν αὐτὰ εἰς ἐκκλησίαν σου.`
 
@@ -111,7 +111,7 @@
 - *Ketiv/Qere:* Ketiv `מחמודיהם` / Qere `מַחֲמַדֵּיהֶם`
 - **Analytical (OAV):** All her people [are] groaning, / seeking bread; / they have given their precious-things for food / to restore life. / “Look, YHWH, and gaze, / for I have become despised!”
 - **Literary (OLV):** All her people groan / as they search for bread; / they trade their cherished goods for food / just to keep life within them. / “Look, Yahweh, and see, / for I have become despised!”
-- **Dynamic (ODV):** All her people groan in hunger / as they desperately search for bread; / they hand over their prized possessions for food / just to stay alive. / “Look, Yahweh, and pay attention, / for I am treated as worthless!”
+- **Dynamic (ODV):** All her people groan, / searching for bread. / They trade their prized goods for food / to stay alive. / “Look, Yahweh, and see, / because I am despised!”
 - *Exegetical Note:* Kaf stanza. Masoretic Ketiv/Qere pair (a Yathir Qere marked in Codex Leningradensis for a superfluous consonantal vav): the Ketiv writes מחמודיהם (from מַחְמֻד H4262, matching v. 7), while the Qere reads מַחֲמַדֵּיהֶם (from מַחְמָד H4261, matching v. 10); the translation follows the Qere (Septuagint τὰ ἐπιθυμήματα αὐτῆς adjusts the suffix to ‘her treasures’). The idiom לְהָשִׁיב נָפֶשׁ (Hiphil of שׁוּב H7725 + נֶפֶשׁ H5315, ‘to bring back life / revive vitality’) recurs in vv. 16 and 19. In the third bicolon Lady Zion breaks in a second time before assuming full command of the monologue in v. 12. Feminine active participle זוֹלֵלָה derives from זָלַל I (H2151, ‘be light / worthless / despised’, echoing הִזִּילוּהָ in v. 8, not the homograph ‘shake’); the Septuagint shifts the verb to third person (ὅτι ἐγενήθη ἠτιμωμένη, ‘for she became dishonored’).
 - *Septuagint (Swete LXX):* `Χάφ. Πᾶς ὁ λαὸς αὐτῆς καταστενάζοντες, ζητοῦντες ἄρτον, ἔδωκαν τὰ ἐπιθυμήματα αὐτῆς ἐν βρώσει τοῦ ἐπιστρέψαι ψυχήν. ἴδε, Κύριε, καὶ ἐπίβλεψον, ὅτι ἐγενήθη ἠτιμωμένη.`
 
@@ -122,7 +122,7 @@
 
 - **Analytical (OAV):** [Is it] nothing to you, all passers-by of [the] road? / Look and see / if there is [any] pain like my pain / that was dealt-severely to me, / with which YHWH afflicted-with-grief [me] / in [the] day of [the] burning of his anger.
 - **Literary (OLV):** Is it nothing to you, all who walk this road? / Look carefully and see / if there is any pain like my pain, / that was dealt to me so harshly, / with which Yahweh caused me grief / on the day of his burning anger.
-- **Dynamic (ODV):** Does it mean nothing to you, all you who pass by? / Stop and look closely: / is there any suffering like the suffering / that has been poured out on me, / the grief Yahweh inflicted on me / on the day his anger blazed?
+- **Dynamic (ODV):** Does it mean nothing to you, all who pass by? / Stop and look closely: / is there any pain like my pain, / dealt out to me so harshly, / the grief Yahweh brought on me / on the day his anger blazed?
 - *Exegetical Note:* Lamed stanza, launching Lady Zion’s sustained first-person lament. The opening phrase לוֹא אֲלֵיכֶם is a celebrated Hebrew crux: pointed as the negative particle לֹא (H3808) in an elliptical, unmarked rhetorical question, it means ‘Is it nothing to you?’; alternatively, many philologists compare the vocative/asseverative particle לוּ (‘O you!’, matching the Septuagint relative/vocative rendering Οἱ πρὸς ὑμᾶς). Poal perfect עוֹלַל derives from עָלַל I (H5953, ‘deal severely with / glean thoroughly’, recurring in v. 22 and 2:20), paired with Hiphil הוֹגָה (יָגָה H3013, ‘caused grief’, echoing vv. 4–5). The phrase יוֹם חֲרוֹן אַפּוֹ (‘day of the burning of his anger’) links Jerusalem’s fall to the prophetic Day of Yahweh.
 - *Septuagint (Swete LXX):* `Λάμεδ. Οἱ πρὸς ὑμᾶς πάντες παραπορευόμενοι ὁδόν, ἐπιστρέψατε καὶ ἴδετε εἰ ἔστιν ἄλγος κατὰ τὸ ἄλγος μου ὃ ἐγενήθη· φθεγξάμενος ἐν ἐμοὶ ἐταπείνωσέν με Κύριος ἐν ἡμέρᾳ ὀργῆς θυμοῦ αὐτοῦ.`
 
@@ -131,7 +131,7 @@
 
 - **Analytical (OAV):** From on-high he sent fire / into my bones, and he subdued them. / He spread a net for my feet; / he turned me backward. / He has made me desolate, / faint all the day.
 - **Literary (OLV):** From on high he sent fire / into my bones, and he overpowered them. / He spread a net for my feet / and drove me back. / He has left me desolate, / ill and faint all day long.
-- **Dynamic (ODV):** From heaven above he sent fire / deep into my bones and overwhelmed them. / He stretched a trap across my path / and forced me to stumble backward. / He has left me ruined and abandoned, / weak and sick all day long.
+- **Dynamic (ODV):** From on high he sent fire / into my bones and overpowered them. / He spread a net for my feet / and drove me back. / He left me desolate, / sick and faint all day long.
 - *Exegetical Note:* Mem stanza. The Masoretic verb וַיִּרְדֶּנָּה parses as Qal wayyiqtol 3ms with 3fs suffix from רָדָה I (H7287, ‘rule over / subdue / overpower’, taking collective feminine עַצְמֹתַי ‘my bones’ or Zion herself as object, distinct from homograph רָדָה II ‘scrape out’). By contrast, the Septuagint (κατήγαγεν αὐτό, ‘he brought it down’) vocalizes Hiphil וַיּוֹרִדֶנָּה from יָרַד (‘send down’), reading ‘he sent fire from on high and brought it down into my bones’. The hunting metaphor פָּרַשׂ רֶשֶׁת (‘spread a net’, compare Ezek 12:13; 17:20) pairs with Qal נְתָנַנִי (‘made/set me’) and the adjective דָּוָה (דָּוֶה H1739, ‘faint / sick / languishing’, echoed by דַוָּי at the close of the chapter in v. 22).
 - *Septuagint (Swete LXX):* `Μήμ. Ἐξ ὕψους αὐτοῦ ἀπέστειλεν πῦρ, ἐν τοῖς ὀστέοις μου κατήγαγεν αὐτό· διεπέτασεν δίκτυον τοῖς ποσίν μου, ἀπέστρεψέν με εἰς τὰ ὀπίσω, ἔδωκέν με ἠφανισμένην, ὅλην τὴν ἡμέραν ὀδυνωμένην.`
 
@@ -140,7 +140,7 @@
 
 - **Analytical (OAV):** Bound-on [is the] yoke of my transgressions; / by his hand they are-intertwined. / They have gone-up upon my neck; / he has made my strength stumble. / The Lord has given me into [the] hands / [of those against whom] I am not able to rise.
 - **Literary (OLV):** My transgressions are bound into a yoke; / by his hand they are braided together. / They weigh heavy upon my neck; / he has made my strength falter. / The Lord has handed me over to those / against whom I cannot stand.
-- **Dynamic (ODV):** My rebellions have been fastened together like a yoke, / knotted tight by his own hand. / They press down upon my neck, / and he has sapped all my strength. / The Lord has delivered me into the grip / of enemies I cannot resist.
+- **Dynamic (ODV):** My rebellions are bound into a yoke, / knotted tight by his hand. / They weigh heavy on my neck, / and he has broken my strength. / The Lord handed me over / to foes I cannot resist.
 - *Exegetical Note:* Nun stanza. Features two rare Hebrew verbs: Niphal נִשְׂקַד (שָׂקַד H8244, biblical hapax meaning ‘be bound on / fastened’; the Septuagint Ἐγρηγορήθη ‘watch was kept’ reads shin שָׁקַד ‘keep watch’) and Hithpael יִשְׂתָּרְגוּ (שָׂרַג H8276, ‘be intertwined / braided together’, attested elsewhere only in Job 40:17). Together they depict Zion’s transgressions (פֶּשַׁע H6588) woven into an inescapable harness laid upon her neck (עַל־צַוָּארִי). Note כֹּחִי (כֹּחַ H3581, ‘my strength’) and קוּם (H6965, ‘rise / stand’). First occurrence of standalone אֲדֹנָי (‘Lord’, H136) in Lamentations (3 occurrences in chapter 1: vv. 14, 15 bis). The construct chain בִּידֵי לֹא־אוּכַל קוּם employs poetic ellipsis (‘into the hands [of those before whom] I cannot rise’); the Septuagint renders ἐν χερσίν μου ὀδύνας (‘pains into my hands’).
 - *Septuagint (Swete LXX):* `Νούν. Ἐγρηγορήθη ἐπὶ τὰ ἀσεβήματά μου, ἐν χερσίν μου συνεπλάκησαν, ἀνέβησαν ἐπὶ τὸν τράχηλόν μου· ἠσθένησεν ἡ ἰσχύς μου, ὅτι ἔδωκεν Κύριος ἐν χερσίν μου ὀδύνας, οὐ δυνήσομαι στῆναι.`
 
@@ -149,7 +149,7 @@
 
 - **Analytical (OAV):** The Lord has flung-aside all my mighty-ones / in my midst; / he summoned an appointed-assembly against me / to shatter my young-men. / A winepress the Lord has trodden / for Virgin Daughter Judah.
 - **Literary (OLV):** The Lord has spurned all my mighty warriors / in my midst; / he summoned an appointed assembly against me / to crush my young men. / As in a winepress the Lord has trampled / Virgin Daughter Judah.
-- **Dynamic (ODV):** The Lord has discarded all my valiant soldiers / right inside my walls; / he called an appointed gathering against me / to shatter my young men. / The Lord has trampled Virgin Daughter Judah / like grapes in a winepress.
+- **Dynamic (ODV):** The Lord rejected all my valiant warriors / within my walls. / He called an appointed gathering against me / to crush my young men. / The Lord trampled Virgin Daughter Judah / like grapes in a winepress.
 - *Exegetical Note:* Samekh stanza. Piel perfect סִלָּה derives from סָלָה I (H5541, ‘reject / spurn / fling aside’, parallel to Ps 119:118; Septuagint Ἐξῆρεν ‘swept away’, distinct from homograph סָלָה II ‘weigh’). Standalone אֲדֹנָי (‘Lord’, H136) appears twice in this stanza, with a Masoretic paseq setting off the first occurrence. Bitter liturgical irony governs קָרָא עָלַי מוֹעֵד (‘he summoned an appointed assembly/festival against me’, מוֹעֵד H4150): the sacred feasts lamented as empty in v. 4 are inverted into a summoned festival of slaughter. The concluding winepress metaphor (גַּת דָּרַךְ, compare Isa 63:2–3; Joel 4:13 [EV 3:13]) portrays terrible bloodshed. Notably, the Septuagint appends the opening clause of v. 16 (ἐπὶ τούτοις ἐγὼ κλαίω) to the end of v. 15.
 - *Septuagint (Swete LXX):* `Σάμχ. Ἐξῆρεν πάντας τοὺς ἰσχυρούς μου ὁ κύριος ἐκ μέσου μου, ἐκάλεσεν ἐπ᾽ ἐμὲ καιρὸν τοῦ συντρίψαι ἐκλεκτούς μου· ληνὸν ἐπάτησεν Κύριος παρθένῳ θυγατρὶ Ἰούδα, ἐπὶ τούτοις ἐγὼ κλαίω.`
 
@@ -158,7 +158,7 @@
 
 - **Analytical (OAV):** Over these-things I am weeping; / my eye, my eye flows-down [with] water, / for far from me [is] a comforter, / one-restoring my life. / My children have become desolate, / for [the] enemy has prevailed.
 - **Literary (OLV):** For these things I weep; / my eye, my very eye streams with water, / for far from me is any comforter, / anyone to restore my life. / My children are left desolate, / because the enemy has prevailed.
-- **Dynamic (ODV):** Over all these horrors I weep; / my eyes overflow with constant tears, / because no comforter is anywhere near me, / no one to restore my failing spirit. / My children are devastated, / for the enemy has prevailed.
+- **Dynamic (ODV):** Over these things I weep. / My eyes overflow with tears, / because no comforter is near me, / no one to restore my life. / My children are desolate, / because the enemy prevailed.
 - *Exegetical Note:* Ayin stanza, standing before Pe (v. 17) in the standard Hebrew alphabetic sequence (contrast the transposed Pe–Ayin order in chapters 2, 3, and 4). Two Masoretic paseq dividers punctuate the first bicolon—after עַל־אֵלֶּה and between the doubled cry עֵינִי עֵינִי (‘my eye, my eye’, עַיִן H5869)—heightening the weeping cadence of archaic feminine participle בוֹכִיָּה (בָּכָה H1058). The Septuagint moves the opening clause (‘over these things I weep’) to the close of v. 15 and translates only a single Ὁ ὀφθαλμός μου (‘my eye’). The pair מְנַחֵם מֵשִׁיב נַפְשִׁי (‘a comforter, one restoring my life’, H5162 + H7725 + H5315) echoes both the refrain of vv. 2, 9 and the life-restoration idiom of v. 11 (and Ps 23:3).
 - *Septuagint (Swete LXX):* `Ἄιν. Ὁ ὀφθαλμὸς μου κατήγαγεν ὕδωρ, ὅτι ἐμακρύνθη ἀπ᾽ ἐμοῦ ὁ παρακαλῶν με, ὁ ἐπιστρέφων ψυχήν μου· ἐγένοντο οἱ υἱοὶ μου ἠφανισμένοι, ὅτι ἐκραταιώθη ὁ ἐχθρός.`
 
@@ -167,7 +167,7 @@
 
 - **Analytical (OAV):** Zion spreads-out her hands; / there is no comforter for her. / YHWH has commanded concerning Jacob / [that] his neighbors [be] his adversaries; / Jerusalem has become an impure-thing / in their midst.
 - **Literary (OLV):** Zion stretches out her hands, / yet she has no comforter. / Yahweh has decreed against Jacob / that his neighbors should be his foes; / Jerusalem has become a thing of impurity / among them.
-- **Dynamic (ODV):** Zion reaches out her hands for help, / but no one comes to comfort her. / Yahweh has ordered that the nations around Jacob / become his adversaries; / Jerusalem has become something unclean and shunned / among them.
+- **Dynamic (ODV):** Zion stretches out her hands, / but no one comforts her. / Yahweh ordered Jacob’s neighbors / to become his adversaries. / Jerusalem has become unclean / among them.
 - *Exegetical Note:* Pe stanza, following Ayin (v. 16) in the Masoretic text of chapter 1 (notably, the Qumran manuscript 4QLam arranges chapter 1 in the transposed Pe–Ayin order found in Masoretic chapters 2–4, reflecting early fluidity in Hebrew alphabetic sequence). The narrator’s third-person voice briefly returns to frame Zion’s gesture of supplication (Piel פֵּרְשָׂה בְּיָדֶיהָ, ‘spreads out with her hands’) and the repeated lament אֵין מְנַחֵם לָהּ (‘there is no comforter for her’). The stark nominal clause סְבִיבָיו צָרָיו (‘his surrounding neighbors [are] his adversaries’, צַר H6862) expresses Yahweh’s sovereign decree (צִוָּה יְהוָה). Final לְנִדָּה (נִדָּה H5079, ‘menstrual separation / ritual impurity’; Septuagint εἰς ἀποκαθημένην) echoes and intensifies the pun on נִידָה in v. 8.
 - *Septuagint (Swete LXX):* `Φή. Διεπέτασεν Σειὼν χεῖρας αὐτῆς, οὐκ ἔστιν ὁ παρακαλῶν αὐτήν. ἐνετείλατο Κύριος τῷ Ἰακώβ· κύκλῳ αὐτοῦ οἱ θλίβοντες αὐτόν, ἐγενήθη Ἰερουσαλὴμ εἰς ἀποκαθημένην ἀνὰ μέσον αὐτῶν. ⸆`
 
@@ -179,7 +179,7 @@
 - *Ketiv/Qere:* Ketiv `עמים` / Qere `הָעַמִּים`
 - **Analytical (OAV):** Righteous [is] he, YHWH, / for against his mouth I have rebelled. / Hear, please, all the peoples, / and see my pain: / my virgins and my young-men / have gone into captivity.
 - **Literary (OLV):** Righteous is Yahweh, / for I have rebelled against his word. / Listen, I plead, all you peoples, / and look upon my pain: / my young women and my young men / have gone into captivity.
-- **Dynamic (ODV):** Yahweh is completely in the right, / for I rebelled against his command. / Listen now, all you nations, / and look at my anguish: / my young women and young men / have been marched off into exile.
+- **Dynamic (ODV):** Yahweh is in the right, / because I rebelled against his command. / Listen, all you peoples, / and look at my anguish: / my young women and young men / have gone into captivity.
 - *Exegetical Note:* Tsade stanza, marking the theological climax of chapter 1 as Lady Zion resumes first-person speech to vindicate God’s justice: צַדִּיק הוּא יְהוָה (‘Righteous is he, Yahweh’, צַדִּיק H6662). The idiom פִיהוּ מָרִיתִי (‘I have rebelled against his mouth’, פֶּה H6310 + מָרָה H4784; compare Num 20:24; 1 Sam 12:15) confesses willful covenant defiance. Masoretic Ketiv/Qere pair: the Ketiv writes anarthrous עמים (‘peoples’, עַם H5971), while the Qere reads articular הָעַמִּים (‘the peoples’, matching Septuagint πάντες οἱ λαοί); the translation follows the Qere. The closing fate of Zion’s youth in exile (בְּתוּלֹתַי וּבַחוּרַי הָלְכוּ בַשֶּׁבִי) darkens further in 2:21, where they fall by the sword.
 - *Septuagint (Swete LXX):* `Τιαδή. Δίκαιός ἐστιν Κύριος, ὅτι στόμα αὐτοῦ παρεπίκρανα. ἀκούσατε δή, πάντες οἱ λαοί, καὶ ἴδετε τὸ ἄλγος μου· παρθένοι μου καὶ νεανίσκοι μου ἐπορεύθησαν ἐν αἰχμαλωσίᾳ.`
 
@@ -188,7 +188,7 @@
 
 - **Analytical (OAV):** I called to my lovers; / they deceived me. / My priests and my elders / expired in the city / while they sought food for themselves, / that they might restore their life.
 - **Literary (OLV):** I cried out to my lovers, / but they deceived me. / My priests and my elders / perished inside the city / as they searched for food / to restore their lives.
-- **Dynamic (ODV):** I called out to my allies for help, / but they only deceived me. / My priests and elders / starved to death in the city / while searching for scraps of food / to keep themselves alive.
+- **Dynamic (ODV):** I called out to my lovers, / but they deceived me. / My priests and elders / died in the city, / searching for food / to stay alive.
 - *Exegetical Note:* Qof stanza. Piel participle לַמְאַהֲבַי (אָהַב H157, ‘my paramours / lovers’, stronger than Qal אֹהֲבֶיהָ in v. 2; frequent in Hosea, Jeremiah, and Ezekiel for foreign political alliances) pairs with Piel רִמּוּנִי (רָמָה H7411, ‘deceived / betrayed me’). Qal perfect גָּוָעוּ (גָּוַע H1478, ‘expired / breathed their last’) describes the silent starvation of religious and civic leaders within besieged Jerusalem. Poetic preposition לָמוֹ (‘for themselves’) and purpose jussive וְיָשִׁיבוּ אֶת־נַפְשָׁם (‘so that they might restore their life’) echo v. 11. At the close of the verse the Septuagint adds καὶ οὐχ εὗρον (‘and they did not find [any]’), making the tragic outcome explicit.
 - *Septuagint (Swete LXX):* `Κώφ. Ἐκάλεσα τοὺς ἐραστάς μου, αὐτοὶ δὲ παρελογίσαντό με· οἱ ἱερεῖς μου καὶ οἱ πρεσβύτεροί μου ἐν τῇ πόλει ἐξέλειπον, ὅτι ἐζήτησαν βρῶσιν αὐτοῖς ἵνα ἐπιστρέψωσιν ψυχὰς αὐτῶν, καὶ οὐχ εὗρον.`
 
@@ -197,7 +197,7 @@
 
 - **Analytical (OAV):** Look, YHWH, for distress [is] to me; / my inward-parts churn. / My heart is overturned within me, / for rebelling I have rebelled. / Outside [the] sword bereaves; / in the house, [it is] like death.
 - **Literary (OLV):** Look, Yahweh, how great is my distress! / My inward parts are churning; / my heart is wrung within me, / for I have bitterly rebelled. / In the street the sword bereaves; / inside the house sits death itself.
-- **Dynamic (ODV):** Look at my agony, Yahweh! / My stomach churns in torment; / my heart twists inside my chest, / for I have rebelled so grievously. / Out in the streets the sword takes my children; / inside the house, death itself reigns.
+- **Dynamic (ODV):** Look, Yahweh, at my distress! / My insides churn, / and my heart twists within me, / because I rebelled bitterly. / In the streets the sword takes my children. / Inside the house, death reigns.
 - *Exegetical Note:* Resh stanza. Opens with Zion’s third direct appeal רְאֵה יְהוָה (‘Look, Yahweh!’, compare vv. 9, 11). The rare Pealal reduplicated verb חֳמַרְמָרוּ (חָמַר H2560, ‘ferment / boil / churn violently’, recurring at 2:11) expresses visceral agony in her inward parts (מֵעַי, H4578), paired with Niphal נֶהְפַּךְ (‘is overturned’, הָפַךְ H2015). Infinitive absolute plus finite verb מָרוֹ מָרִיתִי (מָרָה H4784, ‘rebelling I have rebelled’) intensifies her confession from v. 18. The closing bicolon directly echoes the Song of Moses in Deut 32:25: Piel שִׁכְּלָה (שָׁכֹל H7921, ‘bereaves of children’) describes the sword outside (מִחוּץ), while inside the house (בַּבַּיִת, בַּיִת H1004) famine and plague bring כַּמָּוֶת (kaph veritatis, ‘veritable death / death itself’).
 - *Septuagint (Swete LXX):* `Ῥήχς. Ἴδε, Κύριε, ὅτι θλίβομαι· ἡ κοιλία μου ἐταράχθη, καὶ ἡ καρδία μου ἐστράφη ἐν ἐμοί· ὅτι παραπικραίνουσα παρεπικράνθην, ἔξωθεν ἠτέκνωσεν μάχαιρα ὥσπερ θάνατος ἐν οἴκῳ.`
 
@@ -206,7 +206,7 @@
 
 - **Analytical (OAV):** They have heard that I am groaning; / there is no comforter for me. / All my enemies have heard of my calamity; / they exult that you have done [it]. / Bring [the] day you proclaimed, / and let them become like me!
 - **Literary (OLV):** They have heard how I groan, / yet I have no comforter. / All my enemies have heard of my ruin; / they gloat that it was your doing. / Bring the day you have announced, / and let them become like me!
-- **Dynamic (ODV):** People have heard my groaning, / yet no one comes to comfort me. / All my enemies have heard of my disaster / and celebrate that you brought it upon me. / Now bring the day of judgment you promised, / so that they suffer just as I do!
+- **Dynamic (ODV):** They heard my groaning, / yet no one comforts me. / All my enemies heard of my disaster / and gloat that you caused it. / Bring the day you announced, / so they become like me!
 - *Exegetical Note:* Shin stanza. Masoretic Qal perfect שָׁמְעוּ (‘they have heard’) opens the verse, whereas the Septuagint reads imperative Ἀκούσατε δή (‘Hear now!’, assimilating to v. 18). The refrain אֵין מְנַחֵם לִי (‘there is no comforter for me’) makes its fifth and final appearance in chapter 1 (vv. 2, 9, 16, 17, 21). Emphatic pronoun אַתָּה (‘you’) underscores the enemies’ gloating recognition that Yahweh himself struck Zion. The final bicolon presents a well-known verbal crux: Hiphil perfect הֵבֵאתָ (בּוֹא H935) functions either as a precative perfect expressing urgent petition (‘Bring the day you proclaimed!’, harmonizing with the following jussive וְיִהְיוּ כָמוֹנִי ‘and let them become like me’ and the imperatives of v. 22) or as an indicative past (‘You have brought the day you proclaimed’, as rendered in the Septuagint ἐπήγαγες ἡμέραν).
 - *Septuagint (Swete LXX):* `Χσέν. Ἀκούσατε δὴ ὅτι στενάζω ἐγώ, οὐκ ἔστιν ὁ παρακαλῶν με· πάντες οἱ ἐχθροί μου ἤκουσαν τὰ κακά μου καὶ ἐχάρησαν, ὅτι σὺ ἐποίησας· ἐπήγαγες ἡμέραν, ἐκάλεσας καιρόν, ἐγένοντο ὅμοιοι ἐμοί.`
 
@@ -215,7 +215,7 @@
 
 - **Analytical (OAV):** Let all their wickedness come before your face, / and deal-severely with them / just-as you dealt-severely with me / for all my transgressions; / for many [are] my groans, / and my heart [is] faint.
 - **Literary (OLV):** Let all their wickedness come before you, / and deal severely with them / just as you dealt severely with me / for all my transgressions; / for my groans are many, / and my heart grows faint.
-- **Dynamic (ODV):** Bring all their evil before your sight, / and treat them as severely / as you have treated me / for all my rebellions; / for my groaning never ends, / and my heart is sick and faint.
+- **Dynamic (ODV):** Let all their evil come before you. / Treat them as severely / as you treated me / for all my rebellions. / My groans are many, / and my heart grows faint.
 - *Exegetical Note:* Tav stanza, completing the 22-letter acrostic of chapter 1. Opens with jussive תָּבֹא (‘let come’) and Poel imperative וְעוֹלֵל (עָלַל I H5953, ‘deal severely with / glean thoroughly’), pairing directly with Poel perfect עוֹלַלְתָּ (‘you dealt severely’) and forming an inclusio with Zion’s opening cry in v. 12. The Septuagint renders עָלַל literally through its vineyard-gleaning metaphor (ἐπιφύλλισον … ὃν τρόπον ἐποίησαν ἐπιφυλλίδα) and shifts the second verb to third person plural (‘as they gleaned’). Zion does not ask for vindication based on innocence—she again confesses כָּל־פְּשָׁעָי (‘all my transgressions’, H6588)—but asks for impartial covenant justice against gloating oppressors. The chapter closes on a quiet qinah dying fall with דַוָּי (‘faint / sick’, H1742, echoing דָּוָה in v. 13).
 - *Septuagint (Swete LXX):* `Θαύ. Εἰσέλθοι πᾶσα ἡ κακία αὐτῶν κατὰ πρόσωπόν σου, καὶ ἐπιφύλλισον αὐτοῖς ὃν τρόπον ἐποίησαν ἐπιφυλλίδα περὶ πάντων τῶν ἁμαρτημάτων μου, ὅτι πολλοὶ οἱ στεναγμοί μου, καὶ ἡ καρδία μου λυπεῖται.`
 
@@ -228,7 +228,7 @@
 
 - **Analytical (OAV):** How the Lord beclouds in his anger / Daughter Zion! / He has hurled from heavens [to] earth / [the] splendor of Israel, / and has not remembered [the] footstool of his feet / in [the] day of his anger.
 - **Literary (OLV):** How the Lord has wrapped in dark cloud / Daughter Zion in his anger! / He has hurled from heaven to earth / the splendor of Israel, / forgetting even his footstool / on the day of his anger.
-- **Dynamic (ODV):** How the Lord has blanketed Daughter Zion / under the storm cloud of his anger! / He has flung Israel’s glory / from the heights of heaven to the ground, / and on the day of his wrath / he showed no regard for his temple footstool.
+- **Dynamic (ODV):** How the Lord shrouded Daughter Zion / under the cloud of his anger! / He hurled Israel’s splendor / from heaven to earth. / On the day of his wrath, / he forgot his temple footstool.
 - *Exegetical Note:* Aleph stanza (1 of 22) opening the second alphabetic acrostic dirge, structured in three limping qinah (3+2) bicola per verse (except four bicola at v. 19) and notably reversing the sequence of Ayin and Pe at vv. 16–17 (Pe before Ayin, in contrast to chapter 1). Opens with the identical dirge cry אֵיכָה (‘How!’, H349) that began 1:1 and returns at 4:1. Hiphil imperfect יָעִיב (עוּב H5743, a biblical hapax legomenon; Septuagint ἐγνόφωσεν ‘shrouded in gloom’) evokes a darkening storm cloud of divine judgment. Standalone אֲדֹנָי (‘Lord’, H136; 7 occurrences in chapter 2: vv. 1, 2, 5, 7, 18, 19, 20) is set off by a Masoretic paseq. The phrase הֲדֹם־רַגְלָיו (‘footstool of his feet’, H1916 + H7272) designates the Jerusalem temple and the ark of the covenant (compare Ps 99:5; 132:7; 1 Chr 28:2). Textually, the Septuagint transfers the closing phrase בְּיוֹם אַפּוֹ (‘on the day of his anger’) to open v. 2.
 - *Septuagint (Swete LXX):* `Ἄλεφ. Πῶς ἐγνόφωσεν ἐν ὀργῇ αὐτοῦ Κύριος τὴν θυγατέρα Σειών· κατέρριψεν ἐξ οὐρανοῦ εἰς γῆν δόξασμα Ἰσραήλ, καὶ οὐκ ἐμνήσθη ὑποποδίου ποδῶν αὐτοῦ.`
 
@@ -238,7 +238,7 @@
 - *Ketiv/Qere:* Ketiv `לא` / Qere `וְלֹא`
 - **Analytical (OAV):** The Lord has swallowed-up and has not spared / all [the] pastures of Jacob; / he has torn-down in his wrath / [the] strongholds of Daughter Judah. / He has brought [them] to the ground; he has profaned / [the] kingdom and its princes.
 - **Literary (OLV):** The Lord has swallowed up without sparing / all the dwellings of Jacob; / in his fury he has torn down / the strongholds of Daughter Judah. / He has brought them down to the ground; / he has profaned the kingdom and its princes.
-- **Dynamic (ODV):** Without mercy, the Lord has swallowed up / every dwelling place in Jacob; / in his blazing wrath he has demolished / the fortified towns of Daughter Judah. / He has smashed them to the dust / and disgraced the kingdom along with its rulers.
+- **Dynamic (ODV):** Without mercy, the Lord swallowed up / every home in Jacob. / In his fury he tore down / the strongholds of Daughter Judah. / He smashed them to the ground / and disgraced the kingdom and its rulers.
 - *Exegetical Note:* Bet stanza. Masoretic Ketiv/Qere pair: the Ketiv reads asyndetic לא (‘not’, mirrored by Septuagint οὐ φεισάμενος ‘not sparing’), while the Qere adds the conjunction וְלֹא (‘and did not spare’); the translation follows the Qere. Introduces two relentless motifs of chapter 2: Piel בִּלַּע (בָּלַע H1104, ‘swallow up / engulf’, recurring at vv. 5 bis, 8, 16) and לֹא חָמַל (חָמַל H2550, ‘did not spare’, recurring at vv. 17, 21). Plural נְאוֹת יַעֲקֹב (נָאָה H4999, ‘pastures / settlements of Jacob’) contrasts rural homelands with the fortified cities (מִבְצְרֵי, H4013) of Judah. Piel חִלֵּל (חָלַל H2490, ‘profane / desecrate’) deliberately echoes the royal lament of Ps 89:40 [EV 89:39], depicting the stripping of sacred covenant status from the Davidic crown and its officials (שָׂרֶיהָ, H8269).
 - *Septuagint (Swete LXX):* `Βήθ. Ἐν ἡμέρᾳ ὀργῆς αὐτοῦ κατεπόντισεν Κύριος, οὐ φεισάμενος· πάντα τὰ ὡραῖα Ἰακὼβ καθεῖλεν ἐν θυμῷ αὐτοῦ, τὰ ὀχυρώματα τῆς θυγατρὸς Ἰούδα ἐκόλλησεν εἰς τὴν γῆν, ἐβεβήλωσεν βασιλέας αὐτῆς καὶ ἄρχοντας αὐτῆς.`
 
@@ -247,7 +247,7 @@
 
 - **Analytical (OAV):** He has cut-off in [the] fierceness of anger / every horn of Israel; / he has drawn-back his right-hand / from before [the] enemy. / And he burned in Jacob like a fire of flame, / consuming all-around.
 - **Literary (OLV):** In fierce anger he has cut down / every horn of Israel; / he has withdrawn his right hand / in the face of the enemy. / He has blazed through Jacob like a raging fire / that devours on every side.
-- **Dynamic (ODV):** In his blazing fury he shattered / all the strength of Israel; / he pulled back his protecting right hand / as the enemy advanced. / He burned through Jacob like a wildfire / devouring everything on every side.
+- **Dynamic (ODV):** In fierce anger he shattered / every horn of Israel. / He pulled back his right hand / before the enemy. / He blazed through Jacob like fire / devouring on every side.
 - *Exegetical Note:* Gimel stanza. Qal perfect גָּדַע (H1438, ‘hew off / cut down’; Codex Vaticanus reads Συνεκάλεσεν ‘he summoned’, an inner-Greek corruption of συνέκλασεν ‘shattered’) targets כֹּל קֶרֶן יִשְׂרָאֵל (‘every horn of Israel’, קֶרֶן H7161, classic Near Eastern symbol of royal and military power, inverted in v. 17 when God exalts the horn of Zion’s adversaries). Codex Leningradensis marks בָּֽחֳרִי with an anomalous meteg under the bet (qamets-hatuf before chatef-qamets, without maqqef; compare Exod 11:8 בָּחֳרִי־אָף), paired here with the noun אַף (‘anger’, H639). Withdrawing his right hand (הֵשִׁיב אָחוֹר יְמִינוֹ) reverses Israel’s plea for divine intervention (compare Ps 74:11). The verb וַיִּבְעַר derives from בָּעַר I (H1197, ‘burn / blaze’, not its homograph ‘be brutish’).
 - *Septuagint (Swete LXX):* `Γίμελ. Συνεκάλεσεν ἐν ὀργῇ θυμοῦ αὐτοῦ πᾶν κέρας Ἰσραήλ, ἀπέστρεψεν ὀπίσω δεξιὰν αὐτοῦ ἀπὸ προσώπου ἐχθροῦ, καὶ ἀνῆψεν ἐν Ἰακὼβ ὡς πῦρ φλόγα, καὶ κατέφαγεν πάντα τὰ κύκλῳ.`
 
@@ -256,7 +256,7 @@
 
 - **Analytical (OAV):** He has bent his bow like an enemy, / poised [with] his right-hand like an adversary, / and he has slain / all [the] delights of [the] eye. / In [the] tent of Daughter Zion / he has poured-out his fury like fire.
 - **Literary (OLV):** He has bent his bow like an enemy, / his right hand poised like a foe, / and he has slaughtered / all who were a delight to the eye. / In the tent of Daughter Zion / he has poured out his fury like fire.
-- **Dynamic (ODV):** He strung his bow like a hostile warrior / and stood ready with his right hand like an adversary. / He struck down everyone / who was a joy to look upon. / Upon the dwelling of Daughter Zion / he poured out his wrath like fire.
+- **Dynamic (ODV):** He bent his bow like an enemy, / right hand poised like a foe. / He struck down everyone / who delighted the eye. / On the tent of Daughter Zion, / he poured out his fury like fire.
 - *Exegetical Note:* Dalet stanza. Intensifies the military imagery of v. 3: God not only withdraws his right hand from defending Israel but turns it as a warrior’s weapon against her. The verb דָּרַךְ (H1869, ‘tread / bend a bow’ by stepping on it to string it) pairs with Niphal participle נִצָּב (נָצַב H5324, ‘stationed / poised’) taking יְמִינוֹ (‘his right hand’) as an accusative of specification alongside כְּצָר (‘like an adversary’, צַר H6862). The construct phrase מַחֲמַדֵּי־עָיִן (מַחְמָד H4261 + עַיִן H5869 ‘eye’; compare Ezek 24:16, 25; Septuagint adds ‘my eyes’) refers to Zion’s cherished youth and loved ones. The poetic expression אֹהֶל בַּת־צִיּוֹן (‘tent of Daughter Zion’) evokes both her dwelling place and the sanctuary tradition, flooded by חֲמָתוֹ (‘his fury / fierce heat’, H2534).
 - *Septuagint (Swete LXX):* `Δάλεθ. Ἐνέτεινεν τόξον αὐτοῦ ὡς ἐχθρὸς ὑπεναντίος, ἐστερέωσεν δεξιὰν αὐτοῦ ὡς ὑπεναντίος, καὶ ἀπέκτεινεν πάντα τὰ ἐπιθυμήματα ὀφθαλμῶν μου ἐν σκηνῇ θυγατρὸς Σειών, ἐξέχεεν ὡς πῦρ τὸν θυμὸν αὐτοῦ.`
 
@@ -265,7 +265,7 @@
 
 - **Analytical (OAV):** The Lord has become like an enemy; / he has swallowed-up Israel. / He has swallowed-up all her citadels; / he has ruined his strongholds. / And he has multiplied in Daughter Judah / mourning and moaning.
 - **Literary (OLV):** The Lord has become like an enemy; / he has swallowed up Israel. / He has swallowed up all her palaces / and laid waste his strongholds. / He has multiplied in Daughter Judah / mourning and moaning.
-- **Dynamic (ODV):** The Lord himself has become like an enemy / and swallowed Israel whole. / He has devoured all her palaces / and demolished Israel’s fortified cities. / Throughout Daughter Judah he has piled up / endless mourning and wailing.
+- **Dynamic (ODV):** The Lord became like an enemy / and swallowed Israel up. / He devoured all her palaces / and ruined his strongholds. / In Daughter Judah he multiplied / mourning and wailing.
 - *Exegetical Note:* He stanza. Standalone אֲדֹנָי (‘Lord’, H136) is followed by a Masoretic paseq, underscoring the shocking theological confession הָיָה אֲדֹנָי כְּאוֹיֵב (‘the Lord has become like an enemy’). Repeated Piel בִּלַּע (‘swallowed up’, H1104) links v. 2 to vv. 5, 8, and 16. Note the fluid poetic shift in pronominal suffixes from feminine singular אַרְמְנוֹתֶיהָ (‘her citadels/palaces’, referring to Zion/Judah) to masculine singular מִבְצָרָיו (‘his strongholds’, referring back to Israel). The closing bicolon employs the striking alliterative hendiadys תַּאֲנִיָּה וַאֲנִיָּה (taʾăniyyâ waʾăniyyâ, H8386 + H592, ‘mourning and moaning/lamentation’, identical to Isa 29:2); the Septuagint reads ταπεινουμένην καὶ τεταπεινωμένην (‘humbled and thoroughly humbled’), deriving the nouns from עָנָה (‘humble’) rather than אָנָה (‘mourn’).
 - *Septuagint (Swete LXX):* `Ἥ. Ἐγενήθη Κύριος ὡς ἐχθρός, κατεπόντισεν Ἰσραήλ· κατεπόντισεν τὰς βάρεις αὐτῆς, διέφθειρεν τὰ ὀχυρώματα αὐτοῦ καὶ ἐπλήθυνεν τῇ θυγατρὶ ⸂⸆⸃ Ἰούδα ταπεινουμένην καὶ τεταπεινωμένην.`
 
@@ -274,7 +274,7 @@
 
 - **Analytical (OAV):** And he has torn-down violently like a garden his booth; / he has ruined his appointed-place-of-meeting. / YHWH has caused-to-be-forgotten in Zion / appointed-festival and Sabbath, / and he has spurned in [the] indignation of his anger / king and priest.
 - **Literary (OLV):** He has torn down his booth like a garden shelter; / he has destroyed his place of appointed meeting. / Yahweh has made Zion forget / both appointed festival and Sabbath; / in his fierce indignation he has spurned / both king and priest.
-- **Dynamic (ODV):** He ripped apart his temple as easily as a garden hut / and demolished his sacred meeting place. / Yahweh has erased from Zion’s memory / both sacred festival and Sabbath; / in his burning indignation he has cast aside / both king and priest.
+- **Dynamic (ODV):** He tore down his booth like a garden hut / and destroyed his meeting place. / Yahweh made Zion forget / appointed festival and Sabbath. / In fierce indignation he rejected / both king and priest.
 - *Exegetical Note:* Vav stanza. First occurrence of the covenant name יְהוָה (H3068) in chapter 2 (7 occurrences in chapter 2: vv. 6, 7, 8, 9, 17, 20, 22), marked here by a Masoretic paseq. The hapax noun שֻׂכּוֹ (שֹׂךְ H7900, ‘his booth / thicket-pavilion’, compare Ps 76:3 [EV 76:2] and Isa 1:8) portrays the grand Jerusalem temple dismantled by Yahweh himself as effortlessly as a temporary garden watch-hut (כַּגַּן; the Septuagint reads ὡς ἄμπελον ‘like a vine’, reflecting כַּגֶּפֶן). Deliberate wordplay links מוֹעֲדוֹ (‘his appointed meeting place’, the sanctuary) with מוֹעֵד (‘appointed festival’, H4150) in the very next clause, silenced alongside שַׁבָּת (‘Sabbath’, H7676) by Piel causative שִׁכַּח (‘caused to be forgotten’). Both sacred offices—king and priest—are spurned together (the Septuagint adds a third title, καὶ ἄρχοντα ‘and ruler’).
 - *Septuagint (Swete LXX):* `Οὐαύ. Καὶ διεπέτασεν ὡς ἄμπελον τὸ σκήνωμα αὐτοῦ, διέφθειρεν ἑορτὴν αὐτοῦ· ἐπελάθετο Κύριος ἃ ἐποίησεν ἐν Σειὼν ἑορτῆς καὶ σαββάτου, καὶ παρώξυνεν ἐνβριμήματι ὀργῆς αὐτοῦ βασιλέα καὶ ἱερέα καὶ ἄρχοντα.`
 
@@ -283,7 +283,7 @@
 
 - **Analytical (OAV):** The Lord has rejected his altar; / he has repudiated his sanctuary. / He has delivered-up into [the] hand of [the] enemy / [the] walls of her citadels. / A shout they gave in [the] house of YHWH / as on a day of appointed-festival.
 - **Literary (OLV):** The Lord has cast off his altar / and disowned his sanctuary; / he has handed over to the enemy / the walls of her citadels. / They raised a clamor in the house of Yahweh / as on a day of appointed feast.
-- **Dynamic (ODV):** The Lord has abandoned his own altar / and rejected his holy sanctuary. / He handed the walls of her palaces / straight into enemy hands. / The invaders roared inside Yahweh’s temple / like crowds celebrating a festival day.
+- **Dynamic (ODV):** The Lord abandoned his altar / and disowned his sanctuary. / He handed the walls of her palaces / into enemy hands. / They roared in Yahweh’s house / as on a festival day.
 - *Exegetical Note:* Zayin stanza, pairing both standalone אֲדֹנָי (‘Lord’, H136, followed by a Masoretic paseq) and the Tetragrammaton יְהוָה (H3068) within the same stanza (compare v. 20). Rare Piel נִאֵר (נָאַר H5010, ‘abhor / repudiate / disown’) occurs elsewhere in the Hebrew Bible only in Ps 89:40 [EV 89:39], reinforcing the psalm’s intertextual presence alongside חִלֵּל in v. 2. Hiphil הִסְגִּיר (סָגַר H5462, ‘shut up / deliver over’) assigns direct agency to the Lord. In the third bicolon, בְּבֵית־יְהוָה (‘in the house of Yahweh’, בַּיִת H1004; the Septuagint omits Κυρίου after ἐν οἴκῳ) creates haunting irony (compare Ps 74:4): enemy battle cries echo through the temple courts like the joyful tumult of a festival day (כְּיוֹם מוֹעֵד).
 - *Septuagint (Swete LXX):* `Ζάιν. Ἀπώσατο Κύριος θυσιαστήριον αὐτοῦ, ἀπετίναξεν ἁγίασμα αὐτοῦ, συνέτριψεν ἐν χειρὶ αὐτοῦ τεῖχος βάρεων αὐτῆς· φωνὴν ἔδωκαν ἐν οἴκῳ ὡς ἐν ἡμέρᾳ ἑορτῆς.`
 
@@ -292,7 +292,7 @@
 
 - **Analytical (OAV):** YHWH purposed to destroy / [the] wall of Daughter Zion. / He stretched-out [the] measuring-line; / he did not draw-back his hand from swallowing-up. / And he caused rampart and wall to mourn; / together they languish.
 - **Literary (OLV):** Yahweh resolved to destroy / the wall of Daughter Zion. / He stretched tight the measuring cord; / he did not pull back his hand from devouring. / He made rampart and wall mourn; / together they waste away.
-- **Dynamic (ODV):** Yahweh resolved to tear down / the city wall of Daughter Zion. / He stretched out a surveyor’s line for demolition / and refused to pull back his hand from devastation. / He made both outer rampart and inner wall grieve; / together they collapsed into ruin.
+- **Dynamic (ODV):** Yahweh resolved to destroy / the wall of Daughter Zion. / He stretched out the measuring line / and kept devouring. / He made rampart and wall mourn. / Together they collapsed.
 - *Exegetical Note:* Chet stanza. Opens with Qal חָשַׁב (H2803, ‘plan / purpose / devise’) followed by יְהוָה (H3068) and a Masoretic paseq; the Septuagint renders Καὶ ἐπέστρεψεν (‘and he turned’), reading וַיָּשָׁב and obscuring the Chet acrostic initial. Stretching out the קָו (‘measuring cord / plumb line’, H6957) is an ironic reversal of construction imagery into calculated architectural demolition (compare 2 Kgs 21:13; Isa 34:11). Infinitive construct מִבַּלֵּעַ (‘from swallowing up’, בָּלַע H1104) reprises the consuming motif of vv. 2 and 5. In the final bicolon, Hiphil וַיַּאֲבֶל (‘he caused to mourn’, אָבַל H56) personifies the outer fortification (חֵל H2426, ‘rampart / forewall’) and main wall (חוֹמָה H2346), which languish together (Pulal אֻמְלָלוּ, אָמַל H535), anticipating the direct address to Zion’s wall in v. 18.
 - *Septuagint (Swete LXX):* `Ἥθ. Καὶ ἐπέστρεψεν διαφθεῖραι τεῖχος θυγατρὸς Σειών· ἐξέτεινεν μέτρον, οὐκ ἐπέστρεψεν χεῖρα αὐτοῦ ἀπὸ καταπατήματος, καὶ ἐπένθησεν τὸ προτείχισμα, καὶ τεῖχος ὁμοθυμαδὸν ἠσθένησεν.`
 
@@ -301,7 +301,7 @@
 
 - **Analytical (OAV):** Her gates have sunk into the earth; / he has destroyed and shattered her bars. / Her king and her princes [are] among the nations; / there is no instruction. / Also her prophets / do not find a vision from YHWH.
 - **Literary (OLV):** Her gates have sunk into the ground; / he has ruined and shattered her bars. / Her king and her princes are among the nations; / there is no instruction left. / Her prophets as well / receive no vision from Yahweh.
-- **Dynamic (ODV):** Her city gates have sunk beneath the rubble; / he has broken and smashed their locking bars. / Her king and officials are exiled among foreign nations; / priestly instruction has ceased. / Even her prophets / find no vision coming from Yahweh.
+- **Dynamic (ODV):** Her gates sank into the rubble. / He shattered their bars. / Her king and officials live among nations. / Instruction is gone. / Her prophets receive / no vision from Yahweh.
 - *Exegetical Note:* Tet stanza. Depicts the collapse of every pillar of Judah’s civic and spiritual order (compare Ezek 7:26): fortified gates sunk beneath debris (טָבְעוּ בָאָרֶץ, טָבַע H2883) with shattered bars (בְּרִיחֶיהָ, H1280), king and officials carried into exile (בַגּוֹיִם), the silence of priestly תּוֹרָה (‘instruction / Torah / law’, H8451; Septuagint νόμος), and the cessation of prophetic חָזוֹן (‘vision’, H2377) from יְהוָה (H3068). The three traditional organs of covenant guidance—king, priest (Torah), and prophet (vision)—are extinguished simultaneously.
 - *Septuagint (Swete LXX):* `Τήθ. Ἐνεπάγησαν εἰς γῆν πύλαι αὐτῆς· ἀπώλεσεν καὶ συνέτριψεν μοχλοὺς αὐτῆς, βασιλέα αὐτῆς καὶ ἄρχοντας αὐτῆς ἐν τοῖς ἔθνεσιν· οὐκ ἔστιν νόμος, καί γε προφῆται αὐτῆς οὐκ εἶδον ὅρασιν παρὰ Κυρίου.`
 
@@ -310,7 +310,7 @@
 
 - **Analytical (OAV):** They sit on the ground, they keep-silent, / [the] elders of Daughter Zion; / they have cast-up dust upon their head, / they have girded-on sackcloth. / They have bowed to the ground their head, / [the] virgins of Jerusalem.
 - **Literary (OLV):** They sit upon the ground in silence, / the elders of Daughter Zion; / they have thrown dust upon their heads / and wrapped themselves in sackcloth. / They have bowed their heads to the ground, / the young women of Jerusalem.
-- **Dynamic (ODV):** The elders of Daughter Zion / sit silently upon the bare ground; / they have heaped dust on their heads / and dressed themselves in sackcloth. / The young women of Jerusalem / hang their heads all the way to the earth.
+- **Dynamic (ODV):** The elders of Daughter Zion / sit silently on the ground. / They throw dust on their heads / and put on sackcloth. / The young women of Jerusalem / bow their heads to the ground.
 - *Exegetical Note:* Yod stanza, closing the first movement of chapter 2 in stunned stillness. The opening verb pair יֵשְׁבוּ לָאָרֶץ יִדְּמוּ uses Qal imperfects to portray an ongoing tableau of mourning; יִדְּמוּ derives from דָּמַם I (H1826, ‘be silent / still’, matching Septuagint ἐσιώπησαν ‘kept silent’, not the homograph ‘wail’). Traditional mourning rites—sitting on the ground, throwing עָפָר (‘dust’, H6083) on the head (רֹאשׁ H7218), and wearing שַׂקִּים (‘sackcloth’, H8242)—unite the oldest leaders and the youngest women (בְּתוּלֹת יְרוּשָׁלִָם). In the final line the Septuagint renders רֹאשָׁן (‘their head’) as ἀρχηγοὺς παρθένους (‘leading virgins’), misreading the singular distributive noun ‘head’ as ‘chief’.
 - *Septuagint (Swete LXX):* `Ἰώδ. Ἐκάθισαν εἰς τὴν γῆν, ἐσιώπησαν πρεσβύτεροι θυγατρὸς Σειών, ἀνεβίβασαν χοῦν ἐπὶ τὴν κεφαλὴν αὐτῶν, περιεζώσαντο σάκκους, κατήγαγον εἰς γῆν ἀρχηγοὺς παρθένους ἐν Ἰερουσαλήμ.`
 
@@ -321,7 +321,7 @@
 
 - **Analytical (OAV):** Spent with tears [are] my eyes, / my inward-parts churn; / my liver is poured-out to the ground / over [the] shattering of [the] daughter of my people, / as child and nursing-infant grow-faint / in [the] plazas of [the] city.
 - **Literary (OLV):** My eyes are spent with weeping, / my inward parts are churning; / my liver is poured out on the ground / over the ruin of the daughter of my people, / as child and nursing infant faint away / in the squares of the city.
-- **Dynamic (ODV):** My eyes are worn out from crying, / and my stomach churns in grief; / my very heart feels poured out on the ground / over the destruction of my dear people, / as young children and nursing babies collapse / in the open squares of the city.
+- **Dynamic (ODV):** My eyes are spent from weeping, / and my insides churn. / My heart feels poured out on the ground / over my ruined people. / Children and nursing infants faint / in the city squares.
 - *Exegetical Note:* Kaf stanza, where the third-person narrator breaks into raw first-person anguish. Opening Qal perfect כָּלוּ (כָּלָה H3615, ‘are spent / fail’) with עֵינַי (‘my eyes’, עַיִן H5869) pairs with the rare Pealal reduplicated verb חֳמַרְמְרוּ (‘churn / ferment’, חָמַר H2560, echoing 1:20). The visceral idiom נִשְׁפַּךְ לָאָרֶץ כְּבֵדִי (‘my liver is poured out to the ground’, כָּבֵד H3516 ‘liver’, regarded in ancient Israel as a vital seat of emotion alongside heart and inward parts) conveys total physical and emotional collapse; the Septuagint renders ἡ δόξα μου (‘my glory’), vocalizing the consonants as כְּבוֹדִי. The phrase שֶׁבֶר בַּת־עַמִּי (‘shattering/fracture of the daughter of my people’, עַם H5971) closely echoes Jer 8:21. Niphal infinitive בֵּעָטֵף derives from עָטַף III (H5848, ‘grow faint / feeble from hunger’, recurring in vv. 12 and 19, distinct from homograph ‘clothe/envelop’).
 - *Septuagint (Swete LXX):* `Χάφ. Ἐξέλειπον ἐν δάκρυσιν οἱ ὀφθαλμοί μου, ἐταράχθη ἡ καρδία μου, ἐξεχύθη εἰς τὴν γῆν ἡ δόξα μου, ἐπὶ τὸ σύντριμμα τῆς θυγατρὸς λαοῦ μου, ἐν τῷ ἐκλιπεῖν νήπιον καὶ θηλάζοντα ἐν πλατείαις πόλεως.`
 
@@ -330,7 +330,7 @@
 
 - **Analytical (OAV):** To their mothers they keep-saying, / “Where [is] grain and wine?” / as they faint-away like the wounded / in [the] plazas of [the] city, / as their life pours-itself-out / into [the] bosom of their mothers.
 - **Literary (OLV):** They cry out to their mothers, / “Where is grain and wine?” / as they collapse like the wounded / in the squares of the city, / as their life drains away / in their mothers’ arms.
-- **Dynamic (ODV):** They keep pleading with their mothers, / “Where is food and drink?” / as they stagger and fall like wounded soldiers / in the city squares, / and breathe their last / in their mothers’ embrace.
+- **Dynamic (ODV):** They cry to their mothers, / “Where is grain and wine?” / They collapse like the wounded / in the city squares, / breathing their last / in their mothers’ arms.
 - *Exegetical Note:* Lamed stanza, among the most harrowing vignettes in biblical poetry. Iterative imperfect יֹאמְרוּ (‘they keep saying’) captures starving children repeating their plea for דָּגָן וָיָיִן (‘grain and wine’, H1715 + H3196, everyday staples of bread and drink). Hithpael infinitive בְּהִתְעַטְּפָם (‘as they faint away’, עָטַף III H5848) intensifies v. 11 and compares dying infants to battlefield casualties (כֶּחָלָל, חָלָל I H2491 ‘pierced / mortally wounded’, matching Septuagint ὡς τραυματίας ‘like wounded men’, distinct from homograph חָלָל II ‘profaned’). Hithpael בְּהִשְׁתַּפֵּךְ נַפְשָׁם (‘as their life pours itself out’, שָׁפַךְ H8210 + נֶפֶשׁ H5315) poignantly mirrors the poet’s own poured-out grief in v. 11 (נִשְׁפַּךְ) and prepares for the call to pour out the heart in prayer in v. 19 (שִׁפְכִי).
 - *Septuagint (Swete LXX):* `Λάβδ. Ταῖς μητράσιν αὐτῶν εἶπαν Ποῦ σῖτος καὶ οἶνος; ἐν τῷ ἐκλύεσθαι αὐτοὺς ὡς τραυματίας ἐν πλατείαις πόλεως, ἐν τῷ ἐκχεῖσθαι ψυχὰς αὐτῶν εἰς κόλπον μητέρων αὐτῶν.`
 
@@ -339,7 +339,7 @@
 
 - **Analytical (OAV):** What can I testify for you? What can I liken to you, / O Daughter Jerusalem? / What can I match to you that I may comfort you, / Virgin Daughter Zion? / For great as the sea [is] your shattering; / who can heal you?
 - **Literary (OLV):** What can I say for you? To what can I compare you, / O Daughter Jerusalem? / To what can I liken you so that I might comfort you, / Virgin Daughter Zion? / For your wound is as vast as the sea; / who can heal you?
-- **Dynamic (ODV):** What words can I offer you? What can I compare you to, / O Daughter Jerusalem? / What equal grief can I point to that might bring you comfort, / Virgin Daughter Zion? / Your devastation is as deep and wide as the sea; / who could ever heal you?
+- **Dynamic (ODV):** What can I say to you? What can I compare you to, / O Daughter Jerusalem? / What can I liken you to for comfort, / Virgin Daughter Zion? / Your wound is wide as the sea. / Who can heal you?
 - *Exegetical Note:* Mem stanza, shifting from eyewitness grief to direct second-person consolation attempted toward Zion. The opening verb אֲעִידֵךְ (Hiphil imperfect of עוּד H5749, ‘testify / cite as witness / solemnly say’, supported by Septuagint Τί μαρτυρήσω σοι) stands in parallel with Piel אֲדַמֶּה (‘liken / compare’, H1819) and Hiphil אַשְׁוֶה (‘equal / match’, H7737; the Septuagint reads τίς σώσει ‘who will save?’, confusing the root with יָשַׁע). Notice the rare articular vocative construct הַבַּת יְרוּשָׁלִַם (‘O Daughter Jerusalem’). In the third bicolon, the Masoretic simile גָדוֹל כַּיָּם שִׁבְרֵךְ (‘vast as the sea is your shattering/fracture’, H7667) evokes an abyss beyond human remedy (compare Jer 30:12–13); the Septuagint reads ποτήριον συντριβῆς σου (‘cup of your shattering’), mistaking כַּיָּם (‘like the sea’) for כּוֹס (‘cup’).
 - *Septuagint (Swete LXX):* `Μήμ. Τί μαρτυρήσω σοι ἢ τί ὁμοιώσω σοι, θύγατερ Ἰερουσαλήμ; τίς σώσει καὶ παρακαλέσει σε, παρθένος θύγατερ Σειών; ὅτι ἐμεγαλύνθη ποτήριον συντριβῆς σου· τίς ἰάσεταί σε;`
 
@@ -349,7 +349,7 @@
 - *Ketiv/Qere:* Ketiv `שביתך` / Qere `שְׁבוּתֵךְ`
 - **Analytical (OAV):** Your prophets envisioned for you / emptiness and whitewash, / and they did not uncover your iniquity / to turn-back your captivity, / but they envisioned for you / oracles of emptiness and enticements.
 - **Literary (OLV):** Your prophets saw visions for you / that were empty and deceptive; / they did not expose your iniquity / to turn back your captivity, / but saw visions for you / of empty and misleading oracles.
-- **Dynamic (ODV):** Your prophets claimed to see visions for you / that were hollow and worthless; / they refused to expose your guilt / in time to avert your exile. / Instead, the messages they delivered / were false promises that led you astray.
+- **Dynamic (ODV):** Your prophets saw visions for you / that were hollow and worthless. / They failed to expose your iniquity / to avert your captivity. / They saw false oracles for you / that led you astray.
 - *Exegetical Note:* Nun stanza, indicting Jerusalem’s court prophets (compare Jer 14:14; 23:16; Ezek 13:10–15). The pair שָׁוְא וְתָפֵל (‘emptiness/falsehood and whitewash/insipidity’, H7723 + H8602, the exact word Ezekiel uses for flimsy plaster whitewash over a crumbling wall) exposes smooth, flattering prophecy that concealed Judah’s עָוֺן (‘iniquity / guilt’, H5771). Masoretic Ketiv/Qere pair: the Ketiv writes שביתך (šĕbîtēk, ‘your captivity’), whereas the Qere reads שְׁבוּתֵךְ (šĕbûtēk, H7622, in the classical idiom לְהָשִׁיב שְׁבוּתֵךְ ‘to turn back your captivity / restore your fortunes’, matched by Septuagint τοῦ ἐπιστρέψαι αἰχμαλωσίαν σου); the translation follows the Qere. The closing hapax plural מַדּוּחִים (מַדּוּחַ H4065, from נָדַח ‘thrust away / entice astray’; Septuagint ἐξώσματα ‘expulsions’) condemns hollow prophetic burdens (מַשְׂאוֹת, H4864) that lured Judah into banishment.
 - *Septuagint (Swete LXX):* `Νούν. Προφῆταί σου εἴδοσάν σοι μάταια καὶ ἀφροσύνην, ⸆ καὶ οὐκ ἀπεκάλυψαν ἐπὶ τὴν ἀδικίαν σου τοῦ ἐπιστρέψαι αἰχμαλωσίαν σου, καὶ εἴδοσάν σοι λήμματα μάταια καὶ ἐξώσματα.`
 
@@ -358,7 +358,7 @@
 
 - **Analytical (OAV):** They clap their palms against you, / all passers-by of [the] road; / they hiss and wag their head / at Daughter Jerusalem: / “Is this the city of which they used-to-say, ‘Perfection of beauty, / joy of all the earth’?”
 - **Literary (OLV):** All who pass along the road / clap their hands at you in derision; / they hiss and shake their heads / at Daughter Jerusalem: / “Is this the city they called ‘The perfection of beauty, / the joy of all the earth’?”
-- **Dynamic (ODV):** Everyone who travels past / claps their hands in mockery at you; / they whistle in scorn and shake their heads / at Daughter Jerusalem: / “Is this really the city people used to call / ‘Perfection of beauty, joy of the whole earth’?”
+- **Dynamic (ODV):** All who pass by / clap their hands in mockery. / They hiss and shake their heads / at Daughter Jerusalem: / “Is this the city they called / ‘Perfection of beauty, joy of all the earth’?”
 - *Exegetical Note:* Samekh stanza. The very passersby (כָּל־עֹבְרֵי דֶרֶךְ) to whom Zion appealed for pity in 1:12 now respond with gestures of contempt: clapping hands (סָפְקוּ כַּפַּיִם, H5606), hissing or whistling (שָׁרְקוּ, H8319, compare 1 Kgs 9:8; Jer 19:8), and wagging their heads (וַיָּנִעוּ רֹאשָׁם, H5128 + H7218 ‘head’, compare Ps 22:8 [EV 22:7]). Their taunt echoes Jerusalem’s proud Zion hymns—combining כְּלִילַת יֹפִי (‘perfection of beauty’, echoing מִכְלַל־יֹפִי in Ps 50:2) with מָשׂוֹשׂ לְכָל־הָאָרֶץ (‘joy of all the earth’, echoing מְשׂוֹשׂ כָּל־הָאָרֶץ in Ps 48:3 [EV 48:2])—to sharpen the agony of fallen glory. Notice the late or poetic relative prefix שֶׁ־ on שֶׁיֹּאמְרוּ (recurring at v. 16).
 - *Septuagint (Swete LXX):* `Σάμχ. Ἐκρότησαν ἐπὶ σὲ χεῖρας πάντες οἱ παραπορευόμενοι ὁδόν, ἐσύρισαν καὶ ἐκίνησαν τὴν κεφαλὴν αὐτῶν ἐπὶ τὴν θυγατέρα Ἰερουσαλήμ· αὕτη ἡ πόλις, ἐροῦσιν, στέφανος εὐφροσύνης πάσης τῆς γῆς.`
 
@@ -367,7 +367,7 @@
 
 - **Analytical (OAV):** They open-wide their mouth against you, / all your enemies; / they hiss and gnash [their] teeth; / they say, “We have swallowed [her] up! / Surely this [is] the day we waited-for; / we have found [it], we have seen [it]!”
 - **Literary (OLV):** All your enemies open wide / their mouths against you; / they hiss and grind their teeth, / crying, “We have swallowed her up! / This is surely the day we longed for; / we have found it; we have seen it!”
-- **Dynamic (ODV):** All your enemies jeer at you / with mouths stretched wide; / they hiss and grind their teeth, / boasting, “We have swallowed her whole! / This is the very day we waited for; / we have found it, we have seen it with our own eyes!”
+- **Dynamic (ODV):** All your enemies open / their mouths against you. / They hiss and grind their teeth, / “We swallowed her up! / This is the day we waited for. / We found it! We saw it!”
 - *Exegetical Note:* Pe stanza—standing BEFORE Ayin (v. 17) in the transposed Pe–Ayin alphabetic sequence that characterizes chapters 2, 3, and 4 of the Masoretic text (in contrast to the standard Ayin–Pe order of Masoretic chapter 1, though Qumran 4QLam also exhibits Pe–Ayin in chapter 1). Strikingly, the Septuagint (Codex Vaticanus) prints the Greek letter heading Ἄιν (Ayin) above v. 16 and Φή (Pe) above v. 17, preserving the standard alphabet labels even though its translated text follows the Hebrew Pe–Ayin order of the verses. The foes’ boast בִּלָּעְנוּ (‘we have swallowed [her] up’, Piel of בָּלַע H1104; Septuagint supplies αὐτήν ‘her’) echoes the Lord’s own swallowing up of Zion in vv. 2, 5, and 8, followed by breathless staccato asyndeton: מָצָאנוּ רָאִינוּ (‘we have found, we have seen!’).
 - *Septuagint (Swete LXX):* `Ἄιν. Διήνοιξαν ἐπὶ σὲ στόμα αὐτῶν πάντες οἱ ἐχθροί σου, ἐσύρισαν καὶ ἔβρυξαν ὀδόντας, καὶ εἶπαν Κατεπίομεν αὐτήν· πλὴν αὕτη ἡ ἡμέρα ἣν προσεδοκῶμεν, εὕρομεν αὐτήν, ἴδομεν.`
 
@@ -376,7 +376,7 @@
 
 - **Analytical (OAV):** YHWH has done what he purposed; / he has carried-out his word / that he commanded from days of old— / he has torn-down and has not spared. / And he has made [the] enemy rejoice over you; / he has exalted [the] horn of your adversaries.
 - **Literary (OLV):** Yahweh has accomplished what he purposed; / he has fulfilled his word / commanded from days of old— / he has torn down without sparing. / He has made the enemy exult over you; / he has raised high the horn of your foes.
-- **Dynamic (ODV):** Yahweh has carried out exactly what he planned; / he has fulfilled the warning / he issued long ago— / he tore you down without mercy. / He allowed your enemy to gloat over you / and raised the power of your adversaries high.
+- **Dynamic (ODV):** Yahweh carried out what he planned. / He fulfilled his word, / decreed long ago. / He tore down without mercy. / He let the enemy gloat over you / and raised your foes’ horn high.
 - *Exegetical Note:* Ayin stanza, completing the transposed Pe–Ayin pair (vv. 16–17; labeled Φή in Codex Vaticanus). Immediately answers the enemies’ boast in v. 16 by reasserting divine sovereignty: Babylon did not act independently—יְהוָה (H3068) executed what he purposed (זָמָם, H2161) and fulfilled (Piel בִּצַּע, בָּצַע H1214 ‘bring to completion / carry out’) his word (אֶמְרָתוֹ, H565) commanded from days of old (מִימֵי־קֶדֶם, H6924, looking back to the covenant sanctions of Lev 26 and Deut 28). The phrase הָרַס וְלֹא חָמָל (‘he tore down and did not spare’) echoes v. 2, while הֵרִים קֶרֶן צָרָיִךְ (‘he exalted the horn of your adversaries’, צַר H6862) directly inverts v. 3, where God cut down the horn of Israel.
 - *Septuagint (Swete LXX):* `Φή. Ἐποίησεν Κύριος ἃ ἐνεθυμήθη, συνετέλεσεν ῥήματα αὐτοῦ, ἃ ἐνετείλατο ἐξ ἡμερῶν ἀρχαίων· καθεῖλεν καὶ οὐκ ἐφείσατο, καὶ ηὔφρανεν ἐπὶ σὲ ἐχθρόν, ὕψωσεν κέρας θλίβοντός σε.`
 
@@ -387,7 +387,7 @@
 
 - **Analytical (OAV):** Their heart cried-out to the Lord. / O wall of Daughter Zion, / let tears stream-down like a torrent / day and night! / Do not give respite to yourself; / let not [the] daughter of your eye keep-silent.
 - **Literary (OLV):** Their heart cries out to the Lord. / O wall of Daughter Zion, / let tears stream down like a torrent / by day and by night! / Give yourself no respite; / let the apple of your eye know no rest.
-- **Dynamic (ODV):** Their hearts cry out to the Lord! / O ruined wall of Daughter Zion, / let your tears pour down like a flooding stream / both day and night! / Give yourself no rest, / and let your weeping eyes never pause.
+- **Dynamic (ODV):** Their hearts cry out to the Lord. / O wall of Daughter Zion, / let tears stream like a torrent / day and night! / Give yourself no rest. / Do not let your eyes pause.
 - *Exegetical Note:* Tsade stanza, pivoting from description of wrath into an impassioned summons to unceasing lament before the Lord (אֲדֹנָי H136). The opening clause צָעַק לִבָּם אֶל־אֲדֹנָי (‘their heart cried out to the Lord’, supported verbatim by Septuagint Ἐβόησεν καρδία αὐτῶν πρὸς Κύριον) makes a terse, dramatic shift from third-person report of the people’s inner cry to second-person feminine address to the personified wall of Daughter Zion (חוֹמַת בַּת־צִיּוֹן, compare v. 8 where rampart and wall mourned); some commentators conjecture an imperative reading (‘Cry out from the heart!’), though the attested Masoretic text yields forceful poetic immediacy. The hapax noun פוּגַת (פּוּגָה H6314) denotes relief, cessation, or numbing pause. The idiom בַּת־עֵינֵךְ (‘daughter of your eye’, compare Ps 17:8) signifies the pupil or apple of the eye, urged not to grow still (jussive תִּדֹּם from דָּמַם I H1826, ‘be silent / rest’).
 - *Septuagint (Swete LXX):* `Τιαδή. Ἐβόησεν καρδία αὐτῶν πρὸς Κύριον Τείχη Σειών, καταγάγετε ὡς χειμάρρους δάκρυα ἡμέρας καὶ νυκτός· μὴ δῷς ἔκνηψιν σεαυτῇ, μὴ σιωπήσαιτο, θυγάτηρ, ὁ ὀφθαλμός σου.`
 
@@ -397,7 +397,7 @@
 - *Ketiv/Qere:* Ketiv `בליל` / Qere `בַלַּיְלָה`
 - **Analytical (OAV):** Arise, cry-aloud in the night, / at [the] beginning of [the] night-watches! / Pour-out like water your heart / in-front-of [the] face of the Lord! / Lift-up to him your palms / for [the] life of your little-children, / who-are-fainting with hunger / at [the] head of all streets.
 - **Literary (OLV):** Rise up and wail in the night, / as each night watch begins! / Pour out your heart like water / before the face of the Lord! / Lift up your palms to him / for the lives of your little ones, / who grow faint from hunger / at every street corner.
-- **Dynamic (ODV):** Get up and cry out through the night, / as each new watch begins! / Pour out your heart like water / in the presence of the Lord! / Lift your hands in prayer to him / for the lives of your starving children, / who are collapsing from hunger / at the corner of every street.
+- **Dynamic (ODV):** Rise and cry out in the night / as each watch begins! / Pour out your heart like water / before the Lord! / Lift your hands to him / for the lives of your children, / fainting from hunger / at every street corner.
 - *Exegetical Note:* Qof stanza, expanded to four qinah bicola (eight lines), matching the lone four-bicolon stanza of chapter 1 at 1:7. A Masoretic paseq separates the urgent imperatives קוּמִי (‘Arise!’, קוּם H6965) and רֹנִּי (‘cry aloud / wail!’, רָנַן H7442, denoting a piercing outcry rather than joy; the Septuagint mechanically translates ἀγαλλίασαι ‘rejoice’). Masoretic Ketiv/Qere pair: the Ketiv writes the shorter archaic form בליל (‘in the night’), while the Qere reads standard בַלַּיְלָה (‘in the night’, לַיִל H3915); the translation follows the Qere. The phrase לְרֹאשׁ אַשְׁמֻרוֹת (‘at the head/start of the watches’, רֹאשׁ H7218 + אַשְׁמֻרָה H821) refers to the three nocturnal guard shifts of ancient Israel. Pouring out the heart like water before the Lord (אֲדֹנָי H136) counterpoints the children’s poured-out lives in v. 12, while הָעֲטוּפִים (Qal passive participle of עָטַף III H5848, ‘fainting / languishing’) echoes vv. 11–12.
 - *Septuagint (Swete LXX):* `Κώφ. Ἀνάστα ἀγαλλίασαι ἐν νυκτὶ εἰς ἀρχὰς φυλακῆς σου, ἔκχεον ὡς ὕδωρ καρδίαν σου ἀπέναντι προσώπου Κυρίου, ἆρον πρὸς αὐτὸν χεῖράς σου περὶ ψυχῆς νηπίων τῶν ἐκλυομένων λιμῷ ἐπ᾽ ἀρχῆς πασῶν ἐξόδων.`
 
@@ -406,7 +406,7 @@
 
 - **Analytical (OAV):** Look, YHWH, and gaze: / to whom have you dealt-severely thus? / Should women eat their fruit, / children of tender-care? / Should [there] be slain in [the] sanctuary of the Lord / priest and prophet?
 - **Literary (OLV):** Look, Yahweh, and consider: / whom have you ever treated like this? / Should women devour their own offspring, / the children they tenderly cradled? / Should priest and prophet be killed / in the sanctuary of the Lord?
-- **Dynamic (ODV):** Look closely, Yahweh, and pay attention: / have you ever treated anyone else like this? / Should mothers eat their own children, / the little ones they cherished in their arms? / Should priest and prophet be murdered / right inside the sanctuary of the Lord?
+- **Dynamic (ODV):** Look, Yahweh, and see: / whom else have you treated like this? / Should women eat their own offspring, / the children they cradled? / Should priest and prophet be killed / in the sanctuary of the Lord?
 - *Exegetical Note:* Resh stanza, where Lady Zion answers the poet’s call in vv. 18–19 and addresses God directly, combining both יְהוָה (H3068) and standalone אֲדֹנָי (‘Lord’, H136) within the stanza (compare v. 7). Her opening cry רְאֵה יְהוָה וְהַבִּיטָה (‘Look, Yahweh, and gaze!’) repeats 1:11 word for word, and Poel עוֹלַלְתָּ (עָלַל I H5953, ‘you dealt severely’) echoes 1:12, 22. Two horrified rhetorical questions introduced by אִם confront Yahweh with the ultimate covenant-curse atrocities of siege famine (compare Lev 26:29; Deut 28:53–57) and temple sacrilege. The hapax plural טִפֻּחִים (H2949, from טָפַח ‘carry on the palms / tenderly dandle’, matched by verb טִפַּחְתִּי in v. 22) intensifies maternal tenderness; the Septuagint diverges sharply into ἐπιφυλλίδα ἐποίησεν μάγειρος (‘a cook made a gleaning’), misreading the rare consonants.
 - *Septuagint (Swete LXX):* `Ῥήχς. Ἴδε, Κύριε, καὶ ἐπίβλεψον τίνι ἐπεφύλλισας οὕτως· εἰ φάγονται γυναῖκες καρπὸν κοιλίας αὐτῶν; ἐπιφυλλίδα ἐποίησεν μάγειρος· φονευθήσονται νήπια θηλάζοντα μαστοὺς; ἀποκτενεῖς ἐν ἁγιάσματι Κυρίου ἱερέα καὶ προφήτην; ⸆`
 
@@ -414,8 +414,8 @@
 > **Hebrew (WLC):** שָׁכְבוּ לָאָרֶץ חוּצוֹת נַעַר וְזָקֵן בְּתוּלֹתַי וּבַחוּרַי נָפְלוּ בֶחָרֶב הָרַגְתָּ בְּיוֹם אַפֶּךָ טָבַחְתָּ לֹא חָמָלְתָּ
 
 - **Analytical (OAV):** They lie on [the] ground [of the] streets, / boy and old-man; / my virgins and my young-men / have fallen by the sword. / You have slain in [the] day of your anger; / you have slaughtered, you have not spared.
-- **Literary (OLV):** Young and old lie stretched out / on the ground in the streets; / my young women and my young men / have fallen by the sword. / You slew them on the day of your anger; / you slaughtered them without sparing.
-- **Dynamic (ODV):** Both young boys and old men / lie dead on the dusty streets; / my young women and young men / have been cut down by the sword. / You struck them down on the day of your wrath; / you slaughtered them without showing mercy.
+- **Literary (OLV):** Young and old lie stretched out / on the ground in the streets; / my young women and my young men / have fallen by the sword. / You killed them on the day of your anger; / you slaughtered them without sparing.
+- **Dynamic (ODV):** Young boys and old men / lie dead in the streets. / My young women and young men / fell by the sword. / You struck them down in anger. / You slaughtered without mercy.
 - *Exegetical Note:* Shin stanza. The double locative לָאָרֶץ חוּצוֹת (‘on the ground, [in the] streets’) depicts unburied bodies of every generation—נַעַר וְזָקֵן (‘boy and old man’, merism for all ages). Whereas 1:18 mourned Zion’s young women and young men marched into captivity, here they lie dead by the sword (נָפְלוּ בֶחָרֶב); notably, the Septuagint harmonizes this line back toward 1:18 (ἐπορεύθησαν ἐν αἰχμαλωσίᾳ, ‘went into captivity’) while adding ‘and by famine’ (καὶ ἐν λιμῷ). The closing line delivers a stark accusatory crescendo in second-person Qatal verbs: הָרַגְתָּ (‘you slew’), טָבַחְתָּ (‘you butchered/slaughtered’, טָבַח H2873, the verb for slaughtering livestock; Septuagint ἐμαγείρευσας ‘you butchered/cooked’), and asyndetic לֹא חָמָלְתָּ (‘you did not spare’, echoing vv. 2 and 17).
 - *Septuagint (Swete LXX):* `Χσέν. Ἐκοιμήθησαν εἰς τὴν ἔξοδον παιδάριον καὶ πρεσβύτης· παρθένοι μου καὶ νεανίσκοι μου ἐπορεύθησαν ἐν αἰχμαλωσίᾳ· ἐν ῥομφαίᾳ καὶ ἐν λιμῷ ἀπέκτεινας, ἐν ἡμέρᾳ ὀργῆς σου ἐμαγείρευσας, οὐκ ἐφείσω.`
 
@@ -424,7 +424,7 @@
 
 - **Analytical (OAV):** You summoned as [to] a day of appointed-festival / my terrors from all-around, / and there was not in [the] day of [the] anger of YHWH / fugitive or survivor. / Those whom I dandled and raised-up, / my enemy has finished-off.
 - **Literary (OLV):** You summoned, as for a festival day, / my terrors from every side, / and on the day of Yahweh’s anger / not one escaped or survived. / Those whom I tenderly cradled and reared, / my enemy has annihilated.
-- **Dynamic (ODV):** As if calling crowds to a feast day, / you summoned terrors against me from every side. / On the day of Yahweh’s fierce anger, / not a single fugitive or survivor remained. / The children I cradled and raised with care, / my enemy has completely destroyed.
+- **Dynamic (ODV):** As if calling a festival, / you summoned terrors from every side. / On the day of Yahweh’s anger, / no fugitive or survivor remained. / The children I cradled and raised, / my enemy destroyed.
 - *Exegetical Note:* Tav stanza, bringing chapter 2 to a shattering conclusion. The verb תִּקְרָא (‘you summoned / called’, Qal imperfect with past/vivid force) returns to the chapter’s bitter festival irony (כְיוֹם מוֹעֵד, compare vv. 6, 7 and 1:15): Yahweh invited Zion’s מְגוּרַי מִסָּבִיב (‘my terrors from all around’, מָגוֹר H4032, echoing Jeremiah’s signature phrase ‘terror on every side’ in Jer 6:25; 20:3, 10). The Septuagint reads παροικίας μου (‘my sojournings’), confusing מָגוֹר H4032 (‘terror’) with its homograph מָגוּר H4033 (‘sojourning’). The classic alliterative pair פָּלִיט וְשָׂרִיד (‘fugitive and survivor’, H6412 + H8300; compare Josh 8:22; Jer 42:17) marks total devastation on the day of the anger of יְהוָה (H3068). Piel טִפַּחְתִּי (טָפַח H2946, ‘carry on the palms / tenderly nurse’) echoes טִפֻּחִים in v. 20, ending chapter 2 on a mother’s heartbroken outcry over her annihilated children (Piel כִלָּם, כָּלָה H3615).
 - *Septuagint (Swete LXX):* `Θαύ. Ἐκάλεσεν ἡμέραν ἑορτῆς παροικίας μου κυκλόθεν, καὶ οὐκ ἐγένοντο ἐν ἡμέρᾳ ὀργῆς Κυρίου ἀνασωζόμενος καὶ καταλελειμμένος, ὡς ἐπεκράτησα καὶ ἐπλήθυνα ἐχθρούς μου πάντας.`
 
@@ -437,7 +437,7 @@
 
 - **Analytical (OAV):** I [am] the man [who] has seen affliction / by [the] rod of his fury.
 - **Literary (OLV):** I am the man who has known affliction / beneath the rod of his wrath.
-- **Dynamic (ODV):** I am the man who has experienced bitter suffering / under the rod of his fury.
+- **Dynamic (ODV):** I am the man who has known affliction / beneath the rod of his wrath.
 - *Exegetical Note:* Aleph stanza (1 of 3) opening the central triple-acrostic poem of Lamentations, in which each of the 22 Hebrew letters governs three consecutive qinah (3+2) verses (66 verses in total), following the transposed Pe–Ayin order at vv. 46–51. The speaker introduces himself as הַגֶּבֶר (geber, H1397, ‘the strong/able-bodied man’), a more forceful term than generic אִישׁ that highlights heroic vigor brought low. Notice that the divine subject of ‘his fury’ (עֶבְרָתוֹ, H5678) remains unnamed throughout vv. 1–17 until יְהוָה is finally spoken in v. 18. The Septuagint prefixes the Hebrew letter heading Ἄλεφ and appends ἐπ᾽ ἐμέ (‘upon me’) at the end of the verse, carrying it syntactically into v. 2.
 - *Septuagint (Swete LXX):* `Ἄλεφ. Ἐγὼ ἀνὴρ ὁ βλέπων πτωχείαν, ἐν ῥάβδῳ θυμοῦ αὐτοῦ ἐπ᾽ ἐμέ`
 
@@ -446,7 +446,7 @@
 
 - **Analytical (OAV):** Me he has driven and made-walk / [into] darkness and not light.
 - **Literary (OLV):** Me he has driven and marched along / into darkness and not into light.
-- **Dynamic (ODV):** He has driven me forward and forced me to walk / in utter darkness rather than light.
+- **Dynamic (ODV):** He drove me along and made me walk / in darkness rather than light.
 - *Exegetical Note:* Aleph stanza (2 of 3). Fronted object pronoun אוֹתִי (‘me’) satisfies the Aleph acrostic while placing heavy emphasis on the speaker’s personal ordeal. Qal נָהַג (‘drive / herd’, H5090) and Hiphil wayyiqtol וַיֹּלַךְ (יָלַךְ H3212, ‘caused to walk’) invert the shepherd imagery of Ps 23:2–3 and the exodus pillar of light: instead of leading toward brightness, the unseen shepherd drives the sufferer into חֹשֶׁךְ וְלֹא־אוֹר (‘darkness and not light’, H2822 + H216; compare Amos 5:18, 20).
 - *Septuagint (Swete LXX):* `παρέλαβέν με καὶ ἀπήγαγεν εἰς σκότος καὶ οὐ φῶς.`
 
@@ -455,7 +455,7 @@
 
 - **Analytical (OAV):** Surely against me he turns-again, he turns / his hand all the day.
 - **Literary (OLV):** Against me alone he turns his hand / again and again all day long.
-- **Dynamic (ODV):** Only against me he strikes again and again / with his heavy hand all day long.
+- **Dynamic (ODV):** Against me alone he turns his hand / again and again all day.
 - *Exegetical Note:* Aleph stanza (3 of 3). Restrictive particle אַךְ (‘surely / only’, H389) sharpens the sense of being singled out. The paired Qal imperfects יָשֻׁב יַהֲפֹךְ (שׁוּב H7725 used adverbially for repeated action + הָפַךְ H2015 ‘turn’) express relentless, recurring blows of the divine hand throughout the entire day (כָּל־הַיּוֹם).
 - *Septuagint (Swete LXX):* `πλήν ἐν ἐμοὶ ἐπέστρεψεν χεῖρα αὐτοῦ ὅλην τὴν ἡμέραν,`
 
@@ -464,7 +464,7 @@
 
 - **Analytical (OAV):** He has worn-out my flesh and my skin; / he has shattered my bones.
 - **Literary (OLV):** He has wasted away my flesh and my skin; / he has shattered my bones.
-- **Dynamic (ODV):** He has made my flesh and skin waste away; / he has crushed my very bones.
+- **Dynamic (ODV):** He wasted away my flesh and skin. / He shattered my bones.
 - *Exegetical Note:* Bet stanza (1 of 3). Piel בִּלָּה (בָּלָה H1086, ‘wear out / make old like a tattered garment’; Septuagint ἐπαλαίωσεν ‘made old’) depicts premature physical decay of flesh (בָּשָׂר H1320) and skin (עוֹר H5785), paired with intensive Piel שִׁבַּר (שָׁבַר H7665, ‘shatter / break to pieces’) against the bones (עַצְמוֹתָי, compare Isa 38:13; Ps 51:10 [EV 51:8]).
 - *Septuagint (Swete LXX):* `ἐπαλαίωσεν σάρκα μου καὶ δέρμα μου, ὀστέα μου συνέτριψεν.`
 
@@ -473,7 +473,7 @@
 
 - **Analytical (OAV):** He has built against me and surrounded [me] / [with] venom and hardship.
 - **Literary (OLV):** He has raised siegeworks against me and ringed me round / with bitter poison and hardship.
-- **Dynamic (ODV):** He has built siege walls around me / and hemmed me in with bitterness and exhaustion.
+- **Dynamic (ODV):** He built siege works around me, / hedging me in with poison and hardship.
 - *Exegetical Note:* Bet stanza (2 of 3). Verbs בָּנָה עָלַי (‘built [siegeworks] against me’, H1129) and Hiphil וַיַּקַּף (נָקַף H5362, ‘encompassed / surrounded’) merge the personal sufferer’s plight with the siege of Jerusalem. Crucial lexical distinction: רֹאשׁ here is H7219 (‘poisonous plant / bitter gall / venom’, recurring paired with wormwood in v. 19), NOT its homograph רֹאשׁ (‘head’, H7218). The Septuagint misread the homograph as κεφαλήν μου (‘my head’) and took תְּלָאָה (‘hardship / weariness’, H8513) as a verb (ἐμόχθησεν); Codex Vaticanus also places the Bet letter heading Βή here rather than at v. 4.
 - *Septuagint (Swete LXX):* `Βή. Ἀνῳκοδόμησεν κατ᾽ ἐμοῦ, καὶ ἐκύκλωσεν κεφαλήν μου καὶ ἐμόχθησεν,`
 
@@ -482,7 +482,7 @@
 
 - **Analytical (OAV):** In dark-places he has made-me-dwell, / like [the] dead of long-ago.
 - **Literary (OLV):** In dark places he has set me to dwell, / like those long dead.
-- **Dynamic (ODV):** He has forced me to sit in shadowy darkness, / like people dead long ago.
+- **Dynamic (ODV):** He set me in dark places, / like those dead long ago.
 - *Exegetical Note:* Bet stanza (3 of 3). Echoes Ps 143:3 word for word. Plural מַחֲשַׁכִּים (‘dark places / shadowy depths’, H4285) denotes the subterranean gloom of the grave, while Hiphil הוֹשִׁיבַנִי (יָשַׁב H3427) casts the living sufferer among מֵתֵי עוֹלָם (‘the dead of antiquity / those dead forever’, H4191 + H5769).
 - *Septuagint (Swete LXX):* `ἐν σκοτινοῖς ἐκάθισέν με ὡς νεκροὺς αἰῶνος,`
 
@@ -491,7 +491,7 @@
 
 - **Analytical (OAV):** He has walled-up around me so I cannot go-out; / he has made-heavy my bronze-chain.
 - **Literary (OLV):** He has walled me in so I cannot escape; / he has weighed me down with bronze chains.
-- **Dynamic (ODV):** He has bricked me in with no way out; / he has weighed me down with bronze shackles.
+- **Dynamic (ODV):** He walled me in with no escape. / He weighed me down with bronze chains.
 - *Exegetical Note:* Gimel stanza (1 of 3). Qal גָּדַר (‘wall up / enclose with stone’, H1443, repeated in v. 9; compare Job 19:8) pairs with Hiphil הִכְבִּיד (כָּבַד H3513, ‘made heavy’). Singular collective נְחָשְׁתִּי (‘my bronze’, H5178) by metonymy denotes bronze fetters or shackles (compare Judg 16:21; 2 Kgs 25:7, where Zedekiah is bound in bronze chains).
 - *Septuagint (Swete LXX):* `ἀνῳκοδόμησεν κατ᾽ ἐμοῦ καὶ οὐκ ἐξελεύσομαι, ἐβάρυνεν χαλκόν μου.`
 
@@ -500,7 +500,7 @@
 
 - **Analytical (OAV):** Even when I cry-out and call-for-help, / he shuts-out my prayer.
 - **Literary (OLV):** Even when I cry out and plead for help, / he shuts out my prayer.
-- **Dynamic (ODV):** Even when I shout and beg for help, / he blocks out my prayer.
+- **Dynamic (ODV):** When I cry out and plead for help, / he shuts out my prayer.
 - *Exegetical Note:* Gimel stanza (2 of 3). Pairs Qal אֶזְעַק (זָעַק H2199, ‘cry out’) with intensive Piel אֲשַׁוֵּעַ (שָׁוַע H7768, ‘cry for help’). The verb שָׂתַם (a late/variant spelling of סָתַם H5640, ‘stop up / block’; Septuagint ἀπέφραξεν ‘fenced off’) depicts prayer slamming against an impenetrable stone barrier, anticipating the cloud-wall of v. 44. Codex Vaticanus places the Gimel heading Γίμελ at this verse.
 - *Septuagint (Swete LXX):* `Γίμελ. Καί γε κεκράξομαι καὶ βοήσω, ἀπέφραξεν προσευχήν μου.`
 
@@ -509,7 +509,7 @@
 
 - **Analytical (OAV):** He has walled-up my ways with hewn-stone; / my paths he has made-crooked.
 - **Literary (OLV):** He has blocked my roads with hewn stone; / he has twisted my paths.
-- **Dynamic (ODV):** He has barricaded my roads with dressed stone blocks / and turned my pathways into a twisted maze.
+- **Dynamic (ODV):** He blocked my roads with cut stone / and twisted my paths.
 - *Exegetical Note:* Gimel stanza (3 of 3). Repeats גָּדַר (‘walled up’, v. 7) with בְּגָזִית (‘with dressed/hewn stone’, H1496), indicating massive fitted masonry impossible to climb over or pull apart. Piel עִוָּה (עָוָה H5753, ‘twist / make crooked’) turns open travel routes (נְתִיבֹתַי, H5410) into impassable dead ends. Codex Vaticanus prints Δάλεθ early at v. 9.
 - *Septuagint (Swete LXX):* `Δάλεθ. Ἀνῳκοδόμησεν ὁδούς μου, ἐνέφραξεν τρίβους μου, ἐτάραξεν`
 
@@ -519,7 +519,7 @@
 - *Ketiv/Qere:* Ketiv `אריה` / Qere `אֲרִי`
 - **Analytical (OAV):** A bear lying-in-wait [is] he to me, / a lion in hiding-places.
 - **Literary (OLV):** Like a bear lying in ambush is he to me, / like a lion in hidden lairs.
-- **Dynamic (ODV):** To me he is like a bear crouching in ambush, / like a lion stalking from hiding.
+- **Dynamic (ODV):** He is a bear lying in ambush, / a lion in hiding.
 - *Exegetical Note:* Dalet stanza (1 of 3). Masoretic Ketiv/Qere pair: the Ketiv writes אריה (ʾaryēh, ‘lion’), while the Qere reads the shorter poetic form אֲרִי (ʾărî, ‘lion’, H738); both denote the same animal, and the translation follows the Qere. The shocking predator metaphor—God as ambushing bear (דֹּב אֹרֵב, H1677 + H693) and lurking lion—directly parallels Hos 13:7–8.
 - *Septuagint (Swete LXX):* `ἄρκος ἐνεδρεύουσα, αὐτός μοι λέων ἐν κρυφαίοις·`
 
@@ -528,7 +528,7 @@
 
 - **Analytical (OAV):** My ways he has turned-aside and torn-me-to-pieces; / he has made me desolate.
 - **Literary (OLV):** He forced me off my path and tore me apart; / he has left me desolate.
-- **Dynamic (ODV):** He dragged me off the road and mauled me to pieces, / leaving me completely shattered.
+- **Dynamic (ODV):** He forced me off my path and mauled me, / leaving me desolate.
 - *Exegetical Note:* Dalet stanza (2 of 3). Rare Polel סוֹרֵר (from סוּר H5493, ‘turn aside / force off course’) continues the predator imagery of v. 10, followed by the biblical hapax legomenon Piel וַיְפַשְּׁחֵנִי (פָּשַׁח H6582, ‘tear limb from limb / maul’, confirmed by Aramaic/Syriac cognates). Final שֹׁמֵם (‘desolate / stunned’, H8076) links the man’s ruin with Zion’s desolate gates (1:4) and children (1:16).
 - *Septuagint (Swete LXX):* `κατεδίωξεν ἀφεστηκότα καὶ κατέπαυσέν με, ἔθετό με ἠφανισμένην.`
 
@@ -537,7 +537,7 @@
 
 - **Analytical (OAV):** He has bent his bow and set-me-up / as the target for the arrow.
 - **Literary (OLV):** He has strung his bow and planted me / as a mark for his arrow.
-- **Dynamic (ODV):** He drew back his bow and stood me up / as the target for his arrows.
+- **Dynamic (ODV):** He bent his bow and set me up / as target for his arrow.
 - *Exegetical Note:* Dalet stanza (3 of 3). Shifts from wild beast to divine archer, echoing 2:4 (דָּרַךְ קַשְׁתוֹ, ‘he trod/bent his bow’, H1869 + H7198) and Job 16:12–13. The noun מַטָּרָא (H4307, ‘target / mark’) displays an Aramaizing final aleph rather than Hebrew he (compare 1 Sam 20:20). Codex Leningradensis marks a subtle pointing anomaly on קַשְׁתוֹ (‘his bow’) that differs slightly from some printed editions; Codex Vaticanus shifts the He heading Ἥ onto this verse.
 - *Septuagint (Swete LXX):* `Ἥ. Ἐνέτεινεν τόξον αὐτοῦ καὶ ἐστήλωσέν με ὡς σκοπὸν εἰς βέλος,`
 
@@ -555,7 +555,7 @@
 
 - **Analytical (OAV):** I have become a laughingstock to all my people, / their mocking-song all the day.
 - **Literary (OLV):** I have become a laughingstock to all my people, / the refrain of their mocking song all day long.
-- **Dynamic (ODV):** I have become a joke to all my own people, / the target of their taunting songs all day long.
+- **Dynamic (ODV):** I became a laughingstock to my people, / their mocking song all day.
 - *Exegetical Note:* He stanza (2 of 3). Echoes Jeremiah’s confession in Jer 20:7 almost verbatim. Codex Leningradensis preserves a rare conjunctive dagesh in the initial sin of שְּׂחֹק (‘laughter / derision’, H7814). Although several Hebrew manuscripts read plural עַמִּים (‘peoples’, avoiding the sting of mockery from fellow Judeans), Codex Leningradensis and the Septuagint (παντὶ λαῷ μου) agree on singular עַמִּי (‘my people’, H5971). The noun נְגִינָתָם (‘their song / stringed music’, H5058) anticipates the cognate hapax מַנְגִּינָתָם in v. 63.
 - *Septuagint (Swete LXX):* `ἐγενήθην γέλως παντὶ λαῷ μου, ψαλμὸς αὐτῶν ὅλην τὴν ἡμέραν.`
 
@@ -564,7 +564,7 @@
 
 - **Analytical (OAV):** He has sated-me with bitter-things; / he has drenched-me [with] wormwood.
 - **Literary (OLV):** He has filled me with bitter herbs; / he has drenched me with wormwood.
-- **Dynamic (ODV):** He has stuffed me with bitter suffering / and made me drink my fill of wormwood.
+- **Dynamic (ODV):** He filled me with bitter herbs / and drenched me with wormwood.
 - *Exegetical Note:* He stanza (3 of 3). Concise four-token bicolon pairing two causative Hiphil verbs of food and drink: הִשְׂבִּיעַנִי (שָׂבַע H7646, ‘filled / sated me’) with מְרוֹרִים (‘bitter herbs / bitter things’, H4844, the same word used for Passover bitter herbs in Exod 12:8) and הִרְוַנִי (רָוָה H7301, ‘drenched / made me drink my fill’) with לַעֲנָה (‘wormwood’, H3939, an intensely bitter desert plant paired with poison in Jer 9:14 [EV 9:15]; 23:15). Codex Vaticanus places the Vav heading Οὐαύ here.
 - *Septuagint (Swete LXX):* `Οὐαύ. Ἐχόρτασέν με πικρίας, ἐμέθυσέν με χολῆς,`
 
@@ -573,7 +573,7 @@
 
 - **Analytical (OAV):** And he has crushed with gravel my teeth; / he has pressed-me-down into the ashes.
 - **Literary (OLV):** He has broken my teeth on gravel; / he has ground me down into the ashes.
-- **Dynamic (ODV):** He has shattered my teeth on gritty gravel / and trampled me face down into the ashes.
+- **Dynamic (ODV):** He shattered my teeth on gravel / and pressed me into ashes.
 - *Exegetical Note:* Vav stanza (1 of 3). Rare Hiphil וַיַּגְרֵס (גָּרַס H1638, ‘crush / grind’) with בֶּחָצָץ (‘with gravel’, H2687; compare Prov 20:17) portrays bread mixed with grit shattering the sufferer’s teeth. The second clause features the biblical hapax legomenon Hiphil הִכְפִּישַׁנִי (כָּפַשׁ H3728, ‘press down / cower / trample’) into אֵפֶר (‘ashes’, H665); the Septuagint paraphrases ἐψώμισέν με σποδόν (‘he fed me ashes’), harmonizing the parallel with the eating imagery of vv. 15–16a.
 - *Septuagint (Swete LXX):* `καὶ ἐξέβαλεν ψήφῳ ὀδόντας μου, ἐψώμισέν με σποδόν·`
 
@@ -582,7 +582,7 @@
 
 - **Analytical (OAV):** And my soul has been cut-off from peace; / I have forgotten well-being.
 - **Literary (OLV):** My soul has been banished from peace; / I have forgotten all well-being.
-- **Dynamic (ODV):** My life has been stripped of all peace; / I have even forgotten what goodness feels like.
+- **Dynamic (ODV):** My soul was cut off from peace. / I forgot all goodness.
 - *Exegetical Note:* Vav stanza (2 of 3). The wayyiqtol form וַתִּזְנַח (זָנַח H2186, ‘reject / spurn / be cut off’) is morphologically ambiguous: parsed as third-person feminine singular agreeing with נַפְשִׁי (‘my soul’), it yields an intransitive/stative sense (‘my soul was cast off from peace’), whereas parsed as second-person masculine singular it shifts abruptly into direct address (‘you have cast off my soul from peace’). The Septuagint resolves it as third-person masculine singular (ἀπώσατο, ‘he cast my soul away from peace’). Both שָׁלוֹם (‘peace / wholeness’, H7965) and טוֹבָה (‘good / welfare / prosperity’, H2896) capture the completeness of life lost.
 - *Septuagint (Swete LXX):* `καὶ ἀπώσατο ἐξ εἰρήνης ψυχήν μου, ἐπελαθόμην ἀγαθά,`
 
@@ -591,7 +591,7 @@
 
 - **Analytical (OAV):** And I said, “My endurance has perished, / and my expectation from YHWH.”
 - **Literary (OLV):** So I said, “Gone is my endurance, / and my hope from Yahweh.”
-- **Dynamic (ODV):** So I told myself, “My strength has completely vanished, / along with everything I hoped for from Yahweh.”
+- **Dynamic (ODV):** So I said, “My endurance is gone, / and my hope from Yahweh.”
 - *Exegetical Note:* Vav stanza (3 of 3), reaching the absolute nadir of the poem and pronouncing the covenant name יְהוָה (H3068) for the first time in chapter 3 (12 occurrences in chapter 3: vv. 18, 22, 24, 25, 26, 40, 50, 55, 59, 61, 64, 66). The noun נִצְחִי (נֶצַח H5331, ‘endurance / lasting strength / splendor’; Septuagint νῖκός μου ‘my victory’) stands parallel to תּוֹחַלְתִּי (תּוֹחֶלֶת H8431, ‘hope / expectation’, cognate with the verb אוֹחִיל ‘I will wait in hope’ in vv. 21 and 24).
 - *Septuagint (Swete LXX):* `καὶ ἀπώλετο νῖκός μου καὶ ἡ ἐλπίς μου ἀπὸ Κυρίου.`
 
@@ -602,7 +602,7 @@
 
 - **Analytical (OAV):** Remember my affliction and my wandering, / [the] wormwood and [the] venom!
 - **Literary (OLV):** Remember my affliction and my homelessness, / the wormwood and the poison!
-- **Dynamic (ODV):** Remember my misery and my restless wandering, / the bitter wormwood and the poison!
+- **Dynamic (ODV):** Remember my affliction and wandering, / the wormwood and poison!
 - *Exegetical Note:* Zayin stanza (1 of 3), launching the emotional and theological pivot of the entire book. Masoretic pointing vocalizes זְכָר־ as a Qal masculine singular imperative (‘Remember!’, addressing God directly), though the Septuagint reads a first-person past verb (Ἐμνήσθην, ‘I remembered’) and several scholars note that the unvocalized consonants could also be read as an infinitive construct (‘The thought of my affliction…’). The pairing עָנְיִי וּמְרוּדִי (‘my affliction and my restless wandering’, H6040 + H4788) echoes 1:7, while לַעֲנָה וָרֹאשׁ (‘wormwood and venom/gall’, H3939 + H7219) reprises vv. 5 and 15.
 - *Septuagint (Swete LXX):* `Ζάι. Ἐμνήσθην ἀπὸ πτωχείας μου καὶ ἐκ διωγμοῦ,`
 
@@ -612,7 +612,7 @@
 - *Ketiv/Qere:* Ketiv `ותשיח` / Qere `וְתָשׁוֹחַ`
 - **Analytical (OAV):** Remembering it remembers, and sinks-down / within me, my soul.
 - **Literary (OLV):** My soul keeps remembering them / and sinks low within me.
-- **Dynamic (ODV):** My mind replays those horrors again and again, / and my spirit sinks down inside me.
+- **Dynamic (ODV):** My soul remembers them constantly / and sinks low within me.
 - *Exegetical Note:* Zayin stanza (2 of 3). Masoretic Ketiv/Qere pair: the Ketiv writes ותשיח (either Hiphil of שׁוּחַ or Qal of שִׂיחַ ‘muse / brood’, echoed by Septuagint καταδολεσχήσει), whereas the Qere reads Qal וְתָשׁוֹחַ from שׁוּחַ (H7743, ‘sink down / bow low’, compare Ps 42:6–7 [EV 42:5–6]); the translation follows the Qere. The emphatic infinitive absolute plus imperfect זָכוֹר תִּזְכּוֹר agrees in third-person feminine singular with subject נַפְשִׁי (‘my soul’), though classical Jewish tradition also noted that the identical second-person masculine form (‘you surely remember’) was sometimes associated with a reverential scribal adjustment regarding ‘my soul’ versus ‘your soul’.
 - *Septuagint (Swete LXX):* `πικρία καὶ χολή μου μνησθήσεται, καὶ καταδολεσχήσει ἐπ᾽ ἐμὲ ἡ ψυχή μου·`
 
@@ -621,7 +621,7 @@
 
 - **Analytical (OAV):** This I bring-back to my heart; / therefore I will wait-in-hope.
 - **Literary (OLV):** Yet this I bring back to my heart, / and therefore I wait in hope:
-- **Dynamic (ODV):** Yet I deliberately set my heart back on this truth, / and because of it I still wait in hope:
+- **Dynamic (ODV):** Yet I bring this back to heart, / and so I wait in hope:
 - *Exegetical Note:* Zayin stanza (3 of 3), the dramatic hinge of chapter 3. Feminine demonstrative זֹאת (‘this’, H2063) points forward to the confession of Yahweh’s covenant character in vv. 22–24. The idiom הֵשִׁיב אֶל־לֵב (literally ‘bring back to the heart’, H7725 + H3820; compare Deut 4:39; 30:1; Isa 46:8) expresses willful, disciplined remembrance that refuses despair and rekindles אוֹחִיל (Hiphil of יָחַל H3176, ‘wait in expectant hope’, directly reversing the perished hope of v. 18).
 - *Septuagint (Swete LXX):* `ταύτην τάξω εἰς τὴν καρδίαν μου, διὰ τοῦτο ὑπομενῶ.`
 
@@ -630,7 +630,7 @@
 
 - **Analytical (OAV):** [By the] steadfast-loves of YHWH, surely we have not come-to-an-end, / for his compassions have not ceased.
 - **Literary (OLV):** By Yahweh’s loyal mercies we are not spent, / for his compassions know no end.
-- **Dynamic (ODV):** Because of Yahweh’s loyal acts of love we have not been wiped out, / for his tender mercies never run dry.
+- **Dynamic (ODV):** Because of Yahweh’s unfailing love we are not consumed, / for his mercies never end.
 - *Exegetical Note:* Chet stanza (1 of 3), the theological summit of Lamentations. Notably, חַסְדֵי יְהוָה uses the plural construct of חֶסֶד (‘acts of steadfast love / covenant mercies’, H2617 II, paired with plural רַחֲמָיו ‘his womb-like compassions’, H7356). Text-critical note on תָמְנוּ: the Masoretic Text vocalizes first-person plural Qal תָמְנוּ (tāmnû, from תָּמַם H8552, ‘we are not finished / consumed’), testifying that a remnant survives solely through Yahweh’s loyalty; by contrast, the Syriac Peshitta and Targum reflect third-person plural תַּמּוּ (tammû, ‘they [his mercies] never cease’), yielding a tight synonymous parallel with לֹא־כָלוּ רַחֲמָיו (‘his compassions do not cease’). Textual witness note: the entire Chet triplet (vv. 22–24) is absent from Codex Vaticanus of the Septuagint, probably due to an early copyist’s eye-skip in the Greek textual stream, though it is firmly attested in the Masoretic Text, Syriac Peshitta, Targum, Vulgate, and Hexaplaric Greek witnesses.
 
 ### Lamentations 3:23
@@ -638,7 +638,7 @@
 
 - **Analytical (OAV):** [They are] new for the mornings; / great [is] your faithfulness.
 - **Literary (OLV):** Morning by morning they are new; / abundant is your faithfulness.
-- **Dynamic (ODV):** They arrive fresh morning after morning; / your faithfulness is boundless.
+- **Dynamic (ODV):** They are new every morning. / Great is your faithfulness!
 - *Exegetical Note:* Chet stanza (2 of 3). Ultra-concise four-token verse celebrating daily covenant renewal. Plural masculine adjective חֲדָשִׁים (‘new’, H2319) looks back to both the steadfast loves and compassions of v. 22, renewed distributively לַבְּקָרִים (‘every morning / morning by morning’, H1242). Suddenly the speaker shifts from third-person reflection about Yahweh to intimate second-person praise: רַבָּה אֱמוּנָתֶךָ (‘great/abundant is your faithfulness’, H7227 + H530). As noted at v. 22, vv. 22–24 are absent from Codex Vaticanus of the Septuagint.
 
 ### Lamentations 3:24
@@ -646,7 +646,7 @@
 
 - **Analytical (OAV):** “My portion [is] YHWH,” my soul has said; / “therefore I will wait-in-hope for him.”
 - **Literary (OLV):** “My portion is Yahweh,” my soul declares; / “therefore I wait in hope for him.”
-- **Dynamic (ODV):** “Yahweh himself is my true inheritance,” I tell myself; / “therefore I will place my hope in him.”
+- **Dynamic (ODV):** “Yahweh is my portion,” I say to myself. / “So I will hope in him.”
 - *Exegetical Note:* Chet stanza (3 of 3). Confesses חֶלְקִי יְהוָה (‘Yahweh is my portion/share’, חֵלֶק H2506a, invoking the Levitical inheritance theology of Num 18:20; Ps 16:5; 73:26; 142:6 [EV 142:5]—when land, city, and temple are lost, Yahweh himself remains the believer’s unassailable allotment). The refrain עַל־כֵּן אוֹחִיל לוֹ (‘therefore I will wait in hope for him’) completes the arc begun in v. 21. Together with vv. 22–23, this verse is absent from Codex Vaticanus of the Septuagint.
 
 ### Lamentations 3:25
@@ -654,7 +654,7 @@
 
 - **Analytical (OAV):** Good [is] YHWH to those-waiting-for him, / to [the] soul [that] seeks him.
 - **Literary (OLV):** Good is Yahweh to the ones who wait for him, / to every soul that seeks him.
-- **Dynamic (ODV):** Yahweh is deeply good to all who wait for him, / to every person who earnestly seeks him.
+- **Dynamic (ODV):** Yahweh is good to those who wait for him, / to the soul who seeks him.
 - *Exegetical Note:* Tet stanza (1 of 3), initiating three consecutive verses that begin with the wisdom keynote טוֹב (‘good’, H2896; compare vv. 25, 26, 27). Codex Leningradensis writes the plural participle defectively as לְקוָֹו (‘to those waiting for him’, קָוָה H6960; agreeing with Septuagint plural τοῖς ὑπομένουσιν αὐτόν, whereas some printed Masoretic editions mark a singular/plural variant here). Codex Vaticanus resumes after its omission of vv. 22–24 by placing the Chet heading Ἥθ at v. 25 and appending ἀγαθόν from v. 26.
 - *Septuagint (Swete LXX):* `Ἥθ. Ἀγαθὸς Κύριος τοῖς ὑπομένουσιν αὐτόν, ψυχῇ ἣ ζητήσει αὐτὸν ἀγαθόν·`
 
@@ -663,7 +663,7 @@
 
 - **Analytical (OAV):** Good [it is] that one wait and [be] in-silence / for [the] salvation of YHWH.
 - **Literary (OLV):** It is good to wait in quiet stillness / for the salvation of Yahweh.
-- **Dynamic (ODV):** It is good to wait in patient silence / for Yahweh to bring deliverance.
+- **Dynamic (ODV):** It is good to wait quietly / for Yahweh’s salvation.
 - *Exegetical Note:* Tet stanza (2 of 3). The terse syntax טוֹב וְיָחִיל וְדוּמָם links טוֹב (‘good’) with the rare adjective/verbal form יָחִיל (‘waiting’, H3175, cognate with יָחַל in vv. 21, 24) and adverb דוּמָם (‘in silence / quietly’, H1748; compare Isa 47:5; Hab 2:19), commending patient, uncomplaining trust while awaiting תְּשׁוּעַת יְהוָה (‘the deliverance/salvation of Yahweh’, H8668).
 - *Septuagint (Swete LXX):* `καὶ ὑπομενεῖ καὶ ἡσυχάσει εἰς τὸ σωτήριον Κυρίου.`
 
@@ -672,7 +672,7 @@
 
 - **Analytical (OAV):** Good [it is] for the man that he bear / a yoke in his youth.
 - **Literary (OLV):** It is good for a man to shoulder / a yoke while he is young.
-- **Dynamic (ODV):** It is good for a man to learn to bear / hardship’s yoke while still young.
+- **Dynamic (ODV):** It is good for a man to bear / the yoke while young.
 - *Exegetical Note:* Tet stanza (3 of 3). Echoes the signature noun הַגֶּבֶר (‘the man’, H1397) from v. 1. Whereas 1:14 depicted Zion’s sins bound as an oppressive yoke (עֹל H5923) on her neck, here wisdom reflection reframes the yoke carried in youth (בִּנְעוּרָיו, H5271) as formative discipline under God’s hand.
 - *Septuagint (Swete LXX):* `Τήθ. Ἀγαθὸν ἀνδρὶ ὅταν ἄρῃ ζυγὸν ἐν νεότητι αὐτοῦ,`
 
@@ -681,7 +681,7 @@
 
 - **Analytical (OAV):** Let-him-sit alone and keep-silent, / for he has laid [it] upon him.
 - **Literary (OLV):** Let him sit alone in silence, / because he has laid it upon him.
-- **Dynamic (ODV):** Let him sit alone without protest, / since God himself has placed this burden upon him.
+- **Dynamic (ODV):** Let him sit alone in silence, / since he laid it on him.
 - *Exegetical Note:* Yod stanza (1 of 3), introducing three modal/jussive portraits of humble submission (vv. 28–30). Both יֵשֵׁב (‘let him sit’) and וְיִדֹּם (from דָּמַם I H1826, ‘be silent / still’, matching Septuagint σιωπήσεται, not its homograph ‘wail’) echo the silent elders of 2:10 and solitary Zion of 1:1 (בָּדָד, H910). The verb נָטַל (H5190, ‘lay / impose a weight’) implies God as the sovereign subject who placed the yoke upon the sufferer (whereas the Septuagint reads reflexively ‘he took it upon himself’).
 - *Septuagint (Swete LXX):* `καθήσεται κατὰ μόνας καὶ σιωπήσεται, ὅτι ἦρεν ἐφ᾽ ἑαυτῷ.`
 
@@ -690,7 +690,7 @@
 
 - **Analytical (OAV):** Let-him-put in the dust his mouth; / perhaps there-is hope.
 - **Literary (OLV):** Let him press his mouth into the dust— / perhaps there may yet be hope.
-- **Dynamic (ODV):** Let him bow with his face pressed into the dust; / perhaps there is still hope.
+- **Dynamic (ODV):** Let him press his mouth into dust. / Perhaps there is still hope.
 - *Exegetical Note:* Yod stanza (2 of 3). Putting the mouth into the dust (בֶּעָפָר פִּיהוּ, H6083 + H6310) is the classic ancient Near Eastern gesture of utter prostration and humble silence before a sovereign. Tentative אוּלַי יֵשׁ תִּקְוָה (‘perhaps there is hope’, H194 + H3426 + H8615) captures fragile, unsentimental faith—neither presumptuous nor despairing. Textual witness note: this verse is absent from Codex Vaticanus of the Septuagint (the fourth and final genuine Vaticanus omission in Lamentations, alongside vv. 22–24), while vv. 28 and 30 remain intact.
 
 ### Lamentations 3:30
@@ -698,7 +698,7 @@
 
 - **Analytical (OAV):** Let-him-give to the-one-striking-him [his] cheek; / let-him-be-filled with reproach.
 - **Literary (OLV):** Let him offer his cheek to the one who strikes him; / let him accept his fill of reproach.
-- **Dynamic (ODV):** Let him turn his cheek to whoever strikes him / and endure his full measure of insult.
+- **Dynamic (ODV):** Let him turn his cheek to whoever strikes him / and take his fill of insult.
 - *Exegetical Note:* Yod stanza (3 of 3). Offering the cheek (לֶחִי H3895) to the striker (מַכֵּהוּ, Hiphil participle of נָכָה H5221) and enduring reproach (חֶרְפָּה H2781) directly parallels the Servant’s non-retaliatory endurance in Isa 50:6 (compare Matt 5:39). Codex Vaticanus places the Yod heading Ἰώδ at this verse following the omission of v. 29.
 - *Septuagint (Swete LXX):* `Ἰώδ. Δώσει τῷ παίοντι αὐτὸν σιαγόνα, χορτασθήσεται ὀνειδισμῶν,`
 
@@ -707,7 +707,7 @@
 
 - **Analytical (OAV):** For he will not reject forever, / the Lord.
 - **Literary (OLV):** For he will not reject forever, / the Lord;
-- **Dynamic (ODV):** For the Lord does not abandon his people / forever.
+- **Dynamic (ODV):** The Lord will not reject / his people forever.
 - *Exegetical Note:* Kaf stanza (1 of 3), grounding the patient hope of vv. 25–30 in three causal כִּי (‘for’) declarations about the character of God (vv. 31–33). First occurrence of standalone אֲדֹנָי (‘Lord’, H136) in chapter 3 (4 occurrences in chapter 3: vv. 31, 36, 37, 58). Verb יִזְנַח (‘reject / spurn’, H2186) directly answers the sufferer’s complaint in v. 17 and echoes Ps 77:8 [EV 77:7].
 - *Septuagint (Swete LXX):* `ὅτι οὐκ εἰς τὸν αἰῶνα ἀπώσεται Κύριος.`
 
@@ -717,7 +717,7 @@
 - *Ketiv/Qere:* Ketiv `חסדו` / Qere `חֲסָדָיו`
 - **Analytical (OAV):** For though he has caused-grief, yet he will show-compassion / according-to [the] abundance of his steadfast-loves.
 - **Literary (OLV):** though he brings grief, he will show compassion / out of his abundant loyal mercies.
-- **Dynamic (ODV):** Even when he brings sorrow, he will show tender mercy / out of his boundless acts of loyal love.
+- **Dynamic (ODV):** Though he brings grief, he shows compassion / out of his abundant acts of unfailing love.
 - *Exegetical Note:* Kaf stanza (2 of 3). Masoretic Ketiv/Qere pair: the Ketiv reads singular חסדו (‘his steadfast love’, reflected in Septuagint singular τοῦ ἐλέους αὐτοῦ), whereas the Qere reads plural חֲסָדָיו (‘his acts of steadfast love / steadfast mercies’, H2617 II, matching plural חַסְדֵי in v. 22); the translation follows the Qere. Concessive כִּי אִם (‘for although / even if’) contrasts Hiphil הוֹגָה (‘he has caused grief’, יָגָה H3013, echoing 1:5, 12) with Piel weqatal וְרִחַם (‘yet he will show compassion’, רָחַם H7355).
 - *Septuagint (Swete LXX):* `Χάφ. Ὅτι ὁ ταπεινώσας οἰκτειρήσει καὶ κατὰ τὸ πλῆθος τοῦ ἐλέους αὐτοῦ·`
 
@@ -725,8 +725,8 @@
 > **Hebrew (WLC):** כִּי לֹא עִנָּה מִלִּבּוֹ וַיַּגֶּה בְנֵי־אִישׁ
 
 - **Analytical (OAV):** For he does not afflict from his heart / nor grieve [the] sons of humankind.
-- **Literary (OLV):** For he does not afflict from his heart / nor bring sorrow to the children of humankind.
-- **Dynamic (ODV):** For he takes no pleasure in causing pain / or bringing grief to human beings.
+- **Literary (OLV):** For he does not afflict from his heart / nor bring sorrow to the sons of humankind.
+- **Dynamic (ODV):** He takes no pleasure in afflicting / or grieving mortals.
 - *Exegetical Note:* Kaf stanza (3 of 3), one of the most profound theological statements in the Old Testament. The idiom לֹא עִנָּה מִלִּבּוֹ (literally ‘he does not afflict from his heart’, Piel of עָנָה II H6031b + לֵב H3820) declares that judgment is never God’s glad inclination or core delight; the Septuagint misread the verb as עָנָה I (‘answer’, rendering οὐκ ἀπεκρίθη). The following apocopated Piel wayyiqtol וַיַּגֶּה (יָגָה H3013, ‘and grieve’) carries the negative force of לֹא forward onto בְנֵי־אִישׁ (‘children of humankind / mortals’, H1121 + H376; note Codex Leningradensis omits the dagesh lene in initial bet of בְנֵי).
 - *Septuagint (Swete LXX):* `οὐκ ἀπεκρίθη ἀπὸ καρδίας αὐτοῦ καὶ ἐταπείνωσεν υἱοὺς ἀνδρός.`
 
@@ -735,7 +735,7 @@
 
 - **Analytical (OAV):** To crush beneath his feet / all [the] prisoners of [the] earth,
 - **Literary (OLV):** To crush beneath one’s feet / all the prisoners of the earth,
-- **Dynamic (ODV):** To trample underfoot / all the captives of the earth,
+- **Dynamic (ODV):** To crush underfoot / all prisoners of the earth,
 - *Exegetical Note:* Lamed stanza (1 of 3), opening a tightly woven three-verse periodic sentence (vv. 34–36) governed by three Lamed-prefixed infinitives (לְדַכֵּא ‘to crush’, לְהַטּוֹת ‘to turn aside’, לְעַוֵּת ‘to subvert’) that all culminate in the final clause of v. 36 (אֲדֹנָי לֹא רָאָה). Piel infinitive לְדַכֵּא (דָּכָא H1792, ‘crush / pulverize’) protests cruel abuse of אֲסִירֵי אָרֶץ (‘prisoners of the earth/land’, H615 + H776).
 - *Septuagint (Swete LXX):* `Λάβδ. Τοῦ ταπεινῶσαι ὑπὸ τοὺς πόδας αὐτοῦ πάντας δεσμίους γῆς,`
 
@@ -744,7 +744,7 @@
 
 - **Analytical (OAV):** to turn-aside [the] justice of a man / before [the] face of [the] Most-High,
 - **Literary (OLV):** to turn aside a man’s justice / in the presence of the Most High,
-- **Dynamic (ODV):** to deny a person rightful justice / in the very sight of the Most High,
+- **Dynamic (ODV):** to deny a man justice / before the Most High,
 - *Exegetical Note:* Lamed stanza (2 of 3). Hiphil infinitive לְהַטּוֹת (נָטָה H5186) with מִשְׁפָּט (H4941) is the technical Torah idiom for perverting justice in court (Exod 23:6; Deut 16:19; 24:17). The exalted divine title עֶלְיוֹן (‘Most High’, H5945; Septuagint Ὑψίστου) occurs only here and in v. 38 within Lamentations, emphasizing God’s transcendent moral jurisdiction.
 - *Septuagint (Swete LXX):* `τοῦ ἐκκλῖναι κρίσιν ἀνδρὸς κατέναντι προσώπου Ὑψίστου,`
 
@@ -753,7 +753,7 @@
 
 - **Analytical (OAV):** to subvert a human-being in his lawsuit— / the Lord has not looked-upon [it with favor].
 - **Literary (OLV):** to subvert a person in his legal cause— / the Lord does not regard it with favor.
-- **Dynamic (ODV):** to cheat someone in a court of law— / the Lord surely does not condone such wrongs.
+- **Dynamic (ODV):** to cheat someone in court, / the Lord does not approve.
 - *Exegetical Note:* Lamed stanza (3 of 3), resolving the three infinitives of vv. 34–36a. Piel לְעַוֵּת (עָוַת H5791, ‘bend / subvert’, echoed by noun עַוָּתָתִי in v. 59) targets אָדָם בְּרִיבוֹ (‘a human being in his dispute/lawsuit’, H120 + H7379). The closing clause אֲדֹנָי לֹא רָאָה (literally ‘the Lord has not seen’, with standalone אֲדֹנָי H136) carries two classic Hebrew grammatical readings: (1) ‘the Lord does not look with approval upon [such injustice]’ (taking רָאָה in the sense of ‘regard favorably / countenance’, followed here), or (2) an unmarked rhetorical question, ‘Does the Lord not see?’ (meaning he sees and will judge). The Septuagint renders Κύριος οὐκ εἶπεν (‘the Lord did not say/command’), perhaps reading אָמַר under the influence of v. 37.
 - *Septuagint (Swete LXX):* `καταδικάσαι ἄνθρωπον ἐν τῷ κρίνεσθαι αὐτόν, Κύριος οὐκ εἶπεν.`
 
@@ -762,7 +762,7 @@
 
 - **Analytical (OAV):** Who [is] this [who] spoke and it came-to-pass, / [when] the Lord has not commanded [it]?
 - **Literary (OLV):** Who has spoken and brought it to pass, / unless the Lord has commanded it?
-- **Dynamic (ODV):** Whose command can make anything happen / unless the Lord himself decrees it?
+- **Dynamic (ODV):** Whose word makes anything happen / unless the Lord commands it?
 - *Exegetical Note:* Mem stanza (1 of 3), shifting from human injustice to the absolute sovereignty of divine decree. The opening formula מִי זֶה אָמַר וַתֶּהִי echoes the creation refrain of Ps 33:9 (‘for he spoke, and it came to be’). The second half, אֲדֹנָי לֹא צִוָּה (standalone אֲדֹנָי H136 + Piel צָוָה H6680 ‘command’), functions as a circumstantial negative clause (‘when the Lord has not commanded it’).
 - *Septuagint (Swete LXX):* `τίς οὕτως εἶπεν, καὶ ἐγενήθη; Κύριος οὐκ ἐνετείλατο·`
 
@@ -771,7 +771,7 @@
 
 - **Analytical (OAV):** From [the] mouth of [the] Most-High do not go-forth / the calamities and the good?
 - **Literary (OLV):** Is it not from the mouth of the Most High / that both calamity and good proceed?
-- **Dynamic (ODV):** Do not both disaster and blessing / come forth from the command of the Most High?
+- **Dynamic (ODV):** Do not both disaster and good / come from the mouth of the Most High?
 - *Exegetical Note:* Mem stanza (2 of 3). Unmarked rhetorical question (confirmed by the Septuagint question punctuation) employing the title עֶלְיוֹן (‘Most High’, H5945, echoing v. 35). Notice the grammatical pairing of feminine plural הָרָעוֹת (‘calamities / adversities / evil things’, H7451) with masculine singular וְהַטּוֹב (‘and the good / well-being’, H2896): rather than attributing moral sin to God, Hebrew idiom here uses the merism of calamity and prosperity to affirm God’s sole governance of history (compare Job 2:10; Isa 45:7; Amos 3:6).
 - *Septuagint (Swete LXX):* `ἐκ στόματος Ὑψίστου οὐκ ἐξελεύσεται τὰ κακὰ καὶ τὸ ἀγαθόν;`
 
@@ -781,7 +781,7 @@
 - *Ketiv/Qere:* Ketiv `חטאו` / Qere `חֲטָאָיו`
 - **Analytical (OAV):** Why should a living human-being complain, / a man on-account-of his sins?
 - **Literary (OLV):** Why should a living mortal complain, / a man over the penalty for his sins?
-- **Dynamic (ODV):** Why should anyone who is still alive complain / when punished for his own sins?
+- **Dynamic (ODV):** Why should a living man complain / over punishment for his sins?
 - *Exegetical Note:* Mem stanza (3 of 3). Masoretic Ketiv/Qere pair: the Ketiv reads singular חטאו (‘his sin’, mirrored by Septuagint τῆς ἁμαρτίας αὐτοῦ), whereas the Qere reads plural חֲטָאָיו (‘his sins’, H2399, carrying the semantic range of both sin and its deserved penalty); the translation follows the Qere. Rare Hithpolel יִתְאוֹנֵן (אָנַן H596, ‘complain / murmur’, elsewhere only in Num 11:1) pairs אָדָם חָי (‘a living human being’, H120 + H2416a) with גֶּבֶר (‘a man’, H1397), reminding survivors that breath itself is sheer mercy.
 - *Septuagint (Swete LXX):* `Μήμ. Τί γογγύσῃ ἄνθρωπος ζῶν ἀνὴρ περὶ τῆς ἁμαρτίας αὐτοῦ;`
 
@@ -792,7 +792,7 @@
 
 - **Analytical (OAV):** Let-us-search our ways and let-us-examine [them], / and let-us-return to YHWH!
 - **Literary (OLV):** Let us search our ways and probe them deeply, / and turn back to Yahweh!
-- **Dynamic (ODV):** Let us carefully inspect and test our ways, / and turn back to Yahweh!
+- **Dynamic (ODV):** Let us search and test our ways, / and turn back to Yahweh!
 - *Exegetical Note:* Nun stanza (1 of 3), pivoting sharply from individual meditation to first-person plural communal repentance (‘we/our’ across vv. 40–47). Three cohortative verbs drive the summons: נַחְפְּשָׂה (חָפַשׂ H2664, ‘search thoroughly’), וְנַחְקֹרָה (חָקַר H2713, ‘probe / examine’), and וְנָשׁוּבָה עַד־יְהוָה (‘and let us return all the way to Yahweh’, שׁוּב H7725 + עַד H5704 + יְהוָה H3068; compare Joel 2:12). The Septuagint turns the first two verbs into third-person passives (‘our way has been searched and tested’).
 - *Septuagint (Swete LXX):* `Νούν. Ἐξηρευνήθη ἡ ὁδὸς ἡμῶν καὶ ἠτάσθη, καὶ ἐπιστρέψωμεν ἕως Κυρίου·`
 
@@ -801,7 +801,7 @@
 
 - **Analytical (OAV):** Let-us-lift-up our heart upon [our] palms / to God in the heavens!
 - **Literary (OLV):** Let us lift up our hearts along with our hands / to God in the heavens!
-- **Dynamic (ODV):** Let us lift up both our hearts and our hands / to God who dwells in heaven!
+- **Dynamic (ODV):** Let us lift our hearts and hands / to God in heaven!
 - *Exegetical Note:* Nun stanza (2 of 3). Preposition אֶל in אֶל־כַּפָּיִם functions as poetic equivalent to עַל (‘upon / together with [our] palms’, matching Septuagint ἐπὶ χειρῶν), insisting that outward uplifted hands in prayer must carry an inward lifted heart (לְבָבֵנוּ, H3824). Notably, אֵל (‘God’, H410; Septuagint Ὑψηλὸν ‘the High One’) makes its sole appearance in Lamentations here, paired with בַּשָּׁמָיִם (‘in the heavens’, H8064).
 - *Septuagint (Swete LXX):* `ἀναλάβωμεν καρδίας ἡμῶν ἐπὶ χειρῶν πρὸς Ὑψηλὸν ἐν οὐρανῷ·`
 
@@ -810,7 +810,7 @@
 
 - **Analytical (OAV):** We have transgressed and rebelled; / you—you have not forgiven!
 - **Literary (OLV):** We ourselves have transgressed and rebelled, / yet you—you have not pardoned.
-- **Dynamic (ODV):** We have sinned and rebelled against you, / yet you have not pardoned us.
+- **Dynamic (ODV):** We rebelled and transgressed, / yet you have not pardoned us.
 - *Exegetical Note:* Nun stanza (3 of 3), placing two emphatic independent pronouns in stark antithesis: rare short form נַחְנוּ (‘we’, H5168) paired with פָשַׁעְנוּ וּמָרִינוּ (‘we have transgressed and rebelled’, H6586 + H4784), directly opposite אַתָּה לֹא סָלָחְתָּ (‘you have not forgiven’, סָלַח H5545). Unlike sanitized penitential prayers, the community confesses its own guilt without hiding the lingering agony of unanswered pardon.
 - *Septuagint (Swete LXX):* `ἡμαρτήσαμεν, ἠσεβήσαμεν, καὶ οὐχ ἱλάσθης.`
 
@@ -819,7 +819,7 @@
 
 - **Analytical (OAV):** You have wrapped-yourself in anger and pursued-us; / you have slain, you have not spared.
 - **Literary (OLV):** You have cloaked yourself in anger and pursued us; / you have slaughtered without sparing.
-- **Dynamic (ODV):** You wrapped yourself in fierce anger and hunted us down; / you killed without showing any pity.
+- **Dynamic (ODV):** You wrapped yourself in anger and hunted us. / You slaughtered without mercy.
 - *Exegetical Note:* Samekh stanza (1 of 3). Qal סַכֹּתָה (from סָכַךְ H5526, ‘screen / cover / wrap’, repeated immediately in v. 44) portrays Yahweh shrouding himself in wrath (בָאַף, H639) as an impenetrable barrier while pursuing his people (וַתִּרְדְּפֵנוּ). The closing staccato accusation הָרַגְתָּ לֹא חָמָלְתָּ (‘you slew, you did not spare’) verbatim echoes 2:21.
 - *Septuagint (Swete LXX):* `Σάμχ. Ἐπεσκέπασας ἐν θυμῷ καὶ ἀπεδίωξας ἡμᾶς, ἀπέκτεινας, οὐκ ἐφείσω.`
 
@@ -828,7 +828,7 @@
 
 - **Analytical (OAV):** You have wrapped-yourself in a cloud for-yourself, / from passing-through of prayer.
 - **Literary (OLV):** You have cloaked yourself in a cloud / so that no prayer can pass through.
-- **Dynamic (ODV):** You have wrapped yourself in a thick cloud / that no prayer can pierce.
+- **Dynamic (ODV):** You cloaked yourself in a cloud / so no prayer could pierce it.
 - *Exegetical Note:* Samekh stanza (2 of 3). Repeats סַכּוֹתָה (spelled plene with vav here) with בֶעָנָן (‘in a cloud’, H6051), tragically inverting the gracious wilderness cloud of divine presence (Exod 13:21; 40:34–38) into a wall blocking prayer (מֵעֲבוֹר תְּפִלָּה, echoing v. 8). Pronoun לָךְ is the Masoretic pausal vocalization of masculine singular לְךָ (‘for yourself’, mirrored by Septuagint σεαυτῷ).
 - *Septuagint (Swete LXX):* `ἐπεσκέπασας νεφέλην σεαυτῷ εἵνεκεν προσευχῆς,`
 
@@ -837,7 +837,7 @@
 
 - **Analytical (OAV):** Scrapings and refuse you make-us / in [the] midst of the peoples.
 - **Literary (OLV):** You have made us scrapings and refuse / among the peoples.
-- **Dynamic (ODV):** You have reduced us to filth and garbage / among the surrounding nations.
+- **Dynamic (ODV):** You made us filth and refuse / among the peoples.
 - *Exegetical Note:* Samekh stanza (3 of 3). Pairs two stark nouns of utter degradation—the biblical hapax legomenon סְחִי (‘scum / offscouring / scrapings’, H5501) and מָאוֹס (‘refuse / rejected filth’, H3973, from מָאַס ‘reject’)—describing Judah’s humiliation among the nations (הָעַמִּים, H5971; compare 1 Cor 4:13). Codex Vaticanus splits this verse by placing the Ayin heading Ἄιν right before ‘you have made us’.
 - *Septuagint (Swete LXX):* `καμμύσαι με καὶ ἀπωσθῆναι. Ἄιν. Ἔθηκας ἡμᾶς ἐν μέσῳ τῶν λαῶν,`
 
@@ -846,7 +846,7 @@
 
 - **Analytical (OAV):** They have opened-wide against us their mouth, / all our enemies.
 - **Literary (OLV):** All our enemies have opened wide / their mouths against us.
-- **Dynamic (ODV):** All our enemies have stretched their mouths wide / to mock and devour us.
+- **Dynamic (ODV):** All our enemies opened / their mouths against us.
 - *Exegetical Note:* Pe stanza (1 of 3)—standing BEFORE the Ayin triplet (vv. 49–51) in the transposed Pe–Ayin alphabetic sequence that governs chapters 2, 3, and 4 of the Masoretic Text (in contrast to Masoretic chapter 1, though Qumran 4QLam shows Pe–Ayin in chapter 1 as well). Directly echoes 2:16 (פָּצוּ עָלַיִךְ פִּיהֶם כָּל־אוֹיְבַיִךְ), shifting from second-person address to Zion into communal first-person plural (‘against us’).
 - *Septuagint (Swete LXX):* `διήνοιξαν ἐφ᾽ ἡμᾶς τὸ στόμα αὐτῶν πάντες οἱ ἐχθροὶ ἡμῶν.`
 
@@ -855,7 +855,7 @@
 
 - **Analytical (OAV):** Dread and pit have become ours, / devastation and shattering.
 - **Literary (OLV):** Panic and the pit have come upon us, / devastation and shattering.
-- **Dynamic (ODV):** Terror and deadly traps have become our lot, / along with ruin and utter devastation.
+- **Dynamic (ODV):** Panic and pit came on us, / ruin and shattering.
 - *Exegetical Note:* Pe stanza (2 of 3). Employs vivid Hebrew paronomasia in פַּחַד וָפַחַת (paḥad wāpaḥat, ‘panic/dread and pit’, H6343 + H6354; compare Isa 24:17; Jer 48:43) followed by a second alliterative pair הַשֵּׁאת וְהַשָּׁבֶר (haššēʾt wĕhaššāber, ‘devastation and shattering’, with rare noun שֵׁאת H7612 ‘crash / ruin’ and שֶׁבֶר H7667 ‘fracture / ruin’). The Septuagint renders φόβος καὶ θυμὸς (‘fear and wrath’) and ἔπαρσις (‘uplifting’), deriving שֵׁאת from נָשָׂא (‘lift up’).
 - *Septuagint (Swete LXX):* `φόβος καὶ θυμὸς ἐγενήθη ἡμῖν, ἔπαρσις καὶ συντριβή·`
 
@@ -864,7 +864,7 @@
 
 - **Analytical (OAV):** Streams of water my eye runs-down / over [the] shattering of Daughter my-people.
 - **Literary (OLV):** Streams of water pour down from my eye / over the destruction of the daughter of my people.
-- **Dynamic (ODV):** Rivers of tears stream from my eyes / because my dear people have been shattered.
+- **Dynamic (ODV):** Streams of tears pour from my eyes / over my shattered people.
 - *Exegetical Note:* Pe stanza (3 of 3). Transitions smoothly back from plural ‘us’ (vv. 40–47) to the poet’s own grieving first-person singular (‘my eye’, עֵינִי H5869). The construct phrase פַּלְגֵי־מַיִם (‘channels/streams of water’, H6388 + H4325; compare Ps 119:136) flows as an accusative of abundant weeping with תֵּרַד (‘runs down’), mourning שֶׁבֶר בַּת־עַמִּי (‘the shattering/fracture of Daughter my people’, picking up הַשָּׁבֶר from v. 47 and echoing 2:11 and Jer 8:11, 21).
 - *Septuagint (Swete LXX):* `ἀφέσεις ὑδάτων κατάξει ὁ ὀφθαλμός μου ἐπὶ τὸ σύντριμμα τῆς θυγατρὸς τοῦ λαοῦ μου.`
 
@@ -873,7 +873,7 @@
 
 - **Analytical (OAV):** My eye pours-forth and will not cease, / without any respites,
 - **Literary (OLV):** My eye streams without ceasing, / with no respite at all,
-- **Dynamic (ODV):** My eyes flow nonstop / with no pause or relief,
+- **Dynamic (ODV):** My eyes flow nonstop, / with no pause or relief,
 - *Exegetical Note:* Ayin stanza (1 of 3), completing the transposed Pe–Ayin pair (vv. 46–51; Codex Vaticanus prints the heading Φή here, preserving the standard alphabet label sequence despite the transposed Hebrew text). Niphal נִגְּרָה (נָגַר H5064, ‘is poured out / flows’; Septuagint κατεπόθη ‘was swallowed up’) pairs with תִדְמֶה (דָּמָה H1820, ‘cease / be stilled’) and the biblical hapax plural הֲפֻגוֹת (‘intermissions / respites’, H2014, cognate with פּוּגָה in 2:18).
 - *Septuagint (Swete LXX):* `Φή. Ὁ ὀφθαλμός μου κατεπόθη, καὶ οὐ σιγήσομαι τοῦ μὴ εἶναι ἔκνηψιν,`
 
@@ -882,7 +882,7 @@
 
 - **Analytical (OAV):** until he looks-down and sees, / YHWH, from [the] heavens.
 - **Literary (OLV):** until Yahweh looks down / and sees from heaven.
-- **Dynamic (ODV):** until Yahweh gazes down from heaven / and sees our suffering.
+- **Dynamic (ODV):** until Yahweh looks down / and sees from heaven.
 - *Exegetical Note:* Ayin stanza (2 of 3). Pairs Hiphil יַשְׁקִיף (שָׁקַף H8259, ‘lean forward to look down’, compare Ps 14:2; 102:20 [EV 102:19]; Deut 26:15) with Qal וְיֵרֶא (‘and sees’, H7200), appealing to יְהוָה (H3068) enthroned in the heavens (מִשָּׁמָיִם, H8064) to break the cloud-barrier lamented in v. 44.
 - *Septuagint (Swete LXX):* `ἕως οὗ διακύψῃ καὶ ἴδῃ Κύριος ἐξ οὐρανοῦ.`
 
@@ -891,7 +891,7 @@
 
 - **Analytical (OAV):** My eye brings-grief to my soul / because-of all [the] daughters of my city.
 - **Literary (OLV):** My eye brings anguish to my soul / because of all the daughters of my city.
-- **Dynamic (ODV):** What my eyes witness pierces my very soul / as I grieve for all the women of my city.
+- **Dynamic (ODV):** What my eyes see pains my soul / over all the daughters of my city.
 - *Exegetical Note:* Ayin stanza (3 of 3). Poel עוֹלְלָה derives from עָלַל I (H5953, ‘deal severely / inflict grief’, echoing 1:12, 22; 2:20; whereas the Septuagint renders ἐπιφυλλιεῖ ‘will glean’ from homograph עָלַל II ‘glean grapes’). The phrase בְּנוֹת עִירִי (‘daughters of my city’) refers primarily to Jerusalem’s suffering women and young girls (compare 1:4, 18; 2:10, 21), though in Hebrew idiom ‘daughters’ of a capital city can also embrace its dependent outlying towns.
 - *Septuagint (Swete LXX):* `ὁ ὀφθαλμός μου ἐπιφυλλιεῖ ἐπὶ τὴν ψυχήν μου παρὰ πάσας θυγατέρας πόλεως.`
 
@@ -902,7 +902,7 @@
 
 - **Analytical (OAV):** Hunting they have hunted-me like the bird, / my enemies without-cause.
 - **Literary (OLV):** They hunted me relentlessly like a bird, / those who are my enemies without cause.
-- **Dynamic (ODV):** Without any reason, my enemies / hunted me down like a helpless bird.
+- **Dynamic (ODV):** Without cause, my enemies / hunted me like a bird.
 - *Exegetical Note:* Tsade stanza (1 of 3), inaugurating the concluding personal lament and vindication prayer (vv. 52–66). Emphatic infinitive absolute plus Qal perfect צוֹד צָדוּנִי derives from צוּד I (H6679a, ‘hunt / stalk game’, matching Septuagint Θηρεύοντες ἐθήρευσάν με, not its homograph ‘provision oneself’). The adverb חִנָּם (‘without cause / gratuitously’, H2600) echoes the righteous sufferer’s protest in Ps 35:19; 69:5 [EV 69:4].
 - *Septuagint (Swete LXX):* `Τιαδή. Θηρεύοντες ἐθήρευσάν με ὡς στρουθίον πάντες οἱ ἐχθροί μου δωρεάν,`
 
@@ -911,7 +911,7 @@
 
 - **Analytical (OAV):** They cut-off in the pit my life, / and they cast a stone upon me.
 - **Literary (OLV):** They flung my life into a pit / and cast a stone over me;
-- **Dynamic (ODV):** They tried to end my life inside a deep pit / and rolled a stone down upon me.
+- **Dynamic (ODV):** They silenced my life in a pit / and threw a stone on me.
 - *Exegetical Note:* Tsade stanza (2 of 3). Qal צָמְתוּ (צָמַת H6789, ‘cut off / silence / put an end to’; Septuagint ἐθανάτωσαν ‘put to death’) combines with בַבּוֹר (‘in the pit/cistern’, H953, evoking Jeremiah’s mud cistern in Jer 38:6 and the metaphor of Sheol in Ps 88:5–7 [EV 88:4–6]). In the second clause, Piel וַיַּדּוּ־אֶבֶן בִּי (יָדָה H3034, ‘cast/throw’, with collective singular אֶבֶן ‘stone’) can mean either hurling stones down at the captive or rolling a sealing stone over the mouth of the pit (as reflected in Septuagint ἐπέθηκαν λίθον ἐπ᾽ ἐμοί, ‘placed a stone over me’).
 - *Septuagint (Swete LXX):* `ἐθανάτωσαν ἐν λάκκῳ ζωήν μου καὶ ἐπέθηκαν λίθον ἐπ᾽ ἐμοί,`
 
@@ -920,7 +920,7 @@
 
 - **Analytical (OAV):** Waters flowed-over upon my head; / I said, “I am cut-off!”
 - **Literary (OLV):** waters closed over my head; / I said, “I am cut off!”
-- **Dynamic (ODV):** Floodwaters surged right over my head, / and I cried, “I am finished!”
+- **Dynamic (ODV):** Waters closed over my head. / I said, “I am cut off!”
 - *Exegetical Note:* Tsade stanza (3 of 3). Qal צָפוּ (צוּף H6687, ‘overflow / surge over’) uses the classic chaos-waters imagery of individual lament psalms (Ps 69:2–3 [EV 69:1–2]; Jonah 2:6 [EV 2:5]). The desperate cry נִגְזָרְתִּי (Niphal of גָּזַר H1504, ‘I am severed / cut off from life’) echoes Ps 88:6 [EV 88:5], Isa 53:8, and Ezek 37:11.
 - *Septuagint (Swete LXX):* `ὑπερεχύθη ὕδωρ ἐπὶ κεφαλήν μου· εἶπα Ἀπῶσμαι.`
 
@@ -929,7 +929,7 @@
 
 - **Analytical (OAV):** I called-upon your name, YHWH, / from [the] pit of lowest-depths.
 - **Literary (OLV):** I called upon your name, Yahweh, / from the depths of the lowest pit.
-- **Dynamic (ODV):** I cried out to your name, Yahweh, / from the bottom of the deepest pit.
+- **Dynamic (ODV):** I called on your name, Yahweh, / from the lowest pit.
 - *Exegetical Note:* Qof stanza (1 of 3), turning directly to יְהוָה (H3068) in fervent appeal from the brink of death. The construct expression מִבּוֹר תַּחְתִּיּוֹת (literally ‘from a pit of lowest parts’, H953 + feminine plural adjective H8482; compare Ps 88:7 [EV 88:6]) pictures the abyss nearest the realm of the dead.
 - *Septuagint (Swete LXX):* `Κώφ. Ἐπεκαλεσάμην τὸ ὄνομά σου, Κύριε, ἐκ λάκκου κατωτάτου,`
 
@@ -938,7 +938,7 @@
 
 - **Analytical (OAV):** My voice you heard: “Do not hide your ear / from my relief, from my cry-for-help!”
 - **Literary (OLV):** You heard my voice: “Do not close your ear / to my gasping sigh, to my cry for help!”
-- **Dynamic (ODV):** You heard my plea when I begged, “Do not shut your ear / to my gasp for relief, to my cry for rescue!”
+- **Dynamic (ODV):** You heard my voice: “Do not close your ear / to my sigh, to my cry for help!”
 - *Exegetical Note:* Qof stanza (2 of 3). Opens with Qal perfect קוֹלִי שָׁמָעְתָּ (‘you heard my voice’, H6963 + H8085), recalling past deliverance as ground for present hope (or functioning as a precative appeal, ‘hear my voice’). The rare noun רְוָחָה (H7309, ‘breathing space / respite / relief’, elsewhere only in Exod 8:11 [EV 8:15]) stands in tight asyndetic apposition with שַׁוְעָתִי (‘my cry for help’, H7775), capturing both the cry and the relief sought; the Septuagint merges both nouns across vv. 56–57 into δέησίν (‘entreaty’) and βοήθειάν (‘help’).
 - *Septuagint (Swete LXX):* `φωνήν μου ἤκουσας· μὴ κρύψῃς τὰ ὦτά σου εἰς τὴν δέησίν μου·`
 
@@ -947,7 +947,7 @@
 
 - **Analytical (OAV):** You drew-near on [the] day I called-to-you; / you said, “Do not fear!”
 - **Literary (OLV):** You drew near on the day I called to you; / you said, “Do not be afraid!”
-- **Dynamic (ODV):** You came close to me the very day I cried out to you; / you told me, “Do not be afraid!”
+- **Dynamic (ODV):** You drew near when I called. / You said, “Do not be afraid!”
 - *Exegetical Note:* Qof stanza (3 of 3). Recalls the classic priestly salvation oracle spoken in response to lament: אַל־תִּירָא (‘Do not fear!’, H408 + jussive of יָרֵא H3372; compare Gen 15:1; Isa 41:10, 13; Jer 1:8). Note the vivid poetic imperfect אֶקְרָאֶךָּ (‘I called/call to you’) embedded after the Qatal קָרַבְתָּ (‘you drew near’, H7126), bringing past assurance alive in present distress.
 - *Septuagint (Swete LXX):* `εἰς τὴν βοήθειάν μου ἤγγισας, ἐν ᾗ σε ἡμέρᾳ ἐπεκαλεσάμην εἶπάς μοι Μὴ φοβοῦ.`
 
@@ -956,7 +956,7 @@
 
 - **Analytical (OAV):** You have pleaded, Lord, [the] causes of my soul; / you have redeemed my life.
 - **Literary (OLV):** You have championed, Lord, the cause of my soul; / you have redeemed my life.
-- **Dynamic (ODV):** Lord, you have taken up my defense / and redeemed my very life.
+- **Dynamic (ODV):** Lord, you championed my cause. / You redeemed my life.
 - *Exegetical Note:* Resh stanza (1 of 3), combining courtroom advocacy and kinship redemption. The cognate verb-object pair רַבְתָּ … רִיבֵי נַפְשִׁי (רִיב H7378 + H7379, ‘plead/contend the legal causes of my soul/life’) casts standalone אֲדֹנָי (‘Lord’, H136—its fourth and final occurrence in chapter 3 and in Lamentations) as defense advocate, while גָּאַלְתָּ חַיָּי (גָּאַל I H1350, ‘redeem / act as kinsman-redeemer’, + חַיִּים H2416e ‘life’) hails him as the covenant kinsman who buys back a threatened life from the pit.
 - *Septuagint (Swete LXX):* `Ῥήχς. Ἐδίκασας, Κύριε, τὰς δίκας τῆς ψυχῆς μου, ἐλυτρώσω τὴν ζωήν μου.`
 
@@ -965,7 +965,7 @@
 
 - **Analytical (OAV):** You have seen, YHWH, the-wrong-done-to-me; / judge my case!
 - **Literary (OLV):** You have seen, Yahweh, the wrong done to me; / judge my cause!
-- **Dynamic (ODV):** Yahweh, you have seen the injustice done against me; / now uphold my cause in judgment!
+- **Dynamic (ODV):** Yahweh, you saw the wrong done to me. / Uphold my cause!
 - *Exegetical Note:* Resh stanza (2 of 3). Directly invokes יְהוָה (H3068) with the biblical hapax legomenon עַוָּתָתִי (‘my subversion / the wrong inflicted on me’, H5792, echoing Piel לְעַוֵּת in v. 36). The closing lengthened imperative שָׁפְטָה (שָׁפַט H8199 + paragogic he) plus cognate object מִשְׁפָּטִי (‘my justice/case’, H4941) implores Yahweh to render a vindicating verdict (whereas the Septuagint reads a past indicative ἔκρινας, ‘you judged’).
 - *Septuagint (Swete LXX):* `ἴδες, Κύριε, τὰς ταραχάς μου, ἔκρινας τὴν κρίσιν μου.`
 
@@ -974,7 +974,7 @@
 
 - **Analytical (OAV):** You have seen all their vengeance, / all their plots against me.
 - **Literary (OLV):** You have seen all their malice, / all their plots against me.
-- **Dynamic (ODV):** You have watched all their vengeful hatred / and every scheme they have hatched against me.
+- **Dynamic (ODV):** You saw all their malice, / all their plots against me.
 - *Exegetical Note:* Resh stanza (3 of 3). Repeats רָאִיתָה (‘you have seen’, v. 59) to bring every hostile scheme before God’s tribunal: כָּל־נִקְמָתָם (‘all their vengeance/spite’, H5360) and כָּל־מַחְשְׁבֹתָם לִי (‘all their plans/plots against me’, H4284, echoing Jeremiah’s lament in Jer 11:19; 18:18 and repeated in v. 61 with עָלָי).
 - *Septuagint (Swete LXX):* `εἶδες πᾶσαν τὴν ἐκδίκησιν αὐτῶν, εἰς πάντας διαλογισμοὺς αὐτῶν ἐν ἐμοί.`
 
@@ -983,7 +983,7 @@
 
 - **Analytical (OAV):** You have heard their reproach, YHWH, / all their plots against me,
 - **Literary (OLV):** You have heard their taunts, Yahweh, / all their schemes against me,
-- **Dynamic (ODV):** You have heard their insults, Yahweh, / and every plot they devise against me—
+- **Dynamic (ODV):** You heard their taunts, Yahweh, / all their schemes against me,
 - *Exegetical Note:* Shin stanza (1 of 3). Moves from divine sight (vv. 59–60) to divine hearing (שָׁמַעְתָּ, H8085), appealing to יְהוָה (H3068; omitted in Codex Vaticanus) regarding enemy חֶרְפָּתָם (‘their reproach/insult’, H2781, echoing v. 30 and 5:1) and hostile plots (מַחְשְׁבֹתָם עָלָי).
 - *Septuagint (Swete LXX):* `Χσέν. Ἤκουσας τὸν ὀνειδισμὸν αὐτῶν, πάντας τοὺς διαλογισμοὺς αὐτῶν κατ᾽ ἐμοῦ,`
 
@@ -992,7 +992,7 @@
 
 - **Analytical (OAV):** [the] lips of those-rising-against-me and their muttering / against me all the day.
 - **Literary (OLV):** the whispering lips and mutterings of my assailants / against me all day long.
-- **Dynamic (ODV):** the hostile words and constant scheming of those who attack me / all through the day.
+- **Dynamic (ODV):** the whispering lips and plots of my foes / all day long.
 - *Exegetical Note:* Shin stanza (2 of 3), syntactically extending the direct objects of ‘you have heard’ from v. 61. Participle קָמַי (קוּם H6965, ‘those who rise up against me / my assailants’) pairs שִׂפְתֵי (‘lips / speech’, H8193) with הֶגְיוֹנָם (הִגָּיוֹן H1902, ‘murmuring / muttering / plotting’, compare Ps 19:15 [EV 19:14]) persisting כָּל־הַיּוֹם (‘all day long’, echoing vv. 3 and 14).
 - *Septuagint (Swete LXX):* `χείλη ἐπανισταμένων μοι καὶ μελέτας αὐτῶν κατ᾽ ἐμοῦ ὅλην τὴν ἡμέραν,`
 
@@ -1001,7 +1001,7 @@
 
 - **Analytical (OAV):** Their sitting-down and their rising-up—gaze! / I [am] their mocking-song.
 - **Literary (OLV):** Look at their sitting down and their rising up; / I am the refrain of their mocking song.
-- **Dynamic (ODV):** Watch them whether they sit down or stand up; / I am the subject of all their jeering songs.
+- **Dynamic (ODV):** Watch them sitting down or rising up. / I am their mocking song.
 - *Exegetical Note:* Shin stanza (3 of 3). The merism שִׁבְתָּם וְקִימָתָם (‘their sitting down and their rising up’, H3427 + hapax noun קִימָה H7012; compare Ps 139:2) encompasses every moment of the enemies’ daily activity, placed before God by the emphatic imperative הַבִּיטָה (‘look / gaze!’, H5027). The closing biblical hapax legomenon מַנְגִּינָתָם (‘their mocking/satirical song’, H4485) forms an inclusion with נְגִינָתָם in v. 14; the Septuagint reads ἐπ᾽ ὀφθαλμοὺς αὐτῶν (‘upon their eyes’), misunderstanding the rare consonants.
 - *Septuagint (Swete LXX):* `καθέδραν αὐτῶν καὶ ἀνάστησιν αὐτῶν. ἐπίβλεψον ἐπ᾽ ὀφθαλμοὺς αὐτῶν,`
 
@@ -1010,7 +1010,7 @@
 
 - **Analytical (OAV):** You will repay to them a recompense, YHWH, / according-to [the] work of their hands.
 - **Literary (OLV):** Repay them what they deserve, Yahweh, / according to the deeds of their hands.
-- **Dynamic (ODV):** Pay them back in full, Yahweh, / for everything their hands have done.
+- **Dynamic (ODV):** Repay them, Yahweh, / for all their hands have done.
 - *Exegetical Note:* Tav stanza (1 of 3), closing the triple acrostic with three second-person imperfects (vv. 64–66) that function simultaneously as precative prayers (‘Repay… give… pursue!’) and confident declarations of divine justice (‘You will repay…’). The juridical formula הֵשִׁיב גְּמוּל … כְּמַעֲשֵׂה יְדֵיהֶם (‘return recompense according to the work of their hands’, H7725 + H1576 + H4639; compare Ps 28:4; Jer 51:56) calls on יְהוָה (H3068) for measured, proportional retribution rather than private vengeance.
 - *Septuagint (Swete LXX):* `ἀποδώσεις αὐτοῖς ἀνταπόδομα, Κύριε, κατὰ τὰ ἔργα τῶν χειρῶν αὐτῶν.`
 
@@ -1019,7 +1019,7 @@
 
 - **Analytical (OAV):** You will give to them a covering-of heart, / your curse upon them.
 - **Literary (OLV):** Give them a veil of stubbornness over their hearts; / may your curse rest upon them.
-- **Dynamic (ODV):** Strike them with hardened, unfeeling hearts; / let your curse fall upon them.
+- **Dynamic (ODV):** Give them stubborn, hardened hearts. / Let your curse rest on them.
 - *Exegetical Note:* Tav stanza (2 of 3), featuring two biblical hapax legomena in rapid succession: מְגִנַּת־לֵב (מְגִנָּה H4044, literally ‘covering/shielding of heart’, from גָּנַן ‘cover / shield’, mirrored by Septuagint ὑπερασπισμόν ‘shielding’—signifying obdurate blindness or crushing anguish of heart) and תַּאֲלָתְךָ (תַּאֲלָה H8381, ‘your curse / oath-sanction’, from אָלָה, though the Septuagint renders μόχθον ‘toil/trouble’, reading from לָאָה).
 - *Septuagint (Swete LXX):* `Θαύ. Ἀποδώσεις αὐτοῖς ὑπερασπισμόν, καρδίας μόχθον.`
 
@@ -1028,7 +1028,7 @@
 
 - **Analytical (OAV):** You will pursue in anger and annihilate-them / from beneath [the] heavens of YHWH.
 - **Literary (OLV):** Pursue them in anger and wipe them out / from beneath the heavens of Yahweh.
-- **Dynamic (ODV):** Hunt them down in your wrath and erase them / from under the heavens of Yahweh.
+- **Dynamic (ODV):** Pursue them in anger and wipe them out / from beneath Yahweh’s heavens.
 - *Exegetical Note:* Tav stanza (3 of 3), bringing the central chapter of Lamentations to a fierce liturgical conclusion. Pursue in anger (תִּרְדֹּף בְּאַף) intentionally inverts the community’s own agony in v. 43 (‘you wrapped yourself in anger and pursued us’), while Hiphil תַּשְׁמִידֵם (שָׁמַד H8045, ‘annihilate / wipe out’) invokes the covenant-ban idiom of Deut 7:24; 9:14. The striking concluding phrase מִתַּחַת שְׁמֵי יְהוָה (‘from beneath the heavens of Yahweh’, H8064 + H3068, shifting into third-person royal title after second-person verbs; the Septuagint turns Κύριε into a vocative ‘O Lord’) affirms that all of earth lies under the cosmic jurisdiction of Yahweh.
 - *Septuagint (Swete LXX):* `σὺ αὐτοὺς καταδιώξεις ἐν ὀργῇ καὶ ἐξαναλώσεις αὐτοὺς ὑποκάτω τοῦ οὐρανοῦ, Κύριε.`
 
@@ -1041,7 +1041,7 @@
 
 - **Analytical (OAV):** How dimmed has become gold, / changed has become the fine-gold, the good! / Poured-out are [the] stones of holiness / at [the] head of all streets!
 - **Literary (OLV):** How dimmed the gold has become, / how altered the pure fine gold! / The sacred stones lie strewn / at the corner of every street!
-- **Dynamic (ODV):** How tarnished the gold has grown, / how dull the finest gold has become! / The precious sanctuary stones lie strewn / at the corner of every street!
+- **Dynamic (ODV):** How dim the gold has grown, / how dull the pure gold! / Sacred stones lie strewn / at every street corner!
 - *Exegetical Note:* Aleph stanza (1 of 22) launching the fourth alphabetic acrostic dirge, composed of two limping qinah (3+2) bicola per verse (four poetic lines) and following the transposed Pe–Ayin sequence at vv. 16–17. Reopens with the signature lament exclamation אֵיכָה (‘How!’, H349, echoing 1:1 and 2:1). Three precious materials—זָהָב (‘gold’, H2091), הַכֶּתֶם הַטּוֹב (‘pure/fine gold’, H3800 + H2896; Septuagint reads τὸ ἀργύριον ‘silver’), and אַבְנֵי־קֹדֶשׁ (‘sacred stones / sanctuary jewels’, H68 + H6944)—simultaneously evoke the ruined temple treasures and anticipate the metaphor for Zion’s prized children in v. 2. Rare Hophal יוּעַם (עָמַם H6004, ‘be dimmed’) and Aramaizing spelling יִשְׁנֶא (שָׁנָא H8132, ‘be altered’) heighten the shock of vanished radiance.
 - *Septuagint (Swete LXX):* `Ἄλεφ. Πῶς ἀμαυρωθήσεται χρυσίον, ἀλλοιωθήσεται τὸ ἀργύριον τὸ ἀγαθόν; ἐξεχύθησαν λίθοι ἅγιοι ἐπ᾽ ἀρχῆς πασῶν ἐξόδων.`
 
@@ -1050,7 +1050,7 @@
 
 - **Analytical (OAV):** [The] sons of Zion, the precious-ones, / those-weighed against refined-gold— / how they are reckoned as jars of earthenware, / [the] work of [the] hands of a potter!
 - **Literary (OLV):** The prized sons of Zion, / weighed against refined gold— / how they are reckoned as clay jars, / mere work of a potter’s hands!
-- **Dynamic (ODV):** The treasured children of Zion, / once valued as highly as pure refined gold— / how they are treated like cheap clay pots, / just ordinary wares shaped by a potter’s hands!
+- **Dynamic (ODV):** The precious sons of Zion, / once weighed against fine gold, / how they are treated as clay jars, / mere work of a potter’s hands!
 - *Exegetical Note:* Bet stanza, unveiling the human referent behind the dimmed gold and scattered jewels of v. 1: בְּנֵי צִיּוֹן הַיְקָרִים (‘the precious sons/children of Zion’, H1121 + H3368). The biblical hapax legomenon Pual participle הַמְסֻלָּאִים (סָלָא H5537, ‘weighed / valued against’, cognate with סָלָה in Job 28:16, 19; Septuagint οἱ ἐπηρμένοι ‘the exalted ones’) measures them against פָּז (‘refined gold’, H6337), before repeating אֵיכָה (‘How!’) to lament their devaluation into fragile נִבְלֵי־חֶרֶשׂ (‘clay/earthenware jars’, H5035 + H2789) fashioned by a יוֹצֵר (‘potter’, יָצַר H3335).
 - *Septuagint (Swete LXX):* `Βή. υἱοὶ Σειὼν οἱ τίμιοι οἱ ἐπηρμένοι ἐν χρυσίῳ, πῶς ἐλογίσθησαν εἰς ἄγγια ὀστράκινα, ἔργα χειρῶν κεραμέως;`
 
@@ -1060,7 +1060,7 @@
 - *Ketiv/Qere:* Ketiv `תנין` / Qere `תַּנִּים`; Ketiv `ענים` / Qere `כַּיְעֵנִים`
 - **Analytical (OAV):** Even jackals bare [the] breast; / they nurse their young. / Daughter my-people [has become] cruel, / like ostriches in the wilderness.
 - **Literary (OLV):** Even jackals offer the breast / and nurse their young, / but the daughter of my people has grown cruel, / like ostriches in the wilderness.
-- **Dynamic (ODV):** Even wild jackals bare their breasts / to nurse their own pups, / yet my dear people have turned heartless, / like ostriches out in the desert.
+- **Dynamic (ODV):** Even jackals offer the breast / to nurse their young, / yet my people turned cruel, / like ostriches in the desert.
 - *Exegetical Note:* Gimel stanza, containing a rare double Masoretic Ketiv/Qere pair. First, the Ketiv writes תנין (tannîn, ‘sea monster / dragon’, followed by Septuagint δράκοντες), whereas the Qere reads תַּנִּים (tannîm, ‘jackals’, H8568/H8577a); the translation follows the Qere. Second, the Ketiv writes ענים (dividing כיענים), whereas the Qere restores כַּיְעֵנִים (‘like ostriches’, יָעֵן H3283, a creature proverbially regarded in ancient Near Eastern wisdom as abandoning its eggs in the dust; compare Job 39:13–17); again the translation follows the Qere. Notice the shock of starvation warping maternal instinct: wild desert scavengers suckle their cubs (גּוּרֵיהֶן, H1482), while besieged Zion grows אַכְזָר (‘cruel / harsh’, H393), foreshadowing v. 10.
 - *Septuagint (Swete LXX):* `Γίμελ. Καί γε δράκοντες ἐξέδυσαν μαστούς, ἐθήλασαν σκύμνοι αὐτῶν θυγατέρας λαοῦ μου εἰς ἀνίατον, ὡς στρουθίον ἐν ἐρήμῳ.`
 
@@ -1069,7 +1069,7 @@
 
 - **Analytical (OAV):** [The] tongue of a nursing-infant clings / to his palate in thirst; / little-children ask-for bread, / one-breaking [it]—there-is-not for them.
 - **Literary (OLV):** The tongue of the nursing infant clings / to the roof of its mouth for thirst; / the little children beg for bread, / but no one breaks a piece for them.
-- **Dynamic (ODV):** The nursing baby’s tongue sticks / to the roof of its mouth from parching thirst; / young children beg for bread, / yet no one has a morsel to break and share with them.
+- **Dynamic (ODV):** The nursing baby’s tongue clings / to its palate from thirst. / Children beg for bread, / with no one to break them a piece.
 - *Exegetical Note:* Dalet stanza. Verb דָּבַק (‘clings / cleaves’, H1692; compare Ps 22:16 [EV 22:15]; 137:6) portrays extreme dehydration in a nursing baby (יוֹנֵק, Qal participle of יָנַק H3243). Codex Leningradensis preserves a scribal vocalization anomaly on חכּוֹ (‘his palate’, חֵךְ H2441), omitting the chireq vowel beneath the initial chet. In the second bicolon, participle פֹּרֵשׂ (a graphic variant of פֹּרֵס ‘breaking bread’, H6566; compare Isa 58:7; Jer 16:7; Septuagint ὁ διακλῶν) expresses the complete collapse of communal hospitality and daily sustenance.
 - *Septuagint (Swete LXX):* `Δάλεθ. Ἐκολλήθη ἡ γλῶσσα θηλάζοντος πρὸς τὸν φάρυγγα αὐτοῦ ἐν δίψει· νήπια ᾔτησαν ἄρτον, ὁ διακλῶν οὐκ ἔστιν αὐτοῖς.`
 
@@ -1078,7 +1078,7 @@
 
 - **Analytical (OAV):** Those-who-ate delicacies / are desolated in the streets; / those-brought-up upon scarlet / embrace ash-heaps.
 - **Literary (OLV):** Those who once feasted on delicacies / perish desolate in the streets; / those who were reared upon crimson / now embrace ash heaps.
-- **Dynamic (ODV):** People who once dined on rich delicacies / collapse abandoned in the streets; / those raised in royal crimson robes / now huddle in garbage heaps.
+- **Dynamic (ODV):** Those who feasted on delicacies / collapse in the streets. / Those raised on royal crimson / embrace ash heaps.
 - *Exegetical Note:* He stanza, contrasting former aristocratic splendor with abject siege destitution. The rare preposition לְ introducing the direct object in הָאֹכְלִים לְמַעֲדַנִּים (‘those who ate delicacies’, H4574) reflects poetic or late Hebrew syntax; Niphal נָשַׁמּוּ (שָׁמֵם H8074) denotes being left waste, ruined, or perishing. Parallel הָאֱמֻנִים (Qal passive participle of אָמַן H539 in its concrete sense ‘nursed / reared / brought up’) on תוֹלָע (‘crimson / scarlet cloth’, H8438) now clasp (Piel חִבְּקוּ, H2263) אַשְׁפַּתּוֹת (‘ash heaps / refuse dumps’, H830; compare Job 24:8) in search of scraps or warmth.
 - *Septuagint (Swete LXX):* `Ἥ. Οἱ ἔσθοντες τὰς τροφὰς ἠφανίσθησαν ἐν ταῖς ἐξόδοις, οἱ τιθηνούμενοι ἐπὶ κόκκῳ περιεβάλοντο κοπρίας.`
 
@@ -1087,7 +1087,7 @@
 
 - **Analytical (OAV):** And greater-was [the] iniquity of Daughter my-people / than [the] sin of Sodom, / which-was-overthrown as-in a moment, / and no hands writhed against her.
 - **Literary (OLV):** Greater was the penalty of the daughter of my people / than the punishment of Sodom, / which was overturned in a moment / with no hands lingering over her.
-- **Dynamic (ODV):** My people’s punishment for their guilt was worse / than the sentence Sodom suffered, / for Sodom was overturned in an instant, / with no human siege prolonging her agony.
+- **Dynamic (ODV):** My people’s penalty was worse / than the punishment of Sodom, / overturned in an instant, / with no besieging hands lingering.
 - *Exegetical Note:* Vav stanza. Both עֲוֺן (‘iniquity / guilt / punishment of iniquity’, H5771) and חַטַּאת (‘sin / penalty of sin’, H2403) encompass not only moral offense but its resulting punishment—here clearly spotlighting the prolonged torment of Jerusalem’s siege compared to Sodom (סְדֹם, Gen 19:24–25), which was overturned (הַהֲפוּכָה, H2015) in an instant (כְמוֹ־רָגַע, H7281). The closing clause וְלֹא־חָלוּ בָהּ יָדָיִם (literally ‘and hands did not whirl/twist against/in her’, חוּל H2342) is notoriously terse: it portrays Sodom’s swift destruction directly by heaven without human besieging hands drawing out the slaughter (or without hands wrung in protracted helplessness; Septuagint reads ‘and hands did not labor against her’).
 - *Septuagint (Swete LXX):* `Οὐαύ. Καὶ ἐμεγαλύνθη ἀνομία θυγατρὸς λαοῦ μου ὑπὲρ ἀνομίας Σοδόμων, τῆς κατεστραμμένης ὥσπερ σπουδῇ, καὶ οὐκ ἐπόνεσαν ἐν αὐτῇ χεῖρας.`
 
@@ -1096,7 +1096,7 @@
 
 - **Analytical (OAV):** Purer were her Nazirites [consecrated-ones] than snow, / whiter than milk; / ruddier [in] body than corals, / lapis-lazuli [was] their form.
 - **Literary (OLV):** Her Nazirites were purer than snow, / whiter than milk; / their bodies were ruddier than coral, / their polished beauty like lapis lazuli.
-- **Dynamic (ODV):** Her Nazirites were once brighter than snow / and whiter than milk; / their complexion glowed ruddier than red coral, / and their form shone like blue sapphire.
+- **Dynamic (ODV):** Her Nazirites were brighter than snow, / whiter than milk. / Their bodies glowed ruddier than coral, / their form like lapis lazuli.
 - *Exegetical Note:* Zayin stanza, painting a vivid chromatic portrait of Jerusalem’s elite before famine struck (contrasted immediately with soot-black starvation in v. 8). The plural noun נְזִירֶיהָ (נָזִיר H5139; Septuagint Ναζειραῖοι αὐτῆς ‘her Nazirites’) denotes either consecrated Nazirite devotees (compare Num 6; Amos 2:11–12) or, more broadly, consecrated princes and nobles set apart among the people (compare Gen 49:26; Deut 33:16). Rare stative verb צַחוּ (צָחַח H6705, ‘be dazzling white’) occurs only here in the Hebrew Bible; עֶצֶם (‘bone / body / frame’, H6106) pairs with פְּנִינִים (‘corals / rubies’, H6443), while סַפִּיר (‘lapis lazuli / sapphire’, H5601) describes גִּזְרָתָם (‘their cut / sculpted physique / appearance’, H1508, possibly evoking dark veining or gleaming blue-black hair and symmetry).
 - *Septuagint (Swete LXX):* `Ζάιν. Ἐκαθαριώθησαν Ναζειραῖοι αὐτῆς ὑπὲρ χιόνα, ἔλαμψαν ὑπὲρ γάλα, ἐπυρώθησαν ὑπὲρ λίθους, σαπφείρου τὸ ἀπόσπασμα αὐτῶν.`
 
@@ -1105,7 +1105,7 @@
 
 - **Analytical (OAV):** Darker than blackness [is] their appearance; / they are not recognized in the streets. / Their skin has shriveled upon their bone; / it has become dry like the wood.
 - **Literary (OLV):** Now their features are darker than soot; / they go unrecognized in the streets. / Their skin has shriveled tight against their bones; / it has grown as dry as wood.
-- **Dynamic (ODV):** Now their faces look darker than soot; / nobody even recognizes them in the streets. / Their skin hangs shriveled tight over their bones, / dried out and brittle like dead wood.
+- **Dynamic (ODV):** Now their faces are darker than soot, / unrecognized in the streets. / Their skin shrivels tight on their bones, / dry as dead wood.
 - *Exegetical Note:* Chet stanza, shattering the jewel-like radiance of v. 7. The hapax noun שְׁחוֹר (H7815, ‘blackness / soot’, mirrored by Septuagint ἀσβόλην ‘soot’) describes famine-darkened features (תָּאֳרָם, H8389) so wasted that friends pass without recognizing them (Niphal נִכְּרוּ, H5234). The second bicolon introduces another biblical hapax legomenon, Qal צָפַד (H6821, ‘shrink / cling tightly / shrivel’), depicting skin parched against bone until dry as timber (יָבֵשׁ הָיָה כָעֵץ).
 - *Septuagint (Swete LXX):* `Ἥθ. Ἐσκότασεν ὑπὲρ ἀσβόλην τὸ εἶδος αὐτῶν, οὐκ ἐπεγνώσθησαν ἐν ταῖς ἐξόδοις· ἐπάγη δέρμα αὐτῶν ἐπὶ τὰ ὀστέα αὐτῶν, ἐξηράνθησαν, ἐγενήθησαν ὥσπερ ξύλον.`
 
@@ -1114,7 +1114,7 @@
 
 - **Analytical (OAV):** Better were [the] slain of [the] sword / than [the] slain of famine, / who pine-away pierced-through / for-lack-of [the] produce of [the] field.
 - **Literary (OLV):** Happier were those slain by the sword / than those slain by famine, / who waste away slowly, pierced through / for lack of the yield of the fields.
-- **Dynamic (ODV):** Those killed by the sword were better off / than those who died of starvation— / who slowly wasted away as if stabbed through / because the fields yielded no food.
+- **Dynamic (ODV):** Better off were those slain by the sword / than those slain by famine, / who wasted away as if stabbed through, / since the fields yielded nothing.
 - *Exegetical Note:* Tet stanza. Draws a grim comparison between sudden wartime death (חַלְלֵי־חֶרֶב, H2491 + H2719) and agonizing starvation (חַלְלֵי רָעָב). Relative clause שֶׁהֵם (using the poetic prefix שֶׁ־) introduces Qal יָזוּבוּ (זוּב H2100, ‘ooze / ebb / waste away’) paired with Pual participle מְדֻקָּרִים (דָּקַר H1856, ‘pierced / stabbed through’, picturing hunger stabbing like a blade) and privative preposition מִן in מִתְּנוּבֹת שָׂדָי (‘for lack of the produce of the field’, using the archaic poetic noun form שָׂדָי, H7704).
 - *Septuagint (Swete LXX):* `Τήθ. Καλοὶ ἦσαν οἱ τραυματίαι ῥομφαίας ἢ οἱ τραυματίαι λιμοῦ· ἐπορεύθησαν ἐκκεκεντημένοι ἀπὸ γενημάτων ἀγρῶν.`
 
@@ -1123,7 +1123,7 @@
 
 - **Analytical (OAV):** [The] hands of compassionate women / have boiled their own children; / they became food for them / in [the] shattering of Daughter my-people.
 - **Literary (OLV):** The hands of compassionate women / have boiled their own children; / they became their food / in the destruction of the daughter of my people.
-- **Dynamic (ODV):** With their own hands, normally tenderhearted mothers / cooked their very own children; / their little ones became their meal / when my dear people were shattered.
+- **Dynamic (ODV):** The hands of compassionate mothers / boiled their own children. / They became their food / when my people were shattered.
 - *Exegetical Note:* Yod stanza, reaching the ultimate horror of the siege famine first protested in 2:20 and fulfilling the terrifying covenant-curse warning of Lev 26:29 and Deut 28:53–57. The biblical hapax adjective רַחֲמָנִיּוֹת (H7362, from רֶחֶם ‘womb / compassion’) heightens the tragedy: these were not callous monsters, but loving mothers driven beyond sanity. Rare infinitive/noun לְבָרוֹת (בָּרָה H1262, ‘for food / a meal’, matching Septuagint εἰς βρῶσιν) with poetic pronoun לָמוֹ (‘for them’) underscores the unimaginable cost of שֶׁבֶר בַּת־עַמִּי (‘the shattering of Daughter my people’, echoing 2:11; 3:48).
 - *Septuagint (Swete LXX):* `Ἰώδ. Χεῖρες γυναικῶν οἰκτειρμόνων ἥψησαν τὰ παιδία αὐτῶν, ἐγενήθησαν εἰς βρῶσιν αὐταῖς ἐν τῷ συντρίμματι τῆς θυγατρὸς λαοῦ μου.`
 
@@ -1134,7 +1134,7 @@
 
 - **Analytical (OAV):** YHWH has brought-to-an-end his fury; / he has poured-out [the] burning of his anger. / And he kindled a fire in Zion, / and it consumed her foundations.
 - **Literary (OLV):** Yahweh has spent the full measure of his fury; / he has poured out his blazing anger. / He kindled a fire in Zion / that devoured her very foundations.
-- **Dynamic (ODV):** Yahweh has unleashed the full force of his rage / and poured out his scorching anger. / He set a fire blazing in Zion / that burned all the way down to her foundations.
+- **Dynamic (ODV):** Yahweh unleashed his full fury. / He poured out blazing anger. / He kindled a fire in Zion / that consumed her foundations.
 - *Exegetical Note:* Kaf stanza, introducing the covenant name יְהוָה (H3068) for the first time in chapter 4 (3 occurrences in chapter 4: vv. 11, 16, 20) and shifting from famine symptoms to their ultimate theological cause. Piel כִּלָּה (כָּלָה H3615, ‘complete / spend to the full’) with חֲמָתוֹ (‘his fury’, H2534) mirrors Ezek 5:13; 6:12, while Hiphil וַיַּצֶּת־אֵשׁ (יָצַת H3341, ‘kindled fire’) destroying Zion’s foundations (יְסוֹדֹתֶיהָ, H3247) recalls the 586 BCE burning of the city and temple (2 Kgs 25:9; Jer 52:13) as well as Amos’s fire-oracles (Amos 2:5).
 - *Septuagint (Swete LXX):* `Χάφ. Συνετέλεσεν Κύριος θυμὸν αὐτοῦ, ἐξέχεεν θυμὸν ὀργῆς αὐτοῦ, καὶ ἀνῆψεν πῦρ ἐν Σειών, καὶ κατέφαγεν τὰ θεμέλια αὐτῆς.`
 
@@ -1144,7 +1144,7 @@
 - *Ketiv/Qere:* Ketiv `וכל` / Qere `כֹּל`
 - **Analytical (OAV):** They did not believe, [the] kings of [the] earth, / all [the] inhabitants of [the] world, / that adversary and enemy would enter / into [the] gates of Jerusalem.
 - **Literary (OLV):** The kings of the earth did not believe, / nor any of the inhabitants of the world, / that foe or enemy could ever enter / through the gates of Jerusalem.
-- **Dynamic (ODV):** Neither the kings of the earth / nor anyone living across the world could believe / that an adversary or hostile army would ever march / through the gates of Jerusalem.
+- **Dynamic (ODV):** Kings of the earth did not believe, / nor anyone living in the world, / that foe or enemy could enter / Jerusalem’s gates.
 - *Exegetical Note:* Lamed stanza. Masoretic Ketiv/Qere pair: the Ketiv writes וכל (‘and all’), whereas the Qere drops the conjunction to read asyndetic כֹּל (‘all’, agreeing with Septuagint πάντες); the translation follows the Qere. The unbelief (Hiphil הֶאֱמִינוּ, אָמַן H539) of world monarchs (מַלְכֵי־אֶרֶץ) and global dwellers (יֹשְׁבֵי תֵבֵל, H8398) echoes Zion’s celebrated royal-inviolability hymns (Ps 48:5–9 [EV 48:4–8]; 76:4–7 [EV 76:3–6]), which had fostered false security before 586 BCE (compare Jer 7:4). Note צַר here is H6862 (‘adversary / foe’), paired with אוֹיֵב (‘enemy’).
 - *Septuagint (Swete LXX):* `Λάβδ. Οὐκ ἐπίστευσαν βασιλεῖς γῆς, πάντες οἱ κατοικοῦντες τὴν οἰκουμένην, ὅτι εἰσελεύσεται ἐχθρὸς καὶ ἐκθλίβων διὰ τῶν πυλῶν Ἰερουσαλήμ.`
 
@@ -1153,7 +1153,7 @@
 
 - **Analytical (OAV):** Because-of [the] sins of her prophets, / [the] iniquities of her priests, / those-shedding in her midst / [the] blood of [the] righteous—
 - **Literary (OLV):** It was for the sins of her prophets / and the iniquities of her priests, / who shed within her very midst / the blood of the righteous.
-- **Dynamic (ODV):** This happened because of the sins of her prophets / and the wicked deeds of her priests, / who spilled the blood of righteous people / right inside her walls.
+- **Dynamic (ODV):** It happened for her prophets’ sins / and her priests’ iniquities, / who shed righteous blood / inside her walls.
 - *Exegetical Note:* Mem stanza, supplying the moral explanation for the unthinkable breach of Jerusalem’s gates in v. 12. Causal מִן on מֵחַטֹּאת נְבִיאֶיהָ (‘because of the sins of her prophets’, H2403 + H5030) and עֲוֺנוֹת כֹּהֲנֶיהָ (‘the iniquities of her priests’, H5771 + H3548) indicts Zion’s spiritual leadership for violence against innocent and faithful witnesses (דַּם צַדִּיקִים, H1818 + H6662; compare Jer 26:7–24; 2 Kgs 21:16; 24:4).
 - *Septuagint (Swete LXX):* `Μήμ. Ἐξ ἁμαρτιῶν προφητῶν αὐτῆς, ἀδικιῶν ἱερέων αὐτῆς, τῶν ἐκχεόντων αἷμα δίκαιον ἐν μέσῳ αὐτῆς.`
 
@@ -1162,7 +1162,7 @@
 
 - **Analytical (OAV):** They wandered [like] blind-men in the streets; / they were defiled with the blood, / so-that [people] could not / touch their garments.
 - **Literary (OLV):** They staggered like the blind through the streets, / so defiled with blood / that no one dared / to touch their garments.
-- **Dynamic (ODV):** They stumbled like blind people through the streets, / so stained with blood / that nobody was even able / to touch their blood-soaked clothes.
+- **Dynamic (ODV):** They staggered like the blind in the streets, / so defiled with blood / that no one could touch / their stained garments.
 - *Exegetical Note:* Nun stanza, continuing the portrait of Jerusalem’s disgraced religious leaders (or the bloodstained populace). Verb נָעוּ (נוּעַ H5128, ‘stagger / wander’, echoed in v. 15) pairs with עִוְרִים (‘blind ones’, H5787; the Septuagint reads ἐγρήγοροι αὐτῆς ‘her watchers’, vocalizing עִירִים instead of עִוְרִים). Verb נְגֹאֲלוּ is the mixed Niphal/Pual form of גָּאַל II (H1351, ‘be defiled / polluted’, distinct from homograph גָּאַל I ‘redeem’; compare Isa 59:3; Zeph 3:1). The impersonal third-person plural בְּלֹא יוּכְלוּ יִגְּעוּ (‘so that men could not touch their garments’) expresses ritual revulsion, leading directly into the exclusion cry of v. 15.
 - *Septuagint (Swete LXX):* `Νούν. Ἐσαλεύθησαν ἐγρήγοροι αὐτῆς ἐν ταῖς ἐξόδοις, ἐμολύνθησαν ἐν αἵματι ἐν τῷ μὴ δύνασθαι αὐτούς, ἥψαντο ἐνδυμάτων αὐτῶν.`
 
@@ -1171,7 +1171,7 @@
 
 - **Analytical (OAV):** “Turn-aside! Unclean!” they cried to them, / “Turn-aside, turn-aside, do not touch!” / When they fled and also wandered, / they said among the nations, “They will not continue to sojourn [here].”
 - **Literary (OLV):** “Away! Unclean!” people shouted at them; / “Away! Away! Do not touch!” / So they fled and wandered aimlessly; / among the nations people said, “They may stay here no longer.”
-- **Dynamic (ODV):** “Get back! Unclean!” bystanders yelled at them; / “Stay away! Stay away! Do not touch us!” / So they ran off and wandered as outcasts, / while foreign nations declared, “They can no longer live among us.”
+- **Dynamic (ODV):** “Away! Unclean!” people shouted. / “Away! Away! Do not touch!” / So they fled and wandered. / Nations said, “They may stay no longer.”
 - *Exegetical Note:* Samekh stanza. The panicked cry סוּרוּ טָמֵא (‘Turn aside! Unclean!’, H5493 + H2931) directly invokes the Torah ritual warning of Lev 13:45 for severe ritual impurity, turning Zion’s once-sacred priests into shunned exiles. Rare Qal נָצוּ (from נוּץ H5132, ‘flee / fly away’; Septuagint ἀνήφθησαν ‘were kindled’, reading from יָצַת) pairs with alliterative נָעוּ (‘wandered’, recalling Cain in Gen 4:12, 14). Final verb לָגוּר derives from גּוּר I (H1481a, ‘sojourn / reside as resident alien’, matching Septuagint τοῦ παροικεῖν, not its homograph ‘dread’).
 - *Septuagint (Swete LXX):* `Σάμεχ. Ἀπόστητε ἀκαθάρτων, καλέσατε αὐτούς Ἀπόστητε ἀπόστητε, μὴ ἅπτεσθε, ὅτι ἀνήφθησαν καί γε ἐσαλεύθησαν· εἴπατε ἐν τοῖς ἔθνεσιν Οὐ μὴ προσθῶσιν τοῦ παροικεῖν.`
 
@@ -1181,7 +1181,7 @@
 - *Ketiv/Qere:* Ketiv `זקנים` / Qere `וּזְקֵנִים`
 - **Analytical (OAV):** [The] face of YHWH has scattered-them; / he will not continue to look-upon-them. / [The] face of priests they did not lift-up, / and elders they did not favor.
 - **Literary (OLV):** The face of Yahweh himself has scattered them; / he will look upon them no more. / No honor was shown to the priests, / and no favor was granted to the elders.
-- **Dynamic (ODV):** Yahweh’s own wrathful presence has scattered them; / he no longer looks on them with favor. / No respect was shown to the priests, / and no mercy was spared for the elders.
+- **Dynamic (ODV):** Yahweh’s face scattered them. / He looks on them no more. / No honor went to priests, / no favor to elders.
 - *Exegetical Note:* Pe stanza—standing BEFORE Ayin (v. 17) in the transposed Pe–Ayin alphabetic order of chapters 2, 3, and 4 (as in 2:16 and 3:46–51, Codex Vaticanus keeps the standard Greek letter headings Ἄιν at v. 16 and Φή at v. 17 even though its translated text follows the Hebrew Pe–Ayin verse order). Masoretic Ketiv/Qere pair: the Ketiv reads asyndetic זקנים (‘elders’), while the Qere adds the conjunction וּזְקֵנִים (‘and elders’); the translation follows the Qere (notably, the Septuagint renders προφήτας ‘prophets’ instead of ‘elders’). Sharp wordplay binds פְּנֵי יְהוָה (‘the face/presence of Yahweh’, H6440 + H3068, which scattered them via Piel חִלְּקָם from חָלַק H2505; Septuagint misread as noun μερὶς ‘portion’) with the idiom נָשָׂא פָנִים (‘lift up the face of / show honor to’) denied to priests and elders alike (חָנָנוּ from חָנַן I H2603a, ‘show favor/mercy’, not its homograph).
 - *Septuagint (Swete LXX):* `Ἄιν. Πρόσωπον Κυρίου μερὶς αὐτῶν, οὐ προσθήσει ἐπιβλέψαι αὐτοῖς· πρόσωπον ἱερέων οὐκ ἔλαβον, προφήτας οὐκ ἠλέησαν.`
 
@@ -1193,7 +1193,7 @@
 - *Ketiv/Qere:* Ketiv `עודינה` / Qere `עוֹדֵינוּ`
 - **Analytical (OAV):** Still-we—our eyes failed, / [looking] toward our help [in] vain; / in our watchtower we watched / for a nation [that] could not save.
 - **Literary (OLV):** Even still our eyes grew dim / straining in vain for our help; / from our watchtower we kept watch / for a nation powerless to save.
-- **Dynamic (ODV):** Still our eyes strained until they gave out, / watching in vain for rescue to arrive; / from our lookout posts we scanned the horizon / for a foreign nation that could never save us.
+- **Dynamic (ODV):** Still our eyes gave out, / watching in vain for rescue. / From our lookout we watched / a nation powerless to save.
 - *Exegetical Note:* Ayin stanza, completing the transposed Pe–Ayin pair (vv. 16–17) and shifting dramatically into communal first-person plural (‘our/we’, vv. 17–20). Masoretic Ketiv/Qere pair: the Ketiv writes third-person feminine plural suffix עודינה (‘still they [our eyes]’), whereas the Qere reads first-person plural suffix עוֹדֵינוּ (‘still we—our eyes failed’, mirrored by Septuagint Ἔτι ὄντων ἡμῶν); the translation follows the Qere. Cognate pairing בְּצִפִּיָּתֵנוּ צִפִּינוּ (hapax noun צְפִיָּה H6836 ‘watchtower / lookout’ + Piel צָפָה H6822 ‘keep watch’) poignantly recalls Judah’s futile hope in Egypt’s brief relief expedition during Nebuchadnezzar’s siege (Jer 37:5–10), dismissed as הָבֶל (‘vapor / futility’, H1892) and גּוֹי לֹא יוֹשִׁעַ (‘a nation that cannot save’, H3467). The Septuagint shifts this final clause into the opening of v. 18 (Ἀπεσκοπεύσαμεν εἰς ἔθνος οὐ σῶζον).
 - *Septuagint (Swete LXX):* `Φή. Ἔτι ὄντων ἡμῶν ἐξέλιπον οἱ ὀφθαλμοὶ ἡμῶν, εἰς τὴν βοήθειαν ἡμῶν μάταια ἀποσκοπευόντων ἡμῶν.`
 
@@ -1202,7 +1202,7 @@
 
 - **Analytical (OAV):** They hunted our steps / from walking in our plazas. / Our end drew-near, our days were fulfilled, / for our end had come.
 - **Literary (OLV):** They stalked our every step / so we could not walk in our public squares. / Our end drew near, our days were spent, / for our end had arrived.
-- **Dynamic (ODV):** Enemy patrols tracked our every step, / making it impossible to walk in our own city squares. / Our doom closed in and our time ran out, / for our final end had truly arrived.
+- **Dynamic (ODV):** They stalked our every step / so we could not walk in our squares. / Our end drew near, our days ran out. / Our end had arrived.
 - *Exegetical Note:* Tsade stanza. Opens with striking alliterative wordplay in צָדוּ צְעָדֵינוּ (ṣādû ṣĕʿādênû, ‘they hunted/stalked our steps’, צוּד I H6679a + צַעַד H6806), depicting Babylonian siege towers and snipers sweeping Jerusalem’s open plazas (בִּרְחֹבֹתֵינוּ, H7339). The Septuagint turns צָדוּ (‘they hunted’) into first-person plural ἐθηρεύσαμεν (‘we hunted’), misread צְעָדֵינוּ (‘our steps’) as צְעִירֵינוּ (‘our little ones’, μικροὺς ἡμῶν) and transferred the second half of v. 18 (קָרַב קִצֵּינוּ … ‘our end drew near…’) into v. 19. Repeated קִצֵּינוּ (‘our end’, H7093) echoes the prophetic doom cry of Amos 8:2 and Ezek 7:2–6.
 - *Septuagint (Swete LXX):* `Τιαδή. Ἀπεσκοπεύσαμεν εἰς ἔθνος οὐ σῶζον, ἐθηρεύσαμεν μικροὺς ἡμῶν τοῦ μὴ πορεύεσθαι ἐν ταῖς πλατείαις ἡμῶν.`
 
@@ -1211,7 +1211,7 @@
 
 - **Analytical (OAV):** Swifter were our pursuers / than eagles of [the] heavens; / upon the mountains they hotly-pursued-us, / in the wilderness they lay-in-ambush for us.
 - **Literary (OLV):** Our pursuers were swifter / than eagles in the sky; / across the mountains they chased us down, / in the wilderness they lay in ambush for us.
-- **Dynamic (ODV):** Those hunting us moved faster / than eagles swooping through the sky; / they chased us relentlessly over the hills / and ambushed us out in the wilderness.
+- **Dynamic (ODV):** Our pursuers moved faster / than eagles in the sky. / Over the hills they chased us / and ambushed us in the wilderness.
 - *Exegetical Note:* Qof stanza, vividly recalling the desperate flight of Judah’s king and soldiers when Jerusalem’s wall was breached (2 Kgs 25:4–5; Jer 39:4–5). Compares Babylonian cavalry to נִשְׁרֵי שָׁמָיִם (‘eagles / griffon-vultures of the skies’, H5404 + H8064; compare Deut 28:49; Jer 4:13; Hab 1:8). Qal דְּלָקֻנוּ (דָּלַק H1814, ‘burn / pursue hotly’) and אָרְבוּ (אָרַב H693, ‘lie in ambush’) close every escape route from Judean hill country down into the Jordan wilderness (בַּמִּדְבָּר, H4057).
 - *Septuagint (Swete LXX):* `Κώφ. Ἤγγικεν ὁ καιρὸς ἡμῶν, ἐπληρώθησαν αἱ ἡμέραι ἡμῶν, πάρεστιν ὁ καιρὸς ἡμῶν· κοῦφοι ἐγένοντο οἱ διώκοντες ἡμᾶς ὑπὲρ ἀετοὺς οὐρανοῦ, ἐπὶ τῶν ὀρέων ἐξέπτησαν, ἐν ἐρήμῳ ἐνήδρευσαν ἡμᾶς.`
 
@@ -1220,7 +1220,7 @@
 
 - **Analytical (OAV):** [The] breath of our nostrils, [the] anointed-one of YHWH, / was captured in their pits— / of whom we said, “In his shadow / we will live among the nations.”
 - **Literary (OLV):** The breath of our nostrils, the anointed one of Yahweh, / was caught in their pits— / the one of whom we said, “Under his shadow / we will live among the nations.”
-- **Dynamic (ODV):** The very breath of our life, Yahweh’s anointed king, / was trapped in their snares— / the ruler of whom we had promised ourselves, / “Under his shelter we will survive among the nations.”
+- **Dynamic (ODV):** Our life’s breath, Yahweh’s anointed, / was caught in their pits, / the one of whom we said, / “Under his shadow we live among nations.”
 - *Exegetical Note:* Resh stanza, mourning the capture of the Davidic king—historically Zedekiah seized near Jericho (2 Kgs 25:5–7; Jer 52:8–11). Combines two exalted ancient Near Eastern royal epithets: רוּחַ אַפֵּינוּ (‘the breath of our nostrils’, H7307 + dual H639, attested in Egyptian Amarna royal correspondence for the life-sustaining monarch) and מְשִׁיחַ יְהוָה (‘the anointed one of Yahweh’, H4899 + H3068; rendered χριστὸς Κύριος in the Septuagint). Trapped like wild game in their pits (בִּשְׁחִיתוֹתָם, H7825, echoing Ezek 19:4, 8), the king’s fall shattered Judah’s illusion of finding enduring life in his protective shadow (בְּצִלּוֹ, H6738).
 - *Septuagint (Swete LXX):* `Ῥήχς. Πνεῦμα προσώπου ἡμῶν χριστὸς Κύριος συνελήμφθη ἐν ταῖς διαφθοραῖς αὐτῶν, οὗ εἴπαμεν Ἐν τῇ σκιᾷ αὐτοῦ ζησόμεθα ἐν τοῖς ἔθνεσιν.`
 
@@ -1230,7 +1230,7 @@
 - *Ketiv/Qere:* Ketiv `יושבתי` / Qere `יוֹשֶׁבֶת`
 - **Analytical (OAV):** Exult and be-glad, Daughter Edom, / dwelling in [the] land of Uz! / Even to you will pass-over [the] cup; / you will become-drunk and strip-yourself-naked.
 - **Literary (OLV):** Rejoice and be glad, Daughter Edom, / you who dwell in the land of Uz! / Yet to you as well the cup will pass; / you will grow drunk and strip yourself bare.
-- **Dynamic (ODV):** Go ahead, celebrate and gloat, Daughter Edom, / you who live in the land of Uz! / Soon enough the cup of wrath will come around to you; / you will drink yourself drunk and stagger in naked shame.
+- **Dynamic (ODV):** Rejoice and be glad, Daughter Edom, / who live in Uz! / Soon the cup will pass to you. / You will get drunk and strip bare.
 - *Exegetical Note:* Shin stanza, turning with scorching prophetic irony toward בַּת־אֱדוֹם (‘Daughter Edom’, H1323 + H123), Judah’s southern neighbor notorious for gloating over and exploiting Jerusalem’s fall in 586 BCE (compare Ps 137:7; Obad 10–14; Ezek 25:12–14). Masoretic Ketiv/Qere pair: the Ketiv preserves the archaic poetic ending -î in יושבתי (compare 1:1), whereas the Qere reads the standard feminine singular participle יוֹשֶׁבֶת (‘dwelling / who dwells’, H3427); the translation follows the Qere. The land of Uz (אֶרֶץ עוּץ, H5780, Job’s homeland in Job 1:1; compare Jer 25:20) bordered Edomite territory. The noun כּוֹס here is H3563a (‘cup’, specifically the prophetic cup of Yahweh’s wrath as in Jer 25:15–29; Hab 2:15–16—explicitly glossed τὸ ποτήριον Κυρίου ‘the cup of the Lord’ in the Septuagint—not its homograph ‘owl’), culminating in drunken exposure (Hithpael תִתְעָרִי, עָרָה H6168).
 - *Septuagint (Swete LXX):* `Χσέν. Χαῖρε καὶ εὐφραίνου, θύγατερ Ἰδουμαίας ἡ κατοικοῦσα ἐπὶ γῆς, καί γε ἐπὶ σὲ διελεύσεται τὸ ποτήριον Κυρίου, μεθυσθήσῃ καὶ ἀποχεεῖς.`
 
@@ -1239,7 +1239,7 @@
 
 - **Analytical (OAV):** Completed [is] your iniquity, Daughter Zion; / he will not continue to exile-you. / He will punish your iniquity, Daughter Edom; / he will uncover your sins.
 - **Literary (OLV):** Your punishment for iniquity is finished, Daughter Zion; / he will send you into exile no more. / Yet he will punish your iniquity, Daughter Edom; / he will lay bare your sins.
-- **Dynamic (ODV):** The penalty for your guilt has come to an end, Daughter Zion; / he will never drive you into exile again. / But he will reckon with your iniquity, Daughter Edom, / and expose all your hidden sins.
+- **Dynamic (ODV):** Your penalty is over, Daughter Zion. / He will exile you no more. / Yet he will punish your guilt, Daughter Edom, / and expose your sins.
 - *Exegetical Note:* Tav stanza, concluding the final alphabetic acrostic of Lamentations with a stunning glimmer of hope for Zion set directly against judgment on Edom. Parallel occurrences of עֲוֺנֵךְ (H5771) exploit the full semantic bridge between ‘punishment for iniquity’ (completed for Daughter Zion: תַּם־עֲוֺנֵךְ, compare Isa 40:2) and ‘iniquity/guilt’ (visited in judgment upon Daughter Edom: פָּקַד עֲוֺנֵךְ, prophetic perfect of פָּקַד H6485 ‘visit/punish’). Brilliant wordplay on two stems of the identical verb root גָּלָה (H1540) seals the chapter: Yahweh will not ‘exile’ (Hiphil לְהַגְלוֹתֵךְ) Zion again, yet he will ‘uncover/expose’ (Piel גִּלָּה) Edom’s sins.
 - *Septuagint (Swete LXX):* `Θαύ. Ἐξέλιπεν ἡ ἀνομία σου, θύγατερ Σειών, οὐ προσθήσει ἀποικίσαι σε. ἐπεσκέψατο ἀνομίας σου, θυγάτηρ Ἐδώμ, ἀπεκάλυψεν ἐπὶ τὰ ἀσεβήματά σου.`
 
@@ -1253,7 +1253,7 @@
 - *Ketiv/Qere:* Ketiv `הביט` / Qere `הַבִּיטָה`
 - **Analytical (OAV):** Remember, YHWH, what has happened to us; / gaze and look-upon our reproach!
 - **Literary (OLV):** Remember, Yahweh, what has befallen us; / look down and see our disgrace!
-- **Dynamic (ODV):** Remember, Yahweh, everything that has happened to us; / look closely and see our humiliation!
+- **Dynamic (ODV):** Remember, Yahweh, what happened to us. / Look and see our disgrace!
 - *Exegetical Note:* Opening couplet of Lamentations 5, a 22-verse communal lament prayer that preserves the alphabetic count of the 22 Hebrew letters without employing an acrostic pattern—and shifts from the limping qinah (3+2) meter of chapters 1–4 into balanced 3+3 parallel couplets. Masoretic Ketiv/Qere pair: the Ketiv writes the short Hiphil imperative הביט (‘look’), while the Qere reads the lengthened imperative with paragogic he, הַבִּיטָה (‘gaze / look!’, H5027, matching 1:11 and 2:20); the translation follows the Qere. Three imperatives—זְכֹר (‘remember’), הַבִּיטָה (‘gaze’), and וּרְאֵה (‘and see’)—summon יְהוָה (H3068; 3 occurrences in chapter 5: vv. 1, 19, 21) to witness the community’s חֶרְפָּתֵנוּ (‘our reproach/disgrace’, H2781).
 - *Septuagint (Swete LXX):* `Μνήσθητι, Κύριε, ὅ τι ἐγενήθη ἡμῖν, ἐπίβλεψον καὶ ἴδε τὸν ὀνειδισμὸν ἡμῶν.`
 
@@ -1262,7 +1262,7 @@
 
 - **Analytical (OAV):** Our inheritance has been turned-over to strangers, / our houses to foreigners.
 - **Literary (OLV):** Our inheritance has been handed to strangers, / our houses to foreigners.
-- **Dynamic (ODV):** Our ancestral land has been handed over to strangers, / and our homes belong to foreigners.
+- **Dynamic (ODV):** Our inheritance passed to strangers, / our homes to foreigners.
 - *Exegetical Note:* First item in the community’s catalog of post-586 BCE devastation (vv. 2–18). Covenant land tenure—נַחֲלָתֵנוּ (‘our inheritance / ancestral allotment’, H5159)—and family houses (בָּתֵּינוּ, בַּיִת H1004) have been overturned (Niphal נֶהֶפְכָה, הָפַךְ H2015) into the hands of זָרִים (‘strangers / outsiders’, H2114) and נָכְרִים (‘foreigners’, H5237), reversing the Deuteronomic promise of settled inheritance (Deut 6:10–11; compare Ps 79:1).
 - *Septuagint (Swete LXX):* `κληρονομία ἡμῶν μετεστράφη ἀλλοτρίοις, οἱ οἶκοι ἡμῶν ξένοις.`
 
@@ -1272,7 +1272,7 @@
 - *Ketiv/Qere:* Ketiv `אין` / Qere `וְאֵין`
 - **Analytical (OAV):** Orphans we have become, and without father; / our mothers [are] like widows.
 - **Literary (OLV):** We have become orphans, and without a father; / our mothers are like widows.
-- **Dynamic (ODV):** We have been left like fatherless orphans, / and our mothers are treated like widows.
+- **Dynamic (ODV):** We became fatherless orphans. / Our mothers are like widows.
 - *Exegetical Note:* Masoretic Ketiv/Qere pair: the Ketiv reads asyndetic אין (‘without’, mirrored by Septuagint οὐχ ὑπάρχει πατήρ), whereas the Qere adds the conjunction וְאֵין (‘and without’, H369); the translation follows the Qere. The simile כְּאַלְמָנוֹת (‘like widows’, H490) poignantly captures the limbo of wives whose husbands were slain or deported to Babylon without confirmation of death—echoing the opening image of Jerusalem sitting like a widow in 1:1.
 - *Septuagint (Swete LXX):* `ὀρφανοὶ ἐγενήθημεν, οὐχ ὑπάρχει πατήρ, μητέρες ἡμῶν ὡς αἱ χῆραι.`
 
@@ -1281,7 +1281,7 @@
 
 - **Analytical (OAV):** Our water for silver we drink; / our wood at a price comes [to us].
 - **Literary (OLV):** We must pay silver to drink our own water; / our own firewood comes only at a price.
-- **Dynamic (ODV):** We have to buy our own drinking water with silver, / and even our own firewood costs us money.
+- **Dynamic (ODV):** We pay silver to drink our water. / Our own firewood comes at a price.
 - *Exegetical Note:* Possessive suffixes on מֵימֵינוּ (‘our water’, H4325) and עֵצֵינוּ (‘our wood’, H6086) sharpen the indignity of foreign occupation: Judeans must pay tribute or cash (בְּכֶסֶף ‘for silver’, בִּמְחִיר ‘at a price’) for basic resources drawn from their own wells and hills. Textually, the Septuagint exhibits a curious corruption here, reading ἐξ ἡμερῶν ἡμῶν (‘from our days’, confusing מֵימֵינוּ with מִיָּמֵינוּ) and omitting ‘for silver we drink’.
 - *Septuagint (Swete LXX):* `ἐξ ἡμερῶν ἡμῶν ξύλα ἡμῶν ἐν ἀλλάγματι ἦλθεν·`
 
@@ -1291,7 +1291,7 @@
 - *Ketiv/Qere:* Ketiv `לא` / Qere `וְלֹא`
 - **Analytical (OAV):** Upon our neck we are pursued; / we grow-weary, and no rest is given to us.
 - **Literary (OLV):** Our pursuers are hard upon our necks; / we are worn out, and no rest is given us.
-- **Dynamic (ODV):** Our oppressors press right down on our necks; / we are utterly exhausted, yet given no rest.
+- **Dynamic (ODV):** Pursuers press on our necks. / We are exhausted, given no rest.
 - *Exegetical Note:* Masoretic Ketiv/Qere pair: the Ketiv writes asyndetic לא (‘not’, reflected by Septuagint οὐκ ἀνεπαύθημεν), while the Qere adds the conjunction וְלֹא (‘and not’); the translation follows the Qere. The terse opening phrase עַל צַוָּארֵנוּ נִרְדָּפְנוּ (‘upon our neck we are pursued’, H6677 + Niphal of רָדַף H7291) pictures slave-drivers or pursuers breathing directly down the necks of exhausted captives (compare the yoke imagery of 1:14 and Deut 28:48). Impersonal Hophal הוּנַח לָנוּ (נוּחַ H5117, ‘rest has been granted to us’, negated) carries a minor Masoretic accentuation note in Codex Leningradensis relative to some printed editions.
 - *Septuagint (Swete LXX):* `ἐπὶ τὸν τράχηλον ἡμῶν ἐδιώχθημεν· ἐκοπιάσαμεν, οὐκ ἀνεπαύθημεν.`
 
@@ -1300,7 +1300,7 @@
 
 - **Analytical (OAV):** [To] Egypt we gave [the] hand, / [to] Assyria, to be-sated [with] bread.
 - **Literary (OLV):** To Egypt we held out our hand, / and to Assyria, to get our fill of bread.
-- **Dynamic (ODV):** We had to submit to Egypt / and beg Assyria just to get enough bread to eat.
+- **Dynamic (ODV):** We stretched out our hands to Egypt / and Assyria for enough bread.
 - *Exegetical Note:* The idiom נָתַן יָד (‘give the hand’, H5414 + H3027; compare 2 Kgs 10:15; Jer 50:15; Ezek 17:18) denotes political submission, treaty vassalage, or desperate begging for survival (לִשְׂבֹּעַ לָחֶם, ‘to have enough bread’, H7646 + H3899). Naming Egypt and Assyria (מִצְרַיִם … אַשּׁוּר) uses the classic prophetic pair for the twin imperial superpowers flanking Judah (compare Jer 2:18, 36; Hos 7:11; 12:2 [EV 12:1]), with ‘Assyria’ serving as an archaizing poetic designation for Mesopotamian domination (compare Ezra 6:22). The Septuagint misreads נָתַנּוּ as third-person singular (‘Egypt gave a hand’).
 - *Septuagint (Swete LXX):* `Αἴγυπτος ἔδωκεν χεῖρα, Ἀσσοὺρ εἰς πλησμονὴν αὐτῶν.`
 
@@ -1309,8 +1309,8 @@
 
 - *Ketiv/Qere:* Ketiv `אינם` / Qere `וְאֵינָם`; Ketiv `אנחנו` / Qere `וַאֲנַחְנוּ`
 - **Analytical (OAV):** Our fathers sinned, and they-are-no-more; / and we—their iniquities we bear.
-- **Literary (OLV):** Our ancestors sinned and are no more, / and we are the ones who bear their iniquities.
-- **Dynamic (ODV):** Our ancestors sinned and are now gone, / while we are left carrying the weight of their guilt.
+- **Literary (OLV):** Our fathers sinned and are no more, / and we are the ones who bear their iniquities.
+- **Dynamic (ODV):** Our fathers sinned and are gone, / and we bear their guilt.
 - *Exegetical Note:* Contains a double Masoretic Ketiv/Qere pair—both involving the addition of the conjunction vav: first, Ketiv אינם versus Qere וְאֵינָם (‘and they are no more’, H369); second, Ketiv אנחנו versus Qere וַאֲנַחְנוּ (‘and we’, H587). The Septuagint reflects the asyndetic Ketiv in both clauses (οὐχ ὑπάρχουσιν, ἡμεῖς), while the translation follows the Qere. The survivors’ poignant lament over bearing ancestral guilt (עֲוֺנֹתֵיהֶם סָבָלְנוּ, H5771 + H5445 ‘carry a heavy load’) echoes the exilic proverb debated in Jer 31:29 and Ezek 18:2, though the community candidly acknowledges its own sin as well in v. 16 (‘for we have sinned’).
 - *Septuagint (Swete LXX):* `οἱ πατέρες ἡμῶν ἥμαρτον, οὐχ ὑπάρχουσιν, ἡμεῖς τὰ ἀνομήματα αὐτῶν ὑπέσχομεν.`
 
@@ -1319,7 +1319,7 @@
 
 - **Analytical (OAV):** Slaves have ruled over us; / there is no deliverer from their hand.
 - **Literary (OLV):** Slaves now rule over us; / there is no one to tear us from their grasp.
-- **Dynamic (ODV):** Foreign slaves now rule over us, / and no one can rescue us from their grip.
+- **Dynamic (ODV):** Slaves rule over us. / No one tears us from their grip.
 - *Exegetical Note:* Laments the humiliating reversal of civic status (compare Prov 30:22; Eccl 10:7): עֲבָדִים (‘slaves / subordinate vassal officials’, H5650—probably Babylonian imperial functionaries or subjugated neighbors appointed over Judah) exercise dominion (מָשְׁלוּ, H4910). Participle פֹּרֵק (פָּרַק H6561, ‘tear away / snatch free’; Septuagint λυτρούμενος ‘redeeming’) echoes Ps 7:3 [EV 7:2] and 136:24, underscoring utter helplessness without Yahweh’s intervention.
 - *Septuagint (Swete LXX):* `δοῦλοι ἐκυρίευσαν ἡμῶν, λυτρούμενος οὐκ ἔστιν ἐκ τῆς χειρὸς αὐτῶν.`
 
@@ -1328,7 +1328,7 @@
 
 - **Analytical (OAV):** At [the price of] our life we bring-in our bread, / from before [the] sword of the wilderness.
 - **Literary (OLV):** At the peril of our lives we gather our bread, / because of the sword in the wilderness.
-- **Dynamic (ODV):** We risk our lives just to bring in our daily food, / because armed raiders prowl the desert.
+- **Dynamic (ODV):** We risk our lives for bread, / under the wilderness sword.
 - *Exegetical Note:* Preposition בְּ in בְּנַפְשֵׁנוּ (H5315, ‘at the cost/risk of our lives’, beth pretii; compare 2 Sam 23:17; 1 Kgs 2:23) depicts surviving Judeans venturing out into unguarded fields to harvest grain (נָבִיא לַחְמֵנוּ) under constant threat from חֶרֶב הַמִּדְבָּר (‘the sword of the wilderness’, H2719 + H4057—nomadic desert bandits preying on undefended post-586 BCE villages).
 - *Septuagint (Swete LXX):* `ἐν ταῖς ψυχαῖς ἡμῶν εἰσοίσομεν ἄρτον ἡμῶν ἀπὸ προσώπου ῥομφαίας τῆς ἐρήμου.`
 
@@ -1337,7 +1337,7 @@
 
 - **Analytical (OAV):** Our skin like an oven has grown-hot, / from before [the] scorching-blasts of famine.
 - **Literary (OLV):** Our skin burns hot as an oven / from the scorching fevers of famine.
-- **Dynamic (ODV):** Our skin burns as hot as an oven / from the searing heat of starvation.
+- **Dynamic (ODV):** Our skin burns like an oven / from famine’s scorching heat.
 - *Exegetical Note:* Collective singular עוֹרֵנוּ (‘our skin’, H5785) takes a plural Niphal verb נִכְמָרוּ (כָּמַר H3648, ‘grow hot / burn / shrivel’; Septuagint double-renders ἐπελιώθη, συνεσπάσθησαν ‘turned livid and shrank’), comparing famine-parched skin to a clay baking oven (כְּתַנּוּר, H8574). The rare poetic plural זַלְעֲפוֹת (זַלְעָפָה H2152, ‘raging heat / scorching blast’; compare Ps 11:6; 119:53) vividly describes the feverish blasts of starvation.
 - *Septuagint (Swete LXX):* `τὸ δέρμα ἡμῶν ὡς κλίβανος ἐπελιώθη, συνεσπάσθησαν ἀπὸ προσώπου καταιγίδων λιμοῦ.`
 
@@ -1348,7 +1348,7 @@
 
 - **Analytical (OAV):** Women in Zion they violated, / virgins in [the] cities of Judah.
 - **Literary (OLV):** They ravished women in Zion, / and young women in the towns of Judah.
-- **Dynamic (ODV):** Soldiers raped the women in Zion / and violated the young women across the towns of Judah.
+- **Dynamic (ODV):** They raped women in Zion, / young women in Judah’s towns.
 - *Exegetical Note:* Begins a stark four-verse survey of wartime atrocities against every social group—women (v. 11), princes and elders (v. 12), young men and boys (v. 13), and the silenced elders and musicians (v. 14). Piel עִנּוּ derives from עָנָה II (H6031b) in its specific legal sense of sexual violation and assault (compare Gen 34:2; Deut 22:24, 29; 2 Sam 13:12, 14), sparing neither married women (נָשִׁים) in Zion nor unmarried young women (בְּתֻלֹת, H1330) throughout Judah’s towns.
 - *Septuagint (Swete LXX):* `γυναῖκας ἐν Σειὼν ἐταπείνωσαν, παρθένους ἐν πόλεσιν Ἰούδα.`
 
@@ -1357,7 +1357,7 @@
 
 - **Analytical (OAV):** Princes by their hand were hung-up; / [the] faces of elders were not honored.
 - **Literary (OLV):** Princes were hung up by their hands; / no respect was shown to the elders.
-- **Dynamic (ODV):** Leaders were strung up by their hands, / and elders were treated with utter contempt.
+- **Dynamic (ODV):** Leaders were hung by their hands. / Elders received no respect.
 - *Exegetical Note:* Niphal נִתְלוּ (תָּלָה H8518, ‘were hung up / impaled’) with בְּיָדָם (‘by their hand[s]’) is syntactically open to two grim senses: princes tortured or publicly displayed by being suspended by their own hands, or executed by the hands of their Babylonian conquerors (compare 2 Kgs 25:18–21). Parallel Niphal לֹא נֶהְדָּרוּ (הָדַר H1921, ‘were not honored’) echoes Lev 19:32 (‘you must honor the face of an old man’) and Lam 4:16, exposing the total collapse of reverent social order.
 - *Septuagint (Swete LXX):* `ἄρχοντες ἐν χερσὶν αὐτῶν ἐκρεμάσθησαν, πρεσβύτεροι οὐκ ἐδοξάσθησαν.`
 
@@ -1366,7 +1366,7 @@
 
 - **Analytical (OAV):** Young-men [the] hand-mill carried, / and boys beneath the wood stumbled.
 - **Literary (OLV):** Young men were forced to turn the millstone, / and boys staggered under loads of wood.
-- **Dynamic (ODV):** Young men were put to grinding at the mill, / and young boys collapsed under heavy bundles of firewood.
+- **Dynamic (ODV):** Young men turned the mill. / Boys stumbled under wood.
 - *Exegetical Note:* The biblical hapax legomenon טְחוֹן (H2911, ‘hand-mill / millstone’, from טָחַן ‘grind’) names heavy daily grain-grinding—traditionally the menial task of female servants or humiliated war captives like Samson (Judg 16:21; compare Isa 47:2). The Septuagint misunderstood the rare noun and rendered κλαυθμὸν (‘weeping’). Parallel בָּעֵץ כָּשָׁלוּ (‘stumbled under the wood’, H6086 + H3782) evokes both forced timber-hauling for occupiers and the humiliating servitude of wood-cutters (Josh 9:21, 27).
 - *Septuagint (Swete LXX):* `ἐκλεκτοὶ κλαυθμὸν ἀνέλαβον, καὶ νεανίσκοι ἐν ξύλῳ ἠσθένησαν.`
 
@@ -1375,7 +1375,7 @@
 
 - **Analytical (OAV):** Elders from [the] gate have ceased, / young-men from their music.
 - **Literary (OLV):** The elders have left the city gate; / the young men have ceased their music.
-- **Dynamic (ODV):** The elders no longer gather at the city gate, / and the young men have laid down their instruments.
+- **Dynamic (ODV):** Elders left the city gate. / Young men stopped their music.
 - *Exegetical Note:* Double verb ellipsis with שָׁבָתוּ (שָׁבַת H7673, ‘cease / desist’, repeated immediately at the head of v. 15) silences two pillars of community life: judicial wisdom of elders (זְקֵנִים) in the שַׁעַר (‘city gate’, H8179, Israel’s civic courtroom and council square) and joyful celebration of young men (בַּחוּרִים) with stringed music (נְגִינָתָם, H5058; compare 3:14).
 - *Septuagint (Swete LXX):* `καὶ πρεσβῦται ἀπὸ πύλης κατέπαυσαν, ἐκλεκτοὶ ἐκ ψαλμῶν αὐτῶν κατέπαυσαν,`
 
@@ -1384,7 +1384,7 @@
 
 - **Analytical (OAV):** Ceased has [the] joy of our heart; / turned to mourning has our dance.
 - **Literary (OLV):** Joy has ceased in our hearts; / our dancing has turned into mourning.
-- **Dynamic (ODV):** All joy has vanished from our hearts; / our festive dancing has turned into grief.
+- **Dynamic (ODV):** Joy left our hearts. / Our dancing turned to mourning.
 - *Exegetical Note:* Picks up שָׁבַת (‘has ceased’, H7673) from v. 14 and Niphal נֶהְפַּךְ (‘has been turned’, H2015) from v. 2 to lament the inversion of Israel’s festival life: מְשׂוֹשׂ לִבֵּנוּ (‘the exultation of our heart’, H4885) is extinguished, and מְחֹלֵנוּ (‘our dancing’, H4234) becomes אֵבֶל (‘mourning’, H60)—the exact opposite of the restoration promised in Jer 31:13 and Ps 30:12 [EV 30:11].
 - *Septuagint (Swete LXX):* `κατέλυσεν χαρὰ καρδίας ἡμῶν, ἐστράφη εἰς πένθος ὁ χορὸς ἡμῶν,`
 
@@ -1393,7 +1393,7 @@
 
 - **Analytical (OAV):** Fallen has [the] crown of our head; / woe now to us, for we have sinned!
 - **Literary (OLV):** The crown has fallen from our head; / woe to us, for we have sinned!
-- **Dynamic (ODV):** The crown of honor has fallen from our head! / Woe to us, because we have sinned!
+- **Dynamic (ODV):** The crown fell from our head. / Woe to us, because we sinned!
 - *Exegetical Note:* The fallen עֲטֶרֶת רֹאשֵׁנוּ (‘crown/wreath of our head’, H5850 + H7218; compare Jer 13:18; Job 19:9) symbolizes both the Davidic monarchy and Zion’s festive dignity. Crucially, the communal confession אוֹי־נָא לָנוּ כִּי חָטָאנוּ (‘woe now to us, for we have sinned!’, H188 + H4994 + H2398) balances v. 7: the survivors do not blame their ancestors alone, but take full moral responsibility for their own sin.
 - *Septuagint (Swete LXX):* `ἔπεσεν ὁ στέφανος ἡμῶν τῆς κεφαλῆς. οὐαὶ δὴ ἡμῖν, ὅτι ἡμάρτομεν.`
 
@@ -1402,7 +1402,7 @@
 
 - **Analytical (OAV):** Because-of this has become faint our heart; / because-of these have grown-dark our eyes—
 - **Literary (OLV):** Because of this our hearts have grown faint; / because of these things our eyes have grown dim—
-- **Dynamic (ODV):** Because of all this our hearts feel sick and faint; / because of these tragedies our eyes have grown dim with tears—
+- **Dynamic (ODV):** Over this our hearts grow faint. / Over these things our eyes grow dim,
 - *Exegetical Note:* Links vv. 1–16 backward and v. 18 forward through parallel causal demonstratives עַל־זֶה (‘because of this’) and עַל־אֵלֶּה (‘because of these’). The adjective דָוֶה (‘faint / heartsick / unwell’, H1739) directly echoes Zion’s closing sigh in 1:22 (וְלִבִּי דַוָּי), while darkened eyes (חָשְׁכוּ עֵינֵינוּ, H2821 + H5869) express grief-worn exhaustion (compare Ps 69:24 [EV 69:23]).
 - *Septuagint (Swete LXX):* `περὶ τούτου ἐγενήθη ὀδύνη ὀδυνηρὰ ἡ καρδία ἡμῶν, περὶ τούτου ἐσκότασαν οἱ ὀφθαλμοὶ ἡμῶν.`
 
@@ -1411,7 +1411,7 @@
 
 - **Analytical (OAV):** because-of Mount Zion which lies-desolate: / foxes prowl in it.
 - **Literary (OLV):** because of Mount Zion, which lies desolate, / with foxes prowling over it.
-- **Dynamic (ODV):** because Mount Zion lies completely deserted, / with wild foxes roaming across its ruins.
+- **Dynamic (ODV):** because Mount Zion lies desolate, / with foxes prowling over it.
 - *Exegetical Note:* Completes the causal chain of v. 17 with a third עַל (‘because of’), focusing the entire chapter’s grief onto הַר־צִיּוֹן שֶׁשָּׁמֵם (‘Mount Zion, which lies desolate’, using poetic relative prefix שֶׁ־ + Qal שָׁמֵם H8074). Intensive Piel הִלְּכוּ־בוֹ (‘walk back and forth / prowl over it’, H1980) with שׁוּעָלִים (‘foxes / jackals’, H7776; Septuagint ἀλώπεκες ‘foxes’) paints the haunting picture of wild scavengers claiming the sacred temple mount (compare Mic 3:12; Jer 26:18). A Masoretic open paragraph break (petuchah) follows v. 18, marking the great liturgical turn of vv. 19–22.
 - *Septuagint (Swete LXX):* `ἐπ᾽ ὄρος Σειών, ὅτι ἠφανίσθη, ἀλώπεκες διῆλθον ἐν αὐτῇ.`
 
@@ -1422,7 +1422,7 @@
 
 - **Analytical (OAV):** You, YHWH, forever remain-enthroned; / your throne [is] to generation and generation.
 - **Literary (OLV):** Yet you, Yahweh, sit enthroned forever; / your throne endures from generation to generation.
-- **Dynamic (ODV):** Yet you, Yahweh, reign forever; / your royal throne stands firm through every generation.
+- **Dynamic (ODV):** Yet you, Yahweh, reign forever. / Your throne endures from generation to generation.
 - *Exegetical Note:* Following the Masoretic paragraph break after v. 18, emphatic pronoun אַתָּה (‘You!’, H859) pivots sharply from ruined Mount Zion to the indestructible kingship of יְהוָה (H3068). Verb תֵּשֵׁב (יָשַׁב H3427, ‘sit / dwell / remain enthroned’) paired with כִּסְאֲךָ לְדֹר וָדוֹר (‘your throne from generation to generation’, H3678 + H1755) closely echoes Ps 102:13 [EV 102:12]: even when the earthly temple lies in ashes, Yahweh’s sovereign throne abides unshaken.
 - *Septuagint (Swete LXX):* `σὺ δέ, Κύριε, εἰς τὸν αἰῶνα κατοικήσεις, ὁ θρόνος σου εἰς γενεὰν καὶ γενεάν.`
 
@@ -1431,7 +1431,7 @@
 
 - **Analytical (OAV):** Why forever do you forget-us? / [Why] do you forsake-us for length of days?
 - **Literary (OLV):** Why do you forget us without end? / Why forsake us through the length of days?
-- **Dynamic (ODV):** Why do you keep forgetting us without end? / Why have you abandoned us for so long?
+- **Dynamic (ODV):** Why do you forget us forever? / Why abandon us for so long?
 - *Exegetical Note:* Presses the tension between Yahweh’s eternal throne (v. 19) and his seeming absence through the classic lament question לָמָּה (‘Why?’, H4100; compare Ps 13:2 [EV 13:1]; 44:25 [EV 44:24]; 74:1). Verb תַּעַזְבֵנוּ derives from עָזַב I (H5800a, ‘forsake / abandon’, matching Septuagint καταλείψεις, not its rare homograph ‘repair’). Prepositional phrases לָנֶצַח (‘forever / perpetually’, H5331; Septuagint εἰς νῖκος) and לְאֹרֶךְ יָמִים (‘for length of days / so long’, H753 + H3117) measure human agony against God’s eternity.
 - *Septuagint (Swete LXX):* `ἵνα τί εἰς νῖκος ἐπιλήσῃ ἡμῶν; καταλείψεις ἡμᾶς εἰς μακρότητα ἡμερῶν;`
 
@@ -1441,7 +1441,7 @@
 - *Ketiv/Qere:* Ketiv `ונשוב` / Qere `וְנָשׁוּבָה`
 - **Analytical (OAV):** Turn-us-back, YHWH, to yourself, and let-us-return; / renew our days as [in] days-of-old—
 - **Literary (OLV):** Restore us to yourself, Yahweh, that we may return; / renew our days as in days of old—
-- **Dynamic (ODV):** Bring us back to yourself, Yahweh, so that we may return; / renew our days as they were long ago—
+- **Dynamic (ODV):** Restore us to yourself, Yahweh, that we may return. / Renew our days as long ago,
 - *Exegetical Note:* Beloved liturgical climax of Lamentations. A Masoretic paseq stands immediately after יְהוָה (H3068), marking a reverent pause in the plea. Masoretic Ketiv/Qere pair: the Ketiv writes the simple imperfect ונשוב (‘and we will return’), whereas the Qere reads the lengthened cohortative וְנָשׁוּבָה (‘and let us return / that we may return’, Qal cohortative of שׁוּב H7725); the translation follows the Qere. Pairing causative Hiphil הֲשִׁיבֵנוּ (‘turn us back / restore us’) with Qal וְנָשׁוּבָה (‘and let us return’) echoes Jer 31:18, confessing that authentic repentance and covenant renewal require Yahweh’s prior restoring grace. Piel חַדֵּשׁ (‘renew / make new’, H2318) asks for life restored כְּקֶדֶם (‘as in days of old’, H6924a, matching Septuagint καθὼς ἔμπροσθεν).
 - *Septuagint (Swete LXX):* `ἐπίστρεψον ἡμᾶς, Κύριε, πρὸς σέ, καὶ ἐπιστραφησόμεθα· καὶ ἀνακαίνισον ἡμέρας ἡμῶν καθὼς ἔμπροσθεν.`
 
@@ -1450,7 +1450,7 @@
 
 - **Analytical (OAV):** unless rejecting you have rejected-us, / [and] you have been-angry against us exceedingly.
 - **Literary (OLV):** unless you have wholly rejected us / and remain angry with us beyond measure.
-- **Dynamic (ODV):** unless you have completely rejected us / and remain furiously angry with us beyond measure.
+- **Dynamic (ODV):** unless you have rejected us for good / and remain angry with us beyond measure.
 - *Exegetical Note:* The haunting, open-ended closing crux of Lamentations. The compound conjunction כִּי אִם (H3588 + H518) before the emphatic infinitive absolute plus Qal perfect מָאֹס מְאַסְתָּנוּ (מָאַס I H3988a, ‘utterly reject / spurn’, not its homograph ‘flow’) permits three well-attested Hebrew grammatical analyses: (1) conditional-exceptive ‘unless you have utterly rejected us’ (followed here, leaving the prayer suspended in raw, honest tension), (2) causal-adversative ‘for indeed / rather, you have utterly rejected us’ (reflected in Septuagint ὅτι ἀπωθούμενος ἀπώσω ἡμᾶς), or (3) concessive ‘even though you have utterly rejected us [and been exceedingly angry with us]’ (turning v. 22 into a bold ground for the plea of v. 21). Paired with קָצַפְתָּ עָלֵינוּ עַד־מְאֹד (‘you have been exceedingly angry against us’, H7107 + H3966), the scroll ends on unresolved longing rather than easy closure. In traditional Jewish synagogue liturgy—recorded in Masoretic marginal notes for the four books that end on a harsh note (Isaiah, Malachi, Lamentations, and Ecclesiastes)—the reader repeats v. 21 aloud after v. 22 so the public reading concludes on the prayer of restoration.
 - *Septuagint (Swete LXX):* `ὅτι ἀπωθούμενος ἀπώσω ἡμᾶς, ὠργίσθης ἐφ᾽ ἡμᾶς ἕως σφόδρα.`
 
@@ -2194,11 +2194,11 @@
 - Signature Isaianic divine title expressing Yahweh's transcendent purity and covenant loyalty to Israel (BDB H6918; Swete LXX ὁ ἅγιος τοῦ Ἰσραήλ). Outside Isaiah (25×, spanning chs. 1–60), attested in 2 Kgs 19:22 (= Isa 37:23), Pss 71:22; 78:41; 89:18, Jer 50:29; 51:5, and Ezek 39:7. Occurs 32× across the 39-book WLC/OSHB Old Testament (28× in Major Prophets: ISA 25, JER 2, EZK 1).
 
 ### יְהוָה צְבָאוֹת (*YHWH ṣĕbāʾôt*) [`H3068 + H6635`] — 245×
-- **Locked Renderings:** OAV: *YHWH of hosts* | OLV: *Yahweh of hosts* | ODV: *Yahweh of armies*
+- **Locked Renderings:** OAV: *YHWH of hosts* | OLV: *Yahweh of Hosts* | ODV: *Yahweh of Hosts*
 - Covenant-sovereignty title pairing the Tetragrammaton with plural צְבָאוֹת (‘armies, celestial/earthly hosts’; BDB H6635; Swete LXX Κύριος σαβαώθ or Κύριος παντοκράτωρ). Note: CHARTER LOCK renders יהוה as YHWH (OAV) / Yahweh (OLV/ODV). Never replace with ‘LORD of hosts’. Occurs 245× across the 39-book WLC/OSHB Old Testament (125× in Major Prophets: ISA 54, JER 71).
 
 ### יְהוָה אֱלֹהֵי צְבָאוֹת (*YHWH ʾĕlōhê ṣĕbāʾôt*) [`H3068 + H430 + H6635`] — 21×
-- **Locked Renderings:** OAV: *YHWH God of hosts* | OLV: *Yahweh God of hosts* | ODV: *Yahweh God of armies*
+- **Locked Renderings:** OAV: *YHWH God of hosts* | OLV: *Yahweh God of Hosts* | ODV: *Yahweh God of Hosts*
 - Expanded covenant-sovereignty title attested especially in Amos (7×), Psalms (5×), and Jeremiah (5×; BDB H6635). Occurs 21× across the 39-book WLC/OSHB Old Testament (5× in Major Prophets: JER 5).
 
 ### אֲדֹנָי יְהוִה (*ʾădōnāy YHWH*) [`H136 + H3069`] — 301×
@@ -2314,8 +2314,8 @@
 - Adverbial/substantive noun ‘continuity, continually’; with definite article הַתָּמִיד in Daniel (8:11–13; 11:31; 12:11) denotes the ‘regular/daily burnt offering’ suppressed in the sanctuary crisis (BDB H8548; Swete LXX ἐνδελεχισμός / θυσία). Occurs 104× across the 39-book WLC/OSHB Old Testament (20× in Major Prophets: ISA 8, JER 3, EZK 4, DAN 5).
 
 ### עַלְמָה (*ʿalmâ*) [`H5959`] — 7×
-- **Locked Renderings:** OAV: *young-woman* | OLV: *young woman* | ODV: *young woman*
-- Feminine noun denoting a young woman of marriageable age (BDB H5959; masculine עֶלֶם ‘youth’ H5958). At Isa 7:14, render strictly ‘young woman’ in all main tiers (never forcing ‘virgin’ where Hebrew has בְּתוּלָה H1330), while explicitly documenting Swete LXX ἡ παρθένος and Matt 1:23 in the exegetical note! Occurs 7× across the 39-book WLC/OSHB Old Testament (1× in Major Prophets: ISA 1).
+- **Locked Renderings:** OAV: *virgin* | OLV: *virgin* | ODV: *virgin*
+- Feminine noun denoting a young woman of marriageable age, consistently unmarried across its 7 OT occurrences (BDB H5959; masculine עֶלֶם ‘youth’ H5958; distinct from the more technical term בְּתוּלָה H1330). At Isa 7:14, all three tiers render ‘virgin’ in alignment with Swete LXX ἡ παρθένος and Matt 1:23, while documenting the Hebrew semantic range in the exegetical note. Occurs 7× across the 39-book WLC/OSHB Old Testament (1× in Major Prophets: ISA 1).
 
 ### אוֹת (*ʾôt*) [`H226`] — 79×
 - **Locked Renderings:** OAV: *sign* | OLV: *sign* | ODV: *sign*

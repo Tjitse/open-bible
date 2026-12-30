@@ -18,7 +18,7 @@
 
 - **Analytical (OAV):** Jude, slave of Jesus Christ, and brother of James, to the called, having-been-loved in God [the] Father and having-been-kept for Jesus Christ:
 - **Literary (OLV):** Jude, a servant of Jesus Christ and brother of James, to the called—loved in God the Father and kept for Jesus Christ:
-- **Dynamic (ODV):** From Jude, a servant of Jesus Christ and the brother of James, to everyone God has called—dearly loved by God the Father and kept safe for Jesus Christ:
+- **Dynamic (ODV):** From Jude, a servant of Jesus Christ and brother of James, to those called, loved by God the Father, and kept for Jesus Christ.
 - *Exegetical Note:* Self-identifying humbly as ‘slave/servant of Jesus Christ’ (locked δοῦλος) and ‘brother of James’ (locked ἀδελφός, singular specific male across all tiers—identifying both men as brothers of Jesus, Matt 13:55), Jude frames his recipients with a signature triad of blessings. Crucially, SR-GNT reads perfect passive participle ἠγαπημένοις (‘beloved / having been loved,’ attested by 𝔓⁷², ℵ, A, B) rather than the Byzantine Majority Text’s ἡγιασμένοις (‘sanctified,’ K, L, P). Perfect participle τετηρημένοις (‘having been kept,’ locked τηρέω) launches the letter’s defining grace-versus-judgment wordplay: believers are ‘kept’ for Christ (v. 1) and must ‘keep’ themselves in God’s love (v. 21), whereas rebellious angels who did not ‘keep’ their domain are ‘kept’ in gloom (v. 6; cf. v. 13).
 - *Byzantine Majority ($\mathfrak{M}$):* `Ἰούδας Ἰησοῦ χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ἡγιασμένοις, καὶ Ἰησοῦ χριστῷ τετηρημένοις, κλητοῖς·`
 
@@ -27,7 +27,7 @@
 
 - **Analytical (OAV):** May mercy to you and peace and love be multiplied.
 - **Literary (OLV):** May mercy, peace, and love multiply among you.
-- **Dynamic (ODV):** May mercy, peace, and love be poured out on you in overflowing measure.
+- **Dynamic (ODV):** May mercy, peace, and love be yours in abundance.
 - *Exegetical Note:* A distinctive threefold benediction—unique in the New Testament—combining locked ἔλεος (‘mercy’), εἰρήνη (‘peace’), and ἀγάπη (‘love’) with the same aorist passive optative πληθυνθείη (‘may be multiplied’) found in 1 Pet 1:2 and 2 Pet 1:2.
 
 ## Contending for the Faith Once for All Delivered (1:3–4)
@@ -37,7 +37,7 @@
 
 - **Analytical (OAV):** Beloved, making all diligence to write to you concerning our common salvation, I had necessity to write to you, urging [you] to contend-earnestly for the faith once-for-all having-been-handed-down to the holy-ones.
 - **Literary (OLV):** Beloved, while I was making every effort to write to you regarding our shared salvation, I found it necessary to write instead, urging you to contend earnestly for the faith handed down once for all to the saints.
-- **Dynamic (ODV):** Dear friends, I was eager to write to you about the salvation we share together, yet I felt compelled to write instead urging you to fight hard for the faith that was entrusted once for all to God’s holy people.
+- **Dynamic (ODV):** Dear friends, I was eager to write about our shared salvation. Instead, I had to urge you to fight hard for the faith entrusted once for all to God’s holy people.
 - *Exegetical Note:* Notice the deliberate aspectual contrast between present infinitive γράφειν (‘in the process of writing’ an intended treatise) and aorist ἔσχον γράψαι (‘felt urgent necessity to send this brief crisis letter’). Hapax verb ἐπαγωνίζεσθαι (‘contend strenuously as in an athletic arena or battle’) calls the church to defend locked πίστις in its objective doctrinal sense—‘the faith’ handed down (παραδοθείσῃ, echoing 2 Pet 2:21) once for all (ἅπαξ) to locked ἅγιος (‘the saints / God’s holy people’). SR-GNT includes ἡμῶν (‘our common salvation,’ 𝔓⁷², ℵ, A, B, C); the Byzantine Majority Text omits ἡμῶν.
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ἀγαπητοί, πᾶσαν σπουδὴν ποιούμενος γράφειν ὑμῖν περὶ τῆς κοινῆς σωτηρίας, ἀνάγκην ἔσχον γράψαι ὑμῖν, παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει.`
 
@@ -46,7 +46,7 @@
 
 - **Analytical (OAV):** For certain men slipped-in-stealthily, the [ones] long-ago having-been-written-beforehand for this judgment, ungodly [men], shifting the grace of our God into licentiousness, and denying our only Master and Lord, Jesus Christ.
 - **Literary (OLV):** For certain ungodly people—long ago marked down for this judgment—slipped in stealthily, perverting the grace of our God into licentiousness and denying our only Master and Lord, Jesus Christ.
-- **Dynamic (ODV):** I say this because certain ungodly people have quietly infiltrated your ranks—the very sort whose condemnation was marked down long ago in Scripture. They twist the grace of our God into a license for shameless immorality and disown our only Master and Lord, Jesus Christ.
+- **Dynamic (ODV):** Certain ungodly people slipped in secretly, marked long ago for this judgment. They turn God’s grace into immorality and deny our only Master and Lord, Jesus Christ.
 - *Exegetical Note:* Hapax verb παρεισέδυσαν (‘crept in by a side entrance’) parallels 2 Pet 2:1 (παρεισάξουσιν), while perfect participle προγεγραμμένοι (‘written down beforehand / posted on a public docket’) points to prophetic warnings (vv. 5–15). These locked ἀσεβεῖς (‘ungodly’) convert God’s locked χάρις (‘grace’; SR-GNT uses the Hellenistic accusative χάριτα vs. Byzantine χάριν) into ἀσέλγεια (‘unbridled licentiousness’). Crucially, SR-GNT reads Granville Sharp’s construction τὸν μόνον Δεσπότην καὶ Κύριον ἡμῶν Ἰησοῦν Χριστόν (‘our only Master and Lord, Jesus Christ,’ attested by 𝔓⁷², ℵ, A, B, C)—without θεόν—directly identifying Jesus Christ as both sole Δεσπότης (‘Master,’ cf. 2 Pet 2:1) and locked Κύριος (‘Lord’); the Byzantine Majority Text inserts θεόν after δεσπότην.
 - *Byzantine Majority ($\mathfrak{M}$):* `Παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριν μετατιθέντες εἰς ἀσέλγειαν, καὶ τὸν μόνον δεσπότην θεὸν καὶ κύριον ἡμῶν Ἰησοῦν χριστὸν ἀρνούμενοι.`
 
@@ -57,7 +57,7 @@
 
 - **Analytical (OAV):** Now I wish to remind you, you knowing all [things] once-for-all, that Jesus, having-saved [a] people out of [the] land of Egypt, the second [time] destroyed those not having-believed.
 - **Literary (OLV):** Now I want to remind you, although you already know all these things once for all, that Jesus, having saved a people out of the land of Egypt, afterward destroyed those who did not believe.
-- **Dynamic (ODV):** Even though you already know all of this well, I want to jog your memory: Jesus rescued a people out of the land of Egypt, yet later he destroyed the very ones who refused to trust him.
+- **Dynamic (ODV):** You already know all this, yet let me remind you: Jesus saved a people from Egypt, then later destroyed those who didn’t believe.
 - *Exegetical Note:* A famous SR-GNT Christological crux! SR-GNT reads Ἰησοῦς (‘Jesus,’ attested by A, B, 33, 81, 1241, 1739, Vulgate, Coptic, and Origen; cf. 𝔓⁷²’s θεὸς Χριστός), attributing the Old Testament Exodus deliverance (locked σῴζω) and subsequent wilderness judgment of the unbelieving generation (Num 14; locked πιστεύω) directly to the pre-incarnate Jesus—a breathtaking early witness to Christ’s full participation in YHWH’s redemptive acts (cf. 1 Cor 10:4, 9). Because scribes found ‘Jesus’ startling in an Exodus context, the Byzantine Majority Text harmonized to ὁ κύριος (‘the Lord,’ ℵ, C2, K, L, Ψ). SR-GNT also reads ἅπαξ πάντα (‘all things once for all,’ echoing ἅπαξ in v. 3) vs. Byzantine ἅπαξ τοῦτο (‘this once’).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ὑμᾶς ἅπαξ τοῦτο, ὅτι ὁ κύριος, λαὸν ἐκ γῆς Αἰγύπτου σώσας, τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν.`
 
@@ -66,7 +66,7 @@
 
 - **Analytical (OAV):** And angels who did not keep their own domain, but abandoned their own dwelling-place, he has kept in perpetual chains under gloom for [the] judgment of [the] great day.
 - **Literary (OLV):** And the angels who did not keep their own domain, but abandoned their proper dwelling, he has kept in perpetual chains under deep gloom until the judgment of the great day.
-- **Dynamic (ODV):** And remember the angels who did not keep their appointed domain and abandoned their proper home: he has kept them bound in everlasting chains beneath thick gloom, awaiting judgment on the great day.
+- **Dynamic (ODV):** He also kept the angels who abandoned their own domain and proper home. They’re held in eternal chains under deep gloom until the great day of judgment.
 - *Exegetical Note:* Parallels 2 Pet 2:4 and draws on Jewish interpretation of Genesis 6:1–4 (cf. 1 Enoch 10:4–12). Note the razor-sharp wordplay on locked τηρέω: angels who failed to ‘keep’ (τηρήσαντας) their rightful ἀρχή (‘office/domain’) are now ‘kept’ (τετήρηκεν, perfect active—continuing state of detention) under ζόφος (‘gloom,’ matching 2 Pet 2:4, 17 and Jude 13) for locked κρίσις (‘judgment’). Adjective ἀϊδίοις (‘perpetual/everlasting,’ elsewhere in the NT only Rom 1:20) is lexically distinct from locked αἰώνιος (‘eternal’) in v. 7.
 
 ### Jude 1:7
@@ -74,7 +74,7 @@
 
 - **Analytical (OAV):** Just-as Sodom and Gomorrah and the cities around them, in the same manner as these having-indulged-in-gross-immorality and having-gone-away after other flesh, are set-forth [as an] example, undergoing [the] penalty of eternal fire.
 - **Literary (OLV):** So too Sodom and Gomorrah and the neighboring cities, which in the same manner abandoned themselves to gross immorality and chased after other flesh, lie openly displayed as an example, undergoing the penalty of eternal fire.
-- **Dynamic (ODV):** In the same way, Sodom and Gomorrah and the neighboring towns—which gave themselves over to flagrant sexual immorality and went chasing after strange flesh—stand as a visible warning, suffering the punishment of eternal fire.
+- **Dynamic (ODV):** Sodom, Gomorrah, and nearby towns acted the same way, giving in to sexual immorality and pursuing other flesh. They stand as a warning, suffering eternal fire’s punishment.
 - *Exegetical Note:* Parallels 2 Pet 2:6 while explicitly linking Sodom’s boundary-crossing sin (Gen 19:4–11) to the rebellious angels of v. 6 (‘in the same manner as these [angels]’). Compound ἐκπορνεύσασαι (NT hapax) intensifies sexual transgression, while ὀπίσω σαρκὸς ἑτέρας (‘after other/different flesh,’ locked σάρξ) highlights Sodom’s attempt to violate angelic visitors—a cosmic boundary violation parallel to the watchers of v. 6. Present middle πρόκεινται (‘lie openly displayed’) and present participle ὑπέχουσαι (‘undergoing’) present their charred ruin as an ongoing δεῖγμα (‘example’) of locked αἰώνιος (‘eternal’) fire. SR-GNT and Byzantine differ only in the placement of τούτοις.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὡς Σόδομα καὶ Γόμορρα, καὶ αἱ περὶ αὐτὰς πόλεις, τὸν ὅμοιον τούτοις τρόπον ἐκπορνεύσασαι, καὶ ἀπελθοῦσαι ὀπίσω σαρκὸς ἑτέρας, πρόκεινται δεῖγμα, πυρὸς αἰωνίου δίκην ὑπέχουσαι.`
 
@@ -85,7 +85,7 @@
 
 - **Analytical (OAV):** Yet in-like-manner these also, dreaming, indeed defile flesh, and reject lordship, and blaspheme glorious-ones.
 - **Literary (OLV):** Yet in the very same way, these dreamers likewise defile the flesh, reject authority, and revile the glorious ones.
-- **Dynamic (ODV):** In much the same way, these self-styled dreamers pollute their own bodies, brush aside divine authority, and brazenly insult angelic majesties.
+- **Dynamic (ODV):** Similarly, these dreamers defile their flesh, reject authority, and insult angelic majesties.
 - *Exegetical Note:* Mirrors 2 Pet 2:10’s exact three-part indictment. Participle ἐνυπνιαζόμενοι (‘dreaming’) exposes the intruders’ claim to ecstatic visionary dreams as cover for moral anarchy: defiling locked σάρξ (‘flesh’), setting aside κυριότης (‘lordship/authority’), and slandering plural δόξας (locked: ‘glorious-ones’ OAV / ‘glorious ones’ OLV / ‘angelic majesties’ ODV—exalted celestial powers; cf. 2 Pet 2:10) with locked βλασφημέω (‘blaspheme / revile / insult’).
 
 ### Jude 1:9
@@ -93,7 +93,7 @@
 
 - **Analytical (OAV):** But Michael the archangel, when disputing with the devil he was arguing concerning the body of Moses, did not dare to bring [a] judgment of blasphemy, but said, ‘May [the] Lord rebuke you!’
 - **Literary (OLV):** Yet even Michael the archangel, when he was contending with the devil and arguing over the body of Moses, did not dare pronounce a slanderous judgment against him, but said, ‘The Lord rebuke you!’
-- **Dynamic (ODV):** Even Michael the archangel, when he was locked in a dispute with the devil over the body of Moses, did not presume to pass a slanderous condemnation on him; instead, he simply said, ‘May the Lord rebuke you!’
+- **Dynamic (ODV):** Even Michael the archangel, arguing with the devil over Moses’ body, did not dare pass a slanderous judgment. He only said, ‘May the Lord rebuke you.’
 - *Exegetical Note:* Provides the concrete narrative counterpart to 2 Pet 2:11’s general statement about angels. Drawing on the lost ending of the Jewish Testament (Assumption) of Moses—known to Clement of Alexandria and Origen—and echoing Zechariah 3:2 (‘The Lord rebuke you, Satan!’), Jude argues a fortiori: if even the supreme archangel refused to pronounce a ‘slanderous judgment’ (κρίσιν ... βλασφημίας, locked κρίσις / βλασφημέω cognate) upon the devil, how reckless are these intruders who mock celestial majesties!
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλ’ εἶπεν, Ἐπιτιμήσαι σοι κύριος.`
 
@@ -102,7 +102,7 @@
 
 - **Analytical (OAV):** But these indeed blaspheme whatever [things] they do not know; and whatever [things] they understand by-nature like the unreasoning creatures, in these they are being-destroyed.
 - **Literary (OLV):** These people, however, revile whatever they do not understand; and whatever they know by instinct, like unreasoning creatures, by those very things they are being ruined.
-- **Dynamic (ODV):** These people, by contrast, speak evil of anything beyond their grasp, while the few things they do know by raw animal instinct—like mindless beasts—are the very things ruining them.
+- **Dynamic (ODV):** Yet these people insult what they don’t understand. The things they know by instinct, like unreasoning animals, end up ruining them.
 - *Exegetical Note:* Directly parallels 2 Pet 2:12 with a sharp antithesis between οἴδασιν (‘know cognitively,’ spiritual realities they arrogantly revile) and ἐπίστανται (‘understand by raw instinct,’ φυσικῶς ‘naturally’ like ἄλογα ζῷα ‘unreasoning creatures’). Present passive φθείρονται (‘are being corrupted/destroyed’) shows their indulgence is already self-destructive.
 
 ### Jude 1:11
@@ -110,7 +110,7 @@
 
 - **Analytical (OAV):** Woe to them! Because in the way of Cain they walked, and in the error of Balaam for [a] wage they poured-themselves-out, and in the rebellion of Korah they perished.
 - **Literary (OLV):** Woe to them! For they took the path of Cain, plunged recklessly into Balaam’s error for pay, and went to ruin in Korah’s rebellion.
-- **Dynamic (ODV):** How dreadful for them! They have marched down Cain’s path of defiant hatred, plunged headlong into Balaam’s error for quick profit, and destroyed themselves in Korah’s rebellion.
+- **Dynamic (ODV):** How terrible for them! They followed Cain’s path, rushed into Balaam’s error for profit, and perished in Korah’s rebellion.
 - *Exegetical Note:* A prophetic ‘woe’ oracle invoking three classic Old Testament rebels: Cain (murderous envy and cynically rejecting God’s counsel, Gen 4), Balaam (mercenary seduction into idolatry and immorality for μισθός ‘pay,’ Num 22–25; 31:16, paralleling 2 Pet 2:15), and Korah (defiant ἀντιλογία ‘insubordination/rebellion’ against God-appointed leadership, Num 16). Three swift aorists—culminating in prophetic aorist ἀπώλοντο (‘they perished’)—treat their future ruin as already sealed.
 
 ### Jude 1:12
@@ -118,7 +118,7 @@
 
 - **Analytical (OAV):** These are the hidden-reefs in your love-feasts, feasting-together fearlessly, shepherding themselves; waterless clouds being-swept-along by winds; late-autumn trees, fruitless, twice having-died, having-been-uprooted;
 - **Literary (OLV):** These are submerged reefs in your love feasts, dining alongside you without fear and shepherding only themselves; waterless clouds carried past by the wind; late-autumn trees, barren, twice dead, pulled up by the roots;
-- **Dynamic (ODV):** These people are dangerous submerged reefs lurking in your fellowship meals, dining brazenly alongside you while caring only to feed themselves. They are rainless clouds blown past by the wind, and autumn trees with not a single piece of fruit—doubly dead and torn up by the roots;
+- **Dynamic (ODV):** They’re hidden reefs at your fellowship meals, feasting fearlessly and feeding only themselves. They’re dry clouds blown past by winds, barren autumn trees, twice dead and uprooted.
 - *Exegetical Note:* Launches a torrent of four elemental nature metaphors (vv. 12–13) paralleling 2 Pet 2:13, 17. Locked plural ἀγάπαις denotes the early church’s communal ‘love feasts’ (fellowship meals accompanying the Lord’s Supper; cf. 2 Pet 2:13’s textual variant). Rare noun σπιλάδες (NT hapax) primarily means ‘submerged rock reefs’ that wreck ships (fitting the maritime imagery of v. 13), while also carrying a secondary Koine sense ‘stains/blemishes’ echoed by 2 Pet 2:13’s σπίλοι. Locked ποιμαίνω (‘shepherding themselves,’ echoing Ezek 34:2) indicts self-serving leaders. Autumn trees (φθινοπωρινά) should hang heavy with harvest; being barren and uprooted proves them ‘twice dead.’ SR-GNT includes the article οἱ before ἐν ταῖς ἀγάπαις (ℵ, B, L); Byzantine omits οἱ.
 - *Byzantine Majority ($\mathfrak{M}$):* `Οὗτοί εἰσιν ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες, συνευωχούμενοι, ἀφόβως ἑαυτοὺς ποιμαίνοντες· νεφέλαι ἄνυδροι, ὑπὸ ἀνέμων παραφερόμεναι· δένδρα φθινοπωρινά, ἄκαρπα, δὶς ἀποθανόντα, ἐκριζωθέντα·`
 
@@ -127,7 +127,7 @@
 
 - **Analytical (OAV):** wild waves of [the] sea foaming-up their own shames; wandering stars, for whom the gloom of darkness has been kept unto [the] age.
 - **Literary (OLV):** fierce waves of the sea, foaming up their own disgrace; wandering stars, for whom the gloom of darkness has been kept forever.
-- **Dynamic (ODV):** raging ocean waves churning up the filthy foam of their own disgrace; wandering stars that have strayed from their orbit, for whom the blackest gloom of darkness is kept in reserve forever.
+- **Dynamic (ODV):** They’re wild sea waves foaming up their shame, wandering stars for whom the deepest darkness is kept forever.
 - *Exegetical Note:* Completes the fourfold nature gallery—clouds (air), trees (earth), waves (sea, echoing Isa 57:20), and ἀστέρες πλανῆται (‘wandering stars’ breaking cosmic order, echoing 1 Enoch 18:13–16; 21:3–6). The climactic relative clause οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται matches 2 Pet 2:17 almost verbatim and strikes the fourth note of Jude’s locked τηρέω (‘kept/reserved’) motif (vv. 1, 6, 13, 21).
 
 ### Jude 1:14
@@ -135,7 +135,7 @@
 
 - **Analytical (OAV):** Now Enoch also, seventh from Adam, prophesied to these, saying, ‘Behold, [the] Lord came with his holy ten-thousands,
 - **Literary (OLV):** Enoch, the seventh from Adam, also prophesied concerning these people, saying, ‘Behold, the Lord came with his holy myriads,
-- **Dynamic (ODV):** Enoch, in the seventh generation from Adam, also prophesied about people like these when he declared: ‘Look! The Lord is coming with his countless holy angels,
+- **Dynamic (ODV):** Enoch, seventh from Adam, also prophesied about them: ‘Look, the Lord has come with his tens of thousands of holy ones,
 - *Exegetical Note:* Explicitly quotes 1 Enoch 1:9 (extant in Ethiopic, Greek, and Qumran Aramaic fragments, 4QEnᶜ 1 i 15–17), identifying Enoch as ‘seventh from Adam’ (Gen 5:3–24; 1 Enoch 60:8) and applying his apocalyptic vision directly to the intruders (τούτοις, ‘with reference to these’). Prophetic aorist ἦλθεν (‘came’) conveys unstoppable eschatological certainty, while locked ἅγιος in ἁγίαις μυριάσιν (‘holy ten-thousands / myriads,’ echoing Deut 33:2) denotes God’s vast angelic retinue. SR-GNT reads the augment form Ἐπροφήτευσεν (ℵ, A, B, C); Byzantine reads Προεφήτευσεν.
 - *Byzantine Majority ($\mathfrak{M}$):* `Προεφήτευσεν δὲ καὶ τούτοις ἕβδομος ἀπὸ Ἀδὰμ Ἐνώχ, λέγων, Ἰδού, ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ,`
 
@@ -144,7 +144,7 @@
 
 - **Analytical (OAV):** to execute judgment against all, and to convict all the ungodly concerning all their works of ungodliness which they acted-ungodly, and concerning all the harsh [things] which ungodly sinners spoke against him.’
 - **Literary (OLV):** to carry out judgment against all, and to convict all the ungodly concerning all their deeds of ungodliness committed in an ungodly way, and concerning all the harsh words that ungodly sinners have spoken against him.’
-- **Dynamic (ODV):** to bring judgment upon everyone and to expose all the ungodly for every godless deed they committed in their defiance, and for every harsh insult that godless sinners have hurled against him.’
+- **Dynamic (ODV):** to judge everyone and convict all the ungodly for every ungodly act they committed, and every harsh word ungodly sinners spoke against him.’
 - *Exegetical Note:* Continues the 1 Enoch 1:9 quotation with an extraordinary double rhetorical hammer-blow: four occurrences of πᾶς (‘all/every’) and four cognate forms of locked ἀσεβής / ἀσέβεια / ἀσεβέω (ἀσεβεῖς ... ἀσεβείας ... ἠσέβησαν ... ἀσεβεῖς), deliberately preserved across OAV and OLV. Locked κρίσις (‘judgment’) and ἔργον (‘works/deeds’) underscore that both rebellious deeds and defiant words come under divine scrutiny. SR-GNT omits αὐτῶν after the first ἀσεβεῖς (ℵ, B, C); Byzantine includes it.
 - *Byzantine Majority ($\mathfrak{M}$):* `ποιῆσαι κρίσιν κατὰ πάντων, καὶ ἐλέγξαι πάντας τοὺς ἀσεβεῖς αὐτῶν περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν, καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατ’ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς.`
 
@@ -153,7 +153,7 @@
 
 - **Analytical (OAV):** These are grumblers, faultfinders, going according to their desires, and their mouth speaks swollen-[things], admiring faces for-the-sake-of advantage.
 - **Literary (OLV):** These are grumblers and malcontents, following their desires; their mouth utters swollen boasts, flattering people to gain advantage.
-- **Dynamic (ODV):** These people are chronic grumblers and bitter faultfinders, steered solely by their own selfish cravings. Their mouths pour out pompous boasts, and they flatter whoever can get them ahead.
+- **Dynamic (ODV):** These are grumblers and faultfinders driven by their own evil desires. They utter pompous boasts and flatter others to gain advantage.
 - *Exegetical Note:* Combines two vivid New Testament hapax legomena—γογγυσταί (‘murmurers/grumblers,’ evoking rebellious Israel in the desert, Num 14:27–29) and μεμψίμοιροι (‘malcontents complaining of their allotted fate’)—with locked ἐπιθυμία (‘desires’) and ὑπέρογκα (‘swollen/bombastic words,’ matching 2 Pet 2:18). Semitic idiom θαυμάζοντες πρόσωπα (literally ‘admiring faces,’ LXX נָשָׂא פָנִים, Lev 19:15) exposes calculated flattery for personal gain.
 
 ## Building Up in Faith and Showing Mercy (1:17–23)
@@ -163,7 +163,7 @@
 
 - **Analytical (OAV):** But you, beloved, remember the words having-been-spoken-beforehand by the apostles of our Lord, Jesus Christ,
 - **Literary (OLV):** But you, beloved, must remember the words spoken beforehand by the apostles of our Lord Jesus Christ,
-- **Dynamic (ODV):** You, however, dear friends, must remember what the apostles of our Lord Jesus Christ warned you about ahead of time—
+- **Dynamic (ODV):** But you, dear friends, remember what the apostles of our Lord Jesus Christ told you ahead of time:
 - *Exegetical Note:* Emphatic Ὑμεῖς δέ, ἀγαπητοί (‘But you, beloved,’ repeated in v. 20) pivots from denouncing the intruders to fortifying the faithful. Closely paralleling 2 Pet 3:2, Jude invokes the authoritative oral and written teaching of locked ἀπόστολος (‘the apostles’).
 
 ### Jude 1:18
@@ -171,7 +171,7 @@
 
 - **Analytical (OAV):** how they were saying to you, ‘Upon [the] last time there will be scoffers, going according to their own desires of ungodlinesses.’
 - **Literary (OLV):** how they used to tell you, ‘In the last time there will be scoffers, walking according to their own ungodly desires.’
-- **Dynamic (ODV):** how they kept telling you, ‘In the final days scoffers will arise, living solely to indulge their own godless cravings.’
+- **Dynamic (ODV):** ‘In the last time there will be scoffers, following their own ungodly desires.’
 - *Exegetical Note:* Directly parallels 2 Pet 3:3, using imperfect ἔλεγον (‘they kept telling you’) to recall repeated apostolic instruction. Genitive of quality τῶν ἀσεβειῶν (‘of ungodlinesses,’ locked ἀσέβεια) qualifies locked ἐπιθυμίας (‘desires’). SR-GNT reads Ἐπ’ ἐσχάτου χρόνου without recitative ὅτι (ℵ, A, B, C); Byzantine reads ὅτι ἐν ἐσχάτῳ χρόνῳ.
 - *Byzantine Majority ($\mathfrak{M}$):* `ὅτι ἔλεγον ὑμῖν ὅτι ἐν ἐσχάτῳ χρόνῳ ἔσονται ἐμπαῖκται, κατὰ τὰς ἑαυτῶν ἐπιθυμίας πορευόμενοι τῶν ἀσεβειῶν.`
 
@@ -180,7 +180,7 @@
 
 - **Analytical (OAV):** These are the [ones] causing-divisions, unspiritual, not having [the] Spirit.
 - **Literary (OLV):** These are the ones who create divisions, unspiritual people, lacking the Spirit.
-- **Dynamic (ODV):** These are the very people who split congregations apart—driven purely by natural appetites and completely lacking the Spirit.
+- **Dynamic (ODV):** These people cause divisions. They’re driven by natural appetites and lack the Spirit.
 - *Exegetical Note:* Packs three devastating strokes into eight Greek words: hapax participle ἀποδιορίζοντες (‘drawing divisive boundaries / splitting the community’), ψυχικοί (‘merely natural / unspiritual,’ cf. 1 Cor 2:14; Jas 3:15), and Πνεῦμα μὴ ἔχοντες (‘not having the Spirit,’ locked πνεῦμα)—puncturing any claim by the intruders to superior spiritual illumination.
 
 ### Jude 1:20
@@ -188,7 +188,7 @@
 
 - **Analytical (OAV):** But you, beloved, building-yourselves-up upon your most-holy faith, praying in [the] Holy Spirit,
 - **Literary (OLV):** But you, beloved, keep building yourselves up on your most holy faith, praying in the Holy Spirit;
-- **Dynamic (ODV):** But you, dear friends, must keep building yourselves up on the foundation of your most holy faith and praying in the power of the Holy Spirit.
+- **Dynamic (ODV):** But you, dear friends, keep building yourselves up on your most holy faith. Pray in the Holy Spirit.
 - *Exegetical Note:* Countering the intruders’ Spirit-less factionalism (v. 19), two present participles—ἐποικοδομοῦντες (‘building up’ as a unified temple on locked πίστις ‘your most holy faith,’ echoing v. 3) and προσευχόμενοι (‘praying in the Holy Spirit,’ locked πνεῦμα / ἅγιος)—specify the concrete means of obeying the main imperative in v. 21. SR-GNT orders ἐποικοδομοῦντες ἑαυτοὺς τῇ ἁγιωτάτῃ ὑμῶν πίστει (𝔓⁷², ℵ, A, B); Byzantine fronts τῇ ἁγιωτάτῃ ὑμῶν πίστει.
 - *Byzantine Majority ($\mathfrak{M}$):* `Ὑμεῖς δέ, ἀγαπητοί, τῇ ἁγιωτάτῃ ὑμῶν πίστει ἐποικοδομοῦντες ἑαυτούς, ἐν πνεύματι ἁγίῳ προσευχόμενοι,`
 
@@ -196,8 +196,8 @@
 > **Greek:** Ἑαυτοὺς ἐν ἀγάπῃ Θεοῦ τηρήσατε, προσδεχόμενοι τὸ ἔλεος τοῦ Κυρίου ἡμῶν, Ἰησοῦ Χριστοῦ, εἰς ζωὴν αἰώνιον.
 
 - **Analytical (OAV):** keep yourselves in [the] love of God, eagerly-awaiting the mercy of our Lord, Jesus Christ, unto eternal life.
-- **Literary (OLV):** keep yourselves in the love of God, eagerly awaiting the mercy of our Lord Jesus Christ unto eternal life.
-- **Dynamic (ODV):** Keep yourselves firmly rooted in God’s love as you eagerly look forward to the mercy of our Lord Jesus Christ, which brings eternal life.
+- **Literary (OLV):** keep yourselves in the love of God, eagerly awaiting the mercy of our Lord Jesus Christ leading to eternal life.
+- **Dynamic (ODV):** Keep yourselves in God’s love as you wait for the mercy of our Lord Jesus Christ, leading to eternal life.
 - *Exegetical Note:* Completes the magnificent Trinitarian arc of vv. 20–21 (Holy Spirit, God [the Father’s] love, and Lord Jesus Christ’s mercy) and closes the epistle’s locked τηρέω inclusio: because believers are ‘kept’ for Jesus Christ (v. 1), they actively ‘keep’ (τηρήσατε) themselves in locked ἀγάπη (‘love of God’), looking toward locked ἔλεος (‘mercy’) and locked ζωή + αἰώνιος (‘eternal life’).
 
 ### Jude 1:22
@@ -205,7 +205,7 @@
 
 - **Analytical (OAV):** And on some show-mercy, [who are] wavering,
 - **Literary (OLV):** And show mercy to those who waver;
-- **Dynamic (ODV):** Show gentle mercy to those who are struggling with doubts;
+- **Dynamic (ODV):** Show mercy to those who waver.
 - *Exegetical Note:* Opens one of the most celebrated textual cruxes in the New Testament (vv. 22–23). SR-GNT adopts the three-group structure attested by ℵ and other early witnesses using rare Hellenistic imperative ἐλεᾶτε (from ἐλεάω, cognate of locked ἔλεος ‘mercy’) twice: (1) show mercy to wavering doubters (διακρινομένους, v. 22), (2) rescue those in mortal danger from the fire (v. 23a), and (3) show cautious mercy with fear to the deeply defiled (v. 23b). By contrast, A, C*, and 1739 attest ἐλέγχετε (‘convince/refute’) in v. 22, 𝔓⁷² preserves a compressed two-group text, and the Byzantine Majority Text reads a two-group text with nominative διακρινόμενοι (‘making a distinction’).
 - *Byzantine Majority ($\mathfrak{M}$):* `Καὶ οὓς μὲν ἐλεεῖτε διακρινόμενοι·`
 
@@ -214,7 +214,7 @@
 
 - **Analytical (OAV):** and others save, snatching [them] out of [the] fire; and on others show-mercy in fear, hating even the tunic having-been-stained by the flesh.
 - **Literary (OLV):** save others by tearing them from the fire; and to still others show mercy in fear, hating even the tunic stained by the flesh.
-- **Dynamic (ODV):** rescue others by pulling them straight out of the fire; and to still others show mercy mixed with deep caution, recoiling in disgust from even the clothing stained by their corrupted lives.
+- **Dynamic (ODV):** Save others by snatching them from the fire. Show mercy to still others with caution, hating even clothing stained by the flesh.
 - *Exegetical Note:* Completes SR-GNT’s three-tier pastoral triage (vv. 22–23): locked σῴζετε (‘save’) combined with ἐκ πυρὸς ἁρπάζοντες (‘snatching out of the fire,’ echoing Amos 4:11 and Zech 3:2) calls for urgent intervention on behalf of those drawn near ruin, while the third group receives mercy ‘in fear’ (ἐν φόβῳ)—guarded against contagion by hating even the inner tunic (χιτῶνα) defiled by locked σάρξ (‘the flesh,’ evoking the filthy garments of Joshua the high priest in Zech 3:3–4). The Byzantine Majority Text merges groups two and three into a single clause (οὓς δὲ ἐν φόβῳ σῴζετε, ἐκ πυρὸς ἁρπάζοντες).
 - *Byzantine Majority ($\mathfrak{M}$):* `οὓς δὲ ἐν φόβῳ σῴζετε, ἐκ πυρὸς ἁρπάζοντες, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.`
 
@@ -225,7 +225,7 @@
 
 - **Analytical (OAV):** Now to the [one] being-able to guard you without-stumbling, and to stand [you] before the presence of his glory blameless in exultation,
 - **Literary (OLV):** Now to the one who is able to guard you from stumbling and to set you faultless before the presence of his glory with exultation,
-- **Dynamic (ODV):** Now all praise to the one who has the power to keep you from stumbling and to stand you faultless and overflowing with joy right before his glorious presence—
+- **Dynamic (ODV):** Now to the one who can keep you from stumbling and stand you faultless, with great joy, before his glorious presence,
 - *Exegetical Note:* Launches one of the New Testament’s most majestic doxologies. Hapax adjective ἀπταίστους (‘without stumbling,’ echoing 2 Pet 1:10’s ‘you will never stumble’) and sacrificial adjective ἀμώμους (‘unblemished/blameless,’ echoing 2 Pet 3:14) anchor believers’ ultimate perseverance not in human grit alone, but in God’s guarding power (φυλάξαι). SR-GNT reads second-person ὑμᾶς (‘you,’ attested by 𝔓⁷², ℵ, B, C, L); the Byzantine Majority Text reads third-person αὐτούς (‘them,’ K, P).
 - *Byzantine Majority ($\mathfrak{M}$):* `¶Τῷ δὲ δυναμένῳ φυλάξαι αὐτοὺς ἀπταίστους, καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει,`
 
@@ -234,7 +234,7 @@
 
 - **Analytical (OAV):** to [the] only God our Savior, through Jesus Christ our Lord, [be] glory, majesty, might, and authority, before every age, and now, and unto all the ages. Amen!
 - **Literary (OLV):** to the one and only God our Savior, through Jesus Christ our Lord, be glory, majesty, might, and authority, before every age, both now and throughout all ages. Amen.
-- **Dynamic (ODV):** to the one and only God our Savior, through Jesus Christ our Lord, belong all glory, majesty, power, and authority, before time ever began, right now, and throughout all eternity. Amen!
+- **Dynamic (ODV):** to the only God our Savior, through Jesus Christ our Lord, be glory, majesty, might, and authority before every age, now, and for all ages. Amen!
 - *Exegetical Note:* SR-GNT preserves the fuller earliest doxology (supported by 𝔓⁷², ℵ, A, B, C): omitting σοφῷ (‘wise,’ inserted by Byzantine K, L, P from Rom 16:27), including the Christological mediation διὰ Ἰησοῦ Χριστοῦ τοῦ Κυρίου ἡμῶν (‘through Jesus Christ our Lord’), and expanding the temporal triad to embrace eternity past, present, and future (πρὸ παντὸς τοῦ αἰῶνος, καὶ νῦν, καὶ εἰς πάντας τοὺς αἰῶνας—omitted in part by Byzantine). Four sovereign attributes—locked δόξα (‘glory’), μεγαλωσύνη (‘majesty’), κράτος (‘might/dominion’), and ἐξουσία (‘authority’)—answer the intruders’ scorn for lordship and glory (v. 8).
 - *Byzantine Majority ($\mathfrak{M}$):* `μόνῳ σοφῷ θεῷ σωτῆρι ἡμῶν, δόξα καὶ μεγαλωσύνη, κράτος καὶ ἐξουσία, καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας. Ἀμήν.`
 
@@ -370,8 +370,8 @@
 - Combined 26× across all four letters (σάρξ 13×: JAS 1, 1PE 7, 2PE 2, JUD 3; πνεῦμα 13×: JAS 2, 1PE 8, 2PE 1, JUD 2). Distinct from Paul’s dominant sin-power sense, σάρξ here covers: (1) frail mortal human existence/body (1 Pet 1:24; 3:18, 21; 4:1–2, 6; Jas 5:3); and (2) corrupt bodily appetite/defilement (2 Pet 2:10, 18; Jude 7–8, 23). Similarly, πνεῦμα spans the Holy Spirit (1 Pet 1:2, 11, 12; 4:14; 2 Pet 1:21; Jude 19–20; Jas 4:5 crux), the human breath/inner disposition (Jas 2:26; 1 Pet 3:4), and disobedient ‘spirits in prison’ (1 Pet 3:19). Crucially, 1 Pet 3:18 and 4:6 pair anarthrous datives σαρκί / πνεύματι (‘in flesh / in Spirit [or: spirit]’).
 
 ### ἀδελφός (*adelphos*) — 23×
-- **Locked Renderings:** OAV: *brother [plural: brothers]* | OLV: *brother [plural vocative: brothers and sisters]* | ODV: *brother [plural vocative: brothers and sisters / fellow believers]*
-- Occurs 23× across all four letters (JAS 19, 1PE 1, 2PE 2, JUD 1; cf. ἀδελφότης ‘brotherhood/family of believers’ 2× in 1 Pet 2:17; 5:9). Exact grammatical split: (1) 16× plural vocative ἀδελφοί addressing mixed-gender congregations (15× in Jas 1:2–5:19; 1× in 2 Pet 1:10)—rendered literally ‘brothers’ in OAV, and inclusively ‘brothers and sisters’ in OLV/ODV in accordance with standard Greek masculine-plural inclusive usage (LSJ, Abbott-Smith p. 8); (2) 4× generic singular in James (1:9; 2:15 explicitly paired with ‘or sister’; 4:11 [2×]); and (3) 3× specific male individuals—Silvanus (1 Pet 5:12), Paul (2 Pet 3:15), and Jude brother of James (Jude 1)—rendered singular ‘brother’ across all tiers.
+- **Locked Renderings:** OAV: *brother [plural: brothers]* | OLV: *brother [plural: brothers]* | ODV: *brother [plural vocative: brothers and sisters / fellow believers]*
+- Occurs 23× across all four letters (JAS 19, 1PE 1, 2PE 2, JUD 1; cf. ἀδελφότης ‘brotherhood/family of believers’ 2× in 1 Pet 2:17; 5:9). Exact grammatical split: (1) 16× plural vocative ἀδελφοί addressing mixed-gender congregations (15× in Jas 1:2–5:19; 1× in 2 Pet 1:10)—rendered literally ‘brothers’ in OAV and OLV under Charter §4.2, and idiomatic ‘brothers and sisters’ in ODV in accordance with standard Greek masculine-plural inclusive usage (LSJ, Abbott-Smith p. 8); (2) 4× generic singular in James (1:9; 2:15 explicitly paired with ‘or sister’; 4:11 [2×]); and (3) 3× specific male individuals—Silvanus (1 Pet 5:12), Paul (2 Pet 3:15), and Jude brother of James (Jude 1)—rendered singular ‘brother’ across all tiers.
 
 ### δοῦλος (*doulos*) — 5×
 - **Locked Renderings:** OAV: *slave* | OLV: *servant [slave]* | ODV: *servant [slave]*

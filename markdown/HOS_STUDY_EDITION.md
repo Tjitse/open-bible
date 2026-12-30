@@ -19,7 +19,7 @@
 
 - **Analytical (OAV):** [The] word of YHWH which came to Hosea son of Beeri, in [the] days of Uzziah, Jotham, Ahaz, [and] Hezekiah, kings of Judah, and in [the] days of Jeroboam son of Joash, king of Israel.
 - **Literary (OLV):** The word of Yahweh that came to Hosea son of Beeri in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam son of Joash, king of Israel.
-- **Dynamic (ODV):** This is the message from Yahweh that came to Hosea son of Beeri during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah as kings of Judah, and during the reign of Jeroboam son of Joash as king of Israel.
+- **Dynamic (ODV):** The message from Yahweh that came to Hosea son of Beeri during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah in Judah, and Jeroboam son of Joash in Israel.
 - *Exegetical Note:* Masoretic paragraph opening introducing the book’s historical horizon across the middle to late eighth century BCE. The prophetic formula דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל (‘the word of Yahweh that came to,’ H1697 + H3068 + H1961) aligns Hosea with Joel 1:1, Micah 1:1, and Zephaniah 1:1. The prophet’s name הוֹשֵׁעַ (H1954, ‘salvation / he saves,’ cognate with יָשַׁע H3467, ‘save,’ echoed directly in 1:7) is paired with his otherwise unknown father בְּאֵרִי (Beeri, H882). Listing four Judean monarchs (Uzziah through Hezekiah, spanning roughly 783–686 BCE) alongside only one northern monarch—Jeroboam II (c. 786–746 BCE, 2 Kgs 14:23–29)—reflects Judean canonical editing while bypassing the chaotic final succession of northern usurpers referenced in ch. 7. The Swete Septuagint agrees closely, inserting καί between the Judean kings and rendering הוֹשֵׁעַ as Ὡσῆε.
 - *Septuagint (Swete LXX):* `ΛΟΓΟΣ Κυρίου ὃς ἐγενήθη πρὸς Ὡσῆε τὸν τοῦ Βεηρεὶ ἐν ἡμέραις Ὀζείου καὶ Ἰωαθὰμ καὶ Ἀχὰς καὶ Ἑζεκίου βασιλέων Ἰούδα καὶ ἐν ἡμέραις Ἰεροβοὰμ υἱοῦ Ἰωὰς βασιλέως Ἰσραήλ.`
 
@@ -28,7 +28,7 @@
 
 - **Analytical (OAV):** [The] beginning of YHWH’s speaking through Hosea: And YHWH said to Hosea, “Go, take for yourself a wife of prostitutions and children of prostitutions, for playing-the-prostitute the land plays-the-prostitute away-from following YHWH.”
 - **Literary (OLV):** When Yahweh first spoke through Hosea, Yahweh said to Hosea, “Go, take for yourself a wife of prostitution and have children of prostitution, for the land continually prostitutes itself by turning away from Yahweh.”
-- **Dynamic (ODV):** When Yahweh first began speaking through Hosea, Yahweh told him, “Go and marry an unfaithful wife, and have children born of her unfaithfulness; for the whole land is flagrantly acting like a prostitute by deserting Yahweh.”
+- **Dynamic (ODV):** When Yahweh first spoke through Hosea, Yahweh told him, “Go, marry an unfaithful wife and have children of unfaithfulness. The whole land acts like a prostitute by deserting Yahweh.”
 - *Exegetical Note:* The opening clause תְּחִלַּת דִּבֶּר־יְהוָה בְּהוֹשֵׁעַ places the construct noun תְּחִלַּת (‘beginning of,’ H8462) directly before the finite Piel perfect verb דִּבֶּר (‘spoke,’ H1696; cf. the debated construct syntax of Gen 1:1), conveying ‘when Yahweh first spoke through [or: by/to] Hosea.’ By contrast, the Swete Septuagint reads the noun דְּבַר (‘word’) rather than the verb, yielding Ἀρχὴ λόγου Κυρίου ἐν Ὡσῆε (‘Beginning of the word of the Lord in Hosea’). The blunt marital metaphor governing chapters 1–3 launches with the intensive plural noun זְנוּנִים (‘prostitutions / habitual unfaithfulness,’ H2183, repeated twice) and the emphatic infinitive absolute plus imperfect זָנֹה תִזְנֶה (‘utterly plays the prostitute,’ H2181; LXX ἐκπορνεύουσα ἐκπορνεύσει). The expression מֵאַחֲרֵי יְהוָה (literally ‘from after Yahweh,’ H310 + H3068) frames covenant apostasy as abandoning loyal marital following. Scholars debate whether Gomer was already unfaithful when married or proved unfaithful afterward (proleptic designation), a tension intentionally left open by the concise Hebrew phrase אֵשֶׁת זְנוּנִים.
 - *Septuagint (Swete LXX):* `Ἀρχὴ λόγου Κυρίου ἐν Ὡσῆε. καὶ εἶπεν Κύριος πρὸς Ὡσηέ Βάδιζε λάβε σεαυτῷ γυναῖκα πορνείας καὶ τέκνα πορνείας, διότι ἐκπορνεύουσα ἐκπορνεύσει ἡ γῆ ἀπὸ ὄπισθεν τοῦ κυρίου.`
 
@@ -39,7 +39,7 @@
 
 - **Analytical (OAV):** So he went and took Gomer daughter of Diblaim, and she conceived and bore to him a son.
 - **Literary (OLV):** So he went and married Gomer daughter of Diblaim, and she conceived and bore him a son.
-- **Dynamic (ODV):** So Hosea went and married Gomer daughter of Diblaim. She became pregnant and gave birth to a son for him.
+- **Dynamic (ODV):** So Hosea married Gomer daughter of Diblaim. She conceived and bore him a son.
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 1. Hosea’s immediate obedience (וַיֵּלֶךְ וַיִּקַּח, ‘so he went and took [in marriage]’) introduces Gomer daughter of Diblaim (גֹּמֶר בַּת־דִּבְלָיִם, H1586 + H1691; Swete LXX Γόμερ θυγατέρα Δεβηλάιμ). While ancient allegorists speculated on symbolic etymologies (‘completion’ and ‘two fig-cakes,’ cf. 3:1), both appear here as genuine historical personal names. Crucially, the narrator specifies וַתֵּלֶד־לוֹ בֵּן (‘she bore a son to him’) for this first child, whereas the dative pronoun לוֹ (‘to him’) is conspicuously omitted in the births of the second and third children (vv. 6, 8), subtly hinting at mounting marital infidelity.
 - *Septuagint (Swete LXX):* `καὶ ἐπορεύθη καὶ ἔλαβεν τὴν Γόμερ θυγατέρα Δεβηλάιμ, καὶ συνέλαβεν καὶ ἔτεκεν αὐτῷ υἱόν.`
 
@@ -48,7 +48,7 @@
 
 - **Analytical (OAV):** And YHWH said to him, “Call his name Jezreel, for yet a little [while] and I will visit [avenge] the bloodshed of Jezreel upon [the] house of Jehu, and I will bring-to-an-end [the] kingdom of [the] house of Israel.
 - **Literary (OLV):** Yahweh said to him, “Name him Jezreel, for in a little while I will punish the house of Jehu for the bloodshed of Jezreel, and I will put an end to the kingdom of the house of Israel.
-- **Dynamic (ODV):** Yahweh told him, “Name the boy Jezreel, because very soon I will hold the dynasty of Jehu accountable for the massacre at Jezreel, and I will bring the royal rule of the house of Israel to an end.
+- **Dynamic (ODV):** Yahweh said, “Name him Jezreel. Soon I will punish the house of Jehu for the bloodshed at Jezreel, and I will end the kingdom of Israel.
 - *Exegetical Note:* The child’s name יִזְרְעֶאל (Jezreel, H3157, etymologically ‘God sows’) evokes the northern royal estate and fertile valley where Jehu slaughtered Ahab’s entire dynasty and Judean officials in 841 BCE (2 Kgs 9–10). Although Jehu was initially commissioned to overthrow the house of Ahab (2 Kgs 9:6–10; 10:30), his ruthless bloodshed (plural דְּמֵי, H1818, denoting bloodguilt) and continuation of Jeroboam’s golden-calf cult (2 Kgs 10:29) now draw divine reckoning (פָּקַד עַל, H6485, ‘visit/punish upon’). Jeroboam II’s son Zechariah was assassinated after six months (2 Kgs 15:8–12), ending Jehu’s dynasty, and Israel’s monarchy (מַמְלְכוּת, H4468; Hiphil וְהִשְׁבַּתִּי from שָׁבַת H7673, ‘cause to cease’) fell to Assyria in 722 BCE. Strikingly, the Swete Septuagint substitutes τὸν οἶκον Ἰούδα (‘the house of Judah’) for בֵּית יֵהוּא (‘the house of Jehu’).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κύριος πρὸς αὐτόν Κάλεσον τὸ ὄνομα αὐτοῦ Ἰεζραέλ, διότι ἔτι μικρὸν καὶ ἐκδικήσω τὸ αἷμα τοῦ Ἰεζραὲλ ἐπὶ τὸν οἶκον Ἰούδα, καὶ καταπαύσω βασιλείαν οἴκου Ἰσραήλ·`
 
@@ -57,7 +57,7 @@
 
 - **Analytical (OAV):** And it will come-to-pass in that day that I will break the bow of Israel in [the] Valley of Jezreel.”
 - **Literary (OLV):** And on that day I will shatter the bow of Israel in the Valley of Jezreel.”
-- **Dynamic (ODV):** When that day arrives, I will crush Israel’s military strength in the Valley of Jezreel.”
+- **Dynamic (ODV):** On that day I will break Israel’s bow in the Valley of Jezreel.”
 - *Exegetical Note:* Continues Yahweh’s oracle on the first child’s name. Breaking the קֶשֶׁת (‘bow,’ H7198; Swete LXX συντρίψω τὸ τόξον) is a classic Near Eastern image for disarming a nation’s military might (cf. 1 Sam 2:4; Ps 46:10; reversed in Hos 2:20 [EV 2:18]). The עֵמֶק יִזְרְעֶאל (‘Valley of Jezreel,’ H6010 + H3157) formed the strategic chariot plain traversing northern Israel, where Tiglath-pileser III’s campaigns of 733–732 BCE crippled the northern kingdom. The eschatological formula בַּיּוֹם הַהוּא (‘in that day’) recurs in 2:18, 20, 23 [EV 2:16, 18, 21] when judgment yields to restoration.
 - *Septuagint (Swete LXX):* `καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ συντρίψω τὸ τόξον τοῦ Ἰσραὴλ ἐν κοιλάδι τοῦ Ἰεζραέλ.`
 
@@ -66,7 +66,7 @@
 
 - **Analytical (OAV):** And she conceived again and bore a daughter. And he said to him, “Call her name Lo-Ruhamah [Not-Shown-Compassion], for I will not add again to show-compassion to [the] house of Israel, that forgiving I should forgive them.
 - **Literary (OLV):** She conceived again and bore a daughter. Then he said to him, “Name her Lo-Ruhamah, for I will no longer show compassion to the house of Israel, that I should ever forgive them.
-- **Dynamic (ODV):** Gomer conceived again and gave birth to a daughter. He told Hosea, “Name her No Compassion (Lo-Ruhamah), because I will no longer show compassion to the house of Israel or ever pardon them.
+- **Dynamic (ODV):** Gomer conceived again and bore a daughter. He told Hosea, “Name her No Compassion (Lo-Ruhamah). I will no longer show compassion to the house of Israel or forgive them.
 - *Exegetical Note:* The daughter’s symbolic name לֹא רֻחָמָה (H3819, negative particle + Pual perfect of רָחַם H7355, ‘have deep womb-like compassion’; Swete LXX Οὐκ ἠλεημένη) announces the suspension of covenant tenderness. Note the absence of לוֹ (‘to him’) after וַתֵּלֶד (‘she bore,’ contrast v. 3). The closing clause כִּי־נָשֹׂא אֶשָּׂא לָהֶם (Qal infinitive absolute + imperfect of נָשָׂא H5375 with dative לָהֶם) is a well-known crux with three main readings: (1) extending the prior negation with the standard idiom נָשָׂא לְ (‘forgive/pardon,’ cf. Gen 18:24, 26; Num 14:19), yielding ‘that I should at all forgive them’; (2) taking כִּי as strong adversative ‘rather’ and נָשָׂא as ‘carry away / sweep off’ into exile; or (3) the Swete Septuagint’s ἀλλ᾽ ἢ ἀντιτασσόμενος ἀντιτάξομαι αὐτοῖς (‘rather, opposing I will oppose them’). The first preserves the exact Hebrew idiom נָשָׂא לְ in tight parallelism with אֲרַחֵם (‘show compassion’).
 - *Septuagint (Swete LXX):* `καὶ συνέλαβεν ἔτι καὶ ἔτεκεν θυγατέρα. καὶ εἶπεν αὐτῷ Κάλεσον τὸ ὄνομα αὐτῆς Οὐκ ἠλεημένη, διότι οὐ μὴ προσθήσω ἔτι ἐλεῆσαι τὸν οἶκον Ἰσραήλ, ἀλλ᾽ ἢ ἀντιτασσόμενος ἀντιτάξομαι αὐτοῖς.`
 
@@ -75,7 +75,7 @@
 
 - **Analytical (OAV):** Yet [to the] house of Judah I will show-compassion, and I will save them by YHWH their God; and I will not save them by bow, or by sword, or by battle, by horses, or by horsemen.”
 - **Literary (OLV):** Yet I will show compassion to the house of Judah, and I will save them by Yahweh their God; I will not save them by bow, or by sword, or by war, or by horses, or by horsemen.”
-- **Dynamic (ODV):** Yet I will still have compassion on the house of Judah, and I will rescue them by Yahweh their God—not by bow or sword or warfare, nor by cavalry horses or charioteers.”
+- **Dynamic (ODV):** Yet I will show compassion to Judah. I will save them through Yahweh their God, not by bow, sword, warfare, horses, or horsemen.”
 - *Exegetical Note:* Sets Judah in stark contrast to the northern house of Israel. The verb וְהוֹשַׁעְתִּים (‘and I will save them,’ Hiphil of יָשַׁע H3467, repeated in אוֹשִׁיעֵם) echoes Hosea’s own name (1:1), while the unexpected third-person divine self-reference בַּיהוָה אֱלֹהֵיהֶם (‘by Yahweh their God,’ H3068 + H430) emphasizes that deliverance rests solely on Yahweh’s own presence rather than human armaments—echoed dramatically in Jerusalem’s deliverance from Sennacherib in 701 BCE (2 Kgs 19:32–36). The fivefold catalogue of military power (קֶשֶׁת ‘bow,’ חֶרֶב ‘sword,’ מִלְחָמָה ‘battle/war,’ סוּסִים ‘horses,’ פָּרָשִׁים ‘horsemen/charioteers’) anticipates the disarmament oracle in 2:20 [EV 2:18]. Note that Codex Vaticanus in the Swete Septuagint reads τοὺς δὲ υἱούς (‘the sons’), omitting ‘Judah’.
 - *Septuagint (Swete LXX):* `τοὺς δὲ υἱοὺς ἐλεήσω καὶ σώσω αὐτοὺς ἐν Κυρίῳ θεῷ αὐτῶν, καὶ οὐ σώσω αὐτοὺς ἐν τόξῳ οὐδὲ ἐν ῥομφαίᾳ οὐδὲ ἐν πολέμῳ οὐδὲ ἐν ἵπποις οὐδὲ ἐν ἱππεῦσιν.`
 
@@ -84,7 +84,7 @@
 
 - **Analytical (OAV):** And she weaned Lo-Ruhamah [Not-Shown-Compassion], and she conceived and bore a son.
 - **Literary (OLV):** When she had weaned Lo-Ruhamah, she conceived and bore a son.
-- **Dynamic (ODV):** After Gomer had weaned No Compassion (Lo-Ruhamah), she became pregnant again and gave birth to a son.
+- **Dynamic (ODV):** After weaning No Compassion (Lo-Ruhamah), Gomer conceived and bore a son.
 - *Exegetical Note:* In ancient Israel, weaning (גָּמַל, H1580; Swete LXX ἀπεγαλάκτισεν) typically occurred around two to three years of age (cf. Gen 21:8; 1 Sam 1:22–24), marking a multi-year span of prophetic sign-action during which Israel failed to repent. As in v. 6, the text omits לוֹ (‘to him’) after וַתֵּלֶד (‘she bore’). Swete LXX inserts ἔτι (‘again’) before ‘she conceived,’ harmonizing with v. 6.
 - *Septuagint (Swete LXX):* `καὶ ἀπεγαλάκτισεν τὴν Οὐκ ἠλεημένην, καὶ συνέλαβεν ἔτι καὶ ἔτεκεν υἱόν.`
 
@@ -93,7 +93,7 @@
 
 - **Analytical (OAV):** And he said, “Call his name Lo-Ammi [Not-My-People], for you [are] not my people, and I—I will not be [yours] for you.”
 - **Literary (OLV):** And he said, “Name him Lo-Ammi, for you are not my people, and I will not be yours.”
-- **Dynamic (ODV):** Then he said, “Name him Not My People (Lo-Ammi), because you are not my people, and I will not be your God.”
+- **Dynamic (ODV):** He said, “Name him Not My People (Lo-Ammi). You are not my people, and I am not your God.”
 - *Exegetical Note:* The climactic third name לֹא עַמִּי (‘Not My People,’ H3818; Swete LXX Οὐ λαός μου) formally revokes the foundational Sinai covenant formula, ‘I will take you to be my people, and I will be your God’ (Exod 6:7; Lev 26:12). The closing Hebrew clause וְאָנֹכִי לֹא־אֶהְיֶה לָכֶם (literally ‘and I will not be [I-AM] for you,’ H595 + H3808 + H1961; Swete LXX καὶ ἐγὼ οὐκ εἰμὶ ὑμῶν) is intentionally stark and elliptical: it both negates covenant belonging (‘I will not be yours / your God’) and evokes a chilling reversal of the burning-bush self-revelation אֶהְיֶה (‘I AM,’ Exod 3:14). Immediately in the next verse (2:1 [EV 1:10]), this devastating verdict is overturned by the promise of covenant renewal.
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Κάλεσον τὸ ὄνομα αὐτοῦ Οὐ λαός μου, διότι ὑμεῖς οὐ λαός μου καὶ ἐγὼ οὐκ εἰμὶ ὑμῶν.`
 
@@ -105,8 +105,8 @@
 > **Hebrew (WLC):** וְהָיָה מִסְפַּר בְּנֵי־יִשְׂרָאֵל כְּחוֹל הַיָּם אֲשֶׁר לֹא־יִמַּד וְלֹא יִסָּפֵר וְהָיָה בִּמְקוֹם אֲשֶׁר־יֵאָמֵר לָהֶם לֹא־עַמִּי אַתֶּם יֵאָמֵר לָהֶם בְּנֵי אֵל־חָי
 
 - **Analytical (OAV):** Yet [the] number of [the] sons of Israel will be like [the] sand of the sea, / which cannot be measured and cannot be numbered; / and it will come-to-pass, in [the] place where it was said to them, “Not my people [are] you,” / it will be said to them, “Sons of [the] living God.”
-- **Literary (OLV):** Yet the number of the people of Israel will be like the sand of the sea, / which can neither be measured nor counted; / and in the place where it was said to them, “You are not my people,” / it will be said to them, “Children of the living God.”
-- **Dynamic (ODV):** Yet the people of Israel will become as countless as the grains of sand along the seashore, / too vast to measure or number. / In the very place where they were told, “You are not my people,” / they will be called, “Children of the living God.”
+- **Literary (OLV):** Yet the number of the people of Israel will be like the sand of the sea, / which can neither be measured nor counted; / and in the place where it was said to them, “You are not my people,” / it will be said to them, “Sons of the living God.”
+- **Dynamic (ODV):** Yet Israel’s people will be like the sand of the sea, / too many to measure or count. / Where they were told, “You are not my people,” / they will be called, “Sons of the living God.”
 - *Exegetical Note:* [EV 1:10] Masoretic chapter 2 opens two verses ahead of English and Septuagint versification (MT 2:1–2 = EV/LXX 1:10–11; MT 2:3–25 = EV/LXX 2:1–23). Masoretic paragraph opening reversing the bleak verdict of 1:9 with the Abrahamic promise of numberless descendants (כְּחוֹל הַיָּם, ‘like the sand of the sea,’ Gen 22:17; 32:13). The preposition בִּמְקוֹם אֲשֶׁר (H4725) carries both spatial (‘in the place where’) and substitutive (‘instead of’) force. The epithet אֵל־חָי (‘living God,’ H410 + H2416) polemically contrasts Yahweh with lifeless fertility idols. In Swete LXX 1:10, the opening verb is rendered as past tense (Καὶ ἦν ὁ ἀριθμός, ‘And the number was’), and the final passive verb becomes κληθήσονται καὶ αὐτοὶ υἱοὶ θεοῦ ζῶντος (‘they too shall be called sons of the living God’), echoed in Romans 9:26.
 - *Septuagint (Swete LXX):* `εἴπατε τῷ ἀδελφῷ ὑμῶν Λαός μου, καὶ τῇ ἀδελφῇ ὑμῶν Ἐλεημένη.`
 
@@ -115,7 +115,7 @@
 
 - **Analytical (OAV):** And [the] sons of Judah and [the] sons of Israel will be gathered together, / and they will appoint for themselves one head, / and they will go-up from the land, / for great [will be the] day of Jezreel.
 - **Literary (OLV):** The people of Judah and the people of Israel will gather as one, / set one leader over themselves, / and rise up out of the land; / for great will be the day of Jezreel.
-- **Dynamic (ODV):** Then the people of Judah and the people of Israel will be reunited as one, / and they will choose a single leader over them. / They will rise up and come out of the land of exile, / for the day of Jezreel will be truly great.
+- **Dynamic (ODV):** Judah and Israel will gather as one / and appoint a single leader over themselves. / They will rise up from the land, / for Jezreel’s day will be great.
 - *Exegetical Note:* [EV 1:11] Announces the healing of the divided monarchy as Judah and Israel unite (וְנִקְבְּצוּ ... יַחְדָּו, H6908 + H3162) under רֹאשׁ אֶחָד (‘one head/leader,’ H7218 + H259; Swete LXX 1:11 ἀρχὴν μίαν, ‘one rule/leadership’; cf. 3:5; Ezek 37:15–24). The clause וְעָלוּ מִן־הָאָרֶץ (‘and they will go up from the land,’ H5927 + H776; LXX ἀναβήσονται ἐκ τῆς γῆς) carries a deliberate double resonance: echoing Exodus 1:10 (going up out of the land of exile/captivity) while also hinting at crops ‘springing up out of the earth,’ thereby transforming the ominous name יִזְרְעֶאל (Jezreel, ‘God sows,’ 1:4–5) from a day of bloodshed into a great day of divine planting (fulfilled in 2:24–25 [EV 2:22–23]).
 - *Septuagint (Swete LXX):* `Κρίθητε πρὸς τὴν μητέρα ὑμῶν, κρίθητε, ὅτι αὕτη οὐ γυνή μου καὶ ἐγὼ οὐκ ἀνὴρ αὐτῆς. καὶ ἐξαρῶ τὴν πορνίαν αὐτῆς ἐκ προσώπου μου καὶ τὴν μοιχείαν αὐτῆς ἐκ μέσου μαστῶν αὐτῆς,`
 
@@ -124,7 +124,7 @@
 
 - **Analytical (OAV):** Say to your brothers, “Ammi [My-People],” / and to your sisters, “Ruhamah [Shown-Compassion].”
 - **Literary (OLV):** Say to your brothers, “My People,” / and to your sisters, “Shown Compassion.”
-- **Dynamic (ODV):** Call out to your brothers, “You are my people!” / and to your sisters, “You have received compassion!”
+- **Dynamic (ODV):** Say to your brothers, “My People,” / and to your sisters, “Shown Compassion.”
 - *Exegetical Note:* [EV 2:1] Strips the negative prefix לֹא (‘not’) from both judgment names of chapter 1, restoring עַמִּי (‘Ammi / My People,’ H5971; contrast 1:9) and רֻחָמָה (‘Ruhamah / Shown Compassion,’ Pual of רָחַם H7355; contrast 1:6, 8). The Masoretic Text uses plural addressees לַאֲחֵיכֶם (‘to your brothers’) and וְלַאֲחוֹתֵיכֶם (‘and to your sisters’), embracing the whole restored community, whereas Swete LXX 2:1 renders both singular (τῷ ἀδελφῷ ὑμῶν Λαός μου, καὶ τῇ ἀδελφῇ ὑμῶν Ἐλεημένη, ‘to your brother “My People” and to your sister “Pitied”’).
 - *Septuagint (Swete LXX):* `ὅπως ἂν ἐκδύσω αὐτὴν γυμνήν, καὶ ἀποκαταστήσω αὐτὴν καθὼς ἡ ἡμέρα γενέσεως αὐτῆς· καὶ θήσω αὐτὴν ἔρημον καὶ τάξω αὐτὴν ὡς γῆν ἄνυδρον, καὶ ἀποκτενῶ αὐτὴν ἐν δίψει·`
 
@@ -135,7 +135,7 @@
 
 - **Analytical (OAV):** Contend against your mother, contend— / for she [is] not my wife, and I [am] not her husband— / that she may remove her prostitutions from her face, / and her adulteries from between her breasts,
 - **Literary (OLV):** Plead with your mother, plead— / for she is not my wife, and I am not her husband— / that she put away her prostitution from her face, / and her adultery from between her breasts,
-- **Dynamic (ODV):** Bring charges against your mother, plead with her— / for she is no longer my wife, and I am no longer her husband— / urge her to strip the signs of prostitution from her face / and banish adultery from between her breasts,
+- **Dynamic (ODV):** Bring charges against your mother, plead with her. / She is not my wife, and I am not her husband. / Tell her to wipe prostitution from her face / and adultery from between her breasts.
 - *Exegetical Note:* [EV 2:2] Launches the covenant lawsuit (רִיבוּ ... רִיבוּ, doubled Qal imperative of רִיב H7378, ‘contend, bring legal charges’; cf. 4:1), summoning the children to testify against their mother (the northern nation). The declaration כִּי־הִיא לֹא אִשְׁתִּי וְאָנֹכִי לֹא אִישָׁהּ (‘for she is not my wife, and I am not her husband’) mirrors ancient Near Eastern legal divorce formulas while echoing the covenant severance of 1:9. The intensive plurals זְנוּנֶיהָ (‘her prostitutions,’ H2183) and biblical hapax נַאֲפוּפֶיהָ (‘her adulteries,’ H5005) placed on her face and between her breasts vividly evoke either brazen demeanor or pagan amulets and cosmetics worn by devotees of fertility cults. Swete LXX 2:2 shifts the jussive וְתָסֵר (‘that she may remove’) to a first-person divine threat: καὶ ἐξαρῶ τὴν πορνίαν αὐτῆς ἐκ προσώπου μου (‘and I will remove her prostitution from my face’).
 - *Septuagint (Swete LXX):* `καὶ τὰ τέκνα αὐτῆς οὐ μὴ ἐλεήσω, ὅτι τέκνα πορνείας ἐστίν.`
 
@@ -144,7 +144,7 @@
 
 - **Analytical (OAV):** lest I strip her naked / and set her as [the] day of her being-born, / and make her like the wilderness, / and set her like a land of parched-dryness, and put her to death by thirst.
 - **Literary (OLV):** or I will strip her naked, / leave her exposed as on the day of her birth; / I will turn her into a wilderness, / make her like a parched land, and kill her with thirst.
-- **Dynamic (ODV):** otherwise I will strip her completely naked, / leaving her as bare as the day she was born. / I will turn her into a barren wilderness, / leave her like a scorched desert, and kill her with thirst.
+- **Dynamic (ODV):** Otherwise I will strip her naked, / leave her bare as the day she was born. / I will turn her into a wilderness, / a parched land, and kill her with thirst.
 - *Exegetical Note:* [EV 2:3] Seamlessly blends the marital metaphor (public stripping of an unfaithful spouse, פָּשַׁט H6584 + עָרוֹם H6174; cf. Ezek 16:37–39) with the ecological devastation of the land itself—turning fertile Israel into הַמִּדְבָּר (‘the wilderness,’ H4057) and אֶרֶץ צִיָּה (‘a land of drought/parchedness,’ H776 + H6723). Because Israel credited Baal with rain and crops (vv. 7, 10 [EV vv. 5, 8]), death by thirst (בַּצָּמָא, H6772) strikes directly at Canaanite storm-god claims. Swete LXX 2:3 renders כְּיוֹם הִוָּלְדָהּ as καθὼς ἡ ἡμέρα γενέσεως αὐτῆς (‘as the day of her birth’) and aligns closely with the Hebrew.
 - *Septuagint (Swete LXX):* `ὅτι ἐξεπόρνευσεν ἡ μήτηρ αὐτῶν, κατῄσχυνεν ἡ τεκοῦσα αὐτά, ὅτι εἶπεν Πορεύσομαι ὀπίσω τῶν ἐραστῶν μου τῶν διδόντων μοι τοὺς ἄρτους μου καὶ τὸ ὕδωρ μου καὶ τὰ ἱμάτιά μου καὶ τὰ ὀθόνιά μου, τὸ ἔλαιόν μου καὶ πάντα ὅσα μοι καθήκει.`
 
@@ -152,8 +152,8 @@
 > **Hebrew (WLC):** וְאֶת־בָּנֶיהָ לֹא אֲרַחֵם כִּי־בְנֵי זְנוּנִים הֵמָּה
 
 - **Analytical (OAV):** And upon her children I will not show-compassion, / for children of prostitutions [are] they.
-- **Literary (OLV):** Upon her children also I will have no compassion, / for they are children of prostitution.
-- **Dynamic (ODV):** I will show no compassion to her children either, / because they are children born of her unfaithfulness.
+- **Literary (OLV):** Upon her children also I will have no compassion, / for they are sons of prostitution.
+- **Dynamic (ODV):** I will show no compassion to her children either, / because they are children of prostitution.
 - *Exegetical Note:* [EV 2:4] Directly recalls the daughter’s name לֹא רֻחָמָה (1:6) via the Piel imperfect לֹא אֲרַחֵם (‘I will not show compassion,’ H7355; Swete LXX 2:4 οὐ μὴ ἐλεήσω) and the opening command יַלְדֵי זְנוּנִים (1:2) via בְנֵי זְנוּנִים (‘children of prostitutions,’ H1121 + H2183). The individual citizens (‘children’) share in the guilt and covenant consequences of the nation (‘mother’).
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἰδοὺ ἐγὼ φράσσω τὴν ὁδὸν αὐτῆς ἐν σκόλοψιν, καὶ ἀνοικοδομήσω τὰς ὁδοὺς καὶ τὴν τρίβον αὐτῆς οὐ μὴ εὕρῃ·`
 
@@ -162,7 +162,7 @@
 
 - **Analytical (OAV):** For their mother has played-the-prostitute; / she who conceived them has acted-shamefully; / for she said, “I will go after my lovers, / [the] givers of my bread and my water, / my wool and my flax, my oil and my drink.”
 - **Literary (OLV):** For their mother has played the prostitute; / she who conceived them has acted shamefully. / For she said, “I will go after my lovers, / who give me my bread and my water, / my wool and my flax, my oil and my drink.”
-- **Dynamic (ODV):** Their mother has acted like a prostitute; / she who conceived them has disgraced herself. / She declared, “I will run after my lovers, / for they are the ones who supply my food and water, / my wool and linen, my olive oil and my drink.”
+- **Dynamic (ODV):** Their mother acted like a prostitute. / She who conceived them disgraced herself. / She said, “I will chase my lovers, / who give me food and water, / wool and flax, oil and drink.”
 - *Exegetical Note:* [EV 2:5] The verb הֹבִישָׁה is a Hiphil perfect of בּוֹשׁ (‘act shamefully, bring disgrace,’ H954; morphologically identical to the Hiphil of יָבֵשׁ ‘dry up’ H3001, a phonetic overlap Hosea exploits; Swete LXX 2:5 confirms κατῄσχυνεν, ‘she put to shame’). The Piel participle מְאַהֲבַי (‘my lovers,’ H157; LXX τῶν ἐραστῶν μου) designates passionate, illicit paramours—here the Canaanite Baals and foreign political patrons. Notice the six essential staples of life (לַחְמִי ‘bread,’ מֵימַי ‘water,’ צַמְרִי ‘wool,’ פִּשְׁתִּי ‘flax/linen,’ שַׁמְנִי ‘oil,’ and שִׁקּוּיָי ‘drink,’ H8250; LXX generalizes the final term to πάντα ὅσα μοι καθήκει, ‘all things that belong to me’): Israel treats Yahweh’s basic covenant gifts as wages from Baal.
 - *Septuagint (Swete LXX):* `καὶ καταδιώξεται τοὺς ἐραστὰς αὐτῆς καὶ οὐ μὴ καταλάβῃ αὐτούς, καὶ ζητήσει αὐτοὺς καὶ οὐ μὴ εὕρῃ αὐτούς, καὶ ἐρεῖ Πορεύσομαι καὶ ἐπιστρέψω πρὸς τὸν ἄνδρα μου τὸν πρότερον, ὅτι καλῶς μοι ἦν τότε ἢ νῦν.`
 
@@ -171,7 +171,7 @@
 
 - **Analytical (OAV):** Therefore, look—I [am] hedging your way with thorns, / and I will wall-up her wall, / so that her pathways she will not find.
 - **Literary (OLV):** Therefore I will hedge up your way with thorns, / and I will build a wall against her, / so that she cannot find her paths.
-- **Dynamic (ODV):** Therefore I will block your path with a hedge of thorns; / I will build a stone wall right across her way, / so that she will lose track of all her trails.
+- **Dynamic (ODV):** So I will block your path with thorns. / I will build a wall across her way / so she cannot find her trails.
 - *Exegetical Note:* [EV 2:6] Opens the first of three dramatic לָכֵן (‘therefore’) pronouncements in chapter 2 (vv. 8, 11, 16 [EV vv. 6, 9, 14]). The Hebrew shifts abruptly mid-verse from second-person feminine singular דַּרְכֵּךְ (‘your way,’ H1870) to third-person feminine singular גְּדֵרָהּ (‘her wall,’ H1448) and נְתִיבוֹתֶיהָ (‘her paths,’ H5410), a sudden change of rhetorical perspective common in Hebrew prophetic poetry; Swete LXX 2:6 smooths the shift to third person throughout (τὴν ὁδὸν αὐτῆς) and renders גְּדֵרָהּ as τὰς ὁδούς (‘the roads’). The verb שָׂךְ (Qal participle of שׂוּךְ, H7753, ‘hedge in’) paired with סִירִים (‘thorns,’ H5518) depicts protective, frustrating discipline meant to cut off access to her lovers.
 - *Septuagint (Swete LXX):* `καὶ αὕτη οὐκ ἔγνω ὅτι ἐγὼ ἔδωκα αὐτῇ τὸν σῖτον καὶ τὸν οἶνον καὶ τὸ ἔλαιον, καὶ ἀργύριον ἐπλήθυνα αὐτῇ· αὕτη δὲ ἀργυρᾶ καὶ χρυσᾶ ἐποίησεν τῇ Βάαλ.`
 
@@ -180,7 +180,7 @@
 
 - **Analytical (OAV):** And she will pursue her lovers, yet she will not overtake them; / and she will seek them, yet she will not find [them]. / Then she will say, “I will go and return to my first husband, / for [it was] better for me then than now.”
 - **Literary (OLV):** She will chase after her lovers, yet never overtake them; / she will search for them, yet never find them. / Then she will say, “I will go and return to my first husband, / for I was better off then than now.”
-- **Dynamic (ODV):** She will chase frantically after her lovers, yet never catch them; / she will search everywhere for them, yet never find them. / Then she will say, “I will go back to my first husband, / because life was far better for me back then than it is now.”
+- **Dynamic (ODV):** She will chase her lovers without catching them. / She will search without finding them. / Then she will say, “I will return to my first husband. / Life was better then than now.”
 - *Exegetical Note:* [EV 2:7] Intensive Piel verbs וְרִדְּפָה (‘she will vigorously pursue,’ H7291) and וּבִקְשָׁתַם (‘she will seek them,’ H1245) highlight her desperate infatuation before frustration forces her to recall אִישִׁי הָרִאשׁוֹן (‘my first husband,’ H376 + H7223; Swete LXX 2:7 τὸν ἄνδρα μου τὸν πρότερον). Notice the irony: her resolve to return (וְאָשׁוּבָה, cohortative of שׁוּב H7725) is driven here solely by material self-interest (‘it was better for me then than now’), explaining why further stripping (vv. 10–15) and wilderness renewal (vv. 16–22) remain necessary.
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἐπιστρέψω καὶ κομιοῦμαι τὸν σῖτόν μου καθ᾽ ὥραν αὐτοῦ καὶ τὸν οἶνόν μου ἐν καιρῷ αὐτοῦ, καὶ ἀφελοῦμαι τὰ ἱμάτιά μου καὶ τὰ ὀθόνιά μου τοῦ μὴ καλύπτειν τὴν ἀσχημοσύνην αὐτῆς·`
 
@@ -189,7 +189,7 @@
 
 - **Analytical (OAV):** Yet she did not know that I—I gave to her / the grain, and the new-wine, and the fresh-oil, / and silver I multiplied for her, / and gold—[which] they made for Baal.
 - **Literary (OLV):** Yet she did not know that I myself gave her / the grain, the new wine, and the fresh oil, / and multiplied her silver / and gold—which they devoted to Baal.
-- **Dynamic (ODV):** She failed to realize that I was the one who gave her / the grain, the new wine, and the fresh olive oil, / that I was the one who showered her with silver / and gold—which they then spent in worshiping Baal.
+- **Dynamic (ODV):** She did not realize I gave her / the grain, new wine, and fresh oil. / I multiplied her silver / and gold, which they gave to Baal.
 - *Exegetical Note:* [EV 2:8] Emphatic pronouns וְהִיא (‘and she’) and אָנֹכִי (‘I’) frame Israel’s foundational failure: lack of knowledge of Yahweh (לֹא יָדְעָה, H3045; anticipating 4:1, 6; 6:6). The agricultural triad הַדָּגָן וְהַתִּירוֹשׁ וְהַיִּצְהָר (‘the grain, the new wine, and the fresh oil,’ H1715 + H8492 + H3323) reproduces Deuteronomy’s signature summary of Yahweh’s covenant blessings in the promised land (Deut 7:13; 11:14; 28:51). The abrupt shift to third-person plural עָשׂוּ לַבָּעַל (‘they made/used for Baal,’ H6213 + H1168) points either to offering tribute to Baal or fashioning gold and silver images of Baal (cf. 8:4). Notably, Swete LXX 2:8 reads feminine τῇ Βάαλ (‘to the [female] Baal’), reflecting the early Jewish reading tradition that substituted feminine αἰσχύνη (‘shame,’ Hebrew בֹּשֶׁת) for Baal.
 - *Septuagint (Swete LXX):* `καὶ νῦν ἀποκαλύψω τὴν ἀκαθαρσίαν αὐτῆς ἐνώπιον τῶν ἐραστῶν αὐτῆς, καὶ οὐδεὶς οὐ μὴ ἐξέληται αὐτὴν ἐκ χειρός μου·`
 
@@ -198,7 +198,7 @@
 
 - **Analytical (OAV):** Therefore I will return and take my grain in its time, / and my new-wine in its appointed-season; / and I will snatch-away my wool and my flax, / [given] to cover her nakedness.
 - **Literary (OLV):** Therefore I will reclaim my grain when its time comes, / and my new wine at its appointed season; / I will snatch back my wool and my flax, / given to cover her nakedness.
-- **Dynamic (ODV):** Therefore I will reclaim my grain at harvest time / and take back my new wine in its season. / I will strip away my wool and my linen, / which were meant to cover her nakedness.
+- **Dynamic (ODV):** So I will reclaim my grain at harvest / and my new wine in season. / I will take back my wool and flax, / given to cover her nakedness.
 - *Exegetical Note:* [EV 2:9] Second לָכֵן (‘therefore’) oracle. The verbal hendiadys אָשׁוּב וְלָקַחְתִּי (literally ‘I will return and take,’ H7725 + H3947) idiomatically expresses ‘I will take back’ (Swete LXX 2:9 ἐπιστρέψω καὶ κομιοῦμαι). Four emphatic first-person suffixes—דְגָנִי (‘my grain’), תִירוֹשִׁי (‘my new wine’), צַמְרִי (‘my wool’), פִּשְׁתִּי (‘my flax’)—rebut Israel’s possessive boast in v. 7 [EV v. 5] (‘my bread... my wool and my flax’). The Hiphil verb וְהִצַּלְתִּי (from נָצַל H5337, ‘snatch away / reclaim’) creates a biting lexical link to the next verse, where no one can ‘snatch’ (יַצִּילֶנָּה) her from Yahweh’s hand. Swete LXX inserts a negative (τοῦ μὴ καλύπτειν, ‘so as not to cover’) to clarify the ellipsis of לְכַסּוֹת.
 - *Septuagint (Swete LXX):* `καὶ ἀποστρέψω πάσας τὰς εὐφροσύνας αὐτῆς, ἑορτὰς αὐτῆς καὶ τὰς νουμηνίας αὐτῆς καὶ τὰ σάββατα αὐτῆς καὶ πάσας τὰς πανηγύρεις αὐτῆς·`
 
@@ -207,7 +207,7 @@
 
 - **Analytical (OAV):** And now I will uncover her lewdness before [the] eyes of her lovers, / and no man will rescue her from my hand.
 - **Literary (OLV):** Now I will bare her disgrace before her lovers’ eyes, / and no one will snatch her from my hand.
-- **Dynamic (ODV):** Now I will expose her shameful nakedness right in front of her lovers, / and no one will be able to rescue her from my grip.
+- **Dynamic (ODV):** Now I will expose her shame before her lovers. / No one can rescue her from my hand.
 - *Exegetical Note:* [EV 2:10] Introduces the biblical hapax נַבְלֻתָהּ (‘her lewdness / shameful nakedness / disgrace,’ H5040, related to נָבָל ‘foolish, base’ and parallel to עֶרְוָתָהּ ‘her nakedness’ in v. 11; Swete LXX 2:10 renders τὴν ἀκαθαρσίαν αὐτῆς, ‘her uncleanness’). Public exposure before her lovers (לְעֵינֵי מְאַהֲבֶיהָ) exposes the utter helplessness of Baal and foreign allies: אִישׁ לֹא־יַצִּילֶנָּה מִיָּדִי (‘no one can snatch/rescue her from my hand,’ H5337 + H3027, echoing the same verb נָצַל from v. 11).
 - *Septuagint (Swete LXX):* `καὶ ἀφανιῶ ἄμπελον αὐτῆς καὶ τὰς συκᾶς αὐτῆς, ὅσα εἶπεν Μισθώματά μου ταῦτά ἐστιν ἃ ἔδωκάν μοι οἱ ἐρασταί μου, καὶ θήσομαι αὐτὰ εἰς μαρτύριον, καὶ καταφάγεται αὐτὰ τὰ θηρία τοῦ ἀγροῦ καὶ τὰ πετεινὰ τοῦ οὐρανοῦ καὶ τὰ ἑρπετὰ τῆς γῆς·`
 
@@ -216,7 +216,7 @@
 
 - **Analytical (OAV):** And I will cause-to-cease all her mirth: / her pilgrim-festival, her new-moon, and her Sabbath, and every appointed-time of hers.
 - **Literary (OLV):** I will bring all her rejoicing to an end: / her pilgrim festival, her new moon, her Sabbath, and all her appointed times.
-- **Dynamic (ODV):** I will bring all her joyful celebrations to a halt: / her pilgrim festivals, her new moon feasts, her Sabbaths, and every appointed holiday.
+- **Dynamic (ODV):** I will end all her celebrations: / her festivals, new moons, Sabbaths, and appointed feasts.
 - *Exegetical Note:* [EV 2:11] Uses the same Hiphil verb וְהִשְׁבַּתִּי (‘I will cause to cease,’ שָׁבַת H7673) that announced the end of Israel’s monarchy in 1:4, creating an ironic wordplay on שַׁבַּתָּהּ (‘her Sabbath,’ H7676). The fourfold liturgical calendar—חַג (‘pilgrim festival,’ H2282), חֹדֶשׁ (‘new moon,’ H2320), שַׁבָּת (‘Sabbath,’ H7676), and מוֹעֵד (‘appointed festival,’ H4150)—was originally ordained by Yahweh (Lev 23; Num 28–29), yet each noun carries a possessive suffix (‘her festival... her Sabbath’) because Israel had hijacked Yahweh’s sacred times for syncretistic Baal revelry. Swete LXX 2:11 renders the opening verb ἀποστρέψω (‘I will turn away’) and pluralizes all four festival nouns.
 - *Septuagint (Swete LXX):* `καὶ ἐκδικήσω ἐπ᾽ αὐτὴν τὰς ἡμέρας τῶν Βααλεὶμ ἐν αἷς ἐπέθυεν αὐτοῖς, καὶ περιετίθετο τὰ ἐνώτια αὐτῆς καὶ τὰ καθόρμια αὐτῆς καὶ ἐπορεύετο ὀπίσω τῶν ἐραστῶν αὐτῆς, ἐμοῦ δὲ ἐπελάθετο, λέγει Κύριος.`
 
@@ -225,7 +225,7 @@
 
 - **Analytical (OAV):** And I will lay-waste her vine and her fig-tree, / of which she said, “Wages [are] they for me, which my lovers gave to me”; / and I will make them into a forest [thicket], / and [the] wild-beasts of the field will devour them.
 - **Literary (OLV):** I will devastate her vine and her fig tree, / about which she said, “My hire, given to me by my lovers.” / I will turn them into a wild thicket, / and animals of the field will devour them.
-- **Dynamic (ODV):** I will ruin her vineyards and her fig orchards, / which she claimed were the pay her lovers gave her. / I will turn them into overgrown scrubland, / and wild animals of the countryside will consume them.
+- **Dynamic (ODV):** I will ruin her vines and fig trees, / the pay she claims her lovers gave her. / I will turn them into wild thicket, / and field animals will eat them.
 - *Exegetical Note:* [EV 2:12] Vines and fig trees (גַּפְנָהּ וּתְאֵנָתָהּ, collective singulars, H1612 + H8384) stood as the quintessential emblem of settled Israelite peace and prosperity (1 Kgs 5:5 [EV 4:25]; Mic 4:4). The rare noun אֶתְנָה (H866, biblical hapax variant of אֶתְנָן ‘prostitute’s fee/hire,’ cf. Hos 9:1; Deut 23:19) captures her degrading belief that the land’s fruitfulness was payment from Baal. Turning cultivated orchards into יַעַר (‘forest / overgrown thicket,’ H3293; cf. Isa 7:23–25; Mic 3:12) reverses agricultural order. Notably, Swete LXX 2:12 reads εἰς μαρτύριον (‘for a witness,’ reflecting לְעֵד instead of לְיַעַר) and expands חַיַּת הַשָּׂדֶה (‘wild beasts of the field,’ H2416 + H7704) by adding ‘the birds of heaven and the creeping things of the earth’ from v. 20 [EV v. 18].
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἰδοὺ ἐγὼ πλανῶ αὐτὴν καὶ τάξω αὐτὴν ὡς ἔρημον, καὶ λαλήσω ἐπὶ τὴν καρδίαν αὐτῆς,`
 
@@ -234,7 +234,7 @@
 
 - **Analytical (OAV):** And I will visit [punish] upon her the days of the Baals, / when she used-to-burn-incense to them, / and she decked-herself with her nose-ring and her jewelry, and went after her lovers, / but me she forgot—declaration-of YHWH.
 - **Literary (OLV):** I will punish her for the festival days of the Baals, / when she burned offerings to them, / adorned herself with her rings and jewelry, and went after her lovers, / but forgot me—declares Yahweh.
-- **Dynamic (ODV):** I will hold her accountable for all the feast days of the Baals, / when she burned incense to them, / dressed up in her rings and fine jewelry to chase after her lovers, / and completely forgot me—declares Yahweh.
+- **Dynamic (ODV):** I will punish her for the Baals’ feast days, / when she burned incense to them, / dressed in rings and jewelry to chase her lovers, / and forgot me, declares Yahweh.
 - *Exegetical Note:* [EV 2:13] Brings the indictment to its emotional climax with the solemn prophetic formula נְאֻם־יְהוָה (‘declaration of Yahweh / declares Yahweh,’ H5002 + H3068, the first of four occurrences in Hosea; Swete LXX 2:13 λέγει Κύριος). The verb וּפָקַדְתִּי עָלֶיהָ (‘I will punish/visit upon her,’ H6485) echoes 1:4, calling to account יְמֵי הַבְּעָלִים (‘the festival days of the Baals,’ plural H1168 referring to local manifestations of Baal across Canaanite shrines). Frequentative imperfect תַּקְטִיר (‘used to burn offerings/incense,’ H6999) plus festive adornment with נֶזֶם (‘nose-ring / earring,’ H5141) and חֶלְיָה (‘ornament / necklace,’ H2484) underscore sustained cultic infidelity. The fronted direct object וְאֹתִי שָׁכְחָה (‘and ME she forgot!’) concentrates the covenant betrayal into two stark Hebrew words.
 - *Septuagint (Swete LXX):* `καὶ δώσω αὐτῇ τὰ κτήματα αὐτῆς ἐκεῖθεν καὶ τὴν κοιλάδα Ἀχὼρ διανοῖξαι σύνεσιν αὐτῆς· καὶ ταπεινωθήσεται ἐκεῖ κατὰ τὰς ἡμέρας νηπιότητος αὐτῆς καὶ κατὰ τὰς ἡμέρας ἀναβάσεως αὐτῆς ἐκ γῆς Αἰγύπτου.`
 
@@ -245,7 +245,7 @@
 
 - **Analytical (OAV):** Therefore, look—I [am] alluring her, / and I will lead her [to] the wilderness, / and I will speak upon her heart.
 - **Literary (OLV):** Therefore I myself will woo her, / lead her out into the wilderness, / and speak gently to her heart.
-- **Dynamic (ODV):** Yet now, watch what I will do: I will woo her back, / lead her gently out into the wilderness, / and speak tenderly straight to her heart.
+- **Dynamic (ODV):** Yet I will woo her back. / I will lead her into the wilderness / and speak gently to her heart.
 - *Exegetical Note:* [EV 2:14] Masoretic paragraph opening marking one of the most startling theological reversals in prophetic literature: the third לָכֵן (‘therefore,’ H3651) introduces not further judgment but sovereign redemptive courtship. The Piel participle מְפַתֶּיהָ (from פָּתָה H6601, ‘entice, persuade, woo,’ cf. Exod 22:15; Jer 20:7; Swete LXX 2:14 renders πλανῶ, ‘I lead astray’) portrays Yahweh winning back his alienated bride. The wilderness (הַמִּדְבָּר, H4057), threatened as an arid wasteland in v. 5 [EV v. 3], is now transformed into the place of Israel’s original betrothal after the Exodus (cf. Jer 2:2; Hos 9:10). The tender Hebrew idiom דִּבֶּר עַל־לֵב (‘speak upon/to the heart,’ H1696 + H3820) consistently denotes affectionate courtship, comfort, and reassurance (cf. Gen 34:3; Judg 19:3; Ruth 2:13; Isa 40:2).
 - *Septuagint (Swete LXX):* `καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ, λέγει Κύριος, καλέσει με Ὁ ἀνήρ μου, καὶ οὐ καλέσει με ἔτι Βααλείμ·`
 
@@ -254,7 +254,7 @@
 
 - **Analytical (OAV):** And I will give her vineyards to her from there, / and the Valley of Achor for a doorway of hope; / and she will respond [sing] there as [in the] days of her youth, / and as [in the] day of her going-up from [the] land of Egypt.
 - **Literary (OLV):** From there I will restore her vineyards, / and turn the Valley of Achor into a doorway of hope; / there she will answer as in the days of her youth, / as on the day she went up from the land of Egypt.
-- **Dynamic (ODV):** From that place I will restore her vineyards to her, / and I will turn the Valley of Trouble into a doorway of hope. / There she will answer me with song as she did in her youth, / just as on the day she marched up out of Egypt.
+- **Dynamic (ODV):** There I will restore her vineyards / and make the Valley of Achor a door of hope. / There she will answer as in her youth, / as on the day she came out of Egypt.
 - *Exegetical Note:* [EV 2:15] Reverses the devastation of v. 14 [EV v. 12] by returning Israel’s vineyards (כְּרָמֶיהָ, H3754; Swete LXX 2:15 renders τὰ κτήματα αὐτῆς, ‘her possessions’). The עֵמֶק עָכוֹר (‘Valley of Achor,’ literally ‘Valley of Trouble,’ H6010 + H5911), situated along the ascent from the Jordan Valley near Jericho, was notorious as the site of Achan’s sin and execution at Israel’s entrance into Canaan (Josh 7:24–26); Yahweh now converts that threshold of disaster into פֶּתַח תִּקְוָה (‘a doorway of hope,’ H6607 + H8615; LXX διανοῖξαι σύνεσιν αὐτῆς, ‘to open her understanding’). The verb וְעָנְתָה (Qal weqatal of עָנָה, H6030) carries rich polysemy: either עָנָה I ‘respond/answer’ (anticipating the fivefold cosmic responses of vv. 23–24 [EV vv. 21–22]) or עָנָה IV ‘sing’ (echoing Miriam’s song at the Red Sea, Exod 15:21); Swete LXX reads homonym עָנָה III ‘be humbled’ (ταπεινωθήσεται).
 - *Septuagint (Swete LXX):* `καὶ ἐξαρῶ τὰ ὀνόματα τῶν Βααλεὶμ ἐκ στόματος αὐτῆς, καὶ οὐ μὴ μνησθῶσιν οὐκέτι τὰ ὀνόματα αὐτῶν.`
 
@@ -265,7 +265,7 @@
 
 - **Analytical (OAV):** And it will come-to-pass in that day—declaration-of YHWH— / you will call [me], “My Husband,” / and you will not call to me again, “My Baal.”
 - **Literary (OLV):** And on that day, declares Yahweh, / you will call me, “My Husband,” / and no longer will you call me, “My Baal.”
-- **Dynamic (ODV):** On that coming day, declares Yahweh, / you will call me, “My Husband,” / and never again will you call me, “My Master, Baal.”
+- **Dynamic (ODV):** On that day, declares Yahweh, / you will call me, “My Husband.” / Never again will you call me, “My Baal.”
 - *Exegetical Note:* [EV 2:16] Masoretic paragraph opening featuring the second נְאֻם־יְהוָה (‘declares Yahweh,’ H5002 + H3068) in chapter 2 and an unforgettable Hebrew wordplay between אִישִׁי (‘my man / my husband,’ H376, a term of warm relational intimacy) and בַּעְלִי (‘my master / my owner / my Baal,’ H1180). While בַּעַל could legitimately mean ‘husband’ in everyday Hebrew (e.g., Exod 21:22; Prov 12:4), its association with the Canaanite fertility god Baal had hopelessly corrupted Israelite worship into syncretism (cf. v. 19 [EV v. 17]). Swete LXX 2:16 shifts the verbs from second-person feminine singular (תִּקְרְאִי) to third-person singular (καλέσει με, ‘she will call me’) and translates בַּעְלִי as plural Βααλείμ (‘Baals’).
 - *Septuagint (Swete LXX):* `καὶ διαθήσομαι αὐτοῖς διαθήκην ἐν τῇ ἡμέρᾳ ἐκείνῃ μετὰ τῶν θηρίων τοῦ ἀγροῦ καὶ μετὰ τῶν πετεινῶν τοῦ οὐρανοῦ καὶ τῶν ἑρπετῶν τῆς γῆς· καὶ τόξον καὶ ῥομφαίαν καὶ πόλεμον συντρίψω ἀπὸ τῆς γῆς, καὶ κατοικιῶ σε ἐπ᾽ ἐλπίδι.`
 
@@ -274,7 +274,7 @@
 
 - **Analytical (OAV):** And I will remove the names of the Baals from her mouth, / and they will not be remembered [invoked] again by their name.
 - **Literary (OLV):** I will take away the names of the Baals from her mouth, / and their names will never be invoked again.
-- **Dynamic (ODV):** I will banish the names of the Baals from her lips, / so that their names will never again be spoken or recalled.
+- **Dynamic (ODV):** I will remove the Baals’ names from her lips. / They will never be invoked again.
 - *Exegetical Note:* [EV 2:17] Purifies Israel’s speech in direct fulfillment of Exodus 23:13 (‘the name of other gods you shall not invoke, nor let it be heard on your lips’). The Hiphil וַהֲסִרֹתִי (‘I will remove,’ סוּר H5493) resolves the command of v. 4 [EV v. 2] (‘that she may remove her prostitutions’): what unfaithful Israel failed to put away, Yahweh himself graciously removes. The Niphal verb יִזָּכְרוּ (זָכַר, H2142, ‘be remembered / invoked in worship’) signifies the complete erasure of pagan invocation (Swete LXX 2:17 οὐ μὴ μνησθῶσιν οὐκέτι τὰ ὀνόματα αὐτῶν).
 - *Septuagint (Swete LXX):* `καὶ μνηστεύσομαί σε ἐμαυτῷ εἰς τὸν αἰῶνα, καὶ μνηστεύσομαί σε ἐμαυτῷ ἐν δικαιοσύνῃ καὶ ἐν κρίματι καὶ ἐν ἐλέει καὶ ἐν οἰκτειρμοῖς,`
 
@@ -283,7 +283,7 @@
 
 - **Analytical (OAV):** And I will cut [make] for them a covenant in that day / with [the] wild-beasts of the field, and with [the] birds of the heavens, and [the] creeping-things of the ground; / and bow and sword and war I will break from the land, / and I will make them lie-down in security.
 - **Literary (OLV):** On that day I will forge a covenant for them / with the wild beasts of the field, the birds of the heavens, and the creeping things of the ground; / I will shatter bow, sword, and battle from the land, / and let them lie down in safety.
-- **Dynamic (ODV):** On that day I will establish a covenant of peace for them / with the wild animals of the countryside, the birds of the sky, and the creatures that crawl on the ground. / I will abolish bow, sword, and warfare from the land, / and let my people rest in complete security.
+- **Dynamic (ODV):** On that day I will make a covenant for them / with wild beasts, birds of the sky, and crawling creatures. / I will break bow, sword, and war from the land / and let them lie down in safety.
 - *Exegetical Note:* [EV 2:18] Envisions an Edenic restoration of cosmic shalom that echoes both the creation triad of Genesis 1:24–28 and the Noahic covenant of Genesis 9:9–10 (חַיַּת הַשָּׂדֶה ‘wild beasts of the field,’ עוֹף הַשָּׁמַיִם ‘birds of the heavens,’ רֶמֶשׂ הָאֲדָמָה ‘creeping things of the ground’; contrast the ecological mourning of Hos 4:3). Breaking bow, sword, and war (קֶשֶׁת וְחֶרֶב וּמִלְחָמָה אֶשְׁבּוֹר) transforms the military judgment of 1:5 and echoes the supernatural deliverance of 1:7, bringing covenant security (לָבֶטַח, H983; cf. Lev 26:6; Ezek 34:25). Swete LXX 2:18 shifts the closing pronoun from third-person plural (וְהִשְׁכַּבְתִּים, ‘make them lie down’) to second-person singular (κατοικιῶ σε ἐπ᾽ ἐλπίδι, ‘I will settle you in hope’).
 - *Septuagint (Swete LXX):* `καὶ μνηστεύσομαί σε ἐμαυτῷ ἐν πίστει, καὶ ἐπιγνώσῃ τὸν κύριον.`
 
@@ -292,7 +292,7 @@
 
 - **Analytical (OAV):** And I will betroth you to me forever; / and I will betroth you to me in righteousness and in justice, / and in steadfast-love and in compassion.
 - **Literary (OLV):** I will betroth you to me forever; / I will betroth you to me in righteousness and in justice, / in steadfast love and in compassion.
-- **Dynamic (ODV):** I will pledge myself to you as my bride forever; / I will bind you to myself with righteousness and justice, / with unfailing covenant love and deep compassion.
+- **Dynamic (ODV):** I will betroth you to me forever. / I will betroth you in righteousness and justice, / in steadfast love and compassion.
 - *Exegetical Note:* [EV 2:19] Together with v. 22 [EV v. 20], repeats the solemn Piel marriage verb וְאֵרַשְׂתִּיךְ לִי (‘I will betroth you to me,’ אָרַשׂ H781; Swete LXX 2:19 μνηστεύσομαί σε ἐμαυτῷ) three times like a formal wedding vow. In Israelite law, betrothal (אָרַשׂ) involved presenting the bridal gift (מֹהַר, Gen 34:12; Exod 22:15–16); here Yahweh pays the bride-price out of his own covenant character—צֶדֶק (‘righteousness,’ H6664), מִשְׁפָּט (‘justice,’ H4941), חֶסֶד (‘steadfast love / covenant loyalty,’ H2617, first of six occurrences in Hosea), and רַחֲמִים (‘compassion / tender mercy,’ H7356, plural from רֶחֶם ‘womb,’ directly overturning Lo-Ruhamah in 1:6).
 - *Septuagint (Swete LXX):* `καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ, λέγει Κύριος, ἐπακούσομαι τῷ οὐρανῷ, καὶ αὐτὸς ἐπακούσεται τῇ γῇ,`
 
@@ -301,7 +301,7 @@
 
 - **Analytical (OAV):** And I will betroth you to me in faithfulness, / and you will know YHWH.
 - **Literary (OLV):** I will betroth you to me in faithfulness, / and you will know Yahweh.
-- **Dynamic (ODV):** I will bind you to myself in enduring faithfulness, / and you will truly know Yahweh.
+- **Dynamic (ODV):** I will betroth you to me in faithfulness, / and you will know Yahweh.
 - *Exegetical Note:* [EV 2:20] Completes the threefold betrothal vow with its fifth divine attribute, בֶּאֱמוּנָה (‘in faithfulness / steadfast fidelity,’ H530; Swete LXX 2:20 ἐν πίστει)—a noun appearing only twice across the Book of the Twelve (here and Hab 2:4). The culmination וְיָדַעַתְּ אֶת־יְהוָה (‘and you will know Yahweh,’ H3045 + H3068; LXX ἐπιγνώσῃ τὸν κύριον) heals Israel’s tragic blindness in v. 10 [EV v. 8] (‘she did not know’) and restores intimate marital-covenantal knowledge of God (cf. 4:1; 6:6).
 - *Septuagint (Swete LXX):* `καὶ ἡ γῆ ἐπακούσεται τὸν σῖτον καὶ τὸν οἶνον καὶ τὸ ἔλαιον, καὶ αὐτὰ ἐπακούσεται τῷ Ἰεζραέλ.`
 
@@ -312,7 +312,7 @@
 
 - **Analytical (OAV):** And it will come-to-pass in that day I will answer—declaration-of YHWH— / I will answer the heavens, / and they will answer the earth;
 - **Literary (OLV):** On that day I will answer, declares Yahweh— / I will answer the heavens, / and they will answer the earth;
-- **Dynamic (ODV):** On that day I will surely respond, declares Yahweh— / I will answer the skies above, / and the skies will answer the earth below;
+- **Dynamic (ODV):** On that day I will answer, declares Yahweh. / I will answer the heavens, / and they will answer the earth.
 - *Exegetical Note:* [EV 2:21] Masoretic paragraph opening inaugurating a cascading fivefold symphony built on the verb עָנָה (‘answer, respond,’ H6030; Swete LXX 2:21 ἐπακούσομαι, ‘I will hearken to’), echoing Israel’s bridal response in v. 17 [EV v. 15]. The prophetic signature נְאֻם־יְהוָה (‘declares Yahweh,’ H5002 + H3068) interrupts the doubled verb אֶעֱנֶה ... אֶעֱנֶה for lyrical solemnity. Whereas Baal worship sought to manipulate rain through fertility magic, Yahweh alone sets the entire ecological chain of heaven and earth in motion.
 - *Septuagint (Swete LXX):* `καὶ σπερῶ αὐτὴν ἐμαυτῷ ἐπὶ τῆς γῆς, καὶ ἀγαπήσω τὴν Οὐκ ἠγαπημένην, καὶ ἐρῶ τῷ Οὐ λαῷ μου Λαός μου εἶ σύ, καὶ αὐτὸς ἐρεῖ Κύριος ὁ θεός μου εἶ σύ.`
 
@@ -321,7 +321,7 @@
 
 - **Analytical (OAV):** and the earth will answer the grain, and the new-wine, and the fresh-oil, / and they will answer Jezreel.
 - **Literary (OLV):** and the earth will answer the grain, the new wine, and the fresh oil, / and they will answer Jezreel.
-- **Dynamic (ODV):** the earth will answer the grain, the new wine, and the fresh olive oil, / and together they will answer Jezreel.
+- **Dynamic (ODV):** The earth will answer the grain, new wine, and fresh oil, / and they will answer Jezreel.
 - *Exegetical Note:* [EV 2:22] Continues the responsive chain from v. 23 [EV v. 21]: the parched land (v. 5 [EV v. 3]) now nourishes the restored Deuteronomic triad of grain, new wine, and fresh oil (הַדָּגָן וְאֶת־הַתִּירוֹשׁ וְאֶת־הַיִּצְהָר, reclaiming v. 10 [EV v. 8]), which in turn answer יִזְרְעֶאל (Jezreel, ‘God sows,’ H3157; Swete LXX 2:22 τῷ Ἰεζραέλ). The once-dreaded name of judgment from 1:4–5 becomes the joyful signature of agricultural and covenantal abundance.
 
 ### Hosea 2:25
@@ -329,7 +329,7 @@
 
 - **Analytical (OAV):** And I will sow her for myself in the land, / and I will show-compassion to Lo-Ruhamah [Not-Shown-Compassion], / and I will say to Lo-Ammi [Not-My-People], “My people [are] you,” / and he will say, “My God!”
 - **Literary (OLV):** I will sow her for myself in the land, / and I will have compassion on Lo-Ruhamah, / and I will say to Lo-Ammi, “You are my people,” / and he will say, “My God.”
-- **Dynamic (ODV):** I will plant her for myself securely in the land; / I will pour out compassion on No Compassion, / and I will say to Not My People, “You are my people,” / and he will say, “You are my God!”
+- **Dynamic (ODV):** I will plant her for myself in the land. / I will show compassion to No Compassion. / To Not My People I will say, “You are my people,” / and he will answer, “My God!”
 - *Exegetical Note:* [EV 2:23] Seals chapters 1–2 by reversing all three symbolic children’s names in a single breath: וּזְרַעְתִּיהָ (‘and I will sow her,’ from זָרַע H2232, unpacking יִזְרְעֶאל ‘God sows’), וְרִחַמְתִּי אֶת־לֹא רֻחָמָה (‘and I will show compassion to Not-Shown-Compassion,’ H7355), and וְאָמַרְתִּי לְלֹא־עַמִּי עַמִּי־אַתָּה (‘and I will say to Not-My-People, “You are my people”’). The covenant formula shattered in 1:9 is consummated in the simple, breathless confession אֱלֹהָי (‘My God!’, H430). In Swete LXX 2:23, the second clause reads ἀγαπήσω τὴν Οὐκ ἠγαπημένην (‘I will love Not-Loved,’ cited in Rom 9:25; cf. 1 Pet 2:10), and the closing confession expands to Κύριος ὁ θεός μου εἶ σύ (‘You are the Lord my God’).
 
 # Hosea — Chapter 3
@@ -341,7 +341,7 @@
 
 - **Analytical (OAV):** And YHWH said to me again, “Go, love a woman loved by a companion [paramour] and committing-adultery, just-as [the] love of YHWH [for] the sons of Israel, while they [are] turning to other gods and loving raisin-cakes of grapes.”
 - **Literary (OLV):** Then Yahweh said to me again, “Go, love a woman loved by another man—an adulteress—just as Yahweh loves the people of Israel, though they turn to other gods and love raisin cakes.”
-- **Dynamic (ODV):** Then Yahweh spoke to me once more: “Go again and show love to a woman who is cherished by a lover and commits adultery. Love her just as Yahweh loves the people of Israel, even though they turn to other gods and crave the raisin cakes offered in pagan feasts.”
+- **Dynamic (ODV):** Yahweh said to me again, “Go, love a woman loved by another man, an adulteress. Love her just as Yahweh loves Israel, though they turn to other gods and love raisin cakes.”
 - *Exegetical Note:* Sole Masoretic paragraph opening in chapter 3, shifting from third-person narrative (ch. 1) to Hosea’s first-person autobiographical report (אֵלַי, ‘to me’). The adverb עוֹד (‘again,’ H5750) may modify either וַיֹּאמֶר (‘Yahweh said again’) or לֵךְ (‘Go again’—so Swete LXX Ἔτι πορεύθητι), suggesting the unnamed adulteress is Gomer herself, reclaimed after falling into destitution or concubinage. The passive participle אֲהֻבַת רֵעַ (‘loved by a companion/lover,’ H157 + H7453) contrasts sharply with the Swete Septuagint’s active reading ἀγαπῶσαν πονηρά (‘loving evil things’), which read רַע (‘evil’) instead of רֵעַ (‘companion’). The wordplay on אָהַב (‘love,’ H157/H160, occurring four times in one verse) pits Yahweh’s tenacious covenant love against Israel’s appetite for אֲשִׁישֵׁי עֲנָבִים (‘pressed raisin cakes,’ H809 + H6025; LXX πέμματα μετὰ σταφίδος), sweet delicacies associated with Canaanite fertility and harvest rituals (cf. Jer 7:18; Song 2:5). Notice also Swete LXX renders the second occurrence of יְהוָה (H3068) as ὁ θεός (‘God’).
 - *Septuagint (Swete LXX):* `Καὶ εἶπεν Κύριος πρὸς μέ Ἔτι πορεύθητι καὶ ἀγάπησον γυναῖκα ἀγαπῶσαν πονηρὰ καὶ μοιχαλίν, καθὼς ἀγαπᾷ ὁ θεὸς τοὺς υἱοὺς Ἰσραήλ, καὶ αὐτοὶ ἐπιβλέπουσιν ἐπὶ θεοὺς ἀλλοτρίους καὶ φιλοῦσιν πέμματα μετὰ σταφίδος.`
 
@@ -350,7 +350,7 @@
 
 - **Analytical (OAV):** So I bought [acquired] her for myself for fifteen [shekels of] silver, and a homer of barley, and a lethech [half-homer] of barley.
 - **Literary (OLV):** So I bought her for myself for fifteen shekels of silver, a homer of barley, and a half-homer of barley.
-- **Dynamic (ODV):** So I bought her back for fifteen pieces of silver and about a homer and a half of barley.
+- **Dynamic (ODV):** So I bought her for fifteen shekels of silver and a homer and a half of barley.
 - *Exegetical Note:* The rare verb וָאֶכְּרֶהָ (Qal wayyiqtol from כָּרָה II, H3739, ‘buy, trade, acquire,’ cf. Deut 2:6; Job 6:27; distinct from homonym כָּרָה I ‘dig’ and כָּרָה III ‘give a feast’) carries an unusual dagesh in the kaph; the Swete Septuagint translates ἐμισθωσάμην (‘I hired’). The purchase price—fifteen shekels of silver (חֲמִשָּׁה עָשָׂר כָּסֶף) plus one חֹמֶר (‘homer,’ H2563, roughly 220 liters / 6 bushels) and one לֵתֶךְ (‘lethech,’ H3963, a biblical hapax traditionally understood as half a homer, ~110 liters)—likely totaled near the standard thirty-shekel compensation value of a servant in Exodus 21:32, implying she had fallen into debt servitude or another man’s household. Intriguingly, the Swete Septuagint renders the final measure as νέβελ οἴνου (‘a wineskin of wine’), reflecting a Hebrew Vorlage reading נֵבֶל יַיִן instead of לֵתֶךְ שְׂעֹרִים.
 - *Septuagint (Swete LXX):* `καὶ ἐμισθωσάμην ἐμαυτῷ πέντε καὶ δέκα ἀργυρίου καὶ γόμορ κριθῶν καὶ νέβελ οἴνου,`
 
@@ -359,7 +359,7 @@
 
 - **Analytical (OAV):** And I said to her, “Many days you will remain [sit] for me; you will not play-the-prostitute, and you will not belong to [any] man; and also I [will wait] toward you.”
 - **Literary (OLV):** And I said to her, “For many days you must dwell as mine; you must not prostitute yourself, and you must not belong to any man; and I likewise will wait for you.”
-- **Dynamic (ODV):** Then I told her, “For a long time you must live quietly under my care. You must not act like a prostitute or be intimate with any other man, and I myself will wait for you in the same way.”
+- **Dynamic (ODV):** I told her, “Stay with me for many days. Do not act like a prostitute or belong to another man. I will wait for you the same way.”
 - *Exegetical Note:* Hosea imposes a period of protective seclusion and disciplined waiting (יָמִים רַבִּים תֵּשְׁבִי לִי, from יָשַׁב H3427, ‘sit, dwell, remain’) mirroring the wilderness probation of 2:16–17 [EV 2:14–15] and directly preparing the political and cultic deprivation of v. 4. The expression תִהְיִי לְאִישׁ (literally ‘be to a man,’ H1961 + H376) is standard Hebrew idiom for marital or sexual union (cf. Lev 21:3; Deut 24:2; Jer 3:1). The compressed final clause וְגַם־אֲנִי אֵלָיִךְ (‘and also I toward you’; Swete LXX καὶ ἐγὼ ἐπὶ σοί) is deliberately elliptical: commentators understand it either as mutual temporary abstinence (‘I likewise will refrain from coming to you during this probation’) or as steadfast reciprocal devotion (‘I likewise will remain faithful to you’).
 - *Septuagint (Swete LXX):* `καὶ εἶπα πρὸς αὐτήν Ἡμέρας πολλὰς καθήσῃ ἐπ᾽ ἐμοί, καὶ οὐ μὴ πορνεύσῃς οὐδὲ μὴ γένῃ ἀνδρί, καὶ ἐγὼ ἐπὶ σοί.`
 
@@ -368,7 +368,7 @@
 
 - **Analytical (OAV):** For many days [the] sons of Israel will remain [sit] without king, and without official, and without sacrifice, and without pillar, and without ephod and household-idols [teraphim].
 - **Literary (OLV):** For many days the people of Israel will live without a king and without an official, without sacrifice and without sacred pillar, without ephod and without household idols.
-- **Dynamic (ODV):** In the same way, the people of Israel will live for a long time without a king or a prince, without sacrifices or sacred stone pillars, and without an ephod or household idols.
+- **Dynamic (ODV):** In the same way, Israel will live many days without king or official, without sacrifice or sacred pillar, without ephod or household idols.
 - *Exegetical Note:* Interprets the sign-act of v. 3 through three balanced pairs of deprivation using the exact phrase יָמִים רַבִּים (‘many days’) and verb יָשַׁב (‘remain/dwell’). The first pair strips away civil sovereignty: מֶלֶךְ (‘king,’ H4428) and שָׂר (‘official/prince,’ H8269). The second pair suspends public sanctuary worship: זֶבַח (‘sacrifice,’ H2077) and מַצֵּבָה (‘sacred standing-stone/pillar,’ H4676, used both in early patriarchal memorials and forbidden Canaanite shrines, cf. Deut 16:22; Hos 10:1–2). The third pair removes priestly and domestic divination: אֵפוֹד (‘ephod,’ H646, priestly vestment/oracular object) and תְּרָפִים (‘household idols/teraphim,’ H8655, cf. Gen 31:19; Judg 17:5). Strikingly, the Swete Septuagint softens the syncretistic terms of the last three items, translating θυσιαστηρίου (‘altar’), ἱερατίας (‘priesthood’), and δήλων (‘manifestations,’ the standard Greek rendering for Urim).
 - *Septuagint (Swete LXX):* `διότι ἡμέρας πολλὰς καθήσονται οἱ υἱοὶ Ἰσραὴλ οὐκ ὄντος βασιλέως οὐδὲ ὄντος ἄρχοντος οὐδὲ οὔσης θυσίας οὐδὲ ὄντος θυσιαστηρίου οὐδὲ ἱερατίας οὐδὲ δήλων.`
 
@@ -377,7 +377,7 @@
 
 - **Analytical (OAV):** Afterward [the] sons of Israel will return and seek YHWH their God and David their king; and they will come-in-trembling-awe to YHWH and to his goodness in [the] latter-part of the days.
 - **Literary (OLV):** Afterward the people of Israel will return and seek Yahweh their God and David their king; and they will come in trembling awe to Yahweh and to his goodness in the latter days.
-- **Dynamic (ODV):** Afterward, the people of Israel will turn back and seek Yahweh their God and David their king. In the days to come, they will approach Yahweh and his goodness in trembling reverence.
+- **Dynamic (ODV):** Afterward, Israel will return and seek Yahweh their God and David their king. In the days to come, they will approach Yahweh and his goodness in trembling awe.
 - *Exegetical Note:* Forms the hopeful eschatological climax of chapters 1–3, uniting Hosea’s hallmark verb שׁוּב (‘return / turn back,’ H7725) with covenantal seeking (בָּקַשׁ, H1245; contrast 5:6, 15; 7:10). Seeking both יְהוָה אֱלֹהֵיהֶם (‘Yahweh their God,’ H3068 + H430) and דָּוִד מַלְכָּם (‘David their king,’ H1732 + H4428) announces the healing of the 930 BCE schism (1 Kgs 12:16) under the promised Davidic royal line (cf. 2:2 [EV 1:11] ‘one head’; Jer 30:9; Ezek 34:23–24). The vivid pregnant construction וּפָחֲדוּ אֶל־יְהוָה וְאֶל־טוּבוֹ (from פָּחַד H6342, ‘tremble / stand in awe,’ with directional אֶל ‘toward’; Swete LXX ἐκστήσονται ἐπὶ τῷ κυρίῳ καὶ ἐπὶ τοῖς ἀγαθοῖς αὐτοῦ) portrays humbled worshipers hastening in reverent awe toward Yahweh’s covenant bounty (טוּב, H2898; cf. Jer 31:12, 14). The phrase בְּאַחֲרִית הַיָּמִים (‘in the latter days / days to come,’ H319 + H3117; LXX ἐπ᾽ ἐσχάτων τῶν ἡμερῶν) designates the decisive future horizon of restoration (cf. Isa 2:2; Mic 4:1).
 - *Septuagint (Swete LXX):* `καὶ μετὰ ταῦτα ἐπιστρέψουσιν οἱ υἱοὶ Ἰσραὴλ καὶ ἐπιζητήσουσιν Κύριον τὸν θεὸν αὐτῶν καὶ Δαυεὶδ τὸν βασιλέα αὐτῶν, καὶ ἐκστήσονται ἐπὶ τῷ κυρίῳ καὶ ἐπὶ τοῖς ἀγαθοῖς αὐτοῦ ἐπ᾽ ἐσχάτων τῶν ἡμερῶν.`
 
@@ -390,7 +390,7 @@
 
 - **Analytical (OAV):** Hear [the] word of YHWH, [O] sons of Israel, / for YHWH has a dispute [lawsuit] with [the] inhabitants of the land: / for there-is no faithfulness [truth], and there-is no steadfast-love, / and there-is no knowledge of God in the land.
 - **Literary (OLV):** Hear the word of Yahweh, O people of Israel, / for Yahweh has a lawsuit against the inhabitants of the land: / there is no faithfulness, no steadfast love, / and no knowledge of God in the land.
-- **Dynamic (ODV):** Listen to the message of Yahweh, you people of Israel, / for Yahweh is bringing charges against all who live in the land: / there is no faithfulness, no steadfast love, / and no genuine knowledge of God anywhere in the land.
+- **Dynamic (ODV):** Hear the word of Yahweh, Israel. / Yahweh brings a lawsuit against the land: / there is no faithfulness, no steadfast love, / and no knowledge of God in the land.
 - *Exegetical Note:* Sole Masoretic paragraph opening in chapter 4, launching the great poetic indictment section of Hosea (chs. 4–14). The summons שִׁמְעוּ דְבַר־יְהוָה (‘Hear the word of Yahweh,’ H8085 + H1697 + H3068) convenes a formal covenant tribunal (רִיב לַיהוָה, ‘Yahweh has a legal dispute/lawsuit,’ H7379; Swete LXX κρίσις τῷ κυρίῳ; cf. Hos 2:4 [EV 2:2]; 12:3 [EV 12:2]; Mic 6:2). Three foundational covenant realities are absent: אֱמֶת (‘faithfulness / truth / reliability,’ H571), חֶסֶד (‘steadfast love / covenant loyalty,’ H2617; LXX ἔλεος), and דַּעַת אֱלֹהִים (‘knowledge of God,’ H1847 + H430; LXX ἐπίγνωσις θεοῦ), a rare construct phrase occurring only three times in the Hebrew Bible (Prov 2:5; Hos 4:1; 6:6) and denoting faithful relational obedience rather than bare intellectual awareness.
 - *Septuagint (Swete LXX):* `Ἀκούσατε λόγον Κυρίου, υἱοὶ Ἰσραήλ, ὅτι κρίσις τῷ κυρίῳ πρὸς τοὺς κατοικοῦντας τὴν γῆν, διότι οὐκ ἔστιν ἀλήθεια οὐδὲ ἔλεος οὐδὲ ἐπίγνωσις θεοῦ ἐπὶ τῆς γῆς·`
 
@@ -399,7 +399,7 @@
 
 - **Analytical (OAV):** Swearing, and lying, and murdering, and stealing, and committing-adultery—they break-out, / and bloodshed touches bloodshed.
 - **Literary (OLV):** Cursing, lying, murder, theft, and adultery burst every limit, / and bloodshed touches bloodshed.
-- **Dynamic (ODV):** Cursing, deception, murder, theft, and adultery burst past every boundary, / and one act of bloodshed runs right into the next.
+- **Dynamic (ODV):** Cursing, lying, murder, theft, and adultery burst every bound. / One killing runs straight into the next.
 - *Exegetical Note:* A hammering chain of five infinitives absolute—אָלֹה (‘swearing/cursing falsely,’ H422), כַחֵשׁ (‘lying/deceiving,’ H3584), רָצֹחַ (‘murdering,’ H7523), גָנֹב (‘stealing,’ H1589), and נָאֹף (‘committing adultery,’ H5003)—exposes the wholesale collapse of the Decalogue (Exod 20:7, 13–16). The verb פָּרָצוּ (‘they break out / burst bounds,’ H6555; Swete LXX κέχυται ἐπὶ τῆς γῆς, ‘has been poured out on the earth’) pictures lawlessness bursting like floodwaters, culminating in the graphic phrase וְדָמִים בְּדָמִים נָגָעוּ (literally ‘and bloods touch upon bloods,’ H1818 + H5060; LXX αἵματα ἐφ᾽ αἵμασιν μίσγουσιν, ‘they mingle blood upon blood’), probably evoking both violent anarchy and the rapid regicides of northern Israel’s final decades (2 Kgs 15).
 - *Septuagint (Swete LXX):* `ἀρὰ καὶ ψεῦδος καὶ φόνος καὶ κλοπὴ καὶ μοιχεία κέχυται ἐπὶ τῆς γῆς, καὶ αἵματα ἐφ᾽ αἵμασιν μίσγουσιν.`
 
@@ -408,7 +408,7 @@
 
 - **Analytical (OAV):** Therefore the land mourns, / and every dweller in it languishes, / with [the] wild-beasts of the field and with [the] birds of the heavens, / and also [the] fish of the sea are gathered-away [perish].
 - **Literary (OLV):** Therefore the land mourns, / and all who live in it waste away— / beasts of the field and birds of the heavens alike; / even the fish of the sea are swept off.
-- **Dynamic (ODV):** Because of this, the whole land dries up in mourning, / and everyone living in it wastes away, / along with the wild animals of the countryside and the birds of the sky; / even the fish in the sea are dying off.
+- **Dynamic (ODV):** So the land mourns, / and all who live in it waste away. / Wild beasts, birds of the sky, / and even fish of the sea are swept away.
 - *Exegetical Note:* Human covenant violation triggers ecological un-creation that reverses the order of Genesis 1:20–28 and contrasts sharply with the cosmic peace of Hosea 2:20 [EV 2:18]. The verb תֶּאֱבַל (‘mourns / dries up,’ אָבַל H56) paired with Pulal וְאֻמְלַל (‘languishes / withers,’ אָמַל H535; cf. Isa 24:4; Joel 1:10) depicts severe drought and ruin extending to land animals (חַיַּת הַשָּׂדֶה), birds (עוֹף הַשָּׁמָיִם), and even marine life (דְּגֵי הַיָּם), which יֵאָסֵפוּ (Niphal of אָסַף H622, ‘are gathered away / swept off’; Swete LXX ἐκλείψουσιν, ‘will fail,’ while inserting ‘creeping things of the earth’ to match 2:20 [EV 2:18]).
 - *Septuagint (Swete LXX):* `διὰ τοῦτο πενθήσει ἡ γῆ, καὶ μικρυνθήσεται σὺν πᾶσιν τοῖς κατοικοῦσιν αὐτήν, σὺν τοῖς θηρίοις τοῦ ἀγροῦ καὶ σὺν τοῖς ἑρπετοῖς τῆς γῆς καὶ σὺν τοῖς πετεινοῖς τοῦ οὐρανοῦ, καὶ οἱ ἰχθύες τῆς θαλάσσης ἐκλεὶψουσιν,`
 
@@ -419,7 +419,7 @@
 
 - **Analytical (OAV):** Yet let no man contend, and let no man reprove; / for your people [are] like those-contending-with a priest.
 - **Literary (OLV):** Yet let no one dispute, and let no one bring reproof, / for your people are like those who dispute with a priest.
-- **Dynamic (ODV):** Yet let no one bring a dispute or point an accusing finger, / for your people are as defiant as those who quarrel with a priest.
+- **Dynamic (ODV):** Yet let no one accuse or bring charges. / Your people defy authority like those who fight a priest.
 - *Exegetical Note:* A famous philological crux pivoting from the whole land to the corrupt priesthood (vv. 4–10). The jussives אַל־יָרֵב (‘let no one contend,’ רִיב H7378) and אַל־יוֹכַח (‘let no one reprove/accuse,’ יָכַח H3198) warn that ordinary human rebuke is futile before Yahweh’s direct verdict. The Masoretic reading וְעַמְּךָ כִּמְרִיבֵי כֹהֵן (‘and your people are like those who contend with a priest,’ H5971 + H7378 + H3548) invokes Deuteronomy 17:12, where defying a priest’s judicial sentence was a capital offense; many interpreters revocalize the same consonants to וְעִמְּךָ מְרִיבִי כֹהֵן (‘yet with you is my contention, O priest!’), which fits the direct second-person address to the priest in vv. 5–6. Swete LXX reflects a different reading altogether: ὁ δὲ λαός μου ὡς ἀντιλεγόμενος ἱερεύς (‘and my people are like a priest spoken against’). Retaining the Masoretic pointing preserves the received Hebrew while acknowledging the priest’s culpability immediately developed in vv. 5–6.
 - *Septuagint (Swete LXX):* `ὅπως μηδεὶς μήτε δικάζηται μήτε ἐλέγχῃ μηδείς. ὁ δὲ λαός μου ὡς ἀντιλεγόμενος ἱερεύς,`
 
@@ -428,7 +428,7 @@
 
 - **Analytical (OAV):** And you will stumble by day, / and [the] prophet also will stumble with you by night; / and I will destroy [silence] your mother.
 - **Literary (OLV):** You will stumble by day, / and the prophet also will stumble with you by night; / and I will destroy your mother.
-- **Dynamic (ODV):** You will stumble in broad daylight, / and the prophet will stumble right beside you in the night; / and I will bring your mother to ruin.
+- **Dynamic (ODV):** You will stumble by day, / and the prophet will stumble with you by night. / I will ruin your mother.
 - *Exegetical Note:* Addresses the guilty priest directly (2ms וְכָשַׁלְתָּ, ‘you will stumble,’ כָּשַׁל H3782; Swete LXX reads 3ms ἀσθενήσει, ‘he will grow weak’) and links his downfall with that of the complicit court prophet (נָבִיא, H5030)—together collapsing both day and night (merism for unrelenting disaster). The verb וְדָמִיתִי (Qal weqatal of דָּמָה II, H1820, ‘destroy, cut off, bring to silence’) directly anticipates Niphal נִדְמוּ (‘are destroyed’) in v. 6; by contrast, Swete LXX reads homonym דָּמָה I (‘liken/compare’) in both verses (νυκτὶ ὡμοίωσα τὴν μητέρα σου, ‘to night I have likened your mother’). ‘Your mother’ (אִמֶּךָ) denotes the northern nation as a whole (cf. 2:4, 7 [EV 2:2, 5]).
 - *Septuagint (Swete LXX):* `καὶ ἀσθενήσει ἡμέρας, καὶ ἀσθενήσει προφήτης μετὰ σοῦ· νυκτὶ ὡμοίωσα τὴν μητέρα σου,`
 
@@ -437,7 +437,7 @@
 
 - **Analytical (OAV):** My people are destroyed for lack of the knowledge; / because you—the knowledge you have rejected, so I reject you from acting-as-priest to me; / and you have forgotten [the] instruction [law] of your God— / I also will forget your children.
 - **Literary (OLV):** My people are destroyed for lack of knowledge; / because you have rejected knowledge, I reject you from serving as my priest; / and since you have forgotten the law of your God, / I also will forget your children.
-- **Dynamic (ODV):** My people are ruined for lack of true knowledge. / Because you priests have rejected knowledge, I reject you from serving as my priests. / Because you have ignored the instruction of your God, / I in turn will forget your very children.
+- **Dynamic (ODV):** My people perish for lack of knowledge. / Because you rejected knowledge, I reject you as my priest. / Because you forgot your God’s law, / I will forget your children.
 - *Exegetical Note:* Pinpoints priestly negligence as the root of national collapse. The priest’s core duty in Israel was to teach תּוֹרָה (‘instruction / law,’ H8451; cf. Deut 33:10; Mal 2:7) and guard הַדָּעַת (‘the knowledge [of God],’ H1847, resuming 4:1). Measure-for-measure lex talionis governs both halves: מָאַסְתָּ ... וְאֶמְאָסְאךָ (‘you rejected [מָאַס I H3988] ... I reject you,’ retaining a rare orthographic aleph before the pronominal suffix) from מִכַּהֵן לִי (‘acting as priest to me,’ Piel infinitive of כָּהַן H3547), and וַתִּשְׁכַּח ... אֶשְׁכַּח (‘you forgot ... I will forget,’ שָׁכַח H7911). Swete LXX again confuses דָּמָה II (‘be destroyed’) with דָּמָה I (‘be likened’), rendering ὡμοιώθη ὁ λαός μου ὡς οὐκ ἔχων γνῶσιν.
 - *Septuagint (Swete LXX):* `ὡμοιώθη ὁ λαός μου ὡς οὐκ ἔχων γνῶσιν· ὅτι σὺ ἐπίγνωσιν ἀπώσω, κἀγὼ ἀπώσομαι σὲ τοῦ ἱερατεύειν μοι· καὶ ἐπελάθου νόμον θεοῦ σου, κἀγὼ ἐπιλήσομαι τέκνων σου.`
 
@@ -446,7 +446,7 @@
 
 - **Analytical (OAV):** According-to their increasing, so they sinned against me; / their glory into dishonor I will exchange.
 - **Literary (OLV):** The more they increased, the more they sinned against me; / I will turn their glory into dishonor.
-- **Dynamic (ODV):** The more numerous the priests grew, the more they sinned against me; / so I will trade their honor for utter disgrace.
+- **Dynamic (ODV):** The more the priests grew, the more they sinned against me. / I will turn their honor into shame.
 - *Exegetical Note:* Construct infinitive כְּרֻבָּם (‘according to their multiplying,’ רָבָה H7235; Swete LXX κατὰ τὸ πλῆθος αὐτῶν) contrasts the thriving size and prestige of northern Israel’s sanctuaries with their multiplying sins (חָטְאוּ־לִי, H2398). The verb אָמִיר (‘I will exchange,’ Hiphil of מוּר H4171) reverses כָּבוֹד (‘glory/honor,’ H3519) into קָלוֹן (‘ignominy/dishonor,’ H7036, recurring at v. 18). Classical Masoretic tradition counts this clause among the eighteen Tiqqune Sopherim (‘emendations of the scribes’), preserving the memory of an earlier reading כְּבוֹדִי בְּקָלוֹן הֵמִירוּ (‘they exchanged my glory for shame,’ cf. Jer 2:11; Ps 106:20), while the received Masoretic Text and Swete LXX (τὴν δόξαν αὐτῶν εἰς ἀτιμίαν θήσομαι) both read Yahweh as subject.
 - *Septuagint (Swete LXX):* `κατὰ τὸ πλῆθος αὐτῶν οὕτως ἥμαρτόν μοι· τὴν δόξαν αὐτῶν εἰς ἀτιμίαν θήσομαι,`
 
@@ -455,7 +455,7 @@
 
 - **Analytical (OAV):** [The] sin [sin-offering] of my people they eat, / and toward their iniquity they lift-up their appetite [soul].
 - **Literary (OLV):** They feed on the sin of my people, / and hunger for their iniquity.
-- **Dynamic (ODV):** They grow fat feeding on the sin offerings of my people, / and they eagerly crave to see the people sin even more.
+- **Dynamic (ODV):** They feed on my people’s sin / and hunger for their guilt.
 - *Exegetical Note:* Deploys a stinging double entendre on חַטַּאת (H2403), which in Levitical Hebrew denotes both ‘sin’ and ‘sin offering’ (Lev 6:18–19 [EV 6:25–26]). Because priests legitimately ate portions of the people’s sin offerings, corrupt priests actually profited from Israel’s transgressions and eagerly craved (יִשְׂאוּ נַפְשׁוֹ, literally ‘lift up his/their appetite/soul,’ H5375 + H5315, a Hebrew idiom for intense longing, cf. Deut 24:15; Ps 24:4; note the distributive singular suffix נַפְשׁוֹ ‘each one’s appetite’) more iniquity (עֲוֺנָם, H5771). Swete LXX renders literally ἁμαρτίας λαοῦ μου φάγονται and pluralizes τὰς ψυχὰς αὐτῶν.
 - *Septuagint (Swete LXX):* `ἁμαρτίας λαοῦ μου φάγονται, καὶ ἐν ταῖς ἀδικίαις αὐτῶν λήμψονται τὰς ψυχὰς αὐτῶν.`
 
@@ -464,7 +464,7 @@
 
 - **Analytical (OAV):** And it will be, like the people, like the priest: / and I will visit [punish] upon him his ways, / and his deeds I will turn-back [repay] to him.
 - **Literary (OLV):** And it will be: like people, like priest; / I will punish them for their ways, / and repay them for their deeds.
-- **Dynamic (ODV):** So the priests will share the very same fate as the people: / I will hold them accountable for their wicked ways / and pay them back in full for all their deeds.
+- **Dynamic (ODV):** It will be like people, like priest. / I will punish them for their ways / and repay them for their deeds.
 - *Exegetical Note:* The proverbial comparison כָעָם כַּכֹּהֵן (‘like people, like priest,’ H5971 + H3548; Swete LXX καθὼς ὁ λαὸς οὕτως καὶ ὁ ἱερεύς; cf. Isa 24:2) strips away any claim to clerical immunity: both laity and clergy stand equally under Yahweh’s judicial visitation (פָּקַד עַל H6485) and retribution (אָשִׁיב, Hiphil of שׁוּב H7725, ‘return/repay’). Collective masculine singular suffixes (עָלָיו, דְּרָכָיו, מַעֲלָלָיו, לוֹ) encompass both the priest and the nation bound together in guilt.
 - *Septuagint (Swete LXX):* `καὶ ἔσται καθὼς ὁ λαὸς οὕτως καὶ ὁ ἱερεύς, καὶ ἐκδικήσω ἐπ᾽ αὐτὸν τὰς ὁδοὺς αὐτοῦ, καὶ τὰ διαβούλια αὐτοῦ ἀνταποδώσω αὐτῷ.`
 
@@ -473,7 +473,7 @@
 
 - **Analytical (OAV):** And they will eat, and not be satisfied; / they have played-the-prostitute, and will not break-forth [increase]; / because YHWH they have forsaken to keep [heed].
 - **Literary (OLV):** They will eat, yet not be satisfied; / they will play the prostitute, yet not increase; / because they have ceased to heed Yahweh.
-- **Dynamic (ODV):** They will eat, yet never feel full; / they will engage in fertility prostitution, yet remain barren, / because they have abandoned faithful devotion to Yahweh.
+- **Dynamic (ODV):** They will eat and stay hungry. / They will prostitute themselves without increase, / because they stopped heeding Yahweh.
 - *Exegetical Note:* Invokes classic Deuteronomic futility curses (Lev 26:26; Mic 6:14) aimed directly at Baal’s fertility rituals: eating brings no satiety (וְלֹא יִשְׂבָּעוּ, H7646), and ritual prostitution (הִזְנוּ, Hiphil of זָנָה H2181) yields no offspring or expansion (וְלֹא יִפְרֹצוּ, פָּרַץ H6555, ‘increase/spread abroad,’ cf. Gen 28:14; Exod 1:12—an ironic echo of פָּרָצוּ in v. 2). The closing clause כִּי־אֶת־יְהוָה עָזְבוּ לִשְׁמֹר (עָזַב I H5800, ‘forsake/leave off,’ + לִשְׁמֹר H8104, ‘to keep/heed’) may be read either as self-contained (‘they have ceased to heed Yahweh’) or enjambed into v. 11 (‘they have forsaken Yahweh to devote themselves to prostitution’—the division followed by Swete LXX, τοῦ φυλάξαι πορνείαν).
 - *Septuagint (Swete LXX):* `καὶ φάγονται καὶ οὐ μὴ ἐμπλησθῶσιν, ἐπόρνευσαν καὶ οὐ μὴ κατευθύνωσιν, διότι τὸν κύριον ἐγκατέλιπον τοῦ φυλάξαι`
 
@@ -484,7 +484,7 @@
 
 - **Analytical (OAV):** Prostitution, and wine, and new-wine / take-away [the] heart [understanding].
 - **Literary (OLV):** Prostitution, wine, and new wine / steal away discernment.
-- **Dynamic (ODV):** Unfaithfulness, aged wine, and sweet new wine / rob people of their good sense.
+- **Dynamic (ODV):** Prostitution, wine, and new wine / steal away good sense.
 - *Exegetical Note:* A terse five-word proverb linking sexual/cultic infidelity (זְנוּת, H2184, first of two occurrences in Hosea; cf. 6:10) with intoxication from both aged wine (יַיִן, H3196) and fresh wine (תִּירוֹשׁ, H8492). The singular verb יִקַּח־לֵב (‘takes away the heart,’ לָקַח H3947 + לֵב H3820) treats the triad as one combined force that steals moral discernment and cognitive soundness (in Hebrew anthropology, לֵב is the seat of mind and will; cf. 7:11). Swete LXX attaches ‘prostitution’ to v. 10 and turns לֵב into the subject (‘the heart of my people received wine and strong drink’).
 - *Septuagint (Swete LXX):* `πορνείαν. καὶ οἶνον καὶ μέθυσμα ἐδέξατο καρδία λαοῦ μου·`
 
@@ -493,7 +493,7 @@
 
 - **Analytical (OAV):** My people—of its wood it inquires, / and its staff declares to it; / for a spirit of prostitutions has led-astray, / and they have played-the-prostitute from-under their God.
 - **Literary (OLV):** My people consult a piece of wood, / and their wooden staff answers them; / for a spirit of prostitution has led them astray, / and they have left their God to play the prostitute.
-- **Dynamic (ODV):** My people consult a wooden idol for guidance, / and a wooden divining rod tells them their future! / A spirit of unfaithfulness has led them astray, / so they have prostituted themselves and deserted their God.
+- **Dynamic (ODV):** My people consult a piece of wood, / and a wooden staff tells them their future. / A spirit of prostitution leads them astray, / so they desert their God for unfaithfulness.
 - *Exegetical Note:* Exposes pagan divination at Israel’s shrines: inquiring (שָׁאַל בְּ, H7592, the technical idiom for consulting Yahweh’s oracle!) of בְּעֵצוֹ (‘its wood,’ H6086, denoting wooden idols or Asherah poles) and receiving answers from מַקְלוֹ (‘its rod/staff,’ H4731, rhabdomancy or arrow/rod divination, cf. Ezek 21:26 [EV 21:21]; Swete LXX ἐν συμβόλοις ... ἐν ῥάβδοις). The driving force behind this folly is רוּחַ זְנוּנִים (‘a spirit of prostitutions/unfaithfulness,’ H7307 + H2183, recurring in 5:4), a pervasive inner compulsion that causes them to commit adultery מִתַּחַת אֱלֹהֵיהֶם (‘from under [the marital fidelity/authority of] their God,’ H8478 + H430; cf. Num 5:19–20; Ezek 23:5).
 - *Septuagint (Swete LXX):* `ἐν συμβόλοις ἐπηρώτων, καὶ ἐν ῥάβδοις αὐτοῦ ἀπήγγελλον αὐτῷ· πνεύματι πορνείας ἐπλανήθησαν καὶ ἐξεπόρνευσαν ἀπὸ τοῦ θεοῦ αὐτῶν.`
 
@@ -502,7 +502,7 @@
 
 - **Analytical (OAV):** Upon [the] tops of the mountains they sacrifice, / and upon the hills they burn-offerings, / under oak, and poplar, and terebinth, because good [is] its shade; / therefore your daughters play-the-prostitute, / and your daughters-in-law commit-adultery.
 - **Literary (OLV):** They sacrifice on the tops of the mountains, / and burn offerings upon the hills, / under oak, poplar, and terebinth, because their shade is pleasant. / Therefore your daughters play the prostitute, / and your brides commit adultery.
-- **Dynamic (ODV):** They offer sacrifices on the high mountain peaks / and burn incense on the hilltops, / beneath the oak, the poplar, and the terebinth, because their shade feels so cool and inviting. / That is why your daughters turn to prostitution / and your daughters-in-law commit adultery.
+- **Dynamic (ODV):** They sacrifice on mountain peaks / and burn offerings on the hills, / under oak, poplar, and terebinth for their pleasant shade. / So your daughters turn to prostitution / and your brides commit adultery.
 - *Exegetical Note:* Describes the forbidden high-place shrines (cf. Deut 12:2; 1 Kgs 14:23; Jer 2:20) shaded by three lush Canaanite trees: אַלּוֹן (‘oak,’ H437), לִבְנֶה (‘white poplar / storax,’ H3839), and אֵלָה (‘terebinth,’ H424; Swete LXX δένδρου συσκιάζοντος, ‘shading tree’). The feminine singular suffix on צִלָּהּ (‘its shade,’ H6738) refers back to the nearest tree (terebinth) or collectively to the sacred grove. The noun כַּלּוֹתֵיכֶם (H3618; LXX νύμφαι) means both ‘daughters-in-law’ and ‘brides,’ underscoring how the older generation’s cultic infidelity corrupts the sexual integrity of the household (explained directly in v. 14).
 - *Septuagint (Swete LXX):* `ἐπὶ τὰς κορυφὰς τῶν ὀρέων ἐθυσίαζον, καὶ ἐπὶ τοὺς βουνοὺς ἔθυον ὑποκάτω δρυὸς καὶ λεύκης καὶ δένδρου συσκιάζοντος, ὅτι καλὸν σκέπη. διὰ τοῦτο ἐκπορνεύσουσιν αἱ θυγατέρες ὑμῶν, καὶ αἱ νύμφαι ὑμῶν μοιχεύσουσιν·`
 
@@ -511,7 +511,7 @@
 
 - **Analytical (OAV):** I will not visit [punish] upon your daughters when they play-the-prostitute, / nor upon your daughters-in-law when they commit-adultery, / for they [the men] with the prostitutes go-aside, / and with the cult-prostitutes they sacrifice; / and a people [that] does not understand will be thrust-down.
 - **Literary (OLV):** I will not punish your daughters when they play the prostitute, / nor your brides when they commit adultery; / for the men themselves slip off with prostitutes / and offer sacrifices alongside shrine prostitutes— / a people without understanding will tumble down.
-- **Dynamic (ODV):** I will not hold your daughters to blame when they act like prostitutes, / nor your daughters-in-law when they commit adultery, / because the men themselves slip away with prostitutes / and offer sacrifices alongside shrine prostitutes. / A foolish people without discernment is heading straight for ruin.
+- **Dynamic (ODV):** I will not punish your daughters for prostitution / or your brides for adultery. / The men themselves slip off with prostitutes / and sacrifice with shrine prostitutes. / A senseless people will tumble to ruin.
 - *Exegetical Note:* A razor-sharp prophetic indictment of patriarchal double standards: Yahweh refuses to single out the women for punishment (לֹא־אֶפְקוֹד, H6485) because the emphatic masculine subject הֵם (‘they themselves,’ i.e., the fathers and husbands) consort with הַזֹּנוֹת (‘prostitutes,’ H2181) and sacrifice beside הַקְּדֵשׁוֹת (‘cult prostitutes / consecrated women,’ H6948; cf. Gen 38:21; Deut 23:18; Swete LXX τῶν τετελεσμένων, ‘the initiated women’). The closing maxim וְעָם לֹא־יָבִין יִלָּבֵט (‘a people without understanding comes to ruin / is thrust down,’ בִּין H995 + Niphal of לָבַט H3832, a rare verb elsewhere only in Prov 10:8, 10) echoes wisdom language; Swete LXX renders very differently as καὶ ὁ λαὸς ὁ συνίων συνεπλέκετο μετὰ πόρνης (‘and the understanding people entangled itself with a prostitute’).
 - *Septuagint (Swete LXX):* `καὶ οὐ μὴ ἐπισκέψωμαι ἐπὶ τὰς θυγατέρας ὑμῶν ὅταν πορνεύωσιν, καὶ ἐπὶ τὰς νύμφας ὑμῶν ὅταν μοιχεύωσιν· ὅτι αὐτοὶ μετὰ τῶν πορνῶν συνεφύροντο, καὶ μετὰ τῶν τετελεσμένων ἔθυον, καὶ ὁ λαὸς ὁ συνίων συνεπλέκετο μετὰ πόρνης.`
 
@@ -520,7 +520,7 @@
 
 - **Analytical (OAV):** Though you [are] playing-the-prostitute, [O] Israel, / let not Judah become-guilty; / and do not come [to] Gilgal, and do not go-up [to] Beth-aven, / and do not swear, “Living [is] YHWH!”
 - **Literary (OLV):** Though you play the prostitute, O Israel, / let not Judah become guilty; / do not enter Gilgal, nor go up to Beth-aven, / and do not swear, “As Yahweh lives!”
-- **Dynamic (ODV):** Even if you prostitute yourself, O Israel, / do not let Judah share in your guilt! / Do not make pilgrimages to Gilgal or climb up to Beth-aven, / and do not take oaths there saying, “As surely as Yahweh lives!”
+- **Dynamic (ODV):** Even if you prostitute yourself, Israel, / do not let Judah share your guilt. / Do not enter Gilgal or climb to Beth-aven. / Do not swear, “As Yahweh lives!”
 - *Exegetical Note:* Turns urgently to warn southern Judah against catching the northern contagion (אַל־יֶאְשַׁם, אָשַׁם H816, ‘incur guilt’). Two prestigious northern sanctuaries are barred: הַגִּלְגָּל (Gilgal, H1537, near the Jordan, cf. 9:15; 12:12 [EV 12:11]; Amos 4:4) and בֵּית אָוֶן (Beth-aven, H1007, literally ‘House of Wickedness/Vanity’—Hosea’s scathing polemical pun on nearby בֵּית־אֵל ‘Bethel, House of God,’ home of Jeroboam’s golden calf, 1 Kgs 12:28–29; cf. Hos 5:8; 10:5). Even invoking the orthodox covenant oath חַי־יְהוָה (‘As Yahweh lives!’, H2416 + H3068) at idolatrous shrines turns Yahweh’s name into perjury (cf. Jer 5:2). Swete LXX softens the opening clause to σὺ δέ, Ἰσραήλ, μὴ ἀγνόει (‘But you, Israel, do not be ignorant’).
 - *Septuagint (Swete LXX):* `σὺ δέ, Ἰσραήλ, μὴ ἀγνόει, καὶ Ἰούδα, μὴ εἰσπορεύεσθε εἰς Γάλγαλα, καὶ μὴ ἀναβαίνετε εἰς τὸν οἶκον Ὤν, καὶ μὴ ὀμνύετε ζῶντα Κύριον.`
 
@@ -529,7 +529,7 @@
 
 - **Analytical (OAV):** For like a stubborn heifer, Israel has been-stubborn; / now will YHWH pasture them like a lamb in a broad-place?
 - **Literary (OLV):** For like a stubborn heifer, Israel is stubborn; / can Yahweh now pasture them like a lamb in a broad meadow?
-- **Dynamic (ODV):** Israel is as obstinate as a stubborn young cow; / how could Yahweh possibly pasture them like a gentle lamb in an open meadow?
+- **Dynamic (ODV):** Israel is stubborn as a willful heifer. / Can Yahweh now pasture them like a lamb in an open meadow?
 - *Exegetical Note:* Playful yet biting alliteration in Hebrew—כְּפָרָה סֹרֵרָה סָרַר יִשְׂרָאֵל (פָּרָה ‘heifer’ H6510 + doubled סָרַר ‘be stubborn/unruly’ H5637; Swete LXX δάμαλις παροιστρῶσα, ‘a gadfly-stung heifer’)—exposes Israel’s refusal to bear the covenant yoke. The second line עַתָּה יִרְעֵם יְהוָה כְּכֶבֶשׂ בַּמֶּרְחָב (רָעָה H7462, ‘shepherd/pasture,’ + מֶרְחָב H4800, ‘broad open place’) is widely read either as an incredulous rhetorical question (‘How can Yahweh pasture such a willful cow like a docile lamb in open fields?’) or as grim irony (‘Yahweh will turn them loose like a lone, defenseless lamb exposed in open country’).
 - *Septuagint (Swete LXX):* `διότι ὡς δάμαλις παροιστρῶσα παροίστρησεν Ἰσραήλ· νῦν νεμήσει αὐτοὺς Κύριος ὡς ἀμνὸν ἐν εὐρυχώρῳ.`
 
@@ -538,7 +538,7 @@
 
 - **Analytical (OAV):** Joined to idols [is] Ephraim— / leave him alone!
 - **Literary (OLV):** Ephraim is allied with idols; / let him be!
-- **Dynamic (ODV):** Ephraim is inseparably bound to idols; / leave him to his own ways!
+- **Dynamic (ODV):** Ephraim is tied to idols. / Leave him alone!
 - *Exegetical Note:* First occurrence in Hosea of אֶפְרַיִם (Ephraim, H669), the dominant northern tribe used henceforth as a poetic synonym for the northern kingdom (thirty-seven times in Hosea). The passive participle חֲבוּר (חָבַר, H2266, ‘bound, allied, spelled together,’ cf. Deut 18:11) depicts Ephraim welded to עֲצַבִּים (‘idols,’ H6091; Swete LXX μέτοχος εἰδώλων, ‘partner of idols’). The curt imperative הַנַּח־לוֹ (‘leave him alone / let him be,’ Hiphil of נוּחַ/יָנַח H3240) warns Judah (from v. 15) not to interfere or share Ephraim’s doom; Swete LXX reads differently, ἔθηκεν ἑαυτῷ σκάνδαλα (‘he has set stumbling blocks for himself’).
 - *Septuagint (Swete LXX):* `μέτοχος εἰδώλων Ἐφράιμ ἔθηκεν ἑαυτῷ σκάνδαλα,`
 
@@ -547,7 +547,7 @@
 
 - **Analytical (OAV):** Gone [sour] [is] their drink; playing-the-prostitute they continually play-the-prostitute; / they dearly love dishonor—her shields [rulers].
 - **Literary (OLV):** When their drink runs dry, they keep playing the prostitute; / her rulers passionately love dishonor.
-- **Dynamic (ODV):** Even when their drunken revelry runs dry, they keep right on with their prostitution; / her leaders are utterly in love with shameful behavior.
+- **Dynamic (ODV):** When their drink runs dry, they keep prostituting themselves. / Her rulers love disgrace.
 - *Exegetical Note:* One of the densest textual cruces in Hosea. The opening clause סָר סָבְאָם (סוּר H5493 ‘turn aside / depart / turn sour’ + סֹבֶא H5435 ‘liquor/carousing’) depicts either wine turning sour or drunken orgies ending only to resume cultic prostitution (Hiphil infinitive absolute + perfect הַזְנֵה הִזְנוּ, H2181). The unusual sequence אָהֲבוּ הֵבוּ קָלוֹן מָגִנֶּיהָ joins אָהֲבוּ (‘they love,’ H157) with הֵבוּ—understood either as an emphatic reduplication/intensifier (‘they dearly love’) or as imperative ‘Give!’ from יָהַב (‘they love to cry, “Give!”’ in bribery, cf. Prov 30:15)—governing קָלוֹן (‘dishonor/shame,’ H7036, echoing v. 7). The poetic subject מָגִנֶּיהָ (‘her shields,’ H4043) is a well-attested royal metaphor for a nation’s rulers/protectors (cf. Ps 47:10 [EV 47:9]; 89:19 [EV 89:18]). Swete LXX reflects a very different consonantal division: ᾑρέτισεν Χαναναίους ... ἠγάπησαν ἀτιμίαν ἐκ φρυάγματος αὐτῆς (‘he chose Canaanites ... they loved dishonor from her arrogance’).
 - *Septuagint (Swete LXX):* `ᾑρέτισεν Χαναναίους· πορνεύοντες ἐξεπόρνευσαν, ἠγάπησαν ἀτιμίαν ἐκ φρυάγματος αὐτῆς.`
 
@@ -556,7 +556,7 @@
 
 - **Analytical (OAV):** A wind has bound her up in its wings, / and they will be ashamed because-of their sacrifices.
 - **Literary (OLV):** A wind has wrapped her in its wings, / and they will be put to shame because of their sacrifices.
-- **Dynamic (ODV):** A sweeping storm wind has caught her up in its wings, / and they will be disgraced because of their pagan sacrifices.
+- **Dynamic (ODV):** A wind wraps her in its wings, / and their sacrifices will bring them shame.
 - *Exegetical Note:* Closes chapter 4 with a vivid image of sudden exile: צָרַר רוּחַ אוֹתָהּ בִּכְנָפֶיהָ (‘a wind has bound/wrapped her up in its wings,’ צָרַר H6887 + רוּחַ H7307 + כָּנָף H3671), forming an ironic wordplay on the רוּחַ זְנוּנִים (‘spirit/wind of prostitution’) of v. 12—the very wind that drove Israel into apostasy now sweeps her off like chaff (cf. 8:7; 13:3). The feminine suffix ‘her’ reverts to the nation/mother while plural וְיֵבֹשׁוּ מִזִּבְחוֹתָם (‘they will be ashamed of their sacrifices,’ בּוּשׁ H954 + זֶבַח H2077) targets the idolatrous worshipers; Swete LXX reads מִזְבְּחוֹתָם (‘their altars,’ ἐκ τῶν θυσιαστηρίων αὐτῶν).
 - *Septuagint (Swete LXX):* `συστροφὴ πνεύματος σὺ εἶ ἐν ταῖς πτέρυξιν αὐτῆς, καὶ καταισχυνθήσονται ἐκ τῶν θυσιαστηρίων αὐτῶν.`
 
@@ -569,7 +569,7 @@
 
 - **Analytical (OAV):** Hear this, [O] priests, / and give-attention, [O] house of Israel, / and [O] house of the king, give-ear—for to you [belongs] the judgment! / For a snare you have been to Mizpah, / and a net spread-out upon Tabor.
 - **Literary (OLV):** Hear this, O priests! / Listen closely, O house of Israel! / Give ear, O royal house—the verdict rests on you! / For you have been a snare at Mizpah, / a net spread wide across Tabor.
-- **Dynamic (ODV):** Listen to this, you priests! / Pay close attention, you people of Israel! / Give ear, you royal household! This verdict is directed straight at you, / because you have become a hunter’s snare at Mizpah / and a bird-net spread wide across Mount Tabor.
+- **Dynamic (ODV):** Hear this, priests! / Listen closely, house of Israel! / Pay attention, royal house! The verdict falls on you. / You were a snare at Mizpah, / a net spread wide across Tabor.
 - *Exegetical Note:* First Masoretic paragraph opening in chapter 5, assembling all three pillars of northern society with escalating imperatives (שִׁמְעוּ ‘hear,’ הַקְשִׁיבוּ ‘give attention,’ הַאֲזִינוּ ‘give ear’): the priests (הַכֹּהֲנִים), the nation (בֵּית יִשְׂרָאֵל), and the royal court (בֵּית הַמֶּלֶךְ). The phrase כִּי לָכֶם הַמִּשְׁפָּט (H4941; Swete LXX διότι πρὸς ὑμᾶς ἐστιν τὸ κρίμα) carries sharp double irony: the leadership to whom upholding justice belonged now stands under divine judgment. Instead of guarding the people, they have turned Mizpah (מִצְפָּה, H4709, likely the Transjordanian sanctuary in Gilead, cf. Gen 31:49; Judg 11:11; LXX translates as common noun τῇ σκοπιᾷ, ‘the watchtower’) and Mount Tabor (תָּבוֹר, H8396, dominating the eastern Jezreel Valley) into hunting traps (פַח ‘snare/bird-trap’ H6341; רֶשֶׁת ‘net’ H7568) luring Israel into idolatry and oppression.
 - *Septuagint (Swete LXX):* `Ἀκούσατε ταῦτα, οἱ ἱερεῖς, καὶ προσέχετε, οἶκος Ἰσραήλ, καὶ ὁ οἶκος τοῦ βασιλέως, ἐνωτίζεσθε, διότι πρὸς ὑμᾶς ἐστιν τὸ κρίμα· ὅτι παγὶς ἐγενήθητε τῇ σκοπιᾷ, καὶ ὡς δίκτυον ἐκτεταμένον ἐπὶ τὸ Ἰταβύριον,`
 
@@ -578,7 +578,7 @@
 
 - **Analytical (OAV):** And [in] slaughter [the] revolters have gone-deep, / yet I [am] a discipline to all of them.
 - **Literary (OLV):** The revolters have gone deep into slaughter, / yet I will be a discipline to them all.
-- **Dynamic (ODV):** Those rebels have sunk deep into bloodstained slaughter, / but I myself will bring harsh discipline on every one of them.
+- **Dynamic (ODV):** The rebels plunged into slaughter, / but I will discipline them all.
 - *Exegetical Note:* A famously compact six-word crux. The Masoretic Text reads וְשַׁחֲטָה שֵׂטִים הֶעְמִיקוּ (‘and in slaughter [שָׁחַט H7819, either ritual slaughter or murderous bloodshed] the revolters/apostates [שֵׂטִים H7846, cf. Ps 101:3] have gone deep [עָמַק H6009]’). Noting the hunting imagery of v. 1 (‘snare at Mizpah ... net on Tabor’), many scholars revocalize the same consonants to וְשַׁחַת הַשִּׁטִּים הֶעְמִיקוּ (‘and the pit of Shittim they have dug deep,’ recalling Israel’s apostasy to Baal of Peor at Shittim in Num 25:1–3; cf. Swete LXX ὃ οἱ ἀγρεύοντες τὴν θήραν κατέπηξαν, ‘which those hunting the prey drove deep’). Following the Masoretic pointing preserves the received text’s stark indictment. In the second line, abstract noun מוּסָר (‘discipline/chastening,’ H4148; LXX παιδευτής, ‘discipliner’) stands forcefully for Yahweh himself as the agent of correction.
 - *Septuagint (Swete LXX):* `ὃ οἱ ἀγρεύοντες τὴν θήραν κατέπηξαν. ἐγὼ δὲ παιδευτὴς ὑμῶν·`
 
@@ -587,7 +587,7 @@
 
 - **Analytical (OAV):** I—I know Ephraim, / and Israel is not hidden from me; / for now you have played-the-prostitute, [O] Ephraim; / Israel is defiled.
 - **Literary (OLV):** I know Ephraim well, / and Israel is not hidden from me; / for now, O Ephraim, you have played the prostitute; / Israel is defiled.
-- **Dynamic (ODV):** I know everything about Ephraim, / and nothing Israel does is hidden from my sight. / For now you have acted like a prostitute, O Ephraim, / and Israel has made itself unclean.
+- **Dynamic (ODV):** I know Ephraim. / Israel cannot hide from me. / You acted like a prostitute, Ephraim. / Israel is defiled.
 - *Exegetical Note:* Opens with emphatic אֲנִי יָדַעְתִּי אֶפְרַיִם (‘I myself know Ephraim,’ H589 + H3045), contrasting Yahweh’s penetrating knowledge of Israel with Israel’s utter lack of knowledge of Yahweh (4:1; 5:4). The parallel verb נִכְחַד (Niphal of כָּחַד H3582, ‘be hidden/concealed’) underscores total divine transparency. Notice the sudden vivid shift to second-person direct address in הִזְנֵיתָ אֶפְרַיִם (‘you have played the prostitute, O Ephraim,’ Hiphil of זָנָה H2181; Swete LXX smooths to third person ἐξεπόρνευσεν), paired with cultic/moral pollution נִטְמָא יִשְׂרָאֵל (‘Israel is defiled,’ Niphal of טָמֵא H2930, recurring verbatim at 6:10).
 - *Septuagint (Swete LXX):* `ἐγὼ ἔγνων τὸν Ἐφράιμ, καὶ Ἰσραὴλ οὐκ ἄπεστιν ἀπ᾽ ἐμοῦ. διότι νῦν ἐξεπόρνευσεν Ἐφράιμ, ἐμιάνθη Ἰσραήλ.`
 
@@ -596,7 +596,7 @@
 
 - **Analytical (OAV):** Their deeds do not permit [give] them to return to their God, / for a spirit of prostitutions [is] in their midst, / and YHWH they do not know.
 - **Literary (OLV):** Their deeds do not permit them to return to their God, / for a spirit of prostitution is within them, / and they do not know Yahweh.
-- **Dynamic (ODV):** Their own wicked deeds keep them from turning back to their God, / because a spirit of unfaithfulness dwells deep within them, / and they do not truly know Yahweh.
+- **Dynamic (ODV):** Their deeds bar them from returning to their God. / A spirit of prostitution dwells in them, / and they do not know Yahweh.
 - *Exegetical Note:* Diagnoses the spiritual paralysis of sin: Israel’s accumulated practices (מַעַלְלֵיהֶם, H4611; Swete LXX τὰ διαβούλια αὐτῶν, ‘their schemes’) literally ‘do not give/allow’ (לֹא יִתְּנוּ, נָתַן H5414; cf. Gen 20:6) them to repent (לָשׁוּב, שׁוּב H7725). The inward driver is again רוּחַ זְנוּנִים (‘a spirit of prostitutions,’ H7307 + H2183, echoing 4:12), residing בְּקִרְבָּם (‘in their inward being/midst,’ H7130), and its root symptom is relational estrangement: וְאֶת־יְהוָה לֹא יָדָעוּ (‘and Yahweh they do not know,’ H3068 + H3045).
 - *Septuagint (Swete LXX):* `οὐκ ἔδωκαν τὰ διαβούλια αὐτῶν τοῦ ἐπιστρέψαι πρὸς τὸν θεὸν αὐτῶν, ὅτι πνεῦμα πορνίας ἐν αὐτοῖς ἐστίν, τὸν δὲ κύριον οὐκ ἐπέγνωσαν.`
 
@@ -605,7 +605,7 @@
 
 - **Analytical (OAV):** And [the] pride of Israel testifies to his face; / and Israel and Ephraim will stumble in their iniquity; / Judah also has stumbled with them.
 - **Literary (OLV):** The pride of Israel testifies to his face; / Israel and Ephraim will stumble in their iniquity; / Judah also will stumble with them.
-- **Dynamic (ODV):** Israel’s own arrogance stands as a witness right against him; / Israel and Ephraim will stumble under the weight of their guilt, / and Judah too will stumble right alongside them.
+- **Dynamic (ODV):** Israel’s pride testifies to his face. / Israel and Ephraim will stumble in their guilt. / Judah will stumble with them.
 - *Exegetical Note:* The opening clause וְעָנָה גְאוֹן־יִשְׂרָאֵל בְּפָנָיו recurs verbatim in 7:10. In legal Hebrew, עָנָה בְּ (עָנָה I, H6030, ‘answer/testify against,’ cf. Num 35:30; Deut 19:16) casts Israel’s own arrogance (גָּאוֹן, H1347, ‘pride/hubris’) as a prosecution witness testifying to his face (בְּפָנָיו). By contrast, Swete LXX reads homonym עָנָה III (‘be humbled’), yielding ταπεινωθήσεται ἡ ὕβρις τοῦ Ἰσραήλ (‘the arrogance of Israel will be humbled’). Notice that Judah—spared in 1:7 and warned in 4:15—is now drawn into the same collapse (כָּשַׁל, prophetic perfect ‘has stumbled / will stumble,’ echoing 4:5).
 - *Septuagint (Swete LXX):* `καὶ ταπεινωθήσεται ἡ ὕβρις τοῦ Ἰσραὴλ εἰς πρόσωπον αὐτοῦ, καὶ Ἰσραὴλ καὶ Ἐφράιμ ἀσθενήσουσιν ἐν ταῖς ἀδικίαις αὐτῶν, καὶ ἀσθενήσει καὶ Ἰούδας μετ᾽ αὐτῶν.`
 
@@ -614,7 +614,7 @@
 
 - **Analytical (OAV):** With their flocks and with their herds they will go to seek YHWH, / yet they will not find [him]; / he has withdrawn from them.
 - **Literary (OLV):** With their flocks and their herds they will go to seek Yahweh, / but they will not find him; / he has withdrawn from them.
-- **Dynamic (ODV):** They will march off with their flocks and cattle to seek Yahweh through sacrifices, / but they will never find him; / he has pulled away from them.
+- **Dynamic (ODV):** With flocks and herds they go to seek Yahweh, / but they will not find him. / He has withdrawn from them.
 - *Exegetical Note:* Exposes the emptiness of lavish ritual devoid of repentance: bringing abundant flocks (צֹאן, H6629) and cattle (בָּקָר, H1241) to seek Yahweh (לְבַקֵּשׁ אֶת־יְהוָה, בָּקַשׁ H1245 + H3068) fails because Yahweh חָלַץ מֵהֶם (‘has drawn off / withdrawn from them,’ חָלַץ H2502, literally ‘pull off/disengage,’ cf. Deut 25:9; Swete LXX ἐκκέκλικεν ἀπ᾽ αὐτῶν, ‘he has turned aside from them’). Compare the futile search of 2:9 [EV 2:7] and the true seeking promised only after humbling in 3:5 and 5:15.
 - *Septuagint (Swete LXX):* `μετὰ προβάτων καὶ μόσχων πορεύσονται τοῦ ἐκζητῆσαι τὸν κύριον, καὶ οὐ μὴ εὕρωσιν αὐτόν, ὅτι ἐκκέκλικεν ἀπ᾽ αὐτῶν·`
 
@@ -623,7 +623,7 @@
 
 - **Analytical (OAV):** Against YHWH they have dealt-treacherously, / for alien [illegitimate] children they have borne; / now a new-moon will devour them with their portions.
 - **Literary (OLV):** They have dealt treacherously with Yahweh, / for they have borne illegitimate children; / now a new moon will devour them along with their fields.
-- **Dynamic (ODV):** They have broken faith with Yahweh, / and have produced an illegitimate generation of children. / Now a single new moon will devour both them and their land.
+- **Dynamic (ODV):** They betrayed Yahweh / and fathered illegitimate children. / Now a new moon will devour them and their fields.
 - *Exegetical Note:* The verb בָּגָדוּ (‘they have dealt treacherously,’ בָּגַד H898, recurring at 6:7; Swete LXX ἐνκατέλιπον, ‘forsook’) denotes covenant and marital betrayal (cf. Jer 3:20; Mal 2:14–16), resulting in בָנִים זָרִים (‘alien/illegitimate children,’ H1121 + H2114, echoing ‘children of prostitution’ in 1:2; 2:6 [EV 2:4]). The closing threat עַתָּה יֹאכְלֵם חֹדֶשׁ אֶת־חֶלְקֵיהֶם (חֹדֶשׁ H2320 ‘new moon / month’ + חֵלֶק I H2506 ‘portion/allotted fields’) is a striking crux: it signifies either that Israel’s idolatrous new-moon festivals (cf. 2:13 [EV 2:11]) will become the very instrument of their undoing, or that disaster will consume them and their landholdings within a single month. Swete LXX translates חֹדֶשׁ as ἡ ἐρυσίβη (‘locust/mildew/blight’), probably reading חָסִיל (‘locust’) in its Vorlage.
 - *Septuagint (Swete LXX):* `ὅτι τὸν κύριον ἐνκατέλιπον, ὅτι τέκνα ἀλλότρια ἐγεννήθησαν αὐτοῖς· νῦν καταφάγεται αὐτοὺς ἡ ἐρυσίβη καὶ τοὺς κλήρους αὐτῶν.`
 
@@ -634,7 +634,7 @@
 
 - **Analytical (OAV):** Blow [the] ram’s-horn in Gibeah, / [the] trumpet in Ramah! / Raise-a-shout [at] Beth-aven: / “After you, [O] Benjamin!”
 - **Literary (OLV):** Blow the ram’s horn in Gibeah, / the trumpet in Ramah! / Sound the alarm at Beth-aven: / “Behind you, O Benjamin!”
-- **Dynamic (ODV):** Sound the ram’s horn of war in Gibeah, / and blow the silver trumpet in Ramah! / Raise the battle cry at Beth-aven: / “Look behind you, Benjamin—the enemy is right on your heels!”
+- **Dynamic (ODV):** Blow the ram’s horn in Gibeah, / the trumpet in Ramah! / Sound the alarm at Beth-aven: / “Behind you, Benjamin!”
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 5, erupting into an urgent military alarm widely connected with the Syro-Ephraimite War (734–732 BCE; 2 Kgs 16:5–9; Isa 7), when border hostilities raged across the Benjaminite frontier between Judah and Ephraim. Watchmen sound both the curved שׁוֹפָר (‘ram’s horn,’ H7782) and the metal חֲצֹצְרָה (‘trumpet/clarion,’ H2689) along the ridge running south-to-north from Gibeah (גִּבְעָה, H1390) through Ramah (רָמָה, H7414) to Beth-aven/Bethel (בֵּית אָוֶן, H1007, cf. 4:15). The terse cry אַחֲרֶיךָ בִּנְיָמִין (‘Behind you, Benjamin!’) echoes Benjamin’s ancient battle slogan (Judg 5:14), here turned into a terrifying warning of an encroaching counterattack. Swete LXX reads Gibeah and Ramah as common nouns (‘upon the hills ... upon the heights’) and renders the closing cry as ἐξέστη Βενιαμείν (‘Benjamin was terrified,’ reflecting a Hebrew Vorlage with הַחֲרִידוּ ‘terrify’).
 - *Septuagint (Swete LXX):* `Σαλπίσατε σάλπιγγι ἐπὶ τοὺς βουνούς, ἠχήσατε ἐπὶ τῶν ὑψηλῶν, κηρύξατε ἐν τῷ οἴκῳ Ὤν, ἐξέστη Βενιαμείν,`
 
@@ -643,7 +643,7 @@
 
 - **Analytical (OAV):** Ephraim will become a desolation in [the] day of rebuke; / among [the] tribes of Israel I have made-known [what is] certain [faithful].
 - **Literary (OLV):** Ephraim will become a desolation on the day of rebuke; / among the tribes of Israel I declare what is certain.
-- **Dynamic (ODV):** Ephraim will be reduced to a wasteland on the day of reckoning; / among the tribes of Israel I announce what is guaranteed to come true.
+- **Dynamic (ODV):** Ephraim will become a ruin on the day of reckoning. / Among Israel’s tribes I declare what is certain.
 - *Exegetical Note:* Announces irreversible ruin (לְשַׁמָּה, ‘for a desolation/waste,’ H8047) בְּיוֹם תּוֹכֵחָה (‘in the day of rebuke/punishment,’ H3117 + H8433; Swete LXX plural ἐν ἡμέραις ἐλέγχου). The feminine Niphal participle נֶאֱמָנָה (from אָמַן H539, ‘firm, sure, reliable’; LXX πιστά) stresses that Yahweh’s prophetic decree proclaimed among Israel’s tribes (שִׁבְטֵי יִשְׂרָאֵל, H7626) cannot fail.
 - *Septuagint (Swete LXX):* `Ἐφράιμ εἰς ἀφανισμὸν ἐγένετο ἐν ἡμέραις ἐλέγχου. ἐν ταῖς φυλαῖς τοῦ Ἰσραὴλ ἔδειξα πιστά·`
 
@@ -652,7 +652,7 @@
 
 - **Analytical (OAV):** [The] officials of Judah have become like those-moving a boundary; / upon them I will pour-out my fury like water.
 - **Literary (OLV):** The officials of Judah have become like those who move a boundary stone; / upon them I will pour out my wrath like water.
-- **Dynamic (ODV):** The leaders of Judah act like thieves who shift a neighbor’s boundary marker; / so I will pour out my fury upon them like a flood of water.
+- **Dynamic (ODV):** Judah’s leaders act like those who move a boundary stone. / I will pour my wrath on them like water.
 - *Exegetical Note:* Turns the prophetic indictment onto Judah’s rulers (שָׂרֵי יְהוּדָה, H8269), comparing them to מַסִּיגֵי גְּבוּל (‘those who move a boundary marker,’ Hiphil participle of נָסַג H5253 + גְּבוּל H1366; Swete LXX μετατιθέντες ὅρια)—an act expressly cursed in Torah (Deut 19:14; 27:17; cf. Prov 22:28). Historically, this likely targets Judean counter-raids seizing Benjaminite border towns during Ephraim’s weakness (cf. v. 8), drawing Yahweh’s overflowing fury (עֶבְרָתִי, H5678; LXX τὸ ὅρμημά μου, ‘my rush/onslaught’).
 - *Septuagint (Swete LXX):* `ἐγένοντο οἱ ἄρχοντες Ἰούδα ὡς μετατιθέντες ὅρια, ἐπ᾽ αὐτοὺς ἐκχεῶ ὡς ὕδωρ τὸ ὅρμημά μου.`
 
@@ -661,7 +661,7 @@
 
 - **Analytical (OAV):** Oppressed [is] Ephraim, crushed in judgment, / because he was determined [willing] to walk after a command [precept].
 - **Literary (OLV):** Ephraim is oppressed, crushed in judgment, / because he was determined to follow human precept.
-- **Dynamic (ODV):** Ephraim is oppressed and crushed by divine judgment, / because he stubbornly chose to chase after empty human decrees.
+- **Dynamic (ODV):** Ephraim is oppressed, crushed by judgment, / because he insisted on following human commands.
 - *Exegetical Note:* Echoes the covenant curse of Deuteronomy 28:33 (‘you will only be oppressed and crushed continually,’ עָשׁוּק וְרָצוּץ, H6231 + H7533; Swete LXX reads active verbs: ‘Ephraim oppressed his adversary, trampled judgment’). The closing token צָו (H6673, elsewhere only in Isa 28:10, 13) is a rare lexical crux meaning ‘command/precept’ (likely referring to Jeroboam’s royal cultic ordinances or Assyrian vassal edicts, cf. 1 Kgs 12:28–33). Several ancient witnesses—including Swete LXX (ὀπίσω τῶν ματαίων, ‘after vain things/idols’) and the Syriac—read שָׁוְא (‘vanity/idols’), while modern philologists also compare Arabic ṣaww (‘filth/worthlessness’). Rendering ‘command / precept’ honors the received Masoretic consonants.
 - *Septuagint (Swete LXX):* `κατεδυνάστευσεν Ἐφράιμ τὸν ἀντίδικον αὐτοῦ, κατεπάτησεν τὸ κρίμα, ὅτι ἤρξατο πορεύεσθαι ὀπίσω τῶν ματαίων.`
 
@@ -670,7 +670,7 @@
 
 - **Analytical (OAV):** And I [am] like the moth to Ephraim, / and like the rottenness [decay] to [the] house of Judah.
 - **Literary (OLV):** So I am like a moth to Ephraim, / and like dry rot to the house of Judah.
-- **Dynamic (ODV):** Therefore I myself am like a devouring moth to Ephraim, / and like creeping decay to the house of Judah.
+- **Dynamic (ODV):** So I am like a moth to Ephraim, / and like dry rot to Judah.
 - *Exegetical Note:* Introduces one of the most startling divine self-metaphors in Scripture: Yahweh acts silently from within as עָשׁ (‘moth,’ H6211, slowly eating away wool garments, cf. Job 13:28; Isa 50:9) to Ephraim and רָקָב (‘rottenness / dry rot / bone decay,’ H7538, cf. Prov 12:4; Hab 3:16) to Judah. Rather than sudden external catastrophe alone, internal political and moral rot is Yahweh’s quiet judgment. Swete LXX softens the imagery to ταραχή (‘disturbance/trouble’) and κέντρον (‘goad/sting’).
 - *Septuagint (Swete LXX):* `καὶ ἐγὼ ὡς ταραχὴ τῷ Ἐφράιμ, καὶ ὡς κέντρον τῷ οἴκῳ Ἰούδα.`
 
@@ -679,7 +679,7 @@
 
 - **Analytical (OAV):** And Ephraim saw his sickness, and Judah his wound, / then Ephraim went to Assyria, / and sent to King Jareb [the Contending-King]; / yet he is not able to heal you, / and he will not cure from you a wound.
 - **Literary (OLV):** When Ephraim saw his sickness, and Judah his wound, / then Ephraim went to Assyria / and sent envoys to King Jareb. / Yet he is unable to heal you, / nor can he cure your wound.
-- **Dynamic (ODV):** When Ephraim realized how sick he was, and Judah saw his festering wound, / Ephraim ran to Assyria for help / and sent envoys to King Jareb. / Yet that king has no power to heal you, / and he will never cure your sore.
+- **Dynamic (ODV):** When Ephraim saw his sickness and Judah his wound, / Ephraim ran to Assyria / and sent envoys to King Jareb. / Yet he cannot heal you / or cure your wound.
 - *Exegetical Note:* Dramatizes northern Israel’s desperate diplomatic appeal to Assyria—likely Menahem’s tribute to Tiglath-pileser III (2 Kgs 15:19–20) or Hoshea’s submission (2 Kgs 17:3)—paired with Judah’s parallel wound (מָזוֹר, H4205, ‘festering wound/ulcer,’ recurring at verse end; cf. Ahaz’s appeal in 2 Kgs 16:7). The royal title מֶלֶךְ יָרֵב (‘King Jareb,’ H4428 + H3377, recurring at 10:6; Swete LXX βασιλέα Ἰαρείμ) is a classic crux: taken with Masoretic vocalization it functions as an ironic nickname (‘King Contender / Patron-King,’ from רִיב ‘contend/defend’); redivided by one letter as מֶלֶךְ רַב (‘the Great King’), it reproduces the standard Akkadian imperial title šarru rabû claimed by Assyrian monarchs. The rare closing verb יִגְהֶה (גָּהָה, H1455, ‘heal/relieve,’ a biblical hapax cognate with גֵּהָה ‘cure’ in Prov 17:22) underscores that no foreign empire can mend a wound inflicted by Yahweh (contrast 6:1).
 - *Septuagint (Swete LXX):* `καὶ εἶδεν Ἐφράιμ τὴν νόσον αὐτοῦ, καὶ Ἰούδας τὴν ὀδύνην αὐτοῦ· καὶ ἐπορεύθη Ἐφράιμ πρὸς Ἀσσυρίους καὶ ἀπέστειλεν πρέσβεις πρὸς βασιλέα Ἰαρείμ· καὶ οὗτος οὐκ ἠδυνάσθη ἰάσασθαι ὑμᾶς, καὶ οὐ μὴ διαπαύσῃ ἐξ ὑμῶν ὀδύνη.`
 
@@ -688,7 +688,7 @@
 
 - **Analytical (OAV):** For I [will be] like the lion to Ephraim, / and like the young-lion to [the] house of Judah; / I—I will tear and go-away; / I will carry-off, and there-is no rescuer.
 - **Literary (OLV):** For I will be like a lion to Ephraim, / and like a young lion to the house of Judah. / I—I alone—will tear and depart; / I will carry off, with no one to rescue.
-- **Dynamic (ODV):** For I myself will be like a fierce lion to Ephraim, / and like a young lion to the house of Judah. / I, and I alone, will maul my prey and stalk off; / I will drag it away, and no one will be able to rescue it.
+- **Dynamic (ODV):** I will be like a lion to Ephraim, / like a young lion to Judah. / I alone will tear and stalk off. / I will carry off prey no one can rescue.
 - *Exegetical Note:* The quiet internal decay of moth and rot (v. 12) erupts into overwhelming predatory terror: שַׁחַל (‘lion,’ H7826; Swete LXX πανθήρ, ‘panther/leopard’) and כְּפִיר (‘young lion in full vigor,’ H3715; LXX λέων; cf. Hos 11:10; 13:7–8; Amos 3:8). The emphatic doubled pronoun אֲנִי אֲנִי (‘I, even I!’) confronts Israel’s fixation on Assyria: Yahweh himself is the true lion who tears (טָרַף, H2963, echoed immediately in 6:1) and carries off his prey with no deliverer (וְאֵין מַצִּיל, H5337, recalling 2:12 [EV 2:10]).
 - *Septuagint (Swete LXX):* `διότι ἐγώ εἰμι ὡς πανθὴρ τῷ Ἐφράιμ, καὶ ὡς λέων τῷ οἴκῳ Ἰούδα· καὶ ἐγὼ ἁρπῶμαι καὶ πορεύσομαι καὶ λήμψομαι, καὶ οὐκ ἔσται ὁ ἐξαιρούμενος.`
 
@@ -697,7 +697,7 @@
 
 - **Analytical (OAV):** I will go, I will return to my place, / until they bear-their-guilt [acknowledge-guilt] and seek my face; / in [the] distress to them they will earnestly-seek me.
 - **Literary (OLV):** I will depart and return to my place, / until they admit their guilt and seek my face; / when trouble presses them, they will search for me earnestly.
-- **Dynamic (ODV):** Then I will withdraw and return to my own place, / until they admit their guilt and genuinely seek my face; / when trouble closes in on them, they will search desperately for me.
+- **Dynamic (ODV):** I will leave and return to my place / until they admit their guilt and seek my face. / In distress they will search for me.
 - *Exegetical Note:* Extends the lion imagery of v. 14—returning to his lair/heavenly sanctuary (מְקוֹמִי, ‘my place,’ H4725; cf. Mic 1:3)—while echoing the withdrawal of v. 6. Crucially, divine absence is remedial: Yahweh waits until Israel יֶאְשְׁמוּ (אָשַׁם, H816, ‘bear/acknowledge their guilt’; Swete LXX ἀφανισθῶσιν, ‘be destroyed’) and seeks his face (וּבִקְשׁוּ פָנָי, H1245 + H6440). The closing verb יְשַׁחֲרֻנְנִי (Piel imperfect of שָׁחַר H7836, ‘seek early / seek diligently,’ with energic nun) in בַּצַּר לָהֶם (‘in their distress,’ צַר II H6862) builds a bridge directly into Israel’s speech in 6:1–3; notably, Swete LXX moves this final clause into the opening of 6:1 and inserts λέγοντες (‘saying’) to introduce Israel’s response.
 - *Septuagint (Swete LXX):* `πορεύσομαι καὶ ἐπιστρέψω εἰς τὸν τόπον μου, ἕως οὗ ἀφανισθῶσιν καὶ ζητήσουσιν τὸ πρόσωπόν μου.`
 
@@ -710,7 +710,7 @@
 
 - **Analytical (OAV):** “Come, and let us return to YHWH, / for he has torn, and he will heal us; / he has struck, and he will bind us up.
 - **Literary (OLV):** “Come, let us return to Yahweh; / it is he who has torn us, yet he will heal us; / he has struck us, yet he will dress our wounds.
-- **Dynamic (ODV):** “Come on, let us go back to Yahweh! / Yes, he has torn us to pieces, yet he will heal us; / he has struck us down, yet he will bandage our wounds.
+- **Dynamic (ODV):** “Come, let us return to Yahweh. / He tore us, yet he will heal us. / He struck us, yet he will bind our wounds.
 - *Exegetical Note:* Sole Masoretic paragraph opening in chapter 6, introducing Israel’s unannounced penitential song (vv. 1–3) responding to Yahweh’s withdrawal in 5:15. Swete LXX explicitly links the verses by moving 5:15c (‘in their distress they will earnestly seek me’) into the opening of 6:1 and adding λέγοντες (‘saying’). The cohortative וְנָשׁוּבָה (‘let us return,’ שׁוּב H7725) directly echoes Yahweh’s tearing lion metaphor from 5:14 (טָרָף, H2963) and Assyria’s inability to heal in 5:13 (יִרְפָּאֵנוּ, רָפָא H7495; cf. Deut 32:39). Yet Yahweh’s anguished rebuke in v. 4 exposes that this eloquent liturgy presumes automatic, painless healing without genuine confession of sin.
 - *Septuagint (Swete LXX):* `Ἐν θλίψει αὐτῶν ὀρθριοῦσι πρὸς μὲ λέγοντες Πορευθῶμεν καὶ ἐπιστρέψωμεν πρὸς Κύριον τὸν θεὸν ἡμῶν, ὅτι αὐτὸς ἣρπακεν καὶ ἰάσεται ἡμᾶς, πατάξει καὶ μοτώσει ἡμᾶς,`
 
@@ -719,7 +719,7 @@
 
 - **Analytical (OAV):** He will revive us after two-days; / on the third day he will raise us up, / and we will live before him.
 - **Literary (OLV):** After two days he will restore us to life; / on the third day he will raise us again, / so we may live in his sight.
-- **Dynamic (ODV):** In just two days he will bring us back to life; / on the third day he will raise us up, / to live in his presence.
+- **Dynamic (ODV):** After two days he will revive us. / On the third day he will raise us up / to live in his sight.
 - *Exegetical Note:* Employs classic Hebrew graded numerical parallelism—מִיֹּמָיִם (‘after two days,’ dual of יוֹם H3117) // בַּיּוֹם הַשְּׁלִישִׁי (‘on the third day,’ H7992; cf. Amos 1:3; Prov 30:15)—to express swift, almost effortless restoration (‘in two or three days’). The verbs יְחַיֵּנוּ (Piel of חָיָה H2421, ‘revive/restore to life’; Swete LXX ὑγιάσει, ‘will make healthy’) and יְקִמֵנוּ (Hiphil of קוּם H6965, ‘raise up’; LXX passive ἀναστησόμεθα, ‘we will rise’) originally describe national recovery from near-fatal calamity (cf. Ezek 37:1–14), though early Christian tradition famously saw this wording echoed in the resurrection on the third day (1 Cor 15:4).
 - *Septuagint (Swete LXX):* `ὑγιάσει ἡμᾶς μετὰ δύο ἡμέρας· ἐν τῇ ἡμέρᾳ τῇ τρίτῃ καὶ ἀναστησόμεθα, καὶ ζησόμεθα ἐνώπιον αὐτοῦ,`
 
@@ -728,7 +728,7 @@
 
 - **Analytical (OAV):** And let us know, let us pursue to know YHWH: / like [the] dawn, sure [is] his going-forth, / and he will come like the rain to us, / like [the] spring-rain watering [the] earth.”
 - **Literary (OLV):** Let us know Yahweh—let us pursue knowing him! / His rising is as certain as the dawn; / he will come to us like the rain, / like the spring rain soaking the earth.”
-- **Dynamic (ODV):** Let us know Yahweh; let us strive to know him! / His arrival is as dependable as the sunrise, / and he will come to us like refreshing rain, / like the spring showers that soak the earth.”
+- **Dynamic (ODV):** Let us know Yahweh and press on to know him. / His rising is certain as the dawn. / He will come to us like rain, / like spring showers soaking the earth.”
 - *Exegetical Note:* Completes Israel’s self-confident hymn by echoing Hosea’s own call to ‘know Yahweh’ (דַּעַת, H3045, doubled in וְנֵדְעָה ... לָדַעַת) while reducing Yahweh’s covenant responsiveness to mechanical natural cycles—as predictable as sunrise (כְּשַׁחַר נָכוֹן מוֹצָאוֹ, שַׁחַר H7837 + כּוּן H3559 + מוֹצָא H4161; Swete LXX εὑρήσομεν αὐτόν, ‘we will find him’) and seasonal rains. The closing line pairs מַלְקוֹשׁ (‘spring/latter rain,’ H4456, March–April) with יוֹרֶה (either Hiphil participle of יָרָה H3384 ‘watering/soaking’ or the autumn ‘early rain,’ cf. Deut 11:14; Joel 2:23; Swete LXX reads both nouns: ὑετὸς ... πρόιμος καὶ ὄψιμος, ‘early and late rain’).
 - *Septuagint (Swete LXX):* `καὶ γνωσόμεθα· διώξομεν τοῦ γνῶναι τὸν κύριον, ὡς ὄρθρον ἕτοιμον εὑρήσομεν αὐτόν, καὶ ἥξει ὡς ὑετὸς ἡμῖν πρόιμος καὶ ὄψιμος γῇ.`
 
@@ -739,7 +739,7 @@
 
 - **Analytical (OAV):** What will I do to you, [O] Ephraim? / What will I do to you, [O] Judah? / For your steadfast-love [is] like a cloud of morning, / and like the dew going-away early.
 - **Literary (OLV):** What can I do with you, O Ephraim? / What can I do with you, O Judah? / Your steadfast love is like a morning cloud, / like the dew that vanishes early.
-- **Dynamic (ODV):** What am I to do with you, O Ephraim? / What am I to do with you, O Judah? / Your covenant loyalty vanishes like morning mist, / like early dew that evaporates at sunrise.
+- **Dynamic (ODV):** What can I do with you, Ephraim? / What can I do with you, Judah? / Your steadfast love is like a morning cloud, / like dew that vanishes early.
 - *Exegetical Note:* Yahweh’s heartbroken lament interrupts Israel’s glib confession in vv. 1–3, pairing northern Ephraim and southern Judah in agonized parallel questions (מָה אֶעֱשֶׂה־לְּךָ, cf. 11:8; Isa 5:4). In bitter contrast to Israel’s claim that Yahweh’s grace arrives like dependable drenching rain (v. 3), Israel’s own חֶסֶד (‘steadfast love / covenant loyalty,’ H2617; Swete LXX ἔλεος) evaporates like עֲנַן־בֹּקֶר (‘a morning cloud/mist,’ H6051 + H1242) and טַל מַשְׁכִּים הֹלֵךְ (‘dew departing early,’ H2919 + H7925 + H1980; recurring in 13:3).
 - *Septuagint (Swete LXX):* `Τί σοι ποιήσω, Ἐφράιμ; τί σοι ποιήσω, Ἰούδα; τὸ δὲ ἔλεος ὑμῶν ὡς νεφέλη πρωινὴ καὶ ὡς δρόσος ὀρθρινὴ πορευομένη.`
 
@@ -748,7 +748,7 @@
 
 - **Analytical (OAV):** Therefore I have hewn [them] by the prophets, / I have slain them by [the] utterances of my mouth; / and your judgments [as] light go-forth.
 - **Literary (OLV):** Therefore I have hewn them down by the prophets, / killed them by the sayings of my mouth, / and judgment against you breaks forth like light.
-- **Dynamic (ODV):** That is why I have hacked them to pieces through the prophets / and cut them down with the words of my mouth, / and my verdict against you breaks out like the morning light.
+- **Dynamic (ODV):** So I cut them down through the prophets / and killed them with my words. / My verdict on you flashes like light.
 - *Exegetical Note:* Depicts the prophetic word as a lethal chisel and sword: חָצַבְתִּי (‘I have hewn/hacked,’ H2672, like quarrying stone or felling trees; Swete LXX ἀπεθέρισα, ‘I reaped/mowed down’) and הֲרַגְתִּים (‘I have slain them,’ H2026) בְּאִמְרֵי־פִי (‘by the utterances of my mouth,’ cf. Isa 11:4; Jer 23:29). The third line is a well-known textual crux: the Masoretic Text divides the consonants as וּמִשְׁפָּטֶיךָ אוֹר יֵצֵא (‘and your judgments [i.e., judgments upon you, objective genitive] go forth [as] light,’ H4941 + H216 + H3318), whereas Swete LXX (καὶ τὸ κρίμα μου ὡς φῶς ἐξελεύσεται, ‘and my judgment will go forth as light’), Syriac, and Targum shift the single letter kaph by one position to read וּמִשְׁפָּטִי כָאוֹר יֵצֵא (‘and my judgment goes forth like the light’). Reading the Masoretic suffix objectively (‘judgment upon you’) honors the received Hebrew while preserving the clarity of the light metaphor.
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἀπεθέρισα τοὺς προφήτας ὑμῶν, ἀπέκτεινα αὐτοὺς ἐν ῥήματι στόματός μου, καὶ τὸ κρίμα μου ὡς φῶς ἐξελεύσεται.`
 
@@ -757,7 +757,7 @@
 
 - **Analytical (OAV):** For steadfast-love I delight-in, and not sacrifice, / and knowledge of God more-than burnt-offerings.
 - **Literary (OLV):** For I delight in steadfast love, not sacrifice, / in the knowledge of God more than burnt offerings.
-- **Dynamic (ODV):** For what I delight in is steadfast covenant love, not mere sacrifice, / and true knowledge of God far more than burnt offerings.
+- **Dynamic (ODV):** I delight in steadfast love, not sacrifice, / and in knowledge of God more than burnt offerings.
 - *Exegetical Note:* The theological summit of Hosea, pairing the two defining virtues absent from the land in 4:1: חֶסֶד (‘steadfast love / covenant loyalty,’ H2617; Swete LXX ἔλεος) and דַּעַת אֱלֹהִים (‘knowledge of God,’ H1847 + H430; LXX ἐπίγνωσιν θεοῦ). The construction ‘not X ... more than Y’ (וְלֹא־זָבַח ... מֵעֹלוֹת, comparative מִן on עֹלוֹת ‘burnt offerings,’ H5930; Swete LXX uses comparative ἤ in both clauses) exemplifies Semitic dialectical negation (cf. 1 Sam 15:22; Ps 51:18–19 [EV 51:16–17]; Mic 6:6–8): Yahweh does not abolish Torah’s sacrificial worship in itself, but rejects hollow ritual divorced from covenant loyalty and relational knowledge of God. Jesus cites this verse via the Septuagint twice in Matthew’s Gospel (Matt 9:13; 12:7).
 - *Septuagint (Swete LXX):* `διότι ἔλεος θέλω ἢ θυσίαν, καὶ ἐπίγνωσιν θεοῦ ἢ ὁλοκαυτώματα.`
 
@@ -766,7 +766,7 @@
 
 - **Analytical (OAV):** Yet they, like Adam [humankind], have transgressed a covenant; / there they dealt-treacherously against me.
 - **Literary (OLV):** Yet like Adam they broke the covenant; / there they acted treacherously against me.
-- **Dynamic (ODV):** Yet just like Adam, they have broken the covenant; / right there they betrayed me treacherously.
+- **Dynamic (ODV):** Yet like Adam they broke the covenant. / There they betrayed me.
 - *Exegetical Note:* A famous interpretive crux turning on the prepositioned noun כְּאָדָם (H121) paired with the local adverb שָׁם (‘there,’ H8033). Three major explanations exist: (1) ‘like Adam’ (Masoretic vocalization with comparative כְּ), recalling humanity’s primal breach of divine command in Eden; (2) ‘like humankind / mere mortals’ (collective אָדָם H120, followed by Swete LXX ὡς ἄνθρωπος, ‘like a human being’); or (3) emending כְּ to בְּ to read ‘at Adam,’ the Jordan Valley town near Zarethan (Josh 3:16), which explains ‘there’ (שָׁם) and aligns geographically with Gilead (v. 8) and Shechem (v. 9). Translating ‘like Adam’ follows the Masoretic consonants and vocalization faithfully while noting the geographical link to Gilead and Shechem.
 - *Septuagint (Swete LXX):* `αὐτοὶ δέ εἰσιν ὡς ἄνθρωπος παραβαίνων διαθήκην· ἐκεῖ κατεφρόνησέν μου`
 
@@ -775,7 +775,7 @@
 
 - **Analytical (OAV):** Gilead [is] a city of workers of iniquity, / tracked [stained] with blood.
 - **Literary (OLV):** Gilead is a city of evildoers, / tracked with footprints of blood.
-- **Dynamic (ODV):** Gilead has become a town full of evildoers, / stained everywhere with bloody footprints.
+- **Dynamic (ODV):** Gilead is a town of evildoers, / marked with bloody footprints.
 - *Exegetical Note:* Condemns Gilead (גִּלְעָד, H1568, probably Ramoth-gilead or Jabesh-gilead in Transjordan, cf. 12:12 [EV 12:11]; 2 Kgs 15:25, where fifty Gileadites aided Pekah’s assassination of Pekahiah) as קִרְיַת פֹּעֲלֵי אָוֶן (‘a city of workers of iniquity,’ H7151 + H6466 + H205). The striking adjective עֲקֻבָּה (H6121, from עָקֵב ‘heel/footprint’) pictures streets literally ‘tracked / marked with bloody footprints’ (מִדָּם, H1818). Swete LXX reads a very different image: ταράσσουσα ὕδωρ (‘troubling water’).
 - *Septuagint (Swete LXX):* `Γαλαάδ, πόλις ἐργαζομένη μάταια, ταράσσουσα ὕδωρ,`
 
@@ -784,7 +784,7 @@
 
 - **Analytical (OAV):** And as [the] lying-in-wait for a man [by] marauding-bands, / [so] a company of priests murder [on the] road to Shechem; / indeed, wickedness [villainy] they have done.
 - **Literary (OLV):** As raiders ambush a traveler, / so a company of priests commit murder on the road to Shechem; / yes, they carry out deliberate outrage.
-- **Dynamic (ODV):** Just as a gang of bandits hides in ambush to rob a traveler, / so a pack of priests commit murder along the road to Shechem; / yes, they carry out deliberate atrocities.
+- **Dynamic (ODV):** Like raiders ambushing a traveler, / a band of priests murders on the road to Shechem. / They commit deliberate outrage.
 - *Exegetical Note:* Extends the priestly indictment of chapter 4 with a shocking crime scene: a חֶבֶר כֹּהֲנִים (‘company/guild of priests,’ H2267 + H3548) operates like highway גְּדוּדִים (‘marauding bands / raiders,’ H1416; cf. 7:1), ambushing pilgrims (Piel infinitive כְחַכֵּי from חָכָה H2442, ‘wait in ambush,’ cf. Swete LXX ἡ ἰσχύς σου ἀνδρὸς πειρατοῦ, reading ‘strength’ instead of ‘lying in wait’) and murdering (Piel יְרַצְּחוּ, H7523) along the road to Shechem (שֶׁכְמָה, H7927 with directional he, an ancient Levitical city of refuge and sanctuary in the hill country, Josh 20:7; 1 Kgs 12:25). The noun זִמָּה (H2154; LXX ἀνομίαν) denotes premeditated moral outrage or lewd villainy.
 - *Septuagint (Swete LXX):* `καὶ ἡ ἰσχύς σου ἀνδρὸς πειρατοῦ· ἔκρυψαν ἱερεῖς ὁδόν, ἐφόνευσαν Σίκιμα, ὅτι ἀνομίαν ἐποίησαν`
 
@@ -794,7 +794,7 @@
 - *Ketiv/Qere:* Ketiv `שעריריה` / Qere `שַׁעֲרוּרִיָּה`
 - **Analytical (OAV):** In [the] house of Israel I have seen a horrifying-thing: / there [is] prostitution belonging-to Ephraim; / Israel is defiled.
 - **Literary (OLV):** In the house of Israel I have seen a horrifying thing: / there Ephraim’s prostitution is found; / Israel is defiled.
-- **Dynamic (ODV):** Inside the house of Israel I have witnessed something appalling: / there Ephraim gives himself to prostitution, / and all Israel is thoroughly defiled.
+- **Dynamic (ODV):** In Israel I saw a horrifying sight: / there Ephraim prostitutes himself. / Israel is defiled.
 - *Exegetical Note:* Contains the sole Masoretic Ketiv/Qere pair in Hosea 1–7: the Ketiv reads שעריריה while the Qere vocalizes שַׁעֲרוּרִיָּה (‘a horrifying thing / outrage,’ H8186, feminine abstract noun from שַׁעֲרוּר, cf. Jer 5:30; 18:13; 23:14; Swete LXX confirms φρικώδη, ‘horrifying things’). Following the Qere preserves the clear sense of cultic revulsion at Ephraim’s זְנוּת (‘prostitution,’ H2184, echoing 4:11) and Israel’s defilement (נִטְמָא יִשְׂרָאֵל, repeating 5:3 verbatim). Note that Swete LXX attaches ‘and Judah’ (καὶ Ἰουδά) from the opening of v. 11 to the close of v. 10.
 - *Septuagint (Swete LXX):* `ἐν τῷ οἴκῳ τοῦ Ἰσραήλ· εἶδον φρικώδη ἐκεῖ, πορνείαν τοῦ Ἐφράιμ· ἐμιάνθη Ἰσραὴλ καὶ Ἰουδά.`
 
@@ -803,7 +803,7 @@
 
 - **Analytical (OAV):** Also, [O] Judah, a harvest is appointed for you, / when I restore [the] fortunes [captivity] of my people.
 - **Literary (OLV):** For you also, O Judah, a harvest is appointed, / when I would restore the fortunes of my people.
-- **Dynamic (ODV):** For you as well, O Judah, a harvest of judgment has been set, / whenever I seek to restore the fortunes of my people.
+- **Dynamic (ODV):** You too, Judah, face an appointed harvest / when I restore my people’s fortunes.
 - *Exegetical Note:* Draws Judah back into the indictment via the agricultural image of קָצִיר (‘harvest,’ H7105, here a harvest of reckoning, cf. Joel 4:13 [EV 3:13]; Jer 51:33; Swete LXX renders as imperative Ἄρχου τρυγᾷν σεαυτῷ, ‘Begin to gather grapes for yourself’). The closing temporal clause בְּשׁוּבִי שְׁבוּת עַמִּי (cognate idiom שׁוּב שְׁבוּת, H7725 + H7622, ‘restore the fortunes / turn the captivity of my people,’ cf. Amos 9:14; Zeph 3:20; LXX ἐν τῷ ἐπιστρέφειν με τὴν αἰχμαλωσίαν τοῦ λαοῦ μου) sits on a debated poetic boundary: within the Masoretic verse division it balances judgment with God’s yearning to restore, while many commentators (like Swete LXX) join it directly to the parallel infinitive clause opening 7:1 (‘When I would restore the fortunes of my people, when I would heal Israel...’).
 - *Septuagint (Swete LXX):* `Ἄρχου τρυγᾷν σεαυτῷ ἐν τῷ ἐπιστρέφειν με τὴν αἰχμαλωσίαν τοῦ λαοῦ μου,`
 
@@ -816,7 +816,7 @@
 
 - **Analytical (OAV):** When I would heal Israel, / then is uncovered [the] iniquity of Ephraim and [the] wicked-deeds of Samaria; / for they practice falsehood: and [the] thief comes-in, / a marauding-band strips [raids] outside.
 - **Literary (OLV):** Whenever I would heal Israel, / the iniquity of Ephraim is uncovered, and the wicked deeds of Samaria; / for they deal in falsehood: the thief breaks in, / and a band of raiders plunders outside.
-- **Dynamic (ODV):** Every time I try to heal Israel, / the guilt of Ephraim and the crimes of Samaria are laid bare! / They live by deception: thieves break into homes inside, / while gangs of bandits raid openly in the streets.
+- **Dynamic (ODV):** Whenever I try to heal Israel, / Ephraim’s guilt and Samaria’s crimes stand exposed. / They deal in lies. Thieves break inside, / while raiders plunder outside.
 - *Exegetical Note:* First Masoretic paragraph opening in chapter 7, picking up directly from the healing hope of 6:1 and the restorative clause at 6:11b (Swete LXX links 7:1a directly to 6:11b). Whenever Yahweh moves to heal (כְּרָפְאִי, Qal infinitive construct of רָפָא H7495), the hidden moral disease of Ephraim and its royal capital Samaria (שֹׁמְרוֹן, H8111, first of six mentions in Hosea) erupts into view (Niphal וְנִגְלָה, H1540). Lawlessness dominates both indoors and outdoors: a גַּנָּב (‘thief,’ H1590) enters homes while a גְּדוּד (‘marauding band,’ H1416, echoing 6:9) raids (פָּשַׁט, H6584, ‘strip/raid’) in the streets (בַּחוּץ, H2351).
 - *Septuagint (Swete LXX):* `ἐν τῷ ἰάσασθαί με τὸν Ἰσραήλ. καὶ ἀποκαλυφθήσεται ἡ ἀδικία Ἐφράιμ καὶ ἡ κακία Σαμαρείας, ὅτι ἠργάσαντο ψευδῆ· καὶ κλέπτης πρὸς αὐτὸν εἰσελεύσεται, ἐκδιδύσκων λῃστὴς ἐν τῇ ὁδῷ αὐτοῦ,`
 
@@ -825,7 +825,7 @@
 
 - **Analytical (OAV):** And they do not say to their heart / [that] all their evil I remember; / now their deeds surround them—before my face they are.
 - **Literary (OLV):** Yet they never reflect in their hearts / that I remember all their wickedness. / Now their own deeds encircle them; they stand before my face.
-- **Dynamic (ODV):** They never stop to think within their hearts / that I remember every single one of their evil deeds. / Now their own sins hem them in on every side—they stand exposed right before my face.
+- **Dynamic (ODV):** They never reflect in their hearts / that I remember all their evil. / Now their own deeds surround them before my face.
 - *Exegetical Note:* Exposes Israel’s moral amnesia using the poetic negation בַּל (H1077) with the Hebrew idiom אָמַר לְלֵבָב (‘say to one’s heart,’ i.e., ‘reflect, consider,’ H559 + H3824; Swete LXX misreads the consonants as ὅπως συνᾴδωσιν ὡς ᾄδοντες τῇ καρδίᾳ αὐτῶν, ‘so that they sing together in their heart’). Though they forget Yahweh (2:15 [EV 2:13]), Yahweh forgets nothing (זָכָרְתִּי, H2142): their accumulated deeds (מַעַלְלֵיהֶם, H4611, echoing 4:9; 5:4) encircle them like a besieging army (סְבָבוּם, H5437) in plain view נֶגֶד פָּנַי (‘before my face,’ H5048 + H6440).
 - *Septuagint (Swete LXX):* `ὅπως συνᾴδωσιν ὡς ᾄδοντες τῇ καρδίᾳ αὐτῶν. πάσας τὰς κακίας αὐτῶν ἐμνήσθην· νῦν ἐκύκλωσαν αὐτοὺς τὰ διαβούλια αὐτῶν, ἀπέναντι τοῦ προσώπου μου ἐγένοντο.`
 
@@ -834,7 +834,7 @@
 
 - **Analytical (OAV):** By their evil they gladden a king, / and by their lies, officials.
 - **Literary (OLV):** By their wickedness they delight the king, / and by their treachery, the officials.
-- **Dynamic (ODV):** They entertain the king with their wicked schemes, / and amuse the royal officials with their lies.
+- **Dynamic (ODV):** With wickedness they entertain the king, / and with lies, the officials.
 - *Exegetical Note:* Opens a scathing satire of Samaria’s coup-ridden royal court (vv. 3–7; cf. 2 Kgs 15:8–30, where four of Israel’s final six kings were assassinated). Instead of upholding justice, Israel’s monarch (מֶלֶךְ, H4428; Swete LXX plural βασιλεῖς) and nobles (שָׂרִים, H8269) take delight (Piel יְשַׂמְּחוּ, שָׂמַח H8055) in court wickedness (רָעָתָם) and deceit (כַּחֲשֵׁיהֶם, H3585, cognate with כָּחַשׁ ‘lie’ in 4:2).
 - *Septuagint (Swete LXX):* `ἐν ταῖς κακίαις αὐτῶν εὔφραναν βασιλεῖς, καὶ ἐν τοῖς ψεύδεσιν αὐτῶν ἄρχοντας·`
 
@@ -843,7 +843,7 @@
 
 - **Analytical (OAV):** All of them [are] committing-adultery, like an oven burning from a baker, / who ceases stirring [the fire] / from [the] kneading of dough until its being-leavened.
 - **Literary (OLV):** All of them are adulterers, like a blazing oven fired by a baker / who stops stoking the flame / from kneading the dough until it has risen.
-- **Dynamic (ODV):** Every one of them is an adulterer, blazing like an oven fired up by a baker / who does not even need to stoke the embers / from the moment he kneads the dough until it finishes rising.
+- **Dynamic (ODV):** All are adulterers, hot as a baker’s oven / whose fire needs no stoking / from kneading the dough until it rises.
 - *Exegetical Note:* Launches the vivid three-verse baker’s oven metaphor (vv. 4, 6, 7) depicting smoldering political and spiritual passion. All of them are מְנָאֲפִים (‘adulterers,’ Piel participle of נָאַף H5003), burning like a clay תַנּוּר (‘oven,’ H8574; feminine participle בֹּעֵרָה from בָּעַר I H1197 ‘burn/blaze’). Once the baker (אֹפֶה, H644) has fired the oven intensely, he can pause from stoking (יִשְׁבּוֹת מֵעִיר, שָׁבַת H7673 + Hiphil participle of עוּר H5782 ‘rouse/stir up’) while the kneaded dough (בָּצֵק, H1217) ferments (חֻמְצָתוֹ, H2556)—the trapped heat stays lethal all on its own, just like Samaria’s conspirators awaiting their moment. Swete LXX renders בֹּעֵרָה מֵאֹפֶה as καιόμενος εἰς πέψιν κατακαύματος ἀπὸ τῆς φλογός.
 - *Septuagint (Swete LXX):* `πάντες μοιχεύοντες, ὡς κλίβανος καιόμενος εἰς πέψιν κατακαύματος ἀπὸ τῆς φλογός, ἀπὸ φυράσεως στέατος, ἕως τοῦ ζυμωθῆναι αὐτό.`
 
@@ -852,7 +852,7 @@
 
 - **Analytical (OAV):** [On the] day of our king, / [the] officials became-sick [with] heat from wine; / he stretched-out his hand with mockers [scorners].
 - **Literary (OLV):** On the day of our king, / the officials grew sick with the burning heat of wine; / he reached out his hand to scorners.
-- **Dynamic (ODV):** On the royal celebration day of our king, / the officials drank themselves sick with fiery wine, / and the king joined hands in revelry with reckless mockers.
+- **Dynamic (ODV):** On our king’s feast day, / officials grew sick with heated wine. / He clasped hands with mockers.
 - *Exegetical Note:* Snapshots a drunken royal banquet—either a coronation anniversary or birthday (יוֹם מַלְכֵּנוּ, ‘day of our king,’ H3117 + H4428; Swete LXX plural ἡμέραι τῶν βασιλέων ὑμῶν, ‘days of your kings’). The Hiphil verb הֶחֱלוּ (from חָלָה H2470, ‘make sick / become sick,’ though LXX ἤρξαντο reads חָלַל ‘began’!) coupled with חֲמַת מִיָּיִן (‘heat/venom of wine,’ H2534 + H3196) means either that the nobles drank themselves ill or that conspirators drugged/plied the king with fiery wine to incapacitate him, while he foolishly clasped hands (מָשַׁךְ יָדוֹ, H4900) with לֹצְצִים (‘scorners/mockers/plotters,’ Poel participle of לָצַץ H3945; LXX μετὰ λοιμῶν, ‘with pestilent men’).
 - *Septuagint (Swete LXX):* `ἡμέραι τῶν βασιλέων ὑμῶν, ἤρξαντο οἱ ἄρχοντες θυμοῦσθαι ἐξ οἴνου, ἐξέτεινεν τὴν χεῖρα αὐτοῦ μετὰ λοιμῶν·`
 
@@ -861,7 +861,7 @@
 
 - **Analytical (OAV):** For they have brought-near like the oven their heart in their ambush; / all the night their baker sleeps, / [in the] morning it burns like a fire of flame.
 - **Literary (OLV):** For with hearts like an oven they creep close in ambush; / all night long their baker sleeps; / by morning it burns like a leaping flame.
-- **Dynamic (ODV):** For their hearts burn like a stoked oven as they crouch in ambush; / all night long their baker sleeps, / then by morning it erupts into a roaring blaze.
+- **Dynamic (ODV):** Hearts burning like an oven, they crouch in ambush. / All night their baker sleeps. / By morning it blazes like leaping fire.
 - *Exegetical Note:* Resumes the oven figure of v. 4 to portray nocturnal palace conspiracy (בְּאָרְבָּם, ‘in their ambush/lying in wait,’ אָרַב H693). The opening Piel verb קֵרְבוּ (from קָרַב H7126, ‘bring near / draw close,’ though many scholars note a vocalic parallel to קִרְבָּם ‘their inward part’ or Swete LXX ἀνεκαύθησαν ‘they were kindled’) sets up the smoldering contrast: all night יָשֵׁן אֹפֵהֶם (‘their baker sleeps,’ Masoretic vocalization H3463 + H644, continuing v. 4; note several ancient versions and commentators revocalize אֹפֵהֶם to אַפֵּהֶם ‘their anger smolders/sleeps,’ while Swete LXX reads ὕπνου Ἐφράιμ ἐνεπλήσθη, ‘Ephraim was filled with sleep’). By morning (בֹּקֶר), the concealed plot explodes (בֹעֵר, בָּעַר I H1197, ‘blazing’) like כְּאֵשׁ לֶהָבָה (‘a flaming fire,’ H784 + H3852).
 - *Septuagint (Swete LXX):* `διότι ἀνεκαύθησαν ὡς κλίβανος αἱ καρδίαι αὐτῶν, ἐν τῷ καταράσσειν αὐτοὺς ὅλην τὴν νύκτα ὕπνου Ἐφράιμ ἐνεπλήσθη· πρωὶ ἐνεγενήθη, ἀνεκαύθη ὡς πυρὸς φέγγος.`
 
@@ -870,7 +870,7 @@
 
 - **Analytical (OAV):** All of them grow-hot like the oven, / and they devour their judges [rulers]; / all their kings have fallen; / there-is no one calling among them to me.
 - **Literary (OLV):** Every one of them burns hot like an oven, / and they consume their rulers. / All their kings have fallen, / yet not one among them calls out to me.
-- **Dynamic (ODV):** Every one of them glows hot as an oven, / and they consume their own leaders. / One after another, all their kings have fallen, / yet not a single one of them calls out to me.
+- **Dynamic (ODV):** Every one burns hot as an oven / and devours their rulers. / All their kings have fallen, / yet none of them calls to me.
 - *Exegetical Note:* Completes the oven triad (vv. 4, 6, 7) with scorching clarity: inflamed by ambition (יֵחַמּוּ, חָמַם H2552), Samaria’s factions devour (וְאָכְלוּ, אָכַל H398) their שֹׁפְטֵיהֶם (‘judges / governing rulers,’ H8199; Swete LXX τοὺς κριτὰς αὐτῶν). The stark historical obituary כָּל־מַלְכֵיהֶם נָפָלוּ (‘all their kings have fallen’) mirrors the bloody regicides of Zechariah, Shallum, Pekahiah, and Pekah (2 Kgs 15:10, 14, 25, 30)—yet amid total anarchy, אֵין־קֹרֵא בָהֶם אֵלָי (‘not one among them calls out to me’).
 - *Septuagint (Swete LXX):* `πάντες ἐθερμάνθησαν ὡς κλίβανος, καὶ κατέφαγον τοὺς κριτὰς αὐτῶν· πάντες οἱ βασιλεῖς αὐτῶν ἔπεσαν, οὐκ ἦν ὁ ἐπικαλούμενος ἐν αὐτοῖς πρὸς μέ.`
 
@@ -881,7 +881,7 @@
 
 - **Analytical (OAV):** Ephraim among the peoples—he mixes-himself; / Ephraim has become a flatbread [cake] not turned-over.
 - **Literary (OLV):** Ephraim mingles among the nations; / Ephraim is a flatbread never turned.
-- **Dynamic (ODV):** Ephraim blends right in with the surrounding nations; / Ephraim is like a flatbread left unturned on the hearth.
+- **Dynamic (ODV):** Ephraim mixes with the nations. / Ephraim is a flatbread never turned.
 - *Exegetical Note:* Shifts smoothly from baking ovens (vv. 4–7) to an unforgettable domestic culinary satire. The Hithpoel verb יִתְבּוֹלָל (from בָּלַל I H1101, ‘mix, mingle,’ as flour mixed with oil; Swete LXX συνεμίγνυτο, ‘was mingled’) condemns Ephraim’s diplomatic and religious assimilation among foreign nations (בָּעַמִּים, H5971). The parallel line calls Ephraim an עֻגָה בְּלִי הֲפוּכָה (‘hearth-cake / flatbread not turned over,’ H5692 + H1097 + H2015; LXX ἐνκρυφίας οὐ μεταστρεφόμενος)—baked directly on hot ashes or stones (cf. 1 Kgs 19:6), an unturned cake is charred black on the bottom and raw dough on top, ruined and inedible on both sides.
 - *Septuagint (Swete LXX):* `Ἐφράιμ ἐν τοῖς λαοῖς αὐτοῦ συνεμίγνυτο, Ἐφράιμ ἐγένετο ἐνκρυφίας οὐ μεταστρεφόμενος·`
 
@@ -890,7 +890,7 @@
 
 - **Analytical (OAV):** Foreigners [strangers] have devoured his strength, / and he does not know; / gray-hairs also are sprinkled upon him, / and he does not know.
 - **Literary (OLV):** Foreigners consume his strength, / yet he does not know; / gray hairs too are dusted upon him, / yet he does not know.
-- **Dynamic (ODV):** Foreign powers drain away his strength, / yet he does not even notice; / gray hairs of old age are already scattered on his head, / yet he remains completely oblivious.
+- **Dynamic (ODV):** Foreigners drain his strength, / yet he does not know it. / Gray hairs dot his head, / yet he does not know it.
 - *Exegetical Note:* Dramatizes northern Israel’s terminal decline through a haunting double refrain: וְהוּא לֹא יָדָע (‘yet he does not know,’ H3045, echoing 2:10 [EV 2:8]). Tribute paid to Assyria and entanglements with Egypt (זָרִים, ‘foreigners/strangers,’ H2114; Swete LXX ἀλλότριοι) eat away Ephraim’s כֹּחוֹ (‘his vigor/strength,’ כֹּחַ II H3581), while שֵׂיבָה (‘gray hairs / old age,’ H7872) are already sprinkled (זָרְקָה, זָרַק H2236; LXX ἐξήνθησαν, ‘have blossomed’) upon his head—unmistakable signs of approaching death that proud Israel refuses to perceive.
 - *Septuagint (Swete LXX):* `κατέφαγον ἀλλότριοι τὴν ἰσχὺν αὐτοῦ, αὐτὸς δὲ οὐκ ἔγνω, καὶ πολιαὶ ἐξήνθησαν αὐτῷ, καὶ αὐτὸς οὐκ ἔγνω.`
 
@@ -899,7 +899,7 @@
 
 - **Analytical (OAV):** And [the] pride of Israel testifies to his face; / yet they have not returned to YHWH their God, / and they have not sought him in all this.
 - **Literary (OLV):** The pride of Israel testifies to his face; / yet they do not return to Yahweh their God, / nor seek him, despite all this.
-- **Dynamic (ODV):** Israel’s own arrogance testifies right to his face; / yet they still refuse to return to Yahweh their God, / or even seek him, despite everything that has happened.
+- **Dynamic (ODV):** Israel’s pride testifies to his face. / Still they refuse to return to Yahweh their God / or seek him after all this.
 - *Exegetical Note:* Repeats verbatim the opening forensic refrain of 5:5 (וְעָנָה גְאוֹן־יִשְׂרָאֵל בְּפָנָיו, ‘the pride of Israel testifies to his face’; Swete LXX again reads ταπεινωθήσεται, ‘will be humbled’). This verse contains the sole occurrence of the divine name יְהוָה (H3068) in chapter 7, highlighting the tragic climax of Israel’s stubbornness: despite unmistakable signs of collapse (בְּכָל־זֹאת, ‘in all this,’ cf. Isa 9:11, 16, 20), they neither return (שׁוּב, H7725) to Yahweh their God (H430) nor seek him (בָּקַשׁ, H1245; contrast 3:5).
 - *Septuagint (Swete LXX):* `καὶ ταπεινωθήσεται ἡ ὕβρις Ἰσραὴλ εἰς πρόσωπον αὐτοῦ, καὶ οὐκ ἐπέστρεψαν πρὸς Κύριον τὸν θεὸν αὐτῶν, καὶ οὐκ ἐξεζήτησαν αὐτὸν ἐν πᾶσι τούτοις.`
 
@@ -908,7 +908,7 @@
 
 - **Analytical (OAV):** And Ephraim has become like a silly [easily-enticed] dove, without heart [sense]: / Egypt they call-upon, / [to] Assyria they go.
 - **Literary (OLV):** Ephraim is like a gullible dove, lacking sense, / calling out to Egypt, / flying off to Assyria.
-- **Dynamic (ODV):** Ephraim flutters about like a gullible, senseless dove, / crying out to Egypt for help one moment / and flying off to Assyria the next.
+- **Dynamic (ODV):** Ephraim is a gullible, senseless dove, / calling to Egypt, / flying to Assyria.
 - *Exegetical Note:* Introduces a brisk avian metaphor for Israel’s frantic geopolitical oscillation between Egypt and Assyria (cf. 2 Kgs 17:3–4, where King Hoshea paid tribute to Shalmaneser V while secretly appealing to Egypt). The feminine participle פוֹתָה (from פָּתָה H6601, ‘simple, gullible, easily enticed,’ ironically recalling 2:16 [EV 2:14]; Swete LXX περιστερὰ ἄνους, ‘senseless dove’) paired with אֵין לֵב (‘without heart/mind/sense,’ H369 + H3820, echoing 4:11) portrays a panicked bird darting straight toward the fowler’s net (v. 12).
 - *Septuagint (Swete LXX):* `καὶ ἦν Ἐφράιμ ὡς περιστερὰ ἄνους, οὐκ ἔχουσα καρδίαν· Αἴγυπτον ἐπεκαλεῖτο, καὶ εἰς Ἀσσυρίους ἐπορεύθησαν.`
 
@@ -917,7 +917,7 @@
 
 - **Analytical (OAV):** As they go, I will spread over them my net; / like [the] birds of the heavens I will bring them down; / I will discipline them according-to [the] report to their congregation.
 - **Literary (OLV):** Wherever they go, I will cast my net over them; / like birds of the heavens I will pull them down; / I will discipline them as reported to their assembly.
-- **Dynamic (ODV):** Wherever they fly, I will throw my bird-net right over them / and pull them down from the sky like wild birds; / I will discipline them just as announced to their assembly.
+- **Dynamic (ODV):** Wherever they fly, I will cast my net. / Like sky birds I will bring them down. / I will discipline them as warned to their assembly.
 - *Exegetical Note:* Completes the dove metaphor of v. 11: just as Israel’s leaders spread a net (רֶשֶׁת, H7568) over Tabor in 5:1, Yahweh now spreads his own net (רִשְׁתִּי) to snare them out of midair like עוֹף הַשָּׁמַיִם (‘birds of the heavens’). The closing line אַיְסִרֵם כְּשֵׁמַע לַעֲדָתָם (rare Hiphil of יָסַר H3256 ‘discipline/chasten’ + שֵׁמַע H8088 ‘report/proclamation’ + עֵדָה H5712 ‘congregation/assembly’) refers to the covenant warnings long proclaimed in Israel’s sacred assembly (cf. Lev 26; Deut 28). Swete LXX translates ἐν τῇ ἀκοῇ τῆς θλίψεως αὐτῶν (‘at the report of their affliction’), likely reading לְרָעָתָם (‘for their calamity’) rather than לַעֲדָתָם (‘to their assembly’).
 - *Septuagint (Swete LXX):* `καθὼς ἂν πορεύωνται ἐπιβαλῶ ἐπ᾽ αὐτοὺς τὸ δίκτυόν μου, καθὼς τὰ πετεινὰ τοῦ οὐρανοῦ κατάξω αὐτούς, παιδεύσω αὐτοὺς ἐν τῇ ἀκοῇ τῆς θλίψεως αὐτῶν.`
 
@@ -928,7 +928,7 @@
 
 - **Analytical (OAV):** Woe to them, for they have strayed from me! / Destruction to them, for they have rebelled against me! / And I—I would ransom them, / yet they speak lies against me.
 - **Literary (OLV):** Woe to them, because they have wandered from me! / Ruin to them, because they have rebelled against me! / I myself would redeem them, / yet they tell lies against me.
-- **Dynamic (ODV):** Woe to them, because they have fled far from me! / Ruin hangs over them, because they have rebelled against me! / I longed to redeem them, / yet they spread lies about me.
+- **Dynamic (ODV):** Woe to them, for they wandered from me! / Ruin to them, for they rebelled! / I would redeem them, / yet they tell lies about me.
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 7, bursting forth in a lament-oracle introduced by אוֹי (‘Woe!’, H188, the first of two occurrences in Hosea; cf. 9:12) parallel to שֹׁד (‘destruction/devastation,’ H7701). The verb נָדְדוּ (נָדַד, H5074, ‘flee, wander, flutter away’; Swete LXX ἀπεπήδησαν, ‘leaped away’) extends the straying-bird imagery of vv. 11–12 while פָשְׁעוּ בִי (פָּשַׁע, H6586, ‘rebel/transgress’) charges willful covenant treason. Heartbreakingly, Yahweh declares וְאָנֹכִי אֶפְדֵּם (‘and I myself would ransom/redeem them,’ פָּדָה H6299, the great Exodus redemption verb, Deut 7:8; Mic 6:4; Swete LXX past tense ἐλυτρωσάμην, ‘I redeemed’), only to be answered with falsehoods (כְּזָבִים, H3577).
 - *Septuagint (Swete LXX):* `οὐαὶ αὐτοῖς, ὅτι ἀπεπήδησαν ἀπ᾽ ἐμοῦ· δείλαιοί εἰσιν, ὅτι ἠσέβησαν εἰς ἐμέ· ἐγὼ δὲ ἐλυτρωσάμην αὐτούς, αὐτοὶ δὲ κατελάλησαν κατ᾽ ἐμοῦ ψευδῆ.`
 
@@ -937,7 +937,7 @@
 
 - **Analytical (OAV):** And they do not cry-out to me in their heart, / when they wail upon their beds; / for grain and new-wine they stir-themselves-up [gather], / they turn-aside against me.
 - **Literary (OLV):** They never cry out to me from the heart / while they wail upon their beds; / over grain and new wine they gather in frenzy, / yet they rebel against me.
-- **Dynamic (ODV):** They never cry out to me with sincere hearts, / even while they lie wailing on their beds. / Instead, they throng together in frenzy begging for grain and new wine, / and stubbornly turn away from me.
+- **Dynamic (ODV):** They never cry to me from the heart / while wailing on their beds. / They slash themselves over grain and new wine / and turn away from me.
 - *Exegetical Note:* Exposes the self-serving insincerity of Israel’s lamentations: they howl (Hiphil יְיֵלִילוּ, H3213) on their beds (מִשְׁכְּבוֹתָם, H4904) without crying to Yahweh בְּלִבָּם (‘with their heart’). Their distress is purely for crops—דָּגָן וְתִירוֹשׁ (‘grain and new wine,’ recalling 2:10–11 [EV 2:8–9]). The verb יִתְגּוֹרָרוּ is a celebrated textual crux: the Masoretic Text reads Hithpolel of גּוּר II (‘assemble / crowd together in excitement / stir themselves up,’ H1481), whereas several Hebrew manuscripts and Swete LXX (κατετέμνοντο, ‘they were gashing themselves’) read יִתְגּוֹדָדוּ (Hithpolel of גָּדַד ‘cut/gash oneself,’ differing by the easily confused letters resh and daleth), referring directly to Canaanite self-laceration rituals for Baal’s rain (1 Kgs 18:28; forbidden in Deut 14:1). Translating the received Masoretic verb while noting the gashing variant preserves textual fidelity. Notice Swete LXX omits the closing words יָסוּרוּ בִי (‘they turn aside / rebel against me,’ סוּר H5493).
 - *Septuagint (Swete LXX):* `καὶ οὐκ ἐβόησαν πρὸς μὲ αἱ καρδίαι αὐτῶν, ἀλλ᾽ ἢ ὠλόλυζον ἐν ταῖς κοίταις αὐτῶν· ἐπὶ σίτῳ καὶ οἴνῳ κατετέμνοντο.`
 
@@ -946,7 +946,7 @@
 
 - **Analytical (OAV):** Although I disciplined [trained] [and] strengthened their arms, / yet against me they devise evil.
 - **Literary (OLV):** Though I disciplined them and made their arms strong, / they plot evil against me.
-- **Dynamic (ODV):** Even though I was the one who trained them and made their arms strong, / they still plot evil against me.
+- **Dynamic (ODV):** Though I trained them and strengthened their arms, / they plot evil against me.
 - *Exegetical Note:* Sets Yahweh’s paternal training (Piel יִסַּרְתִּי, יָסַר H3256, ‘discipline/train,’ echoing v. 12; Swete LXX passive ἐπαιδεύθησαν ἐν ἐμοί, ‘they were disciplined in me’) and empowerment (חִזַּקְתִּי זְרוֹעֹתָם, ‘I strengthened their arms,’ H2388 + H2220, a martial image of equipping for victory, cf. Ps 18:35 [EV 18:34]; Ezek 30:24) in sharp asyndetic contrast to Israel’s ingratitude: וְאֵלַי יְחַשְּׁבוּ־רָע (‘yet against me they devise evil,’ Piel of חָשַׁב H2803 + רָע H7451).
 - *Septuagint (Swete LXX):* `ἐπαιδεύθησαν ἐν ἐμοί, κἀγὼ κατίσχυσα τοὺς βραχίονας αὐτῶν, καὶ εἰς ἐμὲ ἐλογίσαντο πονηρά.`
 
@@ -955,7 +955,7 @@
 
 - **Analytical (OAV):** They return, [but] not upward [to the Most-High]; / they have become like a bow of treachery; / their officials will fall by the sword from [the] insolence [indignation] of their tongue; / this [will be] their derision in [the] land of Egypt.
 - **Literary (OLV):** They turn, yet not upward to the Most High; / they have become like a deceitful bow. / Their officials will fall by the sword because of the rage of their tongue; / this will be their mockery in the land of Egypt.
-- **Dynamic (ODV):** They turn, yet never upward toward the Most High; / they are as unreliable as a warped bow. / Their leaders will fall by the sword because of their arrogant, defiant talk, / and for this they will be mocked throughout the land of Egypt.
+- **Dynamic (ODV):** They turn, yet not upward to the Most High. / They are like a warped bow. / Their leaders will fall by the sword for defiant talk, / and Egypt will mock them.
 - *Exegetical Note:* Opens with a terse, famously difficult three-word clause: יָשׁוּבוּ לֹא עָל (שׁוּב H7725 + לֹא H3808 + עָל H5920 ‘height / upward / the Most High,’ cf. Hos 11:7 אֶל־עַל; Swete LXX ἀπεστράφησαν εἰς οὐθέν, ‘they turned back to nothing’). Taken as vocalized, it means ‘they turn, yet not upward / not to the Most High’ (or by wordplay ‘to a non-deity / No-Height,’ mocking Baal; some vocalize לְלֹא עֹל ‘to a no-yoke’ or לְלֹא יוֹעִיל ‘to what does not profit’). They are כְּקֶשֶׁת רְמִיָּה (‘like a treacherous/slack bow,’ H7198 + H7423, a warped bow that misfires in battle, cf. Ps 78:57; LXX τόξον ἐντεταμένον, ‘a bent bow’). Because of מִזַּעַם לְשׁוֹנָם (‘the insolence/rage of their tongue,’ H2195 + H3956; LXX δι᾽ ἀπαιδευσίαν γλώσσης αὐτῶν, ‘through lack of discipline of their tongue’), their leaders perish by the sword, becoming an object of scorn (לַעְגָּם, H3933) in the very Egypt whose alliance they sought (v. 11; 9:3, 6).
 - *Septuagint (Swete LXX):* `ἀπεστράφησαν εἰς οὐθέν, ἐγένοντο ὡς τόξον ἐντεταμένον· πεσοῦνται ἐν ῥομφαίᾳ οἱ ἄρχοντες αὐτῶν δι᾽ ἀπαιδευσίαν γλώσσης αὐτῶν· οὗτος ὁ φαυλισμὸς αὐτῶν ἐν γῇ Αἰγύπτῳ.`
 
@@ -968,7 +968,7 @@
 
 - **Analytical (OAV):** [Put the] ram’s-horn to your palate! / Like an eagle [vulture] over [the] house of YHWH, / because they have transgressed my covenant, / and against my instruction [law] they have rebelled.
 - **Literary (OLV):** To your lips with the ram’s horn! / One sweeps down like an eagle on the house of Yahweh, / for they have broken my covenant / and rebelled against my instruction.
-- **Dynamic (ODV):** Put the ram’s horn to your lips and sound the alarm! / An enemy swoops like an eagle over the house of Yahweh, / because they have broken my covenant / and rebelled against my law.
+- **Dynamic (ODV):** Put the ram’s horn to your lips! / An enemy swoops like an eagle on Yahweh’s house. / They broke my covenant / and rebelled against my law.
 - *Exegetical Note:* Sole Masoretic paragraph opening in chapter 8, erupting in an abrupt staccato warning: אֶל־חִכְּךָ שֹׁפָר (literally ‘to your palate, a ram’s horn!’, H2441 + H7782; contrast Swete LXX Εἰς κόλπον αὐτῶν ὡς γῆ, ‘into their bosom like earth,’ misreading חִכְּךָ as חֵיקָם ‘their bosom’ and שֹׁפָר as עָפָר ‘dust/earth’). The swooping predator כַּנֶּשֶׁר (‘like an eagle / griffon vulture,’ H5404; cf. Deut 28:49; Jer 48:40) threatens בֵּית יְהוָה (‘the house of Yahweh,’ H1004 + H3068), signifying either Yahweh’s covenant household/land of Israel (as in 9:15) or the sanctuary itself. The twin charges pair עָבְרוּ בְרִיתִי (‘they transgressed my covenant,’ עָבַר H5674 + בְּרִית H1285, echoing 6:7) with וְעַל־תּוֹרָתִי פָּשָׁעוּ (‘and rebelled against my instruction/law,’ תּוֹרָה H8451 + פָּשַׁע H6586; note LXX omits the final verb פָּשָׁעוּ).
 - *Septuagint (Swete LXX):* `Εἰς κόλπον αὐτῶν ὡς γῆ, ὡς ἀετὸς ἐπ᾽ οἶκον Κυρίου, ἀνθ᾽ ὧν παρέβησαν τὴν διαθήκην μου καὶ κατὰ τοῦ νόμου μου.`
 
@@ -977,7 +977,7 @@
 
 - **Analytical (OAV):** To me they cry-out, / “My God, we know you—[we,] Israel!”
 - **Literary (OLV):** To me they cry aloud, / “My God, we know you—we are Israel!”
-- **Dynamic (ODV):** They cry out to me in distress, / “My God, we are Israel—we know you!”
+- **Dynamic (ODV):** They cry out to me, / “My God, we know you! We are Israel!”
 - *Exegetical Note:* Mocks Israel’s panicked, belated claim of covenant intimacy (יְדַעֲנוּךָ, ‘we know you,’ Qal perfect of יָדַע H3045; contrast 4:1, 6; 5:4; 6:6). The abrupt grammatical shift from singular אֱלֹהַי (‘My God!’) to plural verb יְדַעֲנוּךָ (‘we know you’) followed by the collective self-identification יִשְׂרָאֵל (‘Israel’) intensifies the frantic desperation of their plea (זָעַק, H2199, ‘cry out for rescue’). Swete LXX omits יִשְׂרָאֵל at the end of v. 2, reading simply Ὁ θεός, ἐγνώκαμέν σε and beginning v. 3 with ὅτι Ἰσραήλ.
 - *Septuagint (Swete LXX):* `ἐμὲ κεκράξονται Ὁ θεός, ἐγνώκαμέν σε.`
 
@@ -986,7 +986,7 @@
 
 - **Analytical (OAV):** Israel has spurned [the] good; / an enemy will pursue him.
 - **Literary (OLV):** Israel has cast off what is good; / an adversary will pursue him.
-- **Dynamic (ODV):** Israel has rejected all that is good, / so an enemy will hunt him down.
+- **Dynamic (ODV):** Israel rejected what is good. / An enemy will hunt him down.
 - *Exegetical Note:* Dismisses Israel’s empty protestation in v. 2 with terse judicial precision. The forceful verb זָנַח (H2186, ‘reject, spurn with aversion,’ recurring immediately in v. 5) declares that Israel has cast off טוֹב (‘the good,’ H2896—embracing Yahweh’s covenant blessing, justice, and very presence, cf. 3:5; Amos 5:14–15). In exact measure, אוֹיֵב יִרְדְּפוֹ (‘an enemy will pursue him,’ H341 + רָדַף H7291; note Swete LXX reverses subject and object: ἐχθρὸν κατεδίωξαν, ‘they pursued an enemy’).
 - *Septuagint (Swete LXX):* `ὅτι Ἰσραὴλ ἀπεστρέψατο ἀγαθά, ἐχθρὸν κατεδίωξαν·`
 
@@ -995,7 +995,7 @@
 
 - **Analytical (OAV):** They—they set-up-kings, yet not from me; / they appointed-officials, yet I did not know; / [with] their silver and their gold they made for themselves idols, / so-that it [he] might be cut-off.
 - **Literary (OLV):** They enthrone kings, yet not by me; / they install officials, yet without my knowing. / Out of their silver and gold they shaped idols for themselves, / only to be cut down.
-- **Dynamic (ODV):** They put kings on the throne without consulting me; / they appointed leaders without my approval. / Out of their silver and gold they crafted idols for themselves, / resulting only in their own destruction.
+- **Dynamic (ODV):** They crowned kings without my consent / and chose leaders without my knowledge. / From silver and gold they cast idols, / only to be cut down.
 - *Exegetical Note:* Indicts northern Israel’s twin rebellions of illegitimate kingship and manufactured idolatry. The emphatic pronoun הֵם (‘they!’) opens two Hiphil perfects—הִמְלִיכוּ (‘they made kings,’ מָלַךְ H4427) and הֵשִׂירוּ (‘they installed princes/officials,’ שָׂרַר H8323, a rare Hiphil; cf. the palace coups of 2 Kgs 15)—both undertaken וְלֹא מִמֶּנִּי (‘not from me’) and וְלֹא יָדָעְתִּי (‘without my knowing/recognizing,’ יָדַע H3045; Swete LXX οὐκ ἐγνώρισάν μοι, ‘they did not make it known to me’). Using כַּסְפָּם וּזְהָבָם (‘their silver and gold,’ recalling 2:10 [EV 2:8]), they fashioned עֲצַבִּים (‘idols,’ H6091, cf. 4:17; 13:2; 14:9) with ironic consequence: לְמַעַן יִכָּרֵת (‘so that it/he may be cut off,’ Niphal of כָּרַת H3772, singular referring either to their wealth or collectively to Israel; LXX plural ὅπως ἐξολοθρευθῶσιν).
 - *Septuagint (Swete LXX):* `ἑαυτοῖς ἐβασίλευσαν καὶ οὐ δι᾽ ἐμοῦ, ἦρξαν καὶ οὐκ ἐγνώρισάν μοι, τὸ ἀργύριον αὐτῶν καὶ τὸ χρυσίον αὐτῶν ἐποίησαν ἑαυτοῖς εἴδωλα, ὅπως ἐξολοθρευθῶσιν.`
 
@@ -1004,7 +1004,7 @@
 
 - **Analytical (OAV):** Your calf is spurned [loathsome], Samaria! / My anger burns against them; / until when [how long] will they be unable [to attain] innocence?
 - **Literary (OLV):** Cast off is your calf, O Samaria! / My fury burns against them. / How long before they prove capable of innocence?
-- **Dynamic (ODV):** Your golden calf is utterly rejected, Samaria! / My anger blazes hot against them. / How long will they remain incapable of purity?
+- **Dynamic (ODV):** Throw out your calf, Samaria! / My anger burns against them. / How long before they can be innocent?
 - *Exegetical Note:* Targets Samaria’s royal bull-cult (עֶגְלֵךְ שֹׁמְרוֹן, ‘your calf, Samaria,’ H5695 + H8111, referencing the golden calf sanctuary of the northern kingdom instituted by Jeroboam I at Bethel and Dan, 1 Kgs 12:28–30; cf. 10:5). The opening verb זָנַח (Qal perfect 3ms of זָנַח H2186, echoing v. 3) is a well-known crux: as an intransitive/stative form it means ‘is loathsome / stinks / is rejected’ (cf. Isa 19:6), as a transitive with implied divine subject ‘He [Yahweh] has spurned your calf,’ or as revocalized Pual זֻנַּח ‘has been spurned’; Swete LXX instead reads an imperative ἀπότριψαι τὸν μόσχον σου (‘cast off your calf!’). Yahweh’s fierce exasperation חָרָה אַפִּי בָּם (‘my anger burns against them,’ H2734 + H639) culminates in the rhetorical lament עַד־מָתַי לֹא יוּכְלוּ נִקָּיֹן (‘how long will they be incapable of innocence/purity?’, H3201 + H5356; LXX καθαρισθῆναι, ‘to be cleansed’).
 - *Septuagint (Swete LXX):* `ἀπότριψαι τὸν μόσχον σου, Σαμάρεια· παροξύνθη ὁ θυμός μου ἐπ᾽ αὐτούς· ἕως τίνος οὐ μὴ δύνωνται καθαρισθῆναι`
 
@@ -1013,7 +1013,7 @@
 
 - **Analytical (OAV):** For from Israel [came] even it: / a craftsman made it, and not God [is] it! / Indeed, splinters will become [the] calf of Samaria.
 - **Literary (OLV):** For it too comes from Israel: / an artisan crafted it—it is no God! / Yes, the calf of Samaria will be smashed to splinters.
-- **Dynamic (ODV):** For that image is nothing more than a product of Israel: / a human craftsman made it—it is certainly not God! / Yes, the calf of Samaria will be smashed into splinters.
+- **Dynamic (ODV):** It comes from Israel itself. / A craftsman made it. It is not God! / Samaria’s calf will be smashed to splinters.
 - *Exegetical Note:* Unleashes classic prophetic anti-idol polemic anticipating Isaiah 44:9–20 and Jeremiah 10:3–5. Masoretic accentuation opens v. 6 with כִּי מִיִּשְׂרָאֵל וְהוּא (‘for from Israel [came] even it,’ stressing its purely human origin), whereas Swete LXX attaches ἐν τῷ Ἰσραήλ to the end of v. 5 (‘unable to be cleansed in Israel?’). Crafted by a mere חָרָשׁ (‘artisan/smith,’ H2796; LXX τέκτων), it is emphatically וְלֹא אֱלֹהִים הוּא (‘not God,’ H430). Its fate is expressed by the biblical hapax legomenon שְׁבָבִים (‘splinters/fragments,’ H7616, cognate with Aramaic šĕbāb ‘fragment’; Swete LXX misreads the word as πλανῶν, ‘leading astray,’ reflecting שׁוֹבֵב).
 - *Septuagint (Swete LXX):* `ἐν τῷ Ἰσραήλ; καὶ αὐτὸ τέκτων ἐποίησεν καὶ οὐ θεός ἐστιν· διότι πλανῶν ἦν ὁ μόσχος σου, Σαμάρεια.`
 
@@ -1022,7 +1022,7 @@
 
 - **Analytical (OAV):** For wind they sow, / and whirlwind [storm-wind] they will reap. / Standing-grain it has not; [the] sprout yields no flour; / perhaps [even if] it yields, foreigners will swallow it.
 - **Literary (OLV):** Wind is what they sow, / and whirlwind they will reap! / No head stands on the stalk; no flour comes from the sprout; / even if it yielded any, foreigners would swallow it.
-- **Dynamic (ODV):** For they have sown the wind, / and they will harvest a devastating whirlwind. / The standing stalks have no heads; the sprouts produce no flour; / and even if they did yield anything, foreigners would devour it.
+- **Dynamic (ODV):** They sow the wind / and reap a whirlwind. / The stalk bears no head, no flour comes from the sprout. / Even if it did, foreigners would swallow it.
 - *Exegetical Note:* Coins one of the Bible’s most memorable proverbs of poetic justice: כִּי רוּחַ יִזְרָעוּ וְסוּפָתָה יִקְצֹרוּ (‘for wind they sow, and whirlwind they will reap,’ רוּחַ H7307 + זָרַע H2232 + סוּפָה H5492 with archaic poetic ending -ātâ + קָצַר H7114; Swete LXX ἀνεμόφθορα ἔσπειραν, ‘they sowed wind-blighted things’). The agricultural satire continues with crisp Hebrew paronomasia between צֶמַח (‘sprout/growth,’ H6780, here literal botanical foliage rather than the messianic ‘Branch’ of Zech 3:8; 6:12) and קֶּמַח (‘flour/meal,’ H7058): neither the קָמָה (‘standing grain,’ H7054) nor its sprout produces bread, and even a hypothetical yield (אוּלַי, H194) is engulfed by זָרִים (‘foreigners/strangers,’ H2114; יִבְלָעֻהוּ, בָּלַע H1104, linking directly to נִבְלַע in v. 8).
 - *Septuagint (Swete LXX):* `ὅτι ἀνεμόφθορα ἔσπειραν, καὶ ἡ καταστροφὴ αὐτῶν ἐκδέξεται αὐτά· δράγμα οὐκ ἔχον ἰσχὺν τοῦ ποιῆσαι ἄλευρον· ἐὰν δὲ καὶ ποιήσῃ, ἀλλότριοι καταφάγονται αὐτά.`
 
@@ -1033,7 +1033,7 @@
 
 - **Analytical (OAV):** Israel is swallowed-up; / now they have become among the nations like a vessel [in which] there-is no delight.
 - **Literary (OLV):** Israel is swallowed whole; / now among the nations they lie like a vessel none desires.
-- **Dynamic (ODV):** Israel has been swallowed whole; / now they lie discarded among the nations like a worthless clay pot.
+- **Dynamic (ODV):** Israel is swallowed whole. / Now among the nations they lie like a rejected pot.
 - *Exegetical Note:* Picks up the closing verb of v. 7 (בָּלַע, H1104, ‘swallow up’) in a devastating Niphal perfect: נִבְלַע יִשְׂרָאֵל (‘Israel is swallowed up’; Swete LXX κατεπόθη Ἰσραήλ). Reduced to exile and vassalage בַגּוֹיִם (‘among the nations,’ H1471), the northern kingdom resembles כִּכְלִי אֵין־חֵפֶץ בּוֹ (‘a vessel in which there is no delight/use,’ כְּלִי H3627 + חֵפֶץ H2656; LXX σκεῦος ἄχρηστον, ‘a useless vessel’)—an idiom for discarded pottery echoed in Jeremiah 22:28 and 48:38.
 - *Septuagint (Swete LXX):* `κατεπόθη Ἰσραήλ, νῦν ἐγένετο ἐν τοῖς ἔθνεσιν ὡς σκεῦος ἄχρηστον.`
 
@@ -1042,7 +1042,7 @@
 
 - **Analytical (OAV):** For they—they have gone-up [to] Assyria, / a wild-donkey wandering-alone by itself; / Ephraim has hired lovers.
 - **Literary (OLV):** For they have climbed up to Assyria, / a lone wild donkey straying on its own; / Ephraim has paid for lovers.
-- **Dynamic (ODV):** For they marched up to Assyria on their own, / stubborn as a wild donkey straying off by itself; / Ephraim actually paid wages to hire lovers!
+- **Dynamic (ODV):** They marched up to Assyria, / a lone wild donkey straying off. / Ephraim paid for lovers.
 - *Exegetical Note:* Satirizes Ephraim’s self-defeating foreign policy through two biting images. First, Israel is a פֶּרֶא בּוֹדֵד לוֹ (‘a wild donkey going off alone by itself,’ H6501 + Qal participle of בָּדַד H909)—a deliberate phonetic pun on אֶפְרַיִם (ʾeprayim / pereʾ, cf. Jer 2:24; note Swete LXX misread פֶּרֶא as פָּרַח, yielding ἀνέθαλεν, ‘flourished’). Second, Ephraim הִתְנוּ אֲהָבִים (‘has hired lovers,’ Hiphil of תָּנָה H8566 + plural אַהַב H158; LXX δῶρα ἠγάπησαν, ‘loved gifts’)—reversing even common prostitution by paying tribute to attract foreign imperial patrons rather than receiving payment (cf. Ezek 16:33–34).
 - *Septuagint (Swete LXX):* `ὅτι αὐτοὶ ἀνέβησαν εἰς Ἀσσυρίους· ἀνέθαλεν καθ᾽ ἑαυτὸν Ἐφράιμ, δῶρα ἠγάπησαν,`
 
@@ -1051,7 +1051,7 @@
 
 - **Analytical (OAV):** Even though they hire [allies] among the nations, / now I will gather them; / and they will begin [to writhe] a little from [the] burden of [the] king of officials [princes].
 - **Literary (OLV):** Even when they pay off the nations, / now I will gather them in; / soon they will writhe under the burden of the king of princes.
-- **Dynamic (ODV):** Even though they try to buy allies among the nations, / now I myself will round them up for judgment; / and soon they will groan under the crushing tribute imposed by the king of princes.
+- **Dynamic (ODV):** Even as they buy off the nations, / I will round them up. / Soon they will groan under the king of princes.
 - *Exegetical Note:* Turns Ephraim’s diplomatic hiring (יִתְנוּ, תָּנָה H8566, echoing v. 9; Swete LXX παραδοθήσονται reads נִתְּנוּ ‘will be handed over’) back upon them: Yahweh will gather them (אֲקַבְּצֵם, Piel of קָבַץ H6908) not for blessing but for subjugation. The final line וַיָּחֵלּוּ מְּעָט מִמַּשָּׂא מֶלֶךְ שָׂרִים is a well-known crux: (1) וַיָּחֵלּוּ may be parsed from חָלַל (H2490, ‘begin [to diminish],’ Masoretic pointing), from חוּל/חִיל (‘writhe in anguish’), or with LXX κοπάσουσιν (‘cease/rest’); (2) מִמַּשָּׂא (H4853, here concrete ‘burden / heavy tribute’ rather than prophetic ‘oracle’) is read by Swete LXX as מִמְּשֹׁחַ (‘from anointing,’ τοῦ χρίειν βασιλέα καὶ ἄρχοντας); and (3) מֶלֶךְ שָׂרִים (‘king of princes,’ H4428 + H8269) mirrors the Assyrian imperial boast of ruling over vassal princes (cf. Isa 10:8, ‘Are not my commanders all kings?’; some read asyndetically ‘king and officials’ as in LXX).
 - *Septuagint (Swete LXX):* `διὰ τοῦτο παραδοθήσονται ἐν τοῖς ἔθνεσιν. νῦν εἰσδέξομαι αὐτούς, καὶ κοπάσουσιν μικρὸν τοῦ χρίειν βασιλέα καὶ ἄρχοντας.`
 
@@ -1060,7 +1060,7 @@
 
 - **Analytical (OAV):** Because Ephraim has multiplied altars for sinning, / they have become to him altars for sinning.
 - **Literary (OLV):** Though Ephraim built altar upon altar to clear away sin, / for him they became altars only for sinning.
-- **Dynamic (ODV):** Ephraim built altar after altar supposedly to deal with sin, / yet those very altars have only become places for committing more sin.
+- **Dynamic (ODV):** Ephraim built altar after altar for sin offerings, / yet they became altars only for sinning.
 - *Exegetical Note:* Delivers a stinging ironic epiphora repeating מִזְבְּחֹת לַחֲטֹא (‘altars for sinning / for sin-offering,’ H4196 + Qal infinitive construct of חָטָא H2398) identically in both half-lines. Whether the first לַחֲטֹא is understood ironically (‘to sin’) or in its priestly nuance (‘to atone for sin,’ cf. Piel חִטֵּא), multiplying unauthorized shrines in violation of Deuteronomy 12 turned every altar into an engine of transgression. Swete LXX splits the syntax and adds ἠγαπημένα (‘beloved [altars]’), echoing the refrain into v. 12.
 - *Septuagint (Swete LXX):* `ὅτι ἐπλήθυνεν Ἐφράιμ θυσιαστήρια, εἰς ἁμαρτίας ἐγένοντο αὐτῷ θυσιαστήρια ἠγαπημένα.`
 
@@ -1070,7 +1070,7 @@
 - *Ketiv/Qere:* Ketiv `אכתוב` / Qere `אֶכְתָּב`; Ketiv `רבו` / Qere `רֻבֵּי`
 - **Analytical (OAV):** Were I to write for him [the] multitudes of my instruction [law], / like a strange [foreign] thing they are reckoned.
 - **Literary (OLV):** Were I to write for him the many precepts of my instruction, / they would be regarded as something alien.
-- **Dynamic (ODV):** Even if I wrote down for him the countless teachings of my law, / they would still treat them as something strange and foreign.
+- **Dynamic (ODV):** Even if I wrote him countless commands of my law, / they would treat them as foreign.
 - *Exegetical Note:* Contains two Masoretic Ketiv/Qere notations in a single terse couplet: (1) Ketiv אכתוב versus Qere אֶכְתָּב (orthographic plene versus defective spelling before maqqef for Qal imperfect 1cs of כָּתַב H3789, carrying conditional/hypothetical force: ‘Were I to write / Though I write’); and (2) Ketiv רבו (‘ten thousand / myriad,’ רִבּוֹ H7239) versus Qere רֻבֵּי (‘the multitudes / abundance / many precepts of,’ construct plural of רֹב H7230; cf. Swete LXX καταγράψω αὐτῷ πλῆθος, ‘I will write down for him a multitude’). Either way, the verse offers vital eighth-century testimony to written divine תּוֹרָה (‘instruction/law,’ H8451) that northern Israel dismisses כְּמוֹ־זָר (‘as a foreign/alien thing,’ H2114 + Niphal נֶחְשָׁבוּ from חָשַׁב H2803; LXX εἰς ἀλλότρια ἐλογίσθησαν).
 - *Septuagint (Swete LXX):* `καταγράψω αὐτῷ πλῆθος, καὶ τὰ νόμιμά μου εἰς ἀλλότρια ἐλογίσθησαν· θυσιαστήρια τὰ ἠγαπημένα.`
 
@@ -1079,7 +1079,7 @@
 
 - **Analytical (OAV):** [As for the] sacrifices of my gifts, they sacrifice flesh and eat [it], / [but] YHWH does not accept them. / Now he will remember their iniquity and visit [punish] their sins; / they—[to] Egypt they will return!
 - **Literary (OLV):** The sacrifices meant as gifts to me—they butcher meat and eat it, / yet Yahweh takes no delight in them. / Now he will remember their guilt and punish their sins; / back to Egypt they will return!
-- **Dynamic (ODV):** They love to offer sacrifices and feast on the meat, / but Yahweh takes no pleasure in them. / Now he will recall all their guilt and punish their sins; / they will be sent right back to Egypt!
+- **Dynamic (ODV):** They slaughter sacrifices and eat the meat, / but Yahweh takes no pleasure in them. / Now he recalls their guilt and punishes their sins. / Back to Egypt they will go!
 - *Exegetical Note:* Condemns self-indulgent cultic feasting devoid of covenant obedience. The opening construct phrase זִבְחֵי הַבְהָבַי pairs זֶבַח (‘sacrifice,’ H2077) with the hapax legomenon הַבְהָבַי (H1890, reduplicated from יָהַב ‘give,’ meaning ‘my gift-offerings / sacrifices offered to me’; Swete LXX simplifies to ἐὰν θύσωσιν θυσίαν, ‘if they offer a sacrifice’). Their offerings degenerate into mere meat-eating (בָשָׂר וַיֹּאכֵלוּ) that Yahweh rejects (לֹא רָצָם, רָצָה H7521, a technical priestly verb for ritual acceptance, Lev 1:4; 7:18). The sentence formula עַתָּה יִזְכֹּר עֲוֺנָם וְיִפְקֹד חַטֹּאותָם (‘now he will remember their iniquity and visit/punish their sins,’ H2142 + H5771 + H6485 + H2403) recurs almost verbatim in 9:9 (with plene vowels and without prefixed וְ-), culminating in the terrifying reversal of the Exodus: הֵמָּה מִצְרַיִם יָשׁוּבוּ (‘they will return to Egypt,’ Deut 28:68; Hos 9:3). Notice Swete LXX adds καὶ ἐν Ἀσσυρίοις ἀκάθαρτα φάγονται (‘and in Assyria they will eat unclean things’), harmonizing with 9:3.
 - *Septuagint (Swete LXX):* `διότι ἐὰν θύσωσιν θυσίαν καὶ φάγωσιν κρέα, Κύριος οὐ προσδέξεται αὐτά· νῦν μνησθήσεται τὰς ἀδικίας αὐτῶν καὶ ἐκδικήσει τὰς ἁμαρτίας αὐτῶν· αὐτοὶ εἰς Αἴγυπτον ἀπέστρεψαν, καὶ ἐν Ἀσσυρίοις ἀκάθαρτα φάγονται.`
 
@@ -1088,7 +1088,7 @@
 
 - **Analytical (OAV):** And Israel has forgotten his Maker and built palaces [temples], / and Judah has multiplied fortified cities; / so I will send fire against his cities, / and it will devour her citadels.
 - **Literary (OLV):** Israel forgot his Maker and raised palaces; / Judah heaped up walled cities. / So I will send fire against his cities, / and it will devour her citadels.
-- **Dynamic (ODV):** Israel has forgotten his Creator and erected grand palaces, / and Judah has built fortress city after fortress city; / so I will send fire against his cities, / and it will consume every one of her citadels.
+- **Dynamic (ODV):** Israel forgot his Maker and built palaces. / Judah piled up walled cities. / I will send fire against his towns / to consume her fortresses.
 - *Exegetical Note:* Closes chapter 8 by indicting both kingdoms for trusting architectural splendor and military fortifications while forgetting עֹשֵׂהוּ (‘his Maker,’ Qal participle of עָשָׂה H6213; cf. Deut 32:15, 18). Israel builds הֵיכָלוֹת (‘palaces / royal temples,’ H1964; Swete LXX τεμένη, ‘sacred precincts’) while Judah multiplies עָרִים בְּצֻרוֹת (‘fortified cities,’ H5892 + H1219; cf. 2 Chr 26:9–10; 27:4). Yahweh’s judgment echoes the signature fire refrain of Hosea’s contemporary Amos (Amos 1:4, 7, 10, 12, 14; 2:2, 5): וְשִׁלַּחְתִּי־אֵשׁ בְּעָרָיו וְאָכְלָה אַרְמְנֹתֶיהָ (‘I will send fire against his cities, and it will devour her citadels,’ H759; note the shift from masculine suffix on בְּעָרָיו to feminine suffix on אַרְמְנֹתֶיהָ referring to the feminine cities or Judah as land; LXX renders τὰ θεμέλια αὐτῶν, ‘their foundations’).
 - *Septuagint (Swete LXX):* `καὶ ἐπελάθετο Ἰσραὴλ τοῦ ποιήσαντος αὐτόν, καὶ ᾠκοδόμησαν τεμένη· καὶ Ἰούδας ἐπλήθυνεν πόλεις τετειχισμένας· καὶ ἐξαποστελῶ πῦρ εἰς τὰς πόλεις αὐτοῦ, καὶ καταφάγεται τὰ θεμέλια αὐτῶν.`
 
@@ -1101,7 +1101,7 @@
 
 - **Analytical (OAV):** Do not rejoice, Israel, / to exultation like the peoples, / for you have played-the-prostitute away-from your God; / you have loved a prostitute’s-hire upon all threshing-floors of grain.
 - **Literary (OLV):** Do not rejoice, O Israel; / hold back your exultation like the nations! / For you have played the prostitute, turning away from your God; / you have loved a prostitute’s hire on every threshing floor of grain.
-- **Dynamic (ODV):** Stop celebrating, Israel! / Do not exult with wild joy like the surrounding nations, / for you have prostituted yourself by turning away from your God; / you have craved a prostitute’s wages on every grain threshing floor.
+- **Dynamic (ODV):** Do not rejoice, Israel! / Do not exult like the nations. / You prostituted yourself, leaving your God. / You loved a prostitute’s pay on every threshing floor.
 - *Exegetical Note:* First Masoretic paragraph opening in chapter 9, crashing into Israel’s autumn harvest festival (Sukkot / Ingathering) with a stern prohibition: אַל־תִּשְׂמַח יִשְׂרָאֵל אֶל־גִּיל כָּעַמִּים (‘Do not rejoice, Israel, unto exultation like the peoples,’ H8055 + H1524 + H5971; Swete LXX reads parallel prohibition μηδὲ εὐφραίνου, reflecting vocalization אַל־תָּגֵל ‘do not exult’). Israel’s agricultural revelry on כָּל־גָּרְנוֹת דָּגָן (‘all threshing floors of grain,’ H1637 + H1715) has become covenant prostitution (זָנִיתָ מֵעַל אֱלֹהֶיךָ, H2181 + H430), treating Baal’s supposed harvest bounty as אֶתְנָן (‘a prostitute’s hire/wages,’ H868, echoing 2:14 [EV 2:12]; LXX δόματα, ‘gifts’).
 - *Septuagint (Swete LXX):* `Μὴ χαῖρε, Ἰσραήλ, μηδὲ εὐφραίνου καθὼς οἱ λαοί· διότι ἐπόρνευσας ἀπὸ τοῦ θεοῦ σου, ἠγάπησας δόματα ἐπὶ πάντα ἅλωνα σίτου.`
 
@@ -1110,7 +1110,7 @@
 
 - **Analytical (OAV):** Threshing-floor and winepress will not feed [shepherd] them, / and new-wine will fail [deceive] her.
 - **Literary (OLV):** Neither threshing floor nor winepress will nourish them, / and the new wine will betray her.
-- **Dynamic (ODV):** Neither the threshing floor nor the winepress will feed them, / and the new wine will disappoint her.
+- **Dynamic (ODV):** Neither threshing floor nor winepress will feed them. / The new wine will fail her.
 - *Exegetical Note:* Reverses the harvest confidence of v. 1: גֹּרֶן וָיֶקֶב (‘threshing floor and winepress,’ H1637 + H3342) will not sustain them (לֹא יִרְעֵם, Qal imperfect of רָעָה H7462, ‘shepherd/feed/sustain’; Swete LXX οὐκ ἔγνω αὐτούς, ‘did not know them,’ misread resh as daleth, יְדָעָם). Likewise תִירוֹשׁ (‘new wine,’ H8492) יְכַחֶשׁ בָּהּ (‘will fail/deceive her,’ Piel of כָּחַשׁ H3584, cf. Hab 3:17), where the 3fs suffix בָּהּ personifies Israel as the unfaithful wife (LXX levels to plural αὐτούς).
 - *Septuagint (Swete LXX):* `ἅλων καὶ ληνὸς οὐκ ἔγνω αὐτούς, καὶ ὁ οἶνος ἐψεύσατο αὐτούς.`
 
@@ -1119,7 +1119,7 @@
 
 - **Analytical (OAV):** They will not dwell in [the] land of YHWH, / but Ephraim will return [to] Egypt, / and in Assyria unclean [food] they will eat.
 - **Literary (OLV):** They will no longer live in Yahweh’s land; / instead Ephraim must return to Egypt, / and in Assyria they will eat what is unclean.
-- **Dynamic (ODV):** They will no longer live in Yahweh’s land; / instead, Ephraim will go back to Egypt, / and in Assyria they will eat ceremonially unclean food.
+- **Dynamic (ODV):** They will not stay in Yahweh’s land. / Ephraim must return to Egypt, / and in Assyria eat unclean food.
 - *Exegetical Note:* Weaves sharp phonetic wordplay between יֵשְׁבוּ (‘they will dwell,’ יָשַׁב H3427) and וְשָׁב (‘and [Ephraim] will return,’ שׁוּב H7725; Swete LXX collapses both verbs into κατῴκησαν / κατῴκησεν, ‘dwelt’). Expulsion from אֶרֶץ יְהוָה (‘the land of Yahweh,’ H776 + H3068, the covenant inheritance, cf. Lev 25:23) sends them into dual exile—fleeing to Egypt (cf. 8:13; 9:6) and deported to Assyria, where all produce is ritually טָמֵא (‘unclean,’ H2931) because it cannot be consecrated by firstfruits and sacrifice at Yahweh’s sanctuary (cf. v. 4; Amos 7:17; Ezek 4:13).
 - *Septuagint (Swete LXX):* `οὐ κατῴκησαν ἐν τῇ γῇ τοῦ κυρίου· κατῴκησεν Ἐφράιμ Αἴγυπτον, καὶ ἐν Ἀσσυρίοις ἀκάθαρτα φάγονται.`
 
@@ -1128,7 +1128,7 @@
 
 - **Analytical (OAV):** They will not pour-out wine to YHWH, / and they will not be pleasing to him; / their sacrifices [will be] like bread of mourners to them—all who eat it will defile-themselves; / for their bread [is] for their appetite [life]; / it will not enter [the] house of YHWH.
 - **Literary (OLV):** They will pour out no wine offerings to Yahweh, / and their sacrifices will give him no pleasure. / To them these will be like mourners’ bread—all who eat it become unclean; / for their food serves only their own appetite, / never entering the house of Yahweh.
-- **Dynamic (ODV):** They will no longer pour out wine offerings to Yahweh, / nor will any offering of theirs bring him pleasure. / Their sacrifices will be like funeral bread to them, defiling everyone who eats it. / Their food will merely satisfy their own hunger; / it will never enter the house of Yahweh.
+- **Dynamic (ODV):** They will pour no wine offerings to Yahweh. / Their sacrifices will not please him. / Like mourners’ bread, they defile all who eat. / Their food feeds only their hunger, / never entering Yahweh’s house.
 - *Exegetical Note:* Unpacks the ritual desolation of exile with two occurrences of the divine name יְהוָה (H3068). Neither wine libations (יִסְּכוּ, נָסַךְ H5258) nor sacrifices can please Yahweh (יֶעֶרְבוּ, from עָרַב II ‘be sweet/pleasing,’ H6149, matching Swete LXX ἥδυναν; contrast homograph עָרַב I ‘give in pledge’). Following Masoretic disjunctive accentuation (and Swete LXX αἱ θυσίαι αὐτῶν ὡς ἄρτος πένθους αὐτοῖς), זִבְחֵיהֶם begins the next clause: their sacrifices are כְּלֶחֶם אוֹנִים (‘like bread of mourners,’ H3899 + H205, funeral meals rendered ritually impure through contact with the dead, Deut 26:14; cf. Ezek 24:17), defiling every eater (Hithpael יִטַמָּאוּ, טָמֵא H2930). Deprived of altar presentation, their food remains purely secular—לְנַפְשָׁם (‘for their own appetite/life,’ נֶפֶשׁ H5315)—never entering בֵּית יְהוָה (‘the house of Yahweh’).
 - *Septuagint (Swete LXX):* `οὐκ ἔσπεισαν τῷ κυρίῳ οἶνον, καὶ οὐχ ἥδυναν αὐτῷ· αἱ θυσίαι αὐτῶν ὡς ἄρτος πένθους αὐτοῖς, πάντες οἱ ἔσθοντες αὐτὰ μιανθήσονται, διότι οἱ ἄρτοι αὐτῶν ταῖς ψυχαῖς αὐτῶν οὐκ εἰσελεύσονται εἰς τὸν οἶκον Κυρίου.`
 
@@ -1137,7 +1137,7 @@
 
 - **Analytical (OAV):** What will you do for [the] day of [the] appointed-time [festival], / and for [the] day of [the] pilgrim-festival of YHWH?
 - **Literary (OLV):** What will you do when the appointed festival arrives, / on the day of Yahweh’s pilgrim feast?
-- **Dynamic (ODV):** What will you do when the day of the appointed festival arrives, / on the day of Yahweh’s great feast?
+- **Dynamic (ODV):** What will you do at the appointed festival, / on the day of Yahweh’s feast?
 - *Exegetical Note:* Directly challenges the jubilant crowd of v. 1 by naming the sacred calendar now stripped from them in exile: יוֹם מוֹעֵד (‘day of appointed time/festival,’ H4150; Swete LXX ἡμέραις πανηγύρεως, ‘days of festal assembly’) parallel to יוֹם חַג־יְהוָה (‘day of the pilgrim festival of Yahweh,’ H2282 + H3068; LXX ἡμέρᾳ ἑορτῆς τοῦ κυρίου), especially referring to the autumn Feast of Booths/Ingathering (cf. 2:13 [EV 2:11]; 12:10 [EV 12:9]).
 - *Septuagint (Swete LXX):* `τί ποιήσετε ἐν ἡμέραις πανηγύρεως καὶ ἐν ἡμέρᾳ ἑορτῆς τοῦ κυρίου;`
 
@@ -1146,7 +1146,7 @@
 
 - **Analytical (OAV):** For see, they have gone from devastation: / Egypt will gather them, Memphis will bury them! / [As for] their treasured silver—nettles will possess them; / thorns [will be] in their tents.
 - **Literary (OLV):** Even though they flee from ruin, / Egypt will round them up, and Memphis will bury them. / Nettles will claim their treasured silver, / and thorns will choke their tents.
-- **Dynamic (ODV):** Look! Even if they escape the devastation here, / Egypt will round them up, and Memphis will bury them! / Weeds will claim their treasured silver, / and briers will grow inside their empty tents.
+- **Dynamic (ODV):** Even if they flee ruin, / Egypt will round them up and Memphis bury them. / Nettles will claim their prized silver, / and thorns fill their tents.
 - *Exegetical Note:* Paints a haunting tableau of refugees fleeing Assyrian devastation (מִשֹּׁד, H7701) only to die in Egypt. The striking alliterative rhyme מִצְרַיִם תְּקַבְּצֵם מֹף תְּקַבְּרֵם (tĕqabbĕṣēm / tĕqabbĕrēm, Piel of קָבַץ H6908 ‘gather’ and קָבַר H6912 ‘bury’) names מֹף (Memphis, H4644; Swete LXX Μέμφις), the ancient lower Egyptian capital famed for its vast necropolis at Saqqara. Back in the deserted homeland, קִמּוֹשׂ (‘nettles/thistles,’ H7057) inherit (יִירָשֵׁם, יָרַשׁ H3423, reversing the conquest verb of the promised land!) מַחְמַד לְכַסְפָּם (‘the precious things of their silver,’ H4261 + H3701; note Swete LXX misread מַחְמַד as the town Μαχμάς), while חוֹחַ (‘thorns/briers,’ H2336) reclaim their dwellings.
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἰδοὺ πορεύονται ἐκ ταλαιπωρίας Αἰγύπτου, καὶ ἐκδέξεται αὐτοὺς Μέμφις, καὶ θάψει αὐτοὺς Μαχμάς· τὸ ἀργύριον αὐτῶν ὄλεθρος κληρονομήσει αὐτό, ἄκανθαι ἐν τοῖς σκηνώμασιν.`
 
@@ -1155,7 +1155,7 @@
 
 - **Analytical (OAV):** [The] days of reckoning [visitation] have come, / [the] days of retribution have come—Israel will know [it]! / “A fool [is] the prophet! Mad [is the] man of the spirit!”— / because of [the] greatness of your iniquity and [your] great animosity.
 - **Literary (OLV):** The days of reckoning have arrived; / the days of repayment are here—Israel will know it! / “The prophet is a fool; the man of the spirit is deranged!”— / all because of the weight of your iniquity and your fierce animosity.
-- **Dynamic (ODV):** The days of punishment have arrived; / the days of payback are here—and Israel is about to know it! / “The prophet is a fool!” you jeer. “That inspired man is out of his mind!” / You mock him because your guilt is so deep and your hostility so fierce.
+- **Dynamic (ODV):** The days of reckoning have come. / Payback is here. Israel will know it! / “The prophet is a fool, the inspired man is mad!” / Your great guilt drives this fierce hostility.
 - *Exegetical Note:* Announces the arrival of יְמֵי הַפְּקֻדָּה (‘days of visitation/reckoning,’ H6486; cf. Mic 7:4) and יְמֵי הַשִׁלֻּם (‘days of retribution/recompense,’ H7966; cf. Isa 34:8; Mic 7:3), declaring יֵדְעוּ יִשְׂרָאֵל (‘Israel will know [it]!’; Swete LXX κακωθήσεται, ‘will be afflicted,’ reading רָעַע for יָדַע). The abrupt exclamation אֱוִיל הַנָּבִיא מְשֻׁגָּע אִישׁ הָרוּחַ (‘the prophet is a fool, the man of the spirit is mad,’ H191 + H5030 + Pual participle of שָׁגַע H7696 + H376 + H7307; cf. 2 Kgs 9:11; Jer 29:26) can be read either as Hosea quoting the hostile crowd’s derision of his message (connecting smoothly to v. 8’s traps set for the prophet) or as Hosea’s own indictment of Israel’s false prophets. The rare noun מַשְׂטֵמָה (‘animosity/hostility,’ H4895, cognate with שָׂטַם ‘bear enmity’; Swete LXX μανία, ‘madness’) occurs in the entire Old Testament only here and in v. 8.
 - *Septuagint (Swete LXX):* `ἥκασιν αἱ ἡμέραι τῆς ἐκδικήσεως, ἥκασιν αἱ ἡμέραι τῆς ἀνταποδόσεώς σου, καὶ κακωθήσεται Ἰσραὴλ ὥσπερ ὁ προφήτης ὁ παρεξεστηκώς, ἄνθρωπος ὁ πνευματοφόρος· ὑπὸ τοῦ πλήθους τῶν ἀδικιῶν σου ἐπληθύνθη μανία σου.`
 
@@ -1164,7 +1164,7 @@
 
 - **Analytical (OAV):** [The] watchman of Ephraim [is] with my God; / [as for the] prophet, a snare of a fowler [is] upon all his ways, / animosity in [the] house of his God.
 - **Literary (OLV):** Ephraim’s watchman stands beside my God; / as for the prophet, a bird-catcher’s snare waits on every path he treads, / and animosity inside the house of his God.
-- **Dynamic (ODV):** The prophet stands with my God as Ephraim’s watchman, / yet a fowler’s trap is set along every path he walks, / and bitter hostility awaits him even in the house of his God.
+- **Dynamic (ODV):** Ephraim’s watchman stands with my God. / Yet a snare awaits the prophet on every path, / and hatred inside his God’s house.
 - *Exegetical Note:* One of the most compact verses in Hosea, admitting two major syntactic readings depending on how צֹפֶה אֶפְרַיִם עִם־אֱלֹהָי נָבִיא is divided. Most interpreters take the prophet (נָבִיא, H5030) as the צֹפֶה (‘watchman,’ Qal participle of צָפָה H6822; cf. Jer 6:17; Ezek 3:17; 33:7) standing faithfully עִם־אֱלֹהָי (‘with my God,’ H430) on behalf of Ephraim, yet persecuted by פַּח יָקוֹשׁ (‘a fowler’s snare,’ H6341 + H3352; Swete LXX παγὶς σκολιά, ‘a crooked trap’) on every road and confronted with מַשְׂטֵמָה (‘hostility,’ H4895, echoing v. 7) right inside בְּבֵית אֱלֹהָיו (‘the house of his God’). Alternatively, some construe נָבִיא as the false prophet who himself acts as a fowler’s snare on Ephraim’s ways.
 - *Septuagint (Swete LXX):* `σκοπὸς Ἐφράιμ μετὰ θεοῦ· προφήτης, παγὶς σκολιὰ ἐπὶ πάσας τὰς ὁδοὺς αὐτοῦ· μανίαν ἐν οἴκῳ θεοῦ κατέπηξαν.`
 
@@ -1173,7 +1173,7 @@
 
 - **Analytical (OAV):** They have gone-deep [in] corrupting [themselves], as [in the] days of Gibeah; / he will remember their iniquity, he will visit [punish] their sins.
 - **Literary (OLV):** They have plunged deep into corruption, just as in the days of Gibeah; / he will remember their guilt; he will punish their sins.
-- **Dynamic (ODV):** They have plunged deep into depravity, just as in the dark days of Gibeah; / Yahweh will remember their guilt and punish all their sins.
+- **Dynamic (ODV):** They sank into corruption as in Gibeah’s days. / He will remember their guilt and punish their sins.
 - *Exegetical Note:* Opens with an asyndetic verbal hendiadys הֶעְמִיקוּ־שִׁחֵתוּ (‘they have made deep, they have corrupted,’ Hiphil of עָמַק H6009 + Piel of שָׁחַת H7843; cf. 5:2), comparing northern Israel’s moral collapse to יְמֵי הַגִּבְעָה (‘the days of Gibeah,’ H1390, recurring at 10:9)—an unmistakable allusion to the brutal assault and civil war recounted in Judges 19–20 (Swete LXX translates the proper name literally as τοῦ βουνοῦ, ‘of the hill’). The closing line repeats almost verbatim the judgment refrain of 8:13 (יִזְכּוֹר עֲוֺנָם יִפְקוֹד חַטֹּאותָם, with plene spelling and asyndetic second verb).
 - *Septuagint (Swete LXX):* `ἐφθάρησαν κατὰ τὰς ἡμέρας τοῦ βουνοῦ· μνησθήσεται ἀδικίας αὐτῶν, ἐκδικήσει ἁμαρτίας αὐτῶν.`
 
@@ -1183,8 +1183,8 @@
 > **Hebrew (WLC):** כַּעֲנָבִים בַּמִּדְבָּר מָצָאתִי יִשְׂרָאֵל כְּבִכּוּרָה בִתְאֵנָה בְּרֵאשִׁיתָהּ רָאִיתִי אֲבוֹתֵיכֶם הֵמָּה בָּאוּ בַעַל־פְּעוֹר וַיִּנָּזְרוּ לַבֹּשֶׁת וַיִּהְיוּ שִׁקּוּצִים כְּאָהֳבָם
 
 - **Analytical (OAV):** Like grapes in the wilderness I found Israel; / like an early-fig on a fig-tree in its first-season I saw your fathers. / They—they came [to] Baal-peor and consecrated-themselves to the Shame, / and became detestable-things like their loving [what they loved].
-- **Literary (OLV):** Like grapes in the desert I discovered Israel; / like an early fig on the fig tree in its first season I saw your ancestors. / Yet they went to Baal-peor and devoted themselves to Shame, / becoming as loathsome as what they loved.
-- **Dynamic (ODV):** Finding Israel was like discovering sweet grapes in the desert; / seeing your ancestors was like spotting the very first ripe figs of the season. / Yet when they reached Baal-peor, they dedicated themselves to that shameful idol, / and became just as detestable as the thing they loved.
+- **Literary (OLV):** Like grapes in the desert I discovered Israel; / like an early fig on the fig tree in its first season I saw your fathers. / Yet they went to Baal-peor and devoted themselves to Shame, / becoming as loathsome as what they loved.
+- **Dynamic (ODV):** I found Israel like grapes in the desert. / I saw your fathers like early figs in first season. / Yet they went to Baal-peor, pledged to Shame, / and grew as loathsome as their lover.
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 9, contrasting Yahweh’s initial delight in Israel with their earliest betrayal. Discovering Israel felt like finding עֲנָבִים בַּמִּדְבָּר (‘grapes in the wilderness,’ H6025 + H4057) or a בִּכּוּרָה (‘early first-ripe fig,’ H1063, prized for sweetness, cf. Isa 28:4; Mic 7:1; note Swete LXX misread בִּכּוּרָה as σκοπόν, ‘watchman’). Yet at בַעַל־פְּעוֹר (Baal-peor, H1187; Num 25:1–9; Ps 106:28), they perverted Nazirite devotion (וַיִּנָּזְרוּ, Niphal of נָזַר H5144, ‘consecrate/set apart’) by devoting themselves לַבֹּשֶׁת (‘to the Shame,’ H1322, the prophetic dysphemism for Baal, cf. Jer 3:24; 11:13). The haunting closing verdict וַיִּהְיוּ שִׁקּוּצִים כְּאָהֳבָם (‘they became detestable things like what they loved,’ H8251 + Qal infinitive construct of אָהַב H157) articulates the biblical principle that worshipers take on the character of what they adore (cf. Ps 115:8).
 - *Septuagint (Swete LXX):* `ὡς σταφυλὴν ἐν ἐρήμῳ εὗρον τὸν Ἰσραήλ, καὶ ὡς σκοπὸν ἐν συκῇ πρόιμον εἶδον πατέρας αὐτῶν· αὐτοὶ εἰσῆλθον πρὸς τὸν Βεελφεγώρ, καὶ ἀπηλλοτριώθησαν εἰς αἰσχύνην, καὶ ἐγένοντο οἱ ἐβδελυγμένοι ὡς οἱ ἠγαπημένοι.`
 
@@ -1193,7 +1193,7 @@
 
 - **Analytical (OAV):** Ephraim—like the bird their glory will fly-away: / from birth, and from womb, and from conception!
 - **Literary (OLV):** Like a bird, Ephraim’s glory will take flight— / away from birth, from womb, and from conception!
-- **Dynamic (ODV):** Ephraim’s glory will take wing and fly away like a bird— / no childbirth, no pregnancy, not even conception!
+- **Dynamic (ODV):** Like a bird, Ephraim’s glory flies away. / No birth, no pregnancy, no conception.
 - *Exegetical Note:* Launches a stark fertility-reversal oracle (vv. 11–16) playing ironically on the name אֶפְרַיִם (‘Ephraim,’ linked to ‘fruitfulness’ in Gen 41:52). Their כָּבוֹד (‘glory/abundance/population,’ H3519) takes flight like a startled bird (כָּעוֹף יִתְעוֹפֵף, H5775 + Hithpolel of עוּף H5774; Swete LXX ὡς ὄρνεον ἐξεπετάσθη). The triple privative preposition מִן (‘from / without’) traces human life backward to complete extinction: מִלֵּדָה (‘no birth,’ H3205), וּמִבֶּטֶן (‘no womb/gestation,’ H990), וּמֵהֵרָיוֹן (‘no conception,’ H2032)—an exact covenant reversal of Baal’s empty fertility promises (cf. Deut 28:18).
 - *Septuagint (Swete LXX):* `Ἐφράιμ ὡς ὄρνεον ἐξεπετάσθη, αἱ δόξαι αὐτῶν ἐκ τόκων καὶ ὠδίνων καὶ συνλήμψεων·`
 
@@ -1202,7 +1202,7 @@
 
 - **Analytical (OAV):** Even if they rear their children, / yet I will bereave them from humankind [leaving not a person]; / for woe also to them when I depart from them!
 - **Literary (OLV):** Even should they raise their children, / I will bereave them so that none remains. / Yes, woe to them when I turn away from them!
-- **Dynamic (ODV):** Even if they do raise children, / I will take every last one away until none remain. / Yes, woe to them when I turn away and leave them!
+- **Dynamic (ODV):** Even if they raise children, / I will take them so none remain. / Woe to them when I turn away!
 - *Exegetical Note:* Escalates v. 11: even children who survive infancy (יְגַדְּלוּ, Piel of גָּדַל H1431, ‘bring up/rear’) will be swept away by bereavement (וְשִׁכַּלְתִּים מֵאָדָם, Piel of שָׁכֹל H7921 + H120, ‘bereave from humankind,’ i.e., leave without a single survivor; cf. Deut 32:25). The chilling climax כִּי־גַם־אוֹי לָהֶם בְּשׂוּרִי מֵהֶם (‘for woe indeed to them when I depart from them!’) uses the rare orthographic variant שׂוּר for סוּר (H5493, ‘turn aside, depart’). Tellingly, Swete LXX read the consonants בְּשׂוּרִי as בְּשָׂרִי (‘my flesh’), translating σάρξ μου ἐξ αὐτῶν (‘my flesh is from them’).
 - *Septuagint (Swete LXX):* `διότι καὶ ἐὰν ἐκθρέψωσιν τὰ τέκνα αὐτῶν, ἀτεκνωθήσονται ἐξ ἀνθρώπων· διότι καὶ οὐαὶ αὐτοῖς ἐστιν, σάρξ μου ἐξ αὐτῶν.`
 
@@ -1211,7 +1211,7 @@
 
 - **Analytical (OAV):** Ephraim, as I saw [concerning] Tyre, [is] planted in a pleasant-meadow; / yet Ephraim must bring-out his sons to [the] slayer.
 - **Literary (OLV):** Ephraim, as I once looked on Tyre, stands planted in a lush meadow; / yet Ephraim must bring out his sons to the executioner.
-- **Dynamic (ODV):** Ephraim once looked to me like Tyre, planted in a lush and lovely meadow; / yet now Ephraim must lead his own children out to the slaughterer.
+- **Dynamic (ODV):** Ephraim, once like Tyre in a lush meadow, / must now lead his sons to the killer.
 - *Exegetical Note:* A famously compact and disputed verse. Reading the Masoretic Text as vocalized, Ephraim once appeared כַּאֲשֶׁר־רָאִיתִי לְצוֹר (‘just as I saw Tyre,’ H6865, famed for its opulent island setting, Ezek 27–28), שְׁתוּלָה בְנָוֶה (‘planted in a pleasant meadow/dwelling,’ Qal passive participle of שָׁתַל H8362 + נָוֶה H5116)—only to be forced לְהוֹצִיא אֶל־הֹרֵג בָּנָיו (‘to bring out his sons to the slayer,’ periphrastic infinitive construct of יָצָא H3318 + Qal participle of הָרַג H2026). By contrast, Swete LXX read לְצַיִד (‘for hunting/prey’) rather than לְצוֹר (‘Tyre’), rendering Ἐφράιμ ὃν τρόπον εἰς θήραν παρέστησαν τὰ τέκνα αὐτῶν (‘Ephraim, just as they presented their children for prey’).
 - *Septuagint (Swete LXX):* `Ἐφράιμ ὃν τρόπον εἰς θήραν παρέστησαν τὰ τέκνα αὐτῶν, καὶ Ἐφράιμ τοῦ ἐξαγαγεῖν εἰς ἀποκέντησιν τὰ τέκνα αὐτοῦ.`
 
@@ -1220,7 +1220,7 @@
 
 - **Analytical (OAV):** Give to them, YHWH—what will you give? / Give to them a miscarrying womb / and shriveled [dry] breasts!
 - **Literary (OLV):** Give them, O Yahweh—what should you give? / Give them a womb that miscarries, / and breasts gone dry!
-- **Dynamic (ODV):** Give them what they deserve, Yahweh—yet what should you give them? / Give them miscarrying wombs / and dried-up breasts!
+- **Dynamic (ODV):** Give them, Yahweh, what should you give? / Give them miscarrying wombs / and dried-up breasts!
 - *Exegetical Note:* Interrupts the divine oracle with Hosea’s anguished prophetic interjection. Confronted with the horror of v. 13—Ephraim leading sons out to the slayer—the prophet hesitates mid-prayer (מַה־תִּתֵּן, ‘what will you give?’) before pleading for what amounts to a terrible mercy: רֶחֶם מַשְׁכִּיל (‘a miscarrying/bereaving womb,’ H7358 + Hiphil participle of שָׁכֹל H7921) and שָׁדַיִם צֹמְקִים (‘shriveled/dry breasts,’ H7699 + Qal participle of hapax צָמַק H6784; Swete LXX μήτραν ἀτεκνοῦσαν καὶ μαστοὺς ξηρούς)—deliberately inverting Jacob’s patriarchal blessing of Joseph/Ephraim in Genesis 49:25 (‘blessings of the breasts and of the womb’) and anticipating the lament of Jesus in Luke 23:29.
 - *Septuagint (Swete LXX):* `δὸς αὐτοῖς, Κύριε· τί δώσεις αὐτοῖς; μήτραν ἀτεκνοῦσαν καὶ μαστοὺς ξηρούς.`
 
@@ -1229,7 +1229,7 @@
 
 - **Analytical (OAV):** All their evil [is] in Gilgal, for there I came-to-hate them; / because-of [the] wickedness of their deeds I will drive them out from my house. / I will not add [again] to love them; / all their officials [princes] [are] rebels.
 - **Literary (OLV):** All their evil lies at Gilgal; there I came to hate them. / Because of their wicked deeds I will cast them out of my house. / I will never love them again; / every one of their officials is a rebel.
-- **Dynamic (ODV):** All their wickedness is centered at Gilgal; there I came to detest them. / Because of their evil practices, I will evict them from my house. / I will never love them again; / every single one of their leaders is a rebel.
+- **Dynamic (ODV):** All their evil lies at Gilgal. There I came to hate them. / Because of their wicked deeds I will drive them from my house. / I will love them no more. / Every leader is a rebel.
 - *Exegetical Note:* Returns to Yahweh’s voice, indicting Gilgal (בַּגִּלְגָּל, H1537; cf. 4:15; 12:12 [EV 12:11])—both a notorious northern cult sanctuary and the historic site of Saul’s coronation and rejection (1 Sam 11:15; 15:21–26). The covenantal antonym שְׂנֵאתִים (‘I hated/rejected them,’ שָׂנֵא H8130; cf. Mal 1:2–3) pairs with לֹא אוֹסֵף אַהֲבָתָם (‘I will not continue to love them,’ יָסַף H3254 + אַהֲבָה H160) and the divorce/expulsion verb אֲגָרְשֵׁם (‘I will drive them out,’ Piel of גָּרַשׁ H1644, cf. Gen 3:24; Lev 21:7) מִבֵּיתִי (‘from my house,’ i.e., Yahweh’s land/household, echoing 8:1). The closing clause snaps with crisp alliterative paronomasia: כָּל־שָׂרֵיהֶם סֹרְרִים (śārêhem sōrĕrîm, ‘all their officials/princes are stubborn rebels,’ H8269 + H5637; cf. Isa 1:23; Swete LXX ἄρχοντες ... ἀπειθοῦντες).
 - *Septuagint (Swete LXX):* `πᾶσαι αἱ κακίαι αὐτῶν ἐν Γαλγάλ, ὅτι ἐκεῖ αὐτοὺς ἐμίσησα διὰ τὰς κακίας τῶν ἐπιτηδευμάτων αὐτῶν· ἐκ τοῦ οἴκου μου ἐκβαλῶ αὐτούς, οὐ μὴ προσθήσω τοῦ ἀγαπῆσαι αὐτούς· πάντες οἱ ἄρχοντες αὐτῶν ἀπειθοῦντες.`
 
@@ -1239,7 +1239,7 @@
 - *Ketiv/Qere:* Ketiv `בלי` / Qere `בַל`
 - **Analytical (OAV):** Ephraim is stricken, their root is dried-up; / fruit they will not yield [make]. / Even if they give-birth, / I will put-to-death [the] cherished-ones of their womb.
 - **Literary (OLV):** Ephraim is struck down; their root has withered; / no fruit will they yield. / Even if they bear children, / I will put to death the treasured ones of their womb.
-- **Dynamic (ODV):** Ephraim is struck down; their roots have withered away, / and they will produce no fruit. / Even if they do bear children, / I will put the beloved children of their womb to death.
+- **Dynamic (ODV):** Ephraim is struck down, its root withered. / They will bear no fruit. / Even if they have children, / I will kill their beloved offspring.
 - *Exegetical Note:* Seals the fertility-reversal cycle (vv. 11–16) with bitter wordplay on אֶפְרַיִם (‘Ephraim / fruitful’) and פְּרִי (‘fruit,’ H6529). Stricken like a blighted tree (הֻכָּה, Hophal of נָכָה H5221; Swete LXX ἐπόνεσεν, ‘suffered pain’), their root is parched (שָׁרְשָׁם יָבֵשׁ, H8328 + H3001; reversed in 14:6 [EV 14:5]). Here stands a Masoretic Ketiv/Qere pair: Ketiv בלי (H1097) versus Qere בַל (H1077), both poetic negative particles meaning ‘not / no’ before paragogic imperfect יַעֲשׂוּן (‘they will bear/produce’; LXX καρπὸν οὐκέτι μὴ ἐνέγκῃ). Even children actually born (paragogic יֵלֵדוּן) face death as מַחֲמַדֵּי בִטְנָם (‘the cherished/desired ones of their womb,’ H4261 + H990, echoing מַחְמַד in v. 6).
 - *Septuagint (Swete LXX):* `ἐπόνεσεν Ἐφράιμ· τὰς ῥίζας αὐτοῦ ἐξηράνθη, καρπὸν οὐκέτι μὴ ἐνέγκῃ· διότι καὶ ἐὰν γεννήσωσιν, ἀποκτενῶ τὰ ἐπιθυμήματα κοιλίας αὐτῶν.`
 
@@ -1250,7 +1250,7 @@
 
 - **Analytical (OAV):** My God will reject them because they have not listened to him, / and they will be wanderers among the nations.
 - **Literary (OLV):** My God will cast them aside, for they refused to listen to him; / they will drift as wanderers among the nations.
-- **Dynamic (ODV):** My God will cast them off because they refused to listen to him, / and they will become restless wanderers scattered among the nations.
+- **Dynamic (ODV):** My God will reject them because they refused to listen. / They will wander among the nations.
 - *Exegetical Note:* Third Masoretic paragraph opening in chapter 9, delivering Hosea’s solemn closing summary in the prophet’s own voice (אֱלֹהַי, ‘my God,’ echoing 9:8; Swete LXX omits the possessive suffix, reading ὁ θεός). Because they refused to heed Yahweh (לֹא שָׁמְעוּ לוֹ, שָׁמַע H8085), he will reject them (יִמְאָסֵם, מָאַס H3988, echoing 4:6), sentencing them to become נֹדְדִים בַּגּוֹיִם (‘wanderers/fugitives among the nations,’ Qal participle of נָדַד H5074; LXX πλανῆται ἐν τοῖς ἔθνεσιν)—an exact measure-for-measure echo of Israel’s own straying from God in 7:13 (נָדְדוּ מִמֶּנִּי) and of Cain’s curse in Genesis 4:12.
 - *Septuagint (Swete LXX):* `ἀπώσεται αὐτοὺς ὁ θεός, ὅτι οὐκ εἰσήκουσαν αὐτοῦ, καὶ ἔσονται πλανῆται ἐν τοῖς ἔθνεσιν.`
 
@@ -1263,7 +1263,7 @@
 
 - **Analytical (OAV):** A luxuriant [spreading] vine [is] Israel; / fruit it yields for itself. / According-to [the] abundance of his fruit, he multiplied for the altars; / according-to [the] goodness of his land, they made-good [fine] [the] pillars [standing-stones].
 - **Literary (OLV):** Israel is a sprawling vine, / bearing fruit only for itself. / As his harvest swelled, he multiplied his altars; / as his land prospered, they adorned their sacred pillars.
-- **Dynamic (ODV):** Israel is like a sprawling, thriving grapevine / that produces abundant fruit only for itself. / The richer their harvest grew, the more altars they built; / the more their land prospered, the more splendid they made their sacred pillars.
+- **Dynamic (ODV):** Israel is a sprawling vine, / bearing fruit only for itself. / As his harvest grew, he multiplied altars. / As his land thrived, they adorned sacred pillars.
 - *Exegetical Note:* First Masoretic paragraph opening in chapter 10, depicting northern Israel as גֶּפֶן בּוֹקֵק (‘a luxuriant/spreading vine,’ H1612 + Qal participle of בָּקַק H1238; Swete LXX ἄμπελος εὐκληματοῦσα, ‘a vine with vigorous shoots’). While בָּקַק elsewhere means ‘empty out / strip bare’ (prompting an ironic double entendre: a prolific vine that empties itself into sterile idolatry), the parallel clause פְּרִי יְשַׁוֶּה־לּוֹ (‘fruit it sets forth for itself,’ Piel of שָׁוָה H7737) confirms the sense of unchecked prosperity. Two tight root-plays drive home Israel’s ingratitude: כְּרֹב לְפִרְיוֹ הִרְבָּה לַמִּזְבְּחוֹת (kĕrōb ... hirbâ, ‘as his fruit multiplied, he multiplied altars,’ H7230/H7235 + H4196) and כְּטוֹב לְאַרְצוֹ הֵיטִיבוּ מַצֵּבוֹת (kĕṭôb ... hêṭîbû, ‘as his land grew good, they made fine the sacred standing-stones,’ H2896/H3190 + H4676; cf. 3:4).
 - *Septuagint (Swete LXX):* `Ἄμπελος εὐκληματοῦσα Ἰσραήλ, ὁ καρπὸς εὐθηνῶν αὐτῆς· κατὰ τὸ πλῆθος τῶν καρπῶν αὐτῆς ἐπλήθυνεν θυσιαστήρια, κατὰ τὰ ἀγαθὰ τῆς γῆς αὐτοῦ ᾠκοδόμησεν στήλας.`
 
@@ -1272,7 +1272,7 @@
 
 - **Analytical (OAV):** Smooth [deceitful / divided] is their heart; / now they will bear-guilt. / He—he will break-the-necks-of their altars, he will devastate their pillars [standing-stones].
 - **Literary (OLV):** Their heart is deceitful; / now they must bear their guilt. / He himself will break the necks of their altars and devastate their sacred pillars.
-- **Dynamic (ODV):** Their hearts are deceitful and double-minded; / now they must pay for their guilt. / Yahweh himself will demolish their altars and smash their sacred pillars to ruins.
+- **Dynamic (ODV):** Their heart is false. / Now they bear their guilt. / He will tear down their altars and smash their pillars.
 - *Exegetical Note:* Diagnoses the root of Israel’s cultic extravagance in two terse words: חָלַק לִבָּם (‘their heart is smooth/slippery/false,’ or from homograph חָלַק I ‘divided,’ H2505; Swete LXX ἐμέρισαν καρδίας αὐτῶν, ‘they divided their hearts’). Consequently עַתָּה יֶאְשָׁמוּ (‘now they will bear their guilt,’ אָשַׁם H816, echoing 5:15 and anticipating 13:1; 14:1). The emphatic pronoun הוּא (‘He himself!’) governs a startling sacrificial verb: יַעֲרֹף (Qal imperfect of עָרַף H6202, literally ‘break the neck of’ an unredeemed animal, Exod 13:13; Deut 21:4; LXX κατασκάψει, ‘will raze’)—Yahweh will snap the horns of their altars like disqualified beasts and shatter (Poel יְשֹׁדֵד, שָׁדַד H7703) their pillars.
 - *Septuagint (Swete LXX):* `ἐμέρισαν καρδίας αὐτῶν, νῦν ἀφανισθήσονται· αὐτὸς ⸂⸆⸃ κατασκάψει τὰ θυσιαστήρια αὐτῶν, ταλαιπωρήσουσιν αἱ στῆλαι αὐτῶν.`
 
@@ -1281,7 +1281,7 @@
 
 - **Analytical (OAV):** For now they will say, “There-is no king for us, / because we have not feared YHWH; / and [as for] the king—what could he do for us?”
 - **Literary (OLV):** Soon they will say, “We have no king, / for we have not feared Yahweh— / and even a king, what could he do for us?”
-- **Dynamic (ODV):** Soon they will be saying, “We have no king left, / because we refused to revere Yahweh; / and even if we had a king, what could he possibly do for us?”
+- **Dynamic (ODV):** Soon they will say, “We have no king, / because we did not fear Yahweh. / Even a king, what could he do for us?”
 - *Exegetical Note:* Places a sobering confession on Israel’s lips amid the collapse of the northern monarchy (cf. 2 Kgs 17:4, when Shalmaneser V imprisoned Israel’s final king Hoshea). Having installed kings without Yahweh (8:4) and neglected to fear him (לֹא יָרֵאנוּ אֶת־יְהוָה, יָרֵא H3372 + H3068), they finally realize the helplessness of human kingship (וְהַמֶּלֶךְ מַה־יַּעֲשֶׂה־לָּנוּ, anticipating 13:10–11). Swete LXX links the final clause directly into v. 4 (‘what will he do for us, speaking false words?’).
 - *Septuagint (Swete LXX):* `διότι νῦν ἐροῦσιν Οὐκ ἔστιν βασιλεὺς ἡμῖν, ὅτι οὐκ ἐφοβήθημεν τὸν κύριον. ὁ δὲ βασιλεὺς τί ποιήσει ἡμῖν,`
 
@@ -1290,7 +1290,7 @@
 
 - **Analytical (OAV):** They speak [mere] words, swearing emptiness [false-oaths], cutting [making] a covenant; / so judgment [justice] sprouts like poisonous-weed / upon [the] furrows of [the] field.
 - **Literary (OLV):** They spout mere words, swear hollow oaths, and seal treaties; / so judgment sprouts like poisonous weeds / across the plowed furrows of the field.
-- **Dynamic (ODV):** They spout empty promises, swear false oaths, and sign worthless treaties; / as a result, twisted lawsuits sprout like poisonous weeds / all across the plowed furrows of the field.
+- **Dynamic (ODV):** They speak empty words, swear false oaths, and sign treaties. / Lawsuits sprout like poison weeds / in the plowed furrows of the field.
 - *Exegetical Note:* Exposes diplomatic and judicial treachery through rapid-fire infinitives absolute: אָלוֹת שָׁוְא (‘swearing empty/false oaths,’ אָלָה H422 + שָׁוְא H7723) and כָּרֹת בְּרִית (‘cutting/making a covenant/treaty,’ כָּרַת H3772 + בְּרִית H1285, targeting broken vassal oaths to Assyria, 2 Kgs 17:4, and false domestic litigation). Because covenant speech is poisoned, מִשְׁפָּט (‘justice / legal verdicts / divine judgment,’ H4941) sprouts (פָּרַח H6524) כָּרֹאשׁ (‘like poisonous herb/hemlock/gall,’ H7219, cf. Deut 29:17 [EV 29:18]; Amos 6:12; Swete LXX ὡς ἄγρωστις, ‘like couch-grass’) across תַּלְמֵי שָׂדָי (‘the furrows of the field,’ H8525 + poetic form שָׂדָי H7704, recurring at 12:12 [EV 12:11]).
 - *Septuagint (Swete LXX):* `λαλῶν ῥήματα προφάσεις ψευδεῖς; διαθήσεται διαθήκην, ἀνατελεῖ ὡς ἄγρωστις κρίμα ἐπὶ χέρσον ἀγροῦ.`
 
@@ -1299,7 +1299,7 @@
 
 - **Analytical (OAV):** For [the] calves [heifers] of Beth-aven [the] inhabitants of Samaria will dread; / indeed, its people mourn over it, and its idol-priests over it tremble [wail], / over its glory, / because it has gone-into-exile [departed] from it.
 - **Literary (OLV):** Samaria’s people dread for the calf of Beth-aven; / its worshipers mourn for it, and its pagan priests wail— / grieving over its splendor, / because it has gone into exile from them.
-- **Dynamic (ODV):** The residents of Samaria will tremble in panic over the calf idol of Beth-aven; / its worshipers will mourn for it, and its pagan priests will wail in terror— / grieving over its splendor, / because it has been hauled away into exile.
+- **Dynamic (ODV):** Samaria’s people dread for Beth-aven’s calf. / Its worshipers mourn and pagan priests wail. / They grieve its lost splendor, / hauled off into exile.
 - *Exegetical Note:* Mourns mockingly over the fall of Bethel’s golden calf, branded with Hosea’s biting parody בֵּית אָוֶן (‘Beth-aven,’ ‘House of Wickedness,’ H1007, cf. 4:15; 5:8). The unexpected feminine plural לְעֶגְלוֹת (‘for the heifers/calves,’ H5697, contrasting with the immediately following masculine singular suffixes עָלָיו / עַמּוֹ / כְּבוֹדוֹ and Swete LXX singular τῷ μόσχῳ) either disparages the bull idol in mocking feminine plural or alludes to plural calf images across the shrine. Samaria’s inhabitants dread (יָגוּרוּ, גּוּר III ‘dread/fear,’ H1481; LXX read גּוּר I ‘sojourn,’ παροικήσουσιν), while its כְּמָרִים (‘idolatrous priests,’ H3649, elsewhere only 2 Kgs 23:5 and Zeph 1:4) tremble/wail (יָגִילוּ, גִּיל H1523, carrying the trembling/agitated sense alongside Ps 2:11, or ironical ‘used to exult’; LXX ἐπιχαροῦνται). The closing wordplay כְּבוֹדוֹ כִּי־גָלָה מִמֶּנּוּ (‘its glory, for it has gone into exile from it,’ H3519 + גָּלָה H1540) recalls the Ichabod lament of 1 Samuel 4:21–22.
 - *Septuagint (Swete LXX):* `τῷ μόσχῳ τοῦ οἴκου Ὢν παροικήσουσιν κατοικοῦντες Σαμάρειαν, ὅτι ἐπένθησεν λαὸς αὐτοῦ ἐπ᾽ αὐτόν· καὶ καθὼς παρεπίκραναν αὐτόν, ἐπιχαροῦνται ἐπὶ τὴν δόξαν αὐτοῦ, ὅτι μετῳκίσθη ἀπ᾽ αὐτοῦ.`
 
@@ -1308,7 +1308,7 @@
 
 - **Analytical (OAV):** Even it to Assyria will be carried, / a tribute [offering] to King Jareb [the Contending-King]; / shame Ephraim will receive, and Israel will be ashamed of his counsel.
 - **Literary (OLV):** The calf itself will be hauled to Assyria / as tribute to King Jareb. / Shame will seize Ephraim, and Israel will be disgraced by his own counsel.
-- **Dynamic (ODV):** That calf idol itself will be hauled off to Assyria / as tribute to King Jareb. / Ephraim will be overwhelmed with disgrace, and Israel will be humiliated by its own schemes.
+- **Dynamic (ODV):** The calf itself goes to Assyria / as tribute to King Jareb. / Shame will seize Ephraim, and Israel’s own plans disgrace him.
 - *Exegetical Note:* Extends the humiliating fate of Bethel’s calf: גַּם־אוֹתוֹ (‘even it itself!’) is carted off (Hophal יוּבָל, יָבַל H2986) to Assyria as מִנְחָה (‘tribute/gift,’ H4503) to מֶלֶךְ יָרֵב (‘King Jareb,’ H4428 + H3377, echoing 5:13; Swete LXX βασιλεῖ Ἰαρείμ—either an ironic nickname ‘King Contender’ or, redivided as מַלְכִּי רָב, ‘the Great King,’ Akkadian šarru rabû). The hapax legomenon בָּשְׁנָה (‘shame/disgrace,’ H1317, reinforced by וְיֵבוֹשׁ from בּוּשׁ H954; LXX misreads בָּשְׁנָה as ἐν δόματι ‘in a gift’) exposes Israel’s folly מֵעֲצָתוֹ (‘because of his counsel/policy,’ עֵצָה H6098—with possible wordplay on עֵצוֹ ‘his wooden idol,’ cf. 4:12).
 - *Septuagint (Swete LXX):* `καὶ αὐτὸν εἰς Ἀσσυρίους δήσαντες, ἀπήνεγκαν ξένια τῷ βασιλεῖ Ἰαρείμ· ἐν δόματι Ἐφράιμ δέξεται, καὶ αἰσχυνθήσεται Ἰσραὴλ ἐν τῇ βουλῇ αὐτοῦ.`
 
@@ -1317,7 +1317,7 @@
 
 - **Analytical (OAV):** Cut-off [is] Samaria—her king, / like a twig [chip] upon [the] face of [the] waters.
 - **Literary (OLV):** Samaria’s king will be cut off, / like a drifting chip upon the water.
-- **Dynamic (ODV):** Samaria and her king will be swept away, / destroyed like a snapped twig carried off on the surface of the water.
+- **Dynamic (ODV):** Samaria’s king will vanish / like a chip drifting on water.
 - *Exegetical Note:* Captures the fragility of Samaria’s doomed monarchy in a crystalline miniature: נִדְמֶה (Niphal of דָּמָה II H1820, ‘be cut off / silenced / ruined,’ recurring emphatically in v. 15; Swete LXX ἀπέρριψεν, ‘cast off’) declares that Samaria’s king vanishes כְּקֶצֶף עַל־פְּנֵי־מָיִם (‘like a snapped twig / chip / foam on the face of the waters,’ קֶצֶף II H7110b, cognate with Joel 1:7 קְצָפָה ‘splintering’; supported by Swete LXX ὡς φρύγανον, ‘like a dry twig/stick,’ and distinct from homograph קֶצֶף I ‘wrath’).
 - *Septuagint (Swete LXX):* `ἀπέρριψεν Σαμάρεια βασιλέα αὐτῆς ὡς φρύγανον ἐπὶ προσώπου ὕδατος·`
 
@@ -1326,7 +1326,7 @@
 
 - **Analytical (OAV):** And [the] high-places of Aven, [the] sin of Israel, will be destroyed; / thorn and thistle will come-up upon their altars. / And they will say to the mountains, “Cover us!” / and to the hills, “Fall upon us!”
 - **Literary (OLV):** The high places of Aven—Israel’s sin—will be wiped out; / thorns and thistles will climb across their altars. / Then they will cry to the mountains, “Cover us!” / and to the hills, “Fall upon us!”
-- **Dynamic (ODV):** The pagan high places of Aven—the very sin of Israel—will be wiped out; / thorns and thistles will choke their ruined altars. / Then the people will cry out to the mountains, “Bury us!” / and to the hills, “Collapse upon us!”
+- **Dynamic (ODV):** Aven’s high places, Israel’s sin, will be destroyed. / Thorns and thistles will overrun their altars. / They will say to the mountains, “Cover us!” / and to the hills, “Fall on us!”
 - *Exegetical Note:* Pronounces total ruin upon בָּמוֹת אָוֶן (‘the high places of Aven [Wickedness],’ H1116 + H205, shortening Beth-aven from v. 5; Swete LXX βωμοὶ Ὤν), branding them חַטַּאת יִשְׂרָאֵל (‘the sin of Israel,’ H2403, echoing the Deuteronomistic verdict on Jeroboam’s calves, 1 Kgs 12:30; 2 Kgs 10:29). The Edenic curse pair קוֹץ וְדַרְדַּר (‘thorn and thistle,’ H6975 + H1863, occurring together in the Hebrew Bible only here and Gen 3:18!) overruns their altars. The closing plea of sheer terror—‘to the mountains, “Cover us!” and to the hills, “Fall upon us!”’—is echoed directly by Jesus on the way to Golgotha (Luke 23:30) and in the sixth seal vision of Revelation 6:16.
 - *Septuagint (Swete LXX):* `καὶ ἐξαρθήσονται βωμοὶ Ὤν, ἁμαρτήματα τοῦ Ἰσραήλ· ἄκανθαι καὶ τρίβολοι ἀναβήσονται ἐπὶ τὰ θυσιαστήρια αὐτῶν· καὶ ἐροῦσιν τοῖς ὄρεσιν Καλύψατε ἡμᾶς, καὶ τοῖς βουνοῖς Πέσατε ἐφ᾽ ἡμᾶς.`
 
@@ -1336,8 +1336,8 @@
 > **Hebrew (WLC):** מִימֵי הַגִּבְעָה חָטָאתָ יִשְׂרָאֵל שָׁם עָמָדוּ לֹא־תַשִּׂיגֵם בַּגִּבְעָה מִלְחָמָה עַל־בְּנֵי עַלְוָה
 
 - **Analytical (OAV):** From [the] days of Gibeah you have sinned, Israel; / there they have stood [remained]. / Will not battle overtake them in Gibeah against [the] sons of injustice?
-- **Literary (OLV):** Since the days of Gibeah you have sinned, O Israel; / there they held their ground. / Will battle not catch up with them in Gibeah, against the children of injustice?
-- **Dynamic (ODV):** Ever since the days of Gibeah you have persisted in sin, Israel, / and there you have stubbornly taken your stand. / Will not war catch up with the wicked right there at Gibeah?
+- **Literary (OLV):** Since the days of Gibeah you have sinned, O Israel; / there they held their ground. / Will battle not catch up with them in Gibeah, against the sons of injustice?
+- **Dynamic (ODV):** Since Gibeah’s days you have sinned, Israel. / There they stood their ground. / Will war not catch the wicked at Gibeah?
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 10, revisiting the primal atrocity of Gibeah (Judg 19–20, already invoked in 9:9; Swete LXX again translates οἱ βουνοί, ‘the hills’). Israel has never left the rebellion of Gibeah (שָׁם עָמָדוּ, ‘there they have stood/remained entrenched,’ עָמַד H5975). The closing clause לֹא־תַשִּׂיגֵם בַּגִּבְעָה מִלְחָמָה עַל־בְּנֵי עַלְוָה lacks an overt interrogative particle but functions as a biting rhetorical question (‘Will not war overtake them at Gibeah, against the sons of injustice?’—whereas Swete LXX renders it as a negative statement, οὐ μὴ καταλάβῃ). The hapax spelling עַלְוָה (H5932) is a poetic metathesis of עַוְלָה (‘injustice/wrongdoing,’ cf. v. 13).
 - *Septuagint (Swete LXX):* `ἀφ᾽ οὗ οἱ βουνοί, ἥμαρτεν Ἰσραήλ, ἐκεῖ ἔστησαν· οὐ μὴ καταλάβῃ αὐτοὺς ⸆ ἐν τῷ βουνῷ πόλεμος ἐπὶ τὰ τέκνα ἀδικίας`
 
@@ -1347,7 +1347,7 @@
 - *Ketiv/Qere:* Ketiv `עינתם` / Qere `עוֹנֹתָם`
 - **Analytical (OAV):** In my desire [when I choose] I will discipline them, / and peoples will be gathered against them / when they are bound for their two iniquities.
 - **Literary (OLV):** As soon as I choose, I will discipline them, / and peoples will gather against them / when they are harnessed to their double guilt.
-- **Dynamic (ODV):** When the time of my choosing arrives, I will discipline them, / and foreign armies will be assembled against them / when they are harnessed to pay for their double guilt.
+- **Dynamic (ODV):** When I choose, I will discipline them. / Nations will gather against them, / harnessed to their double guilt.
 - *Exegetical Note:* Opens with sharp paronomasia between וְאֶסֳּרֵם (‘I will discipline/chasten them,’ Qal imperfect of יָסַר H3256) and בְּאָסְרָם (‘when they are bound/harnessed,’ Qal infinitive construct of אָסַר H631, preparing the yoked-heifer imagery of v. 11). At the verse’s climax stands a major Masoretic Ketiv/Qere pair: Ketiv עינתם (often read as ‘their two furrows’ or ‘their two eyes/springs’) versus Qere עוֹנֹתָם (‘their two iniquities / double guilt,’ plural of עָוֺן H5771). The Swete Septuagint explicitly corroborates the Masoretic Qere with ἐν ταῖς δυσὶν ἀδικίαις αὐτῶν (‘in their two iniquities’), which interpreters traditionally connect either to the two golden calves of Dan and Bethel (1 Kgs 12:28–29) or to Israel’s twin rebellions of Gibeah and apostasy.
 - *Septuagint (Swete LXX):* `παιδεῦσαι αὐτούς· καὶ συναχθήσονται ἐπ᾽ αὐτοὺς λαοί, ἐν τῷ παιδεύεσθαι αὐτοὺς ἐν ταῖς δυσὶν ἀδικίαις αὐτῶν.`
 
@@ -1356,7 +1356,7 @@
 
 - **Analytical (OAV):** And Ephraim [is] a trained heifer, loving to thresh, / and I—I passed-over [spared] [the] fairness of her neck; / I will hitch [make-draw] Ephraim, / Judah will plow, Jacob will harrow for himself.
 - **Literary (OLV):** Ephraim was a trained heifer, glad to tread the grain, / and I spared her fine neck; / now I will harness Ephraim— / Judah will plow, and Jacob will harrow for himself.
-- **Dynamic (ODV):** Ephraim was like a trained young heifer that loved the easy work of threshing grain, / and I spared her fine neck from the heavy yoke. / Now, however, I will harness Ephraim to hard labor; / Judah will pull the plow, and Jacob will break up the clods.
+- **Dynamic (ODV):** Ephraim was a trained heifer loving to thresh, / and I spared her fine neck. / Now I will yoke Ephraim. / Judah will plow, and Jacob break the clods.
 - *Exegetical Note:* Contrasts effortless privilege with grueling exile labor using agrarian imagery. Threshing grain (לָדוּשׁ, דּוּשׁ H1758) was the easiest farm task because Torah forbade muzzling a threshing ox (Deut 25:4; note the archaic poetic feminine participle אֹהַבְתִּי with hireq compaginis, ‘loving’). Yahweh once ‘passed gently over / spared’ (עָבַרְתִּי עַל, H5674; or ‘laid a yoke upon’) טוּב צַוָּארָהּ (‘the beauty/fairness of her neck,’ H2898 + H6676), but now he will harness (אַרְכִּיב, Hiphil of רָכַב H7392, ‘make ride / put to the yoke’) Ephraim, while Judah must plow (יַחֲרוֹשׁ, חָרַשׁ I H2790 ‘plow,’ recurring in v. 13—notice Swete LXX fell into the homograph trap חָרַשׁ II ‘be silent,’ rendering παρασιωπήσομαι Ἰούδαν, ‘I will pass over Judah in silence’!) and Jacob must harrow/break clods (יְשַׂדֶּד, Piel of שָׂדַד H7702).
 - *Septuagint (Swete LXX):* `Ἐφράιμ δάμαλις δεδιδαγμένη ἀγαπᾷν νεῖκος, ἐγὼ δὲ ἐπελεύσομαι ἐπὶ τὸ κάλλιστον τοῦ τραχήλου αὐτῆς· ἐπιβιβῶ Ἐφράιμ, παρασιωπήσομαι Ἰούδαν, ἐνισχύσει αὐτῷ Ἰακώβ.`
 
@@ -1365,7 +1365,7 @@
 
 - **Analytical (OAV):** Sow for yourselves for righteousness; / reap according-to steadfast-love; / break-up for yourselves fallow-ground, for [it is] time to seek YHWH, / until he comes and rains [teaches] righteousness for you.
 - **Literary (OLV):** Sow righteousness for yourselves; / reap as steadfast love measures; / break open your unplowed ground, for now is the time to seek Yahweh, / until he comes and rains down righteousness for you.
-- **Dynamic (ODV):** Sow seeds of righteousness for yourselves, / and reap a harvest shaped by unfailing love. / Plow up your unplowed ground, for now is the time to seek Yahweh, / until he comes and pours down righteousness like rain upon you.
+- **Dynamic (ODV):** Sow righteousness for yourselves. / Reap what steadfast love yields. / Break unplowed ground. Now is the time to seek Yahweh, / until he rains righteousness on you.
 - *Exegetical Note:* Breaks through the judgment oracle with one of the Bible’s supreme calls to covenant renewal, transforming the plowing metaphor of v. 11 into spiritual repentance. Israel is summoned to sow לִצְדָקָה (‘for righteousness,’ H6666, its sole occurrence in Hosea), reap לְפִי־חֶסֶד (‘according to / in proportion to steadfast love,’ H6310 + H2617; Swete LXX εἰς καρπὸν ζωῆς, ‘for fruit of life’), and break up unplowed ground (נִירוּ לָכֶם נִיר, H5214 + H5215, echoed in Jer 4:3; note LXX misread נִיר as נֵר ‘lamp,’ rendering φωτίσατε ἑαυτοῖς φῶς γνώσεως, ‘kindle for yourselves a light of knowledge’!). The closing verb וְיֹרֶה (Hiphil imperfect of יָרָה H3384) carries a masterly double meaning: both ‘rain down’ (autumn rain, fitting the sowing metaphor, cf. 6:3) and ‘teach/instruct’ (righteousness, צֶדֶק H6664).
 - *Septuagint (Swete LXX):* `σπείρατε ἑαυτοῖς εἰς δικαιοσύνην, τρυγήσατε εἰς καρπὸν ζωῆς, φωτίσατε ἑαυτοῖς φῶς γνώσεως, ἐκζητήσατε τὸν κύριον ἕως τοῦ ἐλθεῖν γενήματα δικαιοσύνης ἡμῖν.`
 
@@ -1374,7 +1374,7 @@
 
 - **Analytical (OAV):** You have plowed wickedness, injustice you have reaped, / you have eaten [the] fruit of falsehood; / because you trusted in your way, in [the] abundance of your mighty-warriors.
 - **Literary (OLV):** Instead you plowed wickedness and reaped injustice; / you ate the fruit of falsehood, / trusting in your own path and in the host of your mighty warriors.
-- **Dynamic (ODV):** Instead, you have plowed fields of wickedness and harvested injustice; / you have eaten the bitter fruit of deception, / because you trusted in your own schemes and in the sheer number of your mighty warriors.
+- **Dynamic (ODV):** Instead you plowed wickedness and reaped injustice. / You ate the fruit of lies, / trusting your own ways and your many warriors.
 - *Exegetical Note:* Answers the appeal of v. 12 with Israel’s actual harvest (echoing Job 4:8; Prov 22:8; Gal 6:7). Again the agricultural verb חֲרַשְׁתֶּם (‘you have plowed,’ חָרַשׁ I H2790, misread by Swete LXX as παρεσιωπήσατε ‘you kept silent’) pairs with קְצַרְתֶּם (‘you have reaped,’ H7114): sowing רֶשַׁע (‘wickedness,’ H7562) yields עַוְלָתָה (‘injustice,’ H5766, with poetic ending) and פְּרִי־כָחַשׁ (‘the fruit of lies/deception,’ H6529 + H3585). The indictment shifts abruptly to singular address: בָטַחְתָּ בְדַרְכְּךָ (‘you trusted in your own way,’ H982 + H1870; Swete LXX ἐν τοῖς ἁμαρτήμασίν σου, ‘in your sins,’ while some scholars compare בְּרִכְבְּךָ ‘in your chariots’) and in רֹב גִּבּוֹרֶיךָ (‘the multitude of your mighty warriors,’ H7230 + H1368).
 - *Septuagint (Swete LXX):* `ἵνα τί παρεσιωπήσατε ἀσέβειαν, καὶ τὰς ἀδικίας αὐτῆς ἐτρυγήσατε, ἐφάγετε καρπὸν ψευδῆ; ὅτι ἤλπισας ἐν τοῖς ἁμαρτήμασίν σου, ἐν πλήθει δυνάμεώς σου,`
 
@@ -1383,7 +1383,7 @@
 
 - **Analytical (OAV):** Therefore [the] roar-of-war will rise among your people, / and all your fortresses will be devastated, / as Shalman devastated Beth-arbel in [the] day of battle: / mother upon children was dashed-in-pieces.
 - **Literary (OLV):** So the roar of battle will surge among your people, / and every fortress of yours will be laid waste, / just as Shalman ruined Beth-arbel in the day of war, / when mothers were shattered beside their children.
-- **Dynamic (ODV):** Therefore the roar of battle will erupt against your people, / and every one of your fortified strongholds will be demolished, / just as Shalman destroyed Beth-arbel on the day of battle, / when mothers were dashed to pieces right alongside their children.
+- **Dynamic (ODV):** So battle’s roar will surge among your people. / Every fortress will be torn down, / just as Shalman ruined Beth-arbel in war, / when mothers were dashed beside their children.
 - *Exegetical Note:* Shatters Israel’s military confidence (v. 13) with a terrifying historical precedent. The opening verb וְקָאם (Qal weqatal of קוּם H6965, ‘arise,’ spelled with an unusual medial aleph) heralds שָׁאוֹן (‘roar/tumult of battle,’ H7588) and the ruin of every fortress (מִבְצָרֶיךָ, H4013; Qal passive יוּשַּׁד, שָׁדַד H7703). The otherwise unrecorded atrocity כְּשֹׁד שַׁלְמַן בֵּית אַרְבֵאל (‘as Shalman devastated Beth-arbel,’ H8020 + H1009) refers either to King Salamanu of Moab (attested as a tributary of Tiglath-pileser III) or an Assyrian monarch named Shalmaneser raiding Beth-arbel (commonly identified with Irbid in Transjordanian Gilead or Arbel west of the Sea of Galilee; Swete LXX renders ὡς ἄρχων Σαλαμὰν ἐκ τοῦ οἴκου Ἰεροβοάμ, ‘like prince Salaman from the house of Jeroboam’). The horrifying siege phrase אֵם עַל־בָּנִים רֻטָּשָׁה (‘mother upon children was dashed in pieces,’ Pual of רָטַשׁ H7376) anticipates 14:1 [EV 13:16] and echoes Jacob’s dread in Genesis 32:12 [EV 32:11].
 - *Septuagint (Swete LXX):* `καὶ ἐξαναστήσεται ἀπώλεια ἐν τῷ λαῷ σου, καὶ πάντα τὰ περιτετειχισμένα σου οἰχήσεται. ὡς ἄρχων Σαλαμὰν ἐκ τοῦ οἴκου Ἰεροβοάμ, ἐν ἡμέραις πολέμου μητέρα ἐπὶ τέκνοις ἠδάφισαν,`
 
@@ -1392,7 +1392,7 @@
 
 - **Analytical (OAV):** Thus has Bethel done to you, / because-of [the] evil of your evil; / in the dawn, utterly cut-off will be [the] king of Israel.
 - **Literary (OLV):** This is what Bethel has brought upon you, / because of the depth of your evil; / when dawn breaks, the king of Israel will be utterly cut off.
-- **Dynamic (ODV):** This is what Bethel has brought down upon you, / because of the sheer depth of your wickedness; / when dawn breaks, the king of Israel will be utterly wiped out.
+- **Dynamic (ODV):** This is what Bethel brought on you / for your great evil. / At dawn, Israel’s king will be cut off.
 - *Exegetical Note:* Brings the condemnation of the calf shrine and monarchy in chapter 10 to a devastating close. The Masoretic Text personifies בֵּית־אֵל (‘Bethel,’ H1008) as the very agent of Israel’s doom (כָּכָה עָשָׂה לָכֶם בֵּית־אֵל, ‘thus has Bethel done to you’—whereas Swete LXX reads οὕτως ποιήσω ὑμῖν, οἶκος τοῦ Ἰσραήλ, ‘thus will I do to you, house of Israel’). The superlative genitive רָעַת רָעַתְכֶם (‘the evil of your evil,’ i.e., ‘your extreme wickedness,’ H7451) leads to the swift, emphatic Niphal infinitive absolute + perfect נִדְמֹה נִדְמָה (דָּמָה II H1820, ‘utterly cut off / silenced,’ echoing v. 7) בַּשַּׁחַר (‘at dawn,’ H7837—symbolizing sudden, inescapable downfall). Notably, Swete LXX detaches this entire final line and places it at the opening of 11:1 (ὄρθρου ἀπερίφησαν· ἀπερίφη βασιλεὺς Ἰσραήλ).
 - *Septuagint (Swete LXX):* `οὕτως ποιήσω ὑμῖν, οἶκος τοῦ Ἰσραήλ, ἀπὸ προσώπου ἀδικίας κακιῶν ὑμῶν.`
 
@@ -1405,7 +1405,7 @@
 
 - **Analytical (OAV):** When Israel [was] a youth, then I loved him, / and out of Egypt I called my son.
 - **Literary (OLV):** When Israel was young, I loved him, / and out of Egypt I called my son.
-- **Dynamic (ODV):** When Israel was just a child, I loved him, / and out of Egypt I called my son.
+- **Dynamic (ODV):** When Israel was young, I loved him, / and out of Egypt I called my son.
 - *Exegetical Note:* Sole Masoretic paragraph opening in chapter 11, launching one of the most tender parental oracles in Scripture. Addressing Israel’s beginnings in the Exodus, Yahweh remembers Israel as a נַעַר (‘boy/child/youth,’ H5288) whom he loved (וָאֹהֲבֵהוּ, אָהַב H157) and summoned as his covenant firstborn: וּמִמִּצְרַיִם קָרָאתִי לִבְנִי (‘and out of Egypt I called my son,’ קָרָא H7121 + בֵּן H1121; cf. Exod 4:22–23, ‘Israel is my firstborn son’). Whereas the Swete Septuagint generalizes to the plural (καὶ ἐξ Αἰγύπτου μετεκάλεσα τὰ τέκνα αὐτοῦ, ‘out of Egypt I called his children,’ while also prefixing MT 10:15b to the start of 11:1), the Gospel of Matthew (Matt 2:15) directly cites the Hebrew singular ‘Out of Egypt I called my son’ to illuminate Jesus as the true Israel who recapitulates and fulfills Israel’s redemptive story.
 - *Septuagint (Swete LXX):* `ὄρθρου ἀπερίφησαν· ἀπερίφη βασιλεὺς Ἰσραήλ. Ὅτι νήπιος Ἰσραὴλ καὶ ἐγὼ ἠγάπησα αὐτόν, καὶ ἐξ Αἰγύπτου μετεκάλεσα τὰ τέκνα αὐτοῦ.`
 
@@ -1414,7 +1414,7 @@
 
 - **Analytical (OAV):** [The more] they called to them, so they went from before them; / to the Baals they kept-sacrificing, and to the carved-images they burned-incense.
 - **Literary (OLV):** The more they were summoned, the farther they drifted away; / they went on sacrificing to the Baals and offering incense to carved images.
-- **Dynamic (ODV):** Yet the more the prophets called to them, the farther they walked away; / they kept offering sacrifices to the Baals and burning incense to carved idols.
+- **Dynamic (ODV):** The more they were called, the farther they walked away. / They kept sacrificing to Baals and burning incense to idols.
 - *Exegetical Note:* Contrasts Yahweh’s Exodus call (v. 1) with Israel’s chronic rebellion. The Masoretic Text uses impersonal third-person plural forms—קָרְאוּ לָהֶם כֵּן הָלְכוּ מִפְּנֵיהֶם (‘[the more] they [i.e., the prophets/messengers] called to them, so they departed from their presence’)—whereas the Swete Septuagint retains Yahweh’s first-person voice from v. 1 (καθὼς μετεκάλεσα αὐτούς, οὕτως ἀπῴχοντο ἐκ προσώπου μου, ‘as I called them, so they departed from my face,’ reflecting a Hebrew Vorlage כְּקָרְאִי לָהֶם ... מִפָּנָי). Their desertion manifests in persistent Piel iterative verbs: sacrificing (יְזַבֵּחוּ, זָבַח H2076) to הַבְּעָלִים (‘the Baals,’ H1168) and burning incense (paragogic יְקַטֵּרוּן, קָטַר H6999) to הַפְּסִלִים (‘carved images,’ H6456, cf. 2:15 [EV 2:13]; 4:13).
 - *Septuagint (Swete LXX):* `καθὼς μετεκάλεσα αὐτούς, οὕτως ἀπῴχοντο ἐκ προσώπου μου· αὐτοὶ τοῖς Βααλεὶμ ἔθυον καὶ τοῖς γλυπτοῖς ἐθυμίων.`
 
@@ -1423,7 +1423,7 @@
 
 - **Analytical (OAV):** Yet I—I taught-to-walk Ephraim, / taking them upon his arms; / but they did not know that I healed them.
 - **Literary (OLV):** Yet I myself taught Ephraim to walk, / lifting them up by their arms; / still they never knew that I healed them.
-- **Dynamic (ODV):** Yet it was I who taught little Ephraim how to walk, / lifting them tenderly by the arms; / still they never realized that I was the one healing them.
+- **Dynamic (ODV):** I taught Ephraim to walk, / lifting them by their arms. / Still they never knew I healed them.
 - *Exegetical Note:* Portrays Yahweh with breathtaking parental tenderness. The emphatic pronoun וְאָנֹכִי (‘Yet I!’) introduces the biblical hapax legomenon תִרְגַּלְתִּי (H8637, a rare Tiphil/Tiphel denominative verb from רֶגֶל ‘foot’: ‘I taught to walk / guided the steps of’; Swete LXX συνεπόδισα, ‘bound the feet of,’ missed the rare stem). The following clause קָחָם עַל־זְרוֹעֹתָיו pairs an unusual apocopated form of לָקַח (‘taking them,’ H3947) with the Masoretic third-person suffix זְרוֹעֹתָיו (‘his arms,’ H2220—referring to holding the stumbling child by his arms, or representing an early scribal variation from first-person זְרוֹעֹתָי ‘my arms,’ which is preserved in Swete LXX ἀνέλαβον αὐτὸν ἐπὶ τὸν βραχίονά μου, ‘I took him up upon my arm,’ cf. Deut 1:31). Israel’s blindness (וְלֹא יָדְעוּ, echoing 2:10 [EV 2:8]; 7:9) failed to recognize Yahweh as their healer (רְפָאתִים, רָפָא H7495, anticipating 14:5 [EV 14:4]).
 - *Septuagint (Swete LXX):* `καὶ ἐγὼ συνεπόδισα τὸν Ἐφράιμ, ἀνέλαβον αὐτὸν ἐπὶ τὸν βραχίονά μου· οὐκ ἔγνωσαν ὅτι ἴαμαι αὐτούς.`
 
@@ -1432,7 +1432,7 @@
 
 - **Analytical (OAV):** With cords of humankind [human-kindness] I led [drew] them, / with bands of love; / and I became to them like those-lifting a yoke over [off] their jaws, / and I bent-down to him [and] fed [him].
 - **Literary (OLV):** With ropes of human tenderness I drew them, / with ties of love. / I was to them like one who lifts a yoke off their jaws; / I stooped down low and fed him.
-- **Dynamic (ODV):** I drew them with human cords of gentleness, / with ties of tender love. / I was to them like a caring master who lifts the heavy yoke from their jaws, / and I stooped down low to feed them.
+- **Dynamic (ODV):** I drew them with cords of human kindness, / with ties of love. / I was like one lifting a yoke from their jaws. / I bent down and fed them.
 - *Exegetical Note:* Blends parental care with gentle agrarian imagery of a compassionate herdsman. Yahweh drew Israel (אֶמְשְׁכֵם, מָשַׁךְ H4900) בְּחַבְלֵי אָדָם (‘with cords of humankind/human kindness,’ חֶבֶל I ‘cord/rope’ H2256a + אָדָם H120—contrast Swete LXX ἐν διαφθορᾷ ἀνθρώπων, ‘in the corruption of humans,’ confusing the root with חָבַל ‘destroy’) and בַּעֲבֹתוֹת אַהֲבָה (‘with bands/ties of love,’ H5688 + H160). In the second half, כִּמְרִימֵי עֹל עַל לְחֵיהֶם (‘like those lifting a yoke off/over their jaws,’ Hiphil participle of רוּם H7311 + עֹל H5923 + לְחִי H3895) depicts easing the heavy collar from a working ox’s jaws so it can eat—whereupon Yahweh bends down (apocopated Hiphil וְאַט from נָטָה H5186) to feed him (Hiphil אוֹכִיל from אָכַל H398). Some modern scholars repoint עֹל (‘yoke’) to עוּל (‘infant’), yielding ‘like one who lifts an infant to his cheek,’ while Swete LXX reads ὡς ῥαπίζων ἄνθρωπος ἐπὶ τὰς σιαγόνας (‘like a man slapping upon his cheeks’).
 - *Septuagint (Swete LXX):* `ἐν διαφθορᾷ ἀνθρώπων, ἐξέτεινα αὐτοὺς ἐν δεσμοῖς ἀγαπήσεώς μου, καὶ ἔσομαι αὐτοῖς ὡς ῥαπίζων ἄνθρωπος ἐπὶ τὰς σιαγόνας αὐτοῦ· καὶ ἐπιβλέψομαι πρὸς αὐτόν, δυνήσομαι αὐτῷ.`
 
@@ -1441,7 +1441,7 @@
 
 - **Analytical (OAV):** He will not return to [the] land of Egypt, / but Assyria—he [will be] his king, / because they refused to return.
 - **Literary (OLV):** Back to the land of Egypt he will not return; / Assyria instead will be his king, / because they refused to turn back.
-- **Dynamic (ODV):** They will not escape back to the land of Egypt; / instead, Assyria will become their king, / because they stubbornly refused to return to me.
+- **Dynamic (ODV):** They will not return to Egypt. / Assyria will be their king, / because they refused to turn back.
 - *Exegetical Note:* Turns on a painful wordplay on שׁוּב (‘return,’ H7725): Israel will not find refuge by returning to Egypt (contrast 8:13; 9:3, 6)—rather, Assyria will rule as his king (וְאַשּׁוּר הוּא מַלְכּוֹ)—precisely because מֵאֲנוּ לָשׁוּב (‘they refused to return [to Yahweh],’ Piel of מָאֵן H3985). The opening negative לֹא יָשׁוּב is a celebrated textual crux: taking Masoretic לֹא at face value denies Israel’s hope of Egyptian asylum (or can be read as a rhetorical question, ‘Will he not return to the land of Egypt?’), whereas many scholars—supported by Swete LXX κατῴκησεν Ἐφράιμ ἐν Αἰγύπτῳ (‘Ephraim dwelt in Egypt,’ reading יָשַׁב without negative)—redivide לֹא as emphatic לוֹ (‘to him’) closing v. 4 (‘I fed him’).
 - *Septuagint (Swete LXX):* `κατῴκησεν Ἐφράιμ ἐν Αἰγύπτῳ, καὶ Ἀσσοὺρ αὐτὸς βασιλεὺς αὐτοῦ, ὅτι οὐκ ἠθέλησεν ἐπιστρέψαι·`
 
@@ -1450,7 +1450,7 @@
 
 - **Analytical (OAV):** And a sword will whirl in his cities, / and consume his gate-bars [defenses], / and devour because-of their counsels [schemes].
 - **Literary (OLV):** A sword will whirl through his cities, / consume his gate-bars, / and devour them for all their scheming.
-- **Dynamic (ODV):** The sword will flash and whirl through his cities, / destroying his city defenses / and devouring them because of their own foolish plots.
+- **Dynamic (ODV):** A sword will whirl through his cities, / smash his gate bars, / and devour them for their plots.
 - *Exegetical Note:* Announces military devastation using three forceful feminine singular verbs governed by חֶרֶב (‘sword,’ H2719): וְחָלָה (‘will whirl/rage,’ Qal weqatal of חוּל H2342; Swete LXX ἠσθένησεν misread חָלָה ‘grow weak’), וְכִלְּתָה (‘will bring to an end / consume,’ Piel of כָּלָה H3615), and וְאָכָלָה (‘will devour,’ אָכַל H398). The noun בַדָּיו (plural of בַּד H905) carries two plausible senses in context: either ‘his gate-bars / fortified limbs / defenses’ (matching בְּעָרָיו ‘in his cities’; LXX ἐν ταῖς χερσὶν αὐτοῦ ‘in his hands’) or ‘his oracle-priests / boastful diviners’ (cf. Isa 44:25; Jer 50:36, paralleling מֹעֲצוֹתֵיהֶם ‘their counsels/schemes,’ H4156).
 - *Septuagint (Swete LXX):* `καὶ ἠσθένησεν ῥομφαία ἐν ταῖς πόλεσιν αὐτοῦ, καὶ κατέπαυσεν ἐν ταῖς χερσὶν αὐτοῦ· καὶ φάγονται ἐκ τῶν διαβουλίων αὐτῶν.`
 
@@ -1459,7 +1459,7 @@
 
 - **Analytical (OAV):** And my people [are] hung [bent] toward turning-away-from-me; / and to [the] Most-High [upward] they call him, / [yet] together none raises-himself [exalts].
 - **Literary (OLV):** My people cling stubbornly to drifting from me; / though called upward to the Most High, / not a single one will rise up.
-- **Dynamic (ODV):** My people are completely determined to turn away from me; / even when they are called back to the Most High, / not a single one of them will turn upward.
+- **Dynamic (ODV):** My people are bent on turning from me. / Though called to the Most High, / not one will rise up.
 - *Exegetical Note:* A terse, grammatically compressed lament closing the indictment before the dramatic reversal of v. 8. The Qal passive participle תְלוּאִים (from תָּלָא H8511, ‘hung, suspended, fixed/bent upon,’ cf. Deut 28:66) paired with the objective genitive לִמְשׁוּבָתִי (‘toward turning away / apostasy from me,’ H4878, echoing in 14:5 [EV 14:4]) captures Israel’s addiction to straying. The second half וְאֶל־עַל יִקְרָאֻהוּ יַחַד לֹא יְרוֹמֵם echoes the rare divine epithet עַל (‘the Most High / upward,’ H5920) from 7:16: though callers (prophets) summon Israel upward to the Most High, יַחַד לֹא יְרוֹמֵם (‘none at all will lift himself / exalt him’; alternatively, ‘though they call to the Most High, he will not raise them up at all’). Swete LXX diverges sharply here (καὶ ὁ θεὸς ἐπὶ τὰ τίμια αὐτοῦ θυμωθήσεται, καὶ οὐ μὴ ὑψώσῃ αὐτόν, ‘and God will be angry at his precious things, and will by no means exalt him’).
 - *Septuagint (Swete LXX):* `καὶ ὁ λαὸς αὐτοῦ ἐπικρεμάμενος ἐκ τῆς κατοικίας αὐτοῦ· καὶ ὁ θεὸς ἐπὶ τὰ τίμια αὐτοῦ θυμωθήσεται, καὶ οὐ μὴ ὑψώσῃ αὐτόν.`
 
@@ -1470,7 +1470,7 @@
 
 - **Analytical (OAV):** How could I give you up, Ephraim? / [How could] I hand you over, Israel? / How could I make you like Admah, set you like Zeboiim? / My heart is overturned within me; all-together my compassions grow-warm!
 - **Literary (OLV):** How could I surrender you, O Ephraim? / How could I abandon you, O Israel? / How could I make you like Admah, or set you like Zeboiim? / My heart turns over within me; all my compassion burns warm!
-- **Dynamic (ODV):** How could I ever give you up, Ephraim? / How could I possibly surrender you, Israel? / How could I make you like Admah, or leave you destroyed like Zeboiim? / My heart is overwhelmed within me; all my tender compassion is stirred to the depths!
+- **Dynamic (ODV):** How could I give you up, Ephraim? / How could I hand you over, Israel? / How could I make you like Admah or Zeboiim? / My heart turns over within me, and all my compassion grows warm.
 - *Exegetical Note:* Marks the emotional pinnacle of the book as divine judgment yields to agonizing parental love. Four escalating rhetorical questions—pairing נָתַן (‘give up,’ H5414) with rare Piel אֲמַגֶּנְךָ (‘hand you over / surrender,’ מָגַן H4042, cf. Gen 14:20; Swete LXX ὑπερασπιῶ, ‘I will shield,’ mistook the root for מָגֵן ‘shield’)—invoke אַדְמָה (Admah, H126) and צְבֹאיִם (Zeboiim, H6636), the sister cities incinerated alongside Sodom and Gomorrah (Gen 14:2; Deut 29:22 [EV 29:23]). Crucially, the Niphal verb נֶהְפַּךְ (‘is overturned/recoils,’ הָפַךְ H2015) is the exact verb used for God’s ‘overthrow’ of Sodom, Gomorrah, Admah, and Zeboiim in Genesis 19:25 and Deuteronomy 29:22: rather than overthrowing Israel, Yahweh’s own heart is overturned within him! His compassions (נִחוּמָי, H5150; LXX μεταμελία, ‘change of heart’) surge with the deeply visceral Niphal verb נִכְמְרוּ (כָּמַר H3648, ‘grow hot/warm with yearning,’ used of Joseph’s aching love for Benjamin in Gen 43:30 and the true mother’s love in 1 Kgs 3:26).
 - *Septuagint (Swete LXX):* `τί σε διαθῶμαι, Ἐφράιμ; ὑπερασπιῶ σου, Ἰσραήλ; τί σε διαθῶ; ὡς Ἀδαμὰ θήσομαί σε καὶ ὡς Σεβωείμ. μετεστράφη ἡ καρδία μου ἐν τῷ αὐτῷ, συνεταράχθη ἡ μεταμελία μου·`
 
@@ -1479,7 +1479,7 @@
 
 - **Analytical (OAV):** I will not execute [the] burning of my anger; / I will not return to destroy Ephraim; / for God [am] I, and not a man— / the Holy-One in your midst—and I will not come into a city.
 - **Literary (OLV):** I will not vent the heat of my anger; / I will not turn back to ruin Ephraim. / For I am God and not a mortal, / the Holy One among you—I will not enter the city.
-- **Dynamic (ODV):** I will not unleash the full heat of my burning anger; / I will not turn back to wipe out Ephraim. / For I am God, and not a mere mortal— / I am the Holy One in your midst, and I will not storm in to destroy the city.
+- **Dynamic (ODV):** I will not vent my fierce anger. / I will not turn back to ruin Ephraim. / I am God, not a man, / the Holy One among you. I will not enter the city.
 - *Exegetical Note:* Grounds Yahweh’s self-restraint directly in his transcendent holiness. Refusing to carry out חֲרוֹן אַפִּי (‘the burning of my anger,’ H2740 + H639) or return to annihilate Ephraim (לֹא אָשׁוּב לְשַׁחֵת, H7725 + H7843), Yahweh declares כִּי אֵל אָנֹכִי וְלֹא־אִישׁ (‘for I am God and not a man,’ H410 + H376; cf. Num 23:19; 1 Sam 15:29) and בְּקִרְבְּךָ קָדוֹשׁ (‘the Holy One in your midst,’ H7130 + H6918)—holiness here guarantees covenant mercy rather than capricious human vengeance. The final three words וְלֹא אָבוֹא בְּעִיר constitute a celebrated crux: reading Masoretic בְּעִיר (H5892, literally ‘into a city,’ confirmed by Swete LXX καὶ οὐκ εἰσελεύσομαι εἰς πόλιν) means Yahweh will not invade the city as a destroyer (directly contrasting the sword in his cities in v. 6 and the destroyed cities of v. 8); alternatively, several lexicons derive עִיר here from a homograph meaning ‘terror/wrath’ (cf. Jer 15:8) or repoint to בָּעֵר (‘in burning destruction’), yielding ‘I will not come in wrath.’
 - *Septuagint (Swete LXX):* `οὐ μὴ ποιήσω κατά τὴν ὀργὴν τοῦ θυμοῦ μου, οὐ μὴ ἐγκαταλίπω τοῦ ἐξαλειφθῆναι τὸν Ἐφράιμ· διότι θεὸς ἐγώ εἰμι καὶ οὐκ ἄνθρωπος· ἐν σοὶ ἅγιος, καὶ οὐκ εἰσελεύσομαι εἰς πόλιν.`
 
@@ -1488,7 +1488,7 @@
 
 - **Analytical (OAV):** After YHWH they will walk; like a lion he will roar; / indeed, he himself will roar, / and sons [children] will come-trembling from [the] sea [west].
 - **Literary (OLV):** They will follow after Yahweh, who roars like a lion; / indeed, when he lets out his roar, / his children will hurry trembling from the west.
-- **Dynamic (ODV):** Then they will follow Yahweh; he will roar like a mighty lion, / and when his roar echoes out, / his children will come hurrying in trembling awe from the west.
+- **Dynamic (ODV):** They will follow Yahweh, who roars like a lion. / When he roars, / his children will hurry trembling from the west.
 - *Exegetical Note:* Dramatically transforms the terrifying lion metaphor of 5:14 (and 13:7–8): no longer roaring to tear prey, Yahweh roars (יִשְׁאָג, שָׁאַג H7580, repeated for emphasis) to summon his scattered children home so they follow אַחֲרֵי יְהוָה (‘after Yahweh,’ H310 + H3068, reversing their desertion מֵאַחֲרֵי יְהוָה in 1:2; Swete LXX reads 1cs πορεύσομαι, ‘I will walk’). The verb וְיֶחֶרְדוּ (חָרַד H2729, ‘tremble / hurry in awe,’ recurring in v. 11) pictures exiles hastening מִיָּם (‘from the sea,’ i.e., the Mediterranean / west, H3220; Swete LXX renders literally τέκνα ὑδάτων, ‘children of the waters’).
 - *Septuagint (Swete LXX):* `ὀπίσω Κυρίου πορεύσομαι· ὡς λέων ἐρεύξεται, ὅτι αὐτὸς ὠρύσεται, καὶ ἐκστήσονται τέκνα ὑδάτων.`
 
@@ -1497,7 +1497,7 @@
 
 - **Analytical (OAV):** They will come-trembling like a bird from Egypt, / and like a dove from [the] land of Assyria; / and I will cause them to dwell upon [in] their houses—declaration-of YHWH.
 - **Literary (OLV):** They will flutter trembling like birds out of Egypt, / like doves out of the land of Assyria; / and I will bring them home to dwell in their houses, declares Yahweh.
-- **Dynamic (ODV):** They will come fluttering home like birds from Egypt, / and like doves returning from the land of Assyria; / and I will settle them securely in their own homes, declares Yahweh.
+- **Dynamic (ODV):** They will flutter like birds from Egypt, / like doves from Assyria. / I will settle them back in their homes, declares Yahweh.
 - *Exegetical Note:* Reverses the pathetic avian satire of 7:11, where Ephraim fluttered like a senseless dove toward Egypt and Assyria. Now those very birds (צִפּוֹר H6833, יוֹנָה H3123; Swete LXX ὄρνεον ... περιστερά) stream homeward in trembling haste (יֶחֶרְדוּ, חָרַד H2729) from both lands of exile (cf. 9:3; Isa 11:11; Zech 10:10), and Yahweh personally resettles them (Hiphil וְהוֹשַׁבְתִּים, יָשַׁב H3427; LXX ἀποκαταστήσω, ‘I will restore’) in their own homes—sealed by the solemn oracle formula נְאֻם־יְהוָה (‘declaration of Yahweh,’ H5002 + H3068, occurring in Hosea only here and at 2:15, 18, 23 [EV 2:13, 16, 21]).
 - *Septuagint (Swete LXX):* `ἐκπτήσονται ὡς ὄρνεον ἐξ Αἰγύπτου, καὶ ὡς περιστερὰ ἐκ γῆς Ἀσσυρίων· καὶ ἀποκαταστήσω αὐτοὺς εἰς τοὺς οἴκους αὐτῶν, λέγει Κύριος.`
 
@@ -1510,7 +1510,7 @@
 
 - **Analytical (OAV):** Ephraim has surrounded me with falsehood, / and [the] house of Israel with deceit; / yet Judah still walks [roams] with God, / and with [the] Holy-One is faithful.
 - **Literary (OLV):** Ephraim hems me in with lies, / the house of Israel with deceit; / yet Judah still walks with God, / staying faithful to the Holy One.
-- **Dynamic (ODV):** Ephraim has surrounded me with lies, / and the house of Israel hems me in with deceit; / yet Judah still walks with God / and stays faithful to the Holy One.
+- **Dynamic (ODV):** Ephraim surrounds me with lies, / the house of Israel with deceit. / Yet Judah still walks with God, / faithful to the Holy One.
 - *Exegetical Note:* Sole Masoretic paragraph opening in chapter 12 (corresponding to 11:12 in English versification and Swete LXX Hos. 11:12, shifting every verse of MT ch. 12 ahead by one). Ephraim and the northern house of Israel encircle Yahweh (סְבָבֻנִי, סָבַב H5437) with כַחַשׁ (‘lying/falsehood,’ H3585) and מִרְמָה (‘deceit/treachery,’ H4820). The second couplet וִיהוּדָה עֹד רָד עִם־אֵל וְעִם־קְדוֹשִׁים נֶאֱמָן is a famous crux: taking רָד as ‘walks/holds sway’ alongside נֶאֱמָן (‘faithful,’ Niphal of אָמַן H539) and plural-of-majesty קְדוֹשִׁים (‘the Holy One,’ H6918, cf. Prov 9:10; 30:3) contrasts Judah’s lingering covenant loyalty (cf. 1:7; 4:15) against northern apostasy; alternatively, deriving רָד strictly from רוּד (H7300, ‘roam restlessly / be unruly’) yields a negative parallel (‘Judah still roams unruly against God, against the faithful Holy One’), anticipating v. 3 [EV 12:2]. Swete LXX Hos. 11:12 links Judah to the opening charge and diverges in line 3: ‘house of Israel and Judah; now God knows them, and they will be called a holy people of God’ (νῦν ἔγνω αὐτοὺς ὁ θεός, καὶ λαὸς ἅγιος κεκλήσεται θεοῦ).
 - *Septuagint (Swete LXX):* `ὁ δὲ Ἐφράιμ πονηρὸν πνεῦμα, ἐδίωξεν καύσωνα ὅλην τὴν ἡμέραν· κενὰ καὶ μάταια ἐπλήθυνεν καὶ διαθήκην μετὰ Ἀσσυρίων διέθετο, καὶ ἔλαιον εἰς Αἴγυπτον ἐνεπορεύετο.`
 
@@ -1519,7 +1519,7 @@
 
 - **Analytical (OAV):** Ephraim shepherds [feeds-on] wind, / and pursues [the] east-wind all the day; / falsehood and devastation he multiplies; / and a covenant [treaty] with Assyria they cut [make], and oil to Egypt is carried.
 - **Literary (OLV):** Ephraim pastures on the wind, / chasing the east wind all day long; / he piles up falsehood and ruin. / They strike a pact with Assyria while shipping oil to Egypt.
-- **Dynamic (ODV):** Ephraim chases and feeds on the wind, / hunting the scorching east wind all day long; / he piles up lies and violence. / They sign a treaty with Assyria while shipping olive oil as tribute to Egypt.
+- **Dynamic (ODV):** Ephraim feeds on the wind, / chasing the east wind all day. / He multiplies lies and ruin. / They make treaties with Assyria and ship oil to Egypt.
 - *Exegetical Note:* Matches EV and Swete LXX 12:1. Captures the sheer futility of Israel’s foreign diplomacy: Ephraim רֹעֶה רוּחַ (‘shepherds / feeds on wind,’ Qal participle of רָעָה H7462 + H7307; Swete LXX Hos. 12:1 misread רֹעֶה as רַע ‘evil,’ yielding πονηρὸν πνεῦμα, ‘an evil spirit’) and chases the scorching קָדִים (‘east wind / sirocco,’ H6921, cf. 13:15; LXX καύσωνα). Multiplying כָּזָב וָשֹׁד (‘falsehood and devastation/violence,’ H3577 + H7701; LXX κενὰ καὶ μάταια), northern Israel plays both superpowers simultaneously—cutting a vassal treaty (בְּרִית ... יִכְרֹתוּ, H1285 + H3772) with Assyria while exporting prized Palestinian olive oil (שֶׁמֶן, H8081) to buy Egyptian military backing (cf. 2 Kgs 17:4; Isa 30:6).
 - *Septuagint (Swete LXX):* `καὶ κρίσις τῷ κυρίῳ πρὸς Ἰούδαν τοῦ ἐκδικῆσαι τὸν Ἰακὼβ κατὰ τὰς ὁδοὺς αὐτοῦ, καὶ κατὰ τὰ ἐπιτηδεύματα αὐτοῦ ἀποδώσει αὐτῷ.`
 
@@ -1528,7 +1528,7 @@
 
 - **Analytical (OAV):** And YHWH has a lawsuit [dispute] with Judah, / and [is] to visit [punish] Jacob according-to his ways; / according-to his deeds he will repay to him.
 - **Literary (OLV):** Yahweh brings a lawsuit against Judah; / he will reckon with Jacob for his ways / and pay him back for what he has done.
-- **Dynamic (ODV):** Yahweh also brings a covenant lawsuit against Judah, / and he will hold Jacob accountable for his ways; / he will pay him back according to what his deeds deserve.
+- **Dynamic (ODV):** Yahweh brings a lawsuit against Judah. / He will punish Jacob for his ways / and repay him for his deeds.
 - *Exegetical Note:* Matches EV and Swete LXX 12:2. Reintroduces the covenant lawsuit term רִיב (‘dispute/indictment,’ H7379, echoing 4:1; Swete LXX Hos. 12:2 κρίσις τῷ κυρίῳ πρὸς Ἰούδαν). Although Judah stood in partial contrast to Ephraim in v. 1 [EV 11:12], Yahweh holds Judah accountable alongside יַעֲקֹב (‘Jacob,’ H3290—here pivoting seamlessly into the extended patriarchal reflection on the ancestor Jacob in vv. 4–6, 13 [EV 12:3–5, 12]), repaying him (Hiphil יָשִׁיב, שׁוּב H7725) according to his ways and deeds (מַעֲלָלָיו, H4611, echoing 4:9; 9:15).
 - *Septuagint (Swete LXX):* `ἐν τῇ κοιλίᾳ ἐπτέρνισεν τὸν ἀδελφὸν αὐτοῦ, καὶ ἐν κόποις αὐτοῦ ἐνίσχυσεν πρὸς θεόν,`
 
@@ -1537,7 +1537,7 @@
 
 - **Analytical (OAV):** In the womb he grasped-the-heel-of [supplanted] his brother, / and in his vigor [manhood] he strove with God.
 - **Literary (OLV):** Inside the womb he grabbed his brother’s heel; / in his vigor he wrestled with God.
-- **Dynamic (ODV):** Even inside the womb he grasped his brother’s heel to supplant him, / and in his prime manhood he wrestled with God.
+- **Dynamic (ODV):** In the womb he grabbed his brother’s heel. / In his vigor he wrestled with God.
 - *Exegetical Note:* Matches EV and Swete LXX 12:3. Opens a compressed poetic retelling of Genesis 25–35 built on twin etymological puns for the patriarch’s two names: (1) עָקַב (H6117, ‘grasp the heel / overreach / supplant,’ Swete LXX Hos. 12:3 ἐπτέρνισεν) directly evokes יַעֲקֹב (‘Jacob,’ Gen 25:26; 27:36), while (2) שָׂרָה (H8280, ‘strive/contend,’ LXX ἐνίσχυσεν) directly evokes יִשְׂרָאֵל (‘Israel,’ Gen 32:29 [EV 32:28]). Contrasting בַּבֶּטֶן (‘in the womb,’ H990) with בְאוֹנוֹ (‘in his full strength/manhood,’ אוֹן I H202, cf. Gen 49:3; LXX ἐν κόποις, ‘in his toils’), Hosea shows that Jacob’s grasping ambition marked his descendants from the very beginning.
 - *Septuagint (Swete LXX):* `καὶ ἐνίσχυσεν μετὰ ἀγγέλου καὶ ἠδυνάσθη· ἔκλαυσαν καὶ ἐδεήθησάν μου, ἐν τῷ οἴκῳ Ὤν εὕροσάν με, καὶ ἐκεῖ ἐλαλήθη πρὸς αὐτούς.`
 
@@ -1546,7 +1546,7 @@
 
 - **Analytical (OAV):** And he strove with an angel and prevailed; / he wept and sought-favor from him. / [At] Bethel he found him, / and there he spoke with us—
 - **Literary (OLV):** He wrestled with an angel and won; / he wept and pleaded for his favor. / At Bethel he met him, / and there he spoke with us—
-- **Dynamic (ODV):** He wrestled with the angel and prevailed; / he wept and pleaded for his blessing. / At Bethel God met him, / and right there he spoke with us—
+- **Dynamic (ODV):** He wrestled an angel and won. / He wept and begged for favor. / At Bethel God met him, / and there he spoke with us.
 - *Exegetical Note:* Matches EV and Swete LXX 12:4. Expands the Jabbok wrestling of Genesis 32:25–31, identifying Jacob’s mysterious nocturnal opponent as a מַלְאָךְ (‘angel/messenger,’ H4397; cf. Gen 48:16) and adding the poignant detail בָּכָה וַיִּתְחַנֶּן־לוֹ (‘he wept and pleaded for favor from him,’ H1058 + Hithpael of חָנַן I H2603, showing that Jacob’s true victory came through tearful dependence rather than cunning!). The second half recalls God’s covenant encounter with Jacob at בֵּית־אֵל (Bethel, Gen 28:11–19; 35:1–15)—now tragically corrupted into Beth-aven (10:5)—and culminates in the startling first-person plural pronoun וְשָׁם יְדַבֵּר עִמָּנוּ (‘and there he spoke with us!’), collapsing the centuries so that God’s promise to Jacob addresses Hosea’s own generation directly. Swete LXX Hos. 12:4 diverges in person and place-name: ἐν τῷ οἴκῳ Ὤν εὕροσάν με, καὶ ἐκεῖ ἐλαλήθη πρὸς αὐτούς (‘in the house of On they found me, and there it was spoken to them’).
 - *Septuagint (Swete LXX):* `ὁ δὲ κύριος ὁ θεὸς ὁ παντοκράτωρ ἔσται μνημόσυνον αὐτοῦ.`
 
@@ -1555,7 +1555,7 @@
 
 - **Analytical (OAV):** Even YHWH, [the] God of [the] hosts— / YHWH [is] his memorial [name]!
 - **Literary (OLV):** Yahweh, the God of Hosts— / Yahweh is his memorial name!
-- **Dynamic (ODV):** He is Yahweh, the God of Hosts— / Yahweh is the name by which he is remembered forever!
+- **Dynamic (ODV):** Yahweh, the God of Hosts. / Yahweh is his memorial name!
 - *Exegetical Note:* Matches EV and Swete LXX 12:5. Forms a resounding doxological climax to v. 5, containing the sole occurrence of הַצְּבָאוֹת (‘the hosts/armies,’ H6635) in Hosea alongside a doubled declaration of יְהוָה (H3068; Swete LXX Hos. 12:5 ὁ δὲ κύριος ὁ θεὸς ὁ παντοκράτωρ ἔσται μνημόσυνον αὐτοῦ). The noun זִכְרוֹ (‘his memorial / name of remembrance,’ זֵכֶר H2143) directly echoes Yahweh’s foundational self-revelation to Moses at the burning bush in Exodus 3:15 (‘This is my name forever, and this is my memorial [זִכְרִי] throughout all generations’).
 - *Septuagint (Swete LXX):* `καὶ σὺ ἐν θεῷ σου ἐπιστρέψεις· ἔλεον καὶ κρίμα φυλάσσου, καὶ ἔγγιζε πρὸς τὸν θεόν σου διὰ παντός.`
 
@@ -1564,7 +1564,7 @@
 
 - **Analytical (OAV):** So as-for you, by [to] your God return; / steadfast-love and justice keep, / and wait for your God continually.
 - **Literary (OLV):** As for you, return to your God; / guard steadfast love and justice, / and keep hoping in your God always.
-- **Dynamic (ODV):** So you must return to your God! / Hold firmly to unfailing love and justice, / and always put your hope in your God.
+- **Dynamic (ODV):** So return to your God. / Keep steadfast love and justice, / and always wait on your God.
 - *Exegetical Note:* Matches EV and Swete LXX 12:6. Draws the direct ethical summons out of Jacob’s encounter with Yahweh (vv. 4–6): וְאַתָּה בֵּאלֹהֶיךָ תָשׁוּב (‘and as for you, by/to your God return,’ where preposition בְּ may express either ‘with the help of’ or ‘to’; Swete LXX Hos. 12:6 καὶ σὺ ἐν θεῷ σου ἐπιστρέψεις). Israel must keep (שְׁמֹר, שָׁמַר H8104) the twin covenant pillars חֶסֶד וּמִשְׁפָּט (‘steadfast love and justice,’ H2617 + H4941, echoing 2:21 [EV 2:19]; 6:6; 10:12; Mic 6:8) and wait eagerly (Piel imperative וְקַוֵּה, קָוָה H6960; LXX ἔγγιζε, ‘draw near’) for God תָּמִיד (‘continually,’ H8548).
 - *Septuagint (Swete LXX):* `Χανάαν ἐν χειρὶ αὐτοῦ ζυγὸς ἀδικίας, καταδυναστεύειν ἠγάπησε.`
 
@@ -1575,7 +1575,7 @@
 
 - **Analytical (OAV):** A merchant [Canaan]! In his hand [are] scales of deceit; / to extort [oppress] he loves.
 - **Literary (OLV):** A merchant with rigged scales in his hand— / extortion is what he loves!
-- **Dynamic (ODV):** Yet Ephraim is a crooked trader, a true Canaanite! He holds rigged scales in his hand, / and he loves to cheat and extort.
+- **Dynamic (ODV):** A Canaanite merchant holds rigged scales. / He loves to extort!
 - *Exegetical Note:* Matches EV and Swete LXX 12:7. Juxtaposes the covenant call of v. 7 with a scathing single-word epithet: כְּנַעַן (H3667, Swete LXX Hos. 12:7 Χανάαν)—a razor-sharp double entendre meaning both ‘merchant/trader’ (cf. Prov 31:24; Zech 14:21) and ‘Canaan’! Rather than imitating Jacob’s repentant faith, northern Israel has turned into a pagan Canaanite merchant rigging מֹאזְנֵי מִרְמָה (‘scales of deceit,’ H3976 + H4820, violating Lev 19:35–36; Deut 25:13–16; cf. Amos 8:5) and loving לַעֲשֹׁק (‘to oppress/defraud,’ עָשַׁק H6231).
 - *Septuagint (Swete LXX):* `καὶ εἶπεν Ἐφράιμ Πλὴν πεπλούτηκα, εὕρηκα ἀναψυχὴν ἐμαυτῷ. πάντες οἱ πόνοι αὐτοῦ οὐχ εὑρεθήσονται αὐτῷ δι᾽ ἀδικίας ἃς ἥμαρτεν.`
 
@@ -1584,7 +1584,7 @@
 
 - **Analytical (OAV):** And Ephraim said, “Surely I have grown-rich; I have found wealth for myself! / [In] all my labors they will not find in me / iniquity that [is] sin.”
 - **Literary (OLV):** Ephraim boasts, “Indeed, I have grown rich; I won wealth for myself! / In all my toil they will discover / no guilt in me that counts as sin.”
-- **Dynamic (ODV):** Ephraim brags, “Look how rich I have become! I have built up a fortune all on my own! / Search all my earnings—nobody will find in me / any wrongdoing that counts as sin!”
+- **Dynamic (ODV):** Ephraim boasts, “I am rich! I won wealth myself! / In all my gains they will find / no guilt that counts as sin.”
 - *Exegetical Note:* Matches EV and Swete LXX 12:8. Exposes Ephraim’s smug, self-deceived prosperity (cf. Rev 3:17) through biting Hebrew paronomasia: Ephraim boasts of finding אוֹן (ʾôn, ‘wealth/substance,’ H202, echoing Jacob’s vigor in v. 4 [EV 12:3]) and insists no one can find in his gains (יְגִיעַי, H3018) any עָוֺן (ʿāwōn, ‘iniquity/guilt,’ H5771) amounting to חֵטְא (‘sin,’ H2399), repeating the verb מָצָא (‘find,’ H4672) ironically across both lines. Swete LXX Hos. 12:8 translates אוֹן as ἀναψυχήν (‘refreshment/relief’) and shifts the second half into third-person divine rebuttal (‘all his labors will not be found for him because of the iniquities he sinned’).
 - *Septuagint (Swete LXX):* `ἐγὼ δὲ Κύριος ὁ θεός σου ἀνήγαγόν σε ἐκ γῆς Αἰγύπτου, ἔτι κατοικιῶ σε ἐν σκηναῖς καθὼς ἡμέραι ἑορτῆς.`
 
@@ -1593,7 +1593,7 @@
 
 - **Analytical (OAV):** Yet I [am] YHWH your God from [the] land of Egypt; / again I will make you dwell in tents, as [in the] days of [the] appointed-festival.
 - **Literary (OLV):** Yet I have been Yahweh your God from the land of Egypt; / once more I will settle you in tents, as in the days of the appointed festival.
-- **Dynamic (ODV):** Yet I have been Yahweh your God ever since the land of Egypt; / I will make you live in tents all over again, as in the days of the appointed festival.
+- **Dynamic (ODV):** Yet I am Yahweh your God since Egypt. / Once more I will make you live in tents, as during the appointed festival.
 - *Exegetical Note:* Matches EV and Swete LXX 12:9. Counters Ephraim’s self-made wealth (v. 9) with the solemn Decalogue self-identification וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם (‘I am Yahweh your God from the land of Egypt,’ H3068 + H430, recurring verbatim at 13:4; Swete LXX Hos. 12:9 adds the verb ἀνήγαγόν σε, ‘who brought you up’). Promising עֹד אוֹשִׁיבְךָ בָאֳהָלִים כִּימֵי מוֹעֵד (‘again I will cause you to dwell in tents, as in the days of the appointed festival,’ Hiphil of יָשַׁב H3427 + אֹהֶל H168 + מוֹעֵד H4150; LXX καθὼς ἡμέραι ἑορτῆς) evokes both the Feast of Booths/Tabernacles (Lev 23:42–43) and the wilderness renewal of 2:16–17 [EV 2:14–15]: Yahweh will strip away Israel’s ill-gotten urban luxury to return them to humble wilderness dependence.
 - *Septuagint (Swete LXX):* `καὶ λαλήσω πρὸς προφήτας, καὶ ἐγὼ ὁράσεις ἐπλήθυνα, καὶ ἐν χερσὶν προφητῶν ὡμοιώθην.`
 
@@ -1602,7 +1602,7 @@
 
 - **Analytical (OAV):** And I spoke to [upon] the prophets, / and I—I multiplied vision, / and by [the] hand of the prophets I gave-parables.
 - **Literary (OLV):** I addressed the prophets directly; / I gave vision after vision, / and through the prophets I spoke in parables.
-- **Dynamic (ODV):** I spoke directly to the prophets; / I was the one who gave vision after vision, / and through the prophets I taught in vivid parables.
+- **Dynamic (ODV):** I spoke to the prophets. / I gave vision after vision. / Through them I taught in parables.
 - *Exegetical Note:* Matches EV and Swete LXX 12:10. Underscores Israel’s inexcusable guilt by recounting Yahweh’s unceasing prophetic revelation: speaking עַל־הַנְּבִיאִים (‘to/through the prophets,’ H5030), multiplying חָזוֹן (‘vision,’ collective singular, H2377; Swete LXX Hos. 12:10 plural ὁράσεις), and speaking in parables/similitudes (Piel אֲדַמֶּה from דָּמָה I H1819, ‘liken / speak in metaphors,’ a remarkable self-reference to Hosea’s own cascading symbolic acts and metaphors; LXX renders passive ὡμοιώθην, ‘I was represented/likened’).
 - *Septuagint (Swete LXX):* `εἰ μὴ Γαλαάδ ἐστιν, ἄρα ψευδεῖς ἦσαν ἐν Γαλαὰδ ἄρχοντες θυσιάζοντες, καὶ τὰ θυσιαστήρια αὐτῶν ὡς χελῶναι ἐπὶ χέρσον ἀγροῦ.`
 
@@ -1611,7 +1611,7 @@
 
 - **Analytical (OAV):** If Gilead [is] iniquity, surely emptiness [nothingness] they have become! / In Gilgal bulls they sacrifice; / also their altars [will be] like stone-heaps / upon [the] furrows of [the] field.
 - **Literary (OLV):** If Gilead is given to evil, they have surely come to nothing! / In Gilgal they slaughter bulls— / and their altars will crumble to heaps of stone / along the furrows of the field.
-- **Dynamic (ODV):** Is Gilead full of wickedness? Surely they have become completely worthless! / In Gilgal they sacrifice bulls at pagan shrines, / yet their altars will be reduced to mere piles of stones / scattered across the plowed furrows of the field.
+- **Dynamic (ODV):** Is Gilead wicked? They come to nothing! / In Gilgal they sacrifice bulls. / Their altars will crumble to stone heaps / along the plowed furrows.
 - *Exegetical Note:* Matches EV and Swete LXX 12:11. Showcases sparkling Hebrew sound-play weaving גִּלְעָד (Gilead, H1568, cf. 6:8), גִּלְגָּל (Gilgal, H1537, cf. 4:15; 9:15), and גַּלִּים (‘stone heaps,’ H1530, evoking Jacob’s covenant mound Galeed in Gen 31:47–48!) alongside שָׁוְא (‘vanity/worthlessness,’ H7723) and שְׁוָרִים (‘bulls,’ H7794). The opening אִם functions rhetorically/assertively (‘If Gilead is iniquity—and it is!—surely they are utter vanity’). Their lavish altars will crumble into field-clearing rubble עַל תַּלְמֵי שָׂדָי (‘on the furrows of the field,’ echoing 10:4). Remarkably, Swete LXX Hos. 12:11 misread שְׁוָרִים as שָׂרִים (‘princes,’ ἄρχοντες) and כְּגַלִּים as ὡς χελῶναι (‘like tortoises’).
 - *Septuagint (Swete LXX):* `καὶ ἀνεχώρησεν Ἰακὼβ εἰς πεδίον Συρίας, καὶ ἐδούλευσεν Ἰσραὴλ ἐν γυναικί, καὶ ἐν γυναικὶ ἐφυλάξατο.`
 
@@ -1620,7 +1620,7 @@
 
 - **Analytical (OAV):** And Jacob fled [to the] territory [field] of Aram, / and Israel served for a wife, / and for a wife he kept [sheep].
 - **Literary (OLV):** Jacob fled to the open fields of Aram; / Israel labored to win a wife, / and for a wife he kept the flocks.
-- **Dynamic (ODV):** Remember how Jacob fled as a fugitive to the land of Aram, / where Israel worked as a servant to win a wife, / and for a wife he herded flocks.
+- **Dynamic (ODV):** Jacob fled to the fields of Aram. / Israel worked for a wife, / and for a wife he tended flocks.
 - *Exegetical Note:* Matches EV and Swete LXX 12:12. Returns to the Jacob tradition (Gen 28–31) to humble Ephraim’s pride: their eponymous ancestor arrived in שְׂדֵה אֲרָם (‘the field/territory of Aram,’ i.e., Paddan-aram, H7704 + H758; Swete LXX Hos. 12:12 εἰς πεδίον Συρίας) as a penniless fugitive who worked in servitude (עָבַד, H5647) and kept flocks (שָׁמָר, שָׁמַר H8104, ‘guard/tend’) simply to earn Rachel (בְּאִשָּׁה, ‘for a wife,’ price beth). Notice how the active verb שָׁמָר (‘he kept [sheep]’) sets up the deliberate passive echo נִשְׁמָר (‘he was kept/guarded’) in v. 14 [EV 12:13].
 - *Septuagint (Swete LXX):* `καὶ ἐν προφήτῃ ἀνήγαγεν Κύριος τὸν Ἰσραὴλ ἐκ γῆς Αἰγύπτου, καὶ ἐν προφήτῃ διεφυλάχθη.`
 
@@ -1629,7 +1629,7 @@
 
 - **Analytical (OAV):** And by a prophet YHWH brought-up Israel from Egypt, / and by a prophet he was kept [guarded].
 - **Literary (OLV):** Through a prophet Yahweh led Israel up out of Egypt, / and through a prophet Israel was kept safe.
-- **Dynamic (ODV):** Yet by a prophet Yahweh brought Israel up out of Egypt, / and by a prophet Israel was watched over and preserved.
+- **Dynamic (ODV):** By a prophet Yahweh led Israel from Egypt. / By a prophet Israel was kept safe.
 - *Exegetical Note:* Matches EV and Swete LXX 12:13. Elevates the prophetic office despised by Israel (9:7–8) by linking Israel’s very survival directly to Moses—the quintessential נָבִיא (‘prophet,’ H5030; cf. Deut 18:15, 18; 34:10). Just as Jacob once kept Laban’s sheep (שָׁמָר, v. 13), Yahweh delivered Israel out of Egypt (Hiphil הֶעֱלָה, עָלָה H5927; Swete LXX Hos. 12:13 ἐν προφήτῃ ἀνήγαγεν Κύριος) and kept/shepherded Israel safely in the wilderness (Niphal נִשְׁמָר, שָׁמַר H8104; LXX διεφυλάχθη) through his prophet.
 - *Septuagint (Swete LXX):* `ἐθύμωσεν Ἐφράιμ καὶ παρώργισεν· καὶ τὸ αἷμα αὐτοῦ ἐπ᾽ αὐτὸν ἐκχυθήσεται, καὶ τὸν ὀνειδισμὸν αὐτοῦ ἀνταποδώσει αὐτῷ Κύριος.`
 
@@ -1638,7 +1638,7 @@
 
 - **Analytical (OAV):** Ephraim has provoked bitter-anger; / so his bloodguilt upon him he will leave, / and his reproach his Lord will return [repay] to him.
 - **Literary (OLV):** Ephraim has stirred up bitter anger; / his bloodguilt will be left upon him, / and his Lord will turn his reproach back on his own head.
-- **Dynamic (ODV):** Ephraim has provoked Yahweh to bitter anger; / therefore his Lord will leave his bloodguilt resting right on his own head / and pay him back in full for all the disgrace he has brought.
+- **Dynamic (ODV):** Ephraim provoked bitter anger. / His bloodguilt stays on him. / His Lord will repay his disgrace.
 - *Exegetical Note:* Matches EV and Swete LXX 12:14. Closes chapter 12 with an unmistakable judicial verdict: Ephraim provoked (Hiphil הִכְעִיס, כָּעַס H3707) תַּמְרוּרִים (‘bitternesses / bitter provocation,’ plural abstract H8563; cf. Jer 6:26; 31:15). Consequently, אֲדֹנָיו (‘his Lord/Master,’ H136 with 3ms suffix—the sole occurrence of אֲדֹנָי in Hosea; Swete LXX Hos. 12:14 Κύριος) will leave his bloodguilt (plural דָּמָיו, H1818, cf. 1:4; 4:2; 6:8) unexpiated upon him (יִטּוֹשׁ, נָטַשׁ H5203; LXX ἐκχυθήσεται, ‘will be poured out’) and turn back (Hiphil יָשִׁיב, echoing v. 3 [EV 12:2]) his חֶרְפָּתוֹ (‘his reproach/contempt,’ H2781) onto his own head.
 
 # Hosea — Chapter 13
@@ -1650,7 +1650,7 @@
 
 - **Analytical (OAV):** When Ephraim spoke, [there was] trembling; / he was exalted [lifted-up] in Israel; / but he incurred-guilt through Baal and died.
 - **Literary (OLV):** Whenever Ephraim spoke, people trembled; / he stood high in Israel. / Then he turned guilty with Baal—and died.
-- **Dynamic (ODV):** Once, whenever Ephraim spoke, people trembled in awe; / he held a place of honor in Israel. / Then he became guilty of Baal worship—and died.
+- **Dynamic (ODV):** When Ephraim spoke, people trembled. / He stood high in Israel. / Then he sinned with Baal and died.
 - *Exegetical Note:* First Masoretic paragraph opening in chapter 13, delivering a stark three-line obituary for northern Israel’s preeminent tribe (cf. Gen 48:19–20; Deut 33:17). The hapax legomenon רְתֵת (‘trembling/terror,’ H7578, cognate with Aramaic rĕtētāʾ; Swete LXX δικαιώματα, ‘ordinances,’ misread the rare noun) recalls the awe Ephraim once commanded when exalted (נָשָׂא הוּא, נָשָׂא H5375, used intransitively/reflexively for ‘lifted himself / was exalted’). Yet the moment Ephraim incurred guilt (וַיֶּאְשַׁם, אָשַׁם H816) through Baal (בַּבַּעַל, H1168), spiritual and historical death struck (וַיָּמֹת, מוּת H4191).
 - *Septuagint (Swete LXX):* `Κατὰ τὸν λόγον Ἐφράιμ δικαιώματα αὐτὸς ἔλαβεν ἐν τῷ Ἰσραήλ, καὶ ἔθετο αὐτὰ τῇ Βάαλ καὶ ἀπέθανεν.`
 
@@ -1659,7 +1659,7 @@
 
 - **Analytical (OAV):** And now they add [continue] to sin, / and have made for themselves a cast-image from their silver—according-to their skill, idols, [the] work of craftsmen, all of it! / Of them they say, / “Human sacrificers [or: Sacrificers of humankind] kiss calves!”
 - **Literary (OLV):** Yet even now they pile up more sin, / casting metal images from their silver—cleverly designed idols, all the handiwork of artisans. / People speak of them, saying, / “Those who offer sacrifice kiss calves!”
-- **Dynamic (ODV):** Yet even now they keep piling up more sin, / casting metal images out of their silver—cleverly designed idols, every one of them merely the work of human craftsmen. / People actually say about them, / “Those who offer sacrifice kiss calves!”
+- **Dynamic (ODV):** Now they pile up more sin, / casting silver idols, clever craftwork of artisans. / People say of them, / “Those who sacrifice kiss calves!”
 - *Exegetical Note:* Deepens the anti-idolatry satire of 8:4–6. Using their silver, they pour a מַסֵּכָה (‘cast/molten metal image,’ H4541a, distinct from homograph ‘woven covering’; Swete LXX χώνευμα) כִּתְבוּנָם (‘according to their skill/understanding,’ H8394; LXX κατ᾽ εἰκόνα ‘according to the likeness’ reflects כְּתַבְנִית), every piece mere מַעֲשֵׂה חָרָשִׁים (‘work of craftsmen,’ H4639 + H2796). The biting closing taunt זֹבְחֵי אָדָם עֲגָלִים יִשָּׁקוּן uses נָשַׁק I (‘kiss,’ H5401a, depicting ritual adoration of calf images, cf. 1 Kgs 19:18; distinct from homograph ‘handle weapons’). The construct phrase זֹבְחֵי אָדָם admits two sharp readings: (1) attributive genitive ‘people/men who sacrifice’ (compare אֶבְיוֹנֵי אָדָם ‘the poor among humans’ in Isa 29:19), mocking dignified humans stooping to kiss metal calves; or (2) objective genitive ‘those who sacrifice human beings’ (alluding to child sacrifice, 2 Kgs 17:17, and matching Swete LXX Θύσατε ἀνθρώπους, μόσχοι γὰρ ἐκλελοίπασιν, ‘Sacrifice humans, for calves have failed’).
 - *Septuagint (Swete LXX):* `καὶ προσέθεντο τοῦ ἁμαρτάνειν, καὶ ἐποίησαν ἑαυτοῖς χώνευμα ἐκ τοῦ ἀργυρίου αὐτῶν κατ᾽ εἰκόνα εἰδώλων, ἔργα τεκτόνων συντετελεσμένα αὐτοῖς· αὐτοὶ λέγουσιν Θύσατε ἀνθρώπους, μόσχοι γὰρ ἐκλελοίπασιν.`
 
@@ -1668,7 +1668,7 @@
 
 - **Analytical (OAV):** Therefore they will be like a cloud of morning, / and like the dew rising-early [that] goes-away, / like chaff swirling from a threshing-floor, / and like smoke from a lattice [window].
 - **Literary (OLV):** Therefore they will be like a morning cloud, / like the dew that vanishes early, / like chaff blown off a threshing floor, / like smoke drifting out of a window vent.
-- **Dynamic (ODV):** Therefore they will fade away like a morning cloud, / like early dew that disappears at sunrise, / like chaff blown off a threshing floor in a gale, / like smoke drifting out of a chimney vent.
+- **Dynamic (ODV):** So they will vanish like a morning cloud, / like dew gone at dawn, / like chaff blown off a threshing floor, / like smoke escaping a vent.
 - *Exegetical Note:* Turns Israel’s own fleeting loyalty from 6:4 (‘your steadfast love is like a morning cloud, like the dew that goes early away’) into their exact destiny: four rapid similes of complete evaporation. Morning cloud (עֲנַן־בֹּקֶר) and early-vanishing dew (טַל מַשְׁכִּים הֹלֵךְ) give way to מֹץ (‘chaff,’ H4671, cf. Ps 1:4) whirled away (Poel יְסֹעֵר, סָעַר H5590) from a threshing floor and עָשָׁן (‘smoke,’ H6227) dissipating through an אֲרֻבָּה (‘lattice / chimney opening / window,’ H699; Swete LXX curiously renders ἀπὸ δακρύων, ‘from tears’).
 - *Septuagint (Swete LXX):* `διὰ τοῦτο ἔσονται ὡς νεφέλη πρωινὴ καὶ ὡς δρόσος ὀρθρινὴ πορευομένη, ὡς χνοῦς ἀποφυσώμενος ἀφ᾽ ἅλωνος καὶ ὡς ἀτμὶς ἀπὸ δακρύων.`
 
@@ -1677,7 +1677,7 @@
 
 - **Analytical (OAV):** Yet I [am] YHWH your God from [the] land of Egypt; / and a God besides me you will not know, / and a savior there-is none except me.
 - **Literary (OLV):** Yet I have been Yahweh your God from the land of Egypt; / you are to know no God apart from me, / and there is no savior except me.
-- **Dynamic (ODV):** Yet I have been Yahweh your God ever since the land of Egypt; / you must acknowledge no other God beside me, / and apart from me there is no savior at all.
+- **Dynamic (ODV):** Yet I am Yahweh your God since Egypt. / Know no God besides me. / There is no savior except me.
 - *Exegetical Note:* Repeats the Decalogue covenant preamble of 12:10 [EV 12:9] verbatim (וְאָנֹכִי יְהוָה אֱלֹהֶיךָ מֵאֶרֶץ מִצְרָיִם, H3068 + H430) and joins it to a sweeping monotheistic confession anticipating Isaiah 43:11 and 45:21: וֵאלֹהִים זוּלָתִי לֹא תֵדָע (‘you know / are to acknowledge no God besides me,’ H2108 + H3045) and וּמוֹשִׁיעַ אַיִן בִּלְתִּי (‘and there is no savior except me,’ Hiphil participle of יָשַׁע H3467, echoing Hosea’s own name in 1:1 and Israel’s deliverance in 1:7). Remarkably, the Swete Septuagint inserts a lengthy creation doxology directly into the middle of this verse (‘who establishes the heaven and creates earth, whose hands created all the host of heaven, and I did not display them to you that you should walk after them; and I brought you up out of the land of Egypt’), reminiscent of Amos 4:13 and Isaiah 42:5.
 - *Septuagint (Swete LXX):* `ἐγὼ δὲ Κύριος ὁ θεός σου, στερεῶν τὸν οὐρανὸν καὶ κτίζων γῆν, οὗ αἱ χεῖρες ἔκτισαν πᾶσαν τὴν στρατείαν τοῦ οὐρανοῦ, καὶ οὐ παρέδειξά σοι αὐτὰ τοῦ πορεύεσθαι ὀπίσω αὐτῶν· καὶ ἐγὼ ἀνήγαγόν σε ἐκ γῆς Αἰγύπτου, καὶ θεὸν πλὴν ἐμοῦ οὐ γνώσῃ, καὶ σώζων οὐκ ἔστιν παρὲξ ἐμοῦ.`
 
@@ -1686,7 +1686,7 @@
 
 - **Analytical (OAV):** I—I knew you in the wilderness, / in a land of parched-droughts.
 - **Literary (OLV):** I myself knew you in the desert, / in a land of parched thirst.
-- **Dynamic (ODV):** I was the one who cared for you in the wilderness, / in that parched and barren desert land.
+- **Dynamic (ODV):** I cared for you in the desert, / in a land of parched thirst.
 - *Exegetical Note:* Invokes the covenant verb יְדַעְתִּיךָ (‘I knew you,’ i.e., ‘chose, loved, and cared for you,’ יָדַע H3045, matching Amos 3:2) during the wilderness wanderings in אֶרֶץ תַּלְאֻבוֹת (‘a land of parched droughts / burning heat,’ H8514, a biblical hapax legomenon; cf. Deut 8:15; Jer 2:6). Swete LXX translates ἐποίμαινόν σε (‘I shepherded you,’ reading רְעִיתִיךָ by resh/daleth interchange, anticipating מַרְעִיתָם ‘their pasture’ in v. 6) and renders תַּלְאֻבוֹת as ἐν γῇ ἀοικήτῳ (‘in an uninhabited land’).
 - *Septuagint (Swete LXX):* `ἐγὼ ἐποίμαινόν σε ἐν τῇ ἐρήμῳ, ἐν γῇ ἀοικήτῳ`
 
@@ -1695,7 +1695,7 @@
 
 - **Analytical (OAV):** According-to their pasturage, so they were satisfied; / they were satisfied, and their heart was lifted-up; / therefore they forgot me.
 - **Literary (OLV):** As they grazed, they grew full; / once full, their hearts turned proud— / and so they forgot me.
-- **Dynamic (ODV):** When I fed them in lush pastures, they ate until they were full; / once they were satisfied, their hearts swelled with pride, / and so they completely forgot me.
+- **Dynamic (ODV):** As they grazed, they grew full. / Once full, their hearts grew proud, / and so they forgot me.
 - *Exegetical Note:* Traces the classic Deuteronomic tragedy of prosperity breeding amnesia (Deut 8:11–14; 32:15): fed abundantly (כְּמַרְעִיתָם, ‘according to their pasturage,’ H4830), they became full (וַיִּשְׂבָּעוּ / שָׂבְעוּ, שָׂבַע H7646, repeated for rhythmic force), their heart grew haughty (וַיָּרָם לִבָּם, רוּם H7311 + H3820; Swete LXX ὑψώθησαν αἱ καρδίαι αὐτῶν), and עַל־כֵּן שְׁכֵחוּנִי (‘therefore they forgot me,’ שָׁכַח H7911, echoing 2:15 [EV 2:13]; 8:14).
 - *Septuagint (Swete LXX):* `κατὰ τὰς νομὰς αὐτῶν· καὶ ἐνεπλήσθησαν εἰς πλησμονήν, καὶ ὑψώθησαν αἱ καρδίαι αὐτῶν, ἕνεκα τούτου ἐπελάθοντό μου.`
 
@@ -1704,7 +1704,7 @@
 
 - **Analytical (OAV):** So I became to them like a lion; / like a leopard upon [the] way I will lurk [keep-watch].
 - **Literary (OLV):** So I became a lion to them; / like a leopard beside the way I watch closely.
-- **Dynamic (ODV):** So I will become like a fierce lion to them; / like a prowling leopard I will lie in wait along the road.
+- **Dynamic (ODV):** So I became a lion to them. / Like a leopard I watch beside the road.
 - *Exegetical Note:* Reverses the tender shepherd imagery of vv. 5–6 into terrifying predatory judgment (vv. 7–8; cf. 5:14; Lam 3:10). Yahweh confronts ungrateful Israel as a שַׁחַל (‘lion,’ H7826; Swete LXX πανθήρ) and a נָמֵר (‘leopard,’ H5246; LXX πάρδαλις). The closing word אָשׁוּר crafts a masterly double entendre: Masoretic vocalization points it as Qal imperfect 1cs of שׁוּר (H7789, ‘watch/lurk/lie in wait,’ dramatically reversed for tender care in 14:9 [EV 14:8]!), while its unvocalized consonants spell אַשּׁוּר (‘Assyria’)—precisely how Swete LXX read it (κατὰ τὴν ὁδὸν Ἀσσυρίων, ‘along the road of the Assyrians’).
 - *Septuagint (Swete LXX):* `καὶ ἔσομαι αὐτοῖς ὡς πανθὴρ καὶ ὡς πάρδαλις κατὰ τὴν ὁδὸν Ἀσσυρίων·`
 
@@ -1713,7 +1713,7 @@
 
 - **Analytical (OAV):** I will fall-upon them like a bear bereaved [of cubs], / and I will tear-open [the] enclosure of their heart; / and I will devour them there like a lioness— / [the] wild-beast of the field will rip them open.
 - **Literary (OLV):** I will rush them like a bear bereaved of her cubs, / ripping open the cage around their heart; / right there I will devour them like a lioness, / as wild beasts of the field tear them open.
-- **Dynamic (ODV):** I will attack them like a mother bear robbed of her cubs, / and rip open the chest enclosing their stubborn hearts. / Right there I will devour them like a lion, / tearing them apart like a wild beast of the field.
+- **Dynamic (ODV):** I will attack like a bear robbed of cubs, / ripping open the chest around their heart. / Right there I will devour them like a lioness, / torn open by wild beasts.
 - *Exegetical Note:* Sustains the fierce predator sequence with four graphic images of mauling: meeting them (אֶפְגְּשֵׁם, פָּגַשׁ H6298) כְּדֹב שַׁכּוּל (‘like a bear bereaved of cubs,’ H1677 + H7909, proverbial for unstoppable fury in 2 Sam 17:8; Prov 17:12; Swete LXX ἄρκος ἀπορουμένη), tearing open סְגוֹר לִבָּם (‘the enclosure/ribcage/pericardium of their heart,’ H5458, unique anatomical use of סְגוֹר; LXX συνκλεισμὸν καρδίας), devouring them like a לָבִיא (‘lion/lioness,’ H3833), and leaving חַיַּת הַשָּׂדֶה (‘the wild beast of the field,’ H2416 + H7704) to rip them open (Piel תְּבַקְּעֵם, בָּקַע H1234, echoing tragically in 14:1 [EV 13:16]).
 - *Septuagint (Swete LXX):* `ἀπαντήσομαι αὐτοῖς ὡς ἄρκος ἀπορουμένη, καὶ διαρρήξω συνκλεισμὸν καρδίας αὐτῶν, καὶ καταφάγονται αὐτοὺς ἐκεῖ σκύμνοι δρυμοῦ, θηρία ἀγροῦ διασπάσει αὐτούς.`
 
@@ -1724,7 +1724,7 @@
 
 - **Analytical (OAV):** It has destroyed you, Israel, / for [you are] against me, against your helper!
 - **Literary (OLV):** It has ruined you, O Israel— / turning against me, against your helper!
-- **Dynamic (ODV):** You have brought destruction upon yourself, Israel, / because you turned against me, the very one who helps you!
+- **Dynamic (ODV):** You ruined yourself, Israel, / turning against me, your helper!
 - *Exegetical Note:* An extraordinarily compressed five-word Hebrew crux: שִׁחֶתְךָ יִשְׂרָאֵל כִּי־בִי בְעֶזְרֶךָ (Piel perfect 3ms of שָׁחַת H7843 with 2ms suffix + כִּי־בִי בְעֶזְרֶךָ, literally ‘it [your sin/conduct] has destroyed you, Israel, for [you are] against me, against your helper,’ עֵזֶר H5828). Some scholars repoint שִׁחֶתְךָ to 1cs ‘I destroy you’ or to a noun ‘your destruction’ (matching Swete LXX τῇ διαφθορᾷ σου, Ἰσραήλ, τίς βοηθήσει;, ‘in your destruction, Israel, who will help?’—likely reading מִי ‘who?’ for בִי ‘in/against me’). Either way, the theological tragedy is unmistakable: Israel’s ruin is self-inflicted because they rebelled against the only One able to help them.
 - *Septuagint (Swete LXX):* `τῇ διαφθορᾷ σου, Ἰσραήλ, τίς βοηθήσει;`
 
@@ -1733,7 +1733,7 @@
 
 - **Analytical (OAV):** Where [is] your king now, that he may save you in all your cities? / And [where are] your judges [rulers], of whom you said, / “Give to me a king and officials”?
 - **Literary (OLV):** Where is your king now to rescue you across all your cities? / Where are your judges, about whom you demanded, / “Give me a king and officials”?
-- **Dynamic (ODV):** Where is your king now to rescue you in all your cities? / Where are all those rulers you demanded when you said, / “Give us a king and royal officials”?
+- **Dynamic (ODV):** Where is your king now to save your cities? / Where are your rulers, whom you demanded: / “Give me a king and officials”?
 - *Exegetical Note:* Introduces the rare northern interrogative particle אֱהִי (‘Where?’, H165, a dialectical variant of אַיֵּה corroborated by Swete LXX ποῦ and crucial for interpreting the identical twin occurrences of אֱהִי in v. 14!). Taunting Israel’s political collapse (cf. 8:4; 10:3), Yahweh cites Israel’s historic demand from 1 Samuel 8:5–6, 19–20 (תְּנָה־לִּי מֶלֶךְ וְשָׂרִים, ‘Give me a king and officials,’ H4428 + H8269), exposing the utter impotence of human monarchs and שֹׁפְטֶיךָ (‘your judges/rulers,’ H8199, echoing 7:7) to save (Hiphil וְיוֹשִׁיעֲךָ, יָשַׁע H3467, contrasting with Yahweh the sole savior in v. 4).
 - *Septuagint (Swete LXX):* `ποῦ ὁ βασιλεύς σου οὗτος; καὶ διασωσάτω σε ἐν πάσαις ταῖς πόλεσίν σου· κρινάτω σε ὃν εἶπας Δός μοι βασιλέα καὶ ἄρχοντα.`
 
@@ -1742,7 +1742,7 @@
 
 - **Analytical (OAV):** I give you a king in my anger, / and I take [him] away in my fury.
 - **Literary (OLV):** I grant you a king in my anger, / and in my fury I snatch him away.
-- **Dynamic (ODV):** I gave you a king in my anger, / and I snatched him away in my fury.
+- **Dynamic (ODV):** I gave you a king in my anger. / I took him away in my fury.
 - *Exegetical Note:* Distills northern Israel’s entire chaotic dynastic history—from Saul and Jeroboam I through the bloody coups of 2 Kings 15 to King Hoshea’s final deportation (2 Kgs 17:4)—into six biting Hebrew words. The two Qal imperfect verbs אֶתֶּן (‘I give / kept giving,’ נָתַן H5414) and וְאֶקַּח (‘and I take / kept taking away,’ לָקַח H3947) express both repeated historical pattern and decisive summary (rendered with aorists in Swete LXX, ἔδωκα ... ἔσχον), framed by בְּאַפִּי (‘in my anger,’ H639) and בְּעֶבְרָתִי (‘in my fury/wrath,’ H5678).
 - *Septuagint (Swete LXX):* `καὶ ἔδωκά σοι βασιλέα ἐν ὀργῇ μου, καὶ ἔσχον ἐν τῷ θυμῷ μου.`
 
@@ -1753,7 +1753,7 @@
 
 - **Analytical (OAV):** Bound-up [is the] iniquity of Ephraim; / stored-away [is] his sin.
 - **Literary (OLV):** Ephraim’s guilt is tied up in a bundle; / his sin is kept in storage.
-- **Dynamic (ODV):** Ephraim’s guilt is tied up like a sealed record; / his sin is kept safely on file for judgment.
+- **Dynamic (ODV):** Ephraim’s guilt is bundled up. / His sin is kept in storage.
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 13, deploying a forensic archival metaphor: Ephraim’s iniquity (עָוֺן, H5771) is צָרוּר (‘tied up / sealed in a pouch,’ Qal passive participle of צָרַר H6887, cf. Job 14:17; Swete LXX συστροφήν, ‘bundle’) and his sin (חַטָּאתוֹ, H2403) is צְפוּנָה (‘hidden away / stored in safekeeping,’ Qal passive participle of צָפַן H6845; LXX ἐνκεκρυμμένη)—preserved intact as court evidence until the hour of reckoning (vv. 13–15).
 - *Septuagint (Swete LXX):* `συστροφὴν ἀδικίας Ἐφράιμ, ἐνκεκρυμμένη ἡ ἁμαρτία αὐτοῦ·`
 
@@ -1762,7 +1762,7 @@
 
 - **Analytical (OAV):** Pangs of a woman-giving-birth come upon him, / [yet] he [is] a son not wise; / for [at the] appointed-time he does not stand at [the] opening [birth-stool] of children.
 - **Literary (OLV):** Labor pains strike him like a woman giving birth, / yet he is an unwise son; / when the appointed time comes, he does not stand at the womb’s opening.
-- **Dynamic (ODV):** Labor pains have arrived for his birth, / yet he behaves like a foolish child; / when the decisive moment comes, he refuses to emerge from the womb.
+- **Dynamic (ODV):** Labor pains strike him like childbirth, / yet he is an unwise son. / When the time comes, he will not emerge from the womb.
 - *Exegetical Note:* Portrays Israel’s fatal refusal to repent through a stark obstetric metaphor: חֶבְלֵי יוֹלֵדָה (‘the pangs of a woman in labor,’ H2256b + Qal participle of יָלַד H3205, cf. Isa 13:8; Jer 6:24) arrive, yet Ephraim is בֵן לֹא חָכָם (‘an unwise son,’ H1121 + H2450—anticipating the wisdom epilogue’s call in 14:10 [EV 14:9]; note Swete LXX omits the negative לֹא, rendering ὁ υἱός σου ὁ φρόνιμος!). Failing to position himself at the crucial moment (עֵת, H6256) in the מִשְׁבַּר בָּנִים (‘the opening/breach/birth-stool of children,’ H4866, cf. 2 Kgs 19:3; Isa 37:3; LXX ἐν συντριβῇ τέκνων, ‘in the crushing of children’), the stubborn infant risks dying undelivered in the womb.
 - *Septuagint (Swete LXX):* `ὠδῖνες ὡς τικτούσης ἥξουσιν αὐτῷ. οὗτος ὁ υἱός σου ὁ φρόνιμος, διότι οὐ μὴ ὑποστῇ ἐν συντριβῇ τέκνων.`
 
@@ -1771,7 +1771,7 @@
 
 - **Analytical (OAV):** From [the] hand of Sheol am I to ransom them? / From Death am I to redeem them? / Where [are] your plagues, Death? / Where [is] your destruction, Sheol? / Compassion is hidden from my eyes!
 - **Literary (OLV):** Should I ransom them from the hand of Sheol? / Should I redeem them from Death? / Where are your plagues, O Death? / Where is your destruction, O Sheol? / Compassion is hidden from my eyes!
-- **Dynamic (ODV):** Am I to ransom them from the power of Sheol? / Am I to redeem them from Death? / Where are your deadly plagues, Death? / Where is your ruin, Sheol? / Compassion is hidden from my eyes!
+- **Dynamic (ODV):** Should I ransom them from the power of Sheol? / Should I redeem them from Death? / Where are your plagues, Death? / Where is your destruction, Sheol? / Compassion is hidden from my eyes.
 - *Exegetical Note:* One of the most intensely debated verses in the Old Testament, featuring two occurrences of שְׁאוֹל (‘Sheol,’ H7585, the Hebrew underworld realm of the dead, personified parallel to מָוֶת ‘Death,’ H4194). Because the opening couplet lacks an overt interrogative particle הֲ, interpreters divide sharply between two readings: (1) rhetorical questions expecting a stark ‘No!’ (‘Should I ransom [פָּדָה, H6299] them from the hand of Sheol? Should I redeem [גָּאַל, H1350] them from Death?’), followed by an urgent summons to Death and Sheol—a reading strongly favored by the relentless judgment context of 13:12–14:1 and the chilling final verdict נֹחַם יִסָּתֵר מֵעֵינָי (‘Compassion/relenting is hidden from my eyes!’, hapax נֹחַם H5164, reversing נִחוּמָי in 11:8); versus (2) a declarative promise of salvation (‘From the hand of Sheol I will ransom them!’), the reading adopted by the Swete Septuagint (ἐκ χειρὸς ᾅδου ῥύσομαι καὶ ἐκ θανάτου λυτρώσομαι αὐτούς). In lines 3–4, the repeated particle אֱהִי (H165) is the same rare northern interrogative ‘where?’ seen in v. 10 (corroborated by Swete LXX ποῦ ἡ δίκη σου, θάνατε; ποῦ τὸ κέντρον σου, ᾅδη;, ‘Where is your penalty, Death? Where is your sting, Hades?’), rather than the verb אֶהְיֶה (‘I will be,’ which led some older renderings to read ‘I will be your plagues’). In 1 Corinthians 15:55, Paul draws directly on the Septuagint form of this verse, triumphantly turning Hosea’s ancient summons to Death and Sheol into a resurrection victory taunt over conquered death.
 - *Septuagint (Swete LXX):* `ἐκ χειρὸς ᾅδου ῥύσομαι καὶ ἐκ θανάτου λυτρώσομαι αὐτούς· ποῦ ἡ δίκη σου, θάνατε; ποῦ τὸ κέντρον σου, ᾅδη; παράκλησις κέκρυπται ἀπὸ ὀφθαλμῶν μοῦ,`
 
@@ -1780,7 +1780,7 @@
 
 - **Analytical (OAV):** Though he among brothers flourishes [bears-fruit], / an east-wind will come—[the] wind of YHWH rising from [the] wilderness— / and his fountain will dry-up, and his spring will be parched; / he will plunder [the] treasury / of every vessel of delight [precious-thing].
 - **Literary (OLV):** Even if he bears fruit among his brothers, / an east wind will come—the wind of Yahweh surging from the desert— / drying up his fountain and parching his spring; / it will plunder his storehouse / of every treasured vessel.
-- **Dynamic (ODV):** Even though Ephraim flourishes among his brother tribes, / a scorching east wind—the wind of Yahweh—will come roaring out of the desert. / His fountain will run dry, and his spring will be parched; / the invader will strip his storehouses / of every single prized treasure.
+- **Dynamic (ODV):** Though he thrives among his brothers, / an east wind, Yahweh’s wind, surges from the desert. / It dries his fountain and parches his spring. / It strips his storehouse / of every prized treasure.
 - *Exegetical Note:* Opens with a final bitter wordplay on אֶפְרַיִם (‘Ephraim’) via Hiphil יַפְרִיא (פָּרָא/פָּרָה H6500, ‘bear fruit / flourish’), paired with defective preposition בֵּן (for בֵּין ‘between/among,’ H996) + אַחִים (‘brothers,’ H251—also evoking homograph אָחוּ ‘reeds/meadow-grass,’ cf. Gen 41:2; Job 8:11, harmonizing seamlessly with the drying springs!). Against Ephraim’s prosperity rises קָדִים רוּחַ יְהוָה (‘the scorching east wind, the wind of Yahweh,’ H6921 + H7307 + H3068, symbolizing Assyria coming across the Syrian desert). The verb וְיֵבוֹשׁ here derives from יָבֵשׁ (‘dry up,’ H3001, spelled with medial waw like בּוּשׁ ‘be ashamed,’ confirmed by Swete LXX ἀναξηρανεῖ and parallel וְיֶחֱרַב ‘be parched,’ H2717), drying both מְקוֹרוֹ (‘his fountain,’ H4726) and מַעְיָנוֹ (‘his spring,’ H4599). In the closing couplet, the invader (הוּא) plunders (יִשְׁסֶה, שָׁסָה H8154; LXX καταξηρανεῖ) the royal treasury of every כְּלִי חֶמְדָּה (‘precious vessel/treasure,’ H3627 + H2532, cf. Nah 2:10 [EV 2:9]).
 - *Septuagint (Swete LXX):* `διότι οὗτος ἀνὰ μέσον ἀδελφῶν διαστελεῖ. ἐπάξει καύσωνα ἄνεμον Κύριος ἐκ τῆς ἐρήμου ἐπ᾽ αὐτόν, καὶ ἀναξηρανεῖ τὰς φλέβας αὐτοῦ, ἐξερημώσει τὰς πηγὰς αὐτοῦ· αὐτὸς καταξηρανεῖ τὴν γῆν αὐτοῦ καὶ πάντα τὰ σκεύη τὰ ἐπιθυμητὰ αὐτοῦ.`
 
@@ -1793,7 +1793,7 @@
 
 - **Analytical (OAV):** Samaria will bear-her-guilt, because she has rebelled against her God; / by the sword they will fall, / their little-ones will be dashed-in-pieces, and his pregnant-women will be ripped-open.
 - **Literary (OLV):** Samaria must bear her guilt, for she defied her God; / by the sword her people will fall— / their infants shattered, and their pregnant women ripped open.
-- **Dynamic (ODV):** Samaria must pay for her guilt, because she rebelled openly against her God; / her people will fall by the sword, / their small children will be dashed to pieces, and their pregnant women will be ripped open.
+- **Dynamic (ODV):** Samaria must bear her guilt for defying her God. / By the sword her people will fall, / infants dashed down, pregnant women ripped open.
 - *Exegetical Note:* First Masoretic paragraph opening in chapter 14 (corresponding to 13:16 in English versification, while Swete LXX aligns with the Masoretic chapter boundary at 14:1). Brings the Samaria judgment cycle of chapter 13 to a devastating climax: Samaria תֶּאְשַׁם (‘will bear her guilt,’ אָשַׁם H816, echoing 5:15; 10:2; 13:1; Swete LXX ἀφανισθήσεται, ‘will be blotted out’) because she rebelled (מָרְתָה, מָרָה H4784) against her God. The brutal ancient Near Eastern siege atrocities—falling by the sword, infants dashed in pieces (Pual יְרֻטָּשׁוּ, רָטַשׁ H7376, echoing 10:14), and pregnant women ripped open (Pual יְבֻקָּעוּ, בָּקַע H1234, echoing 13:8; cf. 2 Kgs 8:12; 15:16; Amos 1:13; note the masculine 3ms suffix on הָרִיּוֹתָיו referring collectively to Israel/Ephraim)—stand as the darkest hour right before the dawn of repentance in v. 2.
 - *Septuagint (Swete LXX):* `ἀφανισθήσεται Σαμάρεια, ὅτι ἀντέστη πρὸς τὸν θεὸν αὐτῆς· ἐν ῥομφαίᾳ πεσοῦνται αὐτοί, καὶ τὰ ὑποτίτθια αὐτῶν ἐδαφισθήσονται, καὶ αἱ ἐν γαστρὶ ἔχουσαι αὐτῶν διαρραγήσονται.`
 
@@ -1804,7 +1804,7 @@
 
 - **Analytical (OAV):** Return, Israel, all-the-way-to YHWH your God, / for you have stumbled in your iniquity!
 - **Literary (OLV):** Return, O Israel, all the way to Yahweh your God, / for you stumbled through your own guilt!
-- **Dynamic (ODV):** Return, Israel, all the way back to Yahweh your God, / for your own iniquity has made you stumble!
+- **Dynamic (ODV):** Return, Israel, all the way to Yahweh your God. / Your own guilt made you stumble.
 - *Exegetical Note:* Second Masoretic paragraph opening in chapter 14 (EV 14:1), launching Hosea’s climactic call to repentance after the horrors of 14:1 [EV 13:16]. The emphatic paragogic imperative שׁוּבָה (‘Return!’, שׁוּב H7725, Hosea’s signature verb occurring 22 times across the book) paired with preposition עַד (‘all the way to,’ H5704, stronger than ordinary אֶל) summons Israel back to יְהוָה אֱלֹהֶיךָ (‘Yahweh your God,’ H3068 + H430) after stumbling (כָשַׁלְתָּ, כָּשַׁל H3782, echoing 4:5; 5:5 and recurring in the wisdom epilogue at 14:10 [EV 14:9]; Swete LXX ἠσθένησας, ‘you grew weak’) בַּעֲוֺנֶךָ (‘because of your iniquity,’ H5771).
 - *Septuagint (Swete LXX):* `Ἐπιστράφηθι, Ἰσραήλ, πρὸς Κύριον τὸν θεόν σου, διότι ἠσθένησας ἐν ταῖς ἀδικίαις σου.`
 
@@ -1813,7 +1813,7 @@
 
 - **Analytical (OAV):** Take with you words and return to YHWH; / say to him, “All iniquity take-away [forgive], / and accept [what is] good, / and let us pay [as] young-bulls our lips.
 - **Literary (OLV):** Bring words with you and return to Yahweh; / say to him, “Lift away all guilt; / accept what is good, / and let us render the bulls of our lips.
-- **Dynamic (ODV):** Bring honest words of confession with you and return to Yahweh; / say to him, “Forgive all our guilt, / and graciously receive what is good, / and we will offer you the praise of our lips in place of sacrificial bulls.
+- **Dynamic (ODV):** Bring words of confession and return to Yahweh. / Say to him, “Forgive all our guilt. / Accept what is good, / and let us offer the praise of our lips.
 - *Exegetical Note:* Matches EV 14:2. Instructs repentant Israel to approach Yahweh not with hollow animal ritual (cf. 6:6; 8:13) but with sincere דְּבָרִים (‘words’ of confession, H1697), pleading כָּל־תִּשָּׂא עָוֺן (‘all iniquity forgive/lift away,’ emphatic fronted כָּל + נָשָׂא H5375; Swete LXX curiously reads ὅπως μὴ λάβητε ἀδικίαν, ‘that you may not receive iniquity’) and וְקַח־טוֹב (‘and accept/receive what is good,’ לָקַח H3947 + טוֹב H2896, reversing 8:3). The closing clause וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ is a celebrated textual crux: the Masoretic Text reads Piel cohortative of שָׁלַם (‘pay/render vows,’ H7999) + פָרִים (‘young bulls,’ H6499) in bold poetic apposition to שְׂפָתֵינוּ (‘our lips,’ H8193)—‘the bulls [i.e., vow-offerings] of our lips,’ where heartfelt praise replaces animal sacrifice (cf. Ps 51:17–19; 69:31–32). By dividing the exact same Hebrew consonants (פריםשפתינו) as פְּרִי מִשְּׂפָתֵינוּ, the Swete Septuagint reads καὶ ἀνταποδώσομεν καρπὸν χειλέων ἡμῶν (‘and we will render the fruit of our lips’), the phrasing directly echoed in Hebrews 13:15.
 - *Septuagint (Swete LXX):* `λάβετε μεθ᾽ ἑαυτῶν λόγους καὶ ἐπιστράφητε πρὸς Κύριον τὸν θεὸν ὑμῶν· εἴπατε αὐτῷ ὅπως μὴ λάβητε ἀδικίαν καὶ λάβητε ἀγαθά, καὶ ἀνταποδώσομεν καρπὸν χειλέων ἡμῶν.`
 
@@ -1822,7 +1822,7 @@
 
 - **Analytical (OAV):** Assyria will not save us; upon a horse we will not ride; / and we will not say anymore, ‘Our God,’ to [the] work of our hands; / for in you an orphan is shown-compassion.”
 - **Literary (OLV):** Assyria cannot save us; we will not mount warhorses; / never again will we call the work of our hands ‘Our God’— / for in you the orphan is shown compassion.”
-- **Dynamic (ODV):** Assyria cannot rescue us; we will no longer rely on warhorses; / and never again will we call the work of our own hands ‘Our God’; / for in you alone the fatherless orphan finds compassion.”
+- **Dynamic (ODV):** Assyria cannot save us. We will not ride warhorses. / Never again will we call our handiwork ‘Our God.’ / In you the orphan finds compassion.”
 - *Exegetical Note:* Matches EV 14:3. Completes the penitential prayer begun in v. 3 with a comprehensive threefold renunciation undoing every major sin indicted across the book: (1) foreign alliances (‘Assyria will not save us,’ Hiphil יוֹשִׁיעֵנוּ from יָשַׁע H3467, echoing 5:13; 7:11; 13:4); (2) military cavalry pride, especially Egyptian warhorses (‘upon a horse we will not ride,’ סוּס H5483, cf. 1:7; Deut 17:16; Isa 30:16); and (3) idolatry (never again calling מַעֲשֵׂה יָדֵינוּ ‘the work of our hands’ אֱלֹהֵינוּ ‘Our God,’ reversing 8:4–6; 13:2; Swete LXX plural Θεοὶ ἡμῶν). The closing confession אֲשֶׁר־בְּךָ יְרֻחַם יָתוֹם (‘for in you the orphan is shown compassion,’ Pual of רָחַם H7355 + יָתוֹם H3490) intentionally reverses the ominous symbolic name Lo-Ruhamah (‘Not Shown Compassion,’ 1:6) with tender covenant assurance.
 - *Septuagint (Swete LXX):* `Ἀσσοὺρ οὐ μὴ σώσῃ ἡμᾶς, ἐφ᾽ ἵππον οὐκ ἀναβησόμεθα· οὐκέτι μὴ εἴπωμεν Θεοὶ ἡμῶν, τοῖς ἔργοις τῶν χειρῶν ἡμῶν· ὁ ἐν σοὶ ἐλεήσει ὀρφανόν.`
 
@@ -1831,7 +1831,7 @@
 
 - **Analytical (OAV):** I will heal their turning-away [apostasy], / I will love them freely [voluntarily], / for my anger has turned-back from him.
 - **Literary (OLV):** I will heal their waywardness; / freely I will love them, / for my anger has turned back from them.
-- **Dynamic (ODV):** I will heal their disloyalty and waywardness; / I will pour out my love on them freely, / for my anger has completely turned away from them.
+- **Dynamic (ODV):** I will heal their waywardness. / I will love them freely. / My anger has turned back from them.
 - *Exegetical Note:* Matches EV 14:4. Opens Yahweh’s lavish, immediate response to Israel’s repentance (vv. 5–8 [EV 14:4–7]), resolving the core lexical motifs of the entire book in three crisp clauses: Israel’s return (שׁוּב, vv. 2–3) is answered by Yahweh healing (אֶרְפָּא, רָפָא H7495, fulfilling 6:1; 7:1; 11:3) their מְשׁוּבָתָם (‘their apostasy / turning away,’ H4878, echoing 11:7; Swete LXX τὰς κατοικίας αὐτῶν reads מוֹשְׁבֹתָם ‘their dwellings’), loving them נְדָבָה (‘freely / spontaneously / as a freewill offering,’ H5071, adverbial accusative expressing wholly uncoerced grace; LXX ὁμολόγως, ‘openly/freely’), because שָׁב אַפִּי מִמֶּנּוּ (‘my anger has turned back from him,’ H7725 + H639).
 - *Septuagint (Swete LXX):* `ἰάσομαι τὰς κατοικίας αὐτῶν, ἀγαπήσω αὐτοὺς ὁμολόγως, ὅτι ἀπέστρεψεν τὴν ὀργήν μου ἀπ᾽ αὐτοῦ.`
 
@@ -1840,7 +1840,7 @@
 
 - **Analytical (OAV):** I will be like the dew to Israel; / he will blossom like the lily, / and strike [send-down] his roots like Lebanon.
 - **Literary (OLV):** Like the dew I will be to Israel; / he will bloom like the lily, / and drive his roots down like Lebanon.
-- **Dynamic (ODV):** I will be like refreshing morning dew to Israel; / he will bloom with beauty like a lily, / and drive his roots deep like the towering cedars of Lebanon.
+- **Dynamic (ODV):** I will be like dew to Israel. / He will bloom like a lily / and sink roots deep like Lebanon.
 - *Exegetical Note:* Matches EV 14:5. Reverses both the fleeting morning dew of 6:4 and 13:3 and the dried-up root of 9:16! Yahweh himself becomes כַטַּל (‘like the dew,’ H2919)—the lifegiving overnight moisture sustaining Palestine’s dry summer—so that Israel blends delicate beauty (יִפְרַח כַּשּׁוֹשַׁנָּה, ‘blossom like the lily,’ H6524 + H7799, cf. Song 2:1–2) with unshakable permanence (וְיַךְ שָׁרָשָׁיו כַּלְּבָנוֹן, Hiphil of נָכָה H5221 + H8328 + H3844, literally ‘strike his roots like Lebanon,’ evoking Lebanon’s majestic deep-rooted cedars; Swete LXX βαλεῖ τὰς ῥίζας αὐτοῦ ὡς ὁ Λίβανος).
 - *Septuagint (Swete LXX):* `ἔσομαι ὡς δρόσος τῷ Ἰσραήλ, ἀνθήσει ὡς κρίνον, καὶ βαλεῖ τὰς ῥίζας αὐτοῦ ὡς ὁ Λίβανος·`
 
@@ -1849,7 +1849,7 @@
 
 - **Analytical (OAV):** His young-shoots will go-forth [spread], / and his splendor will be like the olive-tree, / and fragrance [will be] to him like Lebanon.
 - **Literary (OLV):** His young shoots will reach wide; / his splendor will shine like the olive tree, / and his fragrance like Lebanon.
-- **Dynamic (ODV):** His young shoots will spread far and wide; / his splendor will shine like a flourishing olive tree, / and his fragrance will be rich like the cedars of Lebanon.
+- **Dynamic (ODV):** His shoots will spread wide. / His splendor will shine like the olive tree, / his fragrance like Lebanon.
 - *Exegetical Note:* Matches EV 14:6. Continues the Edenic botanical renewal using three vivid sensory images: multiplying יֹנְקוֹתָיו (‘his young shoots/suckers,’ H3127; Swete LXX οἱ κλάδοι αὐτοῦ), enduring הוֹדוֹ (‘his splendor/majesty,’ H1935) like the evergreen, fruit-bearing זַיִת (‘olive tree,’ H2132, cf. Ps 52:10 [EV 52:8]; Jer 11:16; LXX ἐλαία κατάκαρπος, ‘fruitful olive tree’), and fragrant aromatic רֵיחַ (‘scent/fragrance,’ H7381, echoing Song 4:11) like the cedar-scented slopes of Lebanon.
 - *Septuagint (Swete LXX):* `πορεύσονται οἱ κλάδοι αὐτοῦ, καὶ ἔσται ὡς ἐλαία κατάκαρπος, καὶ ἡ ὀσφρασία αὐτοῦ ὡς Λιβάνου·`
 
@@ -1858,7 +1858,7 @@
 
 - **Analytical (OAV):** They will return [who] dwell in his shadow; / they will revive [grow] grain and blossom like the vine; / his renown [memorial] [will be] like [the] wine of Lebanon.
 - **Literary (OLV):** Those who live in his shade will return; / they will thrive like grain and bloom like the vine, / and his renown will rival the wine of Lebanon.
-- **Dynamic (ODV):** Those who dwell in his protective shadow will return; / they will thrive like fields of grain and bloom like a lush vineyard, / and Israel’s fame will be as prized as the wine of Lebanon.
+- **Dynamic (ODV):** Those living in his shade will return. / They will thrive like grain and bloom like the vine. / His fame will match Lebanon’s wine.
 - *Exegetical Note:* Matches EV 14:7. Reverses the exile wordplay of 9:3 by uniting יָשֻׁבוּ (‘they will return,’ שׁוּב H7725) and יֹשְׁבֵי בְצִלּוֹ (‘dwellers in his shadow,’ יָשַׁב H3427 + צֵל H6738, referring either to Israel’s restored canopy or to Yahweh’s protective shade; Swete LXX ἐπιστρέψουσιν καὶ καθιοῦνται ὑπὸ τὴν σκέπην αὐτοῦ). The Piel verb יְחַיּוּ (‘make live / grow / revive,’ חָיָה H2421) paired with דָגָן (‘grain,’ H1715) and וְיִפְרְחוּ כַגָּפֶן (‘blossom like the vine,’ H1612, redeeming 10:1!) portrays abundant agricultural vitality (LXX ζήσονται καὶ μεθυσθήσονται σίτῳ), crowned by זִכְרוֹ (‘his renown/fragrance/memorial,’ H2143) like the celebrated יֵין לְבָנוֹן (‘wine of Lebanon,’ H3196).
 - *Septuagint (Swete LXX):* `ἐπιστρέψουσιν καὶ καθιοῦνται ὑπὸ τὴν σκέπην αὐτοῦ, ζήσονται καὶ μεθυσθήσονται σίτῳ· καὶ ἐξανθήσει ἄμπελος μνημόσυνον αὐτοῦ, ὡς οἶνος Λιβάνου.`
 
@@ -1869,7 +1869,7 @@
 
 - **Analytical (OAV):** Ephraim [says], “What [is] to me anymore with the idols?” / I—I have answered and I will watch-over him! / I [am] like a luxuriant cypress; / from me your fruit is found.
 - **Literary (OLV):** Ephraim asks, “What have I to do with idols anymore?” / I myself answer him and watch over him. / I am like a lush green cypress; / from me your fruit is found.
-- **Dynamic (ODV):** Ephraim declares, “What do I want anymore with idols?” / It is I who answer him and watch over him with care. / I am like a lush evergreen cypress tree; / all your fruitfulness comes directly from me!
+- **Dynamic (ODV):** Ephraim asks, “What do I want with idols anymore?” / I answer him and watch over him. / I am like a green cypress. / Your fruit comes from me.
 - *Exegetical Note:* Third and final Masoretic paragraph opening in chapter 14 (EV 14:8), staging an intimate dialogue that resolves the book’s entire drama. In the opening line אֶפְרַיִם מַה־לִּי עוֹד לָעֲצַבִּים (literally ‘Ephraim: what is to me anymore with idols?’, H6091; Swete LXX shifts to third person, τῷ Ἐφράιμ, τί αὐτῷ ἔτι καὶ εἰδώλοις;, ‘to Ephraim, what is still to him with idols?’), repentant Ephraim renounces idolatry once and for all. Yahweh answers immediately with two echoing verbs: אֲנִי עָנִיתִי (‘It is I who answer,’ עָנָה I H6030, echoing the cosmic covenant-response chain of 2:23–24 [EV 2:21–22]; LXX ἐταπείνωσα read homograph עָנָה II ‘humble/afflict’) and וַאֲשׁוּרֶנּוּ (‘and I watch over / care for him,’ שׁוּר H7789—gloriously reversing 13:7, where the exact same verb pictured Yahweh lurking like a leopard!). In an astonishing unique biblical metaphor, Yahweh likens himself to a בְּרוֹשׁ רַעֲנָן (‘luxuriant evergreen cypress,’ H1265 + H7488—reclaiming the adjective רַעֲנָן from the pagan fertility formula ‘under every green tree’ in Deut 12:2; 1 Kgs 14:23; 2 Kgs 16:4; Jer 2:20; 3:6, echoing the sacred tree shrines of Hos 4:13!) and closes with a final redeeming pun on Ephraim’s name: מִמֶּנִּי פֶּרְיְךָ נִמְצָא (‘from me your fruit is found,’ H6529, reversing 9:16).
 - *Septuagint (Swete LXX):* `τῷ Ἐφράιμ, τί αὐτῷ ἔτι καὶ εἰδώλοις; ἐγὼ ἐταπείνωσα αὐτόν, καὶ κατισχύσω αὐτόν· ἐγὼ ὡς ἄρκευθος πυκάζουσα, ἐξ ἐμοῦ ὁ καρπός σου εὕρηται.`
 
@@ -1878,7 +1878,7 @@
 
 - **Analytical (OAV):** Who [is] wise, that he may understand these-things? / Discerning, that he may know them? / For straight [right] [are the] ways of YHWH, / and [the] righteous walk in them, but rebels [transgressors] stumble in them.
 - **Literary (OLV):** Who is wise enough to grasp these things? / Who is discerning enough to know them? / Straight are the ways of Yahweh: / the righteous walk in them, while rebels stumble along them.
-- **Dynamic (ODV):** Let everyone who is wise understand these things; / let everyone who is discerning take them to heart! / For the ways of Yahweh are straight and right: / the righteous walk securely in them, while rebels stumble and fall along them.
+- **Dynamic (ODV):** Who is wise enough to grasp this? / Who is discerning enough to know it? / Yahweh’s ways are straight. / The righteous walk in them, while rebels stumble.
 - *Exegetical Note:* Matches EV 14:9. Closes the entire book of Hosea with a canonical wisdom epilogue (closely paralleling Deut 32:29; Ps 107:43; Jer 9:11 [EV 9:12]; Prov 10:29) inviting every subsequent generation to read Hosea’s historical oracles as enduring moral instruction. The rhetorical summons pairs חָכָם (‘wise,’ H2450, contrasting with the ‘unwise son’ of 13:13) and נָבוֹן (‘discerning,’ Niphal participle of בִּין H995) with jussives וְיָבֵן (‘may he understand’) and וְיֵדָעֵם (‘may he know them,’ יָדַע H3045, crowning the book’s great ‘knowledge of God’ theme from 4:1, 6; 6:6). Because דַּרְכֵי יְהוָה (‘the ways of Yahweh,’ H1870 + H3068) are יְשָׁרִים (‘straight/upright,’ H3477; Swete LXX εὐθεῖαι), the same covenant path yields two opposite outcomes: צַדִּקִים (‘the righteous,’ H6662) walk steadily in them, while פֹשְׁעִים (‘rebels/transgressors,’ Qal participle of פָּשַׁע H6586, echoing 7:13; 8:1; LXX ἀσεβεῖς) stumble in them (Niphal יִכָּשְׁלוּ, כָּשַׁל H3782, echoing 4:5; 5:5; 14:2).
 - *Septuagint (Swete LXX):* `τίς σοφὸς καὶ συνήσει ταῦτα; ἢ συνετὸς καὶ ἐπιγνώσεται αὐτά; διότι εὐθεῖαι αἱ ὁδοὶ τοῦ κυρίου, καὶ δίκαιοι πορεύσονται ἐν αὐταῖς, οἱ δὲ ἀσεβεῖς ἀσθενήσουσιν ἐν αὐταῖς.`
 
